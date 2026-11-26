@@ -693,6 +693,7 @@ function showFlashcard() {
   document.getElementById('fcSwipeYes').style.opacity = 0;
   document.getElementById('fcSwipeNo').style.opacity = 0;
   const progress = document.getElementById('fcProgress');
+  updateFcStats();
   if (fcIndex >= fcDeck.length) {
     document.getElementById('fcFront').innerHTML = `<div style="font-size:20px; display:flex; align-items:center; justify-content:center; gap:8px;">Hoàn thành!</div><div class="fc-hint">Bạn đã ôn qua ${fcDeck.length} thẻ.</div>`;
     document.getElementById('fcBack').innerHTML = '';
@@ -701,6 +702,7 @@ function showFlashcard() {
     return;
   }
   document.getElementById('fcAnswers').style.visibility = 'visible';
+  document.getElementById('fcPrev').disabled = fcIndex === 0;
   const v = fcDeck[fcIndex];
   progress.textContent = `${fcIndex + 1} / ${fcDeck.length}`;
   const front = document.getElementById('fcFront');
@@ -715,6 +717,18 @@ function showFlashcard() {
     back.innerHTML = `<div class="fc-hanzi hanzi">${v.hanzi}</div><div class="fc-pinyin">${v.pinyin}</div><div class="fc-pos">${v.pos || ''}</div>${examplesHtml}`;
   }
   attachVocabRowEvents(back);
+}
+
+function updateFcStats() {
+  const known = fcDeck.filter(v => isKnown(v.key)).length;
+  document.getElementById('fcStats').innerHTML =
+    `<span class="fc-known">${known}</span><span class="fc-unknown">${fcDeck.length - known}</span>`;
+}
+
+function fcPrev() {
+  if (fcIndex === 0) return;
+  fcIndex--;
+  showFlashcard();
 }
 
 function fcNext(correct) {
@@ -978,6 +992,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   document.getElementById('fcWrong').addEventListener('click', () => fcNext(false));
   document.getElementById('fcCorrect').addEventListener('click', () => fcNext(true));
+  document.getElementById('fcPrev').addEventListener('click', fcPrev);
 
   document.getElementById('strokeClose').addEventListener('click', closeStrokeModal);
   document.getElementById('strokeAnimateBtn').addEventListener('click', strokeAnimate);

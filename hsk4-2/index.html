@@ -55,6 +55,10 @@
   <div class="modal flashcard-modal">
     <div class="flashcard-header">
       <span id="fcProgress">0 / 0</span>
+      <span class="fc-stats" id="fcStats">
+        <span class="fc-known">0</span>
+        <span class="fc-unknown">0</span>
+      </span>
       <button class="icon-btn" id="fcClose">✕</button>
     </div>
     <div class="flashcard-stage" id="flashcardStage">
@@ -70,6 +74,7 @@
       <button class="btn btn-ghost" id="fcFlip">↻ Lật thẻ</button>
     </div>
     <div class="flashcard-answers" id="fcAnswers">
+      <button class="btn btn-ghost fc-prev" id="fcPrev" title="Thẻ trước">←</button>
       <button class="btn btn-wrong" id="fcWrong">✗ Chưa thuộc</button>
       <button class="btn btn-correct" id="fcCorrect">✓ Đã thuộc</button>
     </div>

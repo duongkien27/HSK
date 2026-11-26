@@ -425,6 +425,11 @@ html, body {
 }
 .flashcard-header { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); font-weight: 700; }
 .flashcard-header .icon-btn { background: var(--line); color: var(--ink); }
+.fc-stats { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; }
+.fc-known { color: #22a55a; }
+.fc-known::before { content: '●'; margin-right: 4px; font-size: 10px; }
+.fc-unknown { color: #e5484d; }
+.fc-unknown::before { content: '●'; margin-right: 4px; font-size: 10px; }
 .flashcard-stage { perspective: 1200px; position: relative; touch-action: none; }
 .flashcard-stage.dragging { transition: none; }
 .flashcard {
@@ -456,6 +461,7 @@ html, body {
 .fc-examples .ex-cn { font-size: 14px; }
 .flashcard-controls { display: flex; justify-content: center; gap: 10px; }
 .flashcard-answers { display: flex; gap: 10px; }
+.fc-prev { flex: 0 0 auto; width: 48px; font-size: 18px; font-weight: 700; }
 
 /* New-word meaning popup */
 .word-modal {
