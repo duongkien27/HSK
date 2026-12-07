@@ -1,0 +1,959 @@
+{
+  "vocab": [
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "pos": "lượng.",
+      "vn": "lượng từ dùng cho xe cộ",
+      "examples": [
+        {
+          "cn": "我家有两辆自行车。",
+          "pinyin": "Wǒ jiā yǒu liǎng liàng zìxíngchē.",
+          "vn": "Nhà tôi có hai chiếc xe đạp."
+        },
+        {
+          "cn": "路上停着一辆红色的车。",
+          "pinyin": "Lùshang tíngzhe yí liàng hóngsè de chē.",
+          "vn": "Trên đường đỗ một chiếc xe màu đỏ."
+        },
+        {
+          "cn": "这辆车太旧了,我想换一辆新的。",
+          "pinyin": "Zhè liàng chē tài jiù le, wǒ xiǎng huàn yí liàng xīn de.",
+          "vn": "Chiếc xe này cũ quá rồi, tôi muốn đổi một chiếc mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "pos": "dt.",
+      "vn": "xe đạp",
+      "examples": [
+        {
+          "cn": "我每天骑自行车上班。",
+          "pinyin": "Wǒ měitiān qí zìxíngchē shàngbān.",
+          "vn": "Tôi đi làm bằng xe đạp mỗi ngày."
+        },
+        {
+          "cn": "他的自行车坏了,正在修。",
+          "pinyin": "Tā de zìxíngchē huài le, zhèngzài xiū.",
+          "vn": "Xe đạp của anh ấy bị hỏng, đang sửa."
+        },
+        {
+          "cn": "周末我们一起骑自行车去公园吧。",
+          "pinyin": "Zhōumò wǒmen yìqǐ qí zìxíngchē qù gōngyuán ba.",
+          "vn": "Cuối tuần chúng ta cùng đi xe đạp đến công viên nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "pos": "tt.",
+      "vn": "cũ",
+      "examples": [
+        {
+          "cn": "这双鞋太旧了,该扔了。",
+          "pinyin": "Zhè shuāng xié tài jiù le, gāi rēng le.",
+          "vn": "Đôi giày này cũ quá rồi, nên vứt đi."
+        },
+        {
+          "cn": "我还穿着以前的旧衣服。",
+          "pinyin": "Wǒ hái chuānzhe yǐqián de jiù yīfu.",
+          "vn": "Tôi vẫn mặc quần áo cũ từ trước."
+        },
+        {
+          "cn": "这是一本很旧的书,但内容很好。",
+          "pinyin": "Zhè shì yì běn hěn jiù de shū, dàn nèiróng hěn hǎo.",
+          "vn": "Đây là một quyển sách rất cũ, nhưng nội dung rất hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "pos": "tt.",
+      "vn": "thấp (chiều cao)",
+      "examples": [
+        {
+          "cn": "他个子比较矮。",
+          "pinyin": "Tā gèzi bǐjiào ǎi.",
+          "vn": "Anh ấy có vóc dáng khá thấp."
+        },
+        {
+          "cn": "这张桌子太矮了,不适合我。",
+          "pinyin": "Zhè zhāng zhuōzi tài ǎi le, bú shìhé wǒ.",
+          "vn": "Cái bàn này quá thấp, không hợp với tôi."
+        },
+        {
+          "cn": "弟弟比哥哥矮一点儿。",
+          "pinyin": "Dìdi bǐ gēge ǎi yìdiǎnr.",
+          "vn": "Em trai thấp hơn anh trai một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "pos": "dgt.",
+      "vn": "thử",
+      "examples": [
+        {
+          "cn": "你可以先试一下这件衣服。",
+          "pinyin": "Nǐ kěyǐ xiān shì yíxià zhè jiàn yīfu.",
+          "vn": "Bạn có thể thử cái áo này trước."
+        },
+        {
+          "cn": "我想试试这个新方法。",
+          "pinyin": "Wǒ xiǎng shìshi zhège xīn fāngfǎ.",
+          "vn": "Tôi muốn thử phương pháp mới này."
+        },
+        {
+          "cn": "这道菜你尝试一下,很好吃。",
+          "pinyin": "Zhè dào cài nǐ chángshì yíxià, hěn hǎochī.",
+          "vn": "Món này bạn thử xem, rất ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "黄色",
+      "pinyin": "huángsè",
+      "pos": "dt.",
+      "vn": "màu vàng",
+      "examples": [
+        {
+          "cn": "她喜欢穿黄色的衣服。",
+          "pinyin": "Tā xǐhuan chuān huángsè de yīfu.",
+          "vn": "Cô ấy thích mặc quần áo màu vàng."
+        },
+        {
+          "cn": "这朵花是黄色的。",
+          "pinyin": "Zhè duǒ huā shì huángsè de.",
+          "vn": "Bông hoa này màu vàng."
+        },
+        {
+          "cn": "我想买一件黄色的衬衫。",
+          "pinyin": "Wǒ xiǎng mǎi yí jiàn huángsè de chènshān.",
+          "vn": "Tôi muốn mua một chiếc áo sơ mi màu vàng."
+        }
+      ]
+    },
+    {
+      "hanzi": "短裤",
+      "pinyin": "duǎnkù",
+      "pos": "dt.",
+      "vn": "quần short",
+      "examples": [
+        {
+          "cn": "夏天我常常穿短裤。",
+          "pinyin": "Xiàtiān wǒ chángcháng chuān duǎnkù.",
+          "vn": "Mùa hè tôi thường mặc quần short."
+        },
+        {
+          "cn": "这条短裤是新买的。",
+          "pinyin": "Zhè tiáo duǎnkù shì xīn mǎi de.",
+          "vn": "Chiếc quần short này mới mua."
+        },
+        {
+          "cn": "打球的时候穿短裤比较方便。",
+          "pinyin": "Dǎqiú de shíhou chuān duǎnkù bǐjiào fāngbiàn.",
+          "vn": "Khi chơi bóng mặc quần short tiện hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "大小",
+      "pinyin": "dàxiǎo",
+      "pos": "dt.",
+      "vn": "kích cỡ, kích thước",
+      "examples": [
+        {
+          "cn": "这件衣服的大小正合适。",
+          "pinyin": "Zhè jiàn yīfu de dàxiǎo zhèng héshì.",
+          "vn": "Kích cỡ của chiếc áo này vừa vặn."
+        },
+        {
+          "cn": "你穿多大的鞋,我帮你看看大小。",
+          "pinyin": "Nǐ chuān duō dà de xié, wǒ bāng nǐ kànkan dàxiǎo.",
+          "vn": "Bạn đi giày cỡ bao nhiêu, tôi giúp bạn xem kích cỡ."
+        },
+        {
+          "cn": "这两件衣服大小一样。",
+          "pinyin": "Zhè liǎng jiàn yīfu dàxiǎo yíyàng.",
+          "vn": "Hai chiếc áo này kích cỡ giống nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "pos": "tt.",
+      "vn": "phù hợp, vừa vặn",
+      "examples": [
+        {
+          "cn": "这双鞋穿着很合适。",
+          "pinyin": "Zhè shuāng xié chuānzhe hěn héshì.",
+          "vn": "Đôi giày này mang rất vừa."
+        },
+        {
+          "cn": "现在不是说话的合适时间。",
+          "pinyin": "Xiànzài bú shì shuōhuà de héshì shíjiān.",
+          "vn": "Bây giờ không phải là thời điểm thích hợp để nói chuyện."
+        },
+        {
+          "cn": "我觉得这个颜色很合适你。",
+          "pinyin": "Wǒ juéde zhège yánsè hěn héshì nǐ.",
+          "vn": "Tôi thấy màu này rất hợp với bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qúnzi",
+      "pos": "dt.",
+      "vn": "váy",
+      "examples": [
+        {
+          "cn": "她今天穿了一条红裙子。",
+          "pinyin": "Tā jīntiān chuānle yì tiáo hóng qúnzi.",
+          "vn": "Hôm nay cô ấy mặc một chiếc váy đỏ."
+        },
+        {
+          "cn": "这条裙子有点儿长。",
+          "pinyin": "Zhè tiáo qúnzi yǒudiǎnr cháng.",
+          "vn": "Chiếc váy này hơi dài."
+        },
+        {
+          "cn": "我想买一条新裙子参加聚会。",
+          "pinyin": "Wǒ xiǎng mǎi yì tiáo xīn qúnzi cānjiā jùhuì.",
+          "vn": "Tôi muốn mua một chiếc váy mới để đi dự tiệc."
+        }
+      ]
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "pos": "phó.",
+      "vn": "hơn, càng",
+      "examples": [
+        {
+          "cn": "今天比昨天更冷。",
+          "pinyin": "Jīntiān bǐ zuótiān gèng lěng.",
+          "vn": "Hôm nay lạnh hơn hôm qua."
+        },
+        {
+          "cn": "他比我更喜欢运动。",
+          "pinyin": "Tā bǐ wǒ gèng xǐhuan yùndòng.",
+          "vn": "Anh ấy thích thể thao hơn tôi."
+        },
+        {
+          "cn": "这样做会更好。",
+          "pinyin": "Zhèyàng zuò huì gèng hǎo.",
+          "vn": "Làm thế này sẽ tốt hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "pos": "dgt.",
+      "vn": "quyết định",
+      "examples": [
+        {
+          "cn": "我决定明天去旅游。",
+          "pinyin": "Wǒ juédìng míngtiān qù lǚyóu.",
+          "vn": "Tôi quyết định ngày mai đi du lịch."
+        },
+        {
+          "cn": "这件事我还没决定好。",
+          "pinyin": "Zhè jiàn shì wǒ hái méi juédìng hǎo.",
+          "vn": "Việc này tôi vẫn chưa quyết định xong."
+        },
+        {
+          "cn": "他最后决定不去了。",
+          "pinyin": "Tā zuìhòu juédìng bú qù le.",
+          "vn": "Cuối cùng anh ấy quyết định không đi nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "pos": "dt.",
+      "vn": "dưa hấu",
+      "examples": [
+        {
+          "cn": "夏天吃西瓜特别解渴。",
+          "pinyin": "Xiàtiān chī xīguā tèbié jiěkě.",
+          "vn": "Mùa hè ăn dưa hấu rất đã khát."
+        },
+        {
+          "cn": "这个西瓜又大又甜。",
+          "pinyin": "Zhège xīguā yòu dà yòu tián.",
+          "vn": "Quả dưa hấu này vừa to vừa ngọt."
+        },
+        {
+          "cn": "妈妈切了一盘西瓜给我们吃。",
+          "pinyin": "Māma qiēle yì pán xīguā gěi wǒmen chī.",
+          "vn": "Mẹ cắt một đĩa dưa hấu cho chúng tôi ăn."
+        }
+      ]
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "pos": "tt.",
+      "vn": "tươi",
+      "examples": [
+        {
+          "cn": "这些蔬菜很新鲜。",
+          "pinyin": "Zhèxiē shūcài hěn xīnxiān.",
+          "vn": "Những loại rau này rất tươi."
+        },
+        {
+          "cn": "早上的空气很新鲜。",
+          "pinyin": "Zǎoshang de kōngqì hěn xīnxiān.",
+          "vn": "Không khí buổi sáng rất trong lành."
+        },
+        {
+          "cn": "超市的水果都很新鲜。",
+          "pinyin": "Chāoshì de shuǐguǒ dōu hěn xīnxiān.",
+          "vn": "Trái cây ở siêu thị đều rất tươi."
+        }
+      ]
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "pos": "tt.",
+      "vn": "ngọt",
+      "examples": [
+        {
+          "cn": "这个西瓜很甜。",
+          "pinyin": "Zhège xīguā hěn tián.",
+          "vn": "Quả dưa hấu này rất ngọt."
+        },
+        {
+          "cn": "我不喜欢吃太甜的东西。",
+          "pinyin": "Wǒ bù xǐhuan chī tài tián de dōngxi.",
+          "vn": "Tôi không thích ăn đồ quá ngọt."
+        },
+        {
+          "cn": "这杯茶放了糖,有点儿甜。",
+          "pinyin": "Zhè bēi chá fàngle táng, yǒudiǎnr tián.",
+          "vn": "Cốc trà này cho đường, hơi ngọt."
+        }
+      ]
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "pos": "lượng.",
+      "vn": "kilôgam",
+      "examples": [
+        {
+          "cn": "我买了两公斤苹果。",
+          "pinyin": "Wǒ mǎile liǎng gōngjīn píngguǒ.",
+          "vn": "Tôi mua hai kilôgam táo."
+        },
+        {
+          "cn": "这个箱子有十公斤重。",
+          "pinyin": "Zhège xiāngzi yǒu shí gōngjīn zhòng.",
+          "vn": "Cái thùng này nặng mười kilôgam."
+        },
+        {
+          "cn": "我最近瘦了两公斤。",
+          "pinyin": "Wǒ zuìjìn shòule liǎng gōngjīn.",
+          "vn": "Dạo này tôi giảm hai cân."
+        }
+      ]
+    },
+    {
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "pos": "dgt.",
+      "vn": "ướp lạnh; nước đá",
+      "examples": [
+        {
+          "cn": "天气太热了,把西瓜冰一下吧。",
+          "pinyin": "Tiānqì tài rè le, bǎ xīguā bīng yíxià ba.",
+          "vn": "Trời nóng quá, ướp lạnh dưa hấu một chút đi."
+        },
+        {
+          "cn": "我喜欢喝冰水。",
+          "pinyin": "Wǒ xǐhuan hē bīngshuǐ.",
+          "vn": "Tôi thích uống nước đá."
+        },
+        {
+          "cn": "冰箱里的饮料都冰好了。",
+          "pinyin": "Bīngxiāng lǐ de yǐnliào dōu bīng hǎo le.",
+          "vn": "Đồ uống trong tủ lạnh đều đã ướp lạnh xong."
+        }
+      ]
+    },
+    {
+      "hanzi": "极",
+      "pinyin": "jí",
+      "pos": "phó.",
+      "vn": "cực kỳ",
+      "examples": [
+        {
+          "cn": "这个西瓜甜极了。",
+          "pinyin": "Zhège xīguā tián jíle.",
+          "vn": "Quả dưa hấu này ngọt cực kỳ."
+        },
+        {
+          "cn": "今天天气好极了。",
+          "pinyin": "Jīntiān tiānqì hǎo jíle.",
+          "vn": "Hôm nay thời tiết đẹp cực kỳ."
+        },
+        {
+          "cn": "听到这个消息我高兴极了。",
+          "pinyin": "Tīngdào zhège xiāoxi wǒ gāoxìng jíle.",
+          "vn": "Nghe tin này tôi vui cực kỳ."
+        }
+      ]
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "pos": "lượng.",
+      "vn": "cân (đơn vị đo lường của Trung Quốc, bằng 0,5kg)",
+      "examples": [
+        {
+          "cn": "老板,给我来两斤香蕉。",
+          "pinyin": "Lǎobǎn, gěi wǒ lái liǎng jīn xiāngjiāo.",
+          "vn": "Ông chủ ơi, cho tôi hai cân chuối."
+        },
+        {
+          "cn": "这个西瓜有五斤重。",
+          "pinyin": "Zhège xīguā yǒu wǔ jīn zhòng.",
+          "vn": "Quả dưa hấu này nặng năm cân."
+        },
+        {
+          "cn": "一斤大概等于半公斤。",
+          "pinyin": "Yì jīn dàgài děngyú bàn gōngjīn.",
+          "vn": "Một cân nói chung bằng nửa kilôgam."
+        }
+      ]
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "pos": "dt.",
+      "vn": "chuối",
+      "examples": [
+        {
+          "cn": "我每天早上吃一根香蕉。",
+          "pinyin": "Wǒ měitiān zǎoshang chī yì gēn xiāngjiāo.",
+          "vn": "Mỗi sáng tôi ăn một quả chuối."
+        },
+        {
+          "cn": "这些香蕉还没熟。",
+          "pinyin": "Zhèxiē xiāngjiāo hái méi shú.",
+          "vn": "Những quả chuối này còn chưa chín."
+        },
+        {
+          "cn": "小猴子最爱吃香蕉。",
+          "pinyin": "Xiǎo hóuzi zuì ài chī xiāngjiāo.",
+          "vn": "Chú khỉ con thích ăn chuối nhất."
+        }
+      ]
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "pos": "phó.",
+      "vn": "tổng cộng",
+      "examples": [
+        {
+          "cn": "这些东西一共多少钱?",
+          "pinyin": "Zhèxiē dōngxi yígòng duōshao qián?",
+          "vn": "Những thứ này tổng cộng bao nhiêu tiền?"
+        },
+        {
+          "cn": "我们班一共有三十个学生。",
+          "pinyin": "Wǒmen bān yígòng yǒu sānshí ge xuésheng.",
+          "vn": "Lớp chúng tôi tổng cộng có ba mươi học sinh."
+        },
+        {
+          "cn": "一共三个人去旅游。",
+          "pinyin": "Yígòng sān ge rén qù lǚyóu.",
+          "vn": "Tổng cộng ba người đi du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "毛",
+      "pinyin": "máo",
+      "pos": "lượng.",
+      "vn": "hào (đơn vị tiền tệ)",
+      "examples": [
+        {
+          "cn": "这个苹果五块二毛钱。",
+          "pinyin": "Zhège píngguǒ wǔ kuài èr máo qián.",
+          "vn": "Quả táo này giá năm đồng hai hào."
+        },
+        {
+          "cn": "找你三毛钱。",
+          "pinyin": "Zhǎo nǐ sān máo qián.",
+          "vn": "Trả lại bạn ba hào."
+        },
+        {
+          "cn": "一块钱等于十毛钱。",
+          "pinyin": "Yí kuài qián děngyú shí máo qián.",
+          "vn": "Một đồng bằng mười hào."
+        }
+      ]
+    },
+    {
+      "hanzi": "结婚",
+      "pinyin": "jiéhūn",
+      "pos": "dgt.",
+      "vn": "kết hôn",
+      "examples": [
+        {
+          "cn": "他们明年打算结婚。",
+          "pinyin": "Tāmen míngnián dǎsuàn jiéhūn.",
+          "vn": "Họ dự định sang năm kết hôn."
+        },
+        {
+          "cn": "我姐姐已经结婚了。",
+          "pinyin": "Wǒ jiějie yǐjīng jiéhūn le.",
+          "vn": "Chị gái tôi đã kết hôn rồi."
+        },
+        {
+          "cn": "你打算什么时候结婚?",
+          "pinyin": "Nǐ dǎsuàn shénme shíhou jiéhūn?",
+          "vn": "Bạn dự định khi nào thì kết hôn?"
+        }
+      ]
+    },
+    {
+      "hanzi": "不但",
+      "pinyin": "búdàn",
+      "pos": "liên.",
+      "vn": "không những",
+      "examples": [
+        {
+          "cn": "她不但漂亮,而且很聪明。",
+          "pinyin": "Tā búdàn piàoliang, érqiě hěn cōngming.",
+          "vn": "Cô ấy không những xinh đẹp mà còn rất thông minh."
+        },
+        {
+          "cn": "这家餐厅不但好吃,而且便宜。",
+          "pinyin": "Zhè jiā cāntīng búdàn hǎochī, érqiě piányi.",
+          "vn": "Nhà hàng này không những ngon mà còn rẻ."
+        },
+        {
+          "cn": "他不但会说中文,而且会说英文。",
+          "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì shuō Yīngwén.",
+          "vn": "Anh ấy không những biết nói tiếng Trung mà còn biết nói tiếng Anh."
+        }
+      ]
+    },
+    {
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "pos": "liên.",
+      "vn": "mà còn",
+      "examples": [
+        {
+          "cn": "这道菜很好吃,而且不贵。",
+          "pinyin": "Zhè dào cài hěn hǎochī, érqiě bú guì.",
+          "vn": "Món này rất ngon mà còn không đắt."
+        },
+        {
+          "cn": "他很努力,而且很有耐心。",
+          "pinyin": "Tā hěn nǔlì, érqiě hěn yǒu nàixīn.",
+          "vn": "Anh ấy rất chăm chỉ mà còn rất kiên nhẫn."
+        },
+        {
+          "cn": "今天不但下雨,而且刮风。",
+          "pinyin": "Jīntiān búdàn xiàyǔ, érqiě guāfēng.",
+          "vn": "Hôm nay không những mưa mà còn có gió."
+        }
+      ]
+    },
+    {
+      "hanzi": "声",
+      "pinyin": "shēng",
+      "pos": "lượng.",
+      "vn": "tiếng (đơn vị chỉ âm thanh)",
+      "examples": [
+        {
+          "cn": "外面传来一声狗叫。",
+          "pinyin": "Wàimiàn chuánlái yì shēng gǒu jiào.",
+          "vn": "Bên ngoài vọng vào một tiếng chó sủa."
+        },
+        {
+          "cn": "他大叫一声就跑出去了。",
+          "pinyin": "Tā dà jiào yì shēng jiù pǎo chūqù le.",
+          "vn": "Anh ấy hét to một tiếng rồi chạy ra ngoài."
+        },
+        {
+          "cn": "请大点儿声说话。",
+          "pinyin": "Qǐng dà diǎnr shēng shuōhuà.",
+          "vn": "Xin hãy nói to tiếng hơn một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "开机",
+      "pinyin": "kāijī",
+      "pos": "dgt.",
+      "vn": "khởi động, bật máy",
+      "examples": [
+        {
+          "cn": "请先开机再输入密码。",
+          "pinyin": "Qǐng xiān kāijī zài shūrù mìmǎ.",
+          "vn": "Hãy khởi động máy trước rồi mới nhập mật khẩu."
+        },
+        {
+          "cn": "我的手机开机需要一分钟。",
+          "pinyin": "Wǒ de shǒujī kāijī xūyào yì fēnzhōng.",
+          "vn": "Điện thoại của tôi khởi động cần một phút."
+        },
+        {
+          "cn": "电脑开机后速度有点儿慢。",
+          "pinyin": "Diànnǎo kāijī hòu sùdù yǒudiǎnr màn.",
+          "vn": "Sau khi máy tính khởi động tốc độ hơi chậm."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "连动句（2）- Câu liên động (2)",
+      "explanation_vn": "Trợ từ động thái \"着\" dùng sau động từ thứ nhất trong câu liên động, biểu thị trạng thái hoặc cách thức khi thực hiện động tác thứ hai. Cấu trúc cơ bản: Động từ 1 + 着 + (Tân ngữ 1) + Động từ 2 + (Tân ngữ 2). Công thức: CN + ĐT1 + 着 + (TN1) + ĐT2 + (TN2). Lưu ý: cùng một chủ ngữ; 着 gắn với động từ thứ nhất, thường là 走、坐、站、拿、笑、骑; không dùng 了 trong cụm V1着.",
+      "examples": [
+        {
+          "cn": "咱们可以走着去。",
+          "pinyin": "Zánmen kěyǐ zǒuzhe qù.",
+          "vn": "Chúng ta có thể đi bộ tới đó."
+        },
+        {
+          "cn": "弟弟吃着苹果写作业。",
+          "pinyin": "Dìdi chīzhe píngguǒ xiě zuòyè.",
+          "vn": "Em trai vừa ăn táo vừa làm bài tập."
+        },
+        {
+          "cn": "他们坐着看电视。",
+          "pinyin": "Tāmen zuòzhe kàn diànshì.",
+          "vn": "Họ ngồi xem ti vi."
+        }
+      ]
+    },
+    {
+      "title": "比较句（10）- Câu so sánh (10)",
+      "explanation_vn": "Cấu trúc \"A不比B+形容词\" có nghĩa là A và B gần như tương đương nhau, không chênh lệch nhiều. Cấu trúc này thường dùng để nhấn mạnh tình trạng của hai đối tượng là gần giống nhau, hoặc dùng để phản bác lại ý kiến của người khác. Công thức: A + 不比 + B + TT(+多少) → A không hơn B, hai bên không khác nhau mấy. Lưu ý: đặt 不 trước 比, không thêm 很/非常/太 trước tính từ; hay dùng để phản bác hoặc nhấn mạnh sự tương đương; dùng A没有B+TT khi muốn nói A kém hơn B.",
+      "examples": [
+        {
+          "cn": "裙子不比短裤贵多少。",
+          "pinyin": "Qúnzi bù bǐ duǎnkù guì duōshao.",
+          "vn": "Váy không đắt hơn quần short bao nhiêu."
+        },
+        {
+          "cn": "他的中文不比你好。",
+          "pinyin": "Tā de Zhōngwén bù bǐ nǐ hǎo.",
+          "vn": "Tiếng Trung của anh ấy không giỏi hơn bạn."
+        },
+        {
+          "cn": "他跑得不比我快多少。",
+          "pinyin": "Tā pǎo de bù bǐ wǒ kuài duōshao.",
+          "vn": "Anh ấy chạy không nhanh hơn tôi bao nhiêu."
+        }
+      ]
+    },
+    {
+      "title": "程度补语（3）- Bổ ngữ mức độ (3)",
+      "explanation_vn": "Bổ ngữ mức độ \"极了\" dùng sau tính từ hoặc động từ tâm lý, biểu thị tính chất, trạng thái của người/vật, hoặc cảm xúc tâm lý của người đạt đến mức độ rất cao. Công thức: CN + TT/ĐT tâm lý + 极了 → \"...cực kỳ, ...vô cùng\". Lưu ý: chỉ mức độ rất cao, dùng được với cả đặc điểm tích cực và tiêu cực; 极了 nối trực tiếp sau tính từ/động từ tâm lý, tránh thêm 很/非常 hoặc lặp 了.",
+      "examples": [
+        {
+          "cn": "这块冰西瓜甜极了。",
+          "pinyin": "Zhè kuài bīng xīguā tián jí le.",
+          "vn": "Miếng dưa hấu lạnh này ngọt vô cùng."
+        },
+        {
+          "cn": "今年夏天热极了。",
+          "pinyin": "Jīnnián xiàtiān rè jí le.",
+          "vn": "Mùa hè năm nay nóng vô cùng."
+        },
+        {
+          "cn": "这本书我喜欢极了。",
+          "pinyin": "Zhè běn shū wǒ xǐhuan jí le.",
+          "vn": "Cuốn sách này tôi rất thích."
+        }
+      ]
+    },
+    {
+      "title": "递进复句\"不但……，而且……\" - Câu phức tiến triển \"不但……，而且……\"",
+      "explanation_vn": "Câu phức tiến triển \"不但……，而且……\" nối hai vế câu, biểu thị quan hệ tăng tiến. Nếu chủ ngữ của hai vế giống nhau thì \"不但\" đặt sau chủ ngữ thứ nhất; nếu chủ ngữ của hai vế khác nhau thì \"不但\" đặt trước chủ ngữ thứ nhất. Công thức: cùng chủ ngữ: CN + 不但 + vế1, 而且 + vế2; khác chủ ngữ: 不但 + CN1 + vế1, 而且 + CN2 + vế2. Lưu ý: vế sau thêm một bậc \"không những... mà còn...\"; hai vế thường cùng chiều, vế sau có thể thêm 也/还; mẫu này nối hai đặc điểm tăng tiến, khác với 又...又...... chỉ nêu ngang hàng.",
+      "examples": [
+        {
+          "cn": "现在的电视不但便宜，而且用着非常方便。",
+          "pinyin": "Xiànzài de diànshì búdàn piányi, érqiě yòngzhe fēicháng fāngbiàn.",
+          "vn": "Ti vi hiện nay không chỉ rẻ, mà dùng còn rất tiện."
+        },
+        {
+          "cn": "家月不但喜欢唱歌，而且唱得很好听。",
+          "pinyin": "Jiāyuè búdàn xǐhuan chànggē, érqiě chàng de hěn hǎotīng.",
+          "vn": "Gia Nguyệt không chỉ thích hát, mà còn hát rất hay."
+        },
+        {
+          "cn": "不但家月会说汉语，而且天中也会说汉语。",
+          "pinyin": "Búdàn Jiāyuè huì shuō Hànyǔ, érqiě Tiānzhōng yě huì shuō Hànyǔ.",
+          "vn": "Không chỉ Gia Nguyệt biết nói tiếng Trung, mà Thiên Trung cũng biết nói."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "这辆自行车是小雪八岁的时候买的，看起来有点儿旧了。",
+          "pinyin": "Zhè liàng zìxíngchē shì Xiǎoxuě bā suì de shíhou mǎi de, kàn qǐlai yǒudiǎnr jiù le."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是啊，她现在长高了，这辆车已经太矮了。",
+          "pinyin": "Shì a, tā xiànzài zhǎnggāo le, zhè liàng chē yǐjīng tài ǎi le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "商场里开了一家自行车店，咱们给她买辆新的吧。",
+          "pinyin": "Shāngchǎng lǐ kāile yì jiā zìxíngchē diàn, zánmen gěi tā mǎi liàng xīn de ba."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好，咱们带小雪一起去，让她试一下。",
+          "pinyin": "Hǎo, zánmen dài Xiǎoxuě yìqǐ qù, ràng tā shì yíxià."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那今天就去吧！我也想再看看衣服。咱们怎么去？",
+          "pinyin": "Nà jīntiān jiù qù ba! Wǒ yě xiǎng zài kànkan yīfu. Zánmen zěnme qù?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "商场不远，咱们可以走着去。",
+          "pinyin": "Shāngchǎng bù yuǎn, zánmen kěyǐ zǒuzhe qù."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Chiếc xe đạp này là mua lúc Tiểu Tuyết tám tuổi, trông có vẻ hơi cũ rồi.\nLưu Minh: Đúng vậy, bây giờ con bé cao lên rồi, chiếc xe này đã quá thấp rồi.\nVương Nhất Tuyết: Trong trung tâm thương mại có mở một cửa hàng xe đạp, chúng ta mua cho con bé một chiếc mới đi.\nLưu Minh: Được, chúng ta đưa Tiểu Tuyết đi cùng, để con bé thử xem sao.\nVương Nhất Tuyết: Vậy hôm nay đi luôn đi! Em cũng muốn xem thêm quần áo nữa. Chúng ta đi bằng gì?\nLưu Minh: Trung tâm thương mại không xa, chúng ta có thể đi bộ.",
+      "audio_dialogue": "7-1.mp3",
+      "audio_vocab": "7-2.mp3",
+      "questions": [
+        {
+          "q_cn": "小雪的自行车为什么要换新的？",
+          "q_vn": "Vì sao xe đạp của Tiểu Tuyết cần đổi cái mới?",
+          "a_cn": "因为小雪长高了，那辆车已经太矮了。",
+          "a_vn": "Vì Tiểu Tuyết đã cao lên, chiếc xe đó đã quá thấp rồi."
+        },
+        {
+          "q_cn": "他们打算在哪儿给小雪买新自行车？",
+          "q_vn": "Họ định mua xe đạp mới cho Tiểu Tuyết ở đâu?",
+          "a_cn": "商场里新开的一家自行车店。",
+          "a_vn": "Ở một cửa hàng xe đạp mới mở trong trung tâm thương mại."
+        },
+        {
+          "q_cn": "他们打算怎么去商场？",
+          "q_vn": "Họ định đi đến trung tâm thương mại bằng cách nào?",
+          "a_cn": "因为商场不远，他们打算走着去。",
+          "a_vn": "Vì trung tâm thương mại không xa, họ định đi bộ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "你看我穿这条黄色的短裤好看吗？",
+          "pinyin": "Nǐ kàn wǒ chuān zhè tiáo huángsè de duǎnkù hǎokàn ma?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "大小合适，但我觉得那条裙子比短裤更好看。",
+          "pinyin": "Dàxiǎo héshì, dàn wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "裙子比短裤贵一点儿。",
+          "pinyin": "Qúnzi bǐ duǎnkù guì yìdiǎnr."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "贵多少？",
+          "pinyin": "Guì duōshao?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "裙子480，短裤400。",
+          "pinyin": "Qúnzi sìbǎi bāshí, duǎnkù sìbǎi."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "裙子不比短裤贵多少，还是买裙子吧，你穿裙子更好看。",
+          "pinyin": "Qúnzi bù bǐ duǎnkù guì duōshao, háishi mǎi qúnzi ba, nǐ chuān qúnzi gèng hǎokàn."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我多看看再决定。你看，那边有买二送一！",
+          "pinyin": "Wǒ duō kànkan zài juédìng. Nǐ kàn, nàbiān yǒu mǎi èr sòng yī!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Anh xem em mặc cái quần short màu vàng này có đẹp không?\nLưu Minh: Kích cỡ vừa vặn, nhưng anh thấy chiếc váy kia đẹp hơn quần short.\nVương Nhất Tuyết: Váy đắt hơn quần short một chút.\nLưu Minh: Đắt hơn bao nhiêu?\nVương Nhất Tuyết: Váy 480, quần short 400.\nLưu Minh: Váy không đắt hơn quần short bao nhiêu đâu, cứ mua váy đi, em mặc váy đẹp hơn.\nVương Nhất Tuyết: Để em xem thêm rồi quyết định. Anh xem kìa, đằng kia có chương trình mua hai tặng một!",
+      "audio_dialogue": "7-3.mp3",
+      "audio_vocab": "7-4.mp3",
+      "questions": [
+        {
+          "q_cn": "裙子和短裤哪个更贵？",
+          "q_vn": "Váy và quần short cái nào đắt hơn?",
+          "a_cn": "裙子更贵，比短裤贵一点儿。",
+          "a_vn": "Váy đắt hơn, đắt hơn quần short một chút."
+        },
+        {
+          "q_cn": "裙子和短裤分别多少钱？",
+          "q_vn": "Váy và quần short mỗi cái giá bao nhiêu?",
+          "a_cn": "裙子480，短裤400。",
+          "a_vn": "Váy 480, quần short 400."
+        },
+        {
+          "q_cn": "刘明觉得王一雪应该买哪条？",
+          "q_vn": "Lưu Minh nghĩ Vương Nhất Tuyết nên mua cái nào?",
+          "a_cn": "刘明觉得她应该买裙子，因为裙子不比短裤贵多少，而且她穿裙子更好看。",
+          "a_vn": "Lưu Minh nghĩ cô nên mua váy, vì váy không đắt hơn quần short bao nhiêu, và cô mặc váy đẹp hơn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "店员",
+          "cn": "西瓜又大又新鲜，不甜不要钱！",
+          "pinyin": "Xīguā yòu dà yòu xīnxiān, bù tián bú yào qián!"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "西瓜看起来不错，怎么卖？",
+          "pinyin": "Xīguā kàn qǐlai búcuò, zěnme mài?"
+        },
+        {
+          "speaker": "店员",
+          "cn": "五块钱一公斤。来，您先尝尝这块冰西瓜，甜极了！",
+          "pinyin": "Wǔ kuài qián yì gōngjīn. Lái, nín xiān chángchang zhè kuài bīng xīguā, tián jí le!"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "是挺甜的！帮我选个大点儿的，再来两斤香蕉。",
+          "pinyin": "Shì tǐng tián de! Bāng wǒ xuǎn ge dà diǎnr de, zài lái liǎng jīn xiāngjiāo."
+        },
+        {
+          "speaker": "店员",
+          "cn": "一共五十八块五毛。",
+          "pinyin": "Yígòng wǔshíbā kuài wǔ máo."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我买了这么多，便宜点儿吧。",
+          "pinyin": "Wǒ mǎile zhème duō, piányi diǎnr ba."
+        },
+        {
+          "speaker": "店员",
+          "cn": "您给我五十五吧，不能再便宜了。",
+          "pinyin": "Nín gěi wǒ wǔshíwǔ ba, bù néng zài piányi le."
+        }
+      ],
+      "translation_vn": "Nhân viên bán hàng: Dưa hấu vừa to vừa tươi, không ngọt không lấy tiền!\nVương Nhất Tuyết: Dưa hấu trông ngon đấy, bán thế nào?\nNhân viên bán hàng: Năm đồng một ký. Nào, chị nếm thử miếng dưa hấu ướp lạnh này xem, ngọt lắm đấy!\nVương Nhất Tuyết: Đúng là khá ngọt! Giúp tôi chọn một quả to hơn một chút, với lại lấy thêm hai cân chuối.\nNhân viên bán hàng: Tổng cộng năm mươi tám đồng năm hào.\nVương Nhất Tuyết: Tôi mua nhiều như vậy, bớt cho tôi một chút đi.\nNhân viên bán hàng: Chị đưa tôi năm mươi lăm đồng thôi, không thể bớt thêm được nữa.",
+      "audio_dialogue": "7-5.mp3",
+      "audio_vocab": "7-6.mp3",
+      "questions": [
+        {
+          "q_cn": "西瓜多少钱一公斤？",
+          "q_vn": "Dưa hấu bao nhiêu tiền một ký?",
+          "a_cn": "西瓜五块钱一公斤。",
+          "a_vn": "Dưa hấu năm đồng một ký."
+        },
+        {
+          "q_cn": "王一雪一共买了什么？",
+          "q_vn": "Vương Nhất Tuyết đã mua tổng cộng những gì?",
+          "a_cn": "她买了一个大西瓜和两斤香蕉。",
+          "a_vn": "Cô mua một quả dưa hấu to và hai cân chuối."
+        },
+        {
+          "q_cn": "最后王一雪付了多少钱？",
+          "q_vn": "Cuối cùng Vương Nhất Tuyết đã trả bao nhiêu tiền?",
+          "a_cn": "她付了五十五块。",
+          "a_vn": "Cô đã trả năm mươi lăm đồng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "这几天我们在新家坐着看电视的时候，又发现了新问题。",
+          "pinyin": "Zhè jǐ tiān wǒmen zài xīn jiā zuòzhe kàn diànshì de shíhou, yòu fāxiànle xīn wèntí."
+        },
+        {
+          "speaker": "",
+          "cn": "房子大了，电视看起来就有点儿小。",
+          "pinyin": "Fángzi dà le, diànshì kàn qǐlai jiù yǒudiǎnr xiǎo."
+        },
+        {
+          "speaker": "",
+          "cn": "这个电视是我们结婚时买的，是时候换个新电视了。",
+          "pinyin": "Zhège diànshì shì wǒmen jiéhūn shí mǎi de, shì shíhou huàn ge xīn diànshì le."
+        },
+        {
+          "speaker": "",
+          "cn": "今天我一直在网上选电视，没想到，现在的电视不但便宜，而且用着非常方便。",
+          "pinyin": "Jīntiān wǒ yìzhí zài wǎngshàng xuǎn diànshì, méi xiǎngdào, xiànzài de diànshì búdàn piányi, érqiě yòngzhe fēicháng fāngbiàn."
+        },
+        {
+          "speaker": "",
+          "cn": "有的电视叫它一声就能开机。",
+          "pinyin": "Yǒude diànshì jiào tā yì shēng jiù néng kāijī."
+        },
+        {
+          "speaker": "",
+          "cn": "我看了好几个，都很满意，晚上让一雪来决定吧。",
+          "pinyin": "Wǒ kànle hǎojǐ ge, dōu hěn mǎnyì, wǎnshang ràng Yīxuě lái juédìng ba."
+        }
+      ],
+      "translation_vn": "Mấy ngày nay, khi chúng tôi ngồi xem ti vi trong nhà mới, lại phát hiện ra vấn đề mới. Nhà rộng hơn nên chiếc ti vi trông có vẻ hơi nhỏ. Chiếc ti vi này là mua từ lúc chúng tôi kết hôn, đã đến lúc đổi một cái ti vi mới rồi. Hôm nay tôi cứ lên mạng chọn ti vi mãi, không ngờ ti vi bây giờ không những rẻ mà dùng còn rất tiện lợi. Có loại ti vi chỉ cần gọi một tiếng là có thể bật lên được. Tôi đã xem mấy cái, đều thấy rất ưng ý, tối nay để Nhất Tuyết quyết định vậy.",
+      "audio_dialogue": "7-7.mp3",
+      "audio_vocab": "7-8.mp3",
+      "questions": [
+        {
+          "q_cn": "为什么他们觉得电视有点儿小？",
+          "q_vn": "Vì sao họ cảm thấy ti vi hơi nhỏ?",
+          "a_cn": "因为新家的房子变大了，所以电视看起来有点儿小。",
+          "a_vn": "Vì nhà mới rộng hơn nên ti vi trông có vẻ hơi nhỏ."
+        },
+        {
+          "q_cn": "现在的新电视有什么特点？",
+          "q_vn": "Ti vi mới hiện nay có đặc điểm gì?",
+          "a_cn": "现在的电视不但便宜，而且用着非常方便，有的叫一声就能开机。",
+          "a_vn": "Ti vi hiện nay không những rẻ mà dùng còn rất tiện lợi, có loại chỉ cần gọi một tiếng là bật được."
+        },
+        {
+          "q_cn": "最后由谁决定买哪个电视？",
+          "q_vn": "Cuối cùng ai sẽ quyết định mua ti vi nào?",
+          "a_cn": "晚上让一雪来决定。",
+          "a_vn": "Tối nay để Nhất Tuyết quyết định."
+        }
+      ]
+    }
+  ]
+}

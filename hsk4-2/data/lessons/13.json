@@ -1,0 +1,1322 @@
+{
+  "vocab": [
+    {
+      "hanzi": "熊",
+      "pinyin": "xióng",
+      "pos": "dt.",
+      "vn": "gấu",
+      "examples": [
+        {
+          "cn": "动物园里有好几只熊。",
+          "pinyin": "Dòngwùyuán lǐ yǒu hǎo jǐ zhī xióng.",
+          "vn": "Trong sở thú có mấy con gấu."
+        },
+        {
+          "cn": "那只熊正在吃东西。",
+          "pinyin": "Nà zhī xióng zhèngzài chī dōngxi.",
+          "vn": "Con gấu đó đang ăn."
+        },
+        {
+          "cn": "孩子们看到熊都很兴奋。",
+          "pinyin": "Háizimen kàndào xióng dōu hěn xīngfèn.",
+          "vn": "Lũ trẻ nhìn thấy gấu đều rất phấn khích."
+        }
+      ]
+    },
+    {
+      "hanzi": "老虎",
+      "pinyin": "lǎohǔ",
+      "pos": "dt.",
+      "vn": "hổ",
+      "examples": [
+        {
+          "cn": "老虎是森林里最厉害的动物之一。",
+          "pinyin": "Lǎohǔ shì sēnlín lǐ zuì lìhai de dòngwù zhīyī.",
+          "vn": "Hổ là một trong những loài động vật mạnh nhất trong rừng."
+        },
+        {
+          "cn": "这只老虎是国家一级保护动物。",
+          "pinyin": "Zhè zhī lǎohǔ shì guójiā yī jí bǎohù dòngwù.",
+          "vn": "Con hổ này là động vật được bảo vệ cấp quốc gia hạng một."
+        },
+        {
+          "cn": "孩子们第一次近距离看到老虎，特别激动。",
+          "pinyin": "Háizimen dì-yī cì jìn jùlí kàndào lǎohǔ, tèbié jīdòng.",
+          "vn": "Lần đầu tiên nhìn thấy hổ gần như vậy, các em rất xúc động."
+        }
+      ]
+    },
+    {
+      "hanzi": "喊",
+      "pinyin": "hǎn",
+      "pos": "dgt.",
+      "vn": "hô to, la hét",
+      "examples": [
+        {
+          "cn": "他大声喊了妈妈的名字。",
+          "pinyin": "Tā dàshēng hǎnle māma de míngzi.",
+          "vn": "Anh ấy hô to tên của mẹ."
+        },
+        {
+          "cn": "别在景区里大喊大叫。",
+          "pinyin": "Bié zài jǐngqū lǐ dà hǎn dà jiào.",
+          "vn": "Đừng hò hét lớn trong khu du lịch."
+        },
+        {
+          "cn": "她在人群中喊了一声朋友的名字。",
+          "pinyin": "Tā zài rénqún zhōng hǎnle yì shēng péngyou de míngzi.",
+          "vn": "Cô ấy gọi to tên của người bạn trong đám người."
+        }
+      ]
+    },
+    {
+      "hanzi": "级",
+      "pinyin": "jí",
+      "pos": "lượng.",
+      "vn": "cấp, bậc",
+      "examples": [
+        {
+          "cn": "这是国家一级保护动物。",
+          "pinyin": "Zhè shì guójiā yī jí bǎohù dòngwù.",
+          "vn": "Đây là động vật bảo vệ cấp quốc gia hạng một."
+        },
+        {
+          "cn": "他的汉语水平已经到了高级。",
+          "pinyin": "Tā de Hànyǔ shuǐpíng yǐjīng dàole gāojí.",
+          "vn": "Trình độ tiếng Trung của anh ấy đã đạt bậc cao."
+        },
+        {
+          "cn": "这家酒店是五星级的。",
+          "pinyin": "Zhè jiā jiǔdiàn shì wǔ xīngjí de.",
+          "vn": "Khách sạn này là năm sao."
+        }
+      ]
+    },
+    {
+      "hanzi": "树林",
+      "pinyin": "shùlín",
+      "pos": "dt.",
+      "vn": "rừng cây",
+      "examples": [
+        {
+          "cn": "树林里有很多鸟。",
+          "pinyin": "Shùlín lǐ yǒu hěn duō niǎo.",
+          "vn": "Trong rừng cây có nhiều chim."
+        },
+        {
+          "cn": "他们在树林里散步。",
+          "pinyin": "Tāmen zài shùlín lǐ sànbù.",
+          "vn": "Họ đi dạo trong rừng cây."
+        },
+        {
+          "cn": "树林里住着很多动物。",
+          "pinyin": "Shùlín lǐ zhùzhe hěn duō dòngwù.",
+          "vn": "Trong rừng cây có nhiều động vật sinh sống."
+        }
+      ]
+    },
+    {
+      "hanzi": "景区",
+      "pinyin": "jǐngqū",
+      "pos": "dt.",
+      "vn": "khu du lịch, khu cảnh quan",
+      "examples": [
+        {
+          "cn": "这个景区很大，也很美。",
+          "pinyin": "Zhège jǐngqū hěn dà, yě hěn měi.",
+          "vn": "Khu du lịch này rất lớn, cũng rất đẹp."
+        },
+        {
+          "cn": "节假日景区的游客特别多。",
+          "pinyin": "Jiéjiàrì jǐngqū de yóukè tèbié duō.",
+          "vn": "Dịp lễ khách du lịch ở khu du lịch rất đông."
+        },
+        {
+          "cn": "这个景区里有很多野生动物。",
+          "pinyin": "Zhège jǐngqū lǐ yǒu hěn duō yěshēng dòngwù.",
+          "vn": "Khu du lịch này có rất nhiều động vật hoang dã."
+        }
+      ]
+    },
+    {
+      "hanzi": "区",
+      "pinyin": "qū",
+      "pos": "dt.",
+      "vn": "khu, vùng",
+      "examples": [
+        {
+          "cn": "这里是猛兽区。",
+          "pinyin": "Zhèlǐ shì měngshòu qū.",
+          "vn": "Đây là khu thú dữ."
+        },
+        {
+          "cn": "商业区的人总是很多。",
+          "pinyin": "Shāngyè qū de rén zǒngshì hěn duō.",
+          "vn": "Khu thương mại luôn có rất nhiều người."
+        },
+        {
+          "cn": "他住在城市的北区。",
+          "pinyin": "Tā zhù zài chéngshì de běi qū.",
+          "vn": "Anh ấy sống ở khu bắc của thành phố."
+        }
+      ]
+    },
+    {
+      "hanzi": "美",
+      "pinyin": "měi",
+      "pos": "tt.",
+      "vn": "đẹp",
+      "examples": [
+        {
+          "cn": "这里的风景真美！",
+          "pinyin": "Zhèlǐ de fēngjǐng zhēn měi!",
+          "vn": "Cảnh ở đây thật đẹp!"
+        },
+        {
+          "cn": "她长得很美。",
+          "pinyin": "Tā zhǎng de hěn měi.",
+          "vn": "Cô ấy trông rất đẹp."
+        },
+        {
+          "cn": "秋天的树林特别美。",
+          "pinyin": "Qiūtiān de shùlín tèbié měi.",
+          "vn": "Rừng cây mùa thu đặc biệt đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "节假日",
+      "pinyin": "jiéjiàrì",
+      "pos": "dt.",
+      "vn": "ngày lễ, ngày nghỉ",
+      "examples": [
+        {
+          "cn": "节假日景区的人很多。",
+          "pinyin": "Jiéjiàrì jǐngqū de rén hěn duō.",
+          "vn": "Ngày lễ ở khu du lịch có rất nhiều người."
+        },
+        {
+          "cn": "他打算节假日去看父母。",
+          "pinyin": "Tā dǎsuàn jiéjiàrì qù kàn fùmǔ.",
+          "vn": "Anh ấy định ngày lễ sẽ đi thăm cha mẹ."
+        },
+        {
+          "cn": "节假日商场经常打折。",
+          "pinyin": "Jiéjiàrì shāngchǎng jīngcháng dǎzhé.",
+          "vn": "Ngày lễ trung tâm thương mại thường giảm giá."
+        }
+      ]
+    },
+    {
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "pos": "phó.",
+      "vn": "nhất định, ngàn vạn lần",
+      "examples": [
+        {
+          "cn": "一会儿千万别跑丢了。",
+          "pinyin": "Yíhuìr qiānwàn bié pǎo diū le.",
+          "vn": "Lúc nữa nhất định đừng chạy đi lạc đấy."
+        },
+        {
+          "cn": "你千万要注意安全。",
+          "pinyin": "Nǐ qiānwàn yào zhùyì ānquán.",
+          "vn": "Bạn nhất định phải chú ý an toàn."
+        },
+        {
+          "cn": "这件事千万不能告诉别人。",
+          "pinyin": "Zhè jiàn shì qiānwàn bùnéng gàosu biérén.",
+          "vn": "Việc này nhất định không được nói cho người khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "开玩笑",
+      "pinyin": "kāi wánxiào",
+      "pos": "dgt.",
+      "vn": "nói đùa, nói chơi",
+      "examples": [
+        {
+          "cn": "我不是开玩笑，是真的。",
+          "pinyin": "Wǒ búshì kāi wánxiào, shì zhēn de.",
+          "vn": "Tôi không nói đùa, là thật đấy."
+        },
+        {
+          "cn": "他喜欢跟朋友开玩笑。",
+          "pinyin": "Tā xǐhuan gēn péngyou kāi wánxiào.",
+          "vn": "Anh ấy thích nói đùa với bạn bè."
+        },
+        {
+          "cn": "别开玩笑了，快点儿准备吧。",
+          "pinyin": "Bié kāi wánxiào le, kuài diǎnr zhǔnbèi ba.",
+          "vn": "Đừng đùa nữa, chuẩn bị nhanh lên."
+        }
+      ]
+    },
+    {
+      "hanzi": "月饼",
+      "pinyin": "yuèbing",
+      "pos": "dt.",
+      "vn": "bánh trung thu",
+      "examples": [
+        {
+          "cn": "中秋节人们都会吃月饼。",
+          "pinyin": "Zhōngqiūjié rénmen dōu huì chī yuèbing.",
+          "vn": "Tết Trung thu người ta đều ăn bánh trung thu."
+        },
+        {
+          "cn": "这家店的月饼很有名。",
+          "pinyin": "Zhè jiā diàn de yuèbing hěn yǒumíng.",
+          "vn": "Bánh trung thu của tiệm này rất nổi tiếng."
+        },
+        {
+          "cn": "她给朋友送了一盒月饼。",
+          "pinyin": "Tā gěi péngyou sòngle yì hé yuèbing.",
+          "vn": "Cô ấy gửi cho bạn một hộp bánh trung thu."
+        }
+      ]
+    },
+    {
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "pos": "dt.",
+      "vn": "nho",
+      "examples": [
+        {
+          "cn": "桌上放着新鲜的葡萄。",
+          "pinyin": "Zhuōshàng fàngzhe xīnxiān de pútao.",
+          "vn": "Trên bàn để nho tươi."
+        },
+        {
+          "cn": "这种葡萄很甜。",
+          "pinyin": "Zhè zhǒng pútao hěn tián.",
+          "vn": "Loại nho này rất ngọt."
+        },
+        {
+          "cn": "她喜欢吃葡萄。",
+          "pinyin": "Tā xǐhuan chī pútao.",
+          "vn": "Cô ấy thích ăn nho."
+        }
+      ]
+    },
+    {
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "pos": "tt.",
+      "vn": "thơm",
+      "examples": [
+        {
+          "cn": "这茶闻着真香。",
+          "pinyin": "Zhè chá wénzhe zhēn xiāng.",
+          "vn": "Trà này ngửi thơm thật."
+        },
+        {
+          "cn": "妈妈做的饭菜特别香。",
+          "pinyin": "Māma zuò de fàncài tèbié xiāng.",
+          "vn": "Món ăn mẹ làm đặc biệt thơm."
+        },
+        {
+          "cn": "厨房里飘出一阵香味。",
+          "pinyin": "Chúfáng lǐ piāochū yí zhèn xiāngwèi.",
+          "vn": "Từ bếp tỏa ra mùi thơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "街道",
+      "pinyin": "jiēdào",
+      "pos": "dt.",
+      "vn": "đường phố",
+      "examples": [
+        {
+          "cn": "节日的街道上很热闹。",
+          "pinyin": "Jiérì de jiēdào shàng hěn rènao.",
+          "vn": "Ngày lễ trên đường phố rất náo nhiệt."
+        },
+        {
+          "cn": "这条街道两边都是商店。",
+          "pinyin": "Zhè tiáo jiēdào liǎngbiān dōu shì shāngdiàn.",
+          "vn": "Hai bên con đường này đều là cửa hàng."
+        },
+        {
+          "cn": "街道上挂满了灯。",
+          "pinyin": "Jiēdào shàng guàmǎnle dēng.",
+          "vn": "Trên phố treo đầy đèn."
+        }
+      ]
+    },
+    {
+      "hanzi": "剧院",
+      "pinyin": "jùyuàn",
+      "pos": "dt.",
+      "vn": "nhà hát",
+      "examples": [
+        {
+          "cn": "他们晚上去剧院看演出。",
+          "pinyin": "Tāmen wǎnshàng qù jùyuàn kàn yǎnchū.",
+          "vn": "Buổi tối họ đi nhà hát xem biểu diễn."
+        },
+        {
+          "cn": "这个剧院能坐一千多人。",
+          "pinyin": "Zhège jùyuàn néng zuò yìqiān duō rén.",
+          "vn": "Nhà hát này có thể chứa hơn một nghìn người."
+        },
+        {
+          "cn": "剧院门口排了很长的队。",
+          "pinyin": "Jùyuàn ménkǒu páile hěn cháng de duì.",
+          "vn": "Trước cửa nhà hát xếp hàng rất dài."
+        }
+      ]
+    },
+    {
+      "hanzi": "演出",
+      "pinyin": "yǎnchū",
+      "pos": "dgt.",
+      "vn": "diễn, biểu diễn",
+      "examples": [
+        {
+          "cn": "中秋节有很多演出活动。",
+          "pinyin": "Zhōngqiūjié yǒu hěn duō yǎnchū huódòng.",
+          "vn": "Tết Trung thu có rất nhiều hoạt động biểu diễn."
+        },
+        {
+          "cn": "她在晚会上演出了一首歌。",
+          "pinyin": "Tā zài wǎnhuì shàng yǎnchūle yì shǒu gē.",
+          "vn": "Cô ấy đã biểu diễn một bài hát trong buổi tối văn nghệ."
+        },
+        {
+          "cn": "今晚的演出非常精彩。",
+          "pinyin": "Jīnwǎn de yǎnchū fēicháng jīngcǎi.",
+          "vn": "Buổi diễn tối nay rất đặc sắc."
+        }
+      ]
+    },
+    {
+      "hanzi": "赶",
+      "pinyin": "gǎn",
+      "pos": "dgt.",
+      "vn": "trùng, gặp",
+      "examples": [
+        {
+          "cn": "中秋节和生日赶在了一块儿。",
+          "pinyin": "Zhōngqiūjié hé shēngrì gǎn zài le yíkuàir.",
+          "vn": "Tết Trung thu và sinh nhật trùng vào đúng cùng một ngày."
+        },
+        {
+          "cn": "我们正好赶上了最后一班车。",
+          "pinyin": "Wǒmen zhènghǎo gǎnshàngle zuìhòu yì bān chē.",
+          "vn": "Chúng tôi vừa kịp bắt được chuyến xe cuối."
+        },
+        {
+          "cn": "他赶着去开会，没来得及吃饭。",
+          "pinyin": "Tā gǎnzhe qù kāihuì, méi láidejí chīfàn.",
+          "vn": "Anh ấy vội đi họp, không kịp ăn cơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "巧",
+      "pinyin": "qiǎo",
+      "pos": "tt.",
+      "vn": "trùng hợp, khéo",
+      "examples": [
+        {
+          "cn": "中秋节和生日赶在了一块儿，真巧！",
+          "pinyin": "Zhōngqiūjié hé shēngrì gǎn zài le yíkuàir, zhēn qiǎo!",
+          "vn": "Tết Trung thu và sinh nhật trùng vào một ngày, thật trùng hợp!"
+        },
+        {
+          "cn": "没想到在这里碰到你，真巧。",
+          "pinyin": "Méi xiǎngdào zài zhèlǐ pèngdào nǐ, zhēn qiǎo.",
+          "vn": "Không ngờ gặp bạn ở đây, thật trùng hợp."
+        },
+        {
+          "cn": "这事儿来得真巧。",
+          "pinyin": "Zhè shìr lái de zhēn qiǎo.",
+          "vn": "Việc này đến thật đúng lúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "之中",
+      "pinyin": "zhīzhōng",
+      "pos": "dt.",
+      "vn": "trong số, ở giữa",
+      "examples": [
+        {
+          "cn": "周力就是这些人之中的一位。",
+          "pinyin": "Zhōu Lì jiùshì zhèxiē rén zhīzhōng de yí wèi.",
+          "vn": "Châu Lực chính là một trong số những người đó."
+        },
+        {
+          "cn": "在众多选手之中，他表现得最好。",
+          "pinyin": "Zài zhòngduō xuǎnshǒu zhīzhōng, tā biǎoxiàn de zuì hǎo.",
+          "vn": "Trong số rất nhiều vận động viên, anh ấy thể hiện tốt nhất."
+        },
+        {
+          "cn": "这件事就发生在我们之中。",
+          "pinyin": "Zhè jiàn shì jiù fāshēng zài wǒmen zhīzhōng.",
+          "vn": "Việc này xảy ra ngay trong số chúng ta."
+        }
+      ]
+    },
+    {
+      "hanzi": "铁路",
+      "pinyin": "tiělù",
+      "pos": "dt.",
+      "vn": "đường sắt",
+      "examples": [
+        {
+          "cn": "他是一名铁路工作人员。",
+          "pinyin": "Tā shì yì míng tiělù gōngzuò rényuán.",
+          "vn": "Anh ấy là một nhân viên đường sắt."
+        },
+        {
+          "cn": "这条铁路连接了两个城市。",
+          "pinyin": "Zhè tiáo tiělù liánjiēle liǎng ge chéngshì.",
+          "vn": "Tuyến đường sắt này kết nối hai thành phố."
+        },
+        {
+          "cn": "中国的铁路发展得很快。",
+          "pinyin": "Zhōngguó de tiělù fāzhǎn de hěn kuài.",
+          "vn": "Đường sắt Trung Quốc phát triển rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "pos": "dt.",
+      "vn": "nhân viên",
+      "examples": [
+        {
+          "cn": "铁路工作人员每天都很忙。",
+          "pinyin": "Tiělù gōngzuò rényuán měitiān dōu hěn máng.",
+          "vn": "Nhân viên đường sắt hằng ngày đều rất bận."
+        },
+        {
+          "cn": "医院里有很多医护人员。",
+          "pinyin": "Yīyuàn lǐ yǒu hěn duō yīhù rényuán.",
+          "vn": "Trong bệnh viện có nhiều nhân viên y tế."
+        },
+        {
+          "cn": "这次活动需要不少工作人员。",
+          "pinyin": "Zhè cì huódòng xūyào bùshǎo gōngzuò rényuán.",
+          "vn": "Hoạt động lần này cần không ít nhân viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "反向",
+      "pinyin": "fǎnxiàng",
+      "pos": "dgt.",
+      "vn": "ngược hướng",
+      "examples": [
+        {
+          "cn": "他们决定来一次反向团圆。",
+          "pinyin": "Tāmen juédìng lái yí cì fǎnxiàng tuányuán.",
+          "vn": "Họ quyết định làm một lần đoàn viên theo hướng ngược lại."
+        },
+        {
+          "cn": "那辆车突然反向开了过去。",
+          "pinyin": "Nà liàng chē tūrán fǎnxiàng kāile guòqù.",
+          "vn": "Chiếc xe đó bất ngờ chạy theo hướng ngược lại."
+        },
+        {
+          "cn": "这条路是反向单行道。",
+          "pinyin": "Zhè tiáo lù shì fǎnxiàng dānxíngdào.",
+          "vn": "Con đường này là đường một chiều theo hướng ngược."
+        }
+      ]
+    },
+    {
+      "hanzi": "团圆",
+      "pinyin": "tuányuán",
+      "pos": "dgt.",
+      "vn": "đoàn viên, sum họp",
+      "examples": [
+        {
+          "cn": "中秋节是一家人团圆的节日。",
+          "pinyin": "Zhōngqiūjié shì yì jiā rén tuányuán de jiérì.",
+          "vn": "Tết Trung thu là ngày lễ đoàn viên của cả gia đình."
+        },
+        {
+          "cn": "过年时全家人都想团圆。",
+          "pinyin": "Guònián shí quán jiā rén dōu xiǎng tuányuán.",
+          "vn": "Khi ăn Tết cả nhà đều muốn đoàn viên."
+        },
+        {
+          "cn": "他们终于团圆了。",
+          "pinyin": "Tāmen zhōngyú tuányuán le.",
+          "vn": "Cuối cùng họ đã được đoàn viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "pos": "dt.",
+      "vn": "khoảng, xung quanh",
+      "examples": [
+        {
+          "cn": "早上五点左右他们就出发了。",
+          "pinyin": "Zǎoshang wǔ diǎn zuǒyòu tāmen jiù chūfā le.",
+          "vn": "Khoảng năm giờ sáng họ đã xuất phát."
+        },
+        {
+          "cn": "这件衣服一百块左右。",
+          "pinyin": "Zhè jiàn yīfu yìbǎi kuài zuǒyòu.",
+          "vn": "Chiếc áo này khoảng một trăm đồng."
+        },
+        {
+          "cn": "他每天工作八个小时左右。",
+          "pinyin": "Tā měitiān gōngzuò bā ge xiǎoshí zuǒyòu.",
+          "vn": "Mỗi ngày anh ấy làm việc khoảng tám giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "pos": "phó.",
+      "vn": "khoảng, ước chừng",
+      "examples": [
+        {
+          "cn": "大约七点他们就到了。",
+          "pinyin": "Dàyuē qī diǎn tāmen jiù dào le.",
+          "vn": "Khoảng bảy giờ họ đã đến."
+        },
+        {
+          "cn": "这条路大约有十公里。",
+          "pinyin": "Zhè tiáo lù dàyuē yǒu shí gōnglǐ.",
+          "vn": "Con đường này khoảng dài mười ki-lô-mét."
+        },
+        {
+          "cn": "大约有一百人参加了这次活动。",
+          "pinyin": "Dàyuē yǒu yìbǎi rén cānjiāle zhè cì huódòng.",
+          "vn": "Khoảng một trăm người đã tham gia hoạt động này."
+        }
+      ]
+    },
+    {
+      "hanzi": "烤",
+      "pinyin": "kǎo",
+      "pos": "dgt.",
+      "vn": "nướng",
+      "examples": [
+        {
+          "cn": "他们做了烤肉、烤鱼。",
+          "pinyin": "Tāmen zuòle kǎoròu, kǎoyú.",
+          "vn": "Họ đã làm thịt nướng, cá nướng."
+        },
+        {
+          "cn": "周末我们一起去烤肉吧。",
+          "pinyin": "Zhōumò wǒmen yìqǐ qù kǎoròu ba.",
+          "vn": "Cuối tuần chúng ta cùng đi nướng thịt đi."
+        },
+        {
+          "cn": "这个面包是刚烤出来的。",
+          "pinyin": "Zhège miànbāo shì gāng kǎo chūlái de.",
+          "vn": "Bánh mì này vừa mới được nướng ra."
+        }
+      ]
+    },
+    {
+      "hanzi": "西红柿",
+      "pinyin": "xīhóngshì",
+      "pos": "dt.",
+      "vn": "cà chua",
+      "examples": [
+        {
+          "cn": "妈妈做了西红柿鸡蛋汤。",
+          "pinyin": "Māma zuòle xīhóngshì jīdàn tāng.",
+          "vn": "Mẹ đã làm canh cà chua trứng."
+        },
+        {
+          "cn": "这个菜用了很多西红柿。",
+          "pinyin": "Zhège cài yòngle hěn duō xīhóngshì.",
+          "vn": "Món này dùng rất nhiều cà chua."
+        },
+        {
+          "cn": "我喜欢吃西红柿炒鸡蛋。",
+          "pinyin": "Wǒ xǐhuan chī xīhóngshì chǎo jīdàn.",
+          "vn": "Tôi thích ăn trứng xào cà chua."
+        }
+      ]
+    },
+    {
+      "hanzi": "出现",
+      "pinyin": "chūxiàn",
+      "pos": "dgt.",
+      "vn": "xuất hiện",
+      "examples": [
+        {
+          "cn": "父母突然出现在他家门口。",
+          "pinyin": "Fùmǔ tūrán chūxiàn zài tā jiā ménkǒu.",
+          "vn": "Cha mẹ bất ngờ xuất hiện trước cửa nhà anh."
+        },
+        {
+          "cn": "这个问题经常出现。",
+          "pinyin": "Zhège wèntí jīngcháng chūxiàn.",
+          "vn": "Vấn đề này thường xuyên xuất hiện."
+        },
+        {
+          "cn": "天空中出现了一道彩虹。",
+          "pinyin": "Tiānkōng zhōng chūxiànle yì dào cǎihóng.",
+          "vn": "Trên trời xuất hiện một cầu vòng."
+        }
+      ]
+    },
+    {
+      "hanzi": "作为",
+      "pinyin": "zuòwéi",
+      "pos": "giới./dgt.",
+      "vn": "là, với vai trò là",
+      "examples": [
+        {
+          "cn": "作为学生，我们应该好好学习。",
+          "pinyin": "Zuòwéi xuésheng, wǒmen yīnggāi hǎohāo xuéxí.",
+          "vn": "Là học sinh, chúng ta nên học tập chăm chỉ."
+        },
+        {
+          "cn": "春节作为最重要的传统节日，受到大家的重视。",
+          "pinyin": "Chūnjié zuòwéi zuì zhòngyào de chuántǒng jiérì, shòudào dàjiā de zhòngshì.",
+          "vn": "Tết Nguyên đán với vai trò là ngày lễ truyền thống quan trọng nhất, được mọi người coi trọng."
+        },
+        {
+          "cn": "作为朋友，我希望你能幸福。",
+          "pinyin": "Zuòwéi péngyou, wǒ xīwàng nǐ néng xìngfú.",
+          "vn": "Là một người bạn, tôi mong bạn được hạnh phúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "pos": "tt./dt.",
+      "vn": "truyền thống",
+      "examples": [
+        {
+          "cn": "春节是中国最重要的传统节日。",
+          "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de chuántǒng jiérì.",
+          "vn": "Tết Nguyên đán là ngày lễ truyền thống quan trọng nhất của Trung Quốc."
+        },
+        {
+          "cn": "这是一种传统的做法。",
+          "pinyin": "Zhè shì yì zhǒng chuántǒng de zuòfǎ.",
+          "vn": "Đây là một cách làm truyền thống."
+        },
+        {
+          "cn": "我们应该保护好传统文化。",
+          "pinyin": "Wǒmen yīnggāi bǎohù hǎo chuántǒng wénhuà.",
+          "vn": "Chúng ta nên bảo vệ tốt văn hóa truyền thống."
+        }
+      ]
+    },
+    {
+      "hanzi": "有着",
+      "pinyin": "yǒuzhe",
+      "pos": "dgt.",
+      "vn": "có",
+      "examples": [
+        {
+          "cn": "春节对中国人来说有着特别的意义。",
+          "pinyin": "Chūnjié duì Zhōngguó rén lái shuō yǒuzhe tèbié de yìyì.",
+          "vn": "Tết Nguyên đán đối với người Trung Quốc có ý nghĩa đặc biệt."
+        },
+        {
+          "cn": "这座城市有着悠久的历史。",
+          "pinyin": "Zhè zuò chéngshì yǒuzhe yōujiǔ de lìshǐ.",
+          "vn": "Thành phố này có lịch sử lâu đời."
+        },
+        {
+          "cn": "他们之间有着深厚的感情。",
+          "pinyin": "Tāmen zhījiān yǒuzhe shēnhòu de gǎnqíng.",
+          "vn": "Giữa họ có tình cảm sâu đậm."
+        }
+      ]
+    },
+    {
+      "hanzi": "意义",
+      "pinyin": "yìyì",
+      "pos": "dt.",
+      "vn": "ý nghĩa",
+      "examples": [
+        {
+          "cn": "这件事对他有特别的意义。",
+          "pinyin": "Zhè jiàn shì duì tā yǒu tèbié de yìyì.",
+          "vn": "Việc này có ý nghĩa đặc biệt đối với anh ấy."
+        },
+        {
+          "cn": "这次旅行很有意义。",
+          "pinyin": "Zhè cì lǚxíng hěn yǒu yìyì.",
+          "vn": "Chuyến du lịch lần này rất có ý nghĩa."
+        },
+        {
+          "cn": "他不明白这个词的意义。",
+          "pinyin": "Tā bù míngbai zhège cí de yìyì.",
+          "vn": "Anh ấy không hiểu ý nghĩa của từ này."
+        }
+      ]
+    },
+    {
+      "hanzi": "到来",
+      "pinyin": "dàolái",
+      "pos": "dgt.",
+      "vn": "đến, tới",
+      "examples": [
+        {
+          "cn": "春节到来时，大家都很开心。",
+          "pinyin": "Chūnjié dàolái shí, dàjiā dōu hěn kāixīn.",
+          "vn": "Khi Tết Nguyên đán đến, mọi người đều rất vui."
+        },
+        {
+          "cn": "大家都在期待假期的到来。",
+          "pinyin": "Dàjiā dōu zài qídài jiàqī de dàolái.",
+          "vn": "Mọi người đều đang mong chờ kỳ nghỉ đến."
+        },
+        {
+          "cn": "春天的到来让人心情变好。",
+          "pinyin": "Chūntiān de dàolái ràng rén xīnqíng biàn hǎo.",
+          "vn": "Mùa xuân đến làm cho lòng người vui vẻ hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "美食",
+      "pinyin": "měishí",
+      "pos": "dt.",
+      "vn": "món ăn ngon",
+      "examples": [
+        {
+          "cn": "春节前大家都会准备各种美食。",
+          "pinyin": "Chūnjié qián dàjiā dōu huì zhǔnbèi gèzhǒng měishí.",
+          "vn": "Trước Tết mọi người đều chuẩn bị các loại món ăn ngon."
+        },
+        {
+          "cn": "这个城市有很多有名的美食。",
+          "pinyin": "Zhège chéngshì yǒu hěn duō yǒumíng de měishí.",
+          "vn": "Thành phố này có nhiều món ăn ngon nổi tiếng."
+        },
+        {
+          "cn": "她很喜欢尝试各地的美食。",
+          "pinyin": "Tā hěn xǐhuan chángshì gèdì de měishí.",
+          "vn": "Cô ấy rất thích thử món ăn ngon ở các vùng."
+        }
+      ]
+    },
+    {
+      "hanzi": "年夜饭",
+      "pinyin": "niányèfàn",
+      "pos": "dt.",
+      "vn": "bữa cơm tối đêm giao thừa",
+      "examples": [
+        {
+          "cn": "除夕这天晚上，一家人一起吃年夜饭。",
+          "pinyin": "Chúxī zhè tiān wǎnshàng, yì jiā rén yìqǐ chī niányèfàn.",
+          "vn": "Tối hôm trừ tịch, cả nhà cùng ăn bữa cơm tối đêm giao thừa."
+        },
+        {
+          "cn": "妈妈做了一桌丰富的年夜饭。",
+          "pinyin": "Māma zuòle yì zhuō fēngfù de niányèfàn.",
+          "vn": "Mẹ đã làm một bàn cơm giao thừa thịnh soạn."
+        },
+        {
+          "cn": "年夜饭是春节最重要的一餐。",
+          "pinyin": "Niányèfàn shì Chūnjié zuì zhòngyào de yì cān.",
+          "vn": "Bữa cơm giao thừa là bữa ăn quan trọng nhất của Tết."
+        }
+      ]
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "pos": "dgt.",
+      "vn": "hồi tưởng, nhớ lại",
+      "examples": [
+        {
+          "cn": "每当回忆起童年，他就觉得很幸福。",
+          "pinyin": "Měi dāng huíyìqǐ tóngnián, tā jiù juéde hěn xìngfú.",
+          "vn": "Mỗi khi nhớ lại thời thơ ấu, anh ấy lại cảm thấy rất hạnh phúc."
+        },
+        {
+          "cn": "她常常回忆起老家的生活。",
+          "pinyin": "Tā chángcháng huíyìqǐ lǎojiā de shēnghuó.",
+          "vn": "Cô ấy thường nhớ lại cuộc sống ở quê nhà."
+        },
+        {
+          "cn": "这张照片让我回忆起了很多事情。",
+          "pinyin": "Zhè zhāng zhàopiàn ràng wǒ huíyìqǐle hěn duō shìqing.",
+          "vn": "Tấm ảnh này khiến tôi nhớ lại rất nhiều chuyện."
+        }
+      ]
+    },
+    {
+      "hanzi": "童年",
+      "pinyin": "tóngnián",
+      "pos": "dt.",
+      "vn": "thời thơ ấu",
+      "examples": [
+        {
+          "cn": "他的童年过得很快乐。",
+          "pinyin": "Tā de tóngnián guò de hěn kuàilè.",
+          "vn": "Thời thơ ấu của anh ấy trôi qua rất vui vẻ."
+        },
+        {
+          "cn": "童年的记忆总是很美好。",
+          "pinyin": "Tóngnián de jìyì zǒngshì hěn měihǎo.",
+          "vn": "Kỷ niệm thời thơ ấu luôn rất đẹp."
+        },
+        {
+          "cn": "她常常想起童年的朋友。",
+          "pinyin": "Tā chángcháng xiǎngqǐ tóngnián de péngyou.",
+          "vn": "Cô ấy thường nhớ đến những người bạn thời thơ ấu."
+        }
+      ]
+    },
+    {
+      "hanzi": "记忆",
+      "pinyin": "jìyì",
+      "pos": "dt.",
+      "vn": "trí nhớ, kỷ niệm",
+      "examples": [
+        {
+          "cn": "这是我最美好的记忆。",
+          "pinyin": "Zhè shì wǒ zuì měihǎo de jìyì.",
+          "vn": "Đây là kỷ niệm đẹp nhất của tôi."
+        },
+        {
+          "cn": "他的记忆力特别好。",
+          "pinyin": "Tā de jìyìlì tèbié hǎo.",
+          "vn": "Trí nhớ của anh ấy đặc biệt tốt."
+        },
+        {
+          "cn": "那段记忆让她一直难忘。",
+          "pinyin": "Nà duàn jìyì ràng tā yìzhí nánwàng.",
+          "vn": "Đoạn kỷ niệm đó khiến cô mãi không quên."
+        }
+      ]
+    },
+    {
+      "hanzi": "已",
+      "pinyin": "yǐ",
+      "pos": "phó.",
+      "vn": "đã",
+      "examples": [
+        {
+          "cn": "他已人到中年，还是很喜欢过年。",
+          "pinyin": "Tā yǐ rén dào zhōngnián, háishi hěn xǐhuan guònián.",
+          "vn": "Anh ấy đã bước vào tuổi trung niên, vẫn rất thích ăn Tết."
+        },
+        {
+          "cn": "时间已不早了，我们该走了。",
+          "pinyin": "Shíjiān yǐ bù zǎo le, wǒmen gāi zǒu le.",
+          "vn": "Thời gian đã không còn sớm, chúng ta nên đi rồi."
+        },
+        {
+          "cn": "他已离开这个城市很多年了。",
+          "pinyin": "Tā yǐ líkāi zhège chéngshì hěn duō nián le.",
+          "vn": "Anh ấy đã rời khỏi thành phố này nhiều năm rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "中年",
+      "pinyin": "zhōngnián",
+      "pos": "dt.",
+      "vn": "tuổi trung niên",
+      "examples": [
+        {
+          "cn": "他现在已人到中年。",
+          "pinyin": "Tā xiànzài yǐ rén dào zhōngnián.",
+          "vn": "Anh ấy giờ đã bước vào tuổi trung niên."
+        },
+        {
+          "cn": "中年人的生活压力一般比较大。",
+          "pinyin": "Zhōngnián rén de shēnghuó yālì yìbān bǐjiào dà.",
+          "vn": "Người trung niên thường có áp lực sống khá lớn."
+        },
+        {
+          "cn": "他是一位中年男子。",
+          "pinyin": "Tā shì yí wèi zhōngnián nánzǐ.",
+          "vn": "Anh ấy là một người đàn ông trung niên."
+        }
+      ]
+    },
+    {
+      "hanzi": "仍然",
+      "pinyin": "réngrán",
+      "pos": "phó.",
+      "vn": "vẫn",
+      "examples": [
+        {
+          "cn": "春节仍然是我最喜欢的节日。",
+          "pinyin": "Chūnjié réngrán shì wǒ zuì xǐhuan de jiérì.",
+          "vn": "Tết Nguyên đán vẫn là ngày lễ tôi yêu thích nhất."
+        },
+        {
+          "cn": "虽然离开家很久了，他仍然想着父母。",
+          "pinyin": "Suīrán líkāi jiā hěn jiǔ le, tā réngrán xiǎngzhe fùmǔ.",
+          "vn": "Dù đã xa nhà rất lâu, anh ấy vẫn luôn nhớ đến cha mẹ."
+        },
+        {
+          "cn": "她仍然记得童年的那些事。",
+          "pinyin": "Tā réngrán jìde tóngnián de nàxiē shì.",
+          "vn": "Cô ấy vẫn nhớ những việc thời thơ ấu."
+        }
+      ]
+    },
+    {
+      "hanzi": "兄弟",
+      "pinyin": "xiōngdì",
+      "pos": "dt.",
+      "vn": "anh em",
+      "examples": [
+        {
+          "cn": "过节时更想父母、兄弟姐妹。",
+          "pinyin": "Guòjié shí gèng xiǎng fùmǔ, xiōngdì jiěmèi.",
+          "vn": "Khi đến ngày lễ càng nhớ cha mẹ, anh chị em."
+        },
+        {
+          "cn": "他们俩从小就是好兄弟。",
+          "pinyin": "Tāmen liǎ cóngxiǎo jiùshì hǎo xiōngdì.",
+          "vn": "Hai người họ từ nhỏ đã là anh em tốt."
+        },
+        {
+          "cn": "我有两个兄弟。",
+          "pinyin": "Wǒ yǒu liǎng ge xiōngdì.",
+          "vn": "Tôi có hai anh em trai."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式\"怎么都/也+不/没……\"",
+      "explanation_vn": "Cấu trúc cố định \"怎么都/也+不/没……\" biểu thị dù dùng mọi cách cũng không đạt được kết quả nào đó, có khi còn dùng để biểu thị sự ngạc nhiên, không ngờ tới. Công thức: CN + 怎么都/怎么也 + 没 + động từ + bổ ngữ → cố mấy cũng không được (việc đã xảy ra); CN + 怎么都/怎么也 + 不 + ĐT → nhất định không, không chịu. Dạng 怎么也没想到 biểu thị sự bất ngờ, không ngờ tới. Chủ ngữ phải đứng trước 怎么也.",
+      "examples": [
+        {
+          "cn": "我知道北京野生动物园很大，可怎么也没想到这么大！",
+          "pinyin": "",
+          "vn": "Tôi biết Vườn thú hoang dã Bắc Kinh rất lớn, nhưng không ngờ lại lớn đến thế!"
+        },
+        {
+          "cn": "她在包里找了半天，怎么都没找到，真奇怪。",
+          "pinyin": "",
+          "vn": "Cô ấy tìm trong túi mãi, mà tìm thế nào cũng không thấy, thật lạ."
+        },
+        {
+          "cn": "我们想看那只熊猫，在动物园等了两个多小时，可是它怎么都不出来。",
+          "pinyin": "",
+          "vn": "Chúng tôi muốn xem con gấu trúc đó, đã đợi ở sở thú hơn hai giờ, nhưng nó thế nào cũng không ra."
+        },
+        {
+          "cn": "我知道北京野生动物园很大，可怎么也没想到这么大！",
+          "pinyin": "Wǒ zhīdào Běijīng Yěshēng Dòngwùyuán hěn dà, kě zěnme yě méi xiǎngdào zhème dà!",
+          "vn": "Tôi biết Vườn thú hoang dã Bắc Kinh rất lớn, nhưng không ngờ lại lớn đến thế!"
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"一+量词+比+一+量词\"",
+      "explanation_vn": "Cấu trúc cố định \"一+lượng từ+比+一+lượng từ\" biểu thị sự so sánh. Hai hoặc nhiều sự vật được so sánh với nhau, nhấn mạnh cái sau có mức độ sâu hơn cái trước. Thường kết hợp với tính từ, tạo thành cấu trúc \"一+lượng từ+比+一+lượng từ+tính từ\". Công thức: 一 + lượng từ + 比 + 一 + lượng từ + tính từ (hai lượng từ phải giống nhau). Với từ chỉ thời gian (一天比一天) = ngày càng...; với lượng từ khác (一个比一个) = cái nào cũng... Tính từ đứng cuối, không thêm 很/非常/更. Lỗi hay gặp: 天气一天比一天很热 (sai, thừa 很) → 天气一天比一天热 (đúng).",
+      "examples": [
+        {
+          "cn": "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。",
+          "pinyin": "",
+          "vn": "Ở Trung Quốc, mỗi năm Tết Trung thu đều tổ chức nhiều hoạt động, mà mấy năm nay năm nào cũng náo nhiệt hơn năm trước."
+        },
+        {
+          "cn": "夏天快到了，天气也一天比一天热。",
+          "pinyin": "",
+          "vn": "Mùa hè gần đến rồi, thời tiết cũng mỗi ngày một nóng hơn."
+        },
+        {
+          "cn": "这家店里的杯子一个比一个漂亮，我都不知道选哪个了。",
+          "pinyin": "",
+          "vn": "Những chiếc cốc trong tiệm này cái nào cũng đẹp hơn cái trước, tôi không biết chọn cái nào nữa."
+        },
+        {
+          "cn": "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。",
+          "pinyin": "Zài Zhōngguó, měi nián Zhōngqiū Jié dōu huì jǔbàn hěn duō huódòng, érqiě zhè jǐ nián yì nián bǐ yì nián rènao.",
+          "vn": "Ở Trung Quốc, mỗi năm Tết Trung thu đều tổ chức nhiều hoạt động, hơn nữa mấy năm nay năm sau nào cũng nhộn nhịp hơn năm trước."
+        }
+      ]
+    },
+    {
+      "title": "用\"大约\"\"左右\"表示概数",
+      "explanation_vn": "\"大约\" và \"左右\" biểu thị sự ước chừng, không chắc chắn, có nhiều cách dùng, trong bài này dùng trước hoặc sau từ chỉ thời gian để biểu thị số lượng ước chừng về thời gian. \"大约\" đặt trước từ chỉ thời gian, \"左右\" đặt sau từ chỉ thời gian. Công thức: 大约 + thời gian (đứng trước); thời gian + 左右 (đứng sau) — hai từ biểu thị số ước chừng nhưng vị trí khác nhau, không dùng chung cùng lúc (大约八点左右 là thừa, chỉ chọn một). Lỗi hay gặp: 我们左右五点出发 (sai) → 我们五点左右出发 (đúng).",
+      "examples": [
+        {
+          "cn": "早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。",
+          "pinyin": "",
+          "vn": "Khoảng năm giờ sáng họ đã lên tàu cao tốc, khoảng bảy giờ đã đến thành phố nơi con trai làm việc."
+        },
+        {
+          "cn": "我中午十二点左右到你们学校，和大家一起去食堂吃饭。",
+          "pinyin": "",
+          "vn": "Khoảng mười hai giờ trưa tôi sẽ đến trường các bạn, cùng mọi người đi nhà ăn."
+        },
+        {
+          "cn": "昨天飞机晚点，我晚上大约十点半才到家。",
+          "pinyin": "",
+          "vn": "Hôm qua máy bay trễ giờ, khoảng mười giờ rưỡi tối tôi mới về đến nhà."
+        },
+        {
+          "cn": "早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。",
+          "pinyin": "Zǎoshang wǔ diǎn zuǒyòu tāmen jiù zuòshang gāotiě, dàyuē qī diǎn jiù láidào le érzi gōngzuò de chéngshì.",
+          "vn": "Khoảng 5 giờ sáng họ đã lên tàu cao tốc, khoảng 7 giờ đã đến thành phố nơi con trai làm việc."
+        }
+      ]
+    },
+    {
+      "title": "介词\"作为\"",
+      "explanation_vn": "Giới từ \"作为\" biểu thị một thân phận nào đó của người hoặc một tính chất nào đó của sự vật, nó không thể đứng một mình làm thành phần câu, phải kết hợp với từ ngữ phía sau. Công thức: 作为 + thân phận/tính chất, chủ ngữ (cùng đối tượng) + ... 作为 là giới từ, không đứng một mình, bắt buộc đi với danh từ/cụm danh từ phía sau, và danh từ sau 作为ấy phải cùng đối tượng với chủ ngữ ở vế sau. Thường đứng đầu câu, ngăn bằng dấu phẩy.",
+      "examples": [
+        {
+          "cn": "作为一年里最重要的传统节日，春节对中国人来说有着特别的意义。",
+          "pinyin": "",
+          "vn": "Là ngày lễ truyền thống quan trọng nhất trong năm, Tết Nguyên đán có ý nghĩa đặc biệt đối với người Trung Quốc."
+        },
+        {
+          "cn": "作为新产品，这个手机不仅样子好看，价格也不高。",
+          "pinyin": "",
+          "vn": "Là một sản phẩm mới, chiếc điện thoại này không chỉ có kiểu dáng đẹp mà giá cũng không cao."
+        },
+        {
+          "cn": "作为好朋友，我们一直互相关心、互相帮助。",
+          "pinyin": "",
+          "vn": "Là những người bạn tốt, chúng tôi luôn quan tâm và giúp đỡ nhau."
+        },
+        {
+          "cn": "作为一年里最重要的传统节日，春节对中国人来说有着特别的意义。",
+          "pinyin": "Zuòwéi yì nián lǐ zuì zhòngyào de chuántǒng jiérì, Chūn Jié duì Zhōngguórén lái shuō yǒuzhe tèbié de yìyì.",
+          "vn": "Là ngày lễ truyền thống quan trọng nhất trong năm, Tết Xuân có ý nghĩa đặc biệt với người Trung Quốc."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小明",
+          "cn": "爸爸、妈妈，快看，熊和老虎都在这儿呢！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "小明，注意安全，不要一直大喊！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "你们看，那个叫东北虎，是国家一级保护动物。那边树林里还有很多动物呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "咱们都能看到吧？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对。景区的车每到一个动物区都会停一会儿，让人们能近距离看看这些动物。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "真不错，这景区真大、真美！我知道北京野生动物园很大，可怎么也没想到这么大！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "这里有几千只动物呢，能不大吗？现在是节假日，人多。小明，一会儿千万别跑丢了，我可不是开玩笑呢。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Minh: Bố, mẹ, nhìn nhanh, gấu và hổ đều ở đây này!\nVương Nhất Tuyết: Tiểu Minh, chú ý an toàn, đừng cứ hò hét!\nLưu Minh: Các con xem, con đó gọi là hổ Đông Bắc, là động vật được bảo vệ cấp quốc gia hạng một. Đằng kia trong rừng cây còn có nhiều động vật nữa.\nLưu Tiểu Minh: Chúng ta đều có thể nhìn thấy hết chứ?\nVương Nhất Tuyết: Đúng vậy. Xe của khu du lịch mỗi lần đến một khu động vật đều sẽ dừng một lúc, để mọi người có thể nhìn gần những con vật này.\nLưu Minh: Thật tuyệt, khu du lịch này thật lớn, thật đẹp! Bố biết Vườn thú hoang dã Bắc Kinh rất lớn, nhưng không ngờ lại lớn đến thế!\nVương Nhất Tuyết: Ở đây có đến mấy nghìn con động vật, sao mà không lớn được? Giờ đang là ngày lễ, người đông. Tiểu Minh, lúc nữa nhất định đừng chạy đi lạc đấy, mẹ không đùa đâu.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "刘明一家去北京野生动物园的哪个区看动物？他们看到了什么？",
+          "q_vn": "Gia đình Lưu Minh đến khu nào của Vườn thú hoang dã Bắc Kinh để xem động vật? Họ đã nhìn thấy gì？",
+          "a_cn": "他们先去了猛兽区，看到了熊和东北虎等动物。",
+          "a_vn": "Họ đã đến khu thú dữ trước, nhìn thấy gấu, hổ Đông Bắc và các động vật khác."
+        },
+        {
+          "q_cn": "景区的车是怎么安排游客看动物的？",
+          "q_vn": "Xe của khu du lịch bố trí cho khách du lịch xem động vật như thế nào？",
+          "a_cn": "景区的车每到一个动物区都会停一会儿，让人们能近距离看看这些动物。",
+          "a_vn": "Xe của khu du lịch mỗi lần đến một khu động vật đều dừng lại một lúc, để mọi người có thể nhìn gần những con vật này."
+        },
+        {
+          "q_cn": "王一雪为什么提醒小明别跑丢了？",
+          "q_vn": "Vì sao Vương Nhất Tuyết nhắc Tiểu Minh đừng chạy đi lạc？",
+          "a_cn": "因为当时是节假日，景区里人很多，她担心小明走丢，所以特别提醒他注意安全。",
+          "a_vn": "Vì lúc đó là ngày lễ, trong khu du lịch rất đông người, cô lo Tiểu Minh bị lạc nên đặc biệt nhắc cậu chú ý an toàn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "来，大家快吃月饼，这儿还有葡萄、西瓜。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "这是今年的新茶，你们也尝尝。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "好的。这茶闻着真香！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我还是第一次在中国过中秋节呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我在加拿大时和中国朋友一起过过中秋节。我记得那天，外面的街道、剧院有很多演出活动。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "在中国，每年中秋节都会举办很多活动，而且这几年一年比一年热闹。对了，家月，今天是李文爷爷的生日，李文来不了了，你就多吃一块月饼吧。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "谢谢，那我就不客气了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "中秋节和生日赶在了一块儿，真巧、真好！中秋节多陪陪家人也是应该的。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Nào, mọi người ăn bánh trung thu nhanh đi, đây còn có nho, dưa hấu.\nDương Đồng Lạc: Đây là trà mới của năm nay, mọi người cũng nếm thử xem.\nTrần Thiên Trung: Được. Trà này ngửi thơm thật!\nBạch Gia Nguyệt: Đây là lần đầu tiên mình đón Tết Trung thu ở Trung Quốc đấy.\nAnnie: Khi ở Canada mình đã từng đón Tết Trung thu cùng bạn Trung Quốc. Mình nhớ ngày đó, ngoài đường phố, nhà hát có rất nhiều hoạt động biểu diễn.\nVương Nhất Phi: Ở Trung Quốc, mỗi năm Tết Trung thu đều tổ chức nhiều hoạt động, mà mấy năm nay năm nào cũng náo nhiệt hơn. À đúng rồi, Gia Nguyệt, hôm nay là sinh nhật ông của Lý Văn, Lý Văn không đến được, cậu ăn thêm một miếng bánh trung thu đi.\nBạch Gia Nguyệt: Cảm ơn, vậy mình không khách sáo nữa.\nDương Đồng Lạc: Tết Trung thu và sinh nhật trùng vào đúng một ngày, thật trùng hợp, thật tuyệt! Tết Trung thu dành nhiều thời gian cho gia đình cũng là điều nên làm.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "这次聚会大家一起过的是什么节日？他们准备了哪些食物？",
+          "q_vn": "Buổi tụ họp lần này mọi người cùng đón ngày lễ gì? Họ đã chuẩn bị những món ăn gì？",
+          "a_cn": "大家一起过中秋节，准备了月饼、葡萄、西瓜和新茶。",
+          "a_vn": "Mọi người cùng đón Tết Trung thu, đã chuẩn bị bánh trung thu, nho, dưa hấu và trà mới."
+        },
+        {
+          "q_cn": "安妮在加拿大是怎么过中秋节的？",
+          "q_vn": "Annie đã đón Tết Trung thu ở Canada như thế nào？",
+          "a_cn": "她和中国朋友一起过中秋节，那天外面的街道、剧院有很多演出活动。",
+          "a_vn": "Cô đón Tết Trung thu cùng bạn Trung Quốc, ngày đó ngoài đường phố, nhà hát có rất nhiều hoạt động biểu diễn."
+        },
+        {
+          "q_cn": "为什么杨同乐说“中秋节和生日赶在了一块儿，真巧、真好”？",
+          "q_vn": "Vì sao Dương Đồng Lạc nói \"Tết Trung thu và sinh nhật trùng vào đúng một ngày, thật trùng hợp, thật tuyệt\"？",
+          "a_cn": "因为这天正好是李文爷爷的生日，又赶上中秋节，一家人能多在一起，所以杨同乐这样说。",
+          "a_vn": "Vì ngày đó vừa đúng là sinh nhật ông của Lý Văn, lại trùng với Tết Trung thu, cả nhà được ở cùng nhau nhiều hơn, nên Dương Đồng Lạc nói vậy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "中秋节时中国人一般都会回家过节。但是有些人由于工作需要，不能回家，只能一个人留在工作的地方过节。周力就是这些人之中的一位。他是一名铁路工作人员，今年中秋假期，要负责铁路安全检查。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "周力的父母知道儿子这次不能回家后，就决定来一次\"反向团圆\"。早上五点左右他们就坐上了高铁，大约七点就来到了儿子工作的城市。在儿子家，他们做了一桌儿子爱吃的饭菜，有烤肉、烤鱼、饺子等等，还有西红柿鸡蛋汤。周力下班回家，看到一桌子饭菜和突然出现的父母，他感觉特别幸福。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "这个中秋节，地点变了，但爱没变。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vào Tết Trung thu, người Trung Quốc thường về nhà để đón lễ. Nhưng có một số người do yêu cầu công việc, không thể về nhà, chỉ có thể một mình ở lại nơi làm việc để đón lễ. Châu Lực chính là một trong số những người đó. Anh là một nhân viên đường sắt, Tết Trung thu năm nay, anh phải phụ trách kiểm tra an toàn đường sắt.\nSau khi biết con trai lần này không thể về nhà, cha mẹ Châu Lực quyết định làm một lần \"đoàn viên theo hướng ngược lại\". Khoảng năm giờ sáng họ đã lên tàu cao tốc, khoảng bảy giờ đã đến thành phố nơi con trai làm việc. Ở nhà con trai, họ đã làm một bàn những món ăn con trai thích, có thịt nướng, cá nướng, sủi cảo, v.v., còn có canh cà chua trứng. Châu Lực tan làm về nhà, nhìn thấy một bàn thức ăn và cha mẹ bất ngờ xuất hiện, anh cảm thấy vô cùng hạnh phúc.\nTết Trung thu năm nay, địa điểm đã thay đổi, nhưng tình yêu thương không thay đổi.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "周力为什么今年中秋节不能回家过节？",
+          "q_vn": "Vì sao Châu Lực năm nay không thể về nhà đón Tết Trung thu？",
+          "a_cn": "因为他是铁路工作人员，今年中秋假期要负责铁路安全检查，所以不能回家。",
+          "a_vn": "Vì anh là nhân viên đường sắt, kỳ nghỉ Trung thu năm nay phải phụ trách kiểm tra an toàn đường sắt, nên không thể về nhà."
+        },
+        {
+          "q_cn": "周力的父母是怎么和儿子“团圆”的？",
+          "q_vn": "Cha mẹ Châu Lực đã \"đoàn viên\" với con trai như thế nào？",
+          "a_cn": "他们早上五点左右坐上高铁，大约七点到了儿子工作的城市，来到儿子家为他做了一桌爱吃的饭菜。",
+          "a_vn": "Họ khoảng năm giờ sáng lên tàu cao tốc, khoảng bảy giờ đến thành phố nơi con trai làm việc, đến nhà con trai làm cho anh một bàn thức ăn anh thích."
+        },
+        {
+          "q_cn": "周力看到父母出现在家里时的心情是怎样的？",
+          "q_vn": "Tâm trạng của Châu Lực khi nhìn thấy cha mẹ xuất hiện ở nhà là như thế nào？",
+          "a_cn": "他看到一桌子饭菜和突然出现的父母，感觉特别幸福。",
+          "a_vn": "Anh nhìn thấy một bàn thức ăn và cha mẹ bất ngờ xuất hiện, cảm thấy vô cùng hạnh phúc."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "中国有很多节日，比如春节、元宵节、端午节、中秋节等。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "作为一年里最重要的传统节日，春节对中国人来说有着特别的意义。春节到来时，人们不管在哪里，都想回家过年。春节前也最忙，既要收拾房子、打扫卫生，又要准备各种美食。除夕这天晚上，一家人一边吃年夜饭，一边看春晚。零点一到，大家互相祝新年快乐，到处都是幸福的笑声。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "每当回忆起童年，我最美好的记忆很多也发生在过年时。虽然现在已人到中年，离开了家，但是春节仍然是我最喜欢的节日，过节时也更想父母、兄弟姐妹。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trung Quốc có rất nhiều ngày lễ, ví dụ như Tết Nguyên đán, Tết Nguyên Tiêu, Tết Đoan Ngọ, Tết Trung thu, v.v.\nLà ngày lễ truyền thống quan trọng nhất trong năm, Tết Nguyên đán có ý nghĩa đặc biệt đối với người Trung Quốc. Khi Tết Nguyên đán đến, dù ở đâu, người ta đều muốn về nhà ăn Tết. Trước Tết cũng là lúc bận rộn nhất, vừa phải dọn dẹp nhà cửa, lau chùi vệ sinh, vừa phải chuẩn bị các loại món ăn ngon. Tối hôm trừ tịch, cả nhà vừa ăn bữa cơm giao thừa vừa xem Gala mừng xuân. Vừa đến giao thừa (0 giờ), mọi người chúc nhau năm mới vui vẻ, khắp nơi đều là tiếng cười hạnh phúc.\nMỗi khi nhớ lại thời thơ ấu, rất nhiều kỷ niệm đẹp nhất của tôi cũng xảy ra vào lúc ăn Tết. Dù hiện nay đã bước vào tuổi trung niên, đã xa nhà, nhưng Tết Nguyên đán vẫn là ngày lễ tôi yêu thích nhất, khi đến ngày lễ tôi càng nhớ cha mẹ, anh chị em.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "春节前人们一般要做哪些准备？",
+          "q_vn": "Trước Tết Nguyên đán người ta thường phải chuẩn bị những gì？",
+          "a_cn": "春节前人们既要收拾房子、打扫卫生，又要准备各种美食。",
+          "a_vn": "Trước Tết người ta vừa phải dọn dẹp nhà cửa, lau chùi vệ sinh, vừa phải chuẩn bị các loại món ăn ngon."
+        },
+        {
+          "q_cn": "除夕晚上，一家人一般会做什么？",
+          "q_vn": "Tối trừ tịch, cả nhà thường làm gì？",
+          "a_cn": "除夕晚上，一家人一边吃年夜饭，一边看春晚，零点一到还会互相祝新年快乐。",
+          "a_vn": "Tối trừ tịch, cả nhà vừa ăn bữa cơm giao thừa vừa xem Gala mừng xuân, vừa đến giao thừa còn chúc nhau năm mới vui vẻ."
+        },
+        {
+          "q_cn": "作者现在人到中年，为什么仍然很喜欢春节？",
+          "q_vn": "Hiện nay tác giả đã bước vào tuổi trung niên, vì sao vẫn rất yêu thích Tết Nguyên đán？",
+          "a_cn": "因为春节承载着他童年最美好的记忆，过节时让他更想念父母和兄弟姐妹，所以他仍然最喜欢春节。",
+          "a_vn": "Vì Tết Nguyên đán mang trong mình những kỷ niệm đẹp nhất thời thơ ấu của anh, khi đến ngày lễ khiến anh càng nhớ cha mẹ và anh chị em, nên anh vẫn yêu thích Tết Nguyên đán nhất."
+        }
+      ]
+    }
+  ]
+}

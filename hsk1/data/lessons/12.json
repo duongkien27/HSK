@@ -1,0 +1,795 @@
+{
+  "vocab": [
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "pos": "dt.",
+      "vn": "thời tiết",
+      "examples": [
+        {
+          "cn": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "vn": "Hôm nay thời tiết rất đẹp."
+        },
+        {
+          "cn": "天气怎么样？",
+          "pinyin": "Tiānqì zěnmeyàng?",
+          "vn": "Thời tiết thế nào?"
+        },
+        {
+          "cn": "天气很冷。",
+          "pinyin": "Tiānqì hěn lěng.",
+          "vn": "Thời tiết rất lạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "pos": "đt.",
+      "vn": "ở đây",
+      "examples": [
+        {
+          "cn": "我在这里。",
+          "pinyin": "Wǒ zài zhèlǐ.",
+          "vn": "Tôi ở đây."
+        },
+        {
+          "cn": "这里有水果。",
+          "pinyin": "Zhèlǐ yǒu shuǐguǒ.",
+          "vn": "Ở đây có hoa quả."
+        },
+        {
+          "cn": "请到这里来。",
+          "pinyin": "Qǐng dào zhèlǐ lái.",
+          "vn": "Mời đến đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "pos": "dt.",
+      "vn": "trời, thời tiết",
+      "examples": [
+        {
+          "cn": "今天天很冷。",
+          "pinyin": "Jīntiān tiān hěn lěng.",
+          "vn": "Hôm nay trời rất lạnh."
+        },
+        {
+          "cn": "天要下雨了。",
+          "pinyin": "Tiān yào xià yǔ le.",
+          "vn": "Trời sắp mưa rồi."
+        },
+        {
+          "cn": "今天天很好。",
+          "pinyin": "Jīntiān tiān hěn hǎo.",
+          "vn": "Hôm nay trời đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "pos": "",
+      "vn": "trời mưa, đổ mưa",
+      "examples": [
+        {
+          "cn": "外面在下雨。",
+          "pinyin": "Wàimiàn zài xià yǔ.",
+          "vn": "Bên ngoài đang mưa."
+        },
+        {
+          "cn": "昨天下雨了。",
+          "pinyin": "Zuótiān xià yǔ le.",
+          "vn": "Hôm qua trời mưa."
+        },
+        {
+          "cn": "明天会下雨吗？",
+          "pinyin": "Míngtiān huì xià yǔ ma?",
+          "vn": "Ngày mai có mưa không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "trợ.",
+      "vn": "trợ từ ngữ khí, đặt cuối câu biểu thị có sự thay đổi hoặc xuất hiện tình huống mới",
+      "examples": [
+        {
+          "cn": "我吃饭了。",
+          "pinyin": "Wǒ chīfàn le.",
+          "vn": "Tôi ăn cơm rồi."
+        },
+        {
+          "cn": "他来了。",
+          "pinyin": "Tā lái le.",
+          "vn": "Anh ấy đến rồi."
+        },
+        {
+          "cn": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "vn": "Trời mưa rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pos": "dt.",
+      "vn": "mưa",
+      "examples": [
+        {
+          "cn": "雨很大。",
+          "pinyin": "Yǔ hěn dà.",
+          "vn": "Mưa rất to."
+        },
+        {
+          "cn": "外面有雨。",
+          "pinyin": "Wàimiàn yǒu yǔ.",
+          "vn": "Bên ngoài có mưa."
+        },
+        {
+          "cn": "我喜欢雨天。",
+          "pinyin": "Wǒ xǐhuan yǔtiān.",
+          "vn": "Tôi thích ngày mưa."
+        }
+      ]
+    },
+    {
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "pos": "phó.",
+      "vn": "hơi, một chút",
+      "examples": [
+        {
+          "cn": "今天有点儿冷。",
+          "pinyin": "Jīntiān yǒudiǎnr lěng.",
+          "vn": "Hôm nay hơi lạnh."
+        },
+        {
+          "cn": "这个有点儿贵。",
+          "pinyin": "Zhège yǒudiǎnr guì.",
+          "vn": "Cái này hơi đắt."
+        },
+        {
+          "cn": "我有点儿累。",
+          "pinyin": "Wǒ yǒudiǎnr lèi.",
+          "vn": "Tôi hơi mệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "pos": "dgt.",
+      "vn": "cảm thấy",
+      "examples": [
+        {
+          "cn": "我觉得很冷。",
+          "pinyin": "Wǒ juéde hěn lěng.",
+          "vn": "Tôi cảm thấy rất lạnh."
+        },
+        {
+          "cn": "你觉得怎么样？",
+          "pinyin": "Nǐ juéde zěnmeyàng?",
+          "vn": "Bạn cảm thấy thế nào?"
+        },
+        {
+          "cn": "他觉得很累。",
+          "pinyin": "Tā juéde hěn lèi.",
+          "vn": "Anh ấy cảm thấy rất mệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "pos": "tt.",
+      "vn": "lạnh",
+      "examples": [
+        {
+          "cn": "今天很冷。",
+          "pinyin": "Jīntiān hěn lěng.",
+          "vn": "Hôm nay rất lạnh."
+        },
+        {
+          "cn": "水很冷。",
+          "pinyin": "Shuǐ hěn lěng.",
+          "vn": "Nước rất lạnh."
+        },
+        {
+          "cn": "我觉得有点儿冷。",
+          "pinyin": "Wǒ juéde yǒudiǎnr lěng.",
+          "vn": "Tôi cảm thấy hơi lạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": "dgt.",
+      "vn": "rơi, đổ xuống (mưa, tuyết...)",
+      "examples": [
+        {
+          "cn": "下雪了。",
+          "pinyin": "Xià xuě le.",
+          "vn": "Trời có tuyết rơi."
+        },
+        {
+          "cn": "外面在下雨。",
+          "pinyin": "Wàimiàn zài xià yǔ.",
+          "vn": "Bên ngoài đang mưa."
+        },
+        {
+          "cn": "雪下得很大。",
+          "pinyin": "Xuě xià de hěn dà.",
+          "vn": "Tuyết rơi rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "pos": "dt.",
+      "vn": "tuyết",
+      "examples": [
+        {
+          "cn": "外面下雪了。",
+          "pinyin": "Wàimiàn xià xuě le.",
+          "vn": "Bên ngoài có tuyết rơi."
+        },
+        {
+          "cn": "雪很白。",
+          "pinyin": "Xuě hěn bái.",
+          "vn": "Tuyết rất trắng."
+        },
+        {
+          "cn": "我喜欢雪。",
+          "pinyin": "Wǒ xǐhuan xuě.",
+          "vn": "Tôi thích tuyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pos": "dgt.",
+      "vn": "đến",
+      "examples": [
+        {
+          "cn": "他明天来。",
+          "pinyin": "Tā míngtiān lái.",
+          "vn": "Anh ấy ngày mai đến."
+        },
+        {
+          "cn": "你来这儿。",
+          "pinyin": "Nǐ lái zhèr.",
+          "vn": "Bạn đến đây."
+        },
+        {
+          "cn": "我来了。",
+          "pinyin": "Wǒ lái le.",
+          "vn": "Tôi đến rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "pos": "dt.",
+      "vn": "công ty",
+      "examples": [
+        {
+          "cn": "我在公司工作。",
+          "pinyin": "Wǒ zài gōngsī gōngzuò.",
+          "vn": "Tôi làm việc ở công ty."
+        },
+        {
+          "cn": "他的公司很大。",
+          "pinyin": "Tā de gōngsī hěn dà.",
+          "vn": "Công ty của anh ấy rất lớn."
+        },
+        {
+          "cn": "公司在哪里？",
+          "pinyin": "Gōngsī zài nǎlǐ?",
+          "vn": "Công ty ở đâu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "pos": "dgt.",
+      "vn": "bị ốm, bị bệnh",
+      "examples": [
+        {
+          "cn": "我生病了。",
+          "pinyin": "Wǒ shēngbìng le.",
+          "vn": "Tôi bị ốm rồi."
+        },
+        {
+          "cn": "他昨天生病了。",
+          "pinyin": "Tā zuótiān shēngbìng le.",
+          "vn": "Hôm qua anh ấy bị ốm."
+        },
+        {
+          "cn": "弟弟生病了。",
+          "pinyin": "Dìdi shēngbìng le.",
+          "vn": "Em trai bị ốm rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "看病",
+      "pinyin": "kànbìng",
+      "pos": "dgt.",
+      "vn": "khám bệnh",
+      "examples": [
+        {
+          "cn": "我去医院看病。",
+          "pinyin": "Wǒ qù yīyuàn kànbìng.",
+          "vn": "Tôi đi bệnh viện khám bệnh."
+        },
+        {
+          "cn": "他在看病。",
+          "pinyin": "Tā zài kànbìng.",
+          "vn": "Anh ấy đang khám bệnh."
+        },
+        {
+          "cn": "妈妈带我看病。",
+          "pinyin": "Māma dài wǒ kànbìng.",
+          "vn": "Mẹ đưa tôi đi khám bệnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "pos": "dgt.",
+      "vn": "ốm, bị bệnh",
+      "examples": [
+        {
+          "cn": "他病了。",
+          "pinyin": "Tā bìng le.",
+          "vn": "Anh ấy bị ốm rồi."
+        },
+        {
+          "cn": "我病得很重。",
+          "pinyin": "Wǒ bìng de hěn zhòng.",
+          "vn": "Tôi ốm nặng."
+        },
+        {
+          "cn": "她病了三天。",
+          "pinyin": "Tā bìng le sān tiān.",
+          "vn": "Cô ấy ốm ba ngày rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "pos": "sl.",
+      "vn": "một chút, một ít",
+      "examples": [
+        {
+          "cn": "我要一点儿水。",
+          "pinyin": "Wǒ yào yìdiǎnr shuǐ.",
+          "vn": "Tôi muốn một chút nước."
+        },
+        {
+          "cn": "吃一点儿吧。",
+          "pinyin": "Chī yìdiǎnr ba.",
+          "vn": "Ăn một chút đi."
+        },
+        {
+          "cn": "我会说一点儿中文。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+          "vn": "Tôi biết nói một chút tiếng Trung."
+        }
+      ]
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "pos": "dt.",
+      "vn": "thuốc",
+      "examples": [
+        {
+          "cn": "我吃药了。",
+          "pinyin": "Wǒ chī yào le.",
+          "vn": "Tôi uống thuốc rồi."
+        },
+        {
+          "cn": "这是什么药？",
+          "pinyin": "Zhè shì shénme yào?",
+          "vn": "Đây là thuốc gì?"
+        },
+        {
+          "cn": "你得吃药。",
+          "pinyin": "Nǐ děi chī yào.",
+          "vn": "Bạn phải uống thuốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "pos": "lượng.",
+      "vn": "ngày (lượng từ chỉ ngày)",
+      "examples": [
+        {
+          "cn": "我去了三天。",
+          "pinyin": "Wǒ qù le sān tiān.",
+          "vn": "Tôi đã đi ba ngày."
+        },
+        {
+          "cn": "他病了两天。",
+          "pinyin": "Tā bìng le liǎng tiān.",
+          "vn": "Anh ấy ốm hai ngày."
+        },
+        {
+          "cn": "一天有二十四个小时。",
+          "pinyin": "Yì tiān yǒu èrshísì gè xiǎoshí.",
+          "vn": "Một ngày có hai mươi tư tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": "dgt.",
+      "vn": "trở về, quay về",
+      "examples": [
+        {
+          "cn": "我要回家了。",
+          "pinyin": "Wǒ yào huí jiā le.",
+          "vn": "Tôi sắp về nhà rồi."
+        },
+        {
+          "cn": "他回公司了。",
+          "pinyin": "Tā huí gōngsī le.",
+          "vn": "Anh ấy quay về công ty rồi."
+        },
+        {
+          "cn": "几点回来？",
+          "pinyin": "Jǐ diǎn huílai?",
+          "vn": "Mấy giờ về?"
+        }
+      ]
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "pos": "phó.",
+      "vn": "rồi hãy, mới (sau đó mới)",
+      "examples": [
+        {
+          "cn": "你先吃饭，再睡觉。",
+          "pinyin": "Nǐ xiān chīfàn, zài shuìjiào.",
+          "vn": "Bạn ăn cơm trước, rồi hãy ngủ."
+        },
+        {
+          "cn": "吃了药再去上班。",
+          "pinyin": "Chī le yào zài qù shàngbān.",
+          "vn": "Uống thuốc xong rồi hãy đi làm."
+        },
+        {
+          "cn": "做完作业再玩。",
+          "pinyin": "Zuò wán zuòyè zài wán.",
+          "vn": "Làm xong bài tập rồi hãy chơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "pos": "dgt.",
+      "vn": "uống",
+      "examples": [
+        {
+          "cn": "我喝水。",
+          "pinyin": "Wǒ hē shuǐ.",
+          "vn": "Tôi uống nước."
+        },
+        {
+          "cn": "你喝什么？",
+          "pinyin": "Nǐ hē shénme?",
+          "vn": "Bạn uống gì?"
+        },
+        {
+          "cn": "他喜欢喝茶。",
+          "pinyin": "Tā xǐhuan hē chá.",
+          "vn": "Anh ấy thích uống trà."
+        }
+      ]
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "pos": "tt.",
+      "vn": "nóng, ấm",
+      "examples": [
+        {
+          "cn": "今天很热。",
+          "pinyin": "Jīntiān hěn rè.",
+          "vn": "Hôm nay rất nóng."
+        },
+        {
+          "cn": "水很热。",
+          "pinyin": "Shuǐ hěn rè.",
+          "vn": "Nước rất nóng."
+        },
+        {
+          "cn": "我觉得有点儿热。",
+          "pinyin": "Wǒ juéde yǒudiǎnr rè.",
+          "vn": "Tôi cảm thấy hơi nóng."
+        }
+      ]
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "pos": "dt.",
+      "vn": "nước",
+      "examples": [
+        {
+          "cn": "我喝水。",
+          "pinyin": "Wǒ hē shuǐ.",
+          "vn": "Tôi uống nước."
+        },
+        {
+          "cn": "这是热水。",
+          "pinyin": "Zhè shì rè shuǐ.",
+          "vn": "Đây là nước nóng."
+        },
+        {
+          "cn": "杯子里有水。",
+          "pinyin": "Bēizi lǐ yǒu shuǐ.",
+          "vn": "Trong cốc có nước."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "非主谓句",
+      "explanation_vn": "Câu phi chủ vị là loại câu được cấu tạo bởi từ hoặc cụm từ, không phân biệt rõ chủ ngữ và vị ngữ, thường được dùng trong khẩu ngữ. Lưu ý: tiếng Việt nói \"Trời mưa rồi\" (có chủ ngữ \"trời\" đứng trước), nhưng tiếng Trung thường nói gọn, bỏ hẳn chủ ngữ: 下雨了。Loại câu này rất hay dùng để phản ứng nhanh trong giao tiếp — thấy gì, nghe gì thì nói ngay (上课了！真漂亮！对不起！没关系！).",
+      "examples": [
+        {
+          "cn": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "vn": "Trời mưa rồi."
+        },
+        {
+          "cn": "下雪了。",
+          "pinyin": "Xià xuě le.",
+          "vn": "Trời có tuyết rồi."
+        },
+        {
+          "cn": "上课了。",
+          "pinyin": "Shàng kè le.",
+          "vn": "Đến giờ học rồi."
+        },
+        {
+          "cn": "真漂亮！",
+          "pinyin": "Zhēn piàoliang!",
+          "vn": "Đẹp quá!"
+        },
+        {
+          "cn": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "vn": "Xin lỗi!"
+        },
+        {
+          "cn": "没关系！",
+          "pinyin": "Méi guānxi!",
+          "vn": "Không sao!"
+        }
+      ]
+    },
+    {
+      "title": "语气助词“了(1)”",
+      "explanation_vn": "Trợ từ ngữ khí \"了(1)\" đặt ở cuối câu hoặc chỗ ngắt trong câu, biểu thị có sự thay đổi hoặc xuất hiện tình huống mới. Khi trả lời phủ định, dùng phó từ \"没\", cuối câu không dùng \"了\". Lưu ý quan trọng: 了(1) KHÔNG phải là dấu hiệu của thì quá khứ — 十二点了 là nói về chuyện VỪA XẢY RA, đã đến 12 giờ ngay lúc nói, chứ không phải việc trong quá khứ. Câu phủ định dùng 没 + động từ và BỎ 了 (có thể thêm 呢ở cuối): 弟弟没起床呢。Hỏi: …了吗？ (你生病了吗？).",
+      "examples": [
+        {
+          "cn": "下雨了。",
+          "pinyin": "Xià yǔ le.",
+          "vn": "Trời mưa rồi."
+        },
+        {
+          "cn": "十二点了，吃午饭吧。",
+          "pinyin": "Shí'èr diǎn le, chī wǔfàn ba.",
+          "vn": "12 giờ rồi, ăn cơm trưa thôi."
+        },
+        {
+          "cn": "弟弟起床了吗？没起床呢。",
+          "pinyin": "Dìdi qǐchuáng le ma? Méi qǐchuáng ne.",
+          "vn": "Em trai dậy chưa? Chưa dậy đâu."
+        }
+      ]
+    },
+    {
+      "title": "“太……了”格式",
+      "explanation_vn": "Cấu trúc \"太……了\" dùng để diễn tả cảm thán với mức độ rất cao hoặc rất sâu sắc. Có 2 sắc thái dùng cấu trúc này: khen/cảm thán tích cực (太好了！太高兴了！) và chê mức độ quá đáng (太小了, 太多了— hàm ý không phù hợp). Phủ định nhẹ dùng 不太 + tính từ = “không…lắm” và KHÔNG có 了 ở cuối (不太好吃, không nói 不太好吃了).",
+      "examples": [
+        {
+          "cn": "太冷了！",
+          "pinyin": "Tài lěng le!",
+          "vn": "Lạnh quá!"
+        },
+        {
+          "cn": "这个杯子太小了。",
+          "pinyin": "Zhège bēizi tài xiǎo le.",
+          "vn": "Cái cốc này nhỏ quá."
+        },
+        {
+          "cn": "我们今天太高兴了！",
+          "pinyin": "Wǒmen jīntiān tài gāoxìng le!",
+          "vn": "Hôm nay chúng tôi vui quá!"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "这里的天不太好，下雨了。",
+          "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "雨大吗？",
+          "pinyin": "Yǔ dà ma?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "有点儿大，我觉得很冷。",
+          "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Hôm nay thời tiết thế nào?\nVương Nhất Phi: Thời tiết ở đây không tốt lắm, trời đang mưa.\nVương Nhất Tuyết: Mưa to không?\nVương Nhất Phi: Hơi to, anh thấy lạnh lắm.",
+      "audio_dialogue": "12-1.mp3",
+      "audio_vocab": "12-2.mp3",
+      "questions": [
+        {
+          "q_cn": "那里天气怎么样？",
+          "q_vn": "Thời tiết ở đó thế nào?",
+          "a_cn": "那里下雨了，天不太好。",
+          "a_vn": "Ở đó đang mưa, thời tiết không tốt lắm."
+        },
+        {
+          "q_cn": "雨大不大？",
+          "q_vn": "Mưa to không?",
+          "a_cn": "有点儿大。",
+          "a_vn": "Hơi to."
+        },
+        {
+          "q_cn": "王一飞觉得怎么样？",
+          "q_vn": "Vương Nhất Phi thấy thế nào?",
+          "a_cn": "他觉得很冷。",
+          "a_vn": "Anh ấy thấy lạnh lắm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "昨天下雪了。",
+          "pinyin": "Zuótiān xià xuě le."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "是的，太冷了。",
+          "pinyin": "Shì de, tài lěng le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你昨天没来公司，生病了？",
+          "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "对，我昨天去医院看病了。",
+          "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Hôm qua trời có tuyết.\nDương Đồng Lạc: Đúng vậy, lạnh quá.\nVương Nhất Tuyết: Hôm qua anh không đến công ty, bị ốm à?\nDương Đồng Lạc: Đúng, hôm qua tôi đi bệnh viện khám bệnh.",
+      "audio_dialogue": "12-3.mp3",
+      "audio_vocab": "12-4.mp3",
+      "questions": [
+        {
+          "q_cn": "昨天天气怎么样？",
+          "q_vn": "Hôm qua thời tiết thế nào?",
+          "a_cn": "昨天下雪了，太冷了。",
+          "a_vn": "Hôm qua có tuyết, lạnh quá."
+        },
+        {
+          "q_cn": "杨同乐昨天为什么没来公司？",
+          "q_vn": "Vì sao hôm qua Dương Đồng Lạc không đến công ty?",
+          "a_cn": "因为他生病了。",
+          "a_vn": "Vì anh ấy bị ốm."
+        },
+        {
+          "q_cn": "杨同乐昨天去哪儿了？",
+          "q_vn": "Hôm qua Dương Đồng Lạc đã đi đâu?",
+          "a_cn": "他去医院看病了。",
+          "a_vn": "Anh ấy đi bệnh viện khám bệnh."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "医生，我病了。",
+          "pinyin": "Yīshēng, wǒ bìng le."
+        },
+        {
+          "speaker": "胡医生",
+          "cn": "我看看。你觉得怎么样？",
+          "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我很冷。",
+          "pinyin": "Wǒ hěn lěng."
+        },
+        {
+          "speaker": "胡医生",
+          "cn": "好的，吃一点儿药，今天休息半天吧。",
+          "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàn tiān ba."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "好的。",
+          "pinyin": "Hǎo de."
+        },
+        {
+          "speaker": "胡医生",
+          "cn": "回家后再喝些热水。",
+          "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ."
+        }
+      ],
+      "translation_vn": "Dương Đồng Lạc: Bác sĩ ơi, tôi bị ốm rồi.\nBác sĩ Hồ: Để tôi xem nào. Anh thấy thế nào?\nDương Đồng Lạc: Tôi thấy lạnh lắm.\nBác sĩ Hồ: Được rồi, uống một ít thuốc, hôm nay nghỉ nửa ngày nhé.\nDương Đồng Lạc: Vâng ạ.\nBác sĩ Hồ: Về nhà rồi uống thêm ít nước ấm nhé.",
+      "audio_dialogue": "12-5.mp3",
+      "audio_vocab": "12-6.mp3",
+      "questions": [
+        {
+          "q_cn": "杨同乐觉得自己怎么样？",
+          "q_vn": "Dương Đồng Lạc thấy mình thế nào?",
+          "a_cn": "他觉得很冷，他病了。",
+          "a_vn": "Anh ấy thấy lạnh lắm, anh ấy bị ốm."
+        },
+        {
+          "q_cn": "医生让杨同乐今天做什么？",
+          "q_vn": "Bác sĩ bảo Dương Đồng Lạc hôm nay làm gì?",
+          "a_cn": "医生让他吃一点儿药，休息半天。",
+          "a_vn": "Bác sĩ bảo anh ấy uống một ít thuốc, nghỉ nửa ngày."
+        },
+        {
+          "q_cn": "医生让杨同乐回家后做什么？",
+          "q_vn": "Bác sĩ bảo Dương Đồng Lạc về nhà rồi làm gì?",
+          "a_cn": "回家后再喝些热水。",
+          "a_vn": "Về nhà rồi uống thêm ít nước ấm."
+        }
+      ]
+    }
+  ]
+}

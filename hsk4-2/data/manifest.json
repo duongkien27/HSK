@@ -1,0 +1,226 @@
+{
+  "lessons": [
+    {
+      "id": 11,
+      "title_cn": "活到老学到老",
+      "title_pinyin": "",
+      "title_vn": "Sống đến già, học đến già",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề như giáo dục suốt đời, dạy học trực tuyến, học qua mạng.",
+        "Có thể trình bày bằng lời hoặc văn bản về ý nghĩa của giáo dục suốt đời và học tập qua mạng.",
+        "Hiểu được quan niệm giáo dục của người Trung Quốc."
+      ],
+      "vocabCount": 41,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 12,
+      "title_cn": "幸福的家庭",
+      "title_pinyin": "",
+      "title_vn": "Gia đình hạnh phúc",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các chủ đề liên quan đến gia đình hạnh phúc.",
+        "Có thể trình bày bằng lời hoặc bằng văn bản câu chuyện cuộc sống của một gia đình hạnh phúc.",
+        "Hiểu được đặc điểm văn hóa tình thân của người Trung Quốc."
+      ],
+      "vocabCount": 43,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 13,
+      "title_cn": "美好的日子",
+      "title_pinyin": "",
+      "title_vn": "Những ngày tháng tươi đẹp",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các chủ đề liên quan đến đời sống ngày lễ.",
+        "Có thể trình bày bằng lời hoặc văn bản về đặc điểm ngày lễ, hoạt động ngày lễ.",
+        "Hiểu được nội hàm văn hóa phía sau sự coi trọng đặc biệt của người Trung Quốc đối với các ngày lễ truyền thống."
+      ],
+      "vocabCount": 43,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 14,
+      "title_cn": "合适才买",
+      "title_pinyin": "",
+      "title_vn": "Phù hợp mới mua",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các thông tin liên quan đến giảm giá, so sánh hàng hóa khi mua sắm trực tiếp.",
+        "Có thể trình bày bằng lời hoặc văn bản về nguyện vọng mua hàng.",
+        "Hiểu được quan niệm tiêu dùng của người Trung Quốc."
+      ],
+      "vocabCount": 41,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 15,
+      "title_cn": "我去应聘了",
+      "title_pinyin": "",
+      "title_vn": "Tôi đã đi ứng tuyển",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các thông tin về ứng tuyển, phỏng vấn, thực tập.",
+        "Có thể trình bày bằng lời hoặc văn bản về kinh nghiệm xin việc của bản thân.",
+        "Hiểu được tình hình và ý nghĩa của việc thực tập đối với sinh viên đại học Trung Quốc."
+      ],
+      "vocabCount": 37,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 16,
+      "title_cn": "计划赶不上变化",
+      "title_pinyin": "",
+      "title_vn": "Kế hoạch không theo kịp sự thay đổi",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về kế hoạch và sự thay đổi trong cuộc sống và công việc.",
+        "Có thể trình bày bằng lời hoặc văn bản về cách mình lập kế hoạch và điều chỉnh kế hoạch.",
+        "Hiểu được những quan điểm khác nhau của mọi người về việc lập kế hoạch và cách ứng phó với sự thay đổi."
+      ],
+      "vocabCount": 41,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 17,
+      "title_cn": "运动让我更健康",
+      "title_pinyin": "",
+      "title_vn": "Vận động giúp tôi khỏe mạnh hơn",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các phương pháp rèn luyện thân thể, thói quen tập luyện.",
+        "Có thể trình bày bằng lời hoặc văn bản về kinh nghiệm rèn luyện thân thể và môn thể thao yêu thích của bản thân.",
+        "Hiểu được sự phát triển và ảnh hưởng của bóng bàn ở Trung Quốc."
+      ],
+      "vocabCount": 41,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 18,
+      "title_cn": "科技改变生活",
+      "title_pinyin": "",
+      "title_vn": "Công nghệ thay đổi cuộc sống",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề ứng dụng công nghệ mới, sự tiến bộ khoa học kỹ thuật làm thay đổi cuộc sống.",
+        "Có thể trình bày bằng lời hoặc bằng văn bản về cách quay video ngắn, quan điểm đối với video ngắn.",
+        "Hiểu được các hình thái kinh tế mới của Trung Quốc như xe đạp chia sẻ, video ngắn, kinh tế dịch vụ tận nhà."
+      ],
+      "vocabCount": 39,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 19,
+      "title_cn": "他们都很棒",
+      "title_pinyin": "",
+      "title_vn": "Họ đều rất tuyệt",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề văn học, nghệ thuật.",
+        "Có thể giới thiệu bằng lời nói hoặc văn bản về một tác phẩm hoặc một loại hình nghệ thuật.",
+        "Hiểu biết về một trong những tinh hoa văn hóa Trung Quốc - Kinh kịch."
+      ],
+      "vocabCount": 40,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 20,
+      "title_cn": "看不完也读不完",
+      "title_pinyin": "",
+      "title_vn": "Xem không hết, đọc cũng không hết",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề đọc sách và du lịch.",
+        "Có thể trình bày bằng lời nói hoặc văn bản về đặc điểm của một địa điểm du lịch.",
+        "Hiểu biết cách du lịch tại Trung Quốc, trải nghiệm văn hóa Trung Quốc."
+      ],
+      "vocabCount": 41,
+      "grammarCount": 4,
+      "textsCount": 4
+    }
+  ],
+  "pos_table": [
+    {
+      "pos_cn": "名词",
+      "pos_vn": "Danh từ",
+      "abbr": "dt."
+    },
+    {
+      "pos_cn": "动词",
+      "pos_vn": "Động từ",
+      "abbr": "dgt."
+    },
+    {
+      "pos_cn": "形容词",
+      "pos_vn": "Tính từ",
+      "abbr": "tt."
+    },
+    {
+      "pos_cn": "代词",
+      "pos_vn": "Đại từ",
+      "abbr": "đt."
+    },
+    {
+      "pos_cn": "副词",
+      "pos_vn": "Phó từ",
+      "abbr": "phó."
+    },
+    {
+      "pos_cn": "介词",
+      "pos_vn": "Giới từ",
+      "abbr": "giới."
+    },
+    {
+      "pos_cn": "连词",
+      "pos_vn": "Liên từ",
+      "abbr": "liên."
+    },
+    {
+      "pos_cn": "助词",
+      "pos_vn": "Trợ từ",
+      "abbr": "trợ."
+    },
+    {
+      "pos_cn": "数词",
+      "pos_vn": "Từ chỉ số đếm",
+      "abbr": "số."
+    },
+    {
+      "pos_cn": "量词",
+      "pos_vn": "Lượng từ",
+      "abbr": "lượng."
+    },
+    {
+      "pos_cn": "数量词",
+      "pos_vn": "Từ chỉ số lượng",
+      "abbr": "sl."
+    },
+    {
+      "pos_cn": "叹词",
+      "pos_vn": "Từ cảm thán",
+      "abbr": "ct."
+    },
+    {
+      "pos_cn": "拟声词",
+      "pos_vn": "Từ tượng thanh",
+      "abbr": "tượng."
+    },
+    {
+      "pos_cn": "能愿动词",
+      "pos_vn": "Động từ năng nguyện",
+      "abbr": "đtnn."
+    },
+    {
+      "pos_cn": "前缀",
+      "pos_vn": "Tiền tố",
+      "abbr": "ttố."
+    },
+    {
+      "pos_cn": "后缀",
+      "pos_vn": "Hậu tố",
+      "abbr": "htố."
+    }
+  ]
+}

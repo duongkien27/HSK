@@ -1,0 +1,616 @@
+{
+  "vocab": [
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "pos": "tt.",
+      "vn": "xấu, hỏng",
+      "examples": [
+        {
+          "cn": "我的电脑坏了。",
+          "pinyin": "Wǒ de diànnǎo huài le.",
+          "vn": "Máy tính của tôi bị hỏng rồi."
+        },
+        {
+          "cn": "他不是坏人。",
+          "pinyin": "Tā bú shì huài rén.",
+          "vn": "Anh ấy không phải người xấu."
+        },
+        {
+          "cn": "这个苹果坏了。",
+          "pinyin": "Zhège píngguǒ huài le.",
+          "vn": "Quả táo này bị hỏng rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "pos": "dt.",
+      "vn": "bên cạnh",
+      "examples": [
+        {
+          "cn": "我家旁边有一个公园。",
+          "pinyin": "Wǒ jiā pángbiān yǒu yí ge gōngyuán.",
+          "vn": "Bên cạnh nhà tôi có một công viên."
+        },
+        {
+          "cn": "请坐在我旁边。",
+          "pinyin": "Qǐng zuò zài wǒ pángbiān.",
+          "vn": "Xin ngồi bên cạnh tôi."
+        },
+        {
+          "cn": "商店旁边是银行。",
+          "pinyin": "Shāngdiàn pángbiān shì yínháng.",
+          "vn": "Bên cạnh cửa hàng là ngân hàng."
+        }
+      ]
+    },
+    {
+      "hanzi": "男孩儿",
+      "pinyin": "nánháir",
+      "pos": "dt.",
+      "vn": "con trai, cậu bé",
+      "examples": [
+        {
+          "cn": "那个男孩儿是我弟弟。",
+          "pinyin": "Nàge nánháir shì wǒ dìdi.",
+          "vn": "Cậu bé đó là em trai tôi."
+        },
+        {
+          "cn": "这个男孩儿很聪明。",
+          "pinyin": "Zhège nánháir hěn cōngming.",
+          "vn": "Cậu bé này rất thông minh."
+        },
+        {
+          "cn": "男孩儿们在外面踢足球。",
+          "pinyin": "Nánháirmen zài wàimiàn tī zúqiú.",
+          "vn": "Các cậu bé đang đá bóng bên ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "pos": "dt.",
+      "vn": "như thế này",
+      "examples": [
+        {
+          "cn": "你不应该这样做。",
+          "pinyin": "Nǐ bù yīnggāi zhèyàng zuò.",
+          "vn": "Bạn không nên làm như thế này."
+        },
+        {
+          "cn": "这样写对吗?",
+          "pinyin": "Zhèyàng xiě duì ma?",
+          "vn": "Viết như thế này có đúng không?"
+        },
+        {
+          "cn": "别这样说话。",
+          "pinyin": "Bié zhèyàng shuōhuà.",
+          "vn": "Đừng nói chuyện như thế này."
+        }
+      ]
+    },
+    {
+      "hanzi": "个子",
+      "pinyin": "gèzi",
+      "pos": "dt.",
+      "vn": "chiều cao",
+      "examples": [
+        {
+          "cn": "他的个子很高。",
+          "pinyin": "Tā de gèzi hěn gāo.",
+          "vn": "Anh ấy cao."
+        },
+        {
+          "cn": "我哥哥个子比我高。",
+          "pinyin": "Wǒ gēge gèzi bǐ wǒ gāo.",
+          "vn": "Anh trai tôi cao hơn tôi."
+        },
+        {
+          "cn": "这个男孩儿个子不高。",
+          "pinyin": "Zhège nánháir gèzi bù gāo.",
+          "vn": "Cậu bé này không cao."
+        }
+      ]
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "pos": "dt.",
+      "vn": "như thế, vậy",
+      "examples": [
+        {
+          "cn": "你为什么那么高兴?",
+          "pinyin": "Nǐ wèishénme nàme gāoxìng?",
+          "vn": "Sao bạn vui vậy?"
+        },
+        {
+          "cn": "这个菜那么好吃。",
+          "pinyin": "Zhège cài nàme hǎochī.",
+          "vn": "Món này ngon như thế."
+        },
+        {
+          "cn": "别那么说。",
+          "pinyin": "Bié nàme shuō.",
+          "vn": "Đừng nói như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "pos": "tt.",
+      "vn": "cao",
+      "examples": [
+        {
+          "cn": "他个子很高。",
+          "pinyin": "Tā gèzi hěn gāo.",
+          "vn": "Anh ấy rất cao."
+        },
+        {
+          "cn": "这座楼很高。",
+          "pinyin": "Zhè zuò lóu hěn gāo.",
+          "vn": "Tòa nhà này rất cao."
+        },
+        {
+          "cn": "这个价钱太高了。",
+          "pinyin": "Zhège jiàqián tài gāo le.",
+          "vn": "Giá này quá cao."
+        }
+      ]
+    },
+    {
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "pos": "dt.",
+      "vn": "cửa ra vào, cổng",
+      "examples": [
+        {
+          "cn": "我在门口等你。",
+          "pinyin": "Wǒ zài ménkǒu děng nǐ.",
+          "vn": "Tôi đợi bạn ở cửa."
+        },
+        {
+          "cn": "他站在门口。",
+          "pinyin": "Tā zhàn zài ménkǒu.",
+          "vn": "Anh ấy đứng ở cửa."
+        },
+        {
+          "cn": "门口有一辆自行车。",
+          "pinyin": "Ménkǒu yǒu yí liàng zìxíngchē.",
+          "vn": "Trước cửa có một chiếc xe đạp."
+        }
+      ]
+    },
+    {
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "pos": "dt.",
+      "vn": "cà phê",
+      "examples": [
+        {
+          "cn": "我每天早上喝一杯咖啡。",
+          "pinyin": "Wǒ měitiān zǎoshang hē yì bēi kāfēi.",
+          "vn": "Mỗi sáng tôi uống một tách cà phê."
+        },
+        {
+          "cn": "你想喝咖啡还是茶?",
+          "pinyin": "Nǐ xiǎng hē kāfēi háishi chá?",
+          "vn": "Bạn muốn uống cà phê hay trà?"
+        },
+        {
+          "cn": "这家店的咖啡很好喝。",
+          "pinyin": "Zhè jiā diàn de kāfēi hěn hǎohē.",
+          "vn": "Cà phê của quán này rất ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "pos": "dgt.",
+      "vn": "cách, cách xa",
+      "examples": [
+        {
+          "cn": "我家离学校很近。",
+          "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+          "vn": "Nhà tôi cách trường rất gần."
+        },
+        {
+          "cn": "这儿离公司远吗?",
+          "pinyin": "Zhèr lí gōngsī yuǎn ma?",
+          "vn": "Từ đây đến công ty có xa không?"
+        },
+        {
+          "cn": "现在离上课还有十分钟。",
+          "pinyin": "Xiànzài lí shàngkè hái yǒu shí fēnzhōng.",
+          "vn": "Bây giờ còn mười phút nữa là đến giờ học."
+        }
+      ]
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "pos": "tt.",
+      "vn": "gần",
+      "examples": [
+        {
+          "cn": "超市离这儿很近。",
+          "pinyin": "Chāoshì lí zhèr hěn jìn.",
+          "vn": "Siêu thị cách đây rất gần."
+        },
+        {
+          "cn": "学校离我家很近。",
+          "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+          "vn": "Trường cách nhà tôi rất gần."
+        },
+        {
+          "cn": "医院很近,走路就到了。",
+          "pinyin": "Yīyuàn hěn jìn, zǒulù jiù dào le.",
+          "vn": "Bệnh viện rất gần, đi bộ là tới."
+        }
+      ]
+    },
+    {
+      "hanzi": "走路",
+      "pinyin": "zǒulù",
+      "pos": "dgt.",
+      "vn": "đi bộ",
+      "examples": [
+        {
+          "cn": "我每天走路上班。",
+          "pinyin": "Wǒ měitiān zǒulù shàngbān.",
+          "vn": "Tôi đi bộ đi làm mỗi ngày."
+        },
+        {
+          "cn": "从这儿到学校走路要十分钟。",
+          "pinyin": "Cóng zhèr dào xuéxiào zǒulù yào shí fēnzhōng.",
+          "vn": "Từ đây đến trường đi bộ mất mười phút."
+        },
+        {
+          "cn": "他走路走得很慢。",
+          "pinyin": "Tā zǒulù zǒu de hěn màn.",
+          "vn": "Anh ấy đi bộ rất chậm."
+        }
+      ]
+    },
+    {
+      "hanzi": "周",
+      "pinyin": "zhōu",
+      "pos": "dt.",
+      "vn": "tuần",
+      "examples": [
+        {
+          "cn": "这周我很忙。",
+          "pinyin": "Zhè zhōu wǒ hěn máng.",
+          "vn": "Tuần này tôi rất bận."
+        },
+        {
+          "cn": "下周我们去旅游。",
+          "pinyin": "Xià zhōu wǒmen qù lǚyóu.",
+          "vn": "Tuần sau chúng tôi đi du lịch."
+        },
+        {
+          "cn": "一周有七天。",
+          "pinyin": "Yì zhōu yǒu qī tiān.",
+          "vn": "Một tuần có bảy ngày."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "比较句 (3) (Câu so sánh (3))",
+      "explanation_vn": "Bài này học cách dùng \"没有\" để biểu thị câu so sánh, mang ý nghĩa \"không bằng\", \"không kịp\". Cấu trúc cơ bản: A没有B + tính từ/cụm tính từ. Trước tính từ có thể thêm \"这么\" hoặc \"那么\" để chỉ mức độ cao hơn của B. Hình thức khẳng định của \"没有\" là \"有\", thường được dùng trong câu nghi vấn so sánh. Lưu ý: \"这么/那么\" đặt trước tính từ để nhấn mạnh mức độ của B (这么: cái gần, đang nói ngay lúc này; 那么: cái xa hơn, đã nhắc tới trước đó), có thể lược bỏ. Câu \"没有\" cũng không dùng \"很\" trước tính từ, giống câu \"比\".",
+      "examples": [
+        {
+          "cn": "儿子的个子没有他那么高。",
+          "pinyin": "Érzi de gèzi méiyǒu tā nàme gāo.",
+          "vn": "Con trai không cao bằng anh ấy."
+        },
+        {
+          "cn": "昨天没有今天这么冷。",
+          "pinyin": "Zuótiān méiyǒu jīntiān zhème lěng.",
+          "vn": "Hôm qua không lạnh bằng hôm nay."
+        },
+        {
+          "cn": "这块手表没有那块好看。",
+          "pinyin": "Zhè kuài shǒubiǎo méiyǒu nà kuài hǎokàn.",
+          "vn": "Chiếc đồng hồ này không đẹp bằng chiếc kia."
+        },
+        {
+          "cn": "妹妹有姐姐高吗？",
+          "pinyin": "Mèimei yǒu jiějie gāo ma?",
+          "vn": "Em gái có cao bằng chị không?"
+        },
+        {
+          "cn": "那件衣服有这件好看吗？",
+          "pinyin": "Nà jiàn yīfu yǒu zhè jiàn hǎokàn ma?",
+          "vn": "Chiếc áo kia có đẹp bằng chiếc này không?"
+        }
+      ]
+    },
+    {
+      "title": "动词 \"离\" (Động từ \"离\")",
+      "explanation_vn": "Động từ \"离\" được dùng để biểu thị khoảng cách về không gian hoặc thời gian. Cấu trúc cơ bản: A 离 B…… Lưu ý về cấu trúc thời gian: (现在)离 + mốc thời gian + 还有 + khoảng thời gian, nghĩa là \"còn bao lâu nữa thì đến mốc đó\" (现在离我的生日还有三天). Tính từ 远/近 luôn đứng ở cuối câu, vị ngữ là tính từ nên không dùng \"是\".",
+      "examples": [
+        {
+          "cn": "咖啡店离这儿有点儿远。",
+          "pinyin": "Kāfēidiàn lí zhèr yǒudiǎnr yuǎn.",
+          "vn": "Quán cà phê cách đây hơi xa."
+        },
+        {
+          "cn": "学校离医院不远。",
+          "pinyin": "Xuéxiào lí yīyuàn bù yuǎn.",
+          "vn": "Trường học cách bệnh viện không xa."
+        },
+        {
+          "cn": "现在离我的生日还有三天。",
+          "pinyin": "Xiànzài lí wǒ de shēngrì hái yǒu sān tiān.",
+          "vn": "Bây giờ còn ba ngày nữa là đến sinh nhật mình."
+        }
+      ]
+    },
+    {
+      "title": "时量补语 (1) (Bổ ngữ thời lượng (1))",
+      "explanation_vn": "Từ ngữ biểu thị khoảng thời gian được đặt sau động từ làm bổ ngữ thời lượng để miêu tả thời gian mà hành động hoặc trạng thái diễn ra. Cấu trúc cơ bản: Chủ ngữ + động từ + bổ ngữ thời lượng. Khi sau động từ có tân ngữ, vị trí tân ngữ có hai trường hợp: nếu là danh từ chỉ sự vật, thường đặt sau bổ ngữ thời lượng; nếu là từ xưng hô hoặc đại từ, thường đặt trước bổ ngữ thời lượng. Khi động từ có tân ngữ cũng có thể lặp lại động từ rồi mới thêm bổ ngữ thời lượng; nếu động từ là từ li hợp, cần lặp lại từ tố mang tính động từ trước khi thêm bổ ngữ thời lượng. Khi sau động từ có \"了\" và cuối câu cũng có trợ từ ngữ khí \"了\", điều đó biểu thị hành động vẫn đang tiếp diễn. Lưu ý thêm: khi sau động từ có \"了\" mà cuối câu cũng có trợ từ ngữ khí \"了\", điều đó cho biết hành động vẫn đang tiếp diễn đến hiện tại (他写了半个小时汉字了 = đã viết được nửa tiếng và vẫn đang viết), khác với câu chỉ có một \"了\" ở cuối cụm (việc đã xong hẳn).",
+      "examples": [
+        {
+          "cn": "我看了一个晚上电视。",
+          "pinyin": "Wǒ kànle yí gè wǎnshang diànshì.",
+          "vn": "Tôi xem TV cả một buổi tối."
+        },
+        {
+          "cn": "他们学了两年。",
+          "pinyin": "Tāmen xuéle liǎng nián.",
+          "vn": "Họ đã học hai năm."
+        },
+        {
+          "cn": "我找了陈天中二十多分钟。",
+          "pinyin": "Wǒ zhǎole Chén Tiānzhōng èrshí duō fēnzhōng.",
+          "vn": "Tôi tìm Trần Thiên Trung hơn 20 phút."
+        },
+        {
+          "cn": "他们学中文学了两年。",
+          "pinyin": "Tāmen xué Zhōngwén xuéle liǎng nián.",
+          "vn": "Họ học tiếng Trung hai năm."
+        },
+        {
+          "cn": "安妮游泳游了一个下午。",
+          "pinyin": "Ānnī yóuyǒng yóule yí gè xiàwǔ.",
+          "vn": "Annie bơi cả một buổi chiều."
+        },
+        {
+          "cn": "他写了半个小时汉字了。（他现在还在写汉字。）",
+          "pinyin": "Tā xiěle bàn gè xiǎoshí Hànzì le. (Tā xiànzài hái zài xiě Hànzì.)",
+          "vn": "Anh ấy viết chữ Hán được nửa tiếng rồi (vẫn đang viết)."
+        },
+        {
+          "cn": "陈天中跑步跑了两个小时了。（陈天中还在跑步。）",
+          "pinyin": "Chén Tiānzhōng pǎobù pǎole liǎng gè xiǎoshí le. (Chén Tiānzhōng hái zài pǎobù.)",
+          "vn": "Trần Thiên Trung chạy bộ được hai tiếng rồi (vẫn đang chạy)."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "儿子的裤子坏了，我们给他买条新的吧。",
+          "pinyin": "Érzi de kùzi huài le, wǒmen gěi tā mǎi tiáo xīn de ba."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "好啊。",
+          "pinyin": "Hǎo a."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "你看这条黑色的怎么样？",
+          "pinyin": "Nǐ kàn zhè tiáo hēisè de zěnmeyàng?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "没有你上次买的那条好看。",
+          "pinyin": "Méiyǒu nǐ shàng cì mǎi de nà tiáo hǎokàn."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！",
+          "pinyin": "Pángbiān nàge nánháir jiù chuānle zhèyàng de kùzi, wǒ juéde hěn hǎokàn a!"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "儿子的个子没有他那么高，穿上就不会太好看。",
+          "pinyin": "Érzi de gèzi méiyǒu tā nàme gāo, chuānshang jiù bú huì tài hǎokàn."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "好吧，我们再去那边看看。",
+          "pinyin": "Hǎo ba, wǒmen zài qù nàbian kànkan."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Quần của con trai bị rách rồi, chúng ta mua cho con một chiếc mới đi.\nLưu Minh: Nhất trí nhé.\nVương Nhất Tuyết: Anh xem chiếc màu đen này thế nào?\nLưu Minh: Không đẹp bằng chiếc mà em đã mua lần trước.\nVương Nhất Tuyết: Cậu bé bên cạnh đang mặc kiểu quần này đấy, em thấy rất đẹp mà!\nLưu Minh: Con trai chúng ta không cao bằng cậu bé đó, mặc vào có thể không đẹp được đâu.\nVương Nhất Tuyết: Vâng, chúng ta qua bên kia xem thêm nhé.",
+      "audio_dialogue": "9-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "9-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "他们想给儿子买什么？",
+          "q_vn": "Họ muốn mua gì cho con trai?",
+          "a_cn": "他们想给儿子买条新裤子。",
+          "a_vn": "Họ muốn mua cho con trai một chiếc quần mới."
+        },
+        {
+          "q_cn": "王一雪觉得那条黑色裤子怎么样？",
+          "q_vn": "Vương Nhất Tuyết thấy chiếc quần màu đen đó thế nào?",
+          "a_cn": "她觉得很好看。",
+          "a_vn": "Cô ấy thấy rất đẹp."
+        },
+        {
+          "q_cn": "刘明为什么觉得儿子穿上不会好看？",
+          "q_vn": "Vì sao Lưu Minh cho rằng con trai mặc vào sẽ không đẹp?",
+          "a_cn": "因为儿子的个子没有旁边那个男孩儿那么高。",
+          "a_vn": "Vì con trai không cao bằng cậu bé bên cạnh đó."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "门口有家奶茶店。你想喝杯奶茶吗？",
+          "pinyin": "Ménkǒu yǒu jiā nǎichádiàn. Nǐ xiǎng hē bēi nǎichá ma?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "我想喝咖啡，还是去咖啡店吧。",
+          "pinyin": "Wǒ xiǎng hē kāfēi, háishi qù kāfēidiàn ba."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "咖啡店离这儿有点儿远。",
+          "pinyin": "Kāfēidiàn lí zhèr yǒudiǎnr yuǎn."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "没关系，那家店的咖啡很好喝。",
+          "pinyin": "Méi guānxi, nà jiā diàn de kāfēi hěn hǎohē."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "那你等一下，我去买杯奶茶。",
+          "pinyin": "Nà nǐ děng yíxià, wǒ qù mǎi bēi nǎichá."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "你不想喝咖啡吗？",
+          "pinyin": "Nǐ bù xiǎng hē kāfēi ma?"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "喝了咖啡，晚上就别想睡觉了。",
+          "pinyin": "Hēle kāfēi, wǎnshang jiù bié xiǎng shuìjiào le."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Trước cửa có quán trà sữa. Anh có muốn uống trà sữa không?\nLưu Minh: Anh muốn uống cà phê, hay đến quán cà phê đi.\nVương Nhất Tuyết: Quán cà phê cách chỗ này hơi xa.\nLưu Minh: Không sao đâu, cà phê ở quán đó rất ngon.\nVương Nhất Tuyết: Vậy anh đợi một lát, em đi mua một cốc trà sữa.\nLưu Minh: Em không muốn uống cà phê sao?\nVương Nhất Tuyết: Uống cà phê thì buổi tối khó ngủ mất.",
+      "audio_dialogue": "9-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "9-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "门口有什么店？",
+          "q_vn": "Trước cửa có quán gì?",
+          "a_cn": "门口有家奶茶店。",
+          "a_vn": "Trước cửa có một quán trà sữa."
+        },
+        {
+          "q_cn": "刘明想喝什么？",
+          "q_vn": "Lưu Minh muốn uống gì?",
+          "a_cn": "他想喝咖啡。",
+          "a_vn": "Anh ấy muốn uống cà phê."
+        },
+        {
+          "q_cn": "王一雪为什么去买奶茶而不喝咖啡？",
+          "q_vn": "Vì sao Vương Nhất Tuyết đi mua trà sữa mà không uống cà phê?",
+          "a_cn": "因为喝了咖啡，晚上就别想睡觉了。",
+          "a_vn": "Vì uống cà phê thì tối sẽ khó ngủ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "我们打车回去吧。",
+          "pinyin": "Wǒmen dǎchē huíqù ba."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "这里离家很近，还是走路吧。",
+          "pinyin": "Zhèlǐ lí jiā hěn jìn, háishi zǒulù ba."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "要走多长时间？",
+          "pinyin": "Yào zǒu duō cháng shíjiān?"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "走半个多小时就到了。",
+          "pinyin": "Zǒu bàn gè duō xiǎoshí jiù dào le."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "好的。每天上下班都坐车，今天运动运动吧。",
+          "pinyin": "Hǎo de. Měitiān shàngxià bān dōu zuò chē, jīntiān yùndòng yùndòng ba."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Chúng ta bắt taxi về nhé.\nVương Nhất Tuyết: Chỗ này cách nhà mình rất gần, hay là đi bộ về đi.\nLưu Minh: Đi bộ mất bao lâu vậy?\nVương Nhất Tuyết: Đi bộ hơn nửa tiếng thì sẽ tới.\nLưu Minh: Được rồi. Hàng ngày anh đi làm bằng ô tô, hôm nay vận động một chút vậy.",
+      "audio_dialogue": "9-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "9-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明想怎么回去？",
+          "q_vn": "Lưu Minh muốn về bằng cách nào?",
+          "a_cn": "他想打车回去。",
+          "a_vn": "Anh ấy muốn bắt taxi về."
+        },
+        {
+          "q_cn": "走路回家要多长时间？",
+          "q_vn": "Đi bộ về nhà mất bao lâu?",
+          "a_cn": "走半个多小时就到了。",
+          "a_vn": "Đi hơn nửa tiếng thì sẽ tới."
+        },
+        {
+          "q_cn": "他们为什么今天决定走路回家？",
+          "q_vn": "Vì sao hôm nay họ quyết định đi bộ về nhà?",
+          "a_cn": "因为每天上下班都坐车，今天想运动运动。",
+          "a_vn": "Vì hàng ngày đi làm đều đi xe, hôm nay muốn vận động một chút."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "这周刘明休息，我下班后跟他去了一家商店。商店里边的衣服没有大商场里的好看。我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。因为想运动运动，所以喝完东西，我们就走回家了。",
+          "pinyin": "Zhè zhōu Liú Míng xiūxi, wǒ xiàbān hòu gēn tā qùle yì jiā shāngdiàn. Shāngdiàn lǐbian de yīfu méiyǒu dà shāngchǎng lǐ de hǎokàn. Wǒmen méiyǒu mǎidào xǐhuan de yīfu, cóng shāngdiàn chūlái jiù dào kāfēidiàn zuòle zuò. Yīnwèi xiǎng yùndòng yùndòng, suǒyǐ hēwán dōngxi, wǒmen jiù zǒuhuí jiā le."
+        }
+      ],
+      "translation_vn": "Tuần này, Lưu Minh được nghỉ, sau giờ làm tôi đã đi cùng anh ấy đến một cửa hàng. Quần áo trong cửa hàng đó không đẹp bằng quần áo trong trung tâm thương mại. Chúng tôi không mua được quần áo nào mình thích, vì vậy sau khi rời cửa hàng, chúng tôi đến quán cà phê ngồi một lúc. Vì muốn vận động một chút, nên sau khi uống xong cà phê chúng tôi đã đi bộ về nhà.",
+      "audio_dialogue": "9-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "9-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "这周谁休息？",
+          "q_vn": "Tuần này ai được nghỉ?",
+          "a_cn": "这周刘明休息。",
+          "a_vn": "Tuần này Lưu Minh được nghỉ."
+        },
+        {
+          "q_cn": "商店里的衣服怎么样？",
+          "q_vn": "Quần áo trong cửa hàng đó thế nào?",
+          "a_cn": "商店里边的衣服没有大商场里的好看。",
+          "a_vn": "Quần áo trong cửa hàng đó không đẹp bằng quần áo trong trung tâm thương mại."
+        },
+        {
+          "q_cn": "他们为什么走回家？",
+          "q_vn": "Vì sao họ đi bộ về nhà?",
+          "a_cn": "因为想运动运动，所以走回家了。",
+          "a_vn": "Vì muốn vận động một chút nên họ đã đi bộ về nhà."
+        }
+      ]
+    }
+  ]
+}

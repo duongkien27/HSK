@@ -1,0 +1,1248 @@
+{
+  "vocab": [
+    {
+      "hanzi": "话剧",
+      "pinyin": "huàjù",
+      "pos": "dt.",
+      "vn": "kịch nói",
+      "examples": [
+        {
+          "cn": "这部话剧非常精彩。",
+          "pinyin": "Zhè bù huàjù fēicháng jīngcǎi.",
+          "vn": "Vở kịch nói này rất đặc sắc."
+        },
+        {
+          "cn": "他是话剧演员。",
+          "pinyin": "Tā shì huàjù yǎnyuán.",
+          "vn": "Anh ấy là diễn viên kịch nói."
+        },
+        {
+          "cn": "我们学校有话剧社。",
+          "pinyin": "Wǒmen xuéxiào yǒu huàjù shè.",
+          "vn": "Trường chúng tôi có câu lạc bộ kịch nói."
+        }
+      ]
+    },
+    {
+      "hanzi": "排",
+      "pinyin": "pái",
+      "pos": "dgt.",
+      "vn": "tập, diễn tập, xếp",
+      "examples": [
+        {
+          "cn": "他们正在排一个新节目。",
+          "pinyin": "Tāmen zhèngzài pái yí gè xīn jiémù.",
+          "vn": "Họ đang tập một tiết mục mới."
+        },
+        {
+          "cn": "节目还没排好。",
+          "pinyin": "Jiémù hái méi pái hǎo.",
+          "vn": "Tiết mục vẫn chưa tập xong."
+        },
+        {
+          "cn": "我们每天下午排练。",
+          "pinyin": "Wǒmen měitiān xiàwǔ páiliàn.",
+          "vn": "Chúng tôi tập luyện mỗi buổi chiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "艺术",
+      "pinyin": "yìshù",
+      "pos": "dt.",
+      "vn": "nghệ thuật",
+      "examples": [
+        {
+          "cn": "她很喜欢艺术。",
+          "pinyin": "Tā hěn xǐhuan yìshù.",
+          "vn": "Cô ấy rất yêu thích nghệ thuật."
+        },
+        {
+          "cn": "这是一种传统艺术。",
+          "pinyin": "Zhè shì yì zhǒng chuántǒng yìshù.",
+          "vn": "Đây là một loại nghệ thuật truyền thống."
+        },
+        {
+          "cn": "他学的是艺术专业。",
+          "pinyin": "Tā xué de shì yìshù zhuānyè.",
+          "vn": "Anh ấy học chuyên ngành nghệ thuật."
+        }
+      ]
+    },
+    {
+      "hanzi": "内心",
+      "pinyin": "nèixīn",
+      "pos": "dt.",
+      "vn": "nội tâm, trong lòng",
+      "examples": [
+        {
+          "cn": "他内心很紧张。",
+          "pinyin": "Tā nèixīn hěn jǐnzhāng.",
+          "vn": "Trong lòng anh ấy rất căng thẳng."
+        },
+        {
+          "cn": "我内心很感动。",
+          "pinyin": "Wǒ nèixīn hěn gǎndòng.",
+          "vn": "Trong lòng tôi rất cảm động."
+        },
+        {
+          "cn": "她把内心的想法说了出来。",
+          "pinyin": "Tā bǎ nèixīn de xiǎngfǎ shuōle chūlái.",
+          "vn": "Cô ấy đã nói ra suy nghĩ trong lòng."
+        }
+      ]
+    },
+    {
+      "hanzi": "自信",
+      "pinyin": "zìxìn",
+      "pos": "tt./dt./dgt.",
+      "vn": "tự tin",
+      "examples": [
+        {
+          "cn": "他是一个很自信的人。",
+          "pinyin": "Tā shì yí gè hěn zìxìn de rén.",
+          "vn": "Anh ấy là một người rất tự tin."
+        },
+        {
+          "cn": "你要对自己自信一些。",
+          "pinyin": "Nǐ yào duì zìjǐ zìxìn yìxiē.",
+          "vn": "Bạn nên tự tin hơn vào bản thân."
+        },
+        {
+          "cn": "她的自信来自努力。",
+          "pinyin": "Tā de zìxìn láizì nǔlì.",
+          "vn": "Sự tự tin của cô ấy đến từ nỗ lực."
+        }
+      ]
+    },
+    {
+      "hanzi": "少年",
+      "pinyin": "shàonián",
+      "pos": "dt.",
+      "vn": "thiếu niên",
+      "examples": [
+        {
+          "cn": "他还是个少年。",
+          "pinyin": "Tā hái shì gè shàonián.",
+          "vn": "Anh ấy vẫn còn là một thiếu niên."
+        },
+        {
+          "cn": "这是一部关于少年的电影。",
+          "pinyin": "Zhè shì yí bù guānyú shàonián de diànyǐng.",
+          "vn": "Đây là một bộ phim về thiếu niên."
+        },
+        {
+          "cn": "少年时期很重要。",
+          "pinyin": "Shàonián shíqī hěn zhòngyào.",
+          "vn": "Thời kỳ thiếu niên rất quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "歌手",
+      "pinyin": "gēshǒu",
+      "pos": "dt.",
+      "vn": "ca sĩ",
+      "examples": [
+        {
+          "cn": "他是一位著名歌手。",
+          "pinyin": "Tā shì yí wèi zhùmíng gēshǒu.",
+          "vn": "Anh ấy là một ca sĩ nổi tiếng."
+        },
+        {
+          "cn": "这位歌手唱得真好。",
+          "pinyin": "Zhè wèi gēshǒu chàng de zhēn hǎo.",
+          "vn": "Ca sĩ này hát hay thật."
+        },
+        {
+          "cn": "我喜欢的歌手要开演唱会了。",
+          "pinyin": "Wǒ xǐhuan de gēshǒu yào kāi yǎnchànghuì le.",
+          "vn": "Ca sĩ mà tôi yêu thích sắp mở concert."
+        }
+      ]
+    },
+    {
+      "hanzi": "歌声",
+      "pinyin": "gēshēng",
+      "pos": "dt.",
+      "vn": "tiếng hát, giọng ca",
+      "examples": [
+        {
+          "cn": "她的歌声很美。",
+          "pinyin": "Tā de gēshēng hěn měi.",
+          "vn": "Giọng hát của cô ấy rất đẹp."
+        },
+        {
+          "cn": "歌声传遍了全场。",
+          "pinyin": "Gēshēng chuánbiàn le quán chǎng.",
+          "vn": "Tiếng hát lan khắp cả khán phòng."
+        },
+        {
+          "cn": "我喜欢他的歌声。",
+          "pinyin": "Wǒ xǐhuan tā de gēshēng.",
+          "vn": "Tôi thích giọng hát của anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "度假",
+      "pinyin": "dùjià",
+      "pos": "dgt.",
+      "vn": "nghỉ dưỡng, đi nghỉ",
+      "examples": [
+        {
+          "cn": "暑假我们去海边度假。",
+          "pinyin": "Shǔjià wǒmen qù hǎibiān dùjià.",
+          "vn": "Kỳ nghỉ hè chúng tôi đi nghỉ ở biển."
+        },
+        {
+          "cn": "他们一家在度假村度假。",
+          "pinyin": "Tāmen yìjiā zài dùjiàcūn dùjià.",
+          "vn": "Gia đình họ đi nghỉ dưỡng ở khu resort."
+        },
+        {
+          "cn": "这是一个度假的好地方。",
+          "pinyin": "Zhè shì yí gè dùjià de hǎo dìfāng.",
+          "vn": "Đây là một nơi nghỉ dưỡng tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "演员",
+      "pinyin": "yǎnyuán",
+      "pos": "dt.",
+      "vn": "diễn viên",
+      "examples": [
+        {
+          "cn": "他是一位优秀的演员。",
+          "pinyin": "Tā shì yí wèi yōuxiù de yǎnyuán.",
+          "vn": "Anh ấy là một diễn viên xuất sắc."
+        },
+        {
+          "cn": "这些演员表演得很专业。",
+          "pinyin": "Zhèxiē yǎnyuán biǎoyǎn de hěn zhuānyè.",
+          "vn": "Những diễn viên này diễn rất chuyên nghiệp."
+        },
+        {
+          "cn": "我想成为一名演员。",
+          "pinyin": "Wǒ xiǎng chéngwéi yì míng yǎnyuán.",
+          "vn": "Tôi muốn trở thành một diễn viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "演唱",
+      "pinyin": "yǎnchàng",
+      "pos": "dgt.",
+      "vn": "biểu diễn ca hát",
+      "examples": [
+        {
+          "cn": "他为大家演唱了一首歌。",
+          "pinyin": "Tā wèi dàjiā yǎnchàngle yì shǒu gē.",
+          "vn": "Anh ấy đã hát một bài cho mọi người."
+        },
+        {
+          "cn": "她演唱得非常投入。",
+          "pinyin": "Tā yǎnchàng de fēicháng tóurù.",
+          "vn": "Cô ấy hát rất nhập tâm."
+        },
+        {
+          "cn": "这首歌由她首次演唱。",
+          "pinyin": "Zhè shǒu gē yóu tā shǒucì yǎnchàng.",
+          "vn": "Bài hát này do cô ấy hát lần đầu."
+        }
+      ]
+    },
+    {
+      "hanzi": "留下",
+      "pinyin": "liúxia",
+      "pos": "dgt.",
+      "vn": "để lại",
+      "examples": [
+        {
+          "cn": "这次旅行给我留下了美好的记忆。",
+          "pinyin": "Zhè cì lǜxíng gěi wǒ liúxiàle měihǎo de jìyì.",
+          "vn": "Chuyến đi này để lại cho tôi những kỷ niệm đẹp."
+        },
+        {
+          "cn": "他给我留下了很深的印象。",
+          "pinyin": "Tā gěi wǒ liúxiàle hěn shēn de yìnxiàng.",
+          "vn": "Anh ấy để lại cho tôi ấn tượng rất sâu sắc."
+        },
+        {
+          "cn": "请把地址留下。",
+          "pinyin": "Qǐng bǎ dìzhǐ liúxia.",
+          "vn": "Xin hãy để lại địa chỉ."
+        }
+      ]
+    },
+    {
+      "hanzi": "青年",
+      "pinyin": "qīngnián",
+      "pos": "dt.",
+      "vn": "thanh niên",
+      "examples": [
+        {
+          "cn": "他是一位青年演员。",
+          "pinyin": "Tā shì yí wèi qīngnián yǎnyuán.",
+          "vn": "Anh ấy là một diễn viên trẻ."
+        },
+        {
+          "cn": "青年人应该多努力。",
+          "pinyin": "Qīngnián rén yīnggāi duō nǔlì.",
+          "vn": "Thanh niên nên nỗ lực nhiều hơn."
+        },
+        {
+          "cn": "这是青年的责任。",
+          "pinyin": "Zhè shì qīngnián de zérèn.",
+          "vn": "Đây là trách nhiệm của thanh niên."
+        }
+      ]
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng",
+      "pos": "dt.",
+      "vn": "khán giả",
+      "examples": [
+        {
+          "cn": "观众都很喜欢这场演出。",
+          "pinyin": "Guānzhòng dōu hěn xǐhuan zhè chǎng yǎnchū.",
+          "vn": "Khán giả đều rất thích buổi diễn này."
+        },
+        {
+          "cn": "剧场里坐满了观众。",
+          "pinyin": "Jùchǎng lǐ zuòmǎnle guānzhòng.",
+          "vn": "Khán giả ngồi đầy kín rạp hát."
+        },
+        {
+          "cn": "观众为演员鼓掌。",
+          "pinyin": "Guānzhòng wèi yǎnyuán gǔzhǎng.",
+          "vn": "Khán giả vỗ tay cho diễn viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "功课",
+      "pinyin": "gōngkè",
+      "pos": "dt.",
+      "vn": "bài học, sự chuẩn bị trước",
+      "examples": [
+        {
+          "cn": "去旅行前要先做做功课。",
+          "pinyin": "Qù lǜxíng qián yào xiān zuòzuo gōngkè.",
+          "vn": "Trước khi đi du lịch cần chuẩn bị trước."
+        },
+        {
+          "cn": "他每天都认真做功课。",
+          "pinyin": "Tā měitiān dōu rènzhēn zuò gōngkè.",
+          "vn": "Anh ấy ngày nào cũng chăm chỉ làm bài tập."
+        },
+        {
+          "cn": "我们要提前做好功课。",
+          "pinyin": "Wǒmen yào tíqián zuò hǎo gōngkè.",
+          "vn": "Chúng ta phải chuẩn bị trước đầy đủ."
+        }
+      ]
+    },
+    {
+      "hanzi": "转发",
+      "pinyin": "zhuǎnfā",
+      "pos": "dgt.",
+      "vn": "chuyển tiếp, đăng lại",
+      "examples": [
+        {
+          "cn": "他把消息转发给了我。",
+          "pinyin": "Tā bǎ xiāoxi zhuǎnfā gěile wǒ.",
+          "vn": "Anh ấy đã chuyển tiếp tin tức cho tôi."
+        },
+        {
+          "cn": "这条新闻被很多人转发。",
+          "pinyin": "Zhè tiáo xīnwén bèi hěnduō rén zhuǎnfā.",
+          "vn": "Tin tức này được nhiều người chia sẻ lại."
+        },
+        {
+          "cn": "请帮我转发一下这个文件。",
+          "pinyin": "Qǐng bāng wǒ zhuǎnfā yíxià zhège wénjiàn.",
+          "vn": "Làm ơn giúp tôi chuyển tiếp tài liệu này."
+        }
+      ]
+    },
+    {
+      "hanzi": "入口",
+      "pinyin": "rùkǒu",
+      "pos": "dt.",
+      "vn": "cửa vào, lối vào",
+      "examples": [
+        {
+          "cn": "我们在入口见面吧。",
+          "pinyin": "Wǒmen zài rùkǒu jiànmiàn ba.",
+          "vn": "Chúng ta gặp nhau ở lối vào nhé."
+        },
+        {
+          "cn": "入口处有很多人排队。",
+          "pinyin": "Rùkǒu chù yǒu hěnduō rén páiduì.",
+          "vn": "Ở lối vào có nhiều người xếp hàng."
+        },
+        {
+          "cn": "剧院的入口在左边。",
+          "pinyin": "Jùyuàn de rùkǒu zài zuǒbiān.",
+          "vn": "Lối vào nhà hát ở phía bên trái."
+        }
+      ]
+    },
+    {
+      "hanzi": "入",
+      "pinyin": "rù",
+      "pos": "dgt.",
+      "vn": "vào",
+      "examples": [
+        {
+          "cn": "他们入座后演出就开始了。",
+          "pinyin": "Tāmen rùzuò hòu yǎnchū jiù kāishǐ le.",
+          "vn": "Sau khi họ vào chỗ ngồi thì buổi diễn bắt đầu."
+        },
+        {
+          "cn": "请大家按顺序入场。",
+          "pinyin": "Qǐng dàjiā àn shùnxù rùchǎng.",
+          "vn": "Xin mọi người vào sân theo thứ tự."
+        },
+        {
+          "cn": "他深入研究了这个问题。",
+          "pinyin": "Tā shēnrù yánjiūle zhège wèntí.",
+          "vn": "Anh ấy đã nghiên cứu sâu vấn đề này."
+        }
+      ]
+    },
+    {
+      "hanzi": "指",
+      "pinyin": "zhǐ",
+      "pos": "dgt.",
+      "vn": "chỉ, chỉ vào",
+      "examples": [
+        {
+          "cn": "他指着节目表说了起来。",
+          "pinyin": "Tā zhǐzhe jiémùbiǎo shuōle qǐlái.",
+          "vn": "Anh ấy chỉ vào bảng chương trình và nói."
+        },
+        {
+          "cn": "老师指着黑板讲解。",
+          "pinyin": "Lǎoshī zhǐzhe hēibǎn jiǎngjiě.",
+          "vn": "Thầy giáo chỉ vào bảng để giảng giải."
+        },
+        {
+          "cn": "她指了指远处的山。",
+          "pinyin": "Tā zhǐlezhǐ yuǎnchù de shān.",
+          "vn": "Cô ấy chỉ về ngọn núi ở phía xa."
+        }
+      ]
+    },
+    {
+      "hanzi": "功夫",
+      "pinyin": "gōngfu",
+      "pos": "dt.",
+      "vn": "công phu, kỹ năng",
+      "examples": [
+        {
+          "cn": "这个演员功夫很深。",
+          "pinyin": "Zhège yǎnyuán gōngfu hěn shēn.",
+          "vn": "Diễn viên này có công phu rất sâu."
+        },
+        {
+          "cn": "他从小练功夫。",
+          "pinyin": "Tā cóngxiǎo liàn gōngfu.",
+          "vn": "Anh ấy luyện công phu từ nhỏ."
+        },
+        {
+          "cn": "学好一门语言要花功夫。",
+          "pinyin": "Xué hǎo yì mén yǔyán yào huā gōngfu.",
+          "vn": "Học tốt một ngôn ngữ cần bỏ công sức."
+        }
+      ]
+    },
+    {
+      "hanzi": "获奖",
+      "pinyin": "huòjiǎng",
+      "pos": "dgt.",
+      "vn": "đạt giải, được giải",
+      "examples": [
+        {
+          "cn": "他在比赛中获奖了。",
+          "pinyin": "Tā zài bǐsài zhōng huòjiǎng le.",
+          "vn": "Anh ấy đã đạt giải trong cuộc thi."
+        },
+        {
+          "cn": "这部电影获奖无数。",
+          "pinyin": "Zhè bù diànyǐng huòjiǎng wúshù.",
+          "vn": "Bộ phim này đạt vô số giải thưởng."
+        },
+        {
+          "cn": "获奖演员上台领奖。",
+          "pinyin": "Huòjiǎng yǎnyuán shàngtái lǐngjiǎng.",
+          "vn": "Diễn viên đạt giải lên nhận giải."
+        }
+      ]
+    },
+    {
+      "hanzi": "奖",
+      "pinyin": "jiǎng",
+      "pos": "dt.",
+      "vn": "giải thưởng",
+      "examples": [
+        {
+          "cn": "他得了一个大奖。",
+          "pinyin": "Tā déle yí gè dàjiǎng.",
+          "vn": "Anh ấy đã nhận được một giải lớn."
+        },
+        {
+          "cn": "这是国家级的奖。",
+          "pinyin": "Zhè shì guójiā jí de jiǎng.",
+          "vn": "Đây là giải thưởng cấp quốc gia."
+        },
+        {
+          "cn": "她很开心能获得这个奖。",
+          "pinyin": "Tā hěn kāixīn néng huòdé zhège jiǎng.",
+          "vn": "Cô ấy rất vui vì giành được giải này."
+        }
+      ]
+    },
+    {
+      "hanzi": "期待",
+      "pinyin": "qīdài",
+      "pos": "dgt.",
+      "vn": "mong đợi, kỳ vọng",
+      "examples": [
+        {
+          "cn": "我很期待这场演出。",
+          "pinyin": "Wǒ hěn qīdài zhè chǎng yǎnchū.",
+          "vn": "Tôi rất mong đợi buổi diễn này."
+        },
+        {
+          "cn": "大家都期待着好消息。",
+          "pinyin": "Dàjiā dōu qīdàizhe hǎo xiāoxi.",
+          "vn": "Mọi người đều mong chờ tin tốt."
+        },
+        {
+          "cn": "他期待能和你再见面。",
+          "pinyin": "Tā qīdài néng hé nǐ zài jiànmiàn.",
+          "vn": "Anh ấy mong được gặp lại bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "鼓掌",
+      "pinyin": "gǔzhǎng",
+      "pos": "dgt.",
+      "vn": "vỗ tay",
+      "examples": [
+        {
+          "cn": "观众们不停地鼓掌。",
+          "pinyin": "Guānzhòngmen bùtíng de gǔzhǎng.",
+          "vn": "Khán giả vỗ tay không ngừng."
+        },
+        {
+          "cn": "演出结束后大家都鼓掌了。",
+          "pinyin": "Yǎnchū jiéshù hòu dàjiā dōu gǔzhǎng le.",
+          "vn": "Sau khi buổi diễn kết thúc, mọi người đều vỗ tay."
+        },
+        {
+          "cn": "我们为他的表现鼓掌。",
+          "pinyin": "Wǒmen wèi tā de biǎoxiàn gǔzhǎng.",
+          "vn": "Chúng tôi vỗ tay cho màn thể hiện của anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "邀请",
+      "pinyin": "yāoqǐng",
+      "pos": "dgt.",
+      "vn": "mời",
+      "examples": [
+        {
+          "cn": "他邀请我去看京剧。",
+          "pinyin": "Tā yāoqǐng wǒ qù kàn jīngjù.",
+          "vn": "Anh ấy mời tôi đi xem Kinh kịch."
+        },
+        {
+          "cn": "我们邀请了很多朋友。",
+          "pinyin": "Wǒmen yāoqǐngle hěnduō péngyou.",
+          "vn": "Chúng tôi đã mời rất nhiều bạn bè."
+        },
+        {
+          "cn": "她接受了邀请。",
+          "pinyin": "Tā jiēshòule yāoqǐng.",
+          "vn": "Cô ấy đã nhận lời mời."
+        }
+      ]
+    },
+    {
+      "hanzi": "庆祝",
+      "pinyin": "qìngzhù",
+      "pos": "dgt.",
+      "vn": "ăn mừng, chúc mừng",
+      "examples": [
+        {
+          "cn": "大家一起庆祝演出成功。",
+          "pinyin": "Dàjiā yìqǐ qìngzhù yǎnchū chénggōng.",
+          "vn": "Mọi người cùng ăn mừng buổi diễn thành công."
+        },
+        {
+          "cn": "我们庆祝他的生日。",
+          "pinyin": "Wǒmen qìngzhù tā de shēngrì.",
+          "vn": "Chúng tôi ăn mừng sinh nhật anh ấy."
+        },
+        {
+          "cn": "全家人庆祝节日。",
+          "pinyin": "Quánjiārén qìngzhù jiérì.",
+          "vn": "Cả nhà ăn mừng ngày lễ."
+        }
+      ]
+    },
+    {
+      "hanzi": "点头",
+      "pinyin": "diǎntóu",
+      "pos": "dgt.",
+      "vn": "gật đầu",
+      "examples": [
+        {
+          "cn": "他点头表示同意。",
+          "pinyin": "Tā diǎntóu biǎoshì tóngyì.",
+          "vn": "Anh ấy gật đầu thể hiện sự đồng ý."
+        },
+        {
+          "cn": "老师点了点头。",
+          "pinyin": "Lǎoshī diǎnle diǎn tóu.",
+          "vn": "Thầy giáo gật đầu một cái."
+        },
+        {
+          "cn": "她点头笑了。",
+          "pinyin": "Tā diǎntóu xiàole.",
+          "vn": "Cô ấy gật đầu và mỉm cười."
+        }
+      ]
+    },
+    {
+      "hanzi": "作品",
+      "pinyin": "zuòpǐn",
+      "pos": "dt.",
+      "vn": "tác phẩm",
+      "examples": [
+        {
+          "cn": "这是他最有名的作品。",
+          "pinyin": "Zhè shì tā zuì yǒumíng de zuòpǐn.",
+          "vn": "Đây là tác phẩm nổi tiếng nhất của ông."
+        },
+        {
+          "cn": "这部作品影响很大。",
+          "pinyin": "Zhè bù zuòpǐn yǐngxiǎng hěn dà.",
+          "vn": "Tác phẩm này có ảnh hưởng rất lớn."
+        },
+        {
+          "cn": "我喜欢她的艺术作品。",
+          "pinyin": "Wǒ xǐhuan tā de yìshù zuòpǐn.",
+          "vn": "Tôi thích các tác phẩm nghệ thuật của cô ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "作者",
+      "pinyin": "zuòzhě",
+      "pos": "dt.",
+      "vn": "tác giả",
+      "examples": [
+        {
+          "cn": "这本书的作者是谁？",
+          "pinyin": "Zhè běn shū de zuòzhě shì shéi?",
+          "vn": "Tác giả của cuốn sách này là ai?"
+        },
+        {
+          "cn": "作者介绍了当时的社会。",
+          "pinyin": "Zuòzhě jièshàole dāngshí de shèhuì.",
+          "vn": "Tác giả đã giới thiệu xã hội thời đó."
+        },
+        {
+          "cn": "我想见见这位作者。",
+          "pinyin": "Wǒ xiǎng jiànjiàn zhè wèi zuòzhě.",
+          "vn": "Tôi muốn gặp tác giả này."
+        }
+      ]
+    },
+    {
+      "hanzi": "世纪",
+      "pinyin": "shìjì",
+      "pos": "dt.",
+      "vn": "thế kỷ",
+      "examples": [
+        {
+          "cn": "这是十三世纪的作品。",
+          "pinyin": "Zhè shì shísān shìjì de zuòpǐn.",
+          "vn": "Đây là tác phẩm của thế kỷ mười ba."
+        },
+        {
+          "cn": "二十一世纪变化很快。",
+          "pinyin": "Èrshíyī shìjì biànhuà hěn kuài.",
+          "vn": "Thế kỷ hai mươi mốt thay đổi rất nhanh."
+        },
+        {
+          "cn": "这座城市已有几个世纪的历史。",
+          "pinyin": "Zhè zuò chéngshì yǐ yǒu jǐ gè shìjì de lìshǐ.",
+          "vn": "Thành phố này đã có lịch sử vài thế kỷ."
+        }
+      ]
+    },
+    {
+      "hanzi": "读者",
+      "pinyin": "dúzhě",
+      "pos": "dt.",
+      "vn": "độc giả, người đọc",
+      "examples": [
+        {
+          "cn": "这本书受到很多读者的喜爱。",
+          "pinyin": "Zhè běn shū shòudào hěnduō dúzhě de xǐ'ài.",
+          "vn": "Cuốn sách này được nhiều độc giả yêu thích."
+        },
+        {
+          "cn": "作者回答了读者的问题。",
+          "pinyin": "Zuòzhě huídále dúzhě de wèntí.",
+          "vn": "Tác giả đã trả lời câu hỏi của độc giả."
+        },
+        {
+          "cn": "我是这本杂志的老读者。",
+          "pinyin": "Wǒ shì zhè běn zázhì de lǎo dúzhě.",
+          "vn": "Tôi là độc giả lâu năm của tạp chí này."
+        }
+      ]
+    },
+    {
+      "hanzi": "作家",
+      "pinyin": "zuòjiā",
+      "pos": "dt.",
+      "vn": "nhà văn",
+      "examples": [
+        {
+          "cn": "我想成为一名作家。",
+          "pinyin": "Wǒ xiǎng chéngwéi yì míng zuòjiā.",
+          "vn": "Tôi muốn trở thành một nhà văn."
+        },
+        {
+          "cn": "这位作家写了很多小说。",
+          "pinyin": "Zhè wèi zuòjiā xiěle hěnduō xiǎoshuō.",
+          "vn": "Nhà văn này đã viết rất nhiều tiểu thuyết."
+        },
+        {
+          "cn": "她是中国著名作家。",
+          "pinyin": "Tā shì Zhōngguó zhùmíng zuòjiā.",
+          "vn": "Bà ấy là nhà văn nổi tiếng của Trung Quốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "版",
+      "pinyin": "bǎn",
+      "pos": "dt.",
+      "vn": "bản (in)",
+      "examples": [
+        {
+          "cn": "这是中文版的书。",
+          "pinyin": "Zhè shì Zhōngwén bǎn de shū.",
+          "vn": "Đây là cuốn sách bản tiếng Trung."
+        },
+        {
+          "cn": "这本书出了新版。",
+          "pinyin": "Zhè běn shū chūle xīn bǎn.",
+          "vn": "Cuốn sách này đã ra bản mới."
+        },
+        {
+          "cn": "我买的是英文版。",
+          "pinyin": "Wǒ mǎi de shì Yīngwén bǎn.",
+          "vn": "Cái tôi mua là bản tiếng Anh."
+        }
+      ]
+    },
+    {
+      "hanzi": "文章",
+      "pinyin": "wénzhāng",
+      "pos": "dt.",
+      "vn": "bài viết, văn chương",
+      "examples": [
+        {
+          "cn": "他写了一篇文章。",
+          "pinyin": "Tā xiěle yì piān wénzhāng.",
+          "vn": "Anh ấy đã viết một bài văn."
+        },
+        {
+          "cn": "这篇文章写得很好。",
+          "pinyin": "Zhè piān wénzhāng xiě de hěn hǎo.",
+          "vn": "Bài viết này viết rất tốt."
+        },
+        {
+          "cn": "我每天都读一篇文章。",
+          "pinyin": "Wǒ měitiān dōu dú yì piān wénzhāng.",
+          "vn": "Mỗi ngày tôi đều đọc một bài viết."
+        }
+      ]
+    },
+    {
+      "hanzi": "全部",
+      "pinyin": "quánbù",
+      "pos": "dt.",
+      "vn": "toàn bộ, tất cả",
+      "examples": [
+        {
+          "cn": "他把全部的钱都花了。",
+          "pinyin": "Tā bǎ quánbù de qián dōu huā le.",
+          "vn": "Anh ấy đã dùng hết toàn bộ số tiền."
+        },
+        {
+          "cn": "这些是我全部的作品。",
+          "pinyin": "Zhèxiē shì wǒ quánbù de zuòpǐn.",
+          "vn": "Đây là toàn bộ các tác phẩm của tôi."
+        },
+        {
+          "cn": "全部的工作已经完成。",
+          "pinyin": "Quánbù de gōngzuò yǐjīng wánchéng.",
+          "vn": "Toàn bộ công việc đã hoàn thành."
+        }
+      ]
+    },
+    {
+      "hanzi": "整理",
+      "pinyin": "zhěnglǐ",
+      "pos": "dgt.",
+      "vn": "sắp xếp, chỉnh lý",
+      "examples": [
+        {
+          "cn": "我在整理自己的照片。",
+          "pinyin": "Wǒ zài zhěnglǐ zìjǐ de zhàopiàn.",
+          "vn": "Tôi đang sắp xếp những bức ảnh của mình."
+        },
+        {
+          "cn": "她把房间整理得很干净。",
+          "pinyin": "Tā bǎ fángjiān zhěnglǐ de hěn gānjìng.",
+          "vn": "Cô ấy đã dọn dẹp căn phòng rất sạch sẽ."
+        },
+        {
+          "cn": "请帮我整理一下文件。",
+          "pinyin": "Qǐng bāng wǒ zhěnglǐ yíxià wénjiàn.",
+          "vn": "Làm ơn giúp tôi sắp xếp hồ sơ."
+        }
+      ]
+    },
+    {
+      "hanzi": "文字",
+      "pinyin": "wénzì",
+      "pos": "dt.",
+      "vn": "văn tự, chữ viết",
+      "examples": [
+        {
+          "cn": "这是一种古老的文字。",
+          "pinyin": "Zhè shì yì zhǒng gǔlǎo de wénzì.",
+          "vn": "Đây là một loại chữ viết cổ."
+        },
+        {
+          "cn": "他用文字记录了旅行经历。",
+          "pinyin": "Tā yòng wénzì jìlùle lǜxíng jīnglì.",
+          "vn": "Anh ấy dùng văn tự ghi lại chuyến đi."
+        },
+        {
+          "cn": "这篇文字写得很感人。",
+          "pinyin": "Zhè piān wénzì xiě de hěn gǎnrén.",
+          "vn": "Đoạn văn này viết rất cảm động."
+        }
+      ]
+    },
+    {
+      "hanzi": "图片",
+      "pinyin": "túpiàn",
+      "pos": "dt.",
+      "vn": "hình ảnh",
+      "examples": [
+        {
+          "cn": "这本书里有很多图片。",
+          "pinyin": "Zhè běn shū lǐ yǒu hěnduō túpiàn.",
+          "vn": "Trong cuốn sách này có nhiều hình ảnh."
+        },
+        {
+          "cn": "他发了几张图片给我。",
+          "pinyin": "Tā fāle jǐ zhāng túpiàn gěi wǒ.",
+          "vn": "Anh ấy đã gửi cho tôi vài tấm ảnh."
+        },
+        {
+          "cn": "这张图片拍得真美。",
+          "pinyin": "Zhè zhāng túpiàn pāi de zhēn měi.",
+          "vn": "Tấm hình này chụp thật đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "报考",
+      "pinyin": "bàokǎo",
+      "pos": "dgt.",
+      "vn": "đăng ký dự thi",
+      "examples": [
+        {
+          "cn": "她报考了研究生。",
+          "pinyin": "Tā bàokǎole yánjiūshēng.",
+          "vn": "Cô ấy đã đăng ký thi nghiên cứu sinh."
+        },
+        {
+          "cn": "我想报考这所大学。",
+          "pinyin": "Wǒ xiǎng bàokǎo zhè suǒ dàxué.",
+          "vn": "Tôi muốn đăng ký thi vào trường đại học này."
+        },
+        {
+          "cn": "他报考了中文专业。",
+          "pinyin": "Tā bàokǎole Zhōngwén zhuānyè.",
+          "vn": "Anh ấy đăng ký thi chuyên ngành tiếng Trung."
+        }
+      ]
+    },
+    {
+      "hanzi": "文学",
+      "pinyin": "wénxué",
+      "pos": "dt.",
+      "vn": "văn học",
+      "examples": [
+        {
+          "cn": "她很喜欢中国文学。",
+          "pinyin": "Tā hěn xǐhuan Zhōngguó wénxué.",
+          "vn": "Cô ấy rất thích văn học Trung Quốc."
+        },
+        {
+          "cn": "他学的是文学专业。",
+          "pinyin": "Tā xué de shì wénxué zhuānyè.",
+          "vn": "Anh ấy học chuyên ngành văn học."
+        },
+        {
+          "cn": "这是一部文学名著。",
+          "pinyin": "Zhè shì yí bù wénxué míngzhù.",
+          "vn": "Đây là một tác phẩm văn học kinh điển."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "选择复句\"不是……，就是……\"",
+      "explanation_vn": "Câu phức lựa chọn \"不是……，就是……\" biểu thị quan hệ lựa chọn, nghĩa là chọn một trong hai tình huống xảy ra (hoặc tình huống này, hoặc tình huống kia). Công thức: 不是 + A, 就是 + B → chắc chắn là một trong hai (A hoặc B), hai vế phải là hai khả năng song song, cùng loại. Hay dùng để miêu tả thói quen (cuối tuần không...thì...) hoặc phỏng đoán. Phân biệt với 不是...而是... (Bài 11): 不是A而是B = phủ định A, khẳng định B; còn 不是A就是B = A hoặc B.",
+      "examples": [
+        {
+          "cn": "有时候不是忘词，就是忘记做动作。",
+          "pinyin": "",
+          "vn": "Có lúc không quên lời thì lại quên làm động tác."
+        },
+        {
+          "cn": "周末的时候，小文不是在家看书，就是出去看演出。",
+          "pinyin": "",
+          "vn": "Vào cuối tuần, Tiểu Văn không ở nhà đọc sách thì cũng đi xem biểu diễn."
+        },
+        {
+          "cn": "杨同乐最近很忙，不是去外地出差，就是在公司加班。",
+          "pinyin": "",
+          "vn": "Dương Đồng Lạc gần đây rất bận, không đi công tác xa thì cũng tăng ca ở công ty."
+        },
+        {
+          "cn": "有时候不是忘词，就是忘记做动作。",
+          "pinyin": "Yǒu shíhou bú shì wàng cí, jiùshì wàngjì zuò dòngzuò.",
+          "vn": "Có lúc không quên lời thì lại quên động tác."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"动词+一×是一×\"",
+      "explanation_vn": "Cấu trúc cố định \"động từ + 一X是一X\" nhấn mạnh việc cố gắng làm được bao nhiêu trong điều kiện nhất định thì làm bấy nhiêu, không ép buộc phải hoàn thành ngay. Công thức: ĐT + 一 + lượng từ + 是 + 一 + lượng từ (hai phần phải giống nhau: 一页是一页, 一点儿是一点儿) → làm được chút nào hay chút ấy, nhấn mạnh trong điều kiện có hạn vẫn cố gắng hết sức, không bỏ cuộc. Hay đi với 能/多 trước động từ.",
+      "examples": [
+        {
+          "cn": "咱们先做做功课，提前了解下，能懂一点儿是一点儿。",
+          "pinyin": "",
+          "vn": "Chúng ta cứ chuẩn bị trước, tìm hiểu trước đã, hiểu được chút nào thì tốt chút đó."
+        },
+        {
+          "cn": "虽然这本书很厚，但是我还是要看，看一页是一页，最后一定能看完。",
+          "pinyin": "",
+          "vn": "Dù cuốn sách này rất dày, nhưng tôi vẫn muốn đọc, đọc được trang nào thì tốt trang đó, cuối cùng chắc chắn sẽ đọc xong."
+        },
+        {
+          "cn": "你能多吃一点儿是一点儿，这样身体才能好起来。",
+          "pinyin": "",
+          "vn": "Bạn ăn được thêm chút nào thì tốt chút đó, như vậy cơ thể mới khỏe lên được."
+        },
+        {
+          "cn": "咱们先做做功课，提前了解下，能懂一点儿是一点儿。",
+          "pinyin": "Zánmen xiān zuòzuo gōngkè, tíqián liǎojiě xià, néng dǒng yìdiǎnr shì yìdiǎnr.",
+          "vn": "Chúng ta tìm hiểu trước một chút đã, hiểu được chút nào hay chút ấy."
+        }
+      ]
+    },
+    {
+      "title": "\"把\"字句\"主语+把+宾语+动词+动量补语\"",
+      "explanation_vn": "\"主语+把+宾语+动词+动量补语\" là một dạng câu chữ \"把\", nhấn mạnh số lần hoặc tần suất của hành động tác động lên tân ngữ. \"Bổ ngữ động lượng\" là cấu trúc \"số từ + lượng từ động tác\", đứng sau động từ làm bổ ngữ. Công thức: CN + 把 + TN + ĐT + (了) + số từ + 遍/次 + (下) → nhấn mạnh hành động tác động lên tân ngữ bao nhiêu lần. 遍 = một lượt từ đầu đến cuối (đọc một遍 = đọc hết một lượt); 次 = số lần nói chung. Bổ ngữ động lượng đứng sau động từ (không đứng trước tân ngữ). Lỗi hay gặp: 我把课文遍两读了 (sai thứ tự) → 我把课文读了两遍 (đúng).",
+      "examples": [
+        {
+          "cn": "因为李文他们提前把故事了解了一遍，所以差不多都看懂了。",
+          "pinyin": "",
+          "vn": "Vì Lý Văn và mọi người đã tìm hiểu trước câu chuyện một lượt, nên hầu như đều xem hiểu."
+        },
+        {
+          "cn": "他把这个动作做了好几次，最后终于做对了。",
+          "pinyin": "",
+          "vn": "Anh ấy đã làm động tác này mấy lần, cuối cùng cũng làm đúng."
+        },
+        {
+          "cn": "白家月又把这本书看了几遍，越看越喜欢。",
+          "pinyin": "",
+          "vn": "Bạch Gia Nguyệt lại đọc cuốn sách này thêm vài lần, càng đọc càng thích."
+        },
+        {
+          "cn": "因为李文他们提前把故事了解了一遍，所以差不多都看懂了。",
+          "pinyin": "Yīnwèi Lǐ Wén tāmen tíqián bǎ gùshi liǎojiěle yí biàn, suǒyǐ chàbuduō dōu kàndǒng le.",
+          "vn": "Vì nhóm Lý Văn đã tìm hiểu trước câu chuyện một lượt, nên gần như xem hiểu hết."
+        }
+      ]
+    },
+    {
+      "title": "\"把\"字句\"主语+把+宾语+动词+时量补语\"",
+      "explanation_vn": "\"主语+把+宾语+动词+时量补语\" là một dạng câu chữ \"把\", nhấn mạnh độ dài thời gian mà chủ ngữ thực hiện hành động tác động lên tân ngữ. Công thức: CN + 把 + TN + (又) + ĐT + 了 + khoảng thời gian → nhấn mạnh độ dài thời gian mà chủ ngữ tác động lên tân ngữ (khác thời điểm như 两点/星期一 vốn đứng trước động từ, ở đây khoảng thời gian như 两天/十分钟 đứng sau động từ). Hay có 又 (làm thêm) và vế sau nêu kết quả (才/终于...).",
+      "examples": [
+        {
+          "cn": "(我)到家后又把这本书看了两天。",
+          "pinyin": "",
+          "vn": "(Tôi) về nhà rồi lại đọc cuốn sách này mất hai ngày."
+        },
+        {
+          "cn": "王老师把这个问题又讲了十分钟，大家才明白。",
+          "pinyin": "",
+          "vn": "Thầy Vương lại giảng vấn đề này thêm mười phút, mọi người mới hiểu."
+        },
+        {
+          "cn": "陈天中把这个动作又练了一小时。",
+          "pinyin": "",
+          "vn": "Trần Thiên Trung lại luyện tập động tác này thêm một giờ."
+        },
+        {
+          "cn": "（我）到家后又把这本书看了两天。",
+          "pinyin": "(Wǒ) dào jiā hòu yòu bǎ zhè běn shū kànle liǎng tiān.",
+          "vn": "Về đến nhà, tôi lại đọc cuốn sách này thêm hai ngày."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "小雪，你们的话剧排好了吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "差不多了，妈妈。艺术节周五下午开始，我内心还是有些紧张，有时候不是忘词，就是忘记做动作。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "没事，妈妈相信你一定可以。放松些，再自信些！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "好的，我同学演少年歌手，他的歌声美极了。我演他的妈妈，不知道像不像呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "没问题的，努力做最好的自己就好。演出时，我和你爸都去给你加油。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "好的，谢谢妈妈！",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Tiểu Tuyết, kịch nói của các con tập xong chưa?\nLưu Tiểu Tuyết: Gần xong rồi mẹ. Lễ hội nghệ thuật bắt đầu chiều thứ Sáu, trong lòng con vẫn còn hơi căng thẳng, lúc thì quên lời, lúc thì quên làm động tác.\nVương Nhất Tuyết: Không sao, mẹ tin con chắc chắn làm được. Thả lỏng hơn, tự tin hơn nữa!\nLưu Tiểu Tuyết: Vâng, bạn học của con đóng vai ca sĩ thiếu niên, giọng hát của bạn ấy hay vô cùng. Con đóng vai mẹ của bạn ấy, không biết có giống không.\nVương Nhất Tuyết: Không vấn đề gì, cố gắng làm tốt nhất bản thân là được. Lúc diễn, mẹ và bố sẽ đến cổ vũ cho con.\nLưu Tiểu Tuyết: Vâng, cảm ơn mẹ!",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "刘小雪为什么感到紧张？",
+          "q_vn": "Vì sao Lưu Tiểu Tuyết cảm thấy căng thẳng?",
+          "a_cn": "因为艺术节快到了，她有时候忘词，有时候忘记做动作，所以内心紧张。",
+          "a_vn": "Vì lễ hội nghệ thuật sắp đến, cô lúc quên lời, lúc quên làm động tác, nên trong lòng căng thẳng."
+        },
+        {
+          "q_cn": "刘小雪在话剧里演什么角色？",
+          "q_vn": "Trong vở kịch, Lưu Tiểu Tuyết đóng vai gì?",
+          "a_cn": "她演少年歌手的妈妈。",
+          "a_vn": "Cô đóng vai người mẹ của ca sĩ thiếu niên."
+        },
+        {
+          "q_cn": "演出当天，王一雪打算做什么？",
+          "q_vn": "Vào ngày biểu diễn, Vương Nhất Tuyết định làm gì?",
+          "a_cn": "她打算和丈夫一起去现场给刘小雪加油。",
+          "a_vn": "Bà định cùng chồng đến tận nơi cổ vũ cho Lưu Tiểu Tuyết."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "下周六晚上，我请大家去国家大剧院看京剧，怎么样？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "好啊。我小时候在加拿大度假时，在宾馆的电视上看过一次，是梅兰芳等演员演的，演员们都非常棒，他们演唱得好听极了，给我留下的印象特别深。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "梅兰芳先生是中国著名京剧艺术家。咱们要看的这个京剧是青年演员们演的，要去看的观众也特别多。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "不知道我们能不能看懂。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "咱们先做做功课，提前了解下，能懂一点儿是一点儿。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "对，我先去网上查资料，查完后也转发给你们。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "谢谢天中！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "那我就在网上订票了，到时候咱们在大剧院入口见。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lý Văn: Tối thứ Bảy tuần sau, tôi mời mọi người đi xem Kinh kịch ở Nhà hát Quốc gia, được không?\nAnni: Được đấy. Hồi nhỏ khi đi nghỉ ở Canada, tôi đã xem một lần trên truyền hình ở khách sạn, do Mai Lan Phương và các diễn viên khác diễn, các diễn viên đều rất tuyệt, họ hát hay cực kỳ, để lại cho tôi ấn tượng rất sâu.\nLý Văn: Ông Mai Lan Phương là nghệ sĩ Kinh kịch nổi tiếng của Trung Quốc. Vở Kinh kịch chúng ta sẽ xem lần này là do các diễn viên trẻ diễn, lượng khán giả đến xem cũng rất nhiều.\nTrần Thiên Trung: Không biết chúng ta có xem hiểu được không.\nBạch Gia Nguyệt: Chúng ta cứ chuẩn bị trước, tìm hiểu trước đã, hiểu được chút nào thì tốt chút đó.\nTrần Thiên Trung: Đúng vậy, tôi sẽ lên mạng tra tài liệu trước, tra xong sẽ chuyển cho các bạn.\nAnni: Cảm ơn Thiên Trung!\nLý Văn: Vậy tôi đặt vé trên mạng, lúc đó chúng ta gặp nhau ở lối vào nhà hát.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "安妮小时候在哪里看过京剧？",
+          "q_vn": "Hồi nhỏ Anni đã xem Kinh kịch ở đâu?",
+          "a_cn": "她在加拿大度假时，在宾馆的电视上看过一次京剧。",
+          "a_vn": "Khi đi nghỉ ở Canada, cô đã xem Kinh kịch một lần trên truyền hình khách sạn."
+        },
+        {
+          "q_cn": "为了看懂京剧，他们打算怎么做？",
+          "q_vn": "Để xem hiểu Kinh kịch, họ định làm gì?",
+          "a_cn": "他们打算先做功课，提前了解剧情，陈天中还去网上查资料并转发给大家。",
+          "a_vn": "Họ định chuẩn bị trước, tìm hiểu nội dung, Trần Thiên Trung còn lên mạng tra tài liệu và chuyển cho mọi người."
+        },
+        {
+          "q_cn": "他们约好在哪里见面？",
+          "q_vn": "Họ hẹn gặp nhau ở đâu?",
+          "a_cn": "他们约好在国家大剧院的入口见面。",
+          "a_vn": "Họ hẹn gặp nhau ở lối vào Nhà hát Quốc gia."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "周六晚上，李文等四人来到国家大剧院观看京剧演出。入座后，李文指着节目表说：\"这些演员很专业，功夫很深，在京剧比赛中获得很多奖，有的还是国家、国际大奖。我特别期待这场演出。\"",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "演出开始后，他们看到演员们做的动作很难，但是做得都特别好，观众们不断鼓掌。因为李文他们提前把故事了解了一遍，所以差不多都看懂了。演出结束后，演员们邀请观众和他们一起庆祝演出成功。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "回来的路上，大家特别激动，觉得京剧很有意思，演员演得很精彩。李文点头说：\"是啊，以后咱们还来看。\"",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Tối thứ Bảy, Lý Văn cùng ba người bạn đến Nhà hát Quốc gia xem biểu diễn Kinh kịch. Sau khi vào chỗ ngồi, Lý Văn chỉ vào bảng chương trình nói: \"Những diễn viên này rất chuyên nghiệp, công phu rất sâu, đã đạt nhiều giải trong các cuộc thi Kinh kịch, có người còn đạt giải cấp quốc gia, quốc tế. Tôi rất mong đợi buổi diễn này.\"\nSau khi buổi diễn bắt đầu, họ thấy các động tác của diễn viên rất khó nhưng đều làm rất tốt, khán giả vỗ tay không ngừng. Vì Lý Văn và mọi người đã tìm hiểu trước câu chuyện nên hầu như đều xem hiểu. Sau khi buổi diễn kết thúc, các diễn viên mời khán giả cùng ăn mừng thành công của buổi diễn.\nTrên đường về, mọi người đều rất xúc động, cảm thấy Kinh kịch rất thú vị, diễn viên diễn rất đặc sắc. Lý Văn gật đầu nói: \"Đúng vậy, sau này chúng ta sẽ còn đến xem nữa.\"",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "为什么李文特别期待这场演出？",
+          "q_vn": "Vì sao Lý Văn đặc biệt mong đợi buổi diễn này?",
+          "a_cn": "因为这些演员很专业，功夫很深，获得过很多国家、国际大奖。",
+          "a_vn": "Vì các diễn viên rất chuyên nghiệp, công phu sâu, đã đạt nhiều giải thưởng quốc gia, quốc tế."
+        },
+        {
+          "q_cn": "他们为什么差不多都看懂了演出？",
+          "q_vn": "Vì sao họ gần như xem hiểu được buổi diễn?",
+          "a_cn": "因为他们提前把故事了解了一遍。",
+          "a_vn": "Vì họ đã tìm hiểu trước câu chuyện một lượt."
+        },
+        {
+          "q_cn": "演出结束后发生了什么？",
+          "q_vn": "Sau khi buổi diễn kết thúc đã xảy ra điều gì?",
+          "a_cn": "演员们邀请观众一起庆祝演出成功，大家都很激动。",
+          "a_vn": "Các diễn viên mời khán giả cùng ăn mừng thành công của buổi diễn, mọi người đều rất xúc động."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "马可·波罗是意大利旅行家，在1275年和家人来到中国，在中国大约生活了17年，最后完成了一部作品——《马可·波罗游记》。在这部影响很大的作品中，作者向世界介绍了13世纪时的中国。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "作为读者，读完这部作品后，我也很想成为作家，更想来中国看看。来到中国后，我发现现在的中国和书里的中国已有很大不同。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "前两天，我去书店看到了中文版的《马可·波罗游记》，马上买了一本，到家后又把这本书看了两天。看完后，我决定把自己来中国后写的文章、日记等全部整理出来，完成一部文字加图片的作品——《东方旅行日记》，再次把中国介绍给世界。同时我也想继续学习中文和中国文化，报考中国语言文学专业的研究生。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Marco Polo là nhà du hành người Ý, năm 1275 ông cùng gia đình đến Trung Quốc, sống ở Trung Quốc khoảng 17 năm, cuối cùng hoàn thành một tác phẩm - \"Marco Polo du ký\". Trong tác phẩm có ảnh hưởng rất lớn này, tác giả đã giới thiệu với thế giới về Trung Quốc thế kỷ 13.\nLà một độc giả, sau khi đọc xong tác phẩm này, tôi cũng rất muốn trở thành nhà văn, càng muốn đến Trung Quốc xem thử. Sau khi đến Trung Quốc, tôi phát hiện Trung Quốc hiện nay đã rất khác so với Trung Quốc trong sách.\nHai ngày trước, tôi đến nhà sách thấy bản tiếng Trung của \"Marco Polo du ký\", liền mua ngay một cuốn, về nhà lại đọc cuốn sách này mất hai ngày. Đọc xong, tôi quyết định tập hợp lại toàn bộ những bài viết, nhật ký... mà mình viết sau khi đến Trung Quốc, hoàn thành một tác phẩm gồm chữ viết và hình ảnh - \"Nhật ký du hành phương Đông\", một lần nữa giới thiệu Trung Quốc với thế giới. Đồng thời tôi cũng muốn tiếp tục học tiếng Trung và văn hóa Trung Quốc, đăng ký thi nghiên cứu sinh chuyên ngành ngôn ngữ văn học Trung Quốc.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "马可·波罗写了一部什么作品？",
+          "q_vn": "Marco Polo đã viết tác phẩm nào?",
+          "a_cn": "他写了《马可·波罗游记》，向世界介绍了13世纪时的中国。",
+          "a_vn": "Ông viết \"Marco Polo du ký\", giới thiệu với thế giới về Trung Quốc thế kỷ 13."
+        },
+        {
+          "q_cn": "作者来中国后发现了什么？",
+          "q_vn": "Sau khi đến Trung Quốc, tác giả phát hiện điều gì?",
+          "a_cn": "她发现现在的中国和书里的中国已有很大不同。",
+          "a_vn": "Cô phát hiện Trung Quốc hiện nay đã khác rất nhiều so với trong sách."
+        },
+        {
+          "q_cn": "作者打算完成一部什么样的作品？",
+          "q_vn": "Tác giả định hoàn thành một tác phẩm như thế nào?",
+          "a_cn": "她打算把自己写的文章、日记整理出来，完成一部文字加图片的作品《东方旅行日记》。",
+          "a_vn": "Cô định tập hợp các bài viết, nhật ký của mình, hoàn thành tác phẩm gồm chữ và hình ảnh \"Nhật ký du hành phương Đông\"."
+        }
+      ]
+    }
+  ]
+}

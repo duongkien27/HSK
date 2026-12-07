@@ -1,0 +1,933 @@
+{
+  "vocab": [
+    {
+      "hanzi": "该",
+      "pinyin": "gāi",
+      "pos": "đtnn.",
+      "vn": "nên, phải",
+      "examples": [
+        {
+          "cn": "你该好好休息一下了。",
+          "pinyin": "nǐ gāi hǎohāo xiūxi yíxià le.",
+          "vn": "Bạn nên nghỉ ngơi một chút rồi."
+        },
+        {
+          "cn": "已经十点了,该睡觉了。",
+          "pinyin": "yǐjīng shí diǎn le, gāi shuìjiào le.",
+          "vn": "Đã mười giờ rồi, nên đi ngủ thôi."
+        },
+        {
+          "cn": "这件事该怎么办呢?",
+          "pinyin": "zhè jiàn shì gāi zěnme bàn ne?",
+          "vn": "Việc này nên giải quyết thế nào đây?"
+        }
+      ]
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "pos": "dgt./dt.",
+      "vn": "dự định, kế hoạch",
+      "examples": [
+        {
+          "cn": "你周末打算做什么?",
+          "pinyin": "nǐ zhōumò dǎsuàn zuò shénme?",
+          "vn": "Cuối tuần bạn định làm gì?"
+        },
+        {
+          "cn": "我打算明年去国外留学。",
+          "pinyin": "wǒ dǎsuàn míngnián qù guówài liúxué.",
+          "vn": "Tôi dự định sang năm đi du học nước ngoài."
+        },
+        {
+          "cn": "他还没有明确的打算。",
+          "pinyin": "tā hái méiyǒu míngquè de dǎsuàn.",
+          "vn": "Anh ấy vẫn chưa có kế hoạch rõ ràng."
+        }
+      ]
+    },
+    {
+      "hanzi": "高铁",
+      "pinyin": "gāotiě",
+      "pos": "dt.",
+      "vn": "tàu cao tốc",
+      "examples": [
+        {
+          "cn": "我们坐高铁去北京吧,又快又方便。",
+          "pinyin": "wǒmen zuò gāotiě qù Běijīng ba, yòu kuài yòu fāngbiàn.",
+          "vn": "Chúng ta đi tàu cao tốc đến Bắc Kinh đi, vừa nhanh vừa tiện."
+        },
+        {
+          "cn": "高铁票已经订好了,下午三点出发。",
+          "pinyin": "gāotiě piào yǐjīng dìng hǎo le, xiàwǔ sān diǎn chūfā.",
+          "vn": "Vé tàu cao tốc đã đặt xong rồi, ba giờ chiều xuất phát."
+        },
+        {
+          "cn": "中国的高铁速度特别快。",
+          "pinyin": "Zhōngguó de gāotiě sùdù tèbié kuài.",
+          "vn": "Tốc độ tàu cao tốc của Trung Quốc rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "pos": "dgt./tt.",
+      "vn": "được, ổn",
+      "examples": [
+        {
+          "cn": "明天见面,行吗?",
+          "pinyin": "míngtiān jiànmiàn, xíng ma?",
+          "vn": "Mai gặp nhau, được không?"
+        },
+        {
+          "cn": "行,就这么定了。",
+          "pinyin": "xíng, jiù zhème dìng le.",
+          "vn": "Được, vậy quyết định thế nhé."
+        },
+        {
+          "cn": "这个办法行不行?",
+          "pinyin": "zhège bànfǎ xíng bu xíng?",
+          "vn": "Cách này có ổn không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "pos": "dt.",
+      "vn": "ngã tư, giao lộ",
+      "examples": [
+        {
+          "cn": "在前面的路口右转就到了。",
+          "pinyin": "zài qiánmiàn de lùkǒu yòu zhuǎn jiù dào le.",
+          "vn": "Rẽ phải ở ngã tư phía trước là đến."
+        },
+        {
+          "cn": "过路口的时候一定要小心。",
+          "pinyin": "guò lùkǒu de shíhou yídìng yào xiǎoxīn.",
+          "vn": "Khi qua ngã tư nhất định phải cẩn thận."
+        },
+        {
+          "cn": "路口的红绿灯坏了。",
+          "pinyin": "lùkǒu de hóng-lǜdēng huài le.",
+          "vn": "Đèn giao thông ở ngã tư bị hỏng rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "pos": "dgt./tt.",
+      "vn": "cẩn thận",
+      "examples": [
+        {
+          "cn": "过马路的时候要小心。",
+          "pinyin": "guò mǎlù de shíhou yào xiǎoxīn.",
+          "vn": "Khi qua đường phải cẩn thận."
+        },
+        {
+          "cn": "小心点儿,地上很滑。",
+          "pinyin": "xiǎoxīn diǎnr, dìshang hěn huá.",
+          "vn": "Cẩn thận chút, nền nhà rất trơn."
+        },
+        {
+          "cn": "他开车一直很小心。",
+          "pinyin": "tā kāichē yìzhí hěn xiǎoxīn.",
+          "vn": "Anh ấy lái xe luôn rất cẩn thận."
+        }
+      ]
+    },
+    {
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "pos": "dgt.",
+      "vn": "đến muộn",
+      "examples": [
+        {
+          "cn": "今天路上堵车,我迟到了。",
+          "pinyin": "jīntiān lùshang dǔchē, wǒ chídào le.",
+          "vn": "Hôm nay đường tắc xe, tôi đến muộn rồi."
+        },
+        {
+          "cn": "请不要再迟到了。",
+          "pinyin": "qǐng búyào zài chídào le.",
+          "vn": "Xin đừng đến muộn nữa."
+        },
+        {
+          "cn": "如果你再迟到,老板会生气的。",
+          "pinyin": "rúguǒ nǐ zài chídào, lǎobǎn huì shēngqì de.",
+          "vn": "Nếu bạn còn đến muộn, sếp sẽ nổi giận đấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "红绿灯",
+      "pinyin": "hóng-lǜdēng",
+      "pos": "dt.",
+      "vn": "đèn giao thông",
+      "examples": [
+        {
+          "cn": "前面有个红绿灯,我们在那儿等一下。",
+          "pinyin": "qiánmiàn yǒu ge hóng-lǜdēng, wǒmen zài nàr děng yíxià.",
+          "vn": "Phía trước có đèn giao thông, chúng ta đợi ở đó một chút."
+        },
+        {
+          "cn": "红灯停,绿灯行,这是基本的交通规则。",
+          "pinyin": "hóngdēng tíng, lǜdēng xíng, zhè shì jīběn de jiāotōng guīzé.",
+          "vn": "Đèn đỏ dừng, đèn xanh đi, đây là quy tắc giao thông cơ bản."
+        },
+        {
+          "cn": "这个路口的红绿灯坏了好几天了。",
+          "pinyin": "zhège lùkǒu de hóng-lǜdēng huài le hǎo jǐ tiān le.",
+          "vn": "Đèn giao thông ở ngã tư này đã hỏng mấy ngày rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "后来",
+      "pinyin": "hòulái",
+      "pos": "dt.",
+      "vn": "sau đó",
+      "examples": [
+        {
+          "cn": "我们以前是同学,后来就没联系了。",
+          "pinyin": "wǒmen yǐqián shì tóngxué, hòulái jiù méi liánxì le.",
+          "vn": "Trước đây chúng tôi là bạn học, sau đó thì mất liên lạc."
+        },
+        {
+          "cn": "他一开始不同意,后来被我说服了。",
+          "pinyin": "tā yì kāishǐ bù tóngyì, hòulái bèi wǒ shuōfú le.",
+          "vn": "Lúc đầu anh ấy không đồng ý, sau đó bị tôi thuyết phục."
+        },
+        {
+          "cn": "后来发生了什么事?",
+          "pinyin": "hòulái fāshēng le shénme shì?",
+          "vn": "Sau đó đã xảy ra chuyện gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "急",
+      "pinyin": "jí",
+      "pos": "tt./dgt.",
+      "vn": "gấp, nóng vội, sốt ruột",
+      "examples": [
+        {
+          "cn": "别急,慢慢来。",
+          "pinyin": "bié jí, mànmàn lái.",
+          "vn": "Đừng vội, từ từ thôi."
+        },
+        {
+          "cn": "他有急事,先走了。",
+          "pinyin": "tā yǒu jí shì, xiān zǒu le.",
+          "vn": "Anh ấy có việc gấp nên đi trước rồi."
+        },
+        {
+          "cn": "你这么急着去哪儿?",
+          "pinyin": "nǐ zhème jí zhe qù nǎr?",
+          "vn": "Bạn vội vàng đi đâu vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "pos": "liên.",
+      "vn": "nếu",
+      "examples": [
+        {
+          "cn": "如果明天下雨,我们就不去爬山了。",
+          "pinyin": "rúguǒ míngtiān xiàyǔ, wǒmen jiù bú qù páshān le.",
+          "vn": "Nếu mai trời mưa, chúng ta sẽ không đi leo núi nữa."
+        },
+        {
+          "cn": "如果你不喜欢,可以换别的。",
+          "pinyin": "rúguǒ nǐ bù xǐhuan, kěyǐ huàn biéde.",
+          "vn": "Nếu bạn không thích, có thể đổi cái khác."
+        },
+        {
+          "cn": "如果有问题,随时给我打电话。",
+          "pinyin": "rúguǒ yǒu wèntí, suíshí gěi wǒ dǎ diànhuà.",
+          "vn": "Nếu có vấn đề gì, cứ gọi điện cho tôi bất cứ lúc nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "pos": "dt.",
+      "vn": "trước đây",
+      "examples": [
+        {
+          "cn": "我以前住在上海。",
+          "pinyin": "wǒ yǐqián zhù zài Shànghǎi.",
+          "vn": "Trước đây tôi sống ở Thượng Hải."
+        },
+        {
+          "cn": "他以前的工作比现在轻松。",
+          "pinyin": "tā yǐqián de gōngzuò bǐ xiànzài qīngsōng.",
+          "vn": "Công việc trước đây của anh ấy nhàn hơn bây giờ."
+        },
+        {
+          "cn": "以前这儿还没有高铁站。",
+          "pinyin": "yǐqián zhèr hái méiyǒu gāotiězhàn.",
+          "vn": "Trước đây ở đây còn chưa có ga tàu cao tốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "耳机",
+      "pinyin": "ěrjī",
+      "pos": "dt.",
+      "vn": "tai nghe",
+      "examples": [
+        {
+          "cn": "我喜欢戴耳机听音乐。",
+          "pinyin": "wǒ xǐhuan dài ěrjī tīng yīnyuè.",
+          "vn": "Tôi thích đeo tai nghe để nghe nhạc."
+        },
+        {
+          "cn": "我的耳机找不到了。",
+          "pinyin": "wǒ de ěrjī zhǎo bu dào le.",
+          "vn": "Tai nghe của tôi tìm không thấy rồi."
+        },
+        {
+          "cn": "在图书馆看视频要戴耳机。",
+          "pinyin": "zài túshūguǎn kàn shìpín yào dài ěrjī.",
+          "vn": "Xem video trong thư viện phải đeo tai nghe."
+        }
+      ]
+    },
+    {
+      "hanzi": "充电宝",
+      "pinyin": "chōngdiànbǎo",
+      "pos": "dt.",
+      "vn": "sạc dự phòng",
+      "examples": [
+        {
+          "cn": "出门旅行要带个充电宝。",
+          "pinyin": "chūmén lǚxíng yào dài ge chōngdiànbǎo.",
+          "vn": "Đi du lịch phải mang theo một cục sạc dự phòng."
+        },
+        {
+          "cn": "我的充电宝没电了。",
+          "pinyin": "wǒ de chōngdiànbǎo méi diàn le.",
+          "vn": "Sạc dự phòng của tôi hết pin rồi."
+        },
+        {
+          "cn": "你能借我一下你的充电宝吗?",
+          "pinyin": "nǐ néng jiè wǒ yíxià nǐ de chōngdiànbǎo ma?",
+          "vn": "Bạn có thể cho tôi mượn sạc dự phòng một chút không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "常用",
+      "pinyin": "chángyòng",
+      "pos": "tt.",
+      "vn": "thường dùng",
+      "examples": [
+        {
+          "cn": "这是我们公司常用的软件。",
+          "pinyin": "zhè shì wǒmen gōngsī chángyòng de ruǎnjiàn.",
+          "vn": "Đây là phần mềm mà công ty chúng tôi thường dùng."
+        },
+        {
+          "cn": "这些都是日常生活中的常用词。",
+          "pinyin": "zhèxiē dōu shì rìcháng shēnghuó zhōng de chángyòng cí.",
+          "vn": "Đây đều là những từ thường dùng trong cuộc sống hàng ngày."
+        },
+        {
+          "cn": "微信是中国人常用的聊天工具。",
+          "pinyin": "Wēixìn shì Zhōngguórén chángyòng de liáotiān gōngjù.",
+          "vn": "Wechat là công cụ trò chuyện mà người Trung Quốc thường dùng."
+        }
+      ]
+    },
+    {
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "pos": "phó.",
+      "vn": "càng",
+      "examples": [
+        {
+          "cn": "天气越来越冷了。",
+          "pinyin": "tiānqì yuè lái yuè lěng le.",
+          "vn": "Thời tiết ngày càng lạnh hơn."
+        },
+        {
+          "cn": "你越努力,就会越成功。",
+          "pinyin": "nǐ yuè nǔlì, jiù huì yuè chénggōng.",
+          "vn": "Bạn càng nỗ lực thì càng thành công."
+        },
+        {
+          "cn": "这本书越看越有意思。",
+          "pinyin": "zhè běn shū yuè kàn yuè yǒu yìsi.",
+          "vn": "Cuốn sách này càng đọc càng thấy thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "分开",
+      "pinyin": "fēnkāi",
+      "pos": "dgt.",
+      "vn": "tách ra, chia tay",
+      "examples": [
+        {
+          "cn": "我们俩在火车站分开了。",
+          "pinyin": "wǒmen liǎ zài huǒchēzhàn fēnkāi le.",
+          "vn": "Hai chúng tôi đã chia tay nhau ở ga tàu."
+        },
+        {
+          "cn": "把这两件事分开来看。",
+          "pinyin": "bǎ zhè liǎng jiàn shì fēnkāi lái kàn.",
+          "vn": "Hãy tách hai việc này ra mà nhìn nhận."
+        },
+        {
+          "cn": "他们两个人分开好几年了。",
+          "pinyin": "tāmen liǎng ge rén fēnkāi hǎo jǐ nián le.",
+          "vn": "Hai người họ đã chia tay mấy năm rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "pos": "dgt.",
+      "vn": "kiểm tra",
+      "examples": [
+        {
+          "cn": "你再检查一下这些句子有没有错。",
+          "pinyin": "nǐ zài jiǎnchá yíxià zhèxiē jùzi yǒu méiyǒu cuò.",
+          "vn": "Bạn kiểm tra lại xem những câu này có lỗi không."
+        },
+        {
+          "cn": "出国前要检查一下护照和机票。",
+          "pinyin": "chūguó qián yào jiǎnchá yíxià hùzhào hé jīpiào.",
+          "vn": "Trước khi ra nước ngoài phải kiểm tra hộ chiếu và vé máy bay."
+        },
+        {
+          "cn": "医生给我做了一次全面检查。",
+          "pinyin": "yīshēng gěi wǒ zuò le yí cì quánmiàn jiǎnchá.",
+          "vn": "Bác sĩ đã kiểm tra toàn diện cho tôi một lần."
+        }
+      ]
+    },
+    {
+      "hanzi": "刷",
+      "pinyin": "shuā",
+      "pos": "dgt.",
+      "vn": "quẹt (thẻ)",
+      "examples": [
+        {
+          "cn": "现在坐地铁都用手机刷一下就行了。",
+          "pinyin": "xiànzài zuò dìtiě dōu yòng shǒujī shuā yíxià jiù xíng le.",
+          "vn": "Bây giờ đi tàu điện ngầm chỉ cần quẹt điện thoại một cái là được."
+        },
+        {
+          "cn": "我可以刷卡吗?",
+          "pinyin": "wǒ kěyǐ shuākǎ ma?",
+          "vn": "Tôi có thể quẹt thẻ không?"
+        },
+        {
+          "cn": "每天晚上睡觉前记得刷牙。",
+          "pinyin": "měitiān wǎnshang shuìjiào qián jìde shuāyá.",
+          "vn": "Mỗi tối trước khi ngủ nhớ đánh răng."
+        }
+      ]
+    },
+    {
+      "hanzi": "检票",
+      "pinyin": "jiǎnpiào",
+      "pos": "dgt.",
+      "vn": "soát vé",
+      "examples": [
+        {
+          "cn": "请大家排队检票上车。",
+          "pinyin": "qǐng dàjiā páiduì jiǎnpiào shàngchē.",
+          "vn": "Mời mọi người xếp hàng soát vé lên xe."
+        },
+        {
+          "cn": "检票口在二楼。",
+          "pinyin": "jiǎnpiào kǒu zài èr lóu.",
+          "vn": "Cửa soát vé ở tầng hai."
+        },
+        {
+          "cn": "检票的时候别忘了拿出车票。",
+          "pinyin": "jiǎnpiào de shíhou bié wàngjì náchū chēpiào.",
+          "vn": "Khi soát vé đừng quên lấy vé tàu ra."
+        }
+      ]
+    },
+    {
+      "hanzi": "电梯",
+      "pinyin": "diàntī",
+      "pos": "dt.",
+      "vn": "thang máy, thang cuốn",
+      "examples": [
+        {
+          "cn": "这栋楼没有电梯,只能走楼梯。",
+          "pinyin": "zhè dòng lóu méiyǒu diàntī, zhǐ néng zǒu lóutī.",
+          "vn": "Tòa nhà này không có thang máy, chỉ có thể đi cầu thang bộ."
+        },
+        {
+          "cn": "电梯坏了,我们得爬楼梯上去。",
+          "pinyin": "diàntī huài le, wǒmen děi pá lóutī shàngqù.",
+          "vn": "Thang máy hỏng rồi, chúng ta phải leo cầu thang lên."
+        },
+        {
+          "cn": "商场里的电梯特别多人。",
+          "pinyin": "shāngchǎng lǐ de diàntī tèbié duō rén.",
+          "vn": "Thang cuốn trong trung tâm thương mại rất đông người."
+        }
+      ]
+    },
+    {
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "pos": "dgt.",
+      "vn": "nghỉ (lễ, học)",
+      "examples": [
+        {
+          "cn": "我们学校下周放假。",
+          "pinyin": "wǒmen xuéxiào xià zhōu fàngjià.",
+          "vn": "Trường chúng tôi tuần sau nghỉ học."
+        },
+        {
+          "cn": "放假了,我打算在家好好休息。",
+          "pinyin": "fàngjià le, wǒ dǎsuàn zài jiā hǎohāo xiūxi.",
+          "vn": "Nghỉ rồi, tôi định ở nhà nghỉ ngơi thật tốt."
+        },
+        {
+          "cn": "你们公司什么时候放假?",
+          "pinyin": "nǐmen gōngsī shénme shíhou fàngjià?",
+          "vn": "Công ty các bạn khi nào nghỉ lễ?"
+        }
+      ]
+    },
+    {
+      "hanzi": "沙发",
+      "pinyin": "shāfā",
+      "pos": "dt.",
+      "vn": "ghế sofa",
+      "examples": [
+        {
+          "cn": "他躺在沙发上看电视。",
+          "pinyin": "tā tǎng zài shāfā shàng kàn diànshì.",
+          "vn": "Anh ấy nằm trên ghế sofa xem tivi."
+        },
+        {
+          "cn": "这张沙发坐着很舒服。",
+          "pinyin": "zhè zhāng shāfā zuò zhe hěn shūfu.",
+          "vn": "Chiếc ghế sofa này ngồi rất thoải mái."
+        },
+        {
+          "cn": "我们家的沙发是新买的。",
+          "pinyin": "wǒmen jiā de shāfā shì xīn mǎi de.",
+          "vn": "Ghế sofa nhà tôi mới mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "pos": "tt.",
+      "vn": "yên tĩnh",
+      "examples": [
+        {
+          "cn": "图书馆里很安静。",
+          "pinyin": "túshūguǎn lǐ hěn ānjìng.",
+          "vn": "Trong thư viện rất yên tĩnh."
+        },
+        {
+          "cn": "请大家安静一下,我有话要说。",
+          "pinyin": "qǐng dàjiā ānjìng yíxià, wǒ yǒu huà yào shuō.",
+          "vn": "Mời mọi người yên lặng một chút, tôi có điều muốn nói."
+        },
+        {
+          "cn": "我喜欢在安静的环境里学习。",
+          "pinyin": "wǒ xǐhuan zài ānjìng de huánjìng lǐ xuéxí.",
+          "vn": "Tôi thích học tập trong môi trường yên tĩnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "pos": "dgt.",
+      "vn": "lựa chọn",
+      "examples": [
+        {
+          "cn": "你有很多选择,慢慢想吧。",
+          "pinyin": "nǐ yǒu hěn duō xuǎnzé, mànmàn xiǎng ba.",
+          "vn": "Bạn có nhiều lựa chọn, từ từ suy nghĩ đi."
+        },
+        {
+          "cn": "我选择了一份比较轻松的工作。",
+          "pinyin": "wǒ xuǎnzé le yí fèn bǐjiào qīngsōng de gōngzuò.",
+          "vn": "Tôi đã chọn một công việc tương đối nhàn."
+        },
+        {
+          "cn": "在这两个之间,我真的不知道怎么选择。",
+          "pinyin": "zài zhè liǎng ge zhījiān, wǒ zhēnde bù zhīdào zěnme xuǎnzé.",
+          "vn": "Giữa hai cái này, tôi thực sự không biết chọn thế nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "pos": "phó.",
+      "vn": "phải, bắt buộc",
+      "examples": [
+        {
+          "cn": "这件事你必须认真对待。",
+          "pinyin": "zhè jiàn shì nǐ bìxū rènzhēn duìdài.",
+          "vn": "Việc này bạn phải đối xử nghiêm túc."
+        },
+        {
+          "cn": "上车前必须检票。",
+          "pinyin": "shàngchē qián bìxū jiǎnpiào.",
+          "vn": "Trước khi lên xe phải soát vé."
+        },
+        {
+          "cn": "明天必须交作业,别忘了。",
+          "pinyin": "míngtiān bìxū jiāo zuòyè, bié wàng le.",
+          "vn": "Mai phải nộp bài tập, đừng quên đấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "北京南站",
+      "pinyin": "Běijīng Nán Zhàn",
+      "pos": "danh từ riêng",
+      "vn": "Ga Nam Bắc Kinh",
+      "examples": [
+        {
+          "cn": "我们在北京南站下车。",
+          "pinyin": "wǒmen zài Běijīng Nán Zhàn xiàchē.",
+          "vn": "Chúng tôi xuống xe ở Ga Nam Bắc Kinh."
+        },
+        {
+          "cn": "从北京南站坐高铁到上海很方便。",
+          "pinyin": "cóng Běijīng Nán Zhàn zuò gāotiě dào Shànghǎi hěn fāngbiàn.",
+          "vn": "Từ Ga Nam Bắc Kinh đi tàu cao tốc đến Thượng Hải rất tiện lợi."
+        },
+        {
+          "cn": "北京南站人特别多,检票要排很长的队。",
+          "pinyin": "Běijīng Nán Zhàn rén tèbié duō, jiǎnpiào yào pái hěn cháng de duì.",
+          "vn": "Ga Nam Bắc Kinh rất đông người, soát vé phải xếp hàng rất dài."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式\"该……了\" - Cụm cố định \"该……了\"",
+      "explanation_vn": "Cụm cố định \"该……了\" biểu thị đã đến lúc cần phải làm việc gì đó, thường dùng trong khẩu ngữ. Công thức: CN + 该 + ĐT(+ TN) + 了 → \"đã đến lúc phải... rồi\". Lưu ý: câu thường đi kèm mốc thời gian hoặc lý do; 应该 nêu lời khuyên chung; muốn nói \"chưa đến lúc\" dùng 还没到...的时候.",
+      "examples": [
+        {
+          "cn": "咱们该买去上海的票了。",
+          "pinyin": "Zánmen gāi mǎi qù Shànghǎi de piào le.",
+          "vn": "Chúng ta nên mua vé đi Thượng Hải rồi."
+        },
+        {
+          "cn": "八点了，该上课了。",
+          "pinyin": "Bā diǎn le, gāi shàngkè le.",
+          "vn": "Tám giờ rồi, đến giờ học rồi."
+        },
+        {
+          "cn": "已经很晚了，我该睡觉了。",
+          "pinyin": "Yǐjīng hěn wǎn le, wǒ gāi shuìjiào le.",
+          "vn": "Đã rất muộn rồi, tôi phải đi ngủ rồi."
+        }
+      ]
+    },
+    {
+      "title": "假设复句\"如果……，就……\" - Câu phức giả thiết \"如果……，就……\"",
+      "explanation_vn": "Trong câu phức giả thiết \"如果……，就……\", mệnh đề theo sau \"如果\" là một giả thiết, mệnh đề theo sau \"就\" là kết quả xảy ra trong tình huống giả thiết đó. Lưu ý, chủ ngữ của mệnh đề thứ hai đặt trước \"就\". Công thức: 如果 + vế giả thiết, (CN2) + 就 + kết quả → \"nếu... thì...\". Lưu ý: 如果 có thể đứng trước hoặc sau chủ ngữ vế đầu; chủ ngữ vế sau đứng trước 就; dùng 就 để nối kết quả giả thiết, tránh dùng 所以 theo mẫu chỉ nguyên nhân.",
+      "examples": [
+        {
+          "cn": "如果没走错，二十分钟以前就到了。",
+          "pinyin": "Rúguǒ méi zǒucuò, èrshí fēnzhōng yǐqián jiù dào le.",
+          "vn": "Nếu không đi lạc, thì hai mươi phút trước đã đến rồi."
+        },
+        {
+          "cn": "如果你需要帮忙，就给我打电话。",
+          "pinyin": "Rúguǒ nǐ xūyào bāngmáng, jiù gěi wǒ dǎ diànhuà.",
+          "vn": "Nếu bạn cần giúp đỡ, thì gọi điện cho tôi."
+        },
+        {
+          "cn": "如果有时间，我就去上海玩几天。",
+          "pinyin": "Rúguǒ yǒu shíjiān, wǒ jiù qù Shànghǎi wán jǐ tiān.",
+          "vn": "Nếu có thời gian, tôi sẽ đi Thượng Hải chơi vài ngày."
+        },
+        {
+          "cn": "如果明天下雨，我们就不去爬山了。",
+          "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù páshān le.",
+          "vn": "Nếu ngày mai mưa thì chúng mình không đi leo núi nữa."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"越来越\" - Cụm cố định \"越来越\"",
+      "explanation_vn": "Cụm cố định \"越来越\" phía sau theo sau một tính từ hoặc động từ tâm lý, biểu thị theo thời gian trôi qua, mức độ có sự biến đổi. Trước tính từ hoặc động từ tâm lý không được thêm phó từ chỉ mức độ. Công thức: CN + 越来越 + TT/ĐT tâm lý → \"ngày càng...\"; không thêm 很/非常/太/更 sau 越来越. Lưu ý: có thể thêm 了 cuối câu hoặc lặp 越来越 cho nhiều đặc điểm; 越来越 chỉ sự thay đổi theo thời gian, còn 越A越B (bài 9) chỉ B thay đổi theo A.",
+      "examples": [
+        {
+          "cn": "前面的人越来越多。",
+          "pinyin": "Qiánmiàn de rén yuè lái yuè duō.",
+          "vn": "Người phía trước ngày càng nhiều."
+        },
+        {
+          "cn": "我越来越喜欢这里的生活了。",
+          "pinyin": "Wǒ yuè lái yuè xǐhuan zhèlǐ de shēnghuó le.",
+          "vn": "Tôi ngày càng thích cuộc sống ở đây."
+        },
+        {
+          "cn": "她越来越高，也越来越漂亮了。",
+          "pinyin": "Tā yuè lái yuè gāo, yě yuè lái yuè piàoliang le.",
+          "vn": "Cô ấy ngày càng cao, cũng ngày càng xinh đẹp."
+        },
+        {
+          "cn": "天气越来越冷了。",
+          "pinyin": "Tiānqì yuèláiyuè lěng le.",
+          "vn": "Thời tiết ngày càng lạnh."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "家月，咱们该买去上海的票了。你打算怎么去上海？",
+          "pinyin": "Jiāyuè, zánmen gāi mǎi qù Shànghǎi de piào le. Nǐ dǎsuàn zěnme qù Shànghǎi?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我还没坐过高铁，咱们坐高铁去，怎么样？",
+          "pinyin": "Wǒ hái méi zuòguò gāotiě, zánmen zuò gāotiě qù, zěnmeyàng?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "没问题，从北京到上海的高铁很多，非常方便。",
+          "pinyin": "Méi wèntí, cóng Běijīng dào Shànghǎi de gāotiě hěn duō, fēicháng fāngbiàn."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "行！怎么买高铁票？",
+          "pinyin": "Xíng! Zěnme mǎi gāotiě piào?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "用手机App就能买。给我你的护照，我帮你买。",
+          "pinyin": "Yòng shǒujī App jiù néng mǎi. Gěi wǒ nǐ de hùzhào, wǒ bāng nǐ mǎi."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "早就听说过高铁，终于可以坐上了。",
+          "pinyin": "Zǎo jiù tīngshuōguò gāotiě, zhōngyú kěyǐ zuòshàng le."
+        },
+        {
+          "speaker": "李文",
+          "cn": "高铁又快又舒服，你一定会喜欢的。",
+          "pinyin": "Gāotiě yòu kuài yòu shūfu, nǐ yídìng huì xǐhuan de."
+        }
+      ],
+      "translation_vn": "Lý Văn: Gia Nguyệt à, chúng ta nên mua vé đi Thượng Hải rồi. Cậu định đi Thượng Hải bằng cách nào?\nBạch Gia Nguyệt: Mình chưa đi tàu cao tốc bao giờ, chúng ta đi tàu cao tốc nhé?\nLý Văn: Không vấn đề gì, tàu cao tốc từ Bắc Kinh đến Thượng Hải rất nhiều, rất tiện lợi.\nBạch Gia Nguyệt: Được! Mua vé tàu cao tốc thế nào?\nLý Văn: Dùng App trên điện thoại là mua được. Đưa hộ chiếu cho mình, mình mua giúp cho.\nBạch Gia Nguyệt: Sớm đã nghe nói về tàu cao tốc rồi, cuối cùng cũng được đi rồi.\nLý Văn: Tàu cao tốc vừa nhanh vừa thoải mái, cậu chắc chắn sẽ thích đấy.",
+      "audio_dialogue": "6-1.mp3",
+      "audio_vocab": "6-2.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月打算怎么去上海？",
+          "q_vn": "Bạch Gia Nguyệt định đi Thượng Hải bằng cách nào?",
+          "a_cn": "她打算坐高铁去上海。",
+          "a_vn": "Cô định đi tàu cao tốc đến Thượng Hải."
+        },
+        {
+          "q_cn": "怎么买高铁票？",
+          "q_vn": "Mua vé tàu cao tốc như thế nào?",
+          "a_cn": "用手机App就能买。",
+          "a_vn": "Dùng App trên điện thoại là mua được."
+        },
+        {
+          "q_cn": "李文说高铁有什么特点？",
+          "q_vn": "Lý Văn nói tàu cao tốc có đặc điểm gì?",
+          "a_cn": "她说高铁又快又舒服。",
+          "a_vn": "Cô nói tàu cao tốc vừa nhanh vừa thoải mái."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "过了前面的路口就到高铁站了。",
+          "pinyin": "Guò le qiánmiàn de lùkǒu jiù dào gāotiězhàn le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我看见了。马上就到了，这条路车很多，您小心点儿。",
+          "pinyin": "Wǒ kànjiàn le. Mǎshàng jiù dào le, zhè tiáo lù chē hěn duō, nín xiǎoxīn diǎnr."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好，你们还有一个小时，应该不会迟到的。",
+          "pinyin": "Hǎo, nǐmen hái yǒu yí ge xiǎoshí, yīnggāi bú huì chídào de."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我发现这条路车多，红绿灯也多。",
+          "pinyin": "Wǒ fāxiàn zhè tiáo lù chē duō, hóng-lǜdēng yě duō."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是啊，这条路我走过一次，后来再也不走了。",
+          "pinyin": "Shì a, zhè tiáo lù wǒ zǒuguò yí cì, hòulái zài yě bù zǒu le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "那您今天为什么走了这条路？",
+          "pinyin": "Nà nín jīntiān wèishénme zǒu le zhè tiáo lù?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我一急就走错了。如果没走错，二十分钟以前就到了。",
+          "pinyin": "Wǒ yì jí jiù zǒucuò le. Rúguǒ méi zǒucuò, èrshí fēnzhōng yǐqián jiù dào le."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Qua ngã tư phía trước là đến ga tàu cao tốc rồi.\nBạch Gia Nguyệt: Em thấy rồi. Sắp đến nơi rồi, con đường này nhiều xe lắm, anh cẩn thận chút nhé.\nLưu Minh: Được, các em vẫn còn một tiếng nữa, chắc sẽ không muộn đâu.\nBạch Gia Nguyệt: Em thấy con đường này xe nhiều, đèn giao thông cũng nhiều.\nLưu Minh: Đúng vậy, con đường này anh từng đi một lần, sau đó không bao giờ đi nữa.\nBạch Gia Nguyệt: Vậy sao hôm nay anh lại đi đường này?\nLưu Minh: Anh vội quá nên đi nhầm đường. Nếu không đi nhầm thì hai mươi phút trước đã đến rồi.",
+      "audio_dialogue": "6-3.mp3",
+      "audio_vocab": "6-4.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明提醒白家月注意什么？",
+          "q_vn": "Lưu Minh nhắc Bạch Gia Nguyệt chú ý điều gì?",
+          "a_cn": "他提醒她这条路车很多，要小心点儿。",
+          "a_vn": "Anh nhắc cô con đường này nhiều xe, phải cẩn thận chút."
+        },
+        {
+          "q_cn": "刘明今天为什么走错了路？",
+          "q_vn": "Vì sao hôm nay Lưu Minh đi nhầm đường?",
+          "a_cn": "因为他一急就走错了。",
+          "a_vn": "Vì anh vội quá nên đi nhầm đường."
+        },
+        {
+          "q_cn": "如果没走错路，他们会提早多长时间到？",
+          "q_vn": "Nếu không đi nhầm đường, họ sẽ đến sớm bao lâu?",
+          "a_cn": "如果没走错，他们会提早二十分钟到。",
+          "a_vn": "Nếu không đi nhầm, họ sẽ đến sớm hai mươi phút."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "李文，我的耳机没电了，你有充电宝吗？",
+          "pinyin": "Lǐ Wén, wǒ de ěrjī méi diàn le, nǐ yǒu chōngdiànbǎo ma?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "有，这些常用的东西我都放在包里了，我给你拿。",
+          "pinyin": "Yǒu, zhèxiē chángyòng de dōngxi wǒ dōu fàng zài bāo lǐ le, wǒ gěi nǐ ná."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "前面的人越来越多。",
+          "pinyin": "Qiánmiàn de rén yuè lái yuè duō."
+        },
+        {
+          "speaker": "李文",
+          "cn": "对，马上就进高铁站了。咱们一起走，别分开。",
+          "pinyin": "Duì, mǎshàng jiù jìn gāotiězhàn le. Zánmen yìqǐ zǒu, bié fēnkāi."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好，你检查一下，高铁票都拿好了吗？",
+          "pinyin": "Hǎo, nǐ jiǎnchá yíxià, gāotiě piào dōu ná hǎo le ma?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "不用拿票，刷护照就能检票进站。",
+          "pinyin": "Búyòng ná piào, shuā hùzhào jiù néng jiǎnpiào jìn zhàn."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "去哪里检票？",
+          "pinyin": "Qù nǎlǐ jiǎnpiào?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "检票口在二层，我们一会儿坐电梯上去。",
+          "pinyin": "Jiǎnpiàokǒu zài èr céng, wǒmen yíhuìr zuò diàntī shàngqù."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Lý Văn ơi, tai nghe của mình hết pin rồi, cậu có sạc dự phòng không?\nLý Văn: Có, mấy món đồ hay dùng này mình đều để trong túi rồi, để mình lấy cho cậu.\nBạch Gia Nguyệt: Người phía trước ngày càng đông.\nLý Văn: Đúng vậy, sắp vào ga cao tốc rồi. Chúng ta đi cùng nhau, đừng tách ra.\nBạch Gia Nguyệt: Được, cậu kiểm tra xem, vé tàu cao tốc đã cầm sẵn chưa?\nLý Văn: Không cần cầm vé, quẹt hộ chiếu là soát vé vào ga được rồi.\nBạch Gia Nguyệt: Soát vé ở đâu vậy?\nLý Văn: Cửa soát vé ở tầng hai, lát nữa chúng ta đi thang máy lên.",
+      "audio_dialogue": "6-5.mp3",
+      "audio_vocab": "6-6.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月为什么向李文借东西？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt mượn đồ từ Lý Văn?",
+          "a_cn": "因为她的耳机没电了，需要充电宝。",
+          "a_vn": "Vì tai nghe của cô hết pin, cần sạc dự phòng."
+        },
+        {
+          "q_cn": "进站检票需要用什么？",
+          "q_vn": "Vào ga soát vé cần dùng gì?",
+          "a_cn": "不用拿票，刷护照就能检票进站。",
+          "a_vn": "Không cần cầm vé, quẹt hộ chiếu là soát vé vào ga được."
+        },
+        {
+          "q_cn": "检票口在哪里？",
+          "q_vn": "Cửa soát vé ở đâu?",
+          "a_cn": "检票口在二层，要坐电梯上去。",
+          "a_vn": "Cửa soát vé ở tầng hai, phải đi thang máy lên."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "这次放假，我去了北京，还去了上海。我是从北京南站坐高铁去的上海。我觉得坐在高铁上跟坐在家里的沙发上一样，又安静又舒服。坐累了就站一会儿，饿了就点外卖。对，你没听错，高铁上可以点外卖，只需要选择好车站和想吃的东西，到站时不用下车，服务员就会给你拿过来。现在喜欢坐高铁的人越来越多。我爸妈来中国旅游的时候，必须带他们也坐一次高铁。",
+          "pinyin": "Zhè cì fàngjià, wǒ qù le Běijīng, hái qù le Shànghǎi. Wǒ shì cóng Běijīng Nán Zhàn zuò gāotiě qù de Shànghǎi. Wǒ juéde zuò zài gāotiě shàng gēn zuò zài jiā lǐ de shāfā shàng yíyàng, yòu ānjìng yòu shūfu. Zuòlèi le jiù zhàn yíhuìr, è le jiù diǎn wàimài. Duì, nǐ méi tīngcuò, gāotiě shàng kěyǐ diǎn wàimài, zhǐ xūyào xuǎnzé hǎo chēzhàn hé xiǎng chī de dōngxi, dào zhàn shí búyòng xià chē, fúwùyuán jiù huì gěi nǐ ná guòlái. Xiànzài xǐhuan zuò gāotiě de rén yuè lái yuè duō. Wǒ bà mā lái Zhōngguó lǚyóu de shíhou, bìxū dài tāmen yě zuò yí cì gāotiě."
+        }
+      ],
+      "translation_vn": "Kỳ nghỉ lần này, mình đã đi Bắc Kinh, rồi còn đi Thượng Hải nữa. Mình đi tàu cao tốc từ Ga Nam Bắc Kinh đến Thượng Hải. Mình thấy ngồi trên tàu cao tốc cũng giống như ngồi trên ghế sofa ở nhà vậy, vừa yên tĩnh vừa thoải mái. Ngồi mỏi thì đứng dậy một lát, đói thì gọi đồ ăn mang tới. Đúng vậy, bạn không nghe nhầm đâu, trên tàu cao tốc có thể đặt đồ ăn, chỉ cần chọn đúng ga và món muốn ăn, đến ga không cần xuống tàu, nhân viên sẽ mang đến tận nơi cho bạn. Hiện nay người thích đi tàu cao tốc ngày càng nhiều. Khi bố mẹ mình sang Trung Quốc du lịch, nhất định phải cho họ đi tàu cao tốc một lần.",
+      "audio_dialogue": "6-7.mp3",
+      "audio_vocab": "6-8.mp3",
+      "questions": [
+        {
+          "q_cn": "作者是从哪里坐高铁去上海的？",
+          "q_vn": "Tác giả đi tàu cao tốc từ đâu đến Thượng Hải?",
+          "a_cn": "他是从北京南站坐高铁去上海的。",
+          "a_vn": "Anh ấy đi tàu cao tốc từ Ga Nam Bắc Kinh đến Thượng Hải."
+        },
+        {
+          "q_cn": "在高铁上饿了怎么办？",
+          "q_vn": "Trên tàu cao tốc đói thì làm thế nào?",
+          "a_cn": "饿了就可以点外卖，服务员会把食物送过来。",
+          "a_vn": "Đói thì có thể đặt đồ ăn mang tới, nhân viên sẽ mang đến tận nơi."
+        },
+        {
+          "q_cn": "作者打算以后做什么？",
+          "q_vn": "Tác giả định sau này làm gì?",
+          "a_cn": "他打算爸妈来中国旅游时，带他们也坐一次高铁。",
+          "a_vn": "Anh ấy định khi bố mẹ sang Trung Quốc du lịch, sẽ cho họ đi tàu cao tốc một lần."
+        }
+      ]
+    }
+  ]
+}

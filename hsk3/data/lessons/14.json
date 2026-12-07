@@ -1,0 +1,938 @@
+{
+  "vocab": [
+    {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "pos": "dt.",
+      "vn": "từ điển",
+      "examples": [
+        {
+          "cn": "我不认识这个字,查一下词典吧。",
+          "pinyin": "Wǒ bú rènshi zhège zì, chá yíxià cídiǎn ba.",
+          "vn": "Tôi không biết chữ này, tra từ điển xem."
+        },
+        {
+          "cn": "学外语的时候,词典是很有用的工具。",
+          "pinyin": "Xué wàiyǔ de shíhou, cídiǎn shì hěn yǒuyòng de gōngjù.",
+          "vn": "Khi học ngoại ngữ, từ điển là một công cụ rất hữu ích."
+        },
+        {
+          "cn": "我手机里有一个汉语词典。",
+          "pinyin": "Wǒ shǒujī lǐ yǒu yí gè Hànyǔ cídiǎn.",
+          "vn": "Trong điện thoại tôi có một quyển từ điển tiếng Hán."
+        }
+      ]
+    },
+    {
+      "hanzi": "最好",
+      "pinyin": "zuìhǎo",
+      "pos": "phó.",
+      "vn": "tốt nhất nên",
+      "examples": [
+        {
+          "cn": "下雨了,你最好带把伞。",
+          "pinyin": "Xiàyǔ le, nǐ zuìhǎo dài bǎ sǎn.",
+          "vn": "Trời mưa rồi, bạn tốt nhất nên mang theo cây dù."
+        },
+        {
+          "cn": "身体不舒服的话,最好去医院看看。",
+          "pinyin": "Shēntǐ bù shūfu dehuà, zuìhǎo qù yīyuàn kànkan.",
+          "vn": "Nếu cơ thể không khỏe thì tốt nhất nên đi khám bệnh viện."
+        },
+        {
+          "cn": "考试前最好多复习几遍。",
+          "pinyin": "Kǎoshì qián zuìhǎo duō fùxí jǐ biàn.",
+          "vn": "Trước khi thi tốt nhất nên ôn lại nhiều lần."
+        }
+      ]
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "pos": "lượng.",
+      "vn": "tiết (buổi học)",
+      "examples": [
+        {
+          "cn": "我们今天有四节课。",
+          "pinyin": "Wǒmen jīntiān yǒu sì jié kè.",
+          "vn": "Hôm nay chúng tôi có bốn tiết học."
+        },
+        {
+          "cn": "下一节是数学课。",
+          "pinyin": "Xià yì jié shì shùxué kè.",
+          "vn": "Tiết sau là tiết toán."
+        },
+        {
+          "cn": "这节课讲得特别有意思。",
+          "pinyin": "Zhè jié kè jiǎng de tèbié yǒu yìsi.",
+          "vn": "Tiết học này giảng rất thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "pos": "dt.",
+      "vn": "thư viện",
+      "examples": [
+        {
+          "cn": "周末我常常去图书馆看书。",
+          "pinyin": "Zhōumò wǒ chángcháng qù túshūguǎn kànshū.",
+          "vn": "Cuối tuần tôi thường hay đến thư viện đọc sách."
+        },
+        {
+          "cn": "图书馆里很安静,很适合学习。",
+          "pinyin": "Túshūguǎn lǐ hěn ānjìng, hěn shìhé xuéxí.",
+          "vn": "Trong thư viện rất yên tĩnh, rất thích hợp để học bài."
+        },
+        {
+          "cn": "这本书可以在图书馆借到。",
+          "pinyin": "Zhè běn shū kěyǐ zài túshūguǎn jièdào.",
+          "vn": "Quyển sách này có thể mượn được ở thư viện."
+        }
+      ]
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "pos": "giới.",
+      "vn": "bị (dùng biểu thị ý bị động)",
+      "examples": [
+        {
+          "cn": "我的自行车被偷了。",
+          "pinyin": "Wǒ de zìxíngchē bèi tōu le.",
+          "vn": "Xe đạp của tôi bị mất trộm rồi."
+        },
+        {
+          "cn": "他被老师叫到办公室去了。",
+          "pinyin": "Tā bèi lǎoshī jiào dào bàngōngshì qù le.",
+          "vn": "Cậu ấy bị thầy giáo gọi lên văn phòng."
+        },
+        {
+          "cn": "这个故事被拍成了电影。",
+          "pinyin": "Zhège gùshi bèi pāichéngle diànyǐng.",
+          "vn": "Câu chuyện này đã được dựng thành phim."
+        }
+      ]
+    },
+    {
+      "hanzi": "名人",
+      "pinyin": "míngrén",
+      "pos": "dt.",
+      "vn": "người nổi tiếng",
+      "examples": [
+        {
+          "cn": "这个饭店里挂着很多名人的照片。",
+          "pinyin": "Zhège fàndiàn lǐ guàzhe hěn duō míngrén de zhàopiàn.",
+          "vn": "Trong nhà hàng này treo rất nhiều ảnh người nổi tiếng."
+        },
+        {
+          "cn": "他从一个普通人变成了名人。",
+          "pinyin": "Tā cóng yí gè pǔtōng rén biànchéngle míngrén.",
+          "vn": "Anh ấy từ một người bình thường trở thành người nổi tiếng."
+        },
+        {
+          "cn": "很多名人都来过这所大学演讲。",
+          "pinyin": "Hěn duō míngrén dōu láiguo zhè suǒ dàxué yǎnjiǎng.",
+          "vn": "Rất nhiều người nổi tiếng đã từng đến trường đại học này diễn thuyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gùshi",
+      "pos": "dt.",
+      "vn": "câu chuyện",
+      "examples": [
+        {
+          "cn": "妈妈每天晚上都给我讲故事。",
+          "pinyin": "Māma měitiān wǎnshang dōu gěi wǒ jiǎng gùshi.",
+          "vn": "Mỗi tối mẹ đều kể chuyện cho tôi nghe."
+        },
+        {
+          "cn": "这是一个真实发生的故事。",
+          "pinyin": "Zhè shì yí gè zhēnshí fāshēng de gùshi.",
+          "vn": "Đây là một câu chuyện có thật."
+        },
+        {
+          "cn": "这部电影讲的是一个爱情故事。",
+          "pinyin": "Zhè bù diànyǐng jiǎng de shì yí gè àiqíng gùshi.",
+          "vn": "Bộ phim này kể về một câu chuyện tình yêu."
+        }
+      ]
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "pos": "liên.",
+      "vn": "sau đó",
+      "examples": [
+        {
+          "cn": "我先写作业,然后再看电视。",
+          "pinyin": "Wǒ xiān xiě zuòyè, ránhòu zài kàn diànshì.",
+          "vn": "Tôi làm bài tập trước, sau đó mới xem ti vi."
+        },
+        {
+          "cn": "把菜洗干净,然后切成小块。",
+          "pinyin": "Bǎ cài xǐ gānjìng, ránhòu qiēchéng xiǎo kuài.",
+          "vn": "Rửa sạch rau, sau đó cắt thành miếng nhỏ."
+        },
+        {
+          "cn": "我们先去图书馆,然后一起吃饭。",
+          "pinyin": "Wǒmen xiān qù túshūguǎn, ránhòu yìqǐ chīfàn.",
+          "vn": "Chúng ta đi thư viện trước, sau đó cùng ăn cơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "pos": "dt.",
+      "vn": "báo",
+      "examples": [
+        {
+          "cn": "爷爷每天早上都看报纸。",
+          "pinyin": "Yéye měitiān zǎoshang dōu kàn bàozhǐ.",
+          "vn": "Sáng nào ông nội cũng đọc báo."
+        },
+        {
+          "cn": "这件事上了今天的报纸。",
+          "pinyin": "Zhè jiàn shì shàngle jīntiān de bàozhǐ.",
+          "vn": "Chuyện này đã lên báo hôm nay."
+        },
+        {
+          "cn": "现在很少有人买报纸了。",
+          "pinyin": "Xiànzài hěn shǎo yǒu rén mǎi bàozhǐ le.",
+          "vn": "Bây giờ rất ít người mua báo nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "pos": "dgt.",
+      "vn": "quên",
+      "examples": [
+        {
+          "cn": "我忘记带钥匙了。",
+          "pinyin": "Wǒ wàngjì dài yàoshi le.",
+          "vn": "Tôi quên mang chìa khóa rồi."
+        },
+        {
+          "cn": "别忘记明天的考试。",
+          "pinyin": "Bié wàngjì míngtiān de kǎoshì.",
+          "vn": "Đừng quên kỳ thi vào ngày mai."
+        },
+        {
+          "cn": "我永远不会忘记这件事。",
+          "pinyin": "Wǒ yǒngyuǎn bú huì wàngjì zhè jiàn shì.",
+          "vn": "Tôi sẽ không bao giờ quên chuyện này."
+        }
+      ]
+    },
+    {
+      "hanzi": "电子书",
+      "pinyin": "diànzǐshū",
+      "pos": "dt.",
+      "vn": "sách điện tử",
+      "examples": [
+        {
+          "cn": "现在很多人喜欢看电子书。",
+          "pinyin": "Xiànzài hěn duō rén xǐhuan kàn diànzǐshū.",
+          "vn": "Bây giờ rất nhiều người thích đọc sách điện tử."
+        },
+        {
+          "cn": "电子书不占地方,很方便带着。",
+          "pinyin": "Diànzǐshū bú zhàn dìfang, hěn fāngbiàn dàizhe.",
+          "vn": "Sách điện tử không chiếm chỗ, mang theo rất tiện."
+        },
+        {
+          "cn": "我在手机上下载了一本电子书。",
+          "pinyin": "Wǒ zài shǒujī shàng xiàzàile yì běn diànzǐshū.",
+          "vn": "Tôi đã tải một quyển sách điện tử trên điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "女生",
+      "pinyin": "nǚshēng",
+      "pos": "dt.",
+      "vn": "nữ sinh",
+      "examples": [
+        {
+          "cn": "我们班的女生比男生多。",
+          "pinyin": "Wǒmen bān de nǚshēng bǐ nánshēng duō.",
+          "vn": "Lớp chúng tôi nữ sinh nhiều hơn nam sinh."
+        },
+        {
+          "cn": "那个女生唱歌唱得很好听。",
+          "pinyin": "Nàge nǚshēng chànggē chàng de hěn hǎotīng.",
+          "vn": "Cô nữ sinh đó hát rất hay."
+        },
+        {
+          "cn": "她是我们学校最优秀的女生之一。",
+          "pinyin": "Tā shì wǒmen xuéxiào zuì yōuxiù de nǚshēng zhīyī.",
+          "vn": "Cô ấy là một trong những nữ sinh xuất sắc nhất trường chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "pos": "dgt.",
+      "vn": "biểu diễn",
+      "examples": [
+        {
+          "cn": "晚会上,她为大家表演了一个舞蹈。",
+          "pinyin": "Wǎnhuì shàng, tā wèi dàjiā biǎoyǎnle yí gè wǔdǎo.",
+          "vn": "Trong buổi dạ hội, cô ấy đã biểu diễn một tiết mục múa cho mọi người."
+        },
+        {
+          "cn": "他从小就喜欢在大家面前表演。",
+          "pinyin": "Tā cóngxiǎo jiù xǐhuan zài dàjiā miànqián biǎoyǎn.",
+          "vn": "Từ nhỏ cậu ấy đã thích biểu diễn trước mặt mọi người."
+        },
+        {
+          "cn": "这场表演真的太精彩了。",
+          "pinyin": "Zhè chǎng biǎoyǎn zhēnde tài jīngcǎi le.",
+          "vn": "Buổi biểu diễn này thật sự quá tuyệt vời."
+        }
+      ]
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "pos": "dt.",
+      "vn": "tiết mục",
+      "examples": [
+        {
+          "cn": "你最近在看什么电视节目?",
+          "pinyin": "Nǐ zuìjìn zài kàn shénme diànshì jiémù?",
+          "vn": "Gần đây bạn đang xem chương trình truyền hình gì?"
+        },
+        {
+          "cn": "晚会上有很多精彩的节目。",
+          "pinyin": "Wǎnhuì shàng yǒu hěn duō jīngcǎi de jiémù.",
+          "vn": "Trong buổi dạ hội có rất nhiều tiết mục hấp dẫn."
+        },
+        {
+          "cn": "我们班准备了一个跳舞的节目。",
+          "pinyin": "Wǒmen bān zhǔnbèile yí gè tiàowǔ de jiémù.",
+          "vn": "Lớp chúng tôi đã chuẩn bị một tiết mục nhảy múa."
+        }
+      ]
+    },
+    {
+      "hanzi": "怎么办",
+      "pinyin": "zěnme bàn",
+      "pos": "",
+      "vn": "phải làm sao, làm thế nào",
+      "examples": [
+        {
+          "cn": "手机丢了,怎么办?",
+          "pinyin": "Shǒujī diū le, zěnme bàn?",
+          "vn": "Điện thoại bị mất rồi, phải làm sao đây?"
+        },
+        {
+          "cn": "如果明天下雨,怎么办?",
+          "pinyin": "Rúguǒ míngtiān xiàyǔ, zěnme bàn?",
+          "vn": "Nếu ngày mai mưa thì phải làm thế nào?"
+        },
+        {
+          "cn": "我不知道该怎么办才好。",
+          "pinyin": "Wǒ bù zhīdào gāi zěnme bàn cái hǎo.",
+          "vn": "Tôi không biết nên làm sao cho phải."
+        }
+      ]
+    },
+    {
+      "hanzi": "校长",
+      "pinyin": "xiàozhǎng",
+      "pos": "dt.",
+      "vn": "hiệu trưởng",
+      "examples": [
+        {
+          "cn": "校长今天在全校大会上讲话了。",
+          "pinyin": "Xiàozhǎng jīntiān zài quánxiào dàhuì shàng jiǎnghuà le.",
+          "vn": "Hôm nay hiệu trưởng đã phát biểu trong buổi họp toàn trường."
+        },
+        {
+          "cn": "我们校长对学生特别严格。",
+          "pinyin": "Wǒmen xiàozhǎng duì xuésheng tèbié yángé.",
+          "vn": "Hiệu trưởng trường chúng tôi rất nghiêm khắc với học sinh."
+        },
+        {
+          "cn": "校长办公室在三楼。",
+          "pinyin": "Xiàozhǎng bàngōngshì zài sān lóu.",
+          "vn": "Văn phòng hiệu trưởng ở tầng ba."
+        }
+      ]
+    },
+    {
+      "hanzi": "面前",
+      "pinyin": "miànqián",
+      "pos": "dt.",
+      "vn": "trước mặt",
+      "examples": [
+        {
+          "cn": "他在老师面前从来不说谎。",
+          "pinyin": "Tā zài lǎoshī miànqián cónglái bù shuōhuǎng.",
+          "vn": "Trước mặt thầy giáo, cậu ấy không bao giờ nói dối."
+        },
+        {
+          "cn": "困难摆在我们面前,但我们不会放弃。",
+          "pinyin": "Kùnnan bǎi zài wǒmen miànqián, dàn wǒmen bú huì fàngqì.",
+          "vn": "Khó khăn bày ra trước mắt chúng tôi nhưng chúng tôi sẽ không bỏ cuộc."
+        },
+        {
+          "cn": "她不敢在那么多人面前讲话。",
+          "pinyin": "Tā bù gǎn zài nàme duō rén miànqián jiǎnghuà.",
+          "vn": "Cô ấy không dám phát biểu trước mặt nhiều người như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "pos": "phó.",
+      "vn": "hơi, có chút",
+      "examples": [
+        {
+          "cn": "这道题有些难,我不太会做。",
+          "pinyin": "Zhè dào tí yǒuxiē nán, wǒ bú tài huì zuò.",
+          "vn": "Câu hỏi này hơi khó, tôi không làm được lắm."
+        },
+        {
+          "cn": "听到这个消息,她有些激动。",
+          "pinyin": "Tīngdào zhège xiāoxi, tā yǒuxiē jīdòng.",
+          "vn": "Nghe tin này, cô ấy có chút xúc động."
+        },
+        {
+          "cn": "他今天看起来有些累。",
+          "pinyin": "Tā jīntiān kàn qǐlái yǒuxiē lèi.",
+          "vn": "Hôm nay nhìn anh ấy có vẻ hơi mệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "pos": "dgt.",
+      "vn": "tin tưởng",
+      "examples": [
+        {
+          "cn": "我相信他一定会成功的。",
+          "pinyin": "Wǒ xiāngxìn tā yídìng huì chénggōng de.",
+          "vn": "Tôi tin rằng anh ấy chắc chắn sẽ thành công."
+        },
+        {
+          "cn": "你说的话我都相信。",
+          "pinyin": "Nǐ shuō de huà wǒ dōu xiāngxìn.",
+          "vn": "Những gì bạn nói tôi đều tin."
+        },
+        {
+          "cn": "没有人相信他说的故事。",
+          "pinyin": "Méiyǒu rén xiāngxìn tā shuō de gùshi.",
+          "vn": "Không ai tin câu chuyện anh ấy kể."
+        }
+      ]
+    },
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "pos": "dt.",
+      "vn": "năm mới",
+      "examples": [
+        {
+          "cn": "祝你新年快乐!",
+          "pinyin": "Zhù nǐ xīnnián kuàilè!",
+          "vn": "Chúc bạn năm mới vui vẻ!"
+        },
+        {
+          "cn": "新年到了,家家户户都很热闹。",
+          "pinyin": "Xīnnián dào le, jiājiāhùhù dōu hěn rènao.",
+          "vn": "Năm mới đến rồi, nhà nhà đều nhộn nhịp."
+        },
+        {
+          "cn": "我们学校举办了一个新年晚会。",
+          "pinyin": "Wǒmen xuéxiào jǔbànle yí gè xīnnián wǎnhuì.",
+          "vn": "Trường chúng tôi đã tổ chức một buổi dạ hội năm mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "班级",
+      "pinyin": "bānjí",
+      "pos": "dt.",
+      "vn": "lớp học (các lớp)",
+      "examples": [
+        {
+          "cn": "我们班级一共有三十个学生。",
+          "pinyin": "Wǒmen bānjí yígòng yǒu sānshí gè xuésheng.",
+          "vn": "Lớp chúng tôi có tổng cộng ba mươi học sinh."
+        },
+        {
+          "cn": "每个班级都要表演一个节目。",
+          "pinyin": "Měi gè bānjí dōu yào biǎoyǎn yí gè jiémù.",
+          "vn": "Mỗi lớp đều phải biểu diễn một tiết mục."
+        },
+        {
+          "cn": "这个班级的成绩在学校里是最好的。",
+          "pinyin": "Zhège bānjí de chéngjì zài xuéxiào lǐ shì zuì hǎo de.",
+          "vn": "Thành tích của lớp này tốt nhất trong trường."
+        }
+      ]
+    },
+    {
+      "hanzi": "跳",
+      "pinyin": "tiào",
+      "pos": "dgt.",
+      "vn": "nhảy",
+      "examples": [
+        {
+          "cn": "她跳得特别好看。",
+          "pinyin": "Tā tiào de tèbié hǎokàn.",
+          "vn": "Cô ấy nhảy rất đẹp."
+        },
+        {
+          "cn": "孩子们高兴得跳了起来。",
+          "pinyin": "Háizimen gāoxìng de tiàole qǐlái.",
+          "vn": "Bọn trẻ vui đến mức nhảy cẫng lên."
+        },
+        {
+          "cn": "晚会上我们要一起跳舞。",
+          "pinyin": "Wǎnhuì shàng wǒmen yào yìqǐ tiàowǔ.",
+          "vn": "Trong buổi dạ hội chúng tôi sẽ cùng nhau nhảy múa."
+        }
+      ]
+    },
+    {
+      "hanzi": "留学生",
+      "pinyin": "liúxuéshēng",
+      "pos": "dt.",
+      "vn": "du học sinh",
+      "examples": [
+        {
+          "cn": "这所大学有很多留学生。",
+          "pinyin": "Zhè suǒ dàxué yǒu hěn duō liúxuéshēng.",
+          "vn": "Trường đại học này có rất nhiều du học sinh."
+        },
+        {
+          "cn": "我是来自越南的留学生。",
+          "pinyin": "Wǒ shì láizì Yuènán de liúxuéshēng.",
+          "vn": "Tôi là du học sinh đến từ Việt Nam."
+        },
+        {
+          "cn": "留学生们一起过了一个特别的新年。",
+          "pinyin": "Liúxuéshēngmen yìqǐ guòle yí gè tèbié de xīnnián.",
+          "vn": "Các du học sinh đã cùng nhau đón một cái Tết đặc biệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "pos": "dt.",
+      "vn": "cuối cùng",
+      "examples": [
+        {
+          "cn": "最后,他还是决定留下来。",
+          "pinyin": "Zuìhòu, tā háishi juédìng liú xiàlái.",
+          "vn": "Cuối cùng, anh ấy vẫn quyết định ở lại."
+        },
+        {
+          "cn": "比赛的最后,我们队赢了。",
+          "pinyin": "Bǐsài de zuìhòu, wǒmen duì yíng le.",
+          "vn": "Cuối trận đấu, đội chúng tôi đã thắng."
+        },
+        {
+          "cn": "这是我今天说的最后一句话。",
+          "pinyin": "Zhè shì wǒ jīntiān shuō de zuìhòu yí jù huà.",
+          "vn": "Đây là câu nói cuối cùng của tôi hôm nay."
+        }
+      ]
+    },
+    {
+      "hanzi": "一块儿",
+      "pinyin": "yíkuàir",
+      "pos": "phó.",
+      "vn": "cùng nhau",
+      "examples": [
+        {
+          "cn": "我们一块儿去吃饭吧。",
+          "pinyin": "Wǒmen yíkuàir qù chīfàn ba.",
+          "vn": "Chúng ta cùng nhau đi ăn cơm nhé."
+        },
+        {
+          "cn": "周末你想不想和我一块儿去逛街?",
+          "pinyin": "Zhōumò nǐ xiǎng bu xiǎng hé wǒ yíkuàir qù guàngjiē?",
+          "vn": "Cuối tuần bạn có muốn cùng tôi đi dạo phố không?"
+        },
+        {
+          "cn": "我们从小一块儿长大。",
+          "pinyin": "Wǒmen cóngxiǎo yíkuàir zhǎngdà.",
+          "vn": "Chúng tôi cùng nhau lớn lên từ nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "pos": "dt.",
+      "vn": "trang web",
+      "examples": [
+        {
+          "cn": "我在这个网站上买了一件衣服。",
+          "pinyin": "Wǒ zài zhège wǎngzhàn shàng mǎile yí jiàn yīfu.",
+          "vn": "Tôi đã mua một chiếc áo trên trang web này."
+        },
+        {
+          "cn": "这个网站的信息不太可靠。",
+          "pinyin": "Zhège wǎngzhàn de xìnxī bú tài kěkào.",
+          "vn": "Thông tin trên trang web này không đáng tin cậy lắm."
+        },
+        {
+          "cn": "你可以在学校网站上查课程表。",
+          "pinyin": "Nǐ kěyǐ zài xuéxiào wǎngzhàn shàng chá kèchéngbiǎo.",
+          "vn": "Bạn có thể tra thời khóa biểu trên trang web của trường."
+        }
+      ]
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "pos": "dt.",
+      "vn": "video",
+      "examples": [
+        {
+          "cn": "我每天都会看一些有意思的视频。",
+          "pinyin": "Wǒ měitiān dōu huì kàn yìxiē yǒu yìsi de shìpín.",
+          "vn": "Mỗi ngày tôi đều xem một vài video thú vị."
+        },
+        {
+          "cn": "他拍了一个视频发到网站上。",
+          "pinyin": "Tā pāile yí gè shìpín fā dào wǎngzhàn shàng.",
+          "vn": "Anh ấy quay một video rồi đăng lên trang web."
+        },
+        {
+          "cn": "我们可以用视频聊天。",
+          "pinyin": "Wǒmen kěyǐ yòng shìpín liáotiān.",
+          "vn": "Chúng ta có thể trò chuyện qua video."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "被动句（1） - Câu bị động (1)",
+      "explanation_vn": "Trong tiếng Hán, câu có chữ \"被\" biểu đạt ý nghĩa bị động, nhấn mạnh chủ ngữ chịu ảnh hưởng của một động tác nào đó, thường mang sắc thái bị động, bất đắc dĩ hoặc tiêu cực. Phó từ và động từ năng nguyện đặt trước chữ \"被\", tân ngữ sau chữ \"被\" có thể lược bỏ. Cấu trúc cơ bản: Chủ ngữ + 被 + Tân ngữ + Động từ + Thành phần khác. Công thức: CN chịu tác động+(phó từ/năng nguyện/phủ định)+被+(người thực hiện)+ĐT+thành phần khác. Lưu ý: sau động từ phải có thành phần khác (走, 了, 错...); thường nói việc không như ý; có thể lược người thực hiện; phó từ phủ định, từ phủ định và động từ năng nguyện đứng trước 被.",
+      "examples": [
+        {
+          "cn": "这本书被别人借走了。",
+          "pinyin": "Zhè běn shū bèi biérén jiè zǒu le.",
+          "vn": "Cuốn sách này đã bị người khác mượn mất rồi."
+        },
+        {
+          "cn": "水果可能被弟弟吃了。",
+          "pinyin": "Shuǐguǒ kěnéng bèi dìdi chī le.",
+          "vn": "Hoa quả có thể đã bị em trai ăn rồi."
+        },
+        {
+          "cn": "我们俩经常被叫错名字。",
+          "pinyin": "Wǒmen liǎ jīngcháng bèi jiào cuò míngzi.",
+          "vn": "Hai chúng tôi thường bị gọi nhầm tên."
+        }
+      ]
+    },
+    {
+      "title": "承接复句\"先……，再/然后……\" - Câu phức tiếp nối \"先……，再/然后……\"",
+      "explanation_vn": "Trong câu phức tiếp nối \"先……，再/然后……\", hai mệnh đề biểu thị trình tự trước sau của các hành động. Công thức: 先+việc1,再/然后+việc2 → \"trước... rồi/sau đó...\"; có thể nối ba việc: 先......,然后......,最后...... Lưu ý: chủ ngữ thường chỉ nêu một lần; 再 hay dùng với dự định/lời dặn, còn 然后 dùng được cho việc đã hoặc đang xảy ra; có thể dùng 然后再.",
+      "examples": [
+        {
+          "cn": "我要先去图书馆借书，然后去游泳。",
+          "pinyin": "Wǒ yào xiān qù túshūguǎn jiè shū, ránhòu qù yóuyǒng.",
+          "vn": "Tôi sẽ đi thư viện mượn sách trước, sau đó đi bơi."
+        },
+        {
+          "cn": "你先去买门票，再来这里找我。",
+          "pinyin": "Nǐ xiān qù mǎi ménpiào, zài lái zhèlǐ zhǎo wǒ.",
+          "vn": "Bạn đi mua vé trước, rồi quay lại đây tìm tôi."
+        },
+        {
+          "cn": "你们先回房间休息一会儿，然后再出来吃晚饭。",
+          "pinyin": "Nǐmen xiān huí fángjiān xiūxi yíhuìr, ránhòu zài chūlái chī wǎnfàn.",
+          "vn": "Các bạn về phòng nghỉ một chút trước, rồi ra ăn tối."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"×什么（啊）\" - Cấu trúc cố định \"×什么（啊）\"",
+      "explanation_vn": "Cấu trúc cố định \"×什么（啊）\" thường dùng để phủ nhận sự lo lắng, nghi ngờ của đối phương hoặc nhấn mạnh một sự thật, mang giọng điệu phản bác hoặc an ủi. Công thức: TT/ĐT+什么(啊), lý do/lời trấn an. Lưu ý: là câu hỏi tu từ, bác bỏ lo lắng/nghi ngờ của đối phương và trấn an \"...gì chứ, ...\"; dùng trong nói chuyện thân mật, đặt 什么 ngay sau từ bị phản bác, có thể thêm 啊 cho giọng nhẹ hơn; vế sau thường nêu lý do hoặc lời trấn an.",
+      "examples": [
+        {
+          "cn": "紧张什么啊，我们都喜欢听你唱歌，你要相信自己。",
+          "pinyin": "Jǐnzhāng shénme a, wǒmen dōu xǐhuan tīng nǐ chànggē, nǐ yào xiāngxìn zìjǐ.",
+          "vn": "Căng thẳng gì chứ, chúng tôi đều thích nghe bạn hát, bạn phải tin vào bản thân."
+        },
+        {
+          "cn": "胖什么啊，你看起来不胖也不瘦。",
+          "pinyin": "Pàng shénme a, nǐ kànqǐlái bú pàng yě bú shòu.",
+          "vn": "Béo gì chứ, nhìn bạn không béo cũng không gầy."
+        },
+        {
+          "cn": "急什么啊，马上就到了。",
+          "pinyin": "Jí shénme a, mǎshàng jiù dào le.",
+          "vn": "Vội gì chứ, sắp tới rồi."
+        },
+        {
+          "cn": "怕什么啊，有我在。",
+          "pinyin": "Pà shénme a, yǒu wǒ zài.",
+          "vn": "Sợ gì chứ, có mình đây."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "我借的这本词典最好今天还，但是我没时间去。",
+          "pinyin": "Wǒ jiè de zhè běn cídiǎn zuìhǎo jīntiān huán, dànshì wǒ méi shíjiān qù."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "下午我只有两节课，可以帮你去图书馆还书。",
+          "pinyin": "Xiàwǔ wǒ zhǐyǒu liǎng jié kè, kěyǐ bāng nǐ qù túshūguǎn huán shū."
+        },
+        {
+          "speaker": "李文",
+          "cn": "那太谢谢了。你能再帮我借本书吗？",
+          "pinyin": "Nà tài xièxie le. Nǐ néng zài bāng wǒ jiè běn shū ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "行，你告诉我书名。",
+          "pinyin": "Xíng, nǐ gàosu wǒ shūmíng."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我把名字写在纸上吧。我去了好几次图书馆，这本书都被别人借走了。",
+          "pinyin": "Wǒ bǎ míngzi xiě zài zhǐ shàng ba. Wǒ qù le hǎo jǐ cì túshūguǎn, zhè běn shū dōu bèi biérén jiè zǒu le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "《名人的故事》？我有这本书。明天我借给你吧。",
+          "pinyin": "《Míngrén de Gùshi》? Wǒ yǒu zhè běn shū. Míngtiān wǒ jiè gěi nǐ ba."
+        }
+      ],
+      "translation_vn": "Lý Văn: Cuốn từ điển mình mượn tốt nhất nên trả hôm nay, nhưng mình không có thời gian đi.\nBạch Gia Nguyệt: Chiều nay mình chỉ có hai tiết học, có thể giúp bạn đi trả sách ở thư viện.\nLý Văn: Vậy cảm ơn bạn nhiều lắm. Bạn có thể giúp mình mượn thêm một cuốn sách nữa được không?\nBạch Gia Nguyệt: Được, bạn cho mình biết tên sách đi.\nLý Văn: Để mình viết tên sách ra giấy nhé. Mình đã đến thư viện mấy lần rồi, cuốn sách này đều đã bị người khác mượn mất.\nBạch Gia Nguyệt: \"Câu chuyện về những người nổi tiếng\"? Mình có cuốn này. Ngày mai mình cho bạn mượn nhé.",
+      "audio_dialogue": "14-1.mp3",
+      "audio_vocab": "14-2.mp3",
+      "questions": [
+        {
+          "q_cn": "李文借的词典为什么没时间去还？",
+          "q_vn": "Vì sao Lý Văn mượn từ điển nhưng không có thời gian đi trả?",
+          "a_cn": "文中没有说明具体原因，只说李文没时间去。",
+          "a_vn": "Văn bản không nói rõ lý do cụ thể, chỉ nói Lý Văn không có thời gian đi."
+        },
+        {
+          "q_cn": "白佳月要帮李文借的那本书叫什么名字？",
+          "q_vn": "Cuốn sách Bạch Gia Nguyệt giúp Lý Văn mượn tên là gì?",
+          "a_cn": "那本书叫《名人的故事》。",
+          "a_vn": "Cuốn sách đó tên là \"Câu chuyện về những người nổi tiếng\"."
+        },
+        {
+          "q_cn": "白佳月下午有几节课？",
+          "q_vn": "Chiều nay Bạch Gia Nguyệt có mấy tiết học?",
+          "a_cn": "白佳月下午只有两节课。",
+          "a_vn": "Chiều nay Bạch Gia Nguyệt chỉ có hai tiết học."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "今天下课早，你一会儿做什么？",
+          "pinyin": "Jīntiān xiàkè zǎo, nǐ yíhuìr zuò shénme?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我今天忙得很，要先去图书馆借书，然后去游泳。",
+          "pinyin": "Wǒ jīntiān máng de hěn, yào xiān qù túshūguǎn jiè shū, ránhòu qù yóuyǒng."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "咱们一起走吧，我想去图书馆看看中文报纸。",
+          "pinyin": "Zánmen yìqǐ zǒu ba, wǒ xiǎng qù túshūguǎn kànkan Zhōngwén bàozhǐ."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "等等，我的校园卡不见了，没有卡进不去图书馆。",
+          "pinyin": "Děngděng, wǒ de xiàoyuánkǎ bú jiàn le, méiyǒu kǎ jìn bu qù túshūguǎn."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "你想想上一次用是什么时候？",
+          "pinyin": "Nǐ xiǎngxiang shàng yí cì yòng shì shénme shíhou?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我忘记了，可能被我放在家里了。",
+          "pinyin": "Wǒ wàngjì le, kěnéng bèi wǒ fàng zài jiā lǐ le."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "进不去图书馆也没关系，上网看看有没有电子书。",
+          "pinyin": "Jìn bu qù túshūguǎn yě méi guānxi, shàngwǎng kànkan yǒu méiyǒu diànzǐshū."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "不行，我必须去，我还得帮李文还书呢。",
+          "pinyin": "Bù xíng, wǒ bìxū qù, wǒ hái děi bāng Lǐ Wén huán shū ne."
+        }
+      ],
+      "translation_vn": "Annie: Hôm nay tan học sớm, lát nữa bạn làm gì?\nBạch Gia Nguyệt: Hôm nay mình bận lắm, phải đi thư viện mượn sách trước, sau đó đi bơi.\nAnnie: Chúng ta cùng đi nhé, mình muốn đến thư viện xem báo tiếng Trung.\nBạch Gia Nguyệt: Khoan đã, thẻ sinh viên của mình không thấy đâu rồi, không có thẻ thì không vào thư viện được.\nAnnie: Bạn thử nghĩ xem lần trước dùng là khi nào?\nBạch Gia Nguyệt: Mình quên mất rồi, có thể đã bị mình để quên ở nhà.\nAnnie: Không vào được thư viện cũng không sao, lên mạng xem có sách điện tử không.\nBạch Gia Nguyệt: Không được, mình nhất định phải đi, mình còn phải giúp Lý Văn trả sách nữa.",
+      "audio_dialogue": "14-3.mp3",
+      "audio_vocab": "14-4.mp3",
+      "questions": [
+        {
+          "q_cn": "白佳月今天要做什么事？",
+          "q_vn": "Hôm nay Bạch Gia Nguyệt phải làm những việc gì?",
+          "a_cn": "她要先去图书馆借书，然后去游泳。",
+          "a_vn": "Cô phải đi thư viện mượn sách trước, sau đó đi bơi."
+        },
+        {
+          "q_cn": "白佳月为什么进不去图书馆？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt không vào được thư viện?",
+          "a_cn": "因为她的校园卡不见了，没有卡进不去图书馆。",
+          "a_vn": "Vì thẻ sinh viên của cô không thấy đâu, không có thẻ thì không vào được thư viện."
+        },
+        {
+          "q_cn": "白佳月为什么一定要去图书馆？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt nhất định phải đi thư viện?",
+          "a_cn": "因为她还得帮李文还书。",
+          "a_vn": "Vì cô còn phải giúp Lý Văn trả sách."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "下周学校有晚会，你知道吗？",
+          "pinyin": "Xiàzhōu xuéxiào yǒu wǎnhuì, nǐ zhīdào ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "知道，我和几个女生要表演一个节目。你也参加吗？",
+          "pinyin": "Zhīdào, wǒ hé jǐ gè nǚshēng yào biǎoyǎn yí gè jiémù. Nǐ yě cānjiā ma?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "我想唱中文歌，但是还没找到人一起表演，不知道怎么办。",
+          "pinyin": "Wǒ xiǎng chàng Zhōngwén gē, dànshì hái méi zhǎodào rén yìqǐ biǎoyǎn, bù zhīdào zěnme bàn."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "找不到人，你就一个人唱吧。",
+          "pinyin": "Zhǎo bu dào rén, nǐ jiù yí gè rén chàng ba."
+        },
+        {
+          "speaker": "李文",
+          "cn": "一想到要在校长、老师和那么多同学面前表演，我就有些紧张。",
+          "pinyin": "Yì xiǎngdào yào zài xiàozhǎng, lǎoshī hé nàme duō tóngxué miànqián biǎoyǎn, wǒ jiù yǒuxiē jǐnzhāng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "紧张什么啊，我们都喜欢听你唱歌，你要相信自己。",
+          "pinyin": "Jǐnzhāng shénme a, wǒmen dōu xǐhuan tīng nǐ chànggē, nǐ yào xiāngxìn zìjǐ."
+        }
+      ],
+      "translation_vn": "Lý Văn: Tuần sau trường có tổ chức dạ hội, bạn biết chưa?\nBạch Gia Nguyệt: Biết rồi, mình và vài bạn nữ sẽ biểu diễn một tiết mục. Bạn cũng tham gia à?\nLý Văn: Mình muốn hát một bài tiếng Trung, nhưng vẫn chưa tìm được người biểu diễn cùng, không biết phải làm sao.\nBạch Gia Nguyệt: Không tìm được người thì bạn cứ hát một mình đi.\nLý Văn: Hễ nghĩ đến việc phải biểu diễn trước mặt hiệu trưởng, thầy cô và bao nhiêu bạn học là mình lại thấy hơi hồi hộp.\nBạch Gia Nguyệt: Hồi hộp gì chứ, chúng mình đều thích nghe bạn hát, bạn phải tin vào bản thân mình.",
+      "audio_dialogue": "14-5.mp3",
+      "audio_vocab": "14-6.mp3",
+      "questions": [
+        {
+          "q_cn": "白佳月打算和谁一起表演节目？",
+          "q_vn": "Bạch Gia Nguyệt định biểu diễn tiết mục cùng ai?",
+          "a_cn": "白佳月要和几个女生一起表演节目。",
+          "a_vn": "Bạch Gia Nguyệt sẽ biểu diễn tiết mục cùng vài bạn nữ."
+        },
+        {
+          "q_cn": "李文为什么感到紧张？",
+          "q_vn": "Vì sao Lý Văn cảm thấy hồi hộp?",
+          "a_cn": "因为一想到要在校长、老师和那么多同学面前表演，她就有些紧张。",
+          "a_vn": "Vì hễ nghĩ đến việc phải biểu diễn trước mặt hiệu trưởng, thầy cô và nhiều bạn học, cô lại cảm thấy hơi hồi hộp."
+        },
+        {
+          "q_cn": "李文没找到人一起表演，打算怎么办？",
+          "q_vn": "Lý Văn không tìm được người biểu diễn cùng, định làm thế nào?",
+          "a_cn": "白佳月建议她找不到人就一个人唱。",
+          "a_vn": "Bạch Gia Nguyệt gợi ý nếu không tìm được người thì cứ hát một mình."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "昨天是我们学校的新年晚会，每个班级的同学都表演节目了。",
+          "pinyin": "Zuótiān shì wǒmen xuéxiào de xīnnián wǎnhuì, měi gè bānjí de tóngxué dōu biǎoyǎn jiémù le."
+        },
+        {
+          "speaker": "",
+          "cn": "晚会是八点开始的，差不多十二点才结束。",
+          "pinyin": "Wǎnhuì shì bā diǎn kāishǐ de, chàbuduō shí'èr diǎn cái jiéshù."
+        },
+        {
+          "speaker": "",
+          "cn": "我一个晚上跟大家一起又唱又跳，开心极了，也累坏了。",
+          "pinyin": "Wǒ yí gè wǎnshàng gēn dàjiā yìqǐ yòu chàng yòu tiào, kāixīn jí le, yě lèi huài le."
+        },
+        {
+          "speaker": "",
+          "cn": "我最喜欢的节目是留学生们跳舞，最后老师和校长也被叫起来一块儿跳，特别有意思。",
+          "pinyin": "Wǒ zuì xǐhuan de jiémù shì liúxuéshēngmen tiàowǔ, zuìhòu lǎoshī hé xiàozhǎng yě bèi jiào qǐlái yíkuàir tiào, tèbié yǒu yìsi."
+        },
+        {
+          "speaker": "",
+          "cn": "过几天学校的网站上会有晚会的视频，我打算再看一遍。",
+          "pinyin": "Guò jǐ tiān xuéxiào de wǎngzhàn shàng huì yǒu wǎnhuì de shìpín, wǒ dǎsuàn zài kàn yí biàn."
+        }
+      ],
+      "translation_vn": "Hôm qua là buổi dạ hội mừng năm mới của trường chúng tôi, các bạn học sinh mỗi lớp đều biểu diễn tiết mục. Buổi dạ hội bắt đầu lúc tám giờ, gần mười hai giờ mới kết thúc. Cả buổi tối tôi cùng mọi người vừa hát vừa nhảy, vui vô cùng, cũng mệt lử luôn. Tiết mục tôi thích nhất là các du học sinh nhảy múa, cuối cùng thầy cô và hiệu trưởng cũng bị gọi lên nhảy cùng, thật là thú vị. Vài hôm nữa trên trang web của trường sẽ có video buổi dạ hội, tôi định xem lại một lần nữa.",
+      "audio_dialogue": "14-7.mp3",
+      "audio_vocab": "14-8.mp3",
+      "questions": [
+        {
+          "q_cn": "学校的新年晚会是几点开始、几点结束的？",
+          "q_vn": "Buổi dạ hội mừng năm mới của trường bắt đầu và kết thúc lúc mấy giờ?",
+          "a_cn": "晚会是八点开始的，差不多十二点才结束。",
+          "a_vn": "Buổi dạ hội bắt đầu lúc tám giờ, gần mười hai giờ mới kết thúc."
+        },
+        {
+          "q_cn": "作者最喜欢的节目是什么？",
+          "q_vn": "Tiết mục tác giả thích nhất là gì?",
+          "a_cn": "作者最喜欢的节目是留学生们跳舞。",
+          "a_vn": "Tiết mục tác giả thích nhất là các du học sinh nhảy múa."
+        },
+        {
+          "q_cn": "过几天作者打算怎么再看一次晚会？",
+          "q_vn": "Vài hôm nữa tác giả định làm thế nào để xem lại buổi dạ hội?",
+          "a_cn": "过几天学校的网站上会有晚会的视频，作者打算再看一遍。",
+          "a_vn": "Vài hôm nữa trên trang web của trường sẽ có video buổi dạ hội, tác giả định xem lại một lần nữa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "vocab": [
+    {
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "pos": "dt.",
+      "vn": "đầu",
+      "examples": [
+        {
+          "cn": "我头很疼。",
+          "pinyin": "Wǒ tóu hěn téng.",
+          "vn": "Đầu tôi rất đau."
+        },
+        {
+          "cn": "他摸了摸头。",
+          "pinyin": "Tā mō le mō tóu.",
+          "vn": "Anh ấy sờ sờ đầu."
+        },
+        {
+          "cn": "小狗的头很大。",
+          "pinyin": "Xiǎogǒu de tóu hěn dà.",
+          "vn": "Đầu con chó con rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "pos": "tt.",
+      "vn": "đau, nhức",
+      "examples": [
+        {
+          "cn": "我肚子疼。",
+          "pinyin": "Wǒ dùzi téng.",
+          "vn": "Bụng tôi đau."
+        },
+        {
+          "cn": "牙疼真难受。",
+          "pinyin": "Yá téng zhēn nánshòu.",
+          "vn": "Đau răng thật khó chịu."
+        },
+        {
+          "cn": "昨天脚疼，今天好多了。",
+          "pinyin": "Zuótiān jiǎo téng, jīntiān hǎo duō le.",
+          "vn": "Hôm qua chân đau, hôm nay đỡ nhiều rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng",
+      "pos": "phó.",
+      "vn": "thường xuyên",
+      "examples": [
+        {
+          "cn": "我经常去那家饭馆。",
+          "pinyin": "Wǒ jīngcháng qù nà jiā fànguǎn.",
+          "vn": "Tôi thường xuyên đến quán ăn đó."
+        },
+        {
+          "cn": "他经常迟到。",
+          "pinyin": "Tā jīngcháng chídào.",
+          "vn": "Anh ấy thường xuyên đến muộn."
+        },
+        {
+          "cn": "我们经常一起学习。",
+          "pinyin": "Wǒmen jīngcháng yìqǐ xuéxí.",
+          "vn": "Chúng tôi thường xuyên học cùng nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "动",
+      "pinyin": "dòng",
+      "pos": "đgt.",
+      "vn": "di chuyển, cử động",
+      "examples": [
+        {
+          "cn": "别动！",
+          "pinyin": "Bié dòng!",
+          "vn": "Đừng động đậy!"
+        },
+        {
+          "cn": "这把椅子动不了。",
+          "pinyin": "Zhè bǎ yǐzi dòng bu liǎo.",
+          "vn": "Cái ghế này không di chuyển được."
+        },
+        {
+          "cn": "他一动也不动地坐着。",
+          "pinyin": "Tā yí dòng yě bú dòng de zuòzhe.",
+          "vn": "Anh ấy ngồi bất động không nhúc nhích."
+        }
+      ]
+    },
+    {
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "pos": "trợ.",
+      "vn": "đặt sau động từ hoặc tính từ để chỉ sự duy trì của động tác hoặc trạng thái",
+      "examples": [
+        {
+          "cn": "门开着呢。",
+          "pinyin": "Mén kāizhe ne.",
+          "vn": "Cửa đang mở đấy."
+        },
+        {
+          "cn": "她手里拿着一本书。",
+          "pinyin": "Tā shǒu lǐ názhe yì běn shū.",
+          "vn": "Tay cô ấy đang cầm một quyển sách."
+        },
+        {
+          "cn": "他笑着跟我说话。",
+          "pinyin": "Tā xiàozhe gēn wǒ shuōhuà.",
+          "vn": "Anh ấy vừa cười vừa nói chuyện với tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "路上",
+      "pinyin": "lùshang",
+      "pos": "dt.",
+      "vn": "trên đường",
+      "examples": [
+        {
+          "cn": "路上小心。",
+          "pinyin": "Lùshang xiǎoxīn.",
+          "vn": "Trên đường cẩn thận nhé."
+        },
+        {
+          "cn": "我在路上看见了他。",
+          "pinyin": "Wǒ zài lùshang kànjiàn le tā.",
+          "vn": "Tôi nhìn thấy anh ấy trên đường."
+        },
+        {
+          "cn": "路上车很多。",
+          "pinyin": "Lùshang chē hěn duō.",
+          "vn": "Trên đường có rất nhiều xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "pos": "tt.",
+      "vn": "chậm",
+      "examples": [
+        {
+          "cn": "你说慢一点儿。",
+          "pinyin": "Nǐ shuō màn yìdiǎnr.",
+          "vn": "Bạn nói chậm một chút."
+        },
+        {
+          "cn": "这辆车开得很慢。",
+          "pinyin": "Zhè liàng chē kāi de hěn màn.",
+          "vn": "Chiếc xe này chạy rất chậm."
+        },
+        {
+          "cn": "他走路很慢。",
+          "pinyin": "Tā zǒulù hěn màn.",
+          "vn": "Anh ấy đi bộ rất chậm."
+        }
+      ]
+    },
+    {
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "pos": "đgt.",
+      "vn": "vào",
+      "examples": [
+        {
+          "cn": "请进。",
+          "pinyin": "Qǐng jìn.",
+          "vn": "Mời vào."
+        },
+        {
+          "cn": "他走进了教室。",
+          "pinyin": "Tā zǒu jìn le jiàoshì.",
+          "vn": "Anh ấy bước vào lớp học."
+        },
+        {
+          "cn": "外面冷，快进来吧。",
+          "pinyin": "Wàimiàn lěng, kuài jìnlái ba.",
+          "vn": "Bên ngoài lạnh, vào nhanh đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "pos": "dt.",
+      "vn": "thuốc",
+      "examples": [
+        {
+          "cn": "你吃药了吗？",
+          "pinyin": "Nǐ chī yào le ma?",
+          "vn": "Bạn uống thuốc chưa?"
+        },
+        {
+          "cn": "医生给我开了药。",
+          "pinyin": "Yīshēng gěi wǒ kāi le yào.",
+          "vn": "Bác sĩ kê thuốc cho tôi."
+        },
+        {
+          "cn": "这个药很苦。",
+          "pinyin": "Zhège yào hěn kǔ.",
+          "vn": "Thuốc này rất đắng."
+        }
+      ]
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "pos": "dt.",
+      "vn": "cơ thể, sức khoẻ",
+      "examples": [
+        {
+          "cn": "你身体怎么样？",
+          "pinyin": "Nǐ shēntǐ zěnmeyàng?",
+          "vn": "Sức khỏe bạn thế nào?"
+        },
+        {
+          "cn": "多运动对身体好。",
+          "pinyin": "Duō yùndòng duì shēntǐ hǎo.",
+          "vn": "Vận động nhiều tốt cho sức khỏe."
+        },
+        {
+          "cn": "他身体很健康。",
+          "pinyin": "Tā shēntǐ hěn jiànkāng.",
+          "vn": "Sức khỏe anh ấy rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "时",
+      "pinyin": "shí",
+      "pos": "dt.",
+      "vn": "khi, lúc",
+      "examples": [
+        {
+          "cn": "吃饭时请别说话。",
+          "pinyin": "Chīfàn shí qǐng bié shuōhuà.",
+          "vn": "Lúc ăn cơm xin đừng nói chuyện."
+        },
+        {
+          "cn": "上课时我们要认真听。",
+          "pinyin": "Shàngkè shí wǒmen yào rènzhēn tīng.",
+          "vn": "Lúc học bài chúng ta phải nghe nghiêm túc."
+        },
+        {
+          "cn": "困难时朋友最重要。",
+          "pinyin": "Kùnnán shí péngyou zuì zhòngyào.",
+          "vn": "Lúc khó khăn bạn bè là quan trọng nhất."
+        }
+      ]
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "pos": "phó.",
+      "vn": "nhất",
+      "examples": [
+        {
+          "cn": "他是我最好的朋友。",
+          "pinyin": "Tā shì wǒ zuì hǎo de péngyou.",
+          "vn": "Anh ấy là người bạn tốt nhất của tôi."
+        },
+        {
+          "cn": "这是我最喜欢的歌。",
+          "pinyin": "Zhè shì wǒ zuì xǐhuan de gē.",
+          "vn": "Đây là bài hát tôi thích nhất."
+        },
+        {
+          "cn": "今天是最冷的一天。",
+          "pinyin": "Jīntiān shì zuì lěng de yì tiān.",
+          "vn": "Hôm nay là ngày lạnh nhất."
+        }
+      ]
+    },
+    {
+      "hanzi": "药店",
+      "pinyin": "yàodiàn",
+      "pos": "dt.",
+      "vn": "hiệu thuốc, nhà thuốc",
+      "examples": [
+        {
+          "cn": "附近有药店吗？",
+          "pinyin": "Fùjìn yǒu yàodiàn ma?",
+          "vn": "Gần đây có hiệu thuốc không?"
+        },
+        {
+          "cn": "我去药店买药。",
+          "pinyin": "Wǒ qù yàodiàn mǎi yào.",
+          "vn": "Tôi đi hiệu thuốc mua thuốc."
+        },
+        {
+          "cn": "药店已经关门了。",
+          "pinyin": "Yàodiàn yǐjīng guānmén le.",
+          "vn": "Hiệu thuốc đã đóng cửa rồi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "动态助词“着”(1) Trợ từ động thái “着” (1)",
+      "explanation_vn": "动态助词“着”用在动词后面,表示动作或状态的持续。否定形式是在动词前面加“没(有)”。 Trợ từ động thái “着” đặt sau động từ, biểu thị sự duy trì của động tác hoặc trạng thái. Hình thức phủ định là thêm “没(有)” vào trước động từ. Phân biệt \"着\" với \"在\": \"在\" + động từ diễn tả hành động đang diễn ra (他在开门 = đang thực hiện thao tác mở cửa); \"着\" đặt sau động từ diễn tả trạng thái đang được giữ nguyên sau khi hành động đã xong (门开着 = cửa đang ở trạng thái mở). \"着\" không dùng được với các động từ không kéo dài như 是, 知道.",
+      "examples": [
+        {
+          "cn": "那你在这儿坐着。",
+          "pinyin": "",
+          "vn": "Vậy bạn cứ ngồi đây nhé."
+        },
+        {
+          "cn": "教室的门开着。",
+          "pinyin": "",
+          "vn": "Cửa lớp học đang mở."
+        },
+        {
+          "cn": "教室的门没开着。",
+          "pinyin": "",
+          "vn": "Cửa lớp học không mở."
+        }
+      ]
+    },
+    {
+      "title": "动态助词“着”(2) Trợ từ động thái “着” (2)",
+      "explanation_vn": "表示动作或状态持续的句子中,宾语要在动态助词“着”的后面。疑问形式有三种:(1)在句尾加“吗”;(2)在句尾加“没有”;(3)动词+没+动词+着。 Trong câu biểu thị sự duy trì của động tác hoặc trạng thái, tân ngữ phải đứng sau trợ từ động thái “着”. Hình thức nghi vấn có ba loại: (1) thêm “吗” vào cuối câu; (2) thêm “没有” vào cuối câu; (3) động từ + 没 + động từ + 着. Lưu ý về trật tự: khi câu có tân ngữ, thứ tự là động từ + 着 + tân ngữ (穿着裤子, không nói 穿裤子着). Với từ li hợp, \"着\" chen vào giữa hai thành phần (下雪 → 下着雪).",
+      "examples": [
+        {
+          "cn": "现在路上车多,还下着雪,我开慢一点儿。",
+          "pinyin": "",
+          "vn": "Bây giờ trên đường nhiều xe, lại đang có tuyết, mình lái chậm một chút."
+        },
+        {
+          "cn": "她穿着白色的裤子。",
+          "pinyin": "",
+          "vn": "Cô ấy mặc quần màu trắng."
+        },
+        {
+          "cn": "陈天中没拿着咖啡。",
+          "pinyin": "",
+          "vn": "Trần Thiên Trung không cầm cà phê."
+        },
+        {
+          "cn": "教室的门开着吗?",
+          "pinyin": "",
+          "vn": "Cửa lớp học có đang mở không?"
+        },
+        {
+          "cn": "白家月坐着没有?",
+          "pinyin": "",
+          "vn": "Bạch Gia Nguyệt có đang ngồi không?"
+        },
+        {
+          "cn": "她拿没拿着手机?",
+          "pinyin": "",
+          "vn": "Cô ấy có cầm điện thoại không?"
+        }
+      ]
+    },
+    {
+      "title": "程度副词“最” Phó từ chỉ mức độ “最”",
+      "explanation_vn": "程度副词“最”用在形容词或心理动词前面,表示某种属性超过所有同类的人或事物。 Phó từ chỉ mức độ “最” đặt trước tính từ hoặc động từ chỉ tâm lý, biểu thị một đặc tính nào đó vượt trội hơn tất cả mọi người hoặc sự vật cùng loại. Lưu ý: phạm vi so sánh có thể đặt ở đầu câu dưới dạng \"在 + nơi chốn/nhóm người, chủ ngữ + 最 + tính từ\" (在我们家，爸爸最高). \"最\" cũng có thể dùng trong bổ ngữ trạng thái (说得最好, xem mục 7.2).",
+      "examples": [
+        {
+          "cn": "你最喜欢吃中国菜。",
+          "pinyin": "",
+          "vn": "Bạn thích ăn món Trung Quốc nhất."
+        },
+        {
+          "cn": "在我们家,爸爸最高。",
+          "pinyin": "",
+          "vn": "Trong nhà mình, bố cao nhất."
+        },
+        {
+          "cn": "你们班谁说中文说得最好?",
+          "pinyin": "",
+          "vn": "Lớp các bạn ai nói tiếng Trung giỏi nhất?"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "家月,都下课了,你怎么还不回家?",
+          "pinyin": "Jiāyuè, dōu xiàkè le, nǐ zěnme hái bù huí jiā?"
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "我头疼,不太舒服。",
+          "pinyin": "Wǒ tóu téng, bú tài shūfu."
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "你这几天经常头疼,去医院看看吧。",
+          "pinyin": "Nǐ zhè jǐ tiān jīngcháng tóu téng, qù yīyuàn kànkan ba."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "我想休息一下,现在不能动,一动就疼。",
+          "pinyin": "Wǒ xiǎng xiūxi yíxià, xiànzài bù néng dòng, yí dòng jiù téng."
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "那你在这儿坐着,我去开车,一会儿送你去医院。",
+          "pinyin": "Nà nǐ zài zhèr zuòzhe, wǒ qù kāichē, yìhuǐr sòng nǐ qù yīyuàn."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "谢谢王老师。",
+          "pinyin": "Xièxie Wáng lǎoshī."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Gia Nguyệt, đã tan học rồi, sao em vẫn chưa về nhà? Bạch Gia Nguyệt: Em bị đau đầu, không được khỏe lắm. Vương Nhất Phi: Mấy ngày nay em thường xuyên đau đầu, hay là đi bệnh viện khám thử xem. Bạch Gia Nguyệt: Em muốn nghỉ ngơi một lát, bây giờ không cử động được, cứ di cử là đau. Vương Nhất Phi: Vậy em cứ ngồi ở đây nhé, cô đi lấy xe, lát nữa sẽ đưa em đến bệnh viện. Bạch Gia Nguyệt: Cảm ơn cô Vương ạ.",
+      "audio_dialogue": "11-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "11-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "家月怎么不舒服?",
+          "q_vn": "Gia Nguyệt không khỏe thế nào?",
+          "a_cn": "她头疼,不太舒服。",
+          "a_vn": "Cô ấy bị đau đầu, không được khỏe lắm."
+        },
+        {
+          "q_cn": "王老师建议家月做什么?",
+          "q_vn": "Cô Vương đề nghị Gia Nguyệt làm gì?",
+          "a_cn": "王老师建议她去医院看看。",
+          "a_vn": "Cô Vương đề nghị cô ấy đi bệnh viện khám."
+        },
+        {
+          "q_cn": "王老师要去做什么?",
+          "q_vn": "Cô Vương sẽ đi làm gì?",
+          "a_cn": "王老师去开车,送家月去医院。",
+          "a_vn": "Cô Vương đi lấy xe để đưa Gia Nguyệt đến bệnh viện."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "现在路上车多,还下着雪,我开慢一点儿。",
+          "pinyin": "Xiànzài lùshang chē duō, hái xiàzhe xuě, wǒ kāi màn yìdiǎnr."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "没问题,现在头没那么疼了。",
+          "pinyin": "Méi wèntí, xiànzài tóu méi nàme téng le."
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "好。李文来电话了,你帮我接一下。",
+          "pinyin": "Hǎo. Lǐ Wén lái diànhuà le, nǐ bāng wǒ jiē yíxià."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "喂,李文。王老师开着车呢。你找他有事吗?",
+          "pinyin": "Wéi, Lǐ Wén. Wáng lǎoshī kāizhe chē ne. Nǐ zhǎo tā yǒu shì ma?"
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "没什么事。今天雪这么大,你们开车去哪儿啊?",
+          "pinyin": "Méi shénme shì. Jīntiān xuě zhème dà, nǐmen kāichē qù nǎr a?"
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "去医院。我头有点儿疼。",
+          "pinyin": "Qù yīyuàn. Wǒ tóu yǒudiǎnr téng."
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "那我一会儿去看看你。",
+          "pinyin": "Nà wǒ yíhuìr qù kànkan nǐ."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Bây giờ rất nhiều xe cộ trên đường, lại còn đang có tuyết rơi nên cô lái chậm một chút. Bạch Gia Nguyệt: Không sao đâu ạ, bây giờ đầu em không còn đau như vừa nãy nữa rồi. Vương Nhất Phi: Được rồi. Lý Văn gọi điện thoại đến kìa, em nghe máy hộ cô một chút. Bạch Gia Nguyệt: A lô, Lý Văn à, cô Vương đang lái xe, bạn tìm cô có việc gì không? Lý Văn: Không có việc gì quan trọng. Hôm nay tuyết rơi dày thế này, hai người có đi đâu vậy? Bạch Gia Nguyệt: Đi bệnh viện, mình hơi đau đầu. Lý Văn: Vậy lát nữa mình sẽ đi thăm bạn.",
+      "audio_dialogue": "11-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "11-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "王老师为什么开慢一点儿?",
+          "q_vn": "Vì sao cô Vương lái xe chậm một chút?",
+          "a_cn": "因为路上车多,还下着雪。",
+          "a_vn": "Vì trên đường nhiều xe và đang có tuyết rơi."
+        },
+        {
+          "q_cn": "李文打电话找王老师有事吗?",
+          "q_vn": "Lý Văn gọi điện cho cô Vương có việc gì không?",
+          "a_cn": "没什么事。",
+          "a_vn": "Không có việc gì quan trọng."
+        },
+        {
+          "q_cn": "李文知道他们去医院后要做什么?",
+          "q_vn": "Sau khi biết họ đi bệnh viện, Lý Văn sẽ làm gì?",
+          "a_cn": "他说一会儿去看看家月。",
+          "a_vn": "Anh ấy nói lát nữa sẽ đi thăm Gia Nguyệt."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "李文,快请进!",
+          "pinyin": "Lǐ Wén, kuài qǐng jìn!"
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "家月,你怎么样了?头还疼吗?",
+          "pinyin": "Jiāyuè, nǐ zěnmeyàng le? Tóu hái téng ma?"
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "不那么疼了。医生开了一些药,吃完就好多了。",
+          "pinyin": "Bú nàme téng le. Yīshēng kāile yìxiē yào, chīwán jiù hǎoduō le."
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "那就好!",
+          "pinyin": "Nà jiù hǎo!"
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "家月,你想不想吃点儿东西?",
+          "pinyin": "Jiāyuè, nǐ xiǎng bu xiǎng chī diǎnr dōngxi?"
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "吃点儿吧,身体不舒服时更要好好吃饭。",
+          "pinyin": "Chī diǎnr ba, shēntǐ bù shūfu shí gèng yào hǎohāo chī fàn."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "吃点儿什么呢?",
+          "pinyin": "Chī diǎnr shénme ne?"
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "你最喜欢吃中国菜,我做几个中国菜吧。",
+          "pinyin": "Nǐ zuì xǐhuan chī Zhōngguó cài, wǒ zuò jǐ ge Zhōngguó cài ba."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "好的,谢谢王老师。",
+          "pinyin": "Hǎo de, xièxie Wáng lǎoshī."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Lý Văn, mau vào đi! Lý Văn: Gia Nguyệt, bạn thế nào rồi? Còn đau đầu không? Bạch Gia Nguyệt: Không đau như trước nữa rồi. Bác sĩ đã kê một ít thuốc, uống xong thấy khoẻ hơn nhiều rồi. Lý Văn: Vậy thì tốt rồi! Vương Nhất Phi: Gia Nguyệt, em có muốn ăn chút gì không? Lý Văn: Ăn một chút đi, khi cơ thể không khoẻ thì càng phải ăn uống đầy đủ. Bạch Gia Nguyệt: Ăn chút gì bây giờ? Vương Nhất Phi: Em thích ăn món Trung Quốc nhất, cô sẽ nấu mấy món Trung Quốc nhé. Bạch Gia Nguyệt: Vâng ạ, cám ơn cô Vương.",
+      "audio_dialogue": "11-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "11-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "医生给家月开了什么?",
+          "q_vn": "Bác sĩ kê gì cho Gia Nguyệt?",
+          "a_cn": "医生开了一些药。",
+          "a_vn": "Bác sĩ kê một ít thuốc."
+        },
+        {
+          "q_cn": "王老师为什么让家月吃点儿东西?",
+          "q_vn": "Vì sao cô Vương bảo Gia Nguyệt ăn chút gì?",
+          "a_cn": "因为身体不舒服时更要好好吃饭。",
+          "a_vn": "Vì khi cơ thể không khỏe thì càng phải ăn uống đầy đủ."
+        },
+        {
+          "q_cn": "王老师打算做什么菜?",
+          "q_vn": "Cô Vương định nấu món gì?",
+          "a_cn": "王老师打算做几个中国菜,因为家月最喜欢吃中国菜。",
+          "a_vn": "Cô Vương định nấu mấy món Trung Quốc, vì Gia Nguyệt thích ăn món Trung Quốc nhất."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我这几天经常头疼,从药店买了点儿药,没去医院。今天下课后,王老师看我不舒服,就送我去医院。从医院回来,李文也来看我了。现在他们都回去了,我也要睡觉了。",
+          "pinyin": "Wǒ zhè jǐ tiān jīngcháng tóuténg, cóng yàodiàn mǎile diǎnr yào, méi qù yīyuàn. Jīntiān xiàkè hòu, Wáng lǎoshī kàn wǒ bù shūfu, jiù sòng wǒ qù yīyuàn le. Cóng yīyuàn huílai, Lǐ Wén yě lái kàn wǒ le. Xiànzài tāmen dōu huíqù le, wǒ yě yào shuìjiào le."
+        }
+      ],
+      "translation_vn": "Mấy ngày nay tôi thường xuyên bị đau đầu, đã mua một ít thuốc từ hiệu thuốc về mà không đi bệnh viện. Hôm nay sau khi tan học, cô Vương thấy tôi không được khoẻ nên đã đưa tôi đến bệnh viện. Sau khi từ bệnh viện về, Lý Văn cũng đến thăm tôi. Bây giờ họ đều về cả rồi, tôi cũng phải đi ngủ đây.",
+      "audio_dialogue": "11-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "11-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "我这几天怎么了?",
+          "q_vn": "Mấy ngày nay tôi bị gì?",
+          "a_cn": "我这几天经常头疼。",
+          "a_vn": "Mấy ngày nay tôi thường xuyên bị đau đầu."
+        },
+        {
+          "q_cn": "王老师为什么送我去医院?",
+          "q_vn": "Vì sao cô Vương đưa tôi đi bệnh viện?",
+          "a_cn": "因为她看我不舒服。",
+          "a_vn": "Vì cô ấy thấy tôi không khỏe."
+        },
+        {
+          "q_cn": "我从医院回来后谁来看我了?",
+          "q_vn": "Sau khi từ bệnh viện về, ai đến thăm tôi?",
+          "a_cn": "李文来看我了。",
+          "a_vn": "Lý Văn đến thăm tôi."
+        }
+      ]
+    }
+  ]
+}

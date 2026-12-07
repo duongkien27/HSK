@@ -1,0 +1,956 @@
+{
+  "vocab": [
+    {
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "pos": "dt.",
+      "vn": "thực đơn",
+      "examples": [
+        {
+          "cn": "服务员，能给我看一下菜单吗？",
+          "pinyin": "Fúwùyuán, néng gěi wǒ kàn yíxià càidān ma?",
+          "vn": "Phục vụ ơi, cho tôi xem thực đơn được không?"
+        },
+        {
+          "cn": "这家餐厅的菜单很丰富。",
+          "pinyin": "Zhè jiā cāntīng de càidān hěn fēngfù.",
+          "vn": "Thực đơn của nhà hàng này rất phong phú."
+        },
+        {
+          "cn": "我们先看看菜单再点菜。",
+          "pinyin": "Wǒmen xiān kànkan càidān zài diǎn cài.",
+          "vn": "Chúng ta xem thực đơn trước rồi gọi món sau."
+        }
+      ]
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "pos": "phó.",
+      "vn": "vừa... vừa (dùng trong又...又...)",
+      "examples": [
+        {
+          "cn": "这个苹果又大又红。",
+          "pinyin": "Zhège píngguǒ yòu dà yòu hóng.",
+          "vn": "Quả táo này vừa to vừa đỏ."
+        },
+        {
+          "cn": "她又聪明又漂亮。",
+          "pinyin": "Tā yòu cōngming yòu piàoliang.",
+          "vn": "Cô ấy vừa thông minh vừa xinh đẹp."
+        },
+        {
+          "cn": "今天又下雨了。",
+          "pinyin": "Jīntiān yòu xiàyǔ le.",
+          "vn": "Hôm nay lại mưa nữa rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "pos": "tt.",
+      "vn": "đói",
+      "examples": [
+        {
+          "cn": "我好饿，想吃东西。",
+          "pinyin": "Wǒ hǎo è, xiǎng chī dōngxi.",
+          "vn": "Tôi đói quá, muốn ăn gì đó."
+        },
+        {
+          "cn": "你饿了吗？要不要先吃点东西？",
+          "pinyin": "Nǐ è le ma? Yào bu yào xiān chī diǎn dōngxi?",
+          "vn": "Bạn đói chưa? Có muốn ăn chút gì trước không?"
+        },
+        {
+          "cn": "别饿着自己，到点就吃饭。",
+          "pinyin": "Bié è zhe zìjǐ, dào diǎn jiù chīfàn.",
+          "vn": "Đừng để mình bị đói, đến giờ là ăn cơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "pos": "tt.",
+      "vn": "khát",
+      "examples": [
+        {
+          "cn": "跑完步我特别渴。",
+          "pinyin": "Pǎo wán bù wǒ tèbié kě.",
+          "vn": "Chạy bộ xong tôi khát ơi là khát."
+        },
+        {
+          "cn": "你渴不渴？要不要喝点水？",
+          "pinyin": "Nǐ kě bu kě? Yào bu yào hē diǎn shuǐ?",
+          "vn": "Bạn có khát không? Có muốn uống nước không?"
+        },
+        {
+          "cn": "天气太热了，我很快就渴了。",
+          "pinyin": "Tiānqì tài rè le, wǒ hěn kuài jiù kě le.",
+          "vn": "Trời nóng quá, tôi nhanh chóng thấy khát."
+        }
+      ]
+    },
+    {
+      "hanzi": "客气",
+      "pinyin": "kèqi",
+      "pos": "dgt./tt.",
+      "vn": "khách sáo; lịch sự",
+      "examples": [
+        {
+          "cn": "别客气，多吃点。",
+          "pinyin": "Bié kèqi, duō chī diǎn.",
+          "vn": "Đừng khách sáo, ăn nhiều vào."
+        },
+        {
+          "cn": "他对谁都很客气。",
+          "pinyin": "Tā duì shéi dōu hěn kèqi.",
+          "vn": "Anh ấy đối với ai cũng rất lịch sự."
+        },
+        {
+          "cn": "你太客气了，这是我应该做的。",
+          "pinyin": "Nǐ tài kèqi le, zhè shì wǒ yīnggāi zuò de.",
+          "vn": "Bạn khách sáo quá, đây là việc tôi nên làm mà."
+        }
+      ]
+    },
+    {
+      "hanzi": "饮料",
+      "pinyin": "yǐnliào",
+      "pos": "dt.",
+      "vn": "đồ uống",
+      "examples": [
+        {
+          "cn": "你想喝什么饮料？",
+          "pinyin": "Nǐ xiǎng hē shénme yǐnliào?",
+          "vn": "Bạn muốn uống đồ uống gì?"
+        },
+        {
+          "cn": "这家店的饮料种类很多。",
+          "pinyin": "Zhè jiā diàn de yǐnliào zhǒnglèi hěn duō.",
+          "vn": "Đồ uống của cửa hàng này có nhiều loại."
+        },
+        {
+          "cn": "少喝点含糖的饮料对身体好。",
+          "pinyin": "Shǎo hē diǎn hán táng de yǐnliào duì shēntǐ hǎo.",
+          "vn": "Uống ít đồ uống có đường sẽ tốt cho sức khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "好久",
+      "pinyin": "hǎojiǔ",
+      "pos": "tt.",
+      "vn": "đã lâu, lâu rồi",
+      "examples": [
+        {
+          "cn": "好久不见，你最近怎么样？",
+          "pinyin": "Hǎojiǔ bújiàn, nǐ zuìjìn zěnmeyàng?",
+          "vn": "Lâu rồi không gặp, dạo này bạn thế nào?"
+        },
+        {
+          "cn": "我等了好久你才来。",
+          "pinyin": "Wǒ děng le hǎojiǔ nǐ cái lái.",
+          "vn": "Tôi đợi rất lâu bạn mới đến."
+        },
+        {
+          "cn": "我们好久没一起吃饭了。",
+          "pinyin": "Wǒmen hǎojiǔ méi yìqǐ chīfàn le.",
+          "vn": "Chúng ta đã lâu rồi không cùng ăn cơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "pos": "dgt.",
+      "vn": "phục vụ",
+      "examples": [
+        {
+          "cn": "这家酒店的服务非常好。",
+          "pinyin": "Zhè jiā jiǔdiàn de fúwù fēicháng hǎo.",
+          "vn": "Dịch vụ của khách sạn này rất tốt."
+        },
+        {
+          "cn": "我们应该为顾客提供更好的服务。",
+          "pinyin": "Wǒmen yīnggāi wèi gùkè tígōng gèng hǎo de fúwù.",
+          "vn": "Chúng ta nên cung cấp dịch vụ tốt hơn cho khách hàng."
+        },
+        {
+          "cn": "他在银行工作，每天为客户服务。",
+          "pinyin": "Tā zài yínháng gōngzuò, měitiān wèi kèhù fúwù.",
+          "vn": "Anh ấy làm việc ở ngân hàng, hàng ngày phục vụ khách hàng."
+        }
+      ]
+    },
+    {
+      "hanzi": "员",
+      "pinyin": "yuán",
+      "pos": "htố.",
+      "vn": "(hậu tố thêm sau danh/động từ để chỉ người)",
+      "examples": [
+        {
+          "cn": "她是一名售货员。",
+          "pinyin": "Tā shì yì míng shòuhuòyuán.",
+          "vn": "Cô ấy là một nhân viên bán hàng."
+        },
+        {
+          "cn": "我哥哥是公司的职员。",
+          "pinyin": "Wǒ gēge shì gōngsī de zhíyuán.",
+          "vn": "Anh trai tôi là nhân viên công ty."
+        },
+        {
+          "cn": "这个饭店招聘服务员。",
+          "pinyin": "Zhège fàndiàn zhāopìn fúwùyuán.",
+          "vn": "Nhà hàng này tuyển nhân viên phục vụ."
+        }
+      ]
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "pos": "lượng.",
+      "vn": "đôi",
+      "examples": [
+        {
+          "cn": "我买了一双新鞋。",
+          "pinyin": "Wǒ mǎi le yì shuāng xīn xié.",
+          "vn": "Tôi đã mua một đôi giày mới."
+        },
+        {
+          "cn": "请给我一双筷子。",
+          "pinyin": "Qǐng gěi wǒ yì shuāng kuàizi.",
+          "vn": "Làm ơn cho tôi một đôi đũa."
+        },
+        {
+          "cn": "她送了我一双手套。",
+          "pinyin": "Tā sòng le wǒ yì shuāng shǒutào.",
+          "vn": "Cô ấy tặng tôi một đôi găng tay."
+        }
+      ]
+    },
+    {
+      "hanzi": "筷子",
+      "pinyin": "kuàizi",
+      "pos": "dt.",
+      "vn": "đũa",
+      "examples": [
+        {
+          "cn": "你会用筷子吗？",
+          "pinyin": "Nǐ huì yòng kuàizi ma?",
+          "vn": "Bạn biết dùng đũa không?"
+        },
+        {
+          "cn": "请再给我拿一双筷子。",
+          "pinyin": "Qǐng zài gěi wǒ ná yì shuāng kuàizi.",
+          "vn": "Làm ơn lấy thêm cho tôi một đôi đũa nữa."
+        },
+        {
+          "cn": "中国人吃饭一般用筷子。",
+          "pinyin": "Zhōngguórén chīfàn yìbān yòng kuàizi.",
+          "vn": "Người Trung Quốc ăn cơm thường dùng đũa."
+        }
+      ]
+    },
+    {
+      "hanzi": "勺子",
+      "pinyin": "sháozi",
+      "pos": "dt.",
+      "vn": "thìa, muỗng",
+      "examples": [
+        {
+          "cn": "喝汤的时候用勺子比较方便。",
+          "pinyin": "Hē tāng de shíhou yòng sháozi bǐjiào fāngbiàn.",
+          "vn": "Khi uống canh dùng thìa sẽ tiện hơn."
+        },
+        {
+          "cn": "请给我一个勺子。",
+          "pinyin": "Qǐng gěi wǒ yí gè sháozi.",
+          "vn": "Làm ơn cho tôi một cái thìa."
+        },
+        {
+          "cn": "宝宝还不太会用勺子吃饭。",
+          "pinyin": "Bǎobao hái bú tài huì yòng sháozi chīfàn.",
+          "vn": "Em bé vẫn chưa biết dùng thìa ăn cơm lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "pos": "dt.",
+      "vn": "bát, chén",
+      "examples": [
+        {
+          "cn": "再给我盛一碗饭。",
+          "pinyin": "Zài gěi wǒ chéng yì wǎn fàn.",
+          "vn": "Múc thêm cho tôi một bát cơm nữa."
+        },
+        {
+          "cn": "这个碗是我妈妈买的。",
+          "pinyin": "Zhège wǎn shì wǒ māma mǎi de.",
+          "vn": "Cái bát này là mẹ tôi mua."
+        },
+        {
+          "cn": "吃完饭把碗洗一下。",
+          "pinyin": "Chī wán fàn bǎ wǎn xǐ yíxià.",
+          "vn": "Ăn xong cơm thì rửa bát nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "pos": "phó.",
+      "vn": "ngay lập tức",
+      "examples": [
+        {
+          "cn": "你等一下，我马上就来。",
+          "pinyin": "Nǐ děng yíxià, wǒ mǎshàng jiù lái.",
+          "vn": "Bạn đợi chút, tôi đến ngay đây."
+        },
+        {
+          "cn": "饭马上就好了。",
+          "pinyin": "Fàn mǎshàng jiù hǎo le.",
+          "vn": "Cơm sắp xong ngay rồi."
+        },
+        {
+          "cn": "我们马上要出发了，快点！",
+          "pinyin": "Wǒmen mǎshàng yào chūfā le, kuài diǎn!",
+          "vn": "Chúng ta sắp xuất phát rồi, nhanh lên!"
+        }
+      ]
+    },
+    {
+      "hanzi": "热情",
+      "pinyin": "rèqíng",
+      "pos": "tt.",
+      "vn": "nhiệt tình",
+      "examples": [
+        {
+          "cn": "这里的人都很热情。",
+          "pinyin": "Zhèlǐ de rén dōu hěn rèqíng.",
+          "vn": "Người ở đây đều rất nhiệt tình."
+        },
+        {
+          "cn": "他热情地帮我介绍这个城市。",
+          "pinyin": "Tā rèqíng de bāng wǒ jièshào zhège chéngshì.",
+          "vn": "Anh ấy nhiệt tình giúp tôi giới thiệu về thành phố này."
+        },
+        {
+          "cn": "谢谢你们这么热情地招待我们。",
+          "pinyin": "Xièxie nǐmen zhème rèqíng de zhāodài wǒmen.",
+          "vn": "Cảm ơn mọi người đã tiếp đãi chúng tôi nhiệt tình như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "尝",
+      "pinyin": "cháng",
+      "pos": "dgt.",
+      "vn": "nếm, thử",
+      "examples": [
+        {
+          "cn": "你尝尝这个菜怎么样。",
+          "pinyin": "Nǐ chángchang zhège cài zěnmeyàng.",
+          "vn": "Bạn thử nếm món này xem thế nào."
+        },
+        {
+          "cn": "我想尝一下中国菜。",
+          "pinyin": "Wǒ xiǎng cháng yíxià Zhōngguócài.",
+          "vn": "Tôi muốn thử món ăn Trung Quốc."
+        },
+        {
+          "cn": "这是我第一次尝榴莲。",
+          "pinyin": "Zhè shì wǒ dì yī cì cháng liúlián.",
+          "vn": "Đây là lần đầu tiên tôi nếm thử sầu riêng."
+        }
+      ]
+    },
+    {
+      "hanzi": "记",
+      "pinyin": "jì",
+      "pos": "dgt.",
+      "vn": "nhớ",
+      "examples": [
+        {
+          "cn": "我记不住他的名字。",
+          "pinyin": "Wǒ jì bu zhù tā de míngzi.",
+          "vn": "Tôi không nhớ nổi tên anh ấy."
+        },
+        {
+          "cn": "你一定要记住这个号码。",
+          "pinyin": "Nǐ yídìng yào jìzhù zhège hàomǎ.",
+          "vn": "Bạn nhất định phải nhớ số này."
+        },
+        {
+          "cn": "我记得我们第一次见面的情景。",
+          "pinyin": "Wǒ jìde wǒmen dì yī cì jiànmiàn de qíngjǐng.",
+          "vn": "Tôi nhớ cảnh lần đầu tiên chúng tôi gặp nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "pos": "dgt.",
+      "vn": "ăn; uống; dùng",
+      "examples": [
+        {
+          "cn": "请慢用。",
+          "pinyin": "Qǐng màn yòng.",
+          "vn": "Mời dùng từ từ, chúc ngon miệng."
+        },
+        {
+          "cn": "您用点什么？",
+          "pinyin": "Nín yòng diǎn shénme?",
+          "vn": "Quý khách dùng gì ạ?"
+        },
+        {
+          "cn": "我们可以用微信支付。",
+          "pinyin": "Wǒmen kěyǐ yòng wēixìn zhīfù.",
+          "vn": "Chúng ta có thể dùng WeChat để thanh toán."
+        }
+      ]
+    },
+    {
+      "hanzi": "鸡",
+      "pinyin": "jī",
+      "pos": "dt.",
+      "vn": "gà",
+      "examples": [
+        {
+          "cn": "今天晚上我们吃鸡吧。",
+          "pinyin": "Jīntiān wǎnshang wǒmen chī jī ba.",
+          "vn": "Tối nay chúng ta ăn gà nhé."
+        },
+        {
+          "cn": "这家店的烤鸡很有名。",
+          "pinyin": "Zhè jiā diàn de kǎojī hěn yǒumíng.",
+          "vn": "Gà nướng của cửa hàng này rất nổi tiếng."
+        },
+        {
+          "cn": "他家养了很多鸡。",
+          "pinyin": "Tā jiā yǎng le hěn duō jī.",
+          "vn": "Nhà anh ấy nuôi rất nhiều gà."
+        }
+      ]
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "pos": "lượng.",
+      "vn": "tờ, tấm (dùng cho giấy, tranh...)",
+      "examples": [
+        {
+          "cn": "请给我一张纸。",
+          "pinyin": "Qǐng gěi wǒ yì zhāng zhǐ.",
+          "vn": "Làm ơn cho tôi một tờ giấy."
+        },
+        {
+          "cn": "墙上挂着一张照片。",
+          "pinyin": "Qiáng shàng guà zhe yì zhāng zhàopiàn.",
+          "vn": "Trên tường treo một tấm ảnh."
+        },
+        {
+          "cn": "我买了两张去上海的票。",
+          "pinyin": "Wǒ mǎi le liǎng zhāng qù Shànghǎi de piào.",
+          "vn": "Tôi đã mua hai vé đi Thượng Hải."
+        }
+      ]
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "búyòng",
+      "pos": "phó.",
+      "vn": "không cần",
+      "examples": [
+        {
+          "cn": "不用谢，这是我应该做的。",
+          "pinyin": "Búyòng xiè, zhè shì wǒ yīnggāi zuò de.",
+          "vn": "Không cần cảm ơn, đây là việc tôi nên làm."
+        },
+        {
+          "cn": "你不用担心我，我没事。",
+          "pinyin": "Nǐ búyòng dānxīn wǒ, wǒ méishì.",
+          "vn": "Bạn không cần lo cho tôi, tôi không sao."
+        },
+        {
+          "cn": "今天不用上班，我们出去玩吧。",
+          "pinyin": "Jīntiān búyòng shàngbān, wǒmen chūqu wán ba.",
+          "vn": "Hôm nay không cần đi làm, chúng ta ra ngoài chơi đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "pos": "dgt.",
+      "vn": "chọn",
+      "examples": [
+        {
+          "cn": "你帮我选一件衣服吧。",
+          "pinyin": "Nǐ bāng wǒ xuǎn yí jiàn yīfu ba.",
+          "vn": "Bạn chọn giúp tôi một bộ quần áo đi."
+        },
+        {
+          "cn": "这么多菜，我不知道选哪个。",
+          "pinyin": "Zhème duō cài, wǒ bù zhīdào xuǎn nǎge.",
+          "vn": "Nhiều món thế này, tôi không biết chọn món nào."
+        },
+        {
+          "cn": "他被选为班长。",
+          "pinyin": "Tā bèi xuǎn wéi bānzhǎng.",
+          "vn": "Anh ấy được chọn làm lớp trưởng."
+        }
+      ]
+    },
+    {
+      "hanzi": "外卖",
+      "pinyin": "wàimài",
+      "pos": "dt./dgt.",
+      "vn": "đồ ăn mang đi; giao đồ ăn",
+      "examples": [
+        {
+          "cn": "今天太累了，我们点外卖吧。",
+          "pinyin": "Jīntiān tài lèi le, wǒmen diǎn wàimài ba.",
+          "vn": "Hôm nay mệt quá, chúng ta gọi đồ ăn giao đi."
+        },
+        {
+          "cn": "这家餐厅也送外卖吗？",
+          "pinyin": "Zhè jiā cāntīng yě sòng wàimài ma?",
+          "vn": "Nhà hàng này cũng giao đồ ăn à?"
+        },
+        {
+          "cn": "他每天靠送外卖赚钱。",
+          "pinyin": "Tā měitiān kào sòng wàimài zhuànqián.",
+          "vn": "Hàng ngày anh ấy kiếm tiền bằng việc giao đồ ăn."
+        }
+      ]
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "pos": "tt.",
+      "vn": "tiện lợi",
+      "examples": [
+        {
+          "cn": "网上买东西很方便。",
+          "pinyin": "Wǎngshàng mǎi dōngxi hěn fāngbiàn.",
+          "vn": "Mua đồ trên mạng rất tiện lợi."
+        },
+        {
+          "cn": "你什么时候方便，我们再约。",
+          "pinyin": "Nǐ shénme shíhou fāngbiàn, wǒmen zài yuē.",
+          "vn": "Khi nào bạn tiện thì chúng ta hẹn lại."
+        },
+        {
+          "cn": "手机支付真方便。",
+          "pinyin": "Shǒujī zhīfù zhēn fāngbiàn.",
+          "vn": "Thanh toán bằng điện thoại thật tiện lợi."
+        }
+      ]
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": "dt.",
+      "vn": "bánh kem",
+      "examples": [
+        {
+          "cn": "今天是她的生日，我们买个蛋糕吧。",
+          "pinyin": "Jīntiān shì tā de shēngrì, wǒmen mǎi gè dàngāo ba.",
+          "vn": "Hôm nay là sinh nhật cô ấy, chúng ta mua bánh kem đi."
+        },
+        {
+          "cn": "这个蛋糕是我自己做的。",
+          "pinyin": "Zhège dàngāo shì wǒ zìjǐ zuò de.",
+          "vn": "Cái bánh kem này là tự tôi làm."
+        },
+        {
+          "cn": "我最喜欢吃巧克力蛋糕。",
+          "pinyin": "Wǒ zuì xǐhuan chī qiǎokèlì dàngāo.",
+          "vn": "Tôi thích ăn bánh kem socola nhất."
+        }
+      ]
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "pos": "phó.",
+      "vn": "chỉ",
+      "examples": [
+        {
+          "cn": "我只想休息一下。",
+          "pinyin": "Wǒ zhǐ xiǎng xiūxi yíxià.",
+          "vn": "Tôi chỉ muốn nghỉ ngơi một chút."
+        },
+        {
+          "cn": "他只喝水，不喝饮料。",
+          "pinyin": "Tā zhǐ hē shuǐ, bù hē yǐnliào.",
+          "vn": "Anh ấy chỉ uống nước, không uống đồ uống có ga."
+        },
+        {
+          "cn": "这件事只有他知道。",
+          "pinyin": "Zhè jiàn shì zhǐyǒu tā zhīdào.",
+          "vn": "Việc này chỉ có anh ấy biết."
+        }
+      ]
+    },
+    {
+      "hanzi": "方便面",
+      "pinyin": "fāngbiànmiàn",
+      "pos": "dt.",
+      "vn": "mì ăn liền",
+      "examples": [
+        {
+          "cn": "太晚了，我煮点方便面吃吧。",
+          "pinyin": "Tài wǎn le, wǒ zhǔ diǎn fāngbiànmiàn chī ba.",
+          "vn": "Muộn quá rồi, tôi nấu ít mì ăn liền ăn vậy."
+        },
+        {
+          "cn": "方便面不能经常吃，不健康。",
+          "pinyin": "Fāngbiànmiàn bù néng jīngcháng chī, bú jiànkāng.",
+          "vn": "Mì ăn liền không nên ăn thường xuyên, không tốt cho sức khỏe."
+        },
+        {
+          "cn": "宿舍里还有一包方便面。",
+          "pinyin": "Sùshè lǐ hái yǒu yì bāo fāngbiànmiàn.",
+          "vn": "Trong ký túc xá vẫn còn một gói mì ăn liền."
+        }
+      ]
+    },
+    {
+      "hanzi": "简单",
+      "pinyin": "jiǎndān",
+      "pos": "tt.",
+      "vn": "đơn giản",
+      "examples": [
+        {
+          "cn": "这道题很简单。",
+          "pinyin": "Zhè dào tí hěn jiǎndān.",
+          "vn": "Bài toán này rất đơn giản."
+        },
+        {
+          "cn": "做饭其实没那么简单。",
+          "pinyin": "Zuòfàn qíshí méi nàme jiǎndān.",
+          "vn": "Nấu ăn thực ra không đơn giản như vậy."
+        },
+        {
+          "cn": "他说话总是很简单明了。",
+          "pinyin": "Tā shuōhuà zǒngshì hěn jiǎndān míngliǎo.",
+          "vn": "Anh ấy nói chuyện luôn đơn giản dễ hiểu."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "并列复句“又……又……” (Câu phức liên hợp “又……又……”)",
+      "explanation_vn": "Câu phức liên hợp \"又……又……\" được dùng kết hợp với tính từ, biểu thị người hoặc sự vật đồng thời có hai đặc điểm. Cấu trúc cơ bản: 又 + tính từ 1 + 又 + tính từ 2. Công thức: CN + 又 + TT1 + 又 + TT2. Lưu ý: chủ ngữ chỉ nêu một lần; hai tính từ cùng sắc thái (cùng tốt hoặc cùng xấu); không thêm 很/非常 trước tính từ; cặp tính từ cũng có thể đứng sau 得.",
+      "examples": [
+        {
+          "cn": "我现在还真是又饿又渴。",
+          "pinyin": "Wǒ xiànzài hái zhēnshi yòu è yòu kě.",
+          "vn": "Bây giờ tôi thật sự vừa đói vừa khát."
+        },
+        {
+          "cn": "那个女孩儿又高又漂亮。",
+          "pinyin": "Nàge nǚháir yòu gāo yòu piàoliang.",
+          "vn": "Cô gái đó vừa cao vừa xinh đẹp."
+        },
+        {
+          "cn": "这个饭馆的菜又便宜又好吃。",
+          "pinyin": "Zhège fànguǎn de cài yòu piányi yòu hǎochī.",
+          "vn": "Món ăn ở quán này vừa rẻ vừa ngon."
+        }
+      ]
+    },
+    {
+      "title": "疑问代词的非疑问用法（2）(Cách dùng không nghi vấn của đại từ nghi vấn - phần 2)",
+      "explanation_vn": "Các đại từ nghi vấn như \"哪、哪儿、什么、谁、怎么\" còn có thể dùng để biểu thị ý phiếm chỉ (chỉ bất kỳ đối tượng nào), ví dụ \"谁\" chỉ bất kỳ người nào, \"什么\" chỉ bất kỳ vật gì; trong câu thường dùng phó từ \"都\" để hô ứng. Công thức: (谁/什么/哪儿/哪 + LT/什么时候/怎么) + 都/也 + vị ngữ → \"bất kỳ...cũng...\"; phủ định: 什么+都/也+不/没+... → \"chẳng...gì cả\". Lưu ý: từ để hỏi làm tân ngữ được đưa lên trước 都/也; có 都 chỉ mọi trường hợp, còn nhóm (1) ở bài 1 chỉ một đối tượng không xác định.",
+      "examples": [
+        {
+          "cn": "哪个菜都好吃。",
+          "pinyin": "Nǎge cài dōu hǎochī.",
+          "vn": "Món nào cũng ngon."
+        },
+        {
+          "cn": "这次旅游，我去哪儿都可以。",
+          "pinyin": "Zhè cì lǚyóu, wǒ qù nǎr dōu kěyǐ.",
+          "vn": "Chuyến du lịch này, tôi đi đâu cũng được."
+        },
+        {
+          "cn": "我下午有时间，你想什么时候来都没问题。",
+          "pinyin": "Wǒ xiàwǔ yǒu shíjiān, nǐ xiǎng shénme shíhou lái dōu méi wèntí.",
+          "vn": "Chiều tôi có thời gian, bạn muốn đến lúc nào cũng không vấn đề gì."
+        },
+        {
+          "cn": "这件事谁都知道。",
+          "pinyin": "Zhè jiàn shì shéi dōu zhīdào.",
+          "vn": "Chuyện này ai cũng biết."
+        }
+      ]
+    },
+    {
+      "title": "疑问代词的非疑问用法（3）(Cách dùng không nghi vấn của đại từ nghi vấn - phần 3)",
+      "explanation_vn": "Hai đại từ nghi vấn giống nhau có thể dùng để biểu thị ý phiếm chỉ, hô ứng với nhau, cùng chỉ một người, một việc, một cách thức, một thời điểm hoặc một địa điểm. Khi chủ ngữ của hai mệnh đề giống nhau, chủ ngữ của mệnh đề sau có thể lược bỏ; khi chủ ngữ của hai mệnh đề khác nhau, chủ ngữ thứ hai phải đặt trước \"就\". Công thức: ... đại từ nghi vấn ..., (CN2) + 就 ... cùng đại từ đó ... Lưu ý: hai đại từ nghi vấn phải cùng loại; cùng chủ ngữ thì thường lược chủ ngữ về sau; nếu đại từ thứ hai làm chủ ngữ, đặt nó trước 就 như trong 谁就去; kiểu \"bất kỳ\" ở 2.2 dùng một đại từ nghi vấn với 都.",
+      "examples": [
+        {
+          "cn": "你们想吃什么就点什么。",
+          "pinyin": "Nǐmen xiǎng chī shénme jiù diǎn shénme.",
+          "vn": "Các bạn muốn ăn gì thì gọi món đó."
+        },
+        {
+          "cn": "你觉得哪个好看就买哪个。",
+          "pinyin": "Nǐ juéde nǎge hǎokàn jiù mǎi nǎge.",
+          "vn": "Bạn thấy cái nào đẹp thì mua cái đó."
+        },
+        {
+          "cn": "你想去哪儿，我们就去哪儿。",
+          "pinyin": "Nǐ xiǎng qù nǎr, wǒmen jiù qù nǎr.",
+          "vn": "Bạn muốn đi đâu, chúng ta sẽ đi đó."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "家月、李文，你们看看菜单，想吃点儿什么？",
+          "pinyin": "Jiāyuè, Lǐ Wén, nǐmen kànkan càidān, xiǎng chī diǎnr shénme?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "谢谢一雪姐，我都可以，你们点吧。",
+          "pinyin": "Xièxie Yīxuě jiě, wǒ dōu kěyǐ, nǐmen diǎn ba."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "飞了这么远，现在还真是又饿又渴。",
+          "pinyin": "Fēile zhème yuǎn, xiànzài hái zhēnshi yòu è yòu kě."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那多点点儿，别客气。你们喝什么饮料？",
+          "pinyin": "Nà duō diǎn diǎnr, bié kèqi. Nǐmen hē shénme yǐnliào?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好久没喝中国茶，也好久没吃饺子了。我想喝绿茶、吃饺子，可以吗？",
+          "pinyin": "Hǎojiǔ méi hē Zhōngguó chá, yě hǎojiǔ méi chī jiǎozi le. Wǒ xiǎng hē lǜchá, chī jiǎozi, kěyǐ ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "没问题。你们看看还想吃什么。",
+          "pinyin": "Méi wèntí. Nǐmen kànkan hái xiǎng chī shénme."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Gia Nguyệt, Lý Văn, hai em xem thực đơn đi, muốn ăn gì nào?\nLý Văn: Cảm ơn chị Nhất Tuyết, em ăn gì cũng được, các chị gọi đi ạ.\nBạch Gia Nguyệt: Bay xa như vậy, bây giờ đúng là vừa đói vừa khát.\nVương Nhất Tuyết: Vậy gọi nhiều một chút, đừng khách sáo. Các em uống đồ uống gì?\nBạch Gia Nguyệt: Đã lâu không uống trà Trung Quốc, cũng đã lâu không ăn sủi cảo rồi. Em muốn uống trà xanh, ăn sủi cảo, được không ạ?\nVương Nhất Tuyết: Không vấn đề gì. Các em xem còn muốn ăn gì nữa không.",
+      "audio_dialogue": "2-1.mp3",
+      "audio_vocab": "2-2.mp3",
+      "questions": [
+        {
+          "q_cn": "家月想喝什么、吃什么？",
+          "q_vn": "Gia Nguyệt muốn uống gì, ăn gì?",
+          "a_cn": "她想喝绿茶、吃饺子。",
+          "a_vn": "Cô ấy muốn uống trà xanh, ăn sủi cảo."
+        },
+        {
+          "q_cn": "李文和家月现在感觉怎么样？",
+          "q_vn": "Lý Văn và Gia Nguyệt hiện giờ cảm thấy thế nào？",
+          "a_cn": "飞了这么远，他们现在又饿又渴。",
+          "a_vn": "Bay xa như vậy, bây giờ họ vừa đói vừa khát."
+        },
+        {
+          "q_cn": "一雪让他们点菜的时候怎么做？",
+          "q_vn": "Nhất Tuyết bảo họ gọi món như thế nào?",
+          "a_cn": "她让他们多点点儿，别客气。",
+          "a_vn": "Chị ấy bảo họ gọi nhiều một chút, đừng khách sáo."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "服务员，再给我们拿一双筷子、一个勺子和一个碗。",
+          "pinyin": "Fúwùyuán, zài gěi wǒmen ná yì shuāng kuàizi, yí ge sháozi hé yí ge wǎn."
+        },
+        {
+          "speaker": "服务员",
+          "cn": "好的，请等一下，我马上去拿。",
+          "pinyin": "Hǎo de, qǐng děng yíxià, wǒ mǎshàng qù ná."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "这家饭馆的服务很热情，菜也都做得很好吃。你们尝尝，看喜不喜欢这些菜。",
+          "pinyin": "Zhè jiā fànguǎn de fúwù hěn rèqíng, cài yě dōu zuò de hěn hǎochī. Nǐmen chángchang, kàn xǐ bu xǐhuan zhèxiē cài."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "哪个菜都好吃。您点的这些菜真不错。",
+          "pinyin": "Nǎge cài dōu hǎochī. Nín diǎn de zhèxiē cài zhēn búcuò."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "这里的饭菜又便宜又好吃，我们经常来，服务员都记住我们爱吃的菜了。",
+          "pinyin": "Zhèlǐ de fàncài yòu piányi yòu hǎochī, wǒmen jīngcháng lái, fúwùyuán dōu jìzhù wǒmen ài chī de cài le."
+        },
+        {
+          "speaker": "服务员",
+          "cn": "王姐，您经常来吃饭，今天送您一些水果，请慢用。",
+          "pinyin": "Wáng jiě, nín jīngcháng lái chīfàn, jīntiān sòng nín yìxiē shuǐguǒ, qǐng màn yòng."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Phục vụ ơi, cho chúng tôi thêm một đôi đũa, một cái thìa và một cái bát nữa.\nNhân viên phục vụ: Vâng ạ, xin chờ một chút, tôi đi lấy ngay.\nVương Nhất Tuyết: Dịch vụ của quán này rất nhiệt tình, món ăn cũng đều nấu rất ngon. Các em nếm thử xem có thích những món này không.\nBạch Gia Nguyệt: Món nào cũng ngon cả. Những món chị gọi thật tuyệt.\nVương Nhất Tuyết: Đồ ăn ở đây vừa rẻ vừa ngon, chúng tôi thường xuyên đến đây, nhân viên phục vụ đều nhớ những món chúng tôi thích ăn.\nNhân viên phục vụ: Chị Vương, chị thường xuyên đến ăn, hôm nay tặng chị ít hoa quả, mời chị dùng chậm rãi.",
+      "audio_dialogue": "2-3.mp3",
+      "audio_vocab": "2-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "一雪让服务员再拿什么东西来？",
+          "q_vn": "Nhất Tuyết bảo nhân viên phục vụ mang thêm gì đến?",
+          "a_cn": "再给他们拿一双筷子、一个勺子和一个碗。",
+          "a_vn": "Mang thêm cho họ một đôi đũa, một cái thìa và một cái bát."
+        },
+        {
+          "q_cn": "这家饭馆怎么样？",
+          "q_vn": "Quán ăn này như thế nào?",
+          "a_cn": "这家饭馆的服务很热情，菜也都做得很好吃，饭菜又便宜又好吃。",
+          "a_vn": "Dịch vụ của quán này rất nhiệt tình, món ăn cũng đều nấu rất ngon, đồ ăn vừa rẻ vừa ngon."
+        },
+        {
+          "q_cn": "服务员为什么送水果给王姐？",
+          "q_vn": "Vì sao nhân viên phục vụ tặng hoa quả cho chị Vương?",
+          "a_cn": "因为王姐经常来吃饭。",
+          "a_vn": "Vì chị Vương thường xuyên đến ăn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "这个鸡肉饭太好吃了，我要再来吃一次。",
+          "pinyin": "Zhège jīròu fàn tài hǎochī le, wǒ yào zài lái chī yí cì."
+        },
+        {
+          "speaker": "李文",
+          "cn": "你可以拿走这张菜单，看看下次还吃点儿什么。",
+          "pinyin": "Nǐ kěyǐ ná zǒu zhè zhāng càidān, kànkan xià cì hái chī diǎnr shénme."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "不用拿菜单，在手机上就能看到，也可以选好了让他们给你送。",
+          "pinyin": "Búyòng ná càidān, zài shǒujī shang jiù néng kàndào, yě kěyǐ xuǎn hǎo le ràng tāmen gěi nǐ sòng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "他们家还能送外卖？",
+          "pinyin": "Tāmen jiā hái néng sòng wàimài?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对，现在很多饭馆都能送外卖，想吃什么就点什么。",
+          "pinyin": "Duì, xiànzài hěn duō fànguǎn dōu néng sòng wàimài, xiǎng chī shénme jiù diǎn shénme."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "那真是太方便了！",
+          "pinyin": "Nà zhēnshi tài fāngbiàn le!"
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Món cơm gà này ngon quá, em phải đến ăn lại lần nữa mới được.\nLý Văn: Chị có thể mang tờ thực đơn này về, xem lần sau còn muốn ăn gì.\nVương Nhất Tuyết: Không cần mang thực đơn đâu, trên điện thoại là xem được rồi, cũng có thể chọn xong rồi để họ giao đến cho em.\nBạch Gia Nguyệt: Quán này còn giao đồ ăn nữa à?\nVương Nhất Tuyết: Đúng vậy, bây giờ rất nhiều nhà hàng đều có thể giao đồ ăn, muốn ăn gì thì gọi món đó.\nBạch Gia Nguyệt: Vậy thì tiện quá đi mất!",
+      "audio_dialogue": "2-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "2-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "家月觉得鸡肉饭怎么样？",
+          "q_vn": "Gia Nguyệt cảm thấy cơm gà thế nào?",
+          "a_cn": "她觉得鸡肉饭太好吃了，要再来吃一次。",
+          "a_vn": "Cô ấy cảm thấy cơm gà ngon quá, muốn đến ăn lại lần nữa."
+        },
+        {
+          "q_cn": "一雪说不用拿菜单，为什么？",
+          "q_vn": "Nhất Tuyết nói không cần mang thực đơn, vì sao?",
+          "a_cn": "因为在手机上就能看到，也可以选好了让他们送。",
+          "a_vn": "Vì trên điện thoại là xem được rồi, cũng có thể chọn xong để họ giao đến."
+        },
+        {
+          "q_cn": "现在很多饭馆能做什么服务？",
+          "q_vn": "Hiện nay nhiều nhà hàng có dịch vụ gì?",
+          "a_cn": "现在很多饭馆都能送外卖，想吃什么就点什么。",
+          "a_vn": "Hiện nay rất nhiều nhà hàng đều có thể giao đồ ăn, muốn ăn gì thì gọi món đó."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "这些年在国外，我很少自己做饭。",
+          "pinyin": "Zhèxiē nián zài guówài, wǒ hěn shǎo zìjǐ zuò fàn."
+        },
+        {
+          "speaker": "",
+          "cn": "早饭我吃一个面包，有时候吃一块蛋糕，再喝一杯咖啡。",
+          "pinyin": "Zǎofàn wǒ chī yí ge miànbāo, yǒu shíhou chī yí kuài dàngāo, zài hē yì bēi kāfēi."
+        },
+        {
+          "speaker": "",
+          "cn": "午饭和晚饭也都在外面吃。",
+          "pinyin": "Wǔfàn hé wǎnfàn yě dōu zài wàimian chī."
+        },
+        {
+          "speaker": "",
+          "cn": "快要考试的时候又忙又累，没时间出去吃饭，家里又什么吃的都没有，我可能好几天只吃方便面。",
+          "pinyin": "Kuài yào kǎoshì de shíhou yòu máng yòu lèi, méi shíjiān chūqù chīfàn, jiā li yòu shénme chī de dōu méiyǒu, wǒ kěnéng hǎojǐ tiān zhǐ chī fāngbiànmiàn."
+        },
+        {
+          "speaker": "",
+          "cn": "现在回到中国了，每天能吃到妈妈做的饭，我真是太高兴了！",
+          "pinyin": "Xiànzài huídào Zhōngguó le, měi tiān néng chīdào māma zuò de fàn, wǒ zhēnshi tài gāoxìng le!"
+        },
+        {
+          "speaker": "",
+          "cn": "有时候妈妈只做几个简单的菜，我也非常爱吃，因为什么都没有妈妈做的饭好吃。",
+          "pinyin": "Yǒu shíhou māma zhǐ zuò jǐ ge jiǎndān de cài, wǒ yě fēicháng ài chī, yīnwèi shénme dōu méiyǒu māma zuò de fàn hǎochī."
+        }
+      ],
+      "translation_vn": "Những năm nay ở nước ngoài, tôi rất ít khi tự nấu ăn. Bữa sáng tôi ăn một chiếc bánh mì, có lúc ăn một miếng bánh kem, rồi uống thêm một ly cà phê. Bữa trưa và bữa tối cũng đều ăn ở ngoài. Vào lúc gần thi vừa bận vừa mệt, không có thời gian ra ngoài ăn, trong nhà lại chẳng có gì để ăn, có lẽ mấy ngày liền tôi chỉ ăn mì ăn liền. Bây giờ đã về Trung Quốc rồi, ngày nào cũng được ăn cơm mẹ nấu, tôi thực sự rất vui! Có lúc mẹ chỉ làm vài món đơn giản, tôi cũng rất thích ăn, vì chẳng có gì ngon bằng cơm mẹ nấu.",
+      "audio_dialogue": "2-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "2-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "作者在国外的时候早饭一般吃什么？",
+          "q_vn": "Khi ở nước ngoài, tác giả thường ăn gì vào bữa sáng?",
+          "a_cn": "早饭他吃一个面包，有时候吃一块蛋糕，再喝一杯咖啡。",
+          "a_vn": "Bữa sáng anh ấy ăn một chiếc bánh mì, có lúc ăn một miếng bánh kem, rồi uống thêm một ly cà phê."
+        },
+        {
+          "q_cn": "快要考试的时候，作者为什么好几天只吃方便面？",
+          "q_vn": "Vào lúc gần thi, vì sao tác giả mấy ngày liền chỉ ăn mì ăn liền?",
+          "a_cn": "因为那时候又忙又累，没时间出去吃饭，家里又什么吃的都没有。",
+          "a_vn": "Vì lúc đó vừa bận vừa mệt, không có thời gian ra ngoài ăn, trong nhà lại chẳng có gì để ăn."
+        },
+        {
+          "q_cn": "作者为什么觉得妈妈做的几个简单的菜也非常好吃？",
+          "q_vn": "Vì sao tác giả cảm thấy vài món đơn giản mẹ làm cũng rất ngon?",
+          "a_cn": "因为什么都没有妈妈做的饭好吃。",
+          "a_vn": "Vì chẳng có gì ngon bằng cơm mẹ nấu."
+        }
+      ]
+    }
+  ]
+}

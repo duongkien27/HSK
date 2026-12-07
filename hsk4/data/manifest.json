@@ -1,0 +1,226 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title_cn": "我们来中国学习了",
+      "title_pinyin": "",
+      "title_vn": "Chúng em đã đến Trung Quốc học tập",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi thông tin về làm thủ tục nhập học và xin học bổng.",
+        "Có thể trình bày bằng lời hoặc bằng văn bản lý do chọn chuyên ngành và định hướng phát triển nghề nghiệp trong tương lai.",
+        "Hiểu được tình hình học tập và sinh hoạt của du học sinh nước ngoài tại các trường đại học Trung Quốc."
+      ],
+      "vocabCount": 40,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 2,
+      "title_cn": "租到了合适的房子",
+      "title_pinyin": "",
+      "title_vn": "Tôi đã thuê được căn nhà phù hợp",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các chủ đề liên quan đến việc thuê nhà.",
+        "Có thể trình bày bằng lời hoặc bằng văn bản nguyện vọng, yêu cầu thuê nhà,...",
+        "Hiểu được quan niệm về nhà ở của người Trung Quốc."
+      ],
+      "vocabCount": 37,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 3,
+      "title_cn": "手机扫一下",
+      "title_pinyin": "",
+      "title_vn": "Quét điện thoại một chút",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề như tải ứng dụng, mua sắm trực tuyến, thanh toán bằng điện thoại.",
+        "Có thể diễn đạt bằng lời nói hoặc chữ viết các công dụng khác nhau của điện thoại di động.",
+        "Hiểu được các cách bảo vệ thông tin cá nhân trong thời đại mạng internet."
+      ],
+      "vocabCount": 42,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 4,
+      "title_cn": "很高兴能帮到你",
+      "title_pinyin": "",
+      "title_vn": "Rất vui vì đã giúp được bạn",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề nhờ giúp đỡ hoặc giúp đỡ người khác trong cuộc sống hằng ngày.",
+        "Có thể diễn đạt bằng lời nói hoặc chữ viết về các phương thức đi lại khác nhau cùng ưu nhược điểm của chúng.",
+        "Hiểu được các dịch vụ tiện ích phục vụ người dân ở các thành phố Trung Quốc."
+      ],
+      "vocabCount": 39,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 5,
+      "title_cn": "“不怕辣”和“怕不辣”",
+      "title_pinyin": "",
+      "title_vn": "“Không sợ cay” và “sợ không cay”",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về chủ đề thói quen ăn uống và tụ họp ăn uống.",
+        "Có thể diễn đạt bằng lời nói hoặc chữ viết về sở thích ăn uống cá nhân và trải nghiệm dùng bữa.",
+        "Hiểu được thói quen ăn uống của người Trung Quốc và lễ nghi sắp xếp chỗ ngồi trong các bữa tiệc chính thức."
+      ],
+      "vocabCount": 44,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 6,
+      "title_cn": "我陪你去看病",
+      "title_pinyin": "",
+      "title_vn": "Tôi đưa bạn đi khám bệnh",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các thông tin như tình trạng sức khỏe và phương án điều trị.",
+        "Có thể diễn đạt bằng lời nói hoặc chữ viết về quá trình đi khám bệnh.",
+        "Hiểu được quy trình cơ bản khi đi khám bệnh ở Trung Quốc."
+      ],
+      "vocabCount": 39,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 7,
+      "title_cn": "在工作中学习",
+      "title_pinyin": "",
+      "title_vn": "Học hỏi trong công việc",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về nhiệm vụ công việc, sắp xếp công việc và các nội dung liên quan.",
+        "Có thể trình bày bằng lời nói hoặc văn bản kinh nghiệm làm việc và đưa ra lời khuyên về phát triển sự nghiệp.",
+        "Hiểu được cách làm việc coi trọng học hỏi và tích lũy kinh nghiệm trong môi trường công sở."
+      ],
+      "vocabCount": 39,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 8,
+      "title_cn": "该放松时就放松",
+      "title_pinyin": "",
+      "title_vn": "Khi cần thư giãn thì hãy thư giãn",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề liên quan đến phương pháp và cách thức giảm căng thẳng.",
+        "Có thể trình bày bằng lời nói hoặc văn bản quan điểm về việc giảm căng thẳng và thư giãn.",
+        "Hiểu được vào cuối tuần người Trung Quốc thường đi đâu để thư giãn."
+      ],
+      "vocabCount": 40,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 9,
+      "title_cn": "遇见你，刚刚好",
+      "title_pinyin": "",
+      "title_vn": "Gặp em, thật vừa vặn",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về các chủ đề liên quan đến tình yêu, tình bạn.",
+        "Có thể diễn đạt bằng lời nói hoặc văn viết về giá trị hay ý nghĩa của tình yêu, tình bạn.",
+        "Hiểu được quan niệm về tình yêu, tình bạn của người Trung Quốc."
+      ],
+      "vocabCount": 40,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 10,
+      "title_cn": "南方不懂北方的冷",
+      "title_pinyin": "",
+      "title_vn": "Người miền Nam không hiểu cái lạnh miền Bắc",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi các chủ đề liên quan đến mối quan hệ giữa khí hậu với môi trường, cuộc sống.",
+        "Có thể diễn đạt bằng lời nói hoặc văn viết về tầm quan trọng và cách thực hiện cụ thể của việc bảo vệ môi trường.",
+        "Hiểu được sự khác biệt về khí hậu, đời sống xã hội,... giữa miền Nam và miền Bắc Trung Quốc."
+      ],
+      "vocabCount": 43,
+      "grammarCount": 4,
+      "textsCount": 4
+    }
+  ],
+  "pos_table": [
+    {
+      "pos_cn": "名词",
+      "pos_vn": "Danh từ",
+      "abbr": "dt."
+    },
+    {
+      "pos_cn": "动词",
+      "pos_vn": "Động từ",
+      "abbr": "dgt."
+    },
+    {
+      "pos_cn": "形容词",
+      "pos_vn": "Tính từ",
+      "abbr": "tt."
+    },
+    {
+      "pos_cn": "代词",
+      "pos_vn": "Đại từ",
+      "abbr": "đt."
+    },
+    {
+      "pos_cn": "副词",
+      "pos_vn": "Phó từ",
+      "abbr": "phó."
+    },
+    {
+      "pos_cn": "介词",
+      "pos_vn": "Giới từ",
+      "abbr": "giới."
+    },
+    {
+      "pos_cn": "连词",
+      "pos_vn": "Liên từ",
+      "abbr": "liên."
+    },
+    {
+      "pos_cn": "助词",
+      "pos_vn": "Trợ từ",
+      "abbr": "trợ."
+    },
+    {
+      "pos_cn": "数词",
+      "pos_vn": "Từ chỉ số đếm",
+      "abbr": "số."
+    },
+    {
+      "pos_cn": "量词",
+      "pos_vn": "Lượng từ",
+      "abbr": "lượng."
+    },
+    {
+      "pos_cn": "数量词",
+      "pos_vn": "Từ chỉ số lượng",
+      "abbr": "sl."
+    },
+    {
+      "pos_cn": "叹词",
+      "pos_vn": "Từ cảm thán",
+      "abbr": "ct."
+    },
+    {
+      "pos_cn": "拟声词",
+      "pos_vn": "Từ tượng thanh",
+      "abbr": "tượng."
+    },
+    {
+      "pos_cn": "能愿动词",
+      "pos_vn": "Động từ năng nguyện",
+      "abbr": "đtnn."
+    },
+    {
+      "pos_cn": "前缀",
+      "pos_vn": "Tiền tố",
+      "abbr": "ttố."
+    },
+    {
+      "pos_cn": "后缀",
+      "pos_vn": "Hậu tố",
+      "abbr": "htố."
+    }
+  ]
+}

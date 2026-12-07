@@ -1,0 +1,511 @@
+{
+  "vocab": [
+    {
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "pos": "dgt.",
+      "vn": "xin hỏi, làm phiền hỏi",
+      "examples": [
+        {
+          "cn": "请问,您叫什么名字?",
+          "pinyin": "Qǐngwèn, nín jiào shénme míngzi?",
+          "vn": "Xin hỏi, ông/bà tên là gì?"
+        },
+        {
+          "cn": "请问,这是什么?",
+          "pinyin": "Qǐngwèn, zhè shì shénme?",
+          "vn": "Xin hỏi, đây là cái gì?"
+        },
+        {
+          "cn": "请问,老师在吗?",
+          "pinyin": "Qǐngwèn, lǎoshī zài ma?",
+          "vn": "Xin hỏi, thầy/cô có ở đây không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pos": "đt.",
+      "vn": "bạn, anh/chị (số ít)",
+      "examples": [
+        {
+          "cn": "你叫什么名字?",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vn": "Bạn tên là gì?"
+        },
+        {
+          "cn": "你是学生吗?",
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "vn": "Bạn là học sinh phải không?"
+        },
+        {
+          "cn": "你好吗?",
+          "pinyin": "Nǐ hǎo ma?",
+          "vn": "Bạn khỏe không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "pos": "dgt.",
+      "vn": "tên là, gọi là",
+      "examples": [
+        {
+          "cn": "我叫王明。",
+          "pinyin": "Wǒ jiào Wáng Míng.",
+          "vn": "Tôi tên là Vương Minh."
+        },
+        {
+          "cn": "你叫什么名字?",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vn": "Bạn tên là gì?"
+        },
+        {
+          "cn": "她叫什么?",
+          "pinyin": "Tā jiào shénme?",
+          "vn": "Cô ấy tên là gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "pos": "đt.",
+      "vn": "cái gì, gì",
+      "examples": [
+        {
+          "cn": "这是什么?",
+          "pinyin": "Zhè shì shénme?",
+          "vn": "Đây là cái gì?"
+        },
+        {
+          "cn": "你叫什么名字?",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vn": "Bạn tên là gì?"
+        },
+        {
+          "cn": "你想吃什么?",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "vn": "Bạn muốn ăn gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "pos": "dt.",
+      "vn": "tên",
+      "examples": [
+        {
+          "cn": "你的名字是什么?",
+          "pinyin": "Nǐ de míngzi shì shénme?",
+          "vn": "Tên của bạn là gì?"
+        },
+        {
+          "cn": "我的名字是小明。",
+          "pinyin": "Wǒ de míngzi shì Xiǎomíng.",
+          "vn": "Tên tôi là Tiểu Minh."
+        },
+        {
+          "cn": "她的名字很好听。",
+          "pinyin": "Tā de míngzi hěn hǎotīng.",
+          "vn": "Tên của cô ấy rất hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pos": "đt.",
+      "vn": "tôi",
+      "examples": [
+        {
+          "cn": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "vn": "Tôi là học sinh."
+        },
+        {
+          "cn": "我叫小明。",
+          "pinyin": "Wǒ jiào Xiǎomíng.",
+          "vn": "Tôi tên là Tiểu Minh."
+        },
+        {
+          "cn": "我很好。",
+          "pinyin": "Wǒ hěn hǎo.",
+          "vn": "Tôi khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "pos": "phó.",
+      "vn": "không",
+      "examples": [
+        {
+          "cn": "我不是老师。",
+          "pinyin": "Wǒ bú shì lǎoshī.",
+          "vn": "Tôi không phải là giáo viên."
+        },
+        {
+          "cn": "我不忙。",
+          "pinyin": "Wǒ bù máng.",
+          "vn": "Tôi không bận."
+        },
+        {
+          "cn": "她不是学生。",
+          "pinyin": "Tā bú shì xuésheng.",
+          "vn": "Cô ấy không phải là học sinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "pos": "dgt.",
+      "vn": "là",
+      "examples": [
+        {
+          "cn": "我是中国人。",
+          "pinyin": "Wǒ shì Zhōngguó rén.",
+          "vn": "Tôi là người Trung Quốc."
+        },
+        {
+          "cn": "这是我的老师。",
+          "pinyin": "Zhè shì wǒ de lǎoshī.",
+          "vn": "Đây là giáo viên của tôi."
+        },
+        {
+          "cn": "她是我姐姐。",
+          "pinyin": "Tā shì wǒ jiějie.",
+          "vn": "Cô ấy là chị gái tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "pos": "dgt.",
+      "vn": "xin lỗi",
+      "examples": [
+        {
+          "cn": "对不起!",
+          "pinyin": "Duìbuqǐ!",
+          "vn": "Xin lỗi!"
+        },
+        {
+          "cn": "对不起,老师。",
+          "pinyin": "Duìbuqǐ, lǎoshī.",
+          "vn": "Xin lỗi thầy/cô."
+        },
+        {
+          "cn": "对不起!没关系!",
+          "pinyin": "Duìbuqǐ! Méi guānxi!",
+          "vn": "Xin lỗi! Không sao!"
+        }
+      ]
+    },
+    {
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "pos": "",
+      "vn": "không sao",
+      "examples": [
+        {
+          "cn": "没关系,再见。",
+          "pinyin": "Méi guānxi, zàijiàn.",
+          "vn": "Không sao, tạm biệt."
+        },
+        {
+          "cn": "没关系,我不忙。",
+          "pinyin": "Méi guānxi, wǒ bù máng.",
+          "vn": "Không sao, tôi không bận."
+        },
+        {
+          "cn": "对不起!没关系!",
+          "pinyin": "Duìbuqǐ! Méi guānxi!",
+          "vn": "Xin lỗi! Không sao!"
+        }
+      ]
+    },
+    {
+      "hanzi": "没事",
+      "pinyin": "méishì",
+      "pos": "dgt.",
+      "vn": "không sao, không có gì",
+      "examples": [
+        {
+          "cn": "没事,谢谢你。",
+          "pinyin": "Méishì, xièxie nǐ.",
+          "vn": "Không sao, cảm ơn bạn."
+        },
+        {
+          "cn": "你没事吧?",
+          "pinyin": "Nǐ méishì ba?",
+          "vn": "Bạn không sao chứ?"
+        },
+        {
+          "cn": "没事,我很好。",
+          "pinyin": "Méishì, wǒ hěn hǎo.",
+          "vn": "Không sao, tôi khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "pos": "phó.",
+      "vn": "rất",
+      "examples": [
+        {
+          "cn": "我很高兴。",
+          "pinyin": "Wǒ hěn gāoxìng.",
+          "vn": "Tôi rất vui."
+        },
+        {
+          "cn": "她很忙。",
+          "pinyin": "Tā hěn máng.",
+          "vn": "Cô ấy rất bận."
+        },
+        {
+          "cn": "老师很好。",
+          "pinyin": "Lǎoshī hěn hǎo.",
+          "vn": "Giáo viên rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "pos": "tt.",
+      "vn": "vui, vui mừng",
+      "examples": [
+        {
+          "cn": "认识你很高兴。",
+          "pinyin": "Rènshi nǐ hěn gāoxìng.",
+          "vn": "Rất vui được quen biết bạn."
+        },
+        {
+          "cn": "我很高兴。",
+          "pinyin": "Wǒ hěn gāoxìng.",
+          "vn": "Tôi rất vui."
+        },
+        {
+          "cn": "她今天很高兴。",
+          "pinyin": "Tā jīntiān hěn gāoxìng.",
+          "vn": "Hôm nay cô ấy rất vui."
+        }
+      ]
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "pos": "dgt.",
+      "vn": "quen biết, nhận biết",
+      "examples": [
+        {
+          "cn": "认识你很高兴。",
+          "pinyin": "Rènshi nǐ hěn gāoxìng.",
+          "vn": "Rất vui được quen biết bạn."
+        },
+        {
+          "cn": "我认识她。",
+          "pinyin": "Wǒ rènshi tā.",
+          "vn": "Tôi quen cô ấy."
+        },
+        {
+          "cn": "你认识王老师吗?",
+          "pinyin": "Nǐ rènshi Wáng lǎoshī ma?",
+          "vn": "Bạn có quen cô Vương không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pos": "phó.",
+      "vn": "cũng",
+      "examples": [
+        {
+          "cn": "我也是学生。",
+          "pinyin": "Wǒ yě shì xuésheng.",
+          "vn": "Tôi cũng là học sinh."
+        },
+        {
+          "cn": "她也很高兴。",
+          "pinyin": "Tā yě hěn gāoxìng.",
+          "vn": "Cô ấy cũng rất vui."
+        },
+        {
+          "cn": "我也认识她。",
+          "pinyin": "Wǒ yě rènshi tā.",
+          "vn": "Tôi cũng quen cô ấy."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "汉语的基本语序",
+      "explanation_vn": "Trật tự từ cơ bản trong tiếng Hán là: Chủ ngữ + Vị ngữ + Tân ngữ. Ví dụ: 我 (chủ ngữ) 叫 (vị ngữ) 陈天中 (tân ngữ). Lưu ý: nếu câu có từ để hỏi (như 什么), từ này KHÔNG đảo lên đầu câu mà vẫn đứng đúng vị trí của thành phần nó thay thế, ví dụ 你叫什么名字？chứ không nói 什么名字你叫？. Khi giới thiệu tên mình, cách nói tự nhiên nhất là 我叫 + tên (không cần thêm 是).",
+      "examples": [
+        {
+          "cn": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vn": "Bạn tên là gì?"
+        },
+        {
+          "cn": "我叫白家月。",
+          "pinyin": "Wǒ jiào Bái Jiāyuè.",
+          "vn": "Tôi tên là Bạch Gia Nguyệt."
+        },
+        {
+          "cn": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "vn": "Tôi là học sinh."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "请问，你叫什么名字？",
+          "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我叫陈天中。",
+          "pinyin": "Wǒ jiào Chén Tiānzhōng."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Xin hỏi, bạn tên là gì?\nTrần Thiên Trung: Tôi tên là Trần Thiên Trung.",
+      "audio_dialogue": "2-1.mp3",
+      "audio_vocab": "2-2.mp3",
+      "questions": [
+        {
+          "q_cn": "谁问“你叫什么名字”？",
+          "q_vn": "Ai hỏi \"bạn tên là gì\"?",
+          "a_cn": "王老师问“你叫什么名字”。",
+          "a_vn": "Cô Vương hỏi \"bạn tên là gì\"."
+        },
+        {
+          "q_cn": "他叫什么名字？",
+          "q_vn": "Anh ấy tên là gì?",
+          "a_cn": "他叫陈天中。",
+          "a_vn": "Anh ấy tên là Trần Thiên Trung."
+        },
+        {
+          "q_cn": "陈天中怎么回答老师？",
+          "q_vn": "Trần Thiên Trung trả lời cô giáo thế nào?",
+          "a_cn": "他说“我叫陈天中”。",
+          "a_vn": "Anh ấy nói \"tôi tên là Trần Thiên Trung\"."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "你好，安妮！",
+          "pinyin": "Nǐ hǎo, Ānnī!"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你好，陈天中！我不是安妮，我是白家月。",
+          "pinyin": "Nǐ hǎo, Chén Tiānzhōng! Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "对不起！",
+          "pinyin": "Duìbuqǐ!"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "没关系！",
+          "pinyin": "Méi guānxi!"
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Chào Annie!\nBạch Gia Nguyệt: Chào Trần Thiên Trung! Tôi không phải Annie, tôi là Bạch Gia Nguyệt.\nTrần Thiên Trung: Xin lỗi!\nBạch Gia Nguyệt: Không sao!",
+      "audio_dialogue": "2-3.mp3",
+      "audio_vocab": "2-4.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中叫谁“安妮”？",
+          "q_vn": "Trần Thiên Trung gọi ai là \"Annie\"?",
+          "a_cn": "他叫白家月“安妮”。",
+          "a_vn": "Anh ấy gọi Bạch Gia Nguyệt là \"Annie\"."
+        },
+        {
+          "q_cn": "她是安妮吗？",
+          "q_vn": "Cô ấy có phải là Annie không?",
+          "a_cn": "不是，她是白家月。",
+          "a_vn": "Không, cô ấy là Bạch Gia Nguyệt."
+        },
+        {
+          "q_cn": "陈天中说错了名字，他说什么？",
+          "q_vn": "Trần Thiên Trung gọi sai tên, anh ấy nói gì?",
+          "a_cn": "他说“对不起”。",
+          "a_vn": "Anh ấy nói \"xin lỗi\"."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "你好！我叫李文。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你好！我叫白家月。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Bái Jiāyuè."
+        },
+        {
+          "speaker": "李文",
+          "cn": "很高兴认识你。",
+          "pinyin": "Hěn gāoxìng rènshi nǐ."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "认识你我也很高兴。",
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng."
+        }
+      ],
+      "translation_vn": "Lý Văn: Xin chào! Tôi tên là Lý Văn.\nBạch Gia Nguyệt: Xin chào! Tôi tên là Bạch Gia Nguyệt.\nLý Văn: Rất vui được quen biết bạn.\nBạch Gia Nguyệt: Quen biết bạn tôi cũng rất vui.",
+      "audio_dialogue": "2-5.mp3",
+      "audio_vocab": "2-6.mp3",
+      "questions": [
+        {
+          "q_cn": "李文认识谁？",
+          "q_vn": "Lý Văn quen biết ai?",
+          "a_cn": "李文认识白家月。",
+          "a_vn": "Lý Văn quen biết Bạch Gia Nguyệt."
+        },
+        {
+          "q_cn": "李文高兴吗？",
+          "q_vn": "Lý Văn có vui không?",
+          "a_cn": "是，他很高兴认识白家月。",
+          "a_vn": "Có, anh ấy rất vui được quen biết Bạch Gia Nguyệt."
+        },
+        {
+          "q_cn": "白家月怎么说？",
+          "q_vn": "Bạch Gia Nguyệt nói gì?",
+          "a_cn": "她说“认识你我也很高兴”。",
+          "a_vn": "Cô ấy nói \"quen biết bạn tôi cũng rất vui\"."
+        }
+      ]
+    }
+  ]
+}

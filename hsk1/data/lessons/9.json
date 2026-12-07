@@ -1,0 +1,757 @@
+{
+  "vocab": [
+    {
+      "hanzi": "前边",
+      "pinyin": "qiánbian",
+      "pos": "dt.",
+      "vn": "phía trước",
+      "examples": [
+        {
+          "cn": "学校前边有书店。",
+          "pinyin": "Xuéxiào qiánbian yǒu shūdiàn.",
+          "vn": "Trước trường học có hiệu sách."
+        },
+        {
+          "cn": "他在我前边。",
+          "pinyin": "Tā zài wǒ qiánbian.",
+          "vn": "Anh ấy ở phía trước tôi."
+        },
+        {
+          "cn": "前边有一只猫。",
+          "pinyin": "Qiánbian yǒu yì zhī māo.",
+          "vn": "Phía trước có một con mèo."
+        }
+      ]
+    },
+    {
+      "hanzi": "边",
+      "pinyin": "bian/biān",
+      "pos": "htố.",
+      "vn": "bên, phía",
+      "examples": [
+        {
+          "cn": "桌子上边有书。",
+          "pinyin": "Zhuōzi shàngbian yǒu shū.",
+          "vn": "Trên bàn có sách."
+        },
+        {
+          "cn": "猫在桌子下边。",
+          "pinyin": "Māo zài zhuōzi xiàbian.",
+          "vn": "Con mèo ở dưới bàn."
+        },
+        {
+          "cn": "他在我旁边。",
+          "pinyin": "Tā zài wǒ pángbiān.",
+          "vn": "Anh ấy ở bên cạnh tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "lượng.",
+      "vn": "lượng từ dùng cho gia đình, cơ sở kinh doanh",
+      "examples": [
+        {
+          "cn": "这家店很大。",
+          "pinyin": "Zhè jiā diàn hěn dà.",
+          "vn": "Cửa hàng này rất to."
+        },
+        {
+          "cn": "那家书店很好。",
+          "pinyin": "Nà jiā shūdiàn hěn hǎo.",
+          "vn": "Hiệu sách đó rất tốt."
+        },
+        {
+          "cn": "这家医院很大。",
+          "pinyin": "Zhè jiā yīyuàn hěn dà.",
+          "vn": "Bệnh viện này rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "pos": "đt.",
+      "vn": "cái đó, cái kia",
+      "examples": [
+        {
+          "cn": "那个人是谁?",
+          "pinyin": "Nàge rén shì shéi?",
+          "vn": "Người kia là ai?"
+        },
+        {
+          "cn": "我喜欢那个。",
+          "pinyin": "Wǒ xǐhuan nàge.",
+          "vn": "Tôi thích cái đó."
+        },
+        {
+          "cn": "那个电影很好看。",
+          "pinyin": "Nàge diànyǐng hěn hǎokàn.",
+          "vn": "Bộ phim đó rất hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "pos": "dt.",
+      "vn": "bên ngoài",
+      "examples": [
+        {
+          "cn": "猫在外边。",
+          "pinyin": "Māo zài wàibian.",
+          "vn": "Con mèo ở bên ngoài."
+        },
+        {
+          "cn": "外边很冷。",
+          "pinyin": "Wàibian hěn lěng.",
+          "vn": "Bên ngoài trời lạnh."
+        },
+        {
+          "cn": "朋友在外边等我。",
+          "pinyin": "Péngyou zài wàibian děng wǒ.",
+          "vn": "Bạn tôi đang đợi ở bên ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "pos": "dt.",
+      "vn": "cái ghế",
+      "examples": [
+        {
+          "cn": "这把椅子很漂亮。",
+          "pinyin": "Zhè bǎ yǐzi hěn piàoliang.",
+          "vn": "Cái ghế này rất đẹp."
+        },
+        {
+          "cn": "猫在椅子上。",
+          "pinyin": "Māo zài yǐzi shàng.",
+          "vn": "Con mèo ở trên ghế."
+        },
+        {
+          "cn": "房间里有两把椅子。",
+          "pinyin": "Fángjiān lǐ yǒu liǎng bǎ yǐzi.",
+          "vn": "Trong phòng có 2 cái ghế."
+        }
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shang/shàng",
+      "pos": "dt.",
+      "vn": "trên",
+      "examples": [
+        {
+          "cn": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shàng.",
+          "vn": "Sách ở trên bàn."
+        },
+        {
+          "cn": "猫在椅子上。",
+          "pinyin": "Māo zài yǐzi shàng.",
+          "vn": "Con mèo ở trên ghế."
+        },
+        {
+          "cn": "他在楼上。",
+          "pinyin": "Tā zài lóu shàng.",
+          "vn": "Anh ấy ở trên tầng."
+        }
+      ]
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "pos": "lượng.",
+      "vn": "quyển, cuốn",
+      "examples": [
+        {
+          "cn": "一本书。",
+          "pinyin": "Yì běn shū.",
+          "vn": "Một quyển sách."
+        },
+        {
+          "cn": "我买了两本书。",
+          "pinyin": "Wǒ mǎile liǎng běn shū.",
+          "vn": "Tôi đã mua 2 quyển sách."
+        },
+        {
+          "cn": "这本书很好看。",
+          "pinyin": "Zhè běn shū hěn hǎokàn.",
+          "vn": "Quyển sách này rất hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "pos": "dt.",
+      "vn": "sách",
+      "examples": [
+        {
+          "cn": "我喜欢看书。",
+          "pinyin": "Wǒ xǐhuan kàn shū.",
+          "vn": "Tôi thích đọc sách."
+        },
+        {
+          "cn": "这是我的书。",
+          "pinyin": "Zhè shì wǒ de shū.",
+          "vn": "Đây là sách của tôi."
+        },
+        {
+          "cn": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shàng.",
+          "vn": "Sách ở trên bàn."
+        }
+      ]
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "đt.",
+      "vn": "đó, kia",
+      "examples": [
+        {
+          "cn": "那是什么?",
+          "pinyin": "Nà shì shénme?",
+          "vn": "Đó là cái gì?"
+        },
+        {
+          "cn": "那是我的猫。",
+          "pinyin": "Nà shì wǒ de māo.",
+          "vn": "Đó là con mèo của tôi."
+        },
+        {
+          "cn": "那是他家。",
+          "pinyin": "Nà shì tā jiā.",
+          "vn": "Đó là nhà anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "第",
+      "pinyin": "dì",
+      "pos": "ttố.",
+      "vn": "thứ (tiền tố tạo số thứ tự)",
+      "examples": [
+        {
+          "cn": "这是第一本书。",
+          "pinyin": "Zhè shì dì-yī běn shū.",
+          "vn": "Đây là quyển sách thứ nhất."
+        },
+        {
+          "cn": "他是第一名。",
+          "pinyin": "Tā shì dì-yī míng.",
+          "vn": "Anh ấy đứng thứ nhất."
+        },
+        {
+          "cn": "今天是第二节课。",
+          "pinyin": "Jīntiān shì dì-èr jié kè.",
+          "vn": "Hôm nay là tiết học thứ hai."
+        }
+      ]
+    },
+    {
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "pos": "dgt.",
+      "vn": "học tập",
+      "examples": [
+        {
+          "cn": "我喜欢学习。",
+          "pinyin": "Wǒ xǐhuan xuéxí.",
+          "vn": "Tôi thích học tập."
+        },
+        {
+          "cn": "他在学校学习。",
+          "pinyin": "Tā zài xuéxiào xuéxí.",
+          "vn": "Anh ấy học tập ở trường."
+        },
+        {
+          "cn": "我们一起学习吧。",
+          "pinyin": "Wǒmen yìqǐ xuéxí ba.",
+          "vn": "Chúng ta cùng học tập đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "pos": "dgt.",
+      "vn": "làm",
+      "examples": [
+        {
+          "cn": "你在做什么?",
+          "pinyin": "Nǐ zài zuò shénme?",
+          "vn": "Bạn đang làm gì?"
+        },
+        {
+          "cn": "妈妈在做菜。",
+          "pinyin": "Māma zài zuò cài.",
+          "vn": "Mẹ đang nấu món ăn."
+        },
+        {
+          "cn": "我做完了。",
+          "pinyin": "Wǒ zuò wán le.",
+          "vn": "Tôi làm xong rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "pos": "dt.",
+      "vn": "ban ngày",
+      "examples": [
+        {
+          "cn": "白天我上班。",
+          "pinyin": "Báitiān wǒ shàngbān.",
+          "vn": "Ban ngày tôi đi làm."
+        },
+        {
+          "cn": "他白天学习,晚上工作。",
+          "pinyin": "Tā báitiān xuéxí, wǎnshang gōngzuò.",
+          "vn": "Ban ngày anh ấy học, buổi tối làm việc."
+        },
+        {
+          "cn": "白天很热。",
+          "pinyin": "Báitiān hěn rè.",
+          "vn": "Ban ngày trời rất nóng."
+        }
+      ]
+    },
+    {
+      "hanzi": "读书",
+      "pinyin": "dúshū",
+      "pos": "dgt.",
+      "vn": "đọc sách",
+      "examples": [
+        {
+          "cn": "我喜欢读书。",
+          "pinyin": "Wǒ xǐhuan dúshū.",
+          "vn": "Tôi thích đọc sách."
+        },
+        {
+          "cn": "他在家读书。",
+          "pinyin": "Tā zài jiā dúshū.",
+          "vn": "Anh ấy đọc sách ở nhà."
+        },
+        {
+          "cn": "我们一起读书吧。",
+          "pinyin": "Wǒmen yìqǐ dúshū ba.",
+          "vn": "Chúng ta cùng đọc sách đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": "giới.",
+      "vn": "với, và",
+      "examples": [
+        {
+          "cn": "我和朋友去看电影。",
+          "pinyin": "Wǒ hé péngyou qù kàn diànyǐng.",
+          "vn": "Tôi và bạn đi xem phim."
+        },
+        {
+          "cn": "我喜欢猫和狗。",
+          "pinyin": "Wǒ xǐhuan māo hé gǒu.",
+          "vn": "Tôi thích mèo và chó."
+        },
+        {
+          "cn": "他和医生说话。",
+          "pinyin": "Tā hé yīshēng shuōhuà.",
+          "vn": "Anh ấy nói chuyện với bác sĩ."
+        }
+      ]
+    },
+    {
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "pos": "dt.",
+      "vn": "bạn bè",
+      "examples": [
+        {
+          "cn": "他是我的朋友。",
+          "pinyin": "Tā shì wǒ de péngyou.",
+          "vn": "Anh ấy là bạn tôi."
+        },
+        {
+          "cn": "我和朋友一起玩。",
+          "pinyin": "Wǒ hé péngyou yìqǐ wán.",
+          "vn": "Tôi chơi cùng bạn bè."
+        },
+        {
+          "cn": "我有很多朋友。",
+          "pinyin": "Wǒ yǒu hěn duō péngyou.",
+          "vn": "Tôi có rất nhiều bạn bè."
+        }
+      ]
+    },
+    {
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "pos": "dgt.",
+      "vn": "hát",
+      "examples": [
+        {
+          "cn": "我喜欢唱歌。",
+          "pinyin": "Wǒ xǐhuan chàng gē.",
+          "vn": "Tôi thích hát."
+        },
+        {
+          "cn": "她唱得很好听。",
+          "pinyin": "Tā chàng de hěn hǎotīng.",
+          "vn": "Cô ấy hát rất hay."
+        },
+        {
+          "cn": "我们一起唱歌吧。",
+          "pinyin": "Wǒmen yìqǐ chàng gē ba.",
+          "vn": "Chúng ta cùng hát đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "pos": "dt.",
+      "vn": "bài hát",
+      "examples": [
+        {
+          "cn": "这首歌很好听。",
+          "pinyin": "Zhè shǒu gē hěn hǎotīng.",
+          "vn": "Bài hát này rất hay."
+        },
+        {
+          "cn": "我喜欢唱歌。",
+          "pinyin": "Wǒ xǐhuan chàng gē.",
+          "vn": "Tôi thích hát."
+        },
+        {
+          "cn": "他在听歌。",
+          "pinyin": "Tā zài tīng gē.",
+          "vn": "Anh ấy đang nghe nhạc."
+        }
+      ]
+    },
+    {
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "pos": "tt.",
+      "vn": "hay, dễ nghe",
+      "examples": [
+        {
+          "cn": "这首歌很好听。",
+          "pinyin": "Zhè shǒu gē hěn hǎotīng.",
+          "vn": "Bài hát này rất hay."
+        },
+        {
+          "cn": "她的声音很好听。",
+          "pinyin": "Tā de shēngyīn hěn hǎotīng.",
+          "vn": "Giọng của cô ấy rất hay."
+        },
+        {
+          "cn": "这个不好听。",
+          "pinyin": "Zhège bù hǎotīng.",
+          "vn": "Cái này không hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "pos": "dt.",
+      "vn": "ti vi",
+      "examples": [
+        {
+          "cn": "我在看电视。",
+          "pinyin": "Wǒ zài kàn diànshì.",
+          "vn": "Tôi đang xem ti vi."
+        },
+        {
+          "cn": "猫在电视前边。",
+          "pinyin": "Māo zài diànshì qiánbian.",
+          "vn": "Con mèo ở trước ti vi."
+        },
+        {
+          "cn": "晚上我们看电视。",
+          "pinyin": "Wǎnshang wǒmen kàn diànshì.",
+          "vn": "Buổi tối chúng ta xem ti vi."
+        }
+      ]
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "pos": "dt.",
+      "vn": "chó",
+      "examples": [
+        {
+          "cn": "我家有一只狗。",
+          "pinyin": "Wǒ jiā yǒu yì zhī gǒu.",
+          "vn": "Nhà tôi có một con chó."
+        },
+        {
+          "cn": "这只狗很可爱。",
+          "pinyin": "Zhè zhī gǒu hěn kě'ài.",
+          "vn": "Con chó này rất đáng yêu."
+        },
+        {
+          "cn": "狗在外边玩。",
+          "pinyin": "Gǒu zài wàibian wán.",
+          "vn": "Con chó chơi ở bên ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "pos": "dgt.",
+      "vn": "chơi",
+      "examples": [
+        {
+          "cn": "我们一起玩吧。",
+          "pinyin": "Wǒmen yìqǐ wán ba.",
+          "vn": "Chúng ta cùng chơi đi."
+        },
+        {
+          "cn": "猫在玩。",
+          "pinyin": "Māo zài wán.",
+          "vn": "Con mèo đang chơi."
+        },
+        {
+          "cn": "我和朋友去玩。",
+          "pinyin": "Wǒ hé péngyou qù wán.",
+          "vn": "Tôi đi chơi cùng bạn."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "存现句（1）",
+      "explanation_vn": "Câu tồn hiện là câu biểu thị một địa điểm hoặc vị trí nào đó tồn tại người hoặc vật, thường dùng \"有\" hoặc \"是\" làm dấu hiệu. Khi phủ định, không dùng số từ - lượng từ trước tân ngữ. Chủ ngữ của câu tồn hiện là một NƠI CHỐN, đứng đầu câu và KHÔNG thêm 在 phía trước (học校前边有…, không nói 在学校前边有…). 有 dùng để giới thiệu ở đó có người/vật gì; 是 dùng để nói rõ vị trí đó chính là cái gì. Đừng quên từ chỉ phương vị: phải nói 桌子上有 chứ không phải 桌子有。",
+      "examples": [
+        {
+          "cn": "学校前边有一家电影院。",
+          "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+          "vn": "Phía trước trường có một rạp chiếu phim."
+        },
+        {
+          "cn": "电影院前边是一家超市。",
+          "pinyin": "Diànyǐngyuàn qiánbian shì yì jiā chāoshì.",
+          "vn": "Phía trước rạp chiếu phim là một siêu thị."
+        },
+        {
+          "cn": "桌子上没有小猫。",
+          "pinyin": "Zhuōzi shang méiyǒu xiǎo māo.",
+          "vn": "Trên bàn không có con mèo nào."
+        }
+      ]
+    },
+    {
+      "title": "时间词语和处所词语同时作状语的顺序",
+      "explanation_vn": "Khi từ ngữ chỉ thời gian và từ ngữ chỉ nơi chốn cùng làm trạng ngữ, từ ngữ chỉ thời gian phải đứng trước từ ngữ chỉ nơi chốn. Mẹo nhớ trật tự: KHI NÀO → Ở ĐÂU → LÀM GÌ. Từ chỉ thời gian có thể đưa lên đầu câu (trước cả chủ ngữ), nhưng không bao giờ được đứng sau từ chỉ nơi chốn.",
+      "examples": [
+        {
+          "cn": "我们七点在电影院外边见。",
+          "pinyin": "Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn.",
+          "vn": "Chúng ta gặp nhau lúc bảy giờ ở ngoài rạp chiếu phim."
+        },
+        {
+          "cn": "安妮下午在家里学中文。",
+          "pinyin": "Ānnī xiàwǔ zài jiā li xué Zhōngwén.",
+          "vn": "Chiều nay Annie học tiếng Trung ở nhà."
+        },
+        {
+          "cn": "陈天中明天中午在学校吃午饭。",
+          "pinyin": "Chén Tiānzhōng míngtiān zhōngwǔ zài xuéxiào chī wǔfàn.",
+          "vn": "Trưa mai Trần Thiên Trung ăn trưa ở trường."
+        }
+      ]
+    },
+    {
+      "title": "表示序数的“第”",
+      "explanation_vn": "\"第\" đứng trước số từ chỉ số nguyên, biểu thị số thứ tự. Cấu trúc cơ bản: (1) 第 + số từ; (2) 第 + số từ + lượng từ + (danh từ). Lưu ý: khi có 第ở trước, số 2 phải đọc là 二 (第二个, không nói 第两个). Phân biệt 两本书 (hai cuốn sách — chỉ số lượng) với 第二本书 (cuốn sách thứ hai — chỉ thứ tự, khác nghĩa hoàn toàn). Trong 第一, chữ 一 đọc nguyên thanh yī, không biến điệu.",
+      "examples": [
+        {
+          "cn": "第一，第二，第三。",
+          "pinyin": "Dì-yī, dì-èr, dì-sān.",
+          "vn": "Thứ nhất, thứ hai, thứ ba."
+        },
+        {
+          "cn": "第一个，第二个，第一本。",
+          "pinyin": "Dì-yī gè, dì-èr gè, dì-yī běn.",
+          "vn": "Cái thứ nhất, cái thứ hai, quyển thứ nhất."
+        },
+        {
+          "cn": "第一个学生，第一本书。",
+          "pinyin": "Dì-yī gè xuésheng, dì-yī běn shū.",
+          "vn": "Học sinh thứ nhất, quyển sách thứ nhất."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "学校前边有一家电影院。",
+          "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "对。我们晚上去那个电影院看电影吧。",
+          "pinyin": "Duì. Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba."
+        },
+        {
+          "speaker": "李文",
+          "cn": "好！我们七点在电影院外边见，好吗？",
+          "pinyin": "Hǎo! Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn, hǎo ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好的，晚上七点见！",
+          "pinyin": "Hǎo de, wǎnshang qī diǎn jiàn!"
+        }
+      ],
+      "translation_vn": "Lý Văn: Phía trước trường có một rạp chiếu phim.\nBạch Gia Nguyệt: Đúng vậy. Tối nay chúng ta đi rạp đó xem phim nhé.\nLý Văn: Được! Chúng ta gặp nhau lúc bảy giờ ở ngoài rạp chiếu phim nhé?\nBạch Gia Nguyệt: Được, bảy giờ tối gặp nhau nhé!",
+      "audio_dialogue": "9-1.mp3",
+      "audio_vocab": "9-2.mp3",
+      "questions": [
+        {
+          "q_cn": "电影院在哪儿？",
+          "q_vn": "Rạp chiếu phim ở đâu?",
+          "a_cn": "电影院在学校前边。",
+          "a_vn": "Rạp chiếu phim ở phía trước trường."
+        },
+        {
+          "q_cn": "他们晚上去做什么？",
+          "q_vn": "Tối nay họ đi làm gì?",
+          "a_cn": "他们晚上去电影院看电影。",
+          "a_vn": "Tối nay họ đi rạp chiếu phim xem phim."
+        },
+        {
+          "q_cn": "他们几点在电影院外边见？",
+          "q_vn": "Họ gặp nhau ở ngoài rạp chiếu phim lúc mấy giờ?",
+          "a_cn": "他们晚上七点见。",
+          "a_vn": "Họ gặp nhau lúc bảy giờ tối."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "椅子上有一本中文书，那是谁的书？",
+          "pinyin": "Yǐzi shang yǒu yì běn Zhōngwén shū, nà shì shéi de shū?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "是我的书，谢谢。这是我的第二本中文书。",
+          "pinyin": "Shì wǒ de shū, xièxie. Zhè shì wǒ de dì-èr běn Zhōngwén shū."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "不客气。你明天上午在哪儿？",
+          "pinyin": "Bú kèqi. Nǐ míngtiān shàngwǔ zài nǎr?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我明天上午在学校学习。",
+          "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Trên ghế có một quyển sách tiếng Trung, đó là sách của ai vậy?\nTrần Thiên Trung: Là sách của tôi, cảm ơn bạn. Đây là quyển sách tiếng Trung thứ hai của tôi.\nBạch Gia Nguyệt: Không có gì. Sáng mai bạn ở đâu?\nTrần Thiên Trung: Sáng mai tôi học ở trường.",
+      "audio_dialogue": "9-3.mp3",
+      "audio_vocab": "9-4.mp3",
+      "questions": [
+        {
+          "q_cn": "椅子上的书是谁的？",
+          "q_vn": "Quyển sách trên ghế là của ai?",
+          "a_cn": "是陈天中的书。",
+          "a_vn": "Là sách của Trần Thiên Trung."
+        },
+        {
+          "q_cn": "这是他的第几本中文书？",
+          "q_vn": "Đây là quyển sách tiếng Trung thứ mấy của anh ấy?",
+          "a_cn": "这是他的第二本中文书。",
+          "a_vn": "Đây là quyển sách tiếng Trung thứ hai của anh ấy."
+        },
+        {
+          "q_cn": "陈天中明天上午在哪儿？",
+          "q_vn": "Sáng mai Trần Thiên Trung ở đâu?",
+          "a_cn": "他明天上午在学校学习。",
+          "a_vn": "Sáng mai anh ấy học ở trường."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "明天星期六，你做什么？",
+          "pinyin": "Míngtiān xīngqīliù, nǐ zuò shénme?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我白天在家里读书，晚上和朋友们去外边唱歌。",
+          "pinyin": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你唱歌很好听。",
+          "pinyin": "Nǐ chàng gē hěn hǎotīng."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "谢谢！您星期六做什么？",
+          "pinyin": "Xièxie! Nín xīngqīliù zuò shénme?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我在家里做饭、看电视，和孩子们、小狗玩。",
+          "pinyin": "Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我也有一只小狗。",
+          "pinyin": "Wǒ yě yǒu yì zhī xiǎo gǒu."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Ngày mai là thứ Bảy, bạn định làm gì?\nDương Đồng Lạc: Ban ngày tôi ở nhà đọc sách, buổi tối cùng bạn bè ra ngoài hát.\nVương Nhất Tuyết: Bạn hát hay lắm.\nDương Đồng Lạc: Cảm ơn! Thứ Bảy chị làm gì?\nVương Nhất Tuyết: Tôi ở nhà nấu cơm, xem ti vi, chơi với các con và chó con.\nDương Đồng Lạc: Tôi cũng có một chú chó con.",
+      "audio_dialogue": "9-5.mp3",
+      "audio_vocab": "9-6.mp3",
+      "questions": [
+        {
+          "q_cn": "明天星期几？",
+          "q_vn": "Ngày mai là thứ mấy?",
+          "a_cn": "明天星期六。",
+          "a_vn": "Ngày mai là thứ Bảy."
+        },
+        {
+          "q_cn": "杨东乐白天在家做什么？",
+          "q_vn": "Ban ngày Dương Đồng Lạc ở nhà làm gì?",
+          "a_cn": "他白天在家里读书。",
+          "a_vn": "Ban ngày anh ấy ở nhà đọc sách."
+        },
+        {
+          "q_cn": "王一雪星期六做什么？",
+          "q_vn": "Thứ Bảy Vương Nhất Tuyết làm gì?",
+          "a_cn": "她在家里做饭、看电视，和孩子们、小狗玩。",
+          "a_vn": "Cô ấy ở nhà nấu cơm, xem ti vi, chơi với các con và chó con."
+        }
+      ]
+    }
+  ]
+}

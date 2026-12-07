@@ -1,0 +1,545 @@
+{
+  "vocab": [
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "pos": "dt.",
+      "vn": "sự việc, việc",
+      "examples": [
+        {
+          "cn": "今天我有很多事情要做。",
+          "pinyin": "Jīntiān wǒ yǒu hěn duō shìqing yào zuò.",
+          "vn": "Hôm nay tôi có nhiều việc phải làm."
+        },
+        {
+          "cn": "发生了什么事情？",
+          "pinyin": "Fāshēng le shénme shìqing?",
+          "vn": "Đã xảy ra chuyện gì vậy?"
+        },
+        {
+          "cn": "这件事情很重要。",
+          "pinyin": "Zhè jiàn shìqing hěn zhòngyào.",
+          "vn": "Việc này rất quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "pos": "tt.",
+      "vn": "nắng, tạnh ráo, quang đãng",
+      "examples": [
+        {
+          "cn": "今天天气很晴。",
+          "pinyin": "Jīntiān tiānqì hěn qíng.",
+          "vn": "Hôm nay trời rất nắng."
+        },
+        {
+          "cn": "明天是晴天。",
+          "pinyin": "Míngtiān shì qíngtiān.",
+          "vn": "Mai là ngày nắng."
+        },
+        {
+          "cn": "雨后天晴了。",
+          "pinyin": "Yǔ hòu tiān qíng le.",
+          "vn": "Sau mưa trời đã tạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "pos": "phó.",
+      "vn": "đang (chỉ hành động hoặc trạng thái đang diễn ra)",
+      "examples": [
+        {
+          "cn": "我正在吃饭。",
+          "pinyin": "Wǒ zhèng zài chīfàn.",
+          "vn": "Tôi đang ăn cơm."
+        },
+        {
+          "cn": "他正写作业呢。",
+          "pinyin": "Tā zhèng xiě zuòyè ne.",
+          "vn": "Anh ấy đang viết bài tập."
+        },
+        {
+          "cn": "我们正说你呢。",
+          "pinyin": "Wǒmen zhèng shuō nǐ ne.",
+          "vn": "Chúng tôi đang nói về bạn đấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "pos": "dt.",
+      "vn": "bên ngoài",
+      "examples": [
+        {
+          "cn": "外面在下雨。",
+          "pinyin": "Wàimiàn zài xiàyǔ.",
+          "vn": "Bên ngoài đang mưa."
+        },
+        {
+          "cn": "外面很冷，多穿衣服。",
+          "pinyin": "Wàimiàn hěn lěng, duō chuān yīfu.",
+          "vn": "Bên ngoài lạnh lắm, mặc thêm áo vào."
+        },
+        {
+          "cn": "孩子们在外面玩儿。",
+          "pinyin": "Háizimen zài wàimiàn wánr.",
+          "vn": "Bọn trẻ đang chơi ở bên ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "pos": "tt.",
+      "vn": "âm u, có mây, râm",
+      "examples": [
+        {
+          "cn": "今天天阴，可能要下雨。",
+          "pinyin": "Jīntiān tiān yīn, kěnéng yào xiàyǔ.",
+          "vn": "Hôm nay trời âm u, có thể sẽ mưa."
+        },
+        {
+          "cn": "天阴了，我们快回家吧。",
+          "pinyin": "Tiān yīn le, wǒmen kuài huí jiā ba.",
+          "vn": "Trời âm u rồi, chúng ta mau về nhà thôi."
+        },
+        {
+          "cn": "这几天一直是阴天。",
+          "pinyin": "Zhè jǐ tiān yìzhí shì yīntiān.",
+          "vn": "Mấy ngày nay trời cứ âm u mãi."
+        }
+      ]
+    },
+    {
+      "hanzi": "从小",
+      "pinyin": "cóngxiǎo",
+      "pos": "phó.",
+      "vn": "từ nhỏ",
+      "examples": [
+        {
+          "cn": "我从小就喜欢唱歌。",
+          "pinyin": "Wǒ cóngxiǎo jiù xǐhuan chànggē.",
+          "vn": "Tôi thích hát từ nhỏ."
+        },
+        {
+          "cn": "他从小在北京长大。",
+          "pinyin": "Tā cóngxiǎo zài Běijīng zhǎngdà.",
+          "vn": "Anh ấy lớn lên ở Bắc Kinh từ nhỏ."
+        },
+        {
+          "cn": "从小她就很聪明。",
+          "pinyin": "Cóngxiǎo tā jiù hěn cōngming.",
+          "vn": "Từ nhỏ cô ấy đã rất thông minh."
+        }
+      ]
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "pos": "dt.",
+      "vn": "tàu điện ngầm",
+      "examples": [
+        {
+          "cn": "我每天坐地铁上班。",
+          "pinyin": "Wǒ měitiān zuò dìtiě shàngbān.",
+          "vn": "Mỗi ngày tôi đi tàu điện ngầm đi làm."
+        },
+        {
+          "cn": "地铁站离这儿很近。",
+          "pinyin": "Dìtiě zhàn lí zhèr hěn jìn.",
+          "vn": "Trạm tàu điện ngầm gần đây lắm."
+        },
+        {
+          "cn": "坐地铁比开车快。",
+          "pinyin": "Zuò dìtiě bǐ kāichē kuài.",
+          "vn": "Đi tàu điện ngầm nhanh hơn lái xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "pos": "dt.",
+      "vn": "toà nhà, lầu, tầng",
+      "examples": [
+        {
+          "cn": "我家住在五楼。",
+          "pinyin": "Wǒ jiā zhù zài wǔ lóu.",
+          "vn": "Nhà tôi ở tầng năm."
+        },
+        {
+          "cn": "这栋楼很高。",
+          "pinyin": "Zhè dòng lóu hěn gāo.",
+          "vn": "Tòa nhà này rất cao."
+        },
+        {
+          "cn": "他上楼去了。",
+          "pinyin": "Tā shàng lóu qù le.",
+          "vn": "Anh ấy đã lên lầu rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": "dt.",
+      "vn": "trạm, bến",
+      "examples": [
+        {
+          "cn": "下一站是哪儿？",
+          "pinyin": "Xià yí zhàn shì nǎr?",
+          "vn": "Trạm tiếp theo là ở đâu?"
+        },
+        {
+          "cn": "公交车站在前面。",
+          "pinyin": "Gōngjiāochē zhàn zài qiánmiàn.",
+          "vn": "Trạm xe buýt ở phía trước."
+        },
+        {
+          "cn": "我在车站等你。",
+          "pinyin": "Wǒ zài chēzhàn děng nǐ.",
+          "vn": "Tôi đợi bạn ở bến xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "小时候",
+      "pinyin": "xiǎoshíhou",
+      "pos": "dt.",
+      "vn": "lúc nhỏ, thời thơ ấu",
+      "examples": [
+        {
+          "cn": "小时候我住在农村。",
+          "pinyin": "Xiǎoshíhou wǒ zhù zài nóngcūn.",
+          "vn": "Lúc nhỏ tôi sống ở nông thôn."
+        },
+        {
+          "cn": "小时候我很怕狗。",
+          "pinyin": "Xiǎoshíhou wǒ hěn pà gǒu.",
+          "vn": "Lúc nhỏ tôi rất sợ chó."
+        },
+        {
+          "cn": "他小时候很调皮。",
+          "pinyin": "Tā xiǎoshíhou hěn tiáopí.",
+          "vn": "Lúc nhỏ anh ấy rất nghịch ngợm."
+        }
+      ]
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "phó.",
+      "vn": "rất, thật là",
+      "examples": [
+        {
+          "cn": "今天好热啊！",
+          "pinyin": "Jīntiān hǎo rè a!",
+          "vn": "Hôm nay nóng thật đấy!"
+        },
+        {
+          "cn": "这件衣服好漂亮。",
+          "pinyin": "Zhè jiàn yīfu hǎo piàoliang.",
+          "vn": "Chiếc áo này đẹp thật."
+        },
+        {
+          "cn": "我好久没见到你了。",
+          "pinyin": "Wǒ hǎo jiǔ méi jiàndào nǐ le.",
+          "vn": "Đã lâu lắm rồi tôi không gặp bạn."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "比较句(4) Câu so sánh (4)",
+      "explanation_vn": "用“比”表示的比较句中,“多了”或“得多”用在形容词后面,表示差别很大。基本结构:A比B+形容词+多了/得多。 Trong câu so sánh dùng “比”, “多了” hoặc “得多” đặt sau tính từ để biểu thị sự khác biệt rất lớn. Cấu trúc cơ bản: A比B+tính từ+多了/得多. Lưu ý: câu so sánh dùng \"比\" không được thêm \"很\" trước tính từ; chỉ có hai dạng cố định để nói \"hơn nhiều\" là \"多了\" và \"得多\", không được bớt chữ (không nói 冷多, phải nói 冷多了 hoặc 冷得多).",
+      "examples": [
+        {
+          "cn": "我这里比北京冷多了。",
+          "pinyin": "",
+          "vn": "Chỗ mình lạnh hơn Bắc Kinh nhiều."
+        },
+        {
+          "cn": "坐飞机比坐火车快得多。",
+          "pinyin": "",
+          "vn": "Đi máy bay nhanh hơn đi tàu nhiều."
+        },
+        {
+          "cn": "他觉得红茶比绿茶好喝得多。",
+          "pinyin": "",
+          "vn": "Anh ấy thấy hồng trà ngon hơn trà xanh nhiều."
+        }
+      ]
+    },
+    {
+      "title": "比较句(5) Câu so sánh (5)",
+      "explanation_vn": "用“比”表示的比较句中,如果动词带状态补语,“比”用在动词前后都可以。 Trong câu so sánh dùng “比”, nếu động từ có bổ ngữ trạng thái, “比” có thể đặt trước hoặc đặt sau động từ. Lưu ý: khi động từ có bổ ngữ trạng thái, \"比\" có thể đặt trước động từ (A比B+ĐT+得+TT) hoặc đặt ngay trước tính từ ở bổ ngữ (A+ĐT+得+比+B+TT) — hai cách đều đúng và cùng nghĩa.",
+      "examples": [
+        {
+          "cn": "昨天比今天下得大。",
+          "pinyin": "",
+          "vn": "Hôm qua (mưa/tuyết) rơi to hơn hôm nay."
+        },
+        {
+          "cn": "妈妈比我睡得晚。",
+          "pinyin": "",
+          "vn": "Mẹ ngủ muộn hơn tôi."
+        },
+        {
+          "cn": "李文跑得比白家月快。",
+          "pinyin": "",
+          "vn": "Lý Văn chạy nhanh hơn Bạch Gia Nguyệt."
+        }
+      ]
+    },
+    {
+      "title": "比较句(6) Câu so sánh (6)",
+      "explanation_vn": "用“比”表示的比较句中,如果动词既带宾语,又带状态补语,可以把宾语提前,或者重复动词。如果动词是离合词,需要重复动词性语素。 Trong câu so sánh dùng “比”, nếu động từ vừa mang tân ngữ vừa mang bổ ngữ trạng thái thì có thể đưa tân ngữ lên trước hoặc lặp lại động từ. Nếu động từ là từ li hợp thì cần lặp lại từ tố mang tính chất động từ. Lưu ý: khi động từ vừa có tân ngữ vừa có bổ ngữ trạng thái, cần xử lý tân ngữ trước bằng cách lặp lại động từ hoặc đưa tân ngữ lên đầu câu, sau đó mới thêm cụm \"比 + B + tính từ\" vào cuối.",
+      "examples": [
+        {
+          "cn": "你跑步跑得比我快。",
+          "pinyin": "",
+          "vn": "Bạn chạy bộ nhanh hơn mình."
+        },
+        {
+          "cn": "白家月汉字写得比陈天好。",
+          "pinyin": "",
+          "vn": "Bạch Gia Nguyệt viết chữ Hán đẹp hơn Trần Thiên Trung."
+        },
+        {
+          "cn": "他踢足球比我踢得好。",
+          "pinyin": "",
+          "vn": "Anh ấy đá bóng giỏi hơn tôi."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "喂,家月,是你啊!有什么事情吗?",
+          "pinyin": "Wéi, Jiāyuè, shì nǐ a! Yǒu shénme shìqing ma?"
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "没什么事,就想跟您说说话。",
+          "pinyin": "Méi shénme shì, jiù xiǎng gēn nín shuōshuo huà."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "好啊。你今天没课吗?",
+          "pinyin": "Hǎo a. Nǐ jīntiān méi kè ma?"
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "下午有课。您那里天气怎么样?",
+          "pinyin": "Xiàwǔ yǒu kè. Nín nàlǐ tiānqì zěnmeyàng?"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "北京这几天虽然是晴天,但是有点儿冷。",
+          "pinyin": "Běijīng zhè jǐ tiān suīrán shì qíngtiān, dànshì yǒudiǎnr lěng."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "我这里比北京冷多了,外边还正下着雪呢!",
+          "pinyin": "Wǒ zhèlǐ bǐ Běijīng lěngduō le, wàibian hái zhèng xiàzhe xuě ne!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: A lô, Gia Nguyệt, là em à! Có việc gì không? Bạch Gia Nguyệt: Không có việc gì ạ, chỉ là muốn trò chuyện với chị một chút thôi. Vương Nhất Tuyết: Được chứ. Hôm nay em không lên lớp à? Bạch Gia Nguyệt: Buổi chiều em mới có tiết. Thời tiết chỗ chị thế nào? Vương Nhất Tuyết: Mấy ngày hôm nay, Bắc Kinh tuy nắng nhưng vẫn hơi lạnh. Bạch Gia Nguyệt: Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài tuyết vẫn đang rơi đấy!",
+      "audio_dialogue": "12-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "12-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "家月为什么给王老师打电话?",
+          "q_vn": "Vì sao Gia Nguyệt gọi điện cho cô Vương?",
+          "a_cn": "没什么事,就想跟她说说话。",
+          "a_vn": "Không có việc gì, chỉ là muốn trò chuyện một chút."
+        },
+        {
+          "q_cn": "北京这几天天气怎么样?",
+          "q_vn": "Mấy ngày nay thời tiết Bắc Kinh thế nào?",
+          "a_cn": "北京这几天虽然是晴天,但是有点儿冷。",
+          "a_vn": "Mấy ngày nay Bắc Kinh tuy nắng nhưng vẫn hơi lạnh."
+        },
+        {
+          "q_cn": "家月那里天气怎么样?",
+          "q_vn": "Thời tiết chỗ Gia Nguyệt thế nào?",
+          "a_cn": "她那里比北京冷多了,外边正下着雪。",
+          "a_vn": "Chỗ cô ấy lạnh hơn Bắc Kinh nhiều, bên ngoài tuyết đang rơi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "喂,一飞,听家月说你那边下雪了,下得大不大?",
+          "pinyin": "Wéi, Yīfēi, tīng Jiāyuè shuō nǐ nàbiān xià xuě le, xià de dà bu dà?"
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "今天不大,昨天比今天下得大。",
+          "pinyin": "Jīntiān bú dà, zuótiān bǐ jīntiān xià de dà."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "天气不好,你去外面的时候多穿点儿衣服。",
+          "pinyin": "Tiānqì bù hǎo, nǐ qù wàimiàn de shíhou duō chuān diǎnr yīfu."
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "这几天我在网上上课,没出去过。",
+          "pinyin": "Zhè jǐ tiān wǒ zài wǎngshang shàngkè, méi chūqù guo."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "那就好,有事记得给我打电话。",
+          "pinyin": "Nà jiù hǎo, yǒu shì jìde gěi wǒ dǎ diànhuà."
+        },
+        {
+          "speaker": "王一飞 (Vương Nhất Phi)",
+          "cn": "好的。现在不下雪了,我出去买点儿吃的。",
+          "pinyin": "Hǎo de. Xiànzài bú xià xuě le, wǒ chūqù mǎi diǎnr chī de."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "一次多买点儿,阴天下雪什么的就少出去吧。",
+          "pinyin": "Yí cì duō mǎi diǎnr, yīntiān xià xuě shénme de jiù shǎo chūqù ba."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: A lô, Nhất Phi à, nghe Gia Nguyệt nói chỗ em tuyết rơi rồi, tuyết to không em? Vương Nhất Phi: Hôm nay không to, hôm qua tuyết to hơn hôm nay. Vương Nhất Tuyết: Thời tiết xấu, khi đi ra ngoài, em nhớ mặc thêm nhiều quần áo một chút nhé. Vương Nhất Phi: Mấy ngày nay em dạy online nên không đi ra ngoài. Vương Nhất Tuyết: Vậy thì tốt rồi, có việc gì nhớ gọi điện cho chị nhé. Vương Nhất Phi: Vâng ạ. Bây giờ tuyết ngừng rơi rồi, em ra ngoài mua chút đồ ăn. Vương Nhất Tuyết: Mỗi lần mua thì nên mua nhiều một chút, những lúc trời âm u hoặc có tuyết thì nên hạn chế ra ngoài.",
+      "audio_dialogue": "12-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "12-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "今天的雪大不大?",
+          "q_vn": "Tuyết hôm nay to không?",
+          "a_cn": "今天不大,昨天比今天下得大。",
+          "a_vn": "Hôm nay không to, hôm qua tuyết to hơn hôm nay."
+        },
+        {
+          "q_cn": "一飞这几天为什么没出去过?",
+          "q_vn": "Vì sao mấy ngày nay Nhất Phi không ra ngoài?",
+          "a_cn": "因为他在网上上课。",
+          "a_vn": "Vì anh ấy dạy học online."
+        },
+        {
+          "q_cn": "一飞现在要出去做什么?",
+          "q_vn": "Nhất Phi hiện giờ ra ngoài làm gì?",
+          "a_cn": "他要出去买点儿吃的。",
+          "a_vn": "Anh ấy ra ngoài mua chút đồ ăn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "喂,家月,今天天气不错,我们去跑步吧!",
+          "pinyin": "Wèi, Jiāyuè, jīntiān tiānqì búcuò, wǒmen qù pǎobù ba!"
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "你跑步跑得比我快,我们能一起跑吗?",
+          "pinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài, wǒmen néng yìqǐ pǎo ma?"
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "可以的,我慢慢跑,等着你。",
+          "pinyin": "Kěyǐ de, wǒ mànmàn pǎo, děngzhe nǐ."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "好吧。你真爱跑步啊!",
+          "pinyin": "Hǎo ba. Nǐ zhēn ài pǎobù a!"
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "我从小就经常跟爸爸跑步,跑步能让人快乐。",
+          "pinyin": "Wǒ cóngxiǎo jiù jīngcháng gēn bàba pǎobù, pǎobù néng ràng rén kuàilè."
+        },
+        {
+          "speaker": "白家月 (Bạch Gia Nguyệt)",
+          "cn": "好,那我准备一下。",
+          "pinyin": "Hǎo, nà wǒ zhǔnbèi yíxià."
+        },
+        {
+          "speaker": "李文 (Lý Văn)",
+          "cn": "我现在坐地铁去找你,一会儿楼下见。",
+          "pinyin": "Wǒ xiànzài zuò dìtiě qù zhǎo nǐ, yíhuìr lóu xià jiàn."
+        }
+      ],
+      "translation_vn": "Lý Văn: A lô, Gia Nguyệt à, hôm nay thời tiết khá đẹp, chúng ta đi chạy bộ nhé? Bạch Gia Nguyệt: Bạn chạy nhanh hơn mình, chúng ta có thể chạy cùng nhau không? Lý Văn: Được mà, mình sẽ chạy chầm chậm đợi bạn. Bạch Gia Nguyệt: Được. Bạn đúng là mê chạy bộ thật đấy! Lý Văn: Từ nhỏ mình đã thường xuyên chạy bộ cùng bố rồi. Chạy bộ khiến con người ta thấy sảng khoái hẳn ra. Bạch Gia Nguyệt: Ừ, vậy để mình chuẩn bị một chút. Lý Văn: Bây giờ mình đi tàu điện ngầm qua chỗ bạn, lát nữa gặp nhau ở dưới tầng nhé.",
+      "audio_dialogue": "12-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "12-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "李文叫家月一起做什么?",
+          "q_vn": "Lý Văn gọi Gia Nguyệt cùng làm gì?",
+          "a_cn": "李文叫她一起去跑步。",
+          "a_vn": "Lý Văn gọi cô ấy cùng đi chạy bộ."
+        },
+        {
+          "q_cn": "家月担心什么?",
+          "q_vn": "Gia Nguyệt lo lắng điều gì?",
+          "a_cn": "她担心李文跑步跑得比她快,不能一起跑。",
+          "a_vn": "Cô ấy lo Lý Văn chạy nhanh hơn mình nên không thể chạy cùng."
+        },
+        {
+          "q_cn": "李文怎么去找家月?",
+          "q_vn": "Lý Văn đi tìm Gia Nguyệt bằng cách nào?",
+          "a_cn": "他坐地铁去找她。",
+          "a_vn": "Anh ấy đi tàu điện ngầm đến tìm cô ấy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "前几天天气不好,我没走路,每天坐两站地铁去学校。今天是个大晴天,李文让我跟他去外面跑步。他小时候经常跑步,跑得比我快,但是他会等我。跟李文一起跑步,我好高兴啊!",
+          "pinyin": "Qián jǐ tiān tiānqì bù hǎo, wǒ méi zǒulù, měi tiān zuò liǎng zhàn dìtiě qù xuéxiào. Jīntiān shì ge dà qíngtiān, Lǐ Wén ràng wǒ gēn tā qù wàimiàn pǎobù. Tā xiǎoshíhou jīngcháng pǎobù, pǎo de bǐ wǒ kuài, dànshì tā huì děng wǒ. Gēn Lǐ Wén yìqǐ pǎobù, wǒ hǎo gāoxìng a!"
+        }
+      ],
+      "translation_vn": "Mấy hôm trước thời tiết xấu, tôi không đi bộ mà mỗi ngày đều đi hai trạm tàu điện ngầm để đến trường. Hôm nay trời quang đãng, Lý Văn bảo tôi cùng bạn ấy ra ngoài chạy bộ. Hồi nhỏ, bạn ấy thường xuyên chạy bộ, chạy nhanh hơn tôi, nhưng bạn ấy sẽ đợi tôi. Chạy bộ cùng Lý Văn tôi thấy rất vui!",
+      "audio_dialogue": "12-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "12-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "前几天我为什么没走路?",
+          "q_vn": "Mấy hôm trước vì sao tôi không đi bộ?",
+          "a_cn": "因为前几天天气不好。",
+          "a_vn": "Vì mấy hôm trước thời tiết xấu."
+        },
+        {
+          "q_cn": "李文让我跟他去做什么?",
+          "q_vn": "Lý Văn bảo tôi cùng anh ấy đi làm gì?",
+          "a_cn": "李文让我跟他去外面跑步。",
+          "a_vn": "Lý Văn bảo tôi cùng anh ấy ra ngoài chạy bộ."
+        },
+        {
+          "q_cn": "李文跑得比我快,但是他会怎么做?",
+          "q_vn": "Lý Văn chạy nhanh hơn tôi, nhưng anh ấy sẽ làm gì?",
+          "a_cn": "他会等我。",
+          "a_vn": "Anh ấy sẽ đợi tôi."
+        }
+      ]
+    }
+  ]
+}

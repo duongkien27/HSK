@@ -1,0 +1,1266 @@
+{
+  "vocab": [
+    {
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "pos": "phó./tt.",
+      "vn": "vốn, ban đầu",
+      "examples": [
+        {
+          "cn": "我本来打算周末去爬山的。",
+          "pinyin": "Wǒ běnlái dǎsuan zhōumò qù páshān de.",
+          "vn": "Ban đầu tôi định cuối tuần đi leo núi."
+        },
+        {
+          "cn": "这件事本来不是这样的。",
+          "pinyin": "Zhè jiàn shì běnlái bú shì zhèyàng de.",
+          "vn": "Việc này ban đầu không phải như vậy."
+        },
+        {
+          "cn": "本来的计划被取消了。",
+          "pinyin": "Běnlái de jìhuà bèi qǔxiāo le.",
+          "vn": "Kế hoạch ban đầu đã bị hủy."
+        }
+      ]
+    },
+    {
+      "hanzi": "只好",
+      "pinyin": "zhǐhǎo",
+      "pos": "phó.",
+      "vn": "chỉ còn cách, đành phải",
+      "examples": [
+        {
+          "cn": "外面下雨，我们只好留在家里。",
+          "pinyin": "Wàimiàn xiàyǔ, wǒmen zhǐhǎo liú zài jiālǐ.",
+          "vn": "Bên ngoài mưa, chúng tôi đành phải ở nhà."
+        },
+        {
+          "cn": "车坏了，他只好走路去学校。",
+          "pinyin": "Chē huài le, tā zhǐhǎo zǒulù qù xuéxiào.",
+          "vn": "Xe hỏng rồi, anh ấy đành phải đi bộ đến trường."
+        },
+        {
+          "cn": "票卖完了，我们只好改天再去。",
+          "pinyin": "Piào màiwán le, wǒmen zhǐhǎo gǎitiān zài qù.",
+          "vn": "Vé bán hết rồi, chúng tôi đành phải hôm khác đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "赶上",
+      "pinyin": "gǎnshàng",
+      "pos": "dgt.",
+      "vn": "kịp, theo kịp",
+      "examples": [
+        {
+          "cn": "我差点儿没赶上公交车。",
+          "pinyin": "Wǒ chàdiǎnr méi gǎnshàng gōngjiāochē.",
+          "vn": "Tôi suýt không kịp lên xe buýt."
+        },
+        {
+          "cn": "他努力学习，想赶上同学们的进度。",
+          "pinyin": "Tā nǔlì xuéxí, xiǎng gǎnshàng tóngxuémen de jìndù.",
+          "vn": "Anh ấy học chăm chỉ, muốn theo kịp tiến độ của các bạn."
+        },
+        {
+          "cn": "快走吧，不然赶不上火车了。",
+          "pinyin": "Kuài zǒu ba, bùrán gǎn bu shàng huǒchē le.",
+          "vn": "Đi nhanh thôi, không thì không kịp tàu nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "旅行",
+      "pinyin": "lǚxíng",
+      "pos": "dgt.",
+      "vn": "du lịch",
+      "examples": [
+        {
+          "cn": "暑假我们打算去云南旅行。",
+          "pinyin": "Shǔjià wǒmen dǎsuan qù Yúnnán lǚxíng.",
+          "vn": "Kỳ nghỉ hè chúng tôi định đi du lịch Vân Nam."
+        },
+        {
+          "cn": "旅行能让人放松心情。",
+          "pinyin": "Lǚxíng néng ràng rén fàngsōng xīnqíng.",
+          "vn": "Du lịch có thể giúp con người thoải mái tâm trạng."
+        },
+        {
+          "cn": "他每年都会出去旅行一次。",
+          "pinyin": "Tā měinián dōu huì chūqù lǚxíng yí cì.",
+          "vn": "Mỗi năm anh ấy đều đi du lịch một lần."
+        }
+      ]
+    },
+    {
+      "hanzi": "推迟",
+      "pinyin": "tuīchí",
+      "pos": "dgt.",
+      "vn": "trì hoãn, lùi lại",
+      "examples": [
+        {
+          "cn": "会议推迟到下午三点了。",
+          "pinyin": "Huìyì tuīchí dào xiàwǔ sān diǎn le.",
+          "vn": "Cuộc họp đã bị lùi đến 3 giờ chiều."
+        },
+        {
+          "cn": "由于天气不好，比赛推迟了。",
+          "pinyin": "Yóuyú tiānqì bù hǎo, bǐsài tuīchí le.",
+          "vn": "Do thời tiết xấu, cuộc thi đã bị lùi lại."
+        },
+        {
+          "cn": "我们只能把旅行计划推迟了。",
+          "pinyin": "Wǒmen zhǐ néng bǎ lǚxíng jìhuà tuīchí le.",
+          "vn": "Chúng tôi chỉ có thể trì hoãn kế hoạch du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "取消",
+      "pinyin": "qǔxiāo",
+      "pos": "dgt.",
+      "vn": "hủy bỏ",
+      "examples": [
+        {
+          "cn": "因为下雨，活动取消了。",
+          "pinyin": "Yīnwèi xiàyǔ, huódòng qǔxiāo le.",
+          "vn": "Vì mưa nên hoạt động đã bị hủy."
+        },
+        {
+          "cn": "他取消了今天的会议。",
+          "pinyin": "Tā qǔxiāo le jīntiān de huìyì.",
+          "vn": "Anh ấy đã hủy cuộc họp hôm nay."
+        },
+        {
+          "cn": "我把酒店订单取消了。",
+          "pinyin": "Wǒ bǎ jiǔdiàn dìngdān qǔxiāo le.",
+          "vn": "Tôi đã hủy đơn đặt phòng khách sạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "可惜",
+      "pinyin": "kěxī",
+      "pos": "tt.",
+      "vn": "đáng tiếc",
+      "examples": [
+        {
+          "cn": "没能参加这次比赛真可惜。",
+          "pinyin": "Méi néng cānjiā zhè cì bǐsài zhēn kěxī.",
+          "vn": "Không thể tham gia cuộc thi lần này thật đáng tiếc."
+        },
+        {
+          "cn": "这么好的机会错过了，太可惜了。",
+          "pinyin": "Zhème hǎo de jīhuì cuòguò le, tài kěxī le.",
+          "vn": "Lỡ mất cơ hội tốt như vậy, quá đáng tiếc."
+        },
+        {
+          "cn": "票已经卖完了，真是可惜。",
+          "pinyin": "Piào yǐjīng màiwán le, zhēnshi kěxī.",
+          "vn": "Vé đã bán hết rồi, thật đáng tiếc."
+        }
+      ]
+    },
+    {
+      "hanzi": "确实",
+      "pinyin": "quèshí",
+      "pos": "phó.",
+      "vn": "đúng là, thật là",
+      "examples": [
+        {
+          "cn": "这个办法确实很有效。",
+          "pinyin": "Zhège bànfǎ quèshí hěn yǒuxiào.",
+          "vn": "Cách này đúng là rất hiệu quả."
+        },
+        {
+          "cn": "他确实很努力。",
+          "pinyin": "Tā quèshí hěn nǔlì.",
+          "vn": "Anh ấy đúng là rất chăm chỉ."
+        },
+        {
+          "cn": "这件事确实不容易做到。",
+          "pinyin": "Zhè jiàn shì quèshí bù róngyì zuòdào.",
+          "vn": "Việc này đúng là không dễ làm được."
+        }
+      ]
+    },
+    {
+      "hanzi": "等到",
+      "pinyin": "děngdào",
+      "pos": "giới.",
+      "vn": "đợi đến khi",
+      "examples": [
+        {
+          "cn": "等到放假，我们就去旅行。",
+          "pinyin": "Děngdào fàngjià, wǒmen jiù qù lǚxíng.",
+          "vn": "Đợi đến khi nghỉ, chúng ta sẽ đi du lịch."
+        },
+        {
+          "cn": "等到考试结束，他才放松下来。",
+          "pinyin": "Děngdào kǎoshì jiéshù, tā cái fàngsōng xiàlái.",
+          "vn": "Đợi đến khi thi xong, anh ấy mới thoải mái lại."
+        },
+        {
+          "cn": "等到天气好一点儿再出门吧。",
+          "pinyin": "Děngdào tiānqì hǎo yìdiǎnr zài chūmén ba.",
+          "vn": "Đợi đến khi thời tiết tốt hơn một chút hãy ra ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "早晨",
+      "pinyin": "zǎochen",
+      "pos": "dt.",
+      "vn": "buổi sáng sớm",
+      "examples": [
+        {
+          "cn": "他每天早晨都去跑步。",
+          "pinyin": "Tā měitiān zǎochen dōu qù pǎobù.",
+          "vn": "Mỗi sáng sớm anh ấy đều đi chạy bộ."
+        },
+        {
+          "cn": "早晨的空气特别新鲜。",
+          "pinyin": "Zǎochen de kōngqì tèbié xīnxiān.",
+          "vn": "Không khí buổi sáng sớm rất trong lành."
+        },
+        {
+          "cn": "会议改到早晨九点了。",
+          "pinyin": "Huìyì gǎidào zǎochen jiǔ diǎn le.",
+          "vn": "Cuộc họp đã đổi sang 9 giờ sáng."
+        }
+      ]
+    },
+    {
+      "hanzi": "忽然",
+      "pinyin": "hūrán",
+      "pos": "phó.",
+      "vn": "bất ngờ, bỗng nhiên",
+      "examples": [
+        {
+          "cn": "他忽然想起了一件重要的事。",
+          "pinyin": "Tā hūrán xiǎngqǐ le yí jiàn zhòngyào de shì.",
+          "vn": "Anh ấy bất ngờ nhớ ra một việc quan trọng."
+        },
+        {
+          "cn": "天忽然下起了大雨。",
+          "pinyin": "Tiān hūrán xià qǐ le dàyǔ.",
+          "vn": "Trời bất ngờ đổ mưa to."
+        },
+        {
+          "cn": "会议时间忽然改变了。",
+          "pinyin": "Huìyì shíjiān hūrán gǎibiàn le.",
+          "vn": "Thời gian họp bất ngờ thay đổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "pos": "dgt.",
+      "vn": "tăng thêm",
+      "examples": [
+        {
+          "cn": "公司增加了很多新员工。",
+          "pinyin": "Gōngsī zēngjiā le hěn duō xīn yuángōng.",
+          "vn": "Công ty đã tuyển thêm nhiều nhân viên mới."
+        },
+        {
+          "cn": "这学期课程增加了不少。",
+          "pinyin": "Zhè xuéqī kèchéng zēngjiā le bùshǎo.",
+          "vn": "Chương trình học kỳ này tăng thêm khá nhiều."
+        },
+        {
+          "cn": "他想增加一些内容。",
+          "pinyin": "Tā xiǎng zēngjiā yìxiē nèiróng.",
+          "vn": "Anh ấy muốn bổ sung thêm một số nội dung."
+        }
+      ]
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "pos": "dgt.",
+      "vn": "điều chỉnh",
+      "examples": [
+        {
+          "cn": "我们需要调整一下计划。",
+          "pinyin": "Wǒmen xūyào tiáozhěng yíxià jìhuà.",
+          "vn": "Chúng ta cần điều chỉnh một chút kế hoạch."
+        },
+        {
+          "cn": "他调整了自己的学习方法。",
+          "pinyin": "Tā tiáozhěng le zìjǐ de xuéxí fāngfǎ.",
+          "vn": "Anh ấy đã điều chỉnh phương pháp học tập của mình."
+        },
+        {
+          "cn": "会议内容调整了一些。",
+          "pinyin": "Huìyì nèiróng tiáozhěng le yìxiē.",
+          "vn": "Nội dung cuộc họp đã được điều chỉnh một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "错误",
+      "pinyin": "cuòwù",
+      "pos": "dt./tt.",
+      "vn": "sai lầm, sai sót",
+      "examples": [
+        {
+          "cn": "这份材料里有一个错误。",
+          "pinyin": "Zhè fèn cáiliào lǐ yǒu yí ge cuòwù.",
+          "vn": "Trong tài liệu này có một lỗi sai."
+        },
+        {
+          "cn": "他发现了自己的错误并及时改正。",
+          "pinyin": "Tā fāxiàn le zìjǐ de cuòwù bìng jíshí gǎizhèng.",
+          "vn": "Anh ấy phát hiện lỗi của mình và sửa kịp thời."
+        },
+        {
+          "cn": "这个答案是错误的。",
+          "pinyin": "Zhège dá'àn shì cuòwù de.",
+          "vn": "Đáp án này là sai."
+        }
+      ]
+    },
+    {
+      "hanzi": "并且",
+      "pinyin": "bìngqiě",
+      "pos": "liên.",
+      "vn": "và, hơn nữa",
+      "examples": [
+        {
+          "cn": "他努力学习，并且取得了好成绩。",
+          "pinyin": "Tā nǔlì xuéxí, bìngqiě qǔdé le hǎo chéngjì.",
+          "vn": "Anh ấy học chăm chỉ, và đạt được thành tích tốt."
+        },
+        {
+          "cn": "这个方法简单，并且很有效。",
+          "pinyin": "Zhège fāngfǎ jiǎndān, bìngqiě hěn yǒuxiào.",
+          "vn": "Phương pháp này đơn giản, và rất hiệu quả."
+        },
+        {
+          "cn": "他完成了任务，并且做得很好。",
+          "pinyin": "Tā wánchéng le rènwù, bìngqiě zuò de hěn hǎo.",
+          "vn": "Anh ấy đã hoàn thành nhiệm vụ, và làm rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "例子",
+      "pinyin": "lìzi",
+      "pos": "dt.",
+      "vn": "ví dụ",
+      "examples": [
+        {
+          "cn": "老师举了一个很有意思的例子。",
+          "pinyin": "Lǎoshī jǔ le yí ge hěn yǒuyìsi de lìzi.",
+          "vn": "Giáo viên đã đưa ra một ví dụ rất thú vị."
+        },
+        {
+          "cn": "你能不能再给我一个例子？",
+          "pinyin": "Nǐ néng bu néng zài gěi wǒ yí ge lìzi?",
+          "vn": "Bạn có thể cho tôi thêm một ví dụ nữa không?"
+        },
+        {
+          "cn": "这篇文章用了很多例子来说明观点。",
+          "pinyin": "Zhè piān wénzhāng yòng le hěn duō lìzi lái shuōmíng guāndiǎn.",
+          "vn": "Bài viết này dùng nhiều ví dụ để giải thích quan điểm."
+        }
+      ]
+    },
+    {
+      "hanzi": "关键",
+      "pinyin": "guānjiàn",
+      "pos": "dt./tt.",
+      "vn": "mấu chốt, chủ chốt",
+      "examples": [
+        {
+          "cn": "成功的关键是坚持。",
+          "pinyin": "Chénggōng de guānjiàn shì jiānchí.",
+          "vn": "Mấu chốt của thành công là sự kiên trì."
+        },
+        {
+          "cn": "这是一个很关键的问题。",
+          "pinyin": "Zhè shì yí ge hěn guānjiàn de wèntí.",
+          "vn": "Đây là một vấn đề rất quan trọng."
+        },
+        {
+          "cn": "关键是我们怎么去面对困难。",
+          "pinyin": "Guānjiàn shì wǒmen zěnme qù miànduì kùnnan.",
+          "vn": "Mấu chốt là chúng ta đối mặt với khó khăn như thế nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "详细",
+      "pinyin": "xiángxì",
+      "pos": "tt.",
+      "vn": "chi tiết, tỉ mỉ",
+      "examples": [
+        {
+          "cn": "请你详细介绍一下这个项目。",
+          "pinyin": "Qǐng nǐ xiángxì jièshào yíxià zhège xiàngmù.",
+          "vn": "Xin bạn hãy giới thiệu chi tiết dự án này."
+        },
+        {
+          "cn": "他写了一份很详细的报告。",
+          "pinyin": "Tā xiě le yí fèn hěn xiángxì de bàogào.",
+          "vn": "Anh ấy đã viết một bản báo cáo rất chi tiết."
+        },
+        {
+          "cn": "地图上标出了详细的路线。",
+          "pinyin": "Dìtú shang biāo chū le xiángxì de lùxiàn.",
+          "vn": "Trên bản đồ đã đánh dấu tuyến đường chi tiết."
+        }
+      ]
+    },
+    {
+      "hanzi": "时间表",
+      "pinyin": "shíjiānbiǎo",
+      "pos": "dt.",
+      "vn": "bảng thời gian, lịch trình",
+      "examples": [
+        {
+          "cn": "他每天都按照时间表做事。",
+          "pinyin": "Tā měitiān dōu ànzhào shíjiānbiǎo zuòshì.",
+          "vn": "Ngày nào anh ấy cũng làm việc theo lịch trình."
+        },
+        {
+          "cn": "这是我们的旅行时间表。",
+          "pinyin": "Zhè shì wǒmen de lǚxíng shíjiānbiǎo.",
+          "vn": "Đây là lịch trình du lịch của chúng tôi."
+        },
+        {
+          "cn": "老师给我们发了考试时间表。",
+          "pinyin": "Lǎoshī gěi wǒmen fā le kǎoshì shíjiānbiǎo.",
+          "vn": "Giáo viên đã phát cho chúng tôi lịch thi."
+        }
+      ]
+    },
+    {
+      "hanzi": "把握",
+      "pinyin": "bǎwò",
+      "pos": "dt.",
+      "vn": "sự chắc chắn, nắm chắc",
+      "examples": [
+        {
+          "cn": "这次考试我很有把握。",
+          "pinyin": "Zhè cì kǎoshì wǒ hěn yǒu bǎwò.",
+          "vn": "Kỳ thi lần này tôi rất chắc chắn."
+        },
+        {
+          "cn": "他对完成这个任务没有把握。",
+          "pinyin": "Tā duì wánchéng zhège rènwù méiyǒu bǎwò.",
+          "vn": "Anh ấy không chắc chắn về việc hoàn thành nhiệm vụ này."
+        },
+        {
+          "cn": "做好准备能让人更有把握。",
+          "pinyin": "Zuò hǎo zhǔnbèi néng ràng rén gèng yǒu bǎwò.",
+          "vn": "Chuẩn bị kỹ giúp người ta tự tin chắc chắn hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "相反",
+      "pinyin": "xiāngfǎn",
+      "pos": "liên./tt.",
+      "vn": "ngược lại, trái lại",
+      "examples": [
+        {
+          "cn": "他的想法和我的正好相反。",
+          "pinyin": "Tā de xiǎngfǎ hé wǒ de zhènghǎo xiāngfǎn.",
+          "vn": "Suy nghĩ của anh ấy và tôi hoàn toàn ngược nhau."
+        },
+        {
+          "cn": "有人喜欢安静，相反，也有人喜欢热闹。",
+          "pinyin": "Yǒurén xǐhuan ānjìng, xiāngfǎn, yě yǒurén xǐhuan rènao.",
+          "vn": "Có người thích yên tĩnh, ngược lại cũng có người thích náo nhiệt."
+        },
+        {
+          "cn": "结果和我们预想的完全相反。",
+          "pinyin": "Jiéguǒ hé wǒmen yùxiǎng de wánquán xiāngfǎn.",
+          "vn": "Kết quả hoàn toàn trái ngược với dự đoán của chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "部分",
+      "pinyin": "bùfen",
+      "pos": "dt.",
+      "vn": "một phần, bộ phận",
+      "examples": [
+        {
+          "cn": "这只是计划的一部分。",
+          "pinyin": "Zhè zhǐshì jìhuà de yí bùfen.",
+          "vn": "Đây chỉ là một phần của kế hoạch."
+        },
+        {
+          "cn": "一部分学生选择了继续读研。",
+          "pinyin": "Yí bùfen xuésheng xuǎnzé le jìxù dú yán.",
+          "vn": "Một phần sinh viên chọn tiếp tục học thạc sĩ."
+        },
+        {
+          "cn": "大部分人都同意这个方案。",
+          "pinyin": "Dà bùfen rén dōu tóngyì zhège fāng'àn.",
+          "vn": "Phần lớn mọi người đều đồng ý với phương án này."
+        }
+      ]
+    },
+    {
+      "hanzi": "轻松",
+      "pinyin": "qīngsōng",
+      "pos": "tt.",
+      "vn": "thoải mái, nhẹ nhõm",
+      "examples": [
+        {
+          "cn": "考完试以后，他感觉很轻松。",
+          "pinyin": "Kǎowán shì yǐhòu, tā gǎnjué hěn qīngsōng.",
+          "vn": "Thi xong, anh ấy cảm thấy rất thoải mái."
+        },
+        {
+          "cn": "这份工作不算轻松。",
+          "pinyin": "Zhè fèn gōngzuò bú suàn qīngsōng.",
+          "vn": "Công việc này không hề nhẹ nhàng."
+        },
+        {
+          "cn": "周末出去走走能让人更轻松。",
+          "pinyin": "Zhōumò chūqù zǒuzou néng ràng rén gèng qīngsōng.",
+          "vn": "Cuối tuần ra ngoài đi dạo có thể khiến người ta thoải mái hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "标准",
+      "pinyin": "biāozhǔn",
+      "pos": "tt./dt.",
+      "vn": "chuẩn, tiêu chuẩn",
+      "examples": [
+        {
+          "cn": "这个问题没有标准答案。",
+          "pinyin": "Zhège wèntí méiyǒu biāozhǔn dá'àn.",
+          "vn": "Vấn đề này không có đáp án chuẩn."
+        },
+        {
+          "cn": "他的普通话说得很标准。",
+          "pinyin": "Tā de pǔtōnghuà shuō de hěn biāozhǔn.",
+          "vn": "Anh ấy nói tiếng phổ thông rất chuẩn."
+        },
+        {
+          "cn": "公司有自己的招聘标准。",
+          "pinyin": "Gōngsī yǒu zìjǐ de zhāopìn biāozhǔn.",
+          "vn": "Công ty có tiêu chuẩn tuyển dụng riêng."
+        }
+      ]
+    },
+    {
+      "hanzi": "严格",
+      "pinyin": "yángé",
+      "pos": "tt./dgt.",
+      "vn": "nghiêm khắc, chặt chẽ",
+      "examples": [
+        {
+          "cn": "老师对我们的要求很严格。",
+          "pinyin": "Lǎoshī duì wǒmen de yāoqiú hěn yángé.",
+          "vn": "Yêu cầu của giáo viên đối với chúng tôi rất nghiêm khắc."
+        },
+        {
+          "cn": "他严格按照计划完成了任务。",
+          "pinyin": "Tā yángé ànzhào jìhuà wánchéng le rènwù.",
+          "vn": "Anh ấy hoàn thành nhiệm vụ nghiêm túc theo đúng kế hoạch."
+        },
+        {
+          "cn": "公司对工作质量要求很严格。",
+          "pinyin": "Gōngsī duì gōngzuò zhìliàng yāoqiú hěn yángé.",
+          "vn": "Công ty yêu cầu rất nghiêm khắc về chất lượng công việc."
+        }
+      ]
+    },
+    {
+      "hanzi": "取得",
+      "pinyin": "qǔdé",
+      "pos": "dgt.",
+      "vn": "đạt được",
+      "examples": [
+        {
+          "cn": "他在比赛中取得了第一名。",
+          "pinyin": "Tā zài bǐsài zhōng qǔdé le dì yī míng.",
+          "vn": "Anh ấy đã đạt được giải nhất trong cuộc thi."
+        },
+        {
+          "cn": "这学期他取得了不错的成绩。",
+          "pinyin": "Zhè xuéqī tā qǔdé le búcuò de chéngjì.",
+          "vn": "Học kỳ này anh ấy đạt được thành tích khá tốt."
+        },
+        {
+          "cn": "公司今年取得了很大的进步。",
+          "pinyin": "Gōngsī jīnnián qǔdé le hěn dà de jìnbù.",
+          "vn": "Năm nay công ty đã đạt được những tiến bộ lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "说不定",
+      "pinyin": "shuōbudìng",
+      "pos": "phó.",
+      "vn": "có lẽ, không chừng",
+      "examples": [
+        {
+          "cn": "今天这么热，说不定晚上会下雨。",
+          "pinyin": "Jīntiān zhème rè, shuōbudìng wǎnshang huì xiàyǔ.",
+          "vn": "Hôm nay nóng thế này, không chừng tối sẽ mưa."
+        },
+        {
+          "cn": "你再等一下，说不定他就来了。",
+          "pinyin": "Nǐ zài děng yíxià, shuōbudìng tā jiù lái le.",
+          "vn": "Bạn chờ thêm một chút, không chừng anh ấy sẽ đến."
+        },
+        {
+          "cn": "多尝试几次，说不定就成功了。",
+          "pinyin": "Duō chángshì jǐ cì, shuōbudìng jiù chénggōng le.",
+          "vn": "Thử thêm vài lần, không chừng sẽ thành công."
+        }
+      ]
+    },
+    {
+      "hanzi": "灵活",
+      "pinyin": "línghuó",
+      "pos": "tt.",
+      "vn": "linh hoạt",
+      "examples": [
+        {
+          "cn": "遇到问题要灵活解决。",
+          "pinyin": "Yùdào wèntí yào línghuó jiějué.",
+          "vn": "Gặp vấn đề phải giải quyết linh hoạt."
+        },
+        {
+          "cn": "他的工作时间比较灵活。",
+          "pinyin": "Tā de gōngzuò shíjiān bǐjiào línghuó.",
+          "vn": "Thời gian làm việc của anh ấy khá linh hoạt."
+        },
+        {
+          "cn": "做计划也要灵活调整。",
+          "pinyin": "Zuò jìhuà yě yào línghuó tiáozhěng.",
+          "vn": "Lập kế hoạch cũng cần điều chỉnh linh hoạt."
+        }
+      ]
+    },
+    {
+      "hanzi": "一切",
+      "pinyin": "yíqiè",
+      "pos": "đt.",
+      "vn": "tất cả, mọi thứ",
+      "examples": [
+        {
+          "cn": "一切都准备好了。",
+          "pinyin": "Yíqiè dōu zhǔnbèi hǎo le.",
+          "vn": "Mọi thứ đều đã chuẩn bị xong."
+        },
+        {
+          "cn": "他为了这次比赛付出了一切。",
+          "pinyin": "Tā wèile zhè cì bǐsài fùchū le yíqiè.",
+          "vn": "Anh ấy đã bỏ ra tất cả cho cuộc thi lần này."
+        },
+        {
+          "cn": "一切都会变好的。",
+          "pinyin": "Yíqiè dōu huì biàn hǎo de.",
+          "vn": "Mọi thứ rồi sẽ tốt hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "却",
+      "pinyin": "què",
+      "pos": "phó.",
+      "vn": "nhưng, lại",
+      "examples": [
+        {
+          "cn": "他很努力，却没有得到好结果。",
+          "pinyin": "Tā hěn nǔlì, què méiyǒu dédào hǎo jiéguǒ.",
+          "vn": "Anh ấy rất cố gắng, nhưng lại không có được kết quả tốt."
+        },
+        {
+          "cn": "天气预报说会晴天，却突然下雨了。",
+          "pinyin": "Tiānqì yùbào shuō huì qíngtiān, què tūrán xiàyǔ le.",
+          "vn": "Dự báo thời tiết nói trời sẽ nắng, nhưng lại bất ngờ đổ mưa."
+        },
+        {
+          "cn": "他看起来很年轻，却已经四十岁了。",
+          "pinyin": "Tā kàn qǐlái hěn niánqīng, què yǐjīng sìshí suì le.",
+          "vn": "Anh ấy trông còn trẻ, nhưng lại đã bốn mươi tuổi rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "不得不",
+      "pinyin": "bùdébù",
+      "pos": "phó.",
+      "vn": "không thể không, buộc phải",
+      "examples": [
+        {
+          "cn": "因为下大雨，我们不得不取消旅行。",
+          "pinyin": "Yīnwèi xià dàyǔ, wǒmen bùdébù qǔxiāo lǚxíng.",
+          "vn": "Vì mưa to, chúng tôi buộc phải hủy chuyến du lịch."
+        },
+        {
+          "cn": "他身体不好，不得不请假休息。",
+          "pinyin": "Tā shēntǐ bù hǎo, bùdébù qǐngjià xiūxi.",
+          "vn": "Sức khỏe anh ấy không tốt, buộc phải xin nghỉ."
+        },
+        {
+          "cn": "情况变化，我们不得不改变计划。",
+          "pinyin": "Qíngkuàng biànhuà, wǒmen bùdébù gǎibiàn jìhuà.",
+          "vn": "Tình hình thay đổi, chúng tôi buộc phải thay đổi kế hoạch."
+        }
+      ]
+    },
+    {
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "pos": "dgt./phó.",
+      "vn": "hẹn; khoảng",
+      "examples": [
+        {
+          "cn": "我和朋友约好周末见面。",
+          "pinyin": "Wǒ hé péngyou yuē hǎo zhōumò jiànmiàn.",
+          "vn": "Tôi đã hẹn với bạn gặp mặt vào cuối tuần."
+        },
+        {
+          "cn": "从这里到学校约三公里。",
+          "pinyin": "Cóng zhèlǐ dào xuéxiào yuē sān gōnglǐ.",
+          "vn": "Từ đây đến trường khoảng ba cây số."
+        },
+        {
+          "cn": "他约了几个朋友一起吃饭。",
+          "pinyin": "Tā yuē le jǐ ge péngyou yìqǐ chīfàn.",
+          "vn": "Anh ấy hẹn vài người bạn cùng ăn cơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "不便",
+      "pinyin": "búbiàn",
+      "pos": "tt./dgt.",
+      "vn": "bất tiện",
+      "examples": [
+        {
+          "cn": "地铁停了，给大家出行带来不便。",
+          "pinyin": "Dìtiě tíng le, gěi dàjiā chūxíng dàilái búbiàn.",
+          "vn": "Tàu điện ngầm ngừng chạy, gây bất tiện cho việc đi lại của mọi người."
+        },
+        {
+          "cn": "这个安排有点儿不便。",
+          "pinyin": "Zhège ānpái yǒudiǎnr búbiàn.",
+          "vn": "Cách sắp xếp này có chút bất tiện."
+        },
+        {
+          "cn": "给您带来不便，我们感到很抱歉。",
+          "pinyin": "Gěi nín dàilái búbiàn, wǒmen gǎndào hěn bàoqiàn.",
+          "vn": "Gây bất tiện cho bạn, chúng tôi cảm thấy rất xin lỗi."
+        }
+      ]
+    },
+    {
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "pos": "tt./dgt.",
+      "vn": "thất vọng",
+      "examples": [
+        {
+          "cn": "考试没考好，他很失望。",
+          "pinyin": "Kǎoshì méi kǎo hǎo, tā hěn shīwàng.",
+          "vn": "Thi không tốt, anh ấy rất thất vọng."
+        },
+        {
+          "cn": "这个结果让大家都很失望。",
+          "pinyin": "Zhège jiéguǒ ràng dàjiā dōu hěn shīwàng.",
+          "vn": "Kết quả này khiến mọi người đều thất vọng."
+        },
+        {
+          "cn": "别让父母失望。",
+          "pinyin": "Bié ràng fùmǔ shīwàng.",
+          "vn": "Đừng để cha mẹ thất vọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "pos": "phó.",
+      "vn": "có lẽ, có thể",
+      "examples": [
+        {
+          "cn": "他也许已经知道这件事了。",
+          "pinyin": "Tā yěxǔ yǐjīng zhīdào zhè jiàn shì le.",
+          "vn": "Có lẽ anh ấy đã biết việc này rồi."
+        },
+        {
+          "cn": "明天也许会下雨。",
+          "pinyin": "Míngtiān yěxǔ huì xiàyǔ.",
+          "vn": "Ngày mai có lẽ sẽ mưa."
+        },
+        {
+          "cn": "这件事也许没有那么简单。",
+          "pinyin": "Zhè jiàn shì yěxǔ méiyǒu nàme jiǎndān.",
+          "vn": "Việc này có lẽ không đơn giản như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "逛",
+      "pinyin": "guàng",
+      "pos": "dgt.",
+      "vn": "đi dạo, đi chơi",
+      "examples": [
+        {
+          "cn": "周末我们去商场逛逛吧。",
+          "pinyin": "Zhōumò wǒmen qù shāngchǎng guàngguang ba.",
+          "vn": "Cuối tuần chúng ta đi dạo trung tâm thương mại nhé."
+        },
+        {
+          "cn": "他喜欢一个人逛公园。",
+          "pinyin": "Tā xǐhuan yí ge rén guàng gōngyuán.",
+          "vn": "Anh ấy thích đi dạo công viên một mình."
+        },
+        {
+          "cn": "我们在老街上逛了一下午。",
+          "pinyin": "Wǒmen zài lǎojiē shàng guàng le yí xiàwǔ.",
+          "vn": "Chúng tôi đi dạo ở phố cổ cả một buổi chiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "有趣",
+      "pinyin": "yǒuqù",
+      "pos": "tt.",
+      "vn": "thú vị",
+      "examples": [
+        {
+          "cn": "这本书的故事很有趣。",
+          "pinyin": "Zhè běn shū de gùshi hěn yǒuqù.",
+          "vn": "Câu chuyện trong cuốn sách này rất thú vị."
+        },
+        {
+          "cn": "这是一次非常有趣的经历。",
+          "pinyin": "Zhè shì yí cì fēicháng yǒuqù de jīnglì.",
+          "vn": "Đây là một trải nghiệm rất thú vị."
+        },
+        {
+          "cn": "他讲的笑话很有趣。",
+          "pinyin": "Tā jiǎng de xiàohuà hěn yǒuqù.",
+          "vn": "Câu chuyện cười anh ấy kể rất thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "观看",
+      "pinyin": "guānkàn",
+      "pos": "dgt.",
+      "vn": "xem, theo dõi",
+      "examples": [
+        {
+          "cn": "我们在家观看了一场比赛。",
+          "pinyin": "Wǒmen zài jiā guānkàn le yì chǎng bǐsài.",
+          "vn": "Chúng tôi đã xem một trận đấu ở nhà."
+        },
+        {
+          "cn": "很多人去现场观看了演出。",
+          "pinyin": "Hěn duō rén qù xiànchǎng guānkàn le yǎnchū.",
+          "vn": "Nhiều người đã đến xem trực tiếp buổi diễn."
+        },
+        {
+          "cn": "晚上我打算观看一部电影。",
+          "pinyin": "Wǎnshang wǒ dǎsuan guānkàn yí bù diànyǐng.",
+          "vn": "Tối nay tôi định xem một bộ phim."
+        }
+      ]
+    },
+    {
+      "hanzi": "部",
+      "pinyin": "bù",
+      "pos": "lượng.",
+      "vn": "bộ (dùng cho phim)",
+      "examples": [
+        {
+          "cn": "这部电影非常好看。",
+          "pinyin": "Zhè bù diànyǐng fēicháng hǎokàn.",
+          "vn": "Bộ phim này rất hay."
+        },
+        {
+          "cn": "我昨天看了一部新电影。",
+          "pinyin": "Wǒ zuótiān kàn le yí bù xīn diànyǐng.",
+          "vn": "Hôm qua tôi đã xem một bộ phim mới."
+        },
+        {
+          "cn": "他写了一部关于旅行的小说。",
+          "pinyin": "Tā xiě le yí bù guānyú lǚxíng de xiǎoshuō.",
+          "vn": "Anh ấy đã viết một cuốn tiểu thuyết về du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "无法",
+      "pinyin": "wúfǎ",
+      "pos": "dgt.",
+      "vn": "không có cách nào, không thể",
+      "examples": [
+        {
+          "cn": "这件事他无法解决。",
+          "pinyin": "Zhè jiàn shì tā wúfǎ jiějué.",
+          "vn": "Việc này anh ấy không thể giải quyết được."
+        },
+        {
+          "cn": "很多变化都是无法提前知道的。",
+          "pinyin": "Hěn duō biànhuà dōu shì wúfǎ tíqián zhīdào de.",
+          "vn": "Nhiều sự thay đổi đều không thể biết trước được."
+        },
+        {
+          "cn": "我无法接受这个结果。",
+          "pinyin": "Wǒ wúfǎ jiēshòu zhège jiéguǒ.",
+          "vn": "Tôi không thể chấp nhận kết quả này."
+        }
+      ]
+    },
+    {
+      "hanzi": "接受",
+      "pinyin": "jiēshòu",
+      "pos": "dgt.",
+      "vn": "tiếp nhận, chấp nhận",
+      "examples": [
+        {
+          "cn": "他接受了这个工作机会。",
+          "pinyin": "Tā jiēshòu le zhège gōngzuò jīhuì.",
+          "vn": "Anh ấy đã chấp nhận cơ hội công việc này."
+        },
+        {
+          "cn": "我们要学会接受变化。",
+          "pinyin": "Wǒmen yào xuéhuì jiēshòu biànhuà.",
+          "vn": "Chúng ta phải học cách chấp nhận sự thay đổi."
+        },
+        {
+          "cn": "他接受了朋友的建议。",
+          "pinyin": "Tā jiēshòu le péngyou de jiànyì.",
+          "vn": "Anh ấy đã tiếp nhận lời khuyên của người bạn."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "\"把\"字句 \"主语+把+宾语+动词+了\"",
+      "explanation_vn": "Câu chữ \"把\" \"主语+把+宾语+动词+了\" biểu thị việc xử lý một người hoặc sự việc xác định, và tạo ra một kết quả nhất định. Công thức: CN + 把 + tân ngữ xác định + ĐT + 了 (xử lý một người/vật xác định, tạo ra kết quả: mất đi, xong, đổi trạng thái); dạng đề nghị/nhắc nhở: 你把 + ... + V + 了吧 / 别忘了把 + ... + V + 了. Tân ngữ của 把 phải xác định (người nghe biết là cái nào), không dùng tân ngữ phiếm chỉ.",
+      "examples": [
+        {
+          "cn": "我已经把机票和酒店取消了。",
+          "pinyin": "",
+          "vn": "Tôi đã hủy vé máy bay và khách sạn rồi."
+        },
+        {
+          "cn": "你把灯关了吧，我想睡觉了。",
+          "pinyin": "",
+          "vn": "Bạn tắt đèn đi, tôi muốn đi ngủ rồi."
+        },
+        {
+          "cn": "你别忘了把衣服洗了，明天还得穿呢。",
+          "pinyin": "",
+          "vn": "Bạn đừng quên giặt quần áo nhé, ngày mai còn phải mặc đấy."
+        },
+        {
+          "cn": "我已经把机票和酒店取消了。",
+          "pinyin": "Wǒ yǐjīng bǎ jīpiào hé jiǔdiàn qǔxiāo le.",
+          "vn": "Tôi đã hủy vé máy bay và khách sạn rồi."
+        }
+      ]
+    },
+    {
+      "title": "递进复句 \"……，并且……\"",
+      "explanation_vn": "Câu phức tăng tiến \"……，并且……\", trong đó \"并且\" dùng để liên kết các hành động hoặc tình huống, biểu thị sự giải thích, bổ sung thêm. Công thức: Vế 1, 并且 + vế 2 (bổ sung, nói tiến thêm một bước); CN + hành động 1, 并且 + hành động 2 (cùng chủ ngữ, vế sau không lặp lại chủ ngữ). 并且 nối động từ/cụm động từ, không nối hai danh từ (khi đó dùng 和). Sắc thái trang trọng hơn 而且.",
+      "examples": [
+        {
+          "cn": "再检查一下有没有细节上的错误，并且试着增加一些例子。",
+          "pinyin": "",
+          "vn": "Kiểm tra lại xem có lỗi chi tiết nào không, và thử bổ sung thêm một số ví dụ."
+        },
+        {
+          "cn": "他按时完成了任务，并且做得很好。",
+          "pinyin": "",
+          "vn": "Anh ấy đã hoàn thành nhiệm vụ đúng giờ, và làm rất tốt."
+        },
+        {
+          "cn": "人们的生活水平提高了，并且生活方式也发生了很大的变化。",
+          "pinyin": "",
+          "vn": "Mức sống của người dân đã được nâng cao, và phương thức sống cũng có nhiều thay đổi lớn."
+        },
+        {
+          "cn": "再检查一下有没有细节上的错误，并且试着增加一些例子。",
+          "pinyin": "Zài jiǎnchá yíxià yǒu méiyǒu xìjié shang de cuòwù, bìngqiě shìzhe zēngjiā yìxiē lìzi.",
+          "vn": "Kiểm tra lại xem có lỗi chi tiết nào không, đồng thời thử thêm một vài ví dụ."
+        }
+      ]
+    },
+    {
+      "title": "固定短语 \"说不定\"",
+      "explanation_vn": "Cụm từ cố định \"说不定\" biểu thị sự dự đoán, ước tính về một tình huống hoặc kết quả có thể xảy ra. Công thức: 说不定 + phán đoán (+ 会/就/也...); CN + 说不定 + phán đoán. 说不定 = biết đâu, không chừng, khẩu ngữ, gần nghĩa 可能, thường đứng đầu câu hoặc sau chủ ngữ. Khác với 一定 (chắc chắn): không dùng chung với 一定.",
+      "examples": [
+        {
+          "cn": "不做计划，说不定也会带来新的发现。",
+          "pinyin": "",
+          "vn": "Không lập kế hoạch, không chừng cũng sẽ mang lại những phát hiện mới."
+        },
+        {
+          "cn": "今天这么阴，说不定会下雨。",
+          "pinyin": "",
+          "vn": "Hôm nay âm u thế này, không chừng sẽ mưa."
+        },
+        {
+          "cn": "你再试一次，说不定就成功了。",
+          "pinyin": "",
+          "vn": "Bạn thử lại một lần nữa, không chừng sẽ thành công."
+        },
+        {
+          "cn": "不做计划，说不定也会带来新的发现。",
+          "pinyin": "Bú zuò jìhuà, shuōbudìng yě huì dàilái xīn de fāxiàn.",
+          "vn": "Không lập kế hoạch, biết đâu cũng sẽ mang lại những phát hiện mới."
+        }
+      ]
+    },
+    {
+      "title": "关联副词 \"却\"",
+      "explanation_vn": "Phó từ liên kết \"却\" biểu thị sự chuyển ý, tương phản. Công thức: Vế 1, CN2 + 却 + vế 2 (trái với vế 1/trái với mong đợi); CN + ..., 却 + động từ/tính từ (cùng chủ ngữ). 却 là phó từ, luôn đứng sau chủ ngữ của vế 2, trước động từ/tính từ; có thể dùng cùng 虽然/但是/可是.",
+      "examples": [
+        {
+          "cn": "你准备好了一切，却突然出现了新情况，让你不得不改变计划。",
+          "pinyin": "",
+          "vn": "Bạn đã chuẩn bị xong mọi thứ, nhưng lại bất ngờ xuất hiện tình huống mới, khiến bạn buộc phải thay đổi kế hoạch."
+        },
+        {
+          "cn": "他通过了面试，却一点儿也不激动。",
+          "pinyin": "",
+          "vn": "Anh ấy đã qua được phỏng vấn, nhưng lại chẳng hề xúc động."
+        },
+        {
+          "cn": "她长得很像她姐姐，性格却完全不同。",
+          "pinyin": "",
+          "vn": "Cô ấy trông rất giống chị của mình, nhưng tính cách lại hoàn toàn khác."
+        },
+        {
+          "cn": "你准备好了一切，却突然出现了新情况，让你不得不改变计划。",
+          "pinyin": "Nǐ zhǔnbèi hǎole yíqiè, què tūrán chūxiànle xīn qíngkuàng, ràng nǐ bùdébù gǎibiàn jìhuà.",
+          "vn": "Bạn đã chuẩn bị xong mọi thứ, nhưng lại đột nhiên xuất hiện tình huống mới, khiến bạn buộc phải thay đổi kế hoạch."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "家月，周末你还打算去南京旅游吗？我去年去过那里，可以给你介绍一下。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "本来都计划好了，可是昨天突然接到通知，下周学校要安排一次考试，所以周末只好在家复习了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "真是计划赶不上变化啊！看来你的旅行计划只能推迟了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是的，我已经把机票和酒店取消了。虽然有点儿可惜，但学习更重要。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "学习确实要放在第一位。等到考试结束后，你再找个时间去。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我也是这么想的，以后肯定还有很多机会。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Gia Nguyệt, cuối tuần bạn vẫn định đi du lịch Nam Kinh chứ? Năm ngoái mình đã đến đó, có thể giới thiệu cho bạn một chút.\nBạch Gia Nguyệt: Ban đầu đều đã lên kế hoạch xong rồi, nhưng hôm qua bất ngờ nhận được thông báo, tuần sau trường sẽ tổ chức một kỳ thi, nên cuối tuần đành phải ở nhà ôn bài rồi.\nVương Nhất Tuyết: Đúng là kế hoạch không theo kịp sự thay đổi! Xem ra kế hoạch du lịch của bạn chỉ có thể lùi lại thôi.\nBạch Gia Nguyệt: Đúng vậy, mình đã hủy vé máy bay và khách sạn rồi. Tuy có chút đáng tiếc, nhưng học tập quan trọng hơn.\nVương Nhất Tuyết: Học tập đúng là phải đặt lên hàng đầu. Đợi đến khi thi xong, bạn tìm lúc khác đi vậy.\nBạch Gia Nguyệt: Mình cũng nghĩ vậy, sau này chắc chắn còn nhiều cơ hội khác.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "白家月为什么要取消周末的旅行计划？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt phải hủy kế hoạch du lịch cuối tuần?",
+          "a_cn": "因为她突然接到通知，下周学校要安排一次考试，所以周末只好在家复习。",
+          "a_vn": "Vì cô bất ngờ nhận được thông báo tuần sau trường tổ chức thi, nên cuối tuần đành phải ở nhà ôn bài."
+        },
+        {
+          "q_cn": "白家月对取消旅行计划有什么感受？",
+          "q_vn": "Bạch Gia Nguyệt cảm thấy thế nào về việc hủy kế hoạch du lịch?",
+          "a_cn": "她觉得有点儿可惜，但认为学习更重要。",
+          "a_vn": "Cô cảm thấy có chút đáng tiếc, nhưng cho rằng học tập quan trọng hơn."
+        },
+        {
+          "q_cn": "王一雪给白家月提出了什么建议？",
+          "q_vn": "Vương Nhất Tuyết đã đưa ra lời khuyên gì cho Bạch Gia Nguyệt?",
+          "a_cn": "她建议白家月等考试结束后再找时间去旅行。",
+          "a_vn": "Cô khuyên Bạch Gia Nguyệt đợi thi xong rồi tìm thời gian khác đi du lịch."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "刚接到通知，明天早晨的会议，时间改到下周了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "啊？时间都安排好了，怎么说变就变了？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "是啊，没想到忽然要改时间。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好吧，那再看看有没有新的安排，或者增加的会议内容。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "好的。会议材料还需要调整吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "再检查一下有没有细节上的错误，并且试着增加一些例子，把内容准备得更全一些。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "没问题，这样效果肯定会更好。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "看来有时候变化不一定是坏事，关键是我们怎么去适应变化。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Dương Đồng Lạc: Vừa nhận được thông báo, cuộc họp sáng mai đã đổi thời gian sang tuần sau rồi.\nVương Nhất Tuyết: Hả? Thời gian đã sắp xếp xong rồi, sao lại thay đổi dễ dàng vậy?\nDương Đồng Lạc: Đúng vậy, không ngờ lại bất ngờ phải đổi thời gian.\nVương Nhất Tuyết: Được rồi, vậy xem thử có sắp xếp mới nào không, hoặc có nội dung họp bổ sung không.\nDương Đồng Lạc: Được. Tài liệu họp có cần điều chỉnh không?\nVương Nhất Tuyết: Kiểm tra lại xem có lỗi chi tiết nào không, và thử bổ sung thêm một số ví dụ, chuẩn bị nội dung đầy đủ hơn một chút.\nDương Đồng Lạc: Không vấn đề gì, làm vậy hiệu quả chắc chắn sẽ tốt hơn.\nVương Nhất Tuyết: Xem ra có lúc sự thay đổi không hẳn là điều xấu, mấu chốt là chúng ta thích nghi với sự thay đổi như thế nào.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "明天早晨的会议发生了什么变化？",
+          "q_vn": "Cuộc họp sáng mai đã có thay đổi gì?",
+          "a_cn": "会议的时间改到下周了。",
+          "a_vn": "Thời gian cuộc họp đã được đổi sang tuần sau."
+        },
+        {
+          "q_cn": "王一雪让杨同乐怎么调整会议材料？",
+          "q_vn": "Vương Nhất Tuyết yêu cầu Dương Đồng Lạc điều chỉnh tài liệu họp như thế nào?",
+          "a_cn": "她让杨同乐再检查细节上的错误，并且增加一些例子，把内容准备得更全一些。",
+          "a_vn": "Cô yêu cầu Dương Đồng Lạc kiểm tra lại các lỗi chi tiết, bổ sung thêm ví dụ, chuẩn bị nội dung đầy đủ hơn."
+        },
+        {
+          "q_cn": "王一雪对变化有什么看法？",
+          "q_vn": "Vương Nhất Tuyết có quan điểm gì về sự thay đổi?",
+          "a_cn": "她认为变化不一定是坏事，关键是我们怎么去适应变化。",
+          "a_vn": "Cô cho rằng sự thay đổi không hẳn là điều xấu, mấu chốt là cách chúng ta thích nghi với nó."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "在生活和工作中，有的人喜欢做计划，他们会提前安排好每天要做的事情，然后按照详细的时间表去完成任务，觉得这样做更有把握。相反，也有一部分人不爱做计划，他们认为随意一些也很好，想到什么就去做什么，感觉这样比较轻松。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "其实，事前做计划是好是坏没有标准答案。严格按照计划做事，常常能取得不错的效果；而不做计划，说不定也会带来新的发现。无论做不做计划，只要既能按时完成任务，又能根据情况灵活调整，就是适合自己的方式。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trong cuộc sống và công việc, có người thích lập kế hoạch, họ sẽ sắp xếp trước những việc cần làm mỗi ngày, rồi theo lịch trình chi tiết để hoàn thành nhiệm vụ, cho rằng làm như vậy sẽ chắc chắn hơn. Ngược lại, cũng có một số người không thích lập kế hoạch, họ cho rằng tùy ý một chút cũng tốt, nghĩ đến gì thì làm gì, cảm thấy như vậy thoải mái hơn.\nThực ra, lập kế hoạch trước là tốt hay xấu không có đáp án chuẩn. Làm việc nghiêm túc theo đúng kế hoạch, thường có thể đạt hiệu quả tốt; còn không lập kế hoạch, không chừng cũng mang lại những phát hiện mới. Bất kể có lập kế hoạch hay không, chỉ cần có thể hoàn thành nhiệm vụ đúng giờ, lại có thể điều chỉnh linh hoạt theo tình huống, thì đó chính là cách phù hợp với bản thân.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "喜欢做计划的人通常是怎样安排生活的？",
+          "q_vn": "Những người thích lập kế hoạch thường sắp xếp cuộc sống như thế nào?",
+          "a_cn": "他们会提前安排好每天要做的事情，然后按照详细的时间表去完成任务。",
+          "a_vn": "Họ sẽ sắp xếp trước những việc cần làm mỗi ngày, rồi theo lịch trình chi tiết để hoàn thành nhiệm vụ."
+        },
+        {
+          "q_cn": "不爱做计划的人是怎么想的？",
+          "q_vn": "Những người không thích lập kế hoạch suy nghĩ thế nào?",
+          "a_cn": "他们认为随意一些也很好，想到什么就去做什么，感觉这样比较轻松。",
+          "a_vn": "Họ cho rằng tùy ý một chút cũng tốt, nghĩ đến gì thì làm gì, cảm thấy như vậy thoải mái hơn."
+        },
+        {
+          "q_cn": "作者认为什么样的方式才适合自己？",
+          "q_vn": "Tác giả cho rằng cách nào mới phù hợp với bản thân?",
+          "a_cn": "只要既能按时完成任务，又能根据情况灵活调整，就是适合自己的方式。",
+          "a_vn": "Chỉ cần có thể hoàn thành nhiệm vụ đúng giờ, lại có thể điều chỉnh linh hoạt theo tình huống, thì đó chính là cách phù hợp với bản thân."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "人们常说\"计划赶不上变化\"。有时候，你准备好了一切，却突然出现了新情况，让你不得不改变计划。比如准备出去旅行，可能因为有事而取消；约好见朋友，可能因为天气不好而推迟。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "虽然变化经常打乱计划，给我们带来不便，甚至让人感到失望，但这些变化也许会给生活带来新的可能。比如没去成旅行，于是在家门口的小公园逛了逛，发现那里也很有趣；没见到朋友，于是在家观看了一部电影，心情也变得很愉快。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "生活中很多变化是无法提前知道的，我们要做的就是学会接受变化、适应变化，在变化中找到新的解决办法。这样不仅能锻炼自己在面对不同情况时解决问题的能力，也能让我们的生活更轻松。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Người ta thường nói \"kế hoạch không theo kịp sự thay đổi\". Có lúc, bạn đã chuẩn bị xong mọi thứ, nhưng lại bất ngờ xuất hiện tình huống mới, khiến bạn buộc phải thay đổi kế hoạch. Ví dụ định đi du lịch, có thể vì có việc mà phải hủy; hẹn gặp bạn, có thể vì thời tiết không tốt mà phải lùi lại.\nMặc dù sự thay đổi thường làm xáo trộn kế hoạch, gây bất tiện cho chúng ta, thậm chí khiến người ta thất vọng, nhưng những thay đổi này có lẽ sẽ mang đến cho cuộc sống những khả năng mới. Ví dụ không đi du lịch được, thế là đi dạo ở công viên nhỏ trước cửa nhà, phát hiện ra nơi đó cũng rất thú vị; không gặp được bạn, thế là ở nhà xem một bộ phim, tâm trạng cũng trở nên vui vẻ.\nNhiều sự thay đổi trong cuộc sống là không thể biết trước được, điều chúng ta cần làm chính là học cách chấp nhận sự thay đổi, thích nghi với sự thay đổi, tìm ra cách giải quyết mới trong sự thay đổi. Như vậy không chỉ có thể rèn luyện năng lực giải quyết vấn đề của bản thân khi đối mặt với các tình huống khác nhau, mà còn giúp cuộc sống của chúng ta thoải mái hơn.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "文中举了哪些计划被打乱的例子？",
+          "q_vn": "Trong bài có nêu những ví dụ nào về việc kế hoạch bị xáo trộn?",
+          "a_cn": "比如准备出去旅行可能因为有事而取消，约好见朋友可能因为天气不好而推迟。",
+          "a_vn": "Ví dụ như định đi du lịch có thể vì có việc mà phải hủy, hẹn gặp bạn có thể vì thời tiết không tốt mà phải lùi lại."
+        },
+        {
+          "q_cn": "变化除了带来不便，也可能带来什么？",
+          "q_vn": "Ngoài gây bất tiện, sự thay đổi còn có thể mang lại điều gì?",
+          "a_cn": "变化也许会给生活带来新的可能，比如发现家门口的小公园很有趣，或者在家看电影也很愉快。",
+          "a_vn": "Sự thay đổi có lẽ sẽ mang đến cho cuộc sống những khả năng mới, như phát hiện công viên nhỏ trước cửa nhà rất thú vị, hoặc xem phim ở nhà cũng rất vui vẻ."
+        },
+        {
+          "q_cn": "面对无法提前知道的变化，我们应该怎么做？",
+          "q_vn": "Đối mặt với những thay đổi không thể biết trước, chúng ta nên làm gì?",
+          "a_cn": "我们要学会接受变化、适应变化，在变化中找到新的解决办法。",
+          "a_vn": "Chúng ta phải học cách chấp nhận sự thay đổi, thích nghi với sự thay đổi, tìm ra cách giải quyết mới trong sự thay đổi."
+        }
+      ]
+    }
+  ]
+}

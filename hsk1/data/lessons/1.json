@@ -1,0 +1,443 @@
+{
+  "vocab": [
+    {
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "pos": "",
+      "vn": "xin chào",
+      "examples": [
+        {
+          "cn": "你好,我是王老师。",
+          "pinyin": "Nǐ hǎo, wǒ shì Wáng lǎoshī.",
+          "vn": "Xin chào, tôi là cô Vương."
+        },
+        {
+          "cn": "老师,你好!",
+          "pinyin": "Lǎoshī, nǐ hǎo!",
+          "vn": "Chào thầy/cô!"
+        },
+        {
+          "cn": "你好吗?",
+          "pinyin": "Nǐ hǎo ma?",
+          "vn": "Bạn khỏe không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "王老师",
+      "pinyin": "Wáng lǎoshī",
+      "pos": "danh từ riêng",
+      "vn": "cô Vương",
+      "examples": [
+        {
+          "cn": "王老师,您好!",
+          "pinyin": "Wáng lǎoshī, nín hǎo!",
+          "vn": "Chào cô Vương!"
+        },
+        {
+          "cn": "这是王老师。",
+          "pinyin": "Zhè shì Wáng lǎoshī.",
+          "vn": "Đây là cô Vương."
+        },
+        {
+          "cn": "王老师是我们的老师。",
+          "pinyin": "Wáng lǎoshī shì wǒmen de lǎoshī.",
+          "vn": "Cô Vương là giáo viên của chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "pos": "đt.",
+      "vn": "mọi người",
+      "examples": [
+        {
+          "cn": "大家好!",
+          "pinyin": "Dàjiā hǎo!",
+          "vn": "Xin chào mọi người!"
+        },
+        {
+          "cn": "大家都是学生。",
+          "pinyin": "Dàjiā dōu shì xuésheng.",
+          "vn": "Mọi người đều là học sinh."
+        },
+        {
+          "cn": "谢谢大家!",
+          "pinyin": "Xièxie dàjiā!",
+          "vn": "Cảm ơn mọi người!"
+        }
+      ]
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "tt.",
+      "vn": "tốt; khỏe",
+      "examples": [
+        {
+          "cn": "你好吗?我很好。",
+          "pinyin": "Nǐ hǎo ma? Wǒ hěn hǎo.",
+          "vn": "Bạn khỏe không? Tôi khỏe."
+        },
+        {
+          "cn": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "vn": "Hôm nay thời tiết tốt."
+        },
+        {
+          "cn": "这个很好。",
+          "pinyin": "Zhège hěn hǎo.",
+          "vn": "Cái này tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "学生",
+      "pinyin": "xuésheng",
+      "pos": "dt.",
+      "vn": "học sinh",
+      "examples": [
+        {
+          "cn": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "vn": "Tôi là học sinh."
+        },
+        {
+          "cn": "他们是学生。",
+          "pinyin": "Tāmen shì xuésheng.",
+          "vn": "Họ là học sinh."
+        },
+        {
+          "cn": "她是好学生。",
+          "pinyin": "Tā shì hǎo xuésheng.",
+          "vn": "Cô ấy là học sinh giỏi."
+        }
+      ]
+    },
+    {
+      "hanzi": "们",
+      "pinyin": "men",
+      "pos": "htố.",
+      "vn": "hậu tố đặt sau đại từ nhân xưng hoặc danh từ để biểu thị số nhiều",
+      "examples": [
+        {
+          "cn": "我们是学生。",
+          "pinyin": "Wǒmen shì xuésheng.",
+          "vn": "Chúng tôi là học sinh."
+        },
+        {
+          "cn": "你们好!",
+          "pinyin": "Nǐmen hǎo!",
+          "vn": "Chào các bạn!"
+        },
+        {
+          "cn": "老师们很忙。",
+          "pinyin": "Lǎoshīmen hěn máng.",
+          "vn": "Các thầy cô rất bận."
+        }
+      ]
+    },
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "pos": "dt.",
+      "vn": "giáo viên, thầy/cô",
+      "examples": [
+        {
+          "cn": "他是老师。",
+          "pinyin": "Tā shì lǎoshī.",
+          "vn": "Anh ấy là giáo viên."
+        },
+        {
+          "cn": "老师,再见!",
+          "pinyin": "Lǎoshī, zàijiàn!",
+          "vn": "Tạm biệt thầy/cô!"
+        },
+        {
+          "cn": "我的老师很好。",
+          "pinyin": "Wǒ de lǎoshī hěn hǎo.",
+          "vn": "Giáo viên của tôi rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "pos": "đt.",
+      "vn": "ngài, ông/bà (kính ngữ)",
+      "examples": [
+        {
+          "cn": "您好!",
+          "pinyin": "Nín hǎo!",
+          "vn": "Xin chào ạ!"
+        },
+        {
+          "cn": "您是老师吗?",
+          "pinyin": "Nín shì lǎoshī ma?",
+          "vn": "Ông/bà là giáo viên phải không?"
+        },
+        {
+          "cn": "谢谢您!",
+          "pinyin": "Xièxie nín!",
+          "vn": "Cảm ơn ông/bà!"
+        }
+      ]
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "pos": "đt.",
+      "vn": "các bạn (số nhiều)",
+      "examples": [
+        {
+          "cn": "你们好吗?",
+          "pinyin": "Nǐmen hǎo ma?",
+          "vn": "Các bạn khỏe không?"
+        },
+        {
+          "cn": "你们是同学吗?",
+          "pinyin": "Nǐmen shì tóngxué ma?",
+          "vn": "Các bạn là bạn học phải không?"
+        },
+        {
+          "cn": "你们是学生。",
+          "pinyin": "Nǐmen shì xuésheng.",
+          "vn": "Các bạn là học sinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "pos": "dgt.",
+      "vn": "cảm ơn",
+      "examples": [
+        {
+          "cn": "谢谢你!",
+          "pinyin": "Xièxie nǐ!",
+          "vn": "Cảm ơn bạn!"
+        },
+        {
+          "cn": "谢谢老师!",
+          "pinyin": "Xièxie lǎoshī!",
+          "vn": "Cảm ơn thầy/cô!"
+        },
+        {
+          "cn": "谢谢大家!",
+          "pinyin": "Xièxie dàjiā!",
+          "vn": "Cảm ơn mọi người!"
+        }
+      ]
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "pos": "",
+      "vn": "không có gì",
+      "examples": [
+        {
+          "cn": "谢谢!不客气!",
+          "pinyin": "Xièxie! Bú kèqi!",
+          "vn": "Cảm ơn! Không có gì!"
+        },
+        {
+          "cn": "不客气,再见!",
+          "pinyin": "Bú kèqi, zàijiàn!",
+          "vn": "Không có gì, tạm biệt!"
+        },
+        {
+          "cn": "不客气,这是我的工作。",
+          "pinyin": "Bú kèqi, zhè shì wǒ de gōngzuò.",
+          "vn": "Không có gì, đây là công việc của tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "pos": "dt.",
+      "vn": "bạn học",
+      "examples": [
+        {
+          "cn": "他是我的同学。",
+          "pinyin": "Tā shì wǒ de tóngxué.",
+          "vn": "Anh ấy là bạn học của tôi."
+        },
+        {
+          "cn": "同学,你好!",
+          "pinyin": "Tóngxué, nǐ hǎo!",
+          "vn": "Chào bạn học!"
+        },
+        {
+          "cn": "我们是同学。",
+          "pinyin": "Wǒmen shì tóngxué.",
+          "vn": "Chúng tôi là bạn học."
+        }
+      ]
+    },
+    {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "pos": "dgt.",
+      "vn": "tạm biệt",
+      "examples": [
+        {
+          "cn": "老师,再见!",
+          "pinyin": "Lǎoshī, zàijiàn!",
+          "vn": "Tạm biệt thầy/cô!"
+        },
+        {
+          "cn": "再见,明天见!",
+          "pinyin": "Zàijiàn, míngtiān jiàn!",
+          "vn": "Tạm biệt, hẹn mai gặp lại!"
+        },
+        {
+          "cn": "大家再见!",
+          "pinyin": "Dàjiā zàijiàn!",
+          "vn": "Tạm biệt mọi người!"
+        }
+      ]
+    }
+  ],
+  "grammar": [],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "AI小语，你好！",
+          "pinyin": "AI Xiǎoyǔ, nǐ hǎo!"
+        },
+        {
+          "speaker": "小语",
+          "cn": "王老师，你好！",
+          "pinyin": "Wáng lǎoshī, nǐ hǎo!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Chào AI Tiểu Ngữ!\nTiểu Ngữ: Chào cô Vương!",
+      "audio_dialogue": "1-1.mp3",
+      "audio_vocab": "1-2.mp3",
+      "questions": [
+        {
+          "q_cn": "谁说“你好”？",
+          "q_vn": "Ai nói \"xin chào\"?",
+          "a_cn": "王老师和AI小语说“你好”。",
+          "a_vn": "Cô Vương và AI Tiểu Ngữ nói \"xin chào\"."
+        },
+        {
+          "q_cn": "王老师是老师吗？",
+          "q_vn": "Cô Vương là giáo viên phải không?",
+          "a_cn": "是，王老师是老师。",
+          "a_vn": "Đúng, cô Vương là giáo viên."
+        },
+        {
+          "q_cn": "AI小语跟谁打招呼？",
+          "q_vn": "AI Tiểu Ngữ chào ai?",
+          "a_cn": "AI小语跟王老师打招呼。",
+          "a_vn": "AI Tiểu Ngữ chào cô Vương."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "大家好！",
+          "pinyin": "Dàjiā hǎo!"
+        },
+        {
+          "speaker": "白家月/安妮/陈天中",
+          "cn": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!"
+        },
+        {
+          "speaker": "小语",
+          "cn": "你们好！",
+          "pinyin": "Nǐmen hǎo!"
+        },
+        {
+          "speaker": "白家月/安妮/陈天中",
+          "cn": "你好，小语！",
+          "pinyin": "Nǐ hǎo, Xiǎoyǔ!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Chào cả lớp!\nBạch Gia Nguyệt/Annie/Trần Thiên Trung: Chào cô ạ!\nTiểu Ngữ: Chào tất cả mọi người!\nBạch Gia Nguyệt/Annie/Trần Thiên Trung: Chào Tiểu Ngữ!",
+      "audio_dialogue": "1-3.mp3",
+      "audio_vocab": "1-4.mp3",
+      "questions": [
+        {
+          "q_cn": "王老师跟谁打招呼？",
+          "q_vn": "Cô Vương chào ai?",
+          "a_cn": "王老师跟大家打招呼。",
+          "a_vn": "Cô Vương chào mọi người (cả lớp)."
+        },
+        {
+          "q_cn": "谁说“老师，您好！”？",
+          "q_vn": "Ai nói \"Chào cô ạ!\"?",
+          "a_cn": "白家月、安妮和陈天中说“老师，您好！”。",
+          "a_vn": "Bạch Gia Nguyệt, Annie và Trần Thiên Trung nói \"Chào cô ạ!\"."
+        },
+        {
+          "q_cn": "小语说“你们好”吗？",
+          "q_vn": "Tiểu Ngữ có nói \"chào các bạn\" không?",
+          "a_cn": "是，小语说“你们好”。",
+          "a_vn": "Có, Tiểu Ngữ nói \"chào các bạn\"."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月/安妮/陈天中",
+          "cn": "谢谢！",
+          "pinyin": "Xièxie!"
+        },
+        {
+          "speaker": "小语",
+          "cn": "不客气！",
+          "pinyin": "Bú kèqi!"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "同学们，再见！",
+          "pinyin": "Tóngxuémen, zàijiàn!"
+        },
+        {
+          "speaker": "白家月/安妮/陈天中",
+          "cn": "老师，再见！",
+          "pinyin": "Lǎoshī, zàijiàn!"
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt/Annie/Trần Thiên Trung: Cảm ơn cô!\nTiểu Ngữ: Không có gì!\nVương Nhất Phi: Tạm biệt các em!\nBạch Gia Nguyệt/Annie/Trần Thiên Trung: Tạm biệt cô!",
+      "audio_dialogue": "1-5.mp3",
+      "audio_vocab": "1-6.mp3",
+      "questions": [
+        {
+          "q_cn": "谁说“谢谢”？",
+          "q_vn": "Ai nói \"cảm ơn\"?",
+          "a_cn": "同学们说“谢谢”。",
+          "a_vn": "Các bạn học sinh nói \"cảm ơn\"."
+        },
+        {
+          "q_cn": "小语说“不客气”吗？",
+          "q_vn": "Tiểu Ngữ có nói \"không có gì\" không?",
+          "a_cn": "是，小语说“不客气”。",
+          "a_vn": "Có, Tiểu Ngữ nói \"không có gì\"."
+        },
+        {
+          "q_cn": "王老师跟同学们说什么？",
+          "q_vn": "Cô Vương nói gì với các học sinh?",
+          "a_cn": "王老师说“同学们，再见！”。",
+          "a_vn": "Cô Vương nói \"Tạm biệt các em!\"."
+        }
+      ]
+    }
+  ]
+}

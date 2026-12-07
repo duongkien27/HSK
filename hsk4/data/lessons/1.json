@@ -1,0 +1,1198 @@
+{
+  "vocab": [
+    {
+      "hanzi": "签证",
+      "pinyin": "qiānzhèng",
+      "pos": "dt.",
+      "vn": "thị thực, visa",
+      "examples": [
+        {
+          "cn": "我已经申请了去美国的签证。",
+          "pinyin": "Wǒ yǐjīng shēnqǐng le qù Měiguó de qiānzhèng.",
+          "vn": "Tôi đã xin visa đi Mỹ rồi."
+        },
+        {
+          "cn": "办签证需要准备很多材料。",
+          "pinyin": "Bàn qiānzhèng xūyào zhǔnbèi hěn duō cáiliào.",
+          "vn": "Làm visa cần chuẩn bị rất nhiều giấy tờ."
+        },
+        {
+          "cn": "他的签证下个月就到期了。",
+          "pinyin": "Tā de qiānzhèng xià ge yuè jiù dàoqī le.",
+          "vn": "Visa của anh ấy tháng sau là hết hạn rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "入学",
+      "pinyin": "rùxué",
+      "pos": "dgt.",
+      "vn": "nhập học",
+      "examples": [
+        {
+          "cn": "孩子今年九月入学。",
+          "pinyin": "Háizi jīnnián jiǔyuè rùxué.",
+          "vn": "Đứa trẻ tháng chín năm nay nhập học."
+        },
+        {
+          "cn": "入学以后你会认识很多新朋友。",
+          "pinyin": "Rùxué yǐhòu nǐ huì rènshi hěn duō xīn péngyou.",
+          "vn": "Sau khi nhập học bạn sẽ quen được rất nhiều bạn mới."
+        },
+        {
+          "cn": "我们学校的入学考试挺难的。",
+          "pinyin": "Wǒmen xuéxiào de rùxué kǎoshì tǐng nán de.",
+          "vn": "Kỳ thi nhập học của trường chúng tôi khá khó."
+        }
+      ]
+    },
+    {
+      "hanzi": "通知",
+      "pinyin": "tōngzhī",
+      "pos": "dgt./dt.",
+      "vn": "thông báo",
+      "examples": [
+        {
+          "cn": "老师在群里发了一个通知。",
+          "pinyin": "Lǎoshī zài qún lǐ fā le yí ge tōngzhī.",
+          "vn": "Thầy giáo đã đăng một thông báo trong nhóm."
+        },
+        {
+          "cn": "公司通知我们明天放假。",
+          "pinyin": "Gōngsī tōngzhī wǒmen míngtiān fàngjià.",
+          "vn": "Công ty thông báo chúng tôi được nghỉ ngày mai."
+        },
+        {
+          "cn": "你收到录取通知了吗？",
+          "pinyin": "Nǐ shōudào lùqǔ tōngzhī le ma?",
+          "vn": "Bạn nhận được thông báo trúng tuyển chưa?"
+        }
+      ]
+    },
+    {
+      "hanzi": "证件",
+      "pinyin": "zhèngjiàn",
+      "pos": "dt.",
+      "vn": "giấy tờ, giấy chứng nhận",
+      "examples": [
+        {
+          "cn": "进大楼需要出示证件。",
+          "pinyin": "Jìn dàlóu xūyào chūshì zhèngjiàn.",
+          "vn": "Vào tòa nhà cần xuất trình giấy tờ."
+        },
+        {
+          "cn": "我把证件忘在家里了。",
+          "pinyin": "Wǒ bǎ zhèngjiàn wàng zài jiā li le.",
+          "vn": "Tôi quên giấy tờ ở nhà mất rồi."
+        },
+        {
+          "cn": "办理手续时一定要带好证件。",
+          "pinyin": "Bànlǐ shǒuxù shí yídìng yào dài hǎo zhèngjiàn.",
+          "vn": "Khi làm thủ tục nhất định phải mang theo đầy đủ giấy tờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cáiliào",
+      "pos": "dt.",
+      "vn": "tài liệu, tư liệu",
+      "examples": [
+        {
+          "cn": "申请奖学金需要准备哪些材料？",
+          "pinyin": "Shēnqǐng jiǎngxuéjīn xūyào zhǔnbèi nǎxiē cáiliào?",
+          "vn": "Xin học bổng cần chuẩn bị những tài liệu gì?"
+        },
+        {
+          "cn": "这个包的材料摸起来很舒服。",
+          "pinyin": "Zhège bāo de cáiliào mō qǐlai hěn shūfu.",
+          "vn": "Chất liệu của chiếc túi này sờ vào rất dễ chịu."
+        },
+        {
+          "cn": "他正在收集写论文的材料。",
+          "pinyin": "Tā zhèngzài shōují xiě lùnwén de cáiliào.",
+          "vn": "Anh ấy đang thu thập tài liệu để viết luận văn."
+        }
+      ]
+    },
+    {
+      "hanzi": "证",
+      "pinyin": "zhèng",
+      "pos": "dt.",
+      "vn": "giấy chứng nhận, chứng",
+      "examples": [
+        {
+          "cn": "你带学生证了吗？",
+          "pinyin": "Nǐ dài xuéshēngzhèng le ma?",
+          "vn": "Bạn mang thẻ sinh viên chưa?"
+        },
+        {
+          "cn": "他考了一个驾驶证。",
+          "pinyin": "Tā kǎo le yí ge jiàshǐzhèng.",
+          "vn": "Anh ấy đã thi được bằng lái xe."
+        },
+        {
+          "cn": "这个证明文件需要盖章才有效。",
+          "pinyin": "Zhège zhèngmíng wénjiàn xūyào gàizhāng cái yǒuxiào.",
+          "vn": "Giấy chứng nhận này cần đóng dấu mới có hiệu lực."
+        }
+      ]
+    },
+    {
+      "hanzi": "任何",
+      "pinyin": "rènhé",
+      "pos": "đt.",
+      "vn": "bất cứ, bất kỳ",
+      "examples": [
+        {
+          "cn": "任何人都可以参加这个活动。",
+          "pinyin": "Rènhé rén dōu kěyǐ cānjiā zhège huódòng.",
+          "vn": "Bất cứ ai cũng có thể tham gia hoạt động này."
+        },
+        {
+          "cn": "我现在没有任何办法解决这个问题。",
+          "pinyin": "Wǒ xiànzài méiyǒu rènhé bànfǎ jiějué zhège wèntí.",
+          "vn": "Bây giờ tôi không có cách nào để giải quyết vấn đề này cả."
+        },
+        {
+          "cn": "不管任何时候，你都可以给我打电话。",
+          "pinyin": "Bùguǎn rènhé shíhou, nǐ dōu kěyǐ gěi wǒ dǎ diànhuà.",
+          "vn": "Bất kể lúc nào, bạn đều có thể gọi điện cho tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "pos": "dt.",
+      "vn": "nhà ăn, căng tin",
+      "examples": [
+        {
+          "cn": "我们一般中午在食堂吃饭。",
+          "pinyin": "Wǒmen yìbān zhōngwǔ zài shítáng chīfàn.",
+          "vn": "Chúng tôi thường ăn trưa ở căng tin."
+        },
+        {
+          "cn": "学校食堂的菜又便宜又好吃。",
+          "pinyin": "Xuéxiào shítáng de cài yòu piányi yòu hǎochī.",
+          "vn": "Món ăn ở căng tin trường vừa rẻ vừa ngon."
+        },
+        {
+          "cn": "食堂今天中午人特别多。",
+          "pinyin": "Shítáng jīntiān zhōngwǔ rén tèbié duō.",
+          "vn": "Trưa nay căng tin đông người đặc biệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "pos": "lượng.",
+      "vn": "(lượng từ dùng cho núi, tòa nhà và các vật thể cố định tương tự)",
+      "examples": [
+        {
+          "cn": "那座山看起来很高。",
+          "pinyin": "Nà zuò shān kàn qǐlai hěn gāo.",
+          "vn": "Ngọn núi đó nhìn có vẻ rất cao."
+        },
+        {
+          "cn": "学校旁边新建了一座图书馆。",
+          "pinyin": "Xuéxiào pángbiān xīn jiàn le yí zuò túshūguǎn.",
+          "vn": "Bên cạnh trường mới xây một tòa thư viện."
+        },
+        {
+          "cn": "这座城市的夜景特别美。",
+          "pinyin": "Zhè zuò chéngshì de yèjǐng tèbié měi.",
+          "vn": "Cảnh đêm của thành phố này đặc biệt đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "申请",
+      "pinyin": "shēnqǐng",
+      "pos": "dgt.",
+      "vn": "xin, nộp đơn xin",
+      "examples": [
+        {
+          "cn": "我打算申请这所大学的硕士。",
+          "pinyin": "Wǒ dǎsuàn shēnqǐng zhè suǒ dàxué de shuòshì.",
+          "vn": "Tôi định nộp đơn xin học thạc sĩ ở trường đại học này."
+        },
+        {
+          "cn": "他已经申请了三份工作。",
+          "pinyin": "Tā yǐjīng shēnqǐng le sān fèn gōngzuò.",
+          "vn": "Anh ấy đã nộp đơn xin ba công việc rồi."
+        },
+        {
+          "cn": "申请的时候一定要填清楚自己的信息。",
+          "pinyin": "Shēnqǐng de shíhou yídìng yào tián qīngchu zìjǐ de xìnxī.",
+          "vn": "Khi nộp đơn nhất định phải điền rõ ràng thông tin của mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "奖学金",
+      "pinyin": "jiǎngxuéjīn",
+      "pos": "dt.",
+      "vn": "học bổng",
+      "examples": [
+        {
+          "cn": "她这学期得了一等奖学金。",
+          "pinyin": "Tā zhè xuéqī dé le yīděng jiǎngxuéjīn.",
+          "vn": "Học kỳ này cô ấy được học bổng hạng nhất."
+        },
+        {
+          "cn": "学习好就有机会申请奖学金。",
+          "pinyin": "Xuéxí hǎo jiù yǒu jīhuì shēnqǐng jiǎngxuéjīn.",
+          "vn": "Học tốt thì có cơ hội xin học bổng."
+        },
+        {
+          "cn": "这个奖学金能减轻不少经济压力。",
+          "pinyin": "Zhège jiǎngxuéjīn néng jiǎnqīng bùshǎo jīngjì yālì.",
+          "vn": "Học bổng này có thể giảm bớt khá nhiều áp lực kinh tế."
+        }
+      ]
+    },
+    {
+      "hanzi": "表现",
+      "pinyin": "biǎoxiàn",
+      "pos": "dgt.",
+      "vn": "biểu hiện, thể hiện",
+      "examples": [
+        {
+          "cn": "他最近在公司的表现很好。",
+          "pinyin": "Tā zuìjìn zài gōngsī de biǎoxiàn hěn hǎo.",
+          "vn": "Dạo gần đây anh ấy thể hiện rất tốt ở công ty."
+        },
+        {
+          "cn": "老师表扬了他这学期的表现。",
+          "pinyin": "Lǎoshī biǎoyáng le tā zhè xuéqī de biǎoxiàn.",
+          "vn": "Thầy giáo đã khen ngợi biểu hiện của cậu ấy học kỳ này."
+        },
+        {
+          "cn": "比赛那天他表现得特别紧张。",
+          "pinyin": "Bǐsài nà tiān tā biǎoxiàn de tèbié jǐnzhāng.",
+          "vn": "Hôm thi đấu cậu ấy thể hiện rất căng thẳng."
+        }
+      ]
+    },
+    {
+      "hanzi": "获得",
+      "pinyin": "huòdé",
+      "pos": "dgt.",
+      "vn": "giành được, đạt được",
+      "examples": [
+        {
+          "cn": "他在这次比赛中获得了第一名。",
+          "pinyin": "Tā zài zhè cì bǐsài zhōng huòdé le dì yī míng.",
+          "vn": "Anh ấy đã giành được giải nhất trong cuộc thi lần này."
+        },
+        {
+          "cn": "努力学习才能获得好成绩。",
+          "pinyin": "Nǔlì xuéxí cái néng huòdé hǎo chéngjì.",
+          "vn": "Phải chăm chỉ học tập mới đạt được thành tích tốt."
+        },
+        {
+          "cn": "她终于获得了去国外留学的机会。",
+          "pinyin": "Tā zhōngyú huòdé le qù guówài liúxué de jīhuì.",
+          "vn": "Cuối cùng cô ấy cũng giành được cơ hội đi du học nước ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "pos": "liên.",
+      "vn": "nếu, nếu như",
+      "examples": [
+        {
+          "cn": "要是明天下雨，我们就不去了。",
+          "pinyin": "Yàoshi míngtiān xiàyǔ, wǒmen jiù bú qù le.",
+          "vn": "Nếu mai trời mưa thì chúng ta không đi nữa."
+        },
+        {
+          "cn": "要是你有时间，就来帮帮我吧。",
+          "pinyin": "Yàoshi nǐ yǒu shíjiān, jiù lái bāngbang wǒ ba.",
+          "vn": "Nếu bạn có thời gian thì đến giúp tôi một chút nhé."
+        },
+        {
+          "cn": "要是早知道堵车，我就早点出门了。",
+          "pinyin": "Yàoshi zǎo zhīdào dǔchē, wǒ jiù zǎodiǎn chūmén le.",
+          "vn": "Nếu sớm biết tắc đường thì tôi đã ra khỏi nhà sớm hơn rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "减轻",
+      "pinyin": "jiǎnqīng",
+      "pos": "dgt.",
+      "vn": "giảm nhẹ, giảm bớt",
+      "examples": [
+        {
+          "cn": "多运动可以减轻压力。",
+          "pinyin": "Duō yùndòng kěyǐ jiǎnqīng yālì.",
+          "vn": "Vận động nhiều có thể giảm bớt áp lực."
+        },
+        {
+          "cn": "这个药能减轻疼痛。",
+          "pinyin": "Zhège yào néng jiǎnqīng téngtòng.",
+          "vn": "Loại thuốc này có thể giảm nhẹ cơn đau."
+        },
+        {
+          "cn": "父母想办法减轻孩子的学习负担。",
+          "pinyin": "Fùmǔ xiǎng bànfǎ jiǎnqīng háizi de xuéxí fùdān.",
+          "vn": "Cha mẹ nghĩ cách giảm nhẹ gánh nặng học tập cho con cái."
+        }
+      ]
+    },
+    {
+      "hanzi": "经济",
+      "pinyin": "jīngjì",
+      "pos": "dt.",
+      "vn": "kinh tế",
+      "examples": [
+        {
+          "cn": "这几年国家的经济发展得很快。",
+          "pinyin": "Zhè jǐ nián guójiā de jīngjì fāzhǎn de hěn kuài.",
+          "vn": "Mấy năm nay kinh tế quốc gia phát triển rất nhanh."
+        },
+        {
+          "cn": "他大学学的是国际经济专业。",
+          "pinyin": "Tā dàxué xué de shì guójì jīngjì zhuānyè.",
+          "vn": "Anh ấy học chuyên ngành kinh tế quốc tế ở đại học."
+        },
+        {
+          "cn": "我现在经济上不太宽裕。",
+          "pinyin": "Wǒ xiànzài jīngjì shang bú tài kuānyù.",
+          "vn": "Hiện giờ tôi không mấy dư dả về kinh tế."
+        }
+      ]
+    },
+    {
+      "hanzi": "压力",
+      "pinyin": "yālì",
+      "pos": "dt.",
+      "vn": "áp lực",
+      "examples": [
+        {
+          "cn": "最近工作压力特别大。",
+          "pinyin": "Zuìjìn gōngzuò yālì tèbié dà.",
+          "vn": "Gần đây áp lực công việc đặc biệt lớn."
+        },
+        {
+          "cn": "他给自己的压力太大了。",
+          "pinyin": "Tā gěi zìjǐ de yālì tài dà le.",
+          "vn": "Anh ấy tự tạo áp lực cho mình quá lớn."
+        },
+        {
+          "cn": "听音乐是我放松压力的方法。",
+          "pinyin": "Tīng yīnyuè shì wǒ fàngsōng yālì de fāngfǎ.",
+          "vn": "Nghe nhạc là cách tôi giải tỏa áp lực."
+        }
+      ]
+    },
+    {
+      "hanzi": "加油",
+      "pinyin": "jiāyóu",
+      "pos": "dgt.",
+      "vn": "cố gắng, cổ vũ",
+      "examples": [
+        {
+          "cn": "考试加油，你一定可以的！",
+          "pinyin": "Kǎoshì jiāyóu, nǐ yídìng kěyǐ de!",
+          "vn": "Cố lên thi nhé, bạn chắc chắn làm được!"
+        },
+        {
+          "cn": "大家都在为运动员加油。",
+          "pinyin": "Dàjiā dōu zài wèi yùndòngyuán jiāyóu.",
+          "vn": "Mọi người đều đang cổ vũ cho vận động viên."
+        },
+        {
+          "cn": "别放弃，再加油一下就成功了。",
+          "pinyin": "Bié fàngqì, zài jiāyóu yíxià jiù chénggōng le.",
+          "vn": "Đừng bỏ cuộc, cố thêm một chút nữa là thành công rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "随着",
+      "pinyin": "suízhe",
+      "pos": "giới.",
+      "vn": "cùng với",
+      "examples": [
+        {
+          "cn": "随着年龄的增长，他变得更成熟了。",
+          "pinyin": "Suízhe niánlíng de zēngzhǎng, tā biàn de gèng chéngshú le.",
+          "vn": "Cùng với tuổi tác tăng lên, anh ấy trở nên chín chắn hơn."
+        },
+        {
+          "cn": "随着科技的发展，生活越来越方便。",
+          "pinyin": "Suízhe kējì de fāzhǎn, shēnghuó yuè lái yuè fāngbiàn.",
+          "vn": "Cùng với sự phát triển của khoa học kỹ thuật, cuộc sống ngày càng tiện lợi."
+        },
+        {
+          "cn": "随着天气变冷，穿的衣服也多了起来。",
+          "pinyin": "Suízhe tiānqì biàn lěng, chuān de yīfu yě duō le qǐlai.",
+          "vn": "Cùng với thời tiết trở lạnh, quần áo mặc cũng nhiều lên."
+        }
+      ]
+    },
+    {
+      "hanzi": "课程",
+      "pinyin": "kèchéng",
+      "pos": "dt.",
+      "vn": "khóa học, chương trình học",
+      "examples": [
+        {
+          "cn": "这学期我选了五门课程。",
+          "pinyin": "Zhè xuéqī wǒ xuǎn le wǔ mén kèchéng.",
+          "vn": "Học kỳ này tôi đã đăng ký năm môn học."
+        },
+        {
+          "cn": "这门课程的内容特别有意思。",
+          "pinyin": "Zhè mén kèchéng de nèiróng tèbié yǒu yìsi.",
+          "vn": "Nội dung môn học này đặc biệt thú vị."
+        },
+        {
+          "cn": "学校最近调整了课程安排。",
+          "pinyin": "Xuéxiào zuìjìn tiáozhěng le kèchéng ānpái.",
+          "vn": "Gần đây trường đã điều chỉnh lịch trình học."
+        }
+      ]
+    },
+    {
+      "hanzi": "专业",
+      "pinyin": "zhuānyè",
+      "pos": "dt./tt.",
+      "vn": "chuyên ngành; chuyên nghiệp",
+      "examples": [
+        {
+          "cn": "你大学学的是什么专业？",
+          "pinyin": "Nǐ dàxué xué de shì shénme zhuānyè?",
+          "vn": "Bạn học chuyên ngành gì ở đại học?"
+        },
+        {
+          "cn": "他对电脑维修特别专业。",
+          "pinyin": "Tā duì diànnǎo wéixiū tèbié zhuānyè.",
+          "vn": "Anh ấy rất chuyên nghiệp trong việc sửa máy tính."
+        },
+        {
+          "cn": "这个医生看起来很专业。",
+          "pinyin": "Zhège yīshēng kàn qǐlai hěn zhuānyè.",
+          "vn": "Vị bác sĩ này trông rất chuyên nghiệp."
+        }
+      ]
+    },
+    {
+      "hanzi": "本科",
+      "pinyin": "běnkē",
+      "pos": "dt.",
+      "vn": "đại học (hệ cử nhân), bậc cử nhân",
+      "examples": [
+        {
+          "cn": "他本科毕业以后就去工作了。",
+          "pinyin": "Tā běnkē bìyè yǐhòu jiù qù gōngzuò le.",
+          "vn": "Anh ấy tốt nghiệp đại học xong là đi làm luôn."
+        },
+        {
+          "cn": "我本科学的专业跟现在的工作不太一样。",
+          "pinyin": "Wǒ běnkē xué de zhuānyè gēn xiànzài de gōngzuò bú tài yíyàng.",
+          "vn": "Chuyên ngành tôi học hồi đại học không giống với công việc hiện tại."
+        },
+        {
+          "cn": "这所学校的本科教育很有名。",
+          "pinyin": "Zhè suǒ xuéxiào de běnkē jiàoyù hěn yǒumíng.",
+          "vn": "Nền giáo dục bậc cử nhân của trường này rất nổi tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "硕士",
+      "pinyin": "shuòshì",
+      "pos": "dt.",
+      "vn": "thạc sĩ",
+      "examples": [
+        {
+          "cn": "她正在读硕士研究生。",
+          "pinyin": "Tā zhèngzài dú shuòshì yánjiūshēng.",
+          "vn": "Cô ấy đang học thạc sĩ."
+        },
+        {
+          "cn": "他打算毕业后去国外读硕士。",
+          "pinyin": "Tā dǎsuàn bìyè hòu qù guówài dú shuòshì.",
+          "vn": "Anh ấy định tốt nghiệp xong sẽ đi nước ngoài học thạc sĩ."
+        },
+        {
+          "cn": "硕士学位对找工作很有帮助。",
+          "pinyin": "Shuòshì xuéwèi duì zhǎo gōngzuò hěn yǒu bāngzhù.",
+          "vn": "Bằng thạc sĩ rất có ích cho việc tìm việc làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "研究生",
+      "pinyin": "yánjiūshēng",
+      "pos": "dt.",
+      "vn": "nghiên cứu sinh, học viên cao học",
+      "examples": [
+        {
+          "cn": "我表姐现在是研究生。",
+          "pinyin": "Wǒ biǎojiě xiànzài shì yánjiūshēng.",
+          "vn": "Chị họ tôi hiện giờ là nghiên cứu sinh."
+        },
+        {
+          "cn": "他考上了北京大学的研究生。",
+          "pinyin": "Tā kǎoshàng le Běijīng Dàxué de yánjiūshēng.",
+          "vn": "Anh ấy đã thi đỗ cao học trường Đại học Bắc Kinh."
+        },
+        {
+          "cn": "研究生的学习压力比本科大很多。",
+          "pinyin": "Yánjiūshēng de xuéxí yālì bǐ běnkē dà hěn duō.",
+          "vn": "Áp lực học tập của nghiên cứu sinh lớn hơn đại học rất nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "博士",
+      "pinyin": "bóshì",
+      "pos": "dt.",
+      "vn": "tiến sĩ",
+      "examples": [
+        {
+          "cn": "他花了五年时间才拿到博士学位。",
+          "pinyin": "Tā huā le wǔ nián shíjiān cái nádào bóshì xuéwèi.",
+          "vn": "Anh ấy mất năm năm mới lấy được bằng tiến sĩ."
+        },
+        {
+          "cn": "她是一位很有名的博士。",
+          "pinyin": "Tā shì yí wèi hěn yǒumíng de bóshì.",
+          "vn": "Cô ấy là một vị tiến sĩ rất nổi tiếng."
+        },
+        {
+          "cn": "读博士需要很强的研究能力。",
+          "pinyin": "Dú bóshì xūyào hěn qiáng de yánjiū nénglì.",
+          "vn": "Học tiến sĩ cần có năng lực nghiên cứu rất mạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "研究",
+      "pinyin": "yánjiū",
+      "pos": "dgt.",
+      "vn": "nghiên cứu",
+      "examples": [
+        {
+          "cn": "他正在研究一个新课题。",
+          "pinyin": "Tā zhèngzài yánjiū yí ge xīn kètí.",
+          "vn": "Anh ấy đang nghiên cứu một đề tài mới."
+        },
+        {
+          "cn": "我们应该好好研究一下这个问题。",
+          "pinyin": "Wǒmen yīnggāi hǎohǎo yánjiū yíxià zhège wèntí.",
+          "vn": "Chúng ta nên nghiên cứu kỹ vấn đề này."
+        },
+        {
+          "cn": "这项研究花了他很多年时间。",
+          "pinyin": "Zhè xiàng yánjiū huā le tā hěn duō nián shíjiān.",
+          "vn": "Công trình nghiên cứu này đã tiêu tốn của anh ấy rất nhiều năm."
+        }
+      ]
+    },
+    {
+      "hanzi": "活动",
+      "pinyin": "huódòng",
+      "pos": "dt./dgt.",
+      "vn": "hoạt động",
+      "examples": [
+        {
+          "cn": "学校周末组织了一个活动。",
+          "pinyin": "Xuéxiào zhōumò zǔzhī le yí ge huódòng.",
+          "vn": "Cuối tuần trường tổ chức một hoạt động."
+        },
+        {
+          "cn": "他很少参加课外活动。",
+          "pinyin": "Tā hěn shǎo cānjiā kèwài huódòng.",
+          "vn": "Anh ấy rất ít khi tham gia hoạt động ngoại khóa."
+        },
+        {
+          "cn": "多活动活动对身体有好处。",
+          "pinyin": "Duō huódòng huódòng duì shēntǐ yǒu hǎochù.",
+          "vn": "Vận động nhiều có lợi cho sức khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "通过",
+      "pinyin": "tōngguò",
+      "pos": "giới./dgt.",
+      "vn": "thông qua",
+      "examples": [
+        {
+          "cn": "他通过努力终于成功了。",
+          "pinyin": "Tā tōngguò nǔlì zhōngyú chénggōng le.",
+          "vn": "Anh ấy thông qua nỗ lực cuối cùng đã thành công."
+        },
+        {
+          "cn": "这次考试他顺利通过了。",
+          "pinyin": "Zhè cì kǎoshì tā shùnlì tōngguò le.",
+          "vn": "Kỳ thi lần này anh ấy đã vượt qua một cách suôn sẻ."
+        },
+        {
+          "cn": "我们通过朋友认识了这个老师。",
+          "pinyin": "Wǒmen tōngguò péngyou rènshi le zhège lǎoshī.",
+          "vn": "Chúng tôi quen biết thầy giáo này thông qua một người bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "交流",
+      "pinyin": "jiāoliú",
+      "pos": "dgt.",
+      "vn": "giao lưu",
+      "examples": [
+        {
+          "cn": "我们应该多和外国朋友交流。",
+          "pinyin": "Wǒmen yīnggāi duō hé wàiguó péngyou jiāoliú.",
+          "vn": "Chúng ta nên giao lưu nhiều hơn với bạn bè nước ngoài."
+        },
+        {
+          "cn": "这次会议是为了促进两国之间的文化交流。",
+          "pinyin": "Zhè cì huìyì shì wèile cùjìn liǎng guó zhījiān de wénhuà jiāoliú.",
+          "vn": "Hội nghị lần này là để thúc đẩy giao lưu văn hóa giữa hai nước."
+        },
+        {
+          "cn": "他跟同事的交流越来越少了。",
+          "pinyin": "Tā gēn tóngshì de jiāoliú yuè lái yuè shǎo le.",
+          "vn": "Việc giao lưu của anh ấy với đồng nghiệp ngày càng ít đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "适应",
+      "pinyin": "shìyìng",
+      "pos": "dgt.",
+      "vn": "thích nghi, thích ứng",
+      "examples": [
+        {
+          "cn": "我已经适应了这里的生活。",
+          "pinyin": "Wǒ yǐjīng shìyìng le zhèlǐ de shēnghuó.",
+          "vn": "Tôi đã thích nghi với cuộc sống ở đây rồi."
+        },
+        {
+          "cn": "刚开始他很难适应新的环境。",
+          "pinyin": "Gāng kāishǐ tā hěn nán shìyìng xīn de huánjìng.",
+          "vn": "Lúc mới đầu anh ấy rất khó thích nghi với môi trường mới."
+        },
+        {
+          "cn": "多数人需要时间去适应变化。",
+          "pinyin": "Duōshù rén xūyào shíjiān qù shìyìng biànhuà.",
+          "vn": "Phần lớn mọi người cần thời gian để thích nghi với sự thay đổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "将来",
+      "pinyin": "jiānglái",
+      "pos": "dt.",
+      "vn": "tương lai",
+      "examples": [
+        {
+          "cn": "你将来想做什么工作？",
+          "pinyin": "Nǐ jiānglái xiǎng zuò shénme gōngzuò?",
+          "vn": "Trong tương lai bạn muốn làm công việc gì?"
+        },
+        {
+          "cn": "我对将来充满了希望。",
+          "pinyin": "Wǒ duì jiānglái chōngmǎn le xīwàng.",
+          "vn": "Tôi tràn đầy hy vọng về tương lai."
+        },
+        {
+          "cn": "这个决定会影响他的将来。",
+          "pinyin": "Zhège juédìng huì yǐngxiǎng tā de jiānglái.",
+          "vn": "Quyết định này sẽ ảnh hưởng đến tương lai của anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "国际",
+      "pinyin": "guójì",
+      "pos": "tt./dt.",
+      "vn": "quốc tế",
+      "examples": [
+        {
+          "cn": "他在一家国际公司工作。",
+          "pinyin": "Tā zài yì jiā guójì gōngsī gōngzuò.",
+          "vn": "Anh ấy làm việc ở một công ty quốc tế."
+        },
+        {
+          "cn": "这个城市每年都举办国际电影节。",
+          "pinyin": "Zhège chéngshì měi nián dōu jǔbàn guójì diànyǐngjié.",
+          "vn": "Thành phố này mỗi năm đều tổ chức liên hoan phim quốc tế."
+        },
+        {
+          "cn": "她希望以后能从事国际贸易方面的工作。",
+          "pinyin": "Tā xīwàng yǐhòu néng cóngshì guójì màoyì fāngmiàn de gōngzuò.",
+          "vn": "Cô ấy hy vọng sau này có thể làm công việc liên quan đến thương mại quốc tế."
+        }
+      ]
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "pos": "dgt.",
+      "vn": "làm (nghề gì)",
+      "examples": [
+        {
+          "cn": "我从小就想当一名老师。",
+          "pinyin": "Wǒ cóngxiǎo jiù xiǎng dāng yì míng lǎoshī.",
+          "vn": "Từ nhỏ tôi đã muốn làm giáo viên."
+        },
+        {
+          "cn": "他毕业以后当上了工程师。",
+          "pinyin": "Tā bìyè yǐhòu dāngshàng le gōngchéngshī.",
+          "vn": "Anh ấy tốt nghiệp xong thì trở thành kỹ sư."
+        },
+        {
+          "cn": "她在学校一直当班长。",
+          "pinyin": "Tā zài xuéxiào yìzhí dāng bānzhǎng.",
+          "vn": "Ở trường cô ấy luôn luôn làm lớp trưởng."
+        }
+      ]
+    },
+    {
+      "hanzi": "教育",
+      "pinyin": "jiàoyù",
+      "pos": "dt./dgt.",
+      "vn": "giáo dục",
+      "examples": [
+        {
+          "cn": "父母很重视孩子的教育。",
+          "pinyin": "Fùmǔ hěn zhòngshì háizi de jiàoyù.",
+          "vn": "Cha mẹ rất coi trọng việc giáo dục con cái."
+        },
+        {
+          "cn": "这个国家的教育水平很高。",
+          "pinyin": "Zhège guójiā de jiàoyù shuǐpíng hěn gāo.",
+          "vn": "Trình độ giáo dục của quốc gia này rất cao."
+        },
+        {
+          "cn": "他从事教育工作已经二十年了。",
+          "pinyin": "Tā cóngshì jiàoyù gōngzuò yǐjīng èrshí nián le.",
+          "vn": "Anh ấy làm công tác giáo dục đã hai mươi năm rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "成为",
+      "pinyin": "chéngwéi",
+      "pos": "dgt.",
+      "vn": "trở thành",
+      "examples": [
+        {
+          "cn": "他的梦想是成为一名医生。",
+          "pinyin": "Tā de mèngxiǎng shì chéngwéi yì míng yīshēng.",
+          "vn": "Ước mơ của anh ấy là trở thành một bác sĩ."
+        },
+        {
+          "cn": "这座城市已经成为了旅游胜地。",
+          "pinyin": "Zhè zuò chéngshì yǐjīng chéngwéi le lǚyóu shèngdì.",
+          "vn": "Thành phố này đã trở thành điểm du lịch nổi tiếng."
+        },
+        {
+          "cn": "经过努力，他终于成为了一名律师。",
+          "pinyin": "Jīngguò nǔlì, tā zhōngyú chéngwéi le yì míng lǜshī.",
+          "vn": "Qua nỗ lực, cuối cùng anh ấy đã trở thành một luật sư."
+        }
+      ]
+    },
+    {
+      "hanzi": "教师",
+      "pinyin": "jiàoshī",
+      "pos": "dt.",
+      "vn": "giáo viên",
+      "examples": [
+        {
+          "cn": "我妈妈是一名小学教师。",
+          "pinyin": "Wǒ māma shì yì míng xiǎoxué jiàoshī.",
+          "vn": "Mẹ tôi là một giáo viên tiểu học."
+        },
+        {
+          "cn": "当教师是一份很有意义的工作。",
+          "pinyin": "Dāng jiàoshī shì yí fèn hěn yǒu yìyì de gōngzuò.",
+          "vn": "Làm giáo viên là một công việc rất có ý nghĩa."
+        },
+        {
+          "cn": "这位教师对学生非常耐心。",
+          "pinyin": "Zhè wèi jiàoshī duì xuésheng fēicháng nàixīn.",
+          "vn": "Vị giáo viên này rất kiên nhẫn với học sinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "贸易",
+      "pinyin": "màoyì",
+      "pos": "dt.",
+      "vn": "thương mại, mậu dịch",
+      "examples": [
+        {
+          "cn": "两国之间的贸易越来越频繁。",
+          "pinyin": "Liǎng guó zhījiān de màoyì yuè lái yuè pínfán.",
+          "vn": "Thương mại giữa hai nước ngày càng nhộn nhịp."
+        },
+        {
+          "cn": "他大学学的是国际贸易专业。",
+          "pinyin": "Tā dàxué xué de shì guójì màoyì zhuānyè.",
+          "vn": "Anh ấy học chuyên ngành thương mại quốc tế ở đại học."
+        },
+        {
+          "cn": "这家公司主要做电子产品贸易。",
+          "pinyin": "Zhè jiā gōngsī zhǔyào zuò diànzǐ chǎnpǐn màoyì.",
+          "vn": "Công ty này chủ yếu kinh doanh mậu dịch sản phẩm điện tử."
+        }
+      ]
+    },
+    {
+      "hanzi": "方面",
+      "pinyin": "fāngmiàn",
+      "pos": "dt.",
+      "vn": "phương diện, mặt",
+      "examples": [
+        {
+          "cn": "他在学习方面很努力。",
+          "pinyin": "Tā zài xuéxí fāngmiàn hěn nǔlì.",
+          "vn": "Anh ấy rất nỗ lực về mặt học tập."
+        },
+        {
+          "cn": "这件事在很多方面都值得我们学习。",
+          "pinyin": "Zhè jiàn shì zài hěn duō fāngmiàn dōu zhídé wǒmen xuéxí.",
+          "vn": "Việc này ở nhiều phương diện đều đáng để chúng ta học hỏi."
+        },
+        {
+          "cn": "我们应该从经济和文化两个方面来分析。",
+          "pinyin": "Wǒmen yīnggāi cóng jīngjì hé wénhuà liǎng ge fāngmiàn lái fēnxī.",
+          "vn": "Chúng ta nên phân tích từ hai phương diện kinh tế và văn hóa."
+        }
+      ]
+    },
+    {
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "pos": "dt.",
+      "vn": "kiến thức",
+      "examples": [
+        {
+          "cn": "他的知识特别丰富。",
+          "pinyin": "Tā de zhīshi tèbié fēngfù.",
+          "vn": "Kiến thức của anh ấy đặc biệt phong phú."
+        },
+        {
+          "cn": "读书可以增长知识。",
+          "pinyin": "Dúshū kěyǐ zēngzhǎng zhīshi.",
+          "vn": "Đọc sách có thể tăng thêm kiến thức."
+        },
+        {
+          "cn": "这本书里有很多实用的知识。",
+          "pinyin": "Zhè běn shū lǐ yǒu hěn duō shíyòng de zhīshi.",
+          "vn": "Trong cuốn sách này có rất nhiều kiến thức thực dụng."
+        }
+      ]
+    },
+    {
+      "hanzi": "另",
+      "pinyin": "lìng",
+      "pos": "đt.",
+      "vn": "khác, cái khác",
+      "examples": [
+        {
+          "cn": "这件事我们另找时间再说吧。",
+          "pinyin": "Zhè jiàn shì wǒmen lìng zhǎo shíjiān zài shuō ba.",
+          "vn": "Việc này chúng ta tìm lúc khác nói chuyện nhé."
+        },
+        {
+          "cn": "他已经搬到另一个城市去了。",
+          "pinyin": "Tā yǐjīng bān dào lìng yí ge chéngshì qù le.",
+          "vn": "Anh ấy đã chuyển đến một thành phố khác rồi."
+        },
+        {
+          "cn": "这件事情还有另外一种解释。",
+          "pinyin": "Zhè jiàn shìqing hái yǒu lìngwài yì zhǒng jiěshì.",
+          "vn": "Việc này còn có một cách giải thích khác nữa."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "指示代词\"任何\"",
+      "explanation_vn": "Đại từ chỉ định \"任何\" biểu thị ý nghĩa \"bất cứ cái gì\". Khi bổ nghĩa cho danh từ thường không dùng \"的\", phía sau thường đi kèm với \"都\" hoặc \"也\". Cấu trúc: 任何 + danh từ + ... + 都/也 + ...  (bất kỳ ... nào cũng ...); phủ định: 没有任何 + danh từ (không hề có ... nào). 任何 nhấn mạnh không có ngoại lệ: 任何人 = ai cũng, 任何时候 = lúc nào cũng, 任何地方 = ở đâu cũng. Lỗi hay gặp: không thêm \"的\" sau 任何 khi bổ nghĩa danh từ — nói 任何问题都可以问我, không nói 任何的问题都可以问我.",
+      "examples": [
+        {
+          "cn": "你们以后有任何问题都可以来找我。",
+          "pinyin": "",
+          "vn": "Sau này các em có bất cứ vấn đề gì đều có thể đến tìm cô."
+        },
+        {
+          "cn": "明天我们8点出发，任何人也不能迟到。",
+          "pinyin": "",
+          "vn": "Ngày mai chúng ta xuất phát lúc 8 giờ, bất cứ ai cũng không được đến muộn."
+        },
+        {
+          "cn": "学校有任何通知，我都会第一时间告诉你。",
+          "pinyin": "",
+          "vn": "Trường có bất cứ thông báo gì, mình đều sẽ báo cho cậu ngay lập tức."
+        }
+      ]
+    },
+    {
+      "title": "假设复句\"要是……，就……\"",
+      "explanation_vn": "Vế trước nêu ra một giả thiết, vế sau biểu thị kết quả xảy ra khi giả thiết đó được thực hiện. Cấu trúc: 要是 + giả thiết, (CN) + 就 + kết quả; nếu cùng chủ ngữ có thể đặt trước hoặc sau 要是: 你要是.../要是你.... 要是 thiên về khẩu ngữ hơn 如果, có thể thêm 的话 ở cuối vế giả thiết: 要是下雨的话，我们就不去了. Lưu ý 就 là phó từ nên luôn đứng ngay sau chủ ngữ của vế kết quả: 要是她不去，我们就找别人 (không nói 要是她不去，就我们找别人).",
+      "examples": [
+        {
+          "cn": "要是申请到奖学金，就能减轻不少经济压力。",
+          "pinyin": "",
+          "vn": "Nếu xin được học bổng thì có thể giảm bớt không ít áp lực kinh tế."
+        },
+        {
+          "cn": "你要是明天有时间，就跟我一起去爬山吧。",
+          "pinyin": "",
+          "vn": "Nếu ngày mai cậu có thời gian thì cùng mình đi leo núi nhé."
+        },
+        {
+          "cn": "要是她不愿意参加比赛，我们就再问问别人。",
+          "pinyin": "",
+          "vn": "Nếu cô ấy không muốn tham gia thi đấu thì chúng ta sẽ hỏi người khác."
+        }
+      ]
+    },
+    {
+      "title": "介词\"随着\"",
+      "explanation_vn": "Giới từ \"随着\" thường đi kèm với từ ngữ hoặc cụm từ biểu thị sự thay đổi, biểu thị một sự việc là điều kiện để sự việc khác xảy ra. Cấu trúc: 随着 + sự thay đổi, CN + thay đổi kéo theo; phần sự thay đổi thường là danh từ + 的 + 发展/提高/变化 hoặc một câu ngắn có 越来越..., vế sau cũng cần có dấu hiệu thay đổi (越来越.../更.../...了/也...). Lưu ý 随着 phải đi kèm một cụm từ chỉ SỰ THAY ĐỔI cụ thể, không dùng danh từ tĩnh đơn thuần — nói 随着中国的发展, không nói 随着中国.",
+      "examples": [
+        {
+          "cn": "随着中国的发展，越来越多的外国学生来到中国的大学学习。",
+          "pinyin": "",
+          "vn": "Cùng với sự phát triển của Trung Quốc, ngày càng nhiều du học sinh nước ngoài đến các trường đại học Trung Quốc học tập."
+        },
+        {
+          "cn": "随着中文水平的提高，我现在能看懂中文报纸了。",
+          "pinyin": "",
+          "vn": "Cùng với trình độ tiếng Trung được nâng cao, bây giờ mình đã có thể đọc hiểu báo tiếng Trung."
+        },
+        {
+          "cn": "随着小区的环境越来越好，来这里买房子的人也变多了。",
+          "pinyin": "",
+          "vn": "Cùng với môi trường khu dân cư ngày càng tốt lên, số người đến đây mua nhà cũng tăng lên."
+        }
+      ]
+    },
+    {
+      "title": "并列复句\"一方面……，另一方面……\"",
+      "explanation_vn": "Câu phức liên hợp \"一方面……，另一方面……\" thường dùng để trình bày hai phương diện nguyên nhân, tình huống,... cùng tồn tại song song. Cấu trúc: 一方面 + mặt 1, 另一方面 + (也/还) + mặt 2; hai mặt nêu ra phải cùng loại (hai lý do, hai mục đích hoặc hai tác dụng) và cùng nói về một sự việc, không phải hai sự việc khác nhau. Lưu ý vế sau phải nói đủ \"另一方面 + 也/还\", không chỉ nói \"另一方面\" suông.",
+      "examples": [
+        {
+          "cn": "来到中国留学，一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "pinyin": "",
+          "vn": "Đến Trung Quốc du học, một mặt là để học ngôn ngữ và kiến thức, mặt khác cũng là để chuẩn bị cho công việc và cuộc sống sau này."
+        },
+        {
+          "cn": "他经常在网上买东西，一方面因为便宜，另一方面因为方便。",
+          "pinyin": "",
+          "vn": "Anh ấy thường mua đồ trên mạng, một mặt vì rẻ, mặt khác vì tiện lợi."
+        },
+        {
+          "cn": "多做运动一方面能让身体更健康，另一方面也能减轻压力。",
+          "pinyin": "",
+          "vn": "Tập thể dục nhiều một mặt có thể giúp cơ thể khỏe mạnh hơn, mặt khác cũng có thể giảm bớt áp lực."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "老师",
+          "cn": "你们好，欢迎来到中国留学！请把护照、签证和入学通知书给我。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好的。这是我们的证件和材料。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "（几分钟后。）",
+          "pinyin": ""
+        },
+        {
+          "speaker": "老师",
+          "cn": "办好了，这是你们的学生证，下周一开始上课。先试听两周，然后在网上选课。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月、陈天中",
+          "cn": "谢谢老师。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "老师",
+          "cn": "不客气，你们以后有任何问题都可以来找我。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Cô giáo: Các em chào, chào mừng các em đến Trung Quốc du học! Hãy đưa hộ chiếu, visa và giấy báo nhập học cho cô.\nBạch Gia Nguyệt: Vâng ạ. Đây là giấy tờ và tài liệu của chúng em.\n(Vài phút sau.)\nCô giáo: Xong rồi, đây là thẻ sinh viên của các em, thứ Hai tuần sau bắt đầu học. Trước tiên dự thính hai tuần, sau đó chọn môn học trên mạng.\nBạch Gia Nguyệt, Trần Thiên Trung: Chúng em cảm ơn cô ạ.\nCô giáo: Không có gì, sau này các em có bất cứ vấn đề gì đều có thể đến tìm cô.",
+      "audio_dialogue": "1-1.mp3",
+      "audio_vocab": "1-2.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月和陈天中到中国以后，首先要把什么材料交给老师？",
+          "q_vn": "Sau khi đến Trung Quốc, Bạch Gia Nguyệt và Trần Thiên Trung trước tiên phải đưa những tài liệu gì cho cô giáo?",
+          "a_cn": "他们要把护照、签证和入学通知书交给老师。",
+          "a_vn": "Họ phải đưa hộ chiếu, visa và giấy báo nhập học cho cô giáo."
+        },
+        {
+          "q_cn": "办好手续以后，他们是不是马上就要正式上课？",
+          "q_vn": "Sau khi làm xong thủ tục, họ có phải lập tức học chính thức ngay không?",
+          "a_cn": "不是，他们要先试听两周，然后再在网上选课。",
+          "a_vn": "Không, họ phải dự thính hai tuần trước, sau đó mới chọn môn học trên mạng."
+        },
+        {
+          "q_cn": "从老师的话可以看出，她对两位留学生的态度怎么样？",
+          "q_vn": "Qua lời nói của cô giáo, có thể thấy thái độ của cô đối với hai du học sinh như thế nào?",
+          "a_cn": "可以看出老师很友好、很热心，欢迎他们，并表示以后有问题都可以来找她。",
+          "a_vn": "Có thể thấy cô giáo rất thân thiện, nhiệt tình, chào mừng họ và cho biết sau này có vấn đề gì đều có thể đến tìm cô."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "你看，咱们的校园真大！有图书馆、体育馆、超市，还有好几个食堂。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是啊，我觉得学校就像一座小城市，什么都有，方便极了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "刚才老师说，咱们可以申请奖学金，你了解过吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我听说过一点儿，好像成绩好、表现好的学生都有机会获得奖学金。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "那太好了，要是申请到奖学金，就能减轻不少经济压力。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "没错，我们一起加油吧！",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Cậu xem, khuôn viên trường mình thật rộng! Có thư viện, nhà thi đấu, siêu thị, còn có mấy nhà ăn nữa.\nBạch Gia Nguyệt: Đúng vậy, mình thấy trường học giống như một thành phố nhỏ, cái gì cũng có, tiện lợi vô cùng.\nTrần Thiên Trung: Vừa nãy thầy/cô nói, chúng mình có thể xin học bổng, cậu tìm hiểu chưa?\nBạch Gia Nguyệt: Mình nghe nói một chút, hình như sinh viên có thành tích tốt, biểu hiện tốt đều có cơ hội giành được học bổng.\nTrần Thiên Trung: Thế thì tốt quá, nếu xin được học bổng thì có thể giảm bớt không ít áp lực kinh tế.\nBạch Gia Nguyệt: Đúng vậy, chúng mình cùng cố gắng nhé!",
+      "audio_dialogue": "1-3.mp3",
+      "audio_vocab": "1-4.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中觉得学校的校园怎么样？",
+          "q_vn": "Trần Thiên Trung cảm thấy khuôn viên trường như thế nào?",
+          "a_cn": "他觉得校园非常大，就像一座小城市，什么都有，非常方便。",
+          "a_vn": "Anh ấy cảm thấy khuôn viên trường rất rộng, giống như một thành phố nhỏ, cái gì cũng có, rất tiện lợi."
+        },
+        {
+          "q_cn": "根据对话，什么样的学生有机会获得奖学金？",
+          "q_vn": "Theo đoạn hội thoại, những sinh viên như thế nào có cơ hội giành được học bổng?",
+          "a_cn": "成绩好、表现好的学生有机会获得奖学金。",
+          "a_vn": "Những sinh viên có thành tích tốt, biểu hiện tốt có cơ hội giành được học bổng."
+        },
+        {
+          "q_cn": "白家月为什么希望能申请到奖学金？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt hy vọng có thể xin được học bổng?",
+          "a_cn": "因为如果申请到奖学金，就能减轻不少经济压力。",
+          "a_vn": "Vì nếu xin được học bổng thì có thể giảm bớt không ít áp lực kinh tế."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "随着中国的发展，越来越多的外国学生来到中国的大学学习。他们可以先上一年的中文课程，然后根据自己的兴趣和需要选择专业。除了读本科课程，他们还可以申请读硕士研究生或者博士研究生。在大学里，外国学生可以和中国学生一起学习、做研究、参加校园活动。通过这些交流，外国学生能更快地适应中国的大学生活。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Cùng với sự phát triển của Trung Quốc, ngày càng nhiều du học sinh nước ngoài đến các trường đại học Trung Quốc học tập. Họ có thể học một năm khóa tiếng Trung trước, sau đó căn cứ vào sở thích và nhu cầu của bản thân để chọn chuyên ngành. Ngoài việc học chương trình đại học, họ còn có thể xin học thạc sĩ hoặc tiến sĩ. Ở trường đại học, du học sinh nước ngoài có thể cùng học tập, nghiên cứu, tham gia các hoạt động trong khuôn viên trường với sinh viên Trung Quốc. Thông qua những giao lưu này, du học sinh nước ngoài có thể nhanh chóng thích nghi với cuộc sống đại học ở Trung Quốc.",
+      "audio_dialogue": "1-5.mp3",
+      "audio_vocab": "1-6.mp3",
+      "questions": [
+        {
+          "q_cn": "外国学生到中国大学后，一般先学习什么课程？",
+          "q_vn": "Sau khi đến trường đại học Trung Quốc, du học sinh nước ngoài thường học khóa học gì trước?",
+          "a_cn": "他们一般先上一年的中文课程，然后根据自己的兴趣和需要选择专业。",
+          "a_vn": "Họ thường học một năm khóa tiếng Trung trước, sau đó căn cứ vào sở thích và nhu cầu của bản thân để chọn chuyên ngành."
+        },
+        {
+          "q_cn": "除了读本科，外国学生还可以申请什么？",
+          "q_vn": "Ngoài học chương trình đại học, du học sinh nước ngoài còn có thể xin học gì?",
+          "a_cn": "他们还可以申请读硕士研究生或者博士研究生。",
+          "a_vn": "Họ còn có thể xin học thạc sĩ hoặc tiến sĩ."
+        },
+        {
+          "q_cn": "为什么说和中国学生一起学习、做研究、参加活动对外国学生有帮助？",
+          "q_vn": "Vì sao nói việc cùng học tập, nghiên cứu, tham gia hoạt động với sinh viên Trung Quốc có ích cho du học sinh nước ngoài?",
+          "a_cn": "因为通过这些交流，外国学生能更快地适应中国的大学生活。",
+          "a_vn": "Vì thông qua những giao lưu này, du học sinh nước ngoài có thể nhanh chóng thích nghi với cuộc sống đại học ở Trung Quốc."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "很多外国学生来中国学习以前，就已经想好了自己的发展方向。有人对经济感兴趣，希望将来在国际公司工作；有人喜欢学医，打算回国后当一名医生；还有人对教育有热情，想要成为一名教师。陈天中想选择跟经济有关的专业，希望通过学习，了解更多国际贸易方面的知识。安妮以后想做一名中文老师，所以要选择国际中文教育专业。对他们来说，来到中国留学，一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Rất nhiều du học sinh nước ngoài trước khi đến Trung Quốc học tập đã nghĩ kỹ về hướng phát triển của bản thân. Có người hứng thú với kinh tế, hy vọng sau này làm việc trong công ty quốc tế; có người thích học y, dự định về nước làm bác sĩ; lại có người nhiệt huyết với giáo dục, muốn trở thành giáo viên. Trần Thiên Trung muốn chọn chuyên ngành liên quan đến kinh tế, hy vọng thông qua việc học để hiểu biết thêm về lĩnh vực thương mại quốc tế. Annie sau này muốn làm giáo viên tiếng Trung, vì vậy sẽ chọn chuyên ngành Giáo dục tiếng Trung quốc tế. Đối với họ, đến Trung Quốc du học, một mặt là để học ngôn ngữ và kiến thức, mặt khác cũng là để chuẩn bị cho công việc và cuộc sống sau này.",
+      "audio_dialogue": "1-7.mp3",
+      "audio_vocab": "1-8.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中希望以后从事什么方面的工作？",
+          "q_vn": "Trần Thiên Trung hy vọng sau này làm công việc liên quan đến lĩnh vực nào?",
+          "a_cn": "他想选择跟经济有关的专业，希望以后了解更多国际贸易方面的知识，在国际公司工作。",
+          "a_vn": "Anh ấy muốn chọn chuyên ngành liên quan đến kinh tế, hy vọng hiểu biết thêm về thương mại quốc tế để sau này làm việc trong công ty quốc tế."
+        },
+        {
+          "q_cn": "安妮为什么要选择国际中文教育专业？",
+          "q_vn": "Vì sao Annie lại chọn chuyên ngành Giáo dục tiếng Trung quốc tế?",
+          "a_cn": "因为她以后想做一名中文老师，所以要选择这个专业。",
+          "a_vn": "Vì sau này cô muốn làm giáo viên tiếng Trung, nên phải chọn chuyên ngành này."
+        },
+        {
+          "q_cn": "从这篇文章可以看出，外国学生来中国留学的目的是什么？",
+          "q_vn": "Qua bài viết này có thể thấy mục đích của du học sinh nước ngoài khi đến Trung Quốc du học là gì?",
+          "a_cn": "一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
+          "a_vn": "Một mặt là để học ngôn ngữ và kiến thức, mặt khác cũng là để chuẩn bị cho công việc và cuộc sống sau này."
+        }
+      ]
+    }
+  ]
+}

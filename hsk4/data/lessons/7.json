@@ -1,0 +1,1175 @@
+{
+  "vocab": [
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "pos": "dgt.",
+      "vn": "làm phiền, quấy rầy",
+      "examples": [
+        {
+          "cn": "不好意思，打扰您一下，请问洗手间在哪儿？",
+          "pinyin": "bù hǎoyìsi, dǎrǎo nín yíxià, qǐngwèn xǐshǒujiān zài nǎr?",
+          "vn": "Xin lỗi, làm phiền anh/chị một chút, cho hỏi nhà vệ sinh ở đâu ạ?"
+        },
+        {
+          "cn": "他正在开会，你最好别打扰他。",
+          "pinyin": "tā zhèngzài kāihuì, nǐ zuìhǎo bié dǎrǎo tā.",
+          "vn": "Anh ấy đang họp, tốt nhất bạn đừng làm phiền anh ấy."
+        },
+        {
+          "cn": "真不好意思，打扰你休息了。",
+          "pinyin": "zhēn bù hǎoyìsi, dǎrǎo nǐ xiūxi le.",
+          "vn": "Thật xin lỗi, đã làm phiền bạn nghỉ ngơi rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "pos": "dt.",
+      "vn": "thị trường, chợ",
+      "examples": [
+        {
+          "cn": "这个产品在市场上很受欢迎。",
+          "pinyin": "zhège chǎnpǐn zài shìchǎng shàng hěn shòu huānyíng.",
+          "vn": "Sản phẩm này rất được ưa chuộng trên thị trường."
+        },
+        {
+          "cn": "我周末喜欢去菜市场买新鲜的蔬菜。",
+          "pinyin": "wǒ zhōumò xǐhuan qù càishìchǎng mǎi xīnxiān de shūcài.",
+          "vn": "Cuối tuần tôi thích đi chợ mua rau tươi."
+        },
+        {
+          "cn": "最近市场竞争越来越激烈了。",
+          "pinyin": "zuìjìn shìchǎng jìngzhēng yuèláiyuè jīliè le.",
+          "vn": "Gần đây cạnh tranh trên thị trường ngày càng khốc liệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "调查",
+      "pinyin": "diàochá",
+      "pos": "dgt.",
+      "vn": "điều tra, khảo sát",
+      "examples": [
+        {
+          "cn": "公司打算做一个市场调查，了解客户的需求。",
+          "pinyin": "gōngsī dǎsuàn zuò yí ge shìchǎng diàochá, liǎojiě kèhù de xūqiú.",
+          "vn": "Công ty dự định làm một cuộc khảo sát thị trường để hiểu nhu cầu khách hàng."
+        },
+        {
+          "cn": "警察正在调查这起案件。",
+          "pinyin": "jǐngchá zhèngzài diàochá zhè qǐ ànjiàn.",
+          "vn": "Cảnh sát đang điều tra vụ án này."
+        },
+        {
+          "cn": "我们对一百个用户做了调查，结果挺有意思的。",
+          "pinyin": "wǒmen duì yìbǎi ge yònghù zuò le diàochá, jiéguǒ tǐng yǒuyìsi de.",
+          "vn": "Chúng tôi đã khảo sát một trăm người dùng, kết quả khá thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "计划",
+      "pinyin": "jìhuà",
+      "pos": "dt./dgt.",
+      "vn": "kế hoạch; lập kế hoạch",
+      "examples": [
+        {
+          "cn": "我计划暑假的时候去云南旅游。",
+          "pinyin": "wǒ jìhuà shǔjià de shíhou qù Yúnnán lǚyóu.",
+          "vn": "Tôi dự định nghỉ hè sẽ đi du lịch Vân Nam."
+        },
+        {
+          "cn": "这个计划听起来不错，我们试试吧。",
+          "pinyin": "zhège jìhuà tīngqǐlái búcuò, wǒmen shìshi ba.",
+          "vn": "Kế hoạch này nghe có vẻ hay, chúng ta thử xem."
+        },
+        {
+          "cn": "因为下雨，我们的计划被打乱了。",
+          "pinyin": "yīnwèi xiàyǔ, wǒmen de jìhuà bèi dǎluàn le.",
+          "vn": "Vì trời mưa nên kế hoạch của chúng tôi bị đảo lộn."
+        }
+      ]
+    },
+    {
+      "hanzi": "内容",
+      "pinyin": "nèiróng",
+      "pos": "dt.",
+      "vn": "nội dung",
+      "examples": [
+        {
+          "cn": "这本书的内容很丰富，值得一看。",
+          "pinyin": "zhè běn shū de nèiróng hěn fēngfù, zhídé yí kàn.",
+          "vn": "Nội dung của cuốn sách này rất phong phú, đáng để đọc."
+        },
+        {
+          "cn": "你能把报告的主要内容讲一下吗？",
+          "pinyin": "nǐ néng bǎ bàogào de zhǔyào nèiróng jiǎng yíxià ma?",
+          "vn": "Bạn có thể trình bày nội dung chính của báo cáo không?"
+        },
+        {
+          "cn": "这部电影的内容太无聊了，我看到一半就睡着了。",
+          "pinyin": "zhè bù diànyǐng de nèiróng tài wúliáo le, wǒ kàndào yíbàn jiù shuìzháo le.",
+          "vn": "Nội dung bộ phim này quá nhàm chán, tôi xem đến nửa chừng đã ngủ mất rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "改",
+      "pinyin": "gǎi",
+      "pos": "dgt.",
+      "vn": "sửa, thay đổi",
+      "examples": [
+        {
+          "cn": "这篇文章有几个地方需要改一下。",
+          "pinyin": "zhè piān wénzhāng yǒu jǐ ge dìfang xūyào gǎi yíxià.",
+          "vn": "Bài viết này có mấy chỗ cần sửa lại."
+        },
+        {
+          "cn": "我已经把错误的地方都改好了。",
+          "pinyin": "wǒ yǐjīng bǎ cuòwù de dìfang dōu gǎihǎo le.",
+          "vn": "Tôi đã sửa xong hết những chỗ sai rồi."
+        },
+        {
+          "cn": "他下定决心要改掉熬夜的坏习惯。",
+          "pinyin": "tā xiàdìng juéxīn yào gǎidiào áoyè de huài xíguàn.",
+          "vn": "Anh ấy quyết tâm sửa bỏ thói quen xấu thức khuya."
+        }
+      ]
+    },
+    {
+      "hanzi": "细心",
+      "pinyin": "xìxīn",
+      "pos": "tt.",
+      "vn": "cẩn thận, tỉ mỉ",
+      "examples": [
+        {
+          "cn": "她做事一向很细心，很少出错。",
+          "pinyin": "tā zuòshì yíxiàng hěn xìxīn, hěn shǎo chūcuò.",
+          "vn": "Cô ấy làm việc luôn rất cẩn thận, hiếm khi sai sót."
+        },
+        {
+          "cn": "护士对病人非常细心，照顾得很周到。",
+          "pinyin": "hùshi duì bìngrén fēicháng xìxīn, zhàogù de hěn zhōudào.",
+          "vn": "Y tá rất tỉ mỉ với bệnh nhân, chăm sóc rất chu đáo."
+        },
+        {
+          "cn": "这份工作需要细心的人才能做好。",
+          "pinyin": "zhè fèn gōngzuò xūyào xìxīn de rén cái néng zuòhǎo.",
+          "vn": "Công việc này cần người cẩn thận mới làm tốt được."
+        }
+      ]
+    },
+    {
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "pos": "dt.",
+      "vn": "khách hàng",
+      "examples": [
+        {
+          "cn": "我今天下午要跟一个重要客户见面。",
+          "pinyin": "wǒ jīntiān xiàwǔ yào gēn yí ge zhòngyào kèhù jiànmiàn.",
+          "vn": "Chiều nay tôi phải gặp một khách hàng quan trọng."
+        },
+        {
+          "cn": "我们公司非常重视客户的意见。",
+          "pinyin": "wǒmen gōngsī fēicháng zhòngshì kèhù de yìjiàn.",
+          "vn": "Công ty chúng tôi rất coi trọng ý kiến của khách hàng."
+        },
+        {
+          "cn": "这家店的老客户特别多，生意一直很好。",
+          "pinyin": "zhè jiā diàn de lǎo kèhù tèbié duō, shēngyi yìzhí hěn hǎo.",
+          "vn": "Cửa hàng này có rất nhiều khách quen, việc kinh doanh luôn tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": "tt./phó.",
+      "vn": "thực sự, chân chính",
+      "examples": [
+        {
+          "cn": "他才是我真正的朋友，一直在我困难的时候帮我。",
+          "pinyin": "tā cái shì wǒ zhēnzhèng de péngyou, yìzhí zài wǒ kùnnan de shíhou bāng wǒ.",
+          "vn": "Anh ấy mới thực sự là bạn tôi, luôn giúp tôi lúc khó khăn."
+        },
+        {
+          "cn": "我现在才真正明白这句话的意思。",
+          "pinyin": "wǒ xiànzài cái zhēnzhèng míngbai zhè jù huà de yìsi.",
+          "vn": "Bây giờ tôi mới thực sự hiểu ý nghĩa của câu nói này."
+        },
+        {
+          "cn": "这才是真正的中国味道。",
+          "pinyin": "zhè cái shì zhēnzhèng de Zhōngguó wèidao.",
+          "vn": "Đây mới chính là hương vị Trung Quốc thực thụ."
+        }
+      ]
+    },
+    {
+      "hanzi": "想法",
+      "pinyin": "xiǎngfǎ",
+      "pos": "dt.",
+      "vn": "ý kiến, suy nghĩ",
+      "examples": [
+        {
+          "cn": "我对这件事有一个不一样的想法。",
+          "pinyin": "wǒ duì zhè jiàn shì yǒu yí ge bù yíyàng de xiǎngfǎ.",
+          "vn": "Tôi có một suy nghĩ khác về chuyện này."
+        },
+        {
+          "cn": "你能说说你的想法吗？",
+          "pinyin": "nǐ néng shuōshuo nǐ de xiǎngfǎ ma?",
+          "vn": "Bạn có thể nói ra suy nghĩ của mình không?"
+        },
+        {
+          "cn": "他的想法总是跟别人不太一样，挺有创意的。",
+          "pinyin": "tā de xiǎngfǎ zǒngshì gēn biéren bú tài yíyàng, tǐng yǒu chuàngyì de.",
+          "vn": "Suy nghĩ của anh ấy luôn khác người khác, khá sáng tạo."
+        }
+      ]
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rènwù",
+      "pos": "dt.",
+      "vn": "nhiệm vụ",
+      "examples": [
+        {
+          "cn": "老板给我安排了一个新任务。",
+          "pinyin": "lǎobǎn gěi wǒ ānpái le yí ge xīn rènwù.",
+          "vn": "Sếp đã giao cho tôi một nhiệm vụ mới."
+        },
+        {
+          "cn": "这次的任务很难，但是我们一定能完成。",
+          "pinyin": "zhè cì de rènwù hěn nán, dànshì wǒmen yídìng néng wánchéng.",
+          "vn": "Nhiệm vụ lần này rất khó, nhưng chúng tôi nhất định hoàn thành được."
+        },
+        {
+          "cn": "我终于把这个月的任务完成了，可以放松一下了。",
+          "pinyin": "wǒ zhōngyú bǎ zhège yuè de rènwù wánchéng le, kěyǐ fàngsōng yíxià le.",
+          "vn": "Cuối cùng tôi cũng hoàn thành nhiệm vụ tháng này, có thể thư giãn một chút rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jíshí",
+      "pos": "phó./tt.",
+      "vn": "kịp thời",
+      "examples": [
+        {
+          "cn": "多亏了你及时提醒，不然我就迟到了。",
+          "pinyin": "duōkuī le nǐ jíshí tíxǐng, bùrán wǒ jiù chídào le.",
+          "vn": "May nhờ bạn nhắc nhở kịp thời, không thì tôi đã trễ rồi."
+        },
+        {
+          "cn": "医生及时赶到，救了病人一命。",
+          "pinyin": "yīshēng jíshí gǎndào, jiù le bìngrén yí mìng.",
+          "vn": "Bác sĩ đến kịp thời, đã cứu sống bệnh nhân."
+        },
+        {
+          "cn": "有问题要及时反馈给我们，别拖着。",
+          "pinyin": "yǒu wèntí yào jíshí fǎnkuì gěi wǒmen, bié tuōzhe.",
+          "vn": "Có vấn đề gì phải phản hồi kịp thời cho chúng tôi, đừng trì hoãn."
+        }
+      ]
+    },
+    {
+      "hanzi": "出差",
+      "pinyin": "chūchāi",
+      "pos": "dgt.",
+      "vn": "đi công tác",
+      "examples": [
+        {
+          "cn": "我下周要去上海出差。",
+          "pinyin": "wǒ xiàzhōu yào qù Shànghǎi chūchāi.",
+          "vn": "Tuần sau tôi phải đi công tác Thượng Hải."
+        },
+        {
+          "cn": "他经常出差，一个月在家待不了几天。",
+          "pinyin": "tā jīngcháng chūchāi, yí ge yuè zài jiā dāibuliǎo jǐ tiān.",
+          "vn": "Anh ấy thường xuyên đi công tác, một tháng ở nhà không được mấy ngày."
+        },
+        {
+          "cn": "出差的时候别忘了带充电器。",
+          "pinyin": "chūchāi de shíhou bié wàng le dài chōngdiànqì.",
+          "vn": "Lúc đi công tác đừng quên mang theo sạc điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "pos": "dt.",
+      "vn": "kinh nghiệm",
+      "examples": [
+        {
+          "cn": "这位老师教学经验很丰富。",
+          "pinyin": "zhè wèi lǎoshī jiàoxué jīngyàn hěn fēngfù.",
+          "vn": "Giáo viên này có kinh nghiệm giảng dạy rất phong phú."
+        },
+        {
+          "cn": "没关系，失败也是一种经验。",
+          "pinyin": "méiguānxi, shībài yě shì yì zhǒng jīngyàn.",
+          "vn": "Không sao, thất bại cũng là một loại kinh nghiệm."
+        },
+        {
+          "cn": "找工作的时候，经验比学历更重要。",
+          "pinyin": "zhǎo gōngzuò de shíhou, jīngyàn bǐ xuélì gèng zhòngyào.",
+          "vn": "Khi tìm việc, kinh nghiệm quan trọng hơn bằng cấp."
+        }
+      ]
+    },
+    {
+      "hanzi": "采访",
+      "pinyin": "cǎifǎng",
+      "pos": "dgt.",
+      "vn": "phỏng vấn",
+      "examples": [
+        {
+          "cn": "记者正在采访一位获奖的运动员。",
+          "pinyin": "jìzhě zhèngzài cǎifǎng yí wèi huòjiǎng de yùndòngyuán.",
+          "vn": "Phóng viên đang phỏng vấn một vận động viên đoạt giải."
+        },
+        {
+          "cn": "明天电视台要来公司采访我们的经理。",
+          "pinyin": "míngtiān diànshìtái yào lái gōngsī cǎifǎng wǒmen de jīnglǐ.",
+          "vn": "Ngày mai đài truyền hình sẽ đến công ty phỏng vấn giám đốc của chúng tôi."
+        },
+        {
+          "cn": "这次采访让我了解了很多以前不知道的事情。",
+          "pinyin": "zhè cì cǎifǎng ràng wǒ liǎojiě le hěn duō yǐqián bù zhīdào de shìqing.",
+          "vn": "Lần phỏng vấn này giúp tôi hiểu được nhiều điều mà trước đây không biết."
+        }
+      ]
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "pos": "dt.",
+      "vn": "sản phẩm",
+      "examples": [
+        {
+          "cn": "我们公司新出的产品卖得特别好。",
+          "pinyin": "wǒmen gōngsī xīn chū de chǎnpǐn mài de tèbié hǎo.",
+          "vn": "Sản phẩm mới ra của công ty chúng tôi bán rất chạy."
+        },
+        {
+          "cn": "这款产品质量不错，价格也合理。",
+          "pinyin": "zhè kuǎn chǎnpǐn zhìliàng búcuò, jiàgé yě hélǐ.",
+          "vn": "Sản phẩm này chất lượng tốt, giá cả cũng hợp lý."
+        },
+        {
+          "cn": "他们正在开发一种新产品。",
+          "pinyin": "tāmen zhèngzài kāifā yì zhǒng xīn chǎnpǐn.",
+          "vn": "Họ đang phát triển một loại sản phẩm mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "pos": "dt.",
+      "vn": "quan điểm, cách nhìn",
+      "examples": [
+        {
+          "cn": "你对这件事有什么看法？",
+          "pinyin": "nǐ duì zhè jiàn shì yǒu shénme kànfǎ?",
+          "vn": "Bạn có quan điểm gì về chuyện này?"
+        },
+        {
+          "cn": "每个人的看法不一样，我们可以听听大家的意见。",
+          "pinyin": "měi ge rén de kànfǎ bù yíyàng, wǒmen kěyǐ tīngting dàjiā de yìjiàn.",
+          "vn": "Quan điểm mỗi người mỗi khác, chúng ta có thể lắng nghe ý kiến mọi người."
+        },
+        {
+          "cn": "经过这次经历，我对生活有了新的看法。",
+          "pinyin": "jīngguò zhè cì jīnglì, wǒ duì shēnghuó yǒu le xīn de kànfǎ.",
+          "vn": "Qua trải nghiệm lần này, tôi đã có cách nhìn mới về cuộc sống."
+        }
+      ]
+    },
+    {
+      "hanzi": "提前",
+      "pinyin": "tíqián",
+      "pos": "dgt.",
+      "vn": "làm trước, tiến hành sớm",
+      "examples": [
+        {
+          "cn": "飞机提前了半个小时起飞。",
+          "pinyin": "fēijī tíqián le bàn ge xiǎoshí qǐfēi.",
+          "vn": "Máy bay cất cánh sớm nửa tiếng."
+        },
+        {
+          "cn": "考试要提前十分钟到教室。",
+          "pinyin": "kǎoshì yào tíqián shí fēnzhōng dào jiàoshì.",
+          "vn": "Thi cử phải đến phòng học sớm mười phút."
+        },
+        {
+          "cn": "我们最好提前订票，不然可能买不到了。",
+          "pinyin": "wǒmen zuìhǎo tíqián dìng piào, bùrán kěnéng mǎibudào le.",
+          "vn": "Chúng ta tốt nhất nên đặt vé trước, không thì có thể không mua được."
+        }
+      ]
+    },
+    {
+      "hanzi": "便于",
+      "pinyin": "biànyú",
+      "pos": "dgt.",
+      "vn": "thuận tiện cho",
+      "examples": [
+        {
+          "cn": "请把资料整理好，便于大家查看。",
+          "pinyin": "qǐng bǎ zīliào zhěnglǐhǎo, biànyú dàjiā chákàn.",
+          "vn": "Xin hãy sắp xếp tài liệu cho gọn, để mọi người tiện xem."
+        },
+        {
+          "cn": "这种设计便于用户操作。",
+          "pinyin": "zhè zhǒng shèjì biànyú yònghù cāozuò.",
+          "vn": "Thiết kế kiểu này thuận tiện cho người dùng thao tác."
+        },
+        {
+          "cn": "为了便于联系，请留下你的手机号码。",
+          "pinyin": "wèile biànyú liánxì, qǐng liúxià nǐ de shǒujī hàomǎ.",
+          "vn": "Để tiện liên lạc, xin để lại số điện thoại của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "pos": "liên.",
+      "vn": "đã như vậy thì, bởi vì",
+      "examples": [
+        {
+          "cn": "既然你已经决定了，我就不再劝你了。",
+          "pinyin": "jìrán nǐ yǐjīng juédìng le, wǒ jiù bú zài quàn nǐ le.",
+          "vn": "Đã như vậy là bạn quyết định rồi, tôi sẽ không khuyên bạn nữa."
+        },
+        {
+          "cn": "既然下雨了，我们就改天再去吧。",
+          "pinyin": "jìrán xiàyǔ le, wǒmen jiù gǎitiān zài qù ba.",
+          "vn": "Đã mưa rồi thì chúng ta đổi ngày khác đi vậy."
+        },
+        {
+          "cn": "既然大家都同意，那就这么定了。",
+          "pinyin": "jìrán dàjiā dōu tóngyì, nà jiù zhème dìng le.",
+          "vn": "Mọi người đã đồng ý rồi thì cứ quyết định như vậy nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "pos": "dgt.",
+      "vn": "bàn bạc, nói chuyện",
+      "examples": [
+        {
+          "cn": "我们找个时间好好谈谈吧。",
+          "pinyin": "wǒmen zhǎo ge shíjiān hǎohǎo tántan ba.",
+          "vn": "Chúng ta tìm thời gian nói chuyện kỹ một chút đi."
+        },
+        {
+          "cn": "他正在和客户谈一个大项目。",
+          "pinyin": "tā zhèngzài hé kèhù tán yí ge dà xiàngmù.",
+          "vn": "Anh ấy đang bàn bạc với khách hàng về một dự án lớn."
+        },
+        {
+          "cn": "这个问题不太好谈，我们先放一放吧。",
+          "pinyin": "zhège wèntí bú tài hǎo tán, wǒmen xiān fàng yi fàng ba.",
+          "vn": "Vấn đề này khó bàn, chúng ta tạm gác lại đã."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "pos": "lượng.",
+      "vn": "khoản (dùng cho tiền bạc, tài khoản...)",
+      "examples": [
+        {
+          "cn": "公司这个月签了一笔大生意。",
+          "pinyin": "gōngsī zhège yuè qiān le yì bǐ dà shēngyi.",
+          "vn": "Tháng này công ty đã ký được một khoản làm ăn lớn."
+        },
+        {
+          "cn": "他从银行取了一笔钱。",
+          "pinyin": "tā cóng yínháng qǔ le yì bǐ qián.",
+          "vn": "Anh ấy đã rút một khoản tiền từ ngân hàng."
+        },
+        {
+          "cn": "这笔账我还没算清楚。",
+          "pinyin": "zhè bǐ zhàng wǒ hái méi suàn qīngchu.",
+          "vn": "Khoản tiền này tôi vẫn chưa tính rõ ràng."
+        }
+      ]
+    },
+    {
+      "hanzi": "生意",
+      "pinyin": "shēngyi",
+      "pos": "dt.",
+      "vn": "công việc kinh doanh, buôn bán",
+      "examples": [
+        {
+          "cn": "他的生意做得越来越大了。",
+          "pinyin": "tā de shēngyi zuò de yuèláiyuè dà le.",
+          "vn": "Công việc kinh doanh của anh ấy ngày càng lớn mạnh."
+        },
+        {
+          "cn": "最近生意不太好，店里客人很少。",
+          "pinyin": "zuìjìn shēngyi bú tài hǎo, diàn lǐ kèrén hěn shǎo.",
+          "vn": "Dạo này buôn bán không tốt lắm, khách ở cửa hàng rất ít."
+        },
+        {
+          "cn": "她辞职以后自己开始做生意了。",
+          "pinyin": "tā cízhí yǐhòu zìjǐ kāishǐ zuò shēngyi le.",
+          "vn": "Sau khi nghỉ việc, cô ấy bắt đầu tự kinh doanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "困难",
+      "pinyin": "kùnnan",
+      "pos": "dt./tt.",
+      "vn": "khó khăn",
+      "examples": [
+        {
+          "cn": "我们遇到了一些困难，但一定能克服。",
+          "pinyin": "wǒmen yùdào le yìxiē kùnnan, dàn yídìng néng kèfú.",
+          "vn": "Chúng tôi gặp phải một số khó khăn, nhưng nhất định sẽ vượt qua được."
+        },
+        {
+          "cn": "这道题对我来说有点困难。",
+          "pinyin": "zhè dào tí duì wǒ láishuō yǒudiǎn kùnnan.",
+          "vn": "Bài này đối với tôi hơi khó."
+        },
+        {
+          "cn": "家里经济困难，他从小就很懂事。",
+          "pinyin": "jiā lǐ jīngjì kùnnan, tā cóngxiǎo jiù hěn dǒngshì.",
+          "vn": "Kinh tế gia đình khó khăn, anh ấy từ nhỏ đã rất hiểu chuyện."
+        }
+      ]
+    },
+    {
+      "hanzi": "优点",
+      "pinyin": "yōudiǎn",
+      "pos": "dt.",
+      "vn": "ưu điểm",
+      "examples": [
+        {
+          "cn": "她的优点是做事很认真。",
+          "pinyin": "tā de yōudiǎn shì zuòshì hěn rènzhēn.",
+          "vn": "Ưu điểm của cô ấy là làm việc rất nghiêm túc."
+        },
+        {
+          "cn": "这种材料的优点是又轻又结实。",
+          "pinyin": "zhè zhǒng cáiliào de yōudiǎn shì yòu qīng yòu jiēshi.",
+          "vn": "Ưu điểm của loại vật liệu này là vừa nhẹ vừa chắc chắn."
+        },
+        {
+          "cn": "每个人都有自己的优点，不用跟别人比。",
+          "pinyin": "měi ge rén dōu yǒu zìjǐ de yōudiǎn, búyòng gēn biéren bǐ.",
+          "vn": "Mỗi người đều có ưu điểm riêng, không cần so sánh với người khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "缺点",
+      "pinyin": "quēdiǎn",
+      "pos": "dt.",
+      "vn": "khuyết điểm, nhược điểm",
+      "examples": [
+        {
+          "cn": "每个人都有缺点，不用太在意。",
+          "pinyin": "měi ge rén dōu yǒu quēdiǎn, búyòng tài zàiyì.",
+          "vn": "Ai cũng có khuyết điểm, không cần để tâm quá."
+        },
+        {
+          "cn": "这个计划有一个明显的缺点，就是花费太高。",
+          "pinyin": "zhège jìhuà yǒu yí ge míngxiǎn de quēdiǎn, jiùshì huāfèi tài gāo.",
+          "vn": "Kế hoạch này có một khuyết điểm rõ ràng, đó là chi phí quá cao."
+        },
+        {
+          "cn": "他最大的缺点是太固执了。",
+          "pinyin": "tā zuìdà de quēdiǎn shì tài gùzhí le.",
+          "vn": "Khuyết điểm lớn nhất của anh ấy là quá cố chấp."
+        }
+      ]
+    },
+    {
+      "hanzi": "实际",
+      "pinyin": "shíjì",
+      "pos": "tt./dt.",
+      "vn": "thực tế",
+      "examples": [
+        {
+          "cn": "这个计划听起来不错，但不太实际。",
+          "pinyin": "zhège jìhuà tīngqǐlái búcuò, dàn bú tài shíjì.",
+          "vn": "Kế hoạch này nghe có vẻ hay, nhưng không thực tế lắm."
+        },
+        {
+          "cn": "我们要根据实际情况来调整计划。",
+          "pinyin": "wǒmen yào gēnjù shíjì qíngkuàng lái tiáozhěng jìhuà.",
+          "vn": "Chúng ta phải điều chỉnh kế hoạch theo tình hình thực tế."
+        },
+        {
+          "cn": "他看起来很年轻，实际已经四十岁了。",
+          "pinyin": "tā kànqǐlái hěn niánqīng, shíjì yǐjīng sìshí suì le.",
+          "vn": "Anh ấy trông còn trẻ, thực tế đã bốn mươi tuổi rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "效果",
+      "pinyin": "xiàoguǒ",
+      "pos": "dt.",
+      "vn": "hiệu quả",
+      "examples": [
+        {
+          "cn": "这种药的效果很明显，吃了两天就好多了。",
+          "pinyin": "zhè zhǒng yào de xiàoguǒ hěn míngxiǎn, chī le liǎng tiān jiù hǎo duō le.",
+          "vn": "Loại thuốc này hiệu quả rất rõ, uống hai ngày đã đỡ nhiều rồi."
+        },
+        {
+          "cn": "广告效果不太好，没带来多少客户。",
+          "pinyin": "guǎnggào xiàoguǒ bú tài hǎo, méi dàilái duōshǎo kèhù.",
+          "vn": "Hiệu quả quảng cáo không tốt lắm, không mang lại nhiều khách hàng."
+        },
+        {
+          "cn": "新方法试了一下，效果比以前好多了。",
+          "pinyin": "xīn fāngfǎ shì le yíxià, xiàoguǒ bǐ yǐqián hǎo duō le.",
+          "vn": "Thử phương pháp mới, hiệu quả tốt hơn trước nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "dt.",
+      "vn": "điểm",
+      "examples": [
+        {
+          "cn": "你说的这个点很重要，我记下来了。",
+          "pinyin": "nǐ shuō de zhège diǎn hěn zhòngyào, wǒ jìxiàlái le.",
+          "vn": "Điểm bạn nói rất quan trọng, tôi đã ghi lại rồi."
+        },
+        {
+          "cn": "这篇报告有几个重点需要再强调一下。",
+          "pinyin": "zhè piān bàogào yǒu jǐ ge zhòngdiǎn xūyào zài qiángdiào yíxià.",
+          "vn": "Bản báo cáo này có mấy điểm trọng tâm cần nhấn mạnh thêm."
+        },
+        {
+          "cn": "我觉得他说得有道理，特别是最后那一点。",
+          "pinyin": "wǒ juéde tā shuō de yǒu dàolǐ, tèbié shì zuìhòu nà yì diǎn.",
+          "vn": "Tôi thấy anh ấy nói có lý, đặc biệt là điểm cuối cùng đó."
+        }
+      ]
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "pos": "phó.",
+      "vn": "ngay lập tức, bỗng nhiên",
+      "examples": [
+        {
+          "cn": "他一下愣住了，不知道该说什么。",
+          "pinyin": "tā yíxià lèngzhù le, bù zhīdào gāi shuō shénme.",
+          "vn": "Anh ấy bỗng sững người, không biết nên nói gì."
+        },
+        {
+          "cn": "听到这个消息，她一下哭了出来。",
+          "pinyin": "tīngdào zhège xiāoxi, tā yíxià kū le chūlái.",
+          "vn": "Nghe tin này, cô ấy bỗng bật khóc."
+        },
+        {
+          "cn": "天气一下冷了下来，大家都穿上了外套。",
+          "pinyin": "tiānqì yíxià lěng le xiàlái, dàjiā dōu chuānshàng le wàitào.",
+          "vn": "Thời tiết bỗng trở lạnh, mọi người đều khoác thêm áo khoác."
+        }
+      ]
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "pos": "lượng.",
+      "vn": "phần, bản (dùng để chỉ phần, bản, bộ...)",
+      "examples": [
+        {
+          "cn": "请给我一份报纸。",
+          "pinyin": "qǐng gěi wǒ yí fèn bàozhǐ.",
+          "vn": "Cho tôi một tờ báo."
+        },
+        {
+          "cn": "这份报告你看完了吗？",
+          "pinyin": "zhè fèn bàogào nǐ kànwán le ma?",
+          "vn": "Bản báo cáo này bạn xem xong chưa?"
+        },
+        {
+          "cn": "我想点一份炒饭和一份汤。",
+          "pinyin": "wǒ xiǎng diǎn yí fèn chǎofàn hé yí fèn tāng.",
+          "vn": "Tôi muốn gọi một phần cơm rang và một phần canh."
+        }
+      ]
+    },
+    {
+      "hanzi": "积累",
+      "pinyin": "jīlěi",
+      "pos": "dgt.",
+      "vn": "tích lũy",
+      "examples": [
+        {
+          "cn": "学习语言需要慢慢积累词汇量。",
+          "pinyin": "xuéxí yǔyán xūyào mànmàn jīlěi cíhuìliàng.",
+          "vn": "Học ngôn ngữ cần tích lũy dần dần vốn từ vựng."
+        },
+        {
+          "cn": "他工作多年，积累了不少经验。",
+          "pinyin": "tā gōngzuò duō nián, jīlěi le bùshǎo jīngyàn.",
+          "vn": "Anh ấy làm việc nhiều năm, đã tích lũy không ít kinh nghiệm."
+        },
+        {
+          "cn": "这些问题都是长期积累下来的，不是一天造成的。",
+          "pinyin": "zhèxiē wèntí dōu shì chángqī jīlěi xiàlái de, búshì yì tiān zàochéng de.",
+          "vn": "Những vấn đề này đều do tích lũy lâu dài, không phải do một ngày mà thành."
+        }
+      ]
+    },
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "pos": "dgt.",
+      "vn": "khiến cho, làm cho",
+      "examples": [
+        {
+          "cn": "这件事使我明白了很多道理。",
+          "pinyin": "zhè jiàn shì shǐ wǒ míngbai le hěn duō dàolǐ.",
+          "vn": "Chuyện này khiến tôi hiểu ra được nhiều đạo lý."
+        },
+        {
+          "cn": "他的鼓励使我有了继续努力的勇气。",
+          "pinyin": "tā de gǔlì shǐ wǒ yǒu le jìxù nǔlì de yǒngqì.",
+          "vn": "Sự động viên của anh ấy khiến tôi có dũng khí tiếp tục cố gắng."
+        },
+        {
+          "cn": "这种新技术能使生产效率大大提高。",
+          "pinyin": "zhè zhǒng xīn jìshù néng shǐ shēngchǎn xiàolǜ dàdà tígāo.",
+          "vn": "Công nghệ mới này có thể khiến hiệu suất sản xuất tăng lên đáng kể."
+        }
+      ]
+    },
+    {
+      "hanzi": "进入",
+      "pinyin": "jìnrù",
+      "pos": "dgt.",
+      "vn": "tiến vào, bước vào",
+      "examples": [
+        {
+          "cn": "毕业以后他就进入了一家大公司工作。",
+          "pinyin": "bìyè yǐhòu tā jiù jìnrù le yì jiā dà gōngsī gōngzuò.",
+          "vn": "Sau khi tốt nghiệp, anh ấy đã vào làm việc tại một công ty lớn."
+        },
+        {
+          "cn": "我们已经正式进入冬天了。",
+          "pinyin": "wǒmen yǐjīng zhèngshì jìnrù dōngtiān le.",
+          "vn": "Chúng ta đã chính thức bước vào mùa đông."
+        },
+        {
+          "cn": "请大家把手机静音，比赛马上就要进入第二轮了。",
+          "pinyin": "qǐng dàjiā bǎ shǒujī jìngyīn, bǐsài mǎshàng jiù yào jìnrù dì èr lún le.",
+          "vn": "Mời mọi người tắt chuông điện thoại, trận đấu sắp bước vào vòng hai rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "社会",
+      "pinyin": "shèhuì",
+      "pos": "dt.",
+      "vn": "xã hội",
+      "examples": [
+        {
+          "cn": "我们要努力做一个对社会有用的人。",
+          "pinyin": "wǒmen yào nǔlì zuò yí ge duì shèhuì yǒuyòng de rén.",
+          "vn": "Chúng ta phải cố gắng trở thành người có ích cho xã hội."
+        },
+        {
+          "cn": "现在社会发展得很快，变化很大。",
+          "pinyin": "xiànzài shèhuì fāzhǎn de hěn kuài, biànhuà hěn dà.",
+          "vn": "Xã hội hiện nay phát triển rất nhanh, thay đổi rất lớn."
+        },
+        {
+          "cn": "刚进入社会的年轻人往往缺少经验。",
+          "pinyin": "gāng jìnrù shèhuì de niánqīngrén wǎngwǎng quēshǎo jīngyàn.",
+          "vn": "Những người trẻ mới bước vào xã hội thường thiếu kinh nghiệm."
+        }
+      ]
+    },
+    {
+      "hanzi": "管理",
+      "pinyin": "guǎnlǐ",
+      "pos": "dgt.",
+      "vn": "quản lý",
+      "examples": [
+        {
+          "cn": "他负责管理公司的财务。",
+          "pinyin": "tā fùzé guǎnlǐ gōngsī de cáiwù.",
+          "vn": "Anh ấy phụ trách quản lý tài chính của công ty."
+        },
+        {
+          "cn": "这个小区的管理做得不错，很安全。",
+          "pinyin": "zhège xiǎoqū de guǎnlǐ zuò de búcuò, hěn ānquán.",
+          "vn": "Khu dân cư này quản lý khá tốt, rất an toàn."
+        },
+        {
+          "cn": "她工作能力强，很快就被提升为管理人员。",
+          "pinyin": "tā gōngzuò nénglì qiáng, hěn kuài jiù bèi tíshēng wéi guǎnlǐ rényuán.",
+          "vn": "Năng lực làm việc của cô ấy mạnh, chẳng mấy chốc đã được thăng chức làm quản lý."
+        }
+      ]
+    },
+    {
+      "hanzi": "基础",
+      "pinyin": "jīchǔ",
+      "pos": "dt.",
+      "vn": "nền tảng, cơ sở",
+      "examples": [
+        {
+          "cn": "打好基础对学习来说非常重要。",
+          "pinyin": "dǎhǎo jīchǔ duì xuéxí láishuō fēicháng zhòngyào.",
+          "vn": "Xây dựng nền tảng vững chắc rất quan trọng đối với việc học."
+        },
+        {
+          "cn": "他的英语基础很好，学起来很快。",
+          "pinyin": "tā de Yīngyǔ jīchǔ hěn hǎo, xué qǐlái hěn kuài.",
+          "vn": "Nền tảng tiếng Anh của anh ấy rất tốt, học rất nhanh."
+        },
+        {
+          "cn": "信任是朋友关系的基础。",
+          "pinyin": "xìnrèn shì péngyou guānxì de jīchǔ.",
+          "vn": "Sự tin tưởng là nền tảng của mối quan hệ bạn bè."
+        }
+      ]
+    },
+    {
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "pos": "dt.",
+      "vn": "năng lực",
+      "examples": [
+        {
+          "cn": "他的工作能力很强，经理很信任他。",
+          "pinyin": "tā de gōngzuò nénglì hěn qiáng, jīnglǐ hěn xìnrèn tā.",
+          "vn": "Năng lực làm việc của anh ấy rất mạnh, giám đốc rất tin tưởng anh ấy."
+        },
+        {
+          "cn": "这家公司很看重应聘者的沟通能力。",
+          "pinyin": "zhè jiā gōngsī hěn kànzhòng yìngpìnzhě de gōutōng nénglì.",
+          "vn": "Công ty này rất coi trọng khả năng giao tiếp của ứng viên."
+        },
+        {
+          "cn": "多参加这样的活动可以锻炼你的能力。",
+          "pinyin": "duō cānjiā zhèyàng de huódòng kěyǐ duànliàn nǐ de nénglì.",
+          "vn": "Tham gia nhiều hoạt động như vậy có thể rèn luyện năng lực của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "今后",
+      "pinyin": "jīnhòu",
+      "pos": "dt.",
+      "vn": "từ nay về sau, tương lai",
+      "examples": [
+        {
+          "cn": "今后我会更加努力工作。",
+          "pinyin": "jīnhòu wǒ huì gèngjiā nǔlì gōngzuò.",
+          "vn": "Từ nay về sau tôi sẽ làm việc chăm chỉ hơn."
+        },
+        {
+          "cn": "希望大家今后多多关照。",
+          "pinyin": "xīwàng dàjiā jīnhòu duōduō guānzhào.",
+          "vn": "Mong mọi người từ nay về sau chiếu cố nhiều."
+        },
+        {
+          "cn": "今后遇到问题要及时跟我说。",
+          "pinyin": "jīnhòu yùdào wèntí yào jíshí gēn wǒ shuō.",
+          "vn": "Về sau gặp vấn đề gì phải nói với tôi kịp thời."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式\"在……方面\"",
+      "explanation_vn": "Cấu trúc cố định \"在……方面\" (về mặt...) dùng để giới hạn phạm vi hoặc lĩnh vực đang bàn luận. Cấu trúc: 在 + lĩnh vực + 方面, + nhận xét/nội dung (在...方面 = về mặt..., trong lĩnh vực...); giữa 在 và 方面 là một danh từ/cụm danh từ chỉ lĩnh vực (学习, 生活, 内容, 价格, 时间安排...). Thường đứng ở ĐẦU câu hoặc ngay sau chủ ngữ, hay dùng khi nhận xét/so sánh từng mặt một. Lỗi hay gặp: đặt 方面 ngay sau 在 mà thiếu danh từ ở giữa (sai: 在方面学习，他进步很大; đúng: 在学习方面，他进步很大).",
+      "examples": [
+        {
+          "cn": "在内容方面，您觉得有需要改的吗？",
+          "pinyin": "",
+          "vn": "Về mặt nội dung, chị thấy có cần sửa gì không?"
+        },
+        {
+          "cn": "在时间安排方面，你可以再想一想。",
+          "pinyin": "",
+          "vn": "Về mặt sắp xếp thời gian, bạn có thể suy nghĩ thêm."
+        },
+        {
+          "cn": "他才来中国两个月，在生活方面，还不太习惯。",
+          "pinyin": "",
+          "vn": "Anh ấy mới đến Trung Quốc được hai tháng, về mặt sinh hoạt, vẫn chưa quen lắm."
+        }
+      ]
+    },
+    {
+      "title": "因果复句\"既然……，就……\"",
+      "explanation_vn": "Câu phức nhân quả \"既然……，就……\" (đã như vậy thì...): vế trước nêu tiền đề, vế sau nêu kết luận được suy ra từ tiền đề đó. Cấu trúc: 既然 + tiền đề (sự thật đã rõ), (CN) + 就 + kết luận/đề nghị (vế sau hay có 就...吧/就不要...了/就要...). Phân biệt 既然 với 因为 (vì nêu nguyên nhân → kết quả) và với 要是 (giả thiết, chưa chắc xảy ra): 既然 nêu một điều ĐÃ XÁC ĐỊNH, cả hai bên đều biết rồi, rồi suy ra kết luận/lời khuyên dựa trên điều đó.",
+      "examples": [
+        {
+          "cn": "既然出差时间不长，就要安排好时间，多获得有用的信息。",
+          "pinyin": "",
+          "vn": "Đã đi công tác không lâu thì phải sắp xếp thời gian tốt, thu thập nhiều thông tin hữu ích."
+        },
+        {
+          "cn": "既然大家都同意，我们就这么做吧。",
+          "pinyin": "",
+          "vn": "Đã mọi người đều đồng ý thì chúng ta cứ làm như vậy đi."
+        },
+        {
+          "cn": "既然你们已经决定了，就不要再改了。",
+          "pinyin": "",
+          "vn": "Đã các bạn quyết định rồi thì đừng thay đổi nữa."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"拿……来说\"",
+      "explanation_vn": "Cấu trúc cố định \"拿……来说\" (lấy... mà nói) dùng để dẫn ra một khía cạnh cụ thể hoặc ví dụ. Cấu trúc: nhận định chung. 拿 + ví dụ cụ thể + 来说, + nói rõ (giữa 拿 và 来说 là một danh từ/cụm động từ làm ví dụ: 拿我来说, 拿购物来说); cấu trúc 拿...来说 = lấy...làm ví dụ, thường đặt SAU câu nhận định chung rồi mới nói chi tiết của ví dụ. Lỗi hay gặp: đảo ngược thứ tự, đưa cấu trúc cố định (拿+danh từ/cụm động từ+来说) lên trước nhận định chung.",
+      "examples": [
+        {
+          "cn": "拿和客户交流来说，虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。",
+          "pinyin": "",
+          "vn": "Lấy việc giao tiếp với khách hàng mà nói, tuy cô ấy có thể trình bày rõ ràng ưu nhược điểm của sản phẩm, nhưng hiệu quả thực tế lại không như ý."
+        },
+        {
+          "cn": "现在的生活很方便。拿购物来说，人们不出门就能买到想要的东西。",
+          "pinyin": "",
+          "vn": "Cuộc sống hiện nay rất tiện lợi. Lấy việc mua sắm mà nói, người ta không cần ra khỏi nhà cũng có thể mua được thứ mình muốn."
+        },
+        {
+          "cn": "在中国，南北方的生活习惯不同。拿吃饭来说，一般南方人更爱吃米饭。",
+          "pinyin": "",
+          "vn": "Ở Trung Quốc, thói quen sinh hoạt giữa miền Nam và miền Bắc khác nhau. Lấy việc ăn uống mà nói, người miền Nam nhìn chung thích ăn cơm hơn."
+        }
+      ]
+    },
+    {
+      "title": "兼语句\"主语+使+宾语+动词短语\"",
+      "explanation_vn": "Câu kiêm ngữ \"chủ ngữ + 使 + tân ngữ + cụm động từ\" biểu thị một tình huống hoặc nguyên nhân nào đó khiến người hoặc sự vật xảy ra thay đổi hoặc tạo ra kết quả. Cấu trúc: chủ ngữ (nguyên nhân) + 使 + người/sự việc (tân ngữ) + cụm động từ/tính từ (thay đổi, kết quả); phủ định: 没(有) + 使 + .... 使 = làm cho, khiến cho; tân ngữ của 使 đồng thời là chủ ngữ của động từ phía sau. Phân biệt 使 với 让: 让 dùng khi có NGƯỜI ra lệnh/yêu cầu ai làm gì (妈妈让我回家), còn 使 thiên về NGUYÊN NHÂN khách quan dẫn đến kết quả, sắc thái trang trọng hơn, hay dùng trong văn viết; chủ ngữ của 使 thường là sự việc/nguyên nhân chứ không phải người ra lệnh.",
+      "examples": [
+        {
+          "cn": "如果总是换工作，可能会使自己的发展受到影响。",
+          "pinyin": "",
+          "vn": "Nếu cứ liên tục đổi việc, có thể sẽ khiến sự phát triển của bản thân bị ảnh hưởng."
+        },
+        {
+          "cn": "这个新方法使工作变得更加简单了。",
+          "pinyin": "",
+          "vn": "Phương pháp mới này khiến công việc trở nên đơn giản hơn."
+        },
+        {
+          "cn": "参加这些交流活动使留学生更快适应了大学生活。",
+          "pinyin": "",
+          "vn": "Việc tham gia các hoạt động giao lưu này giúp lưu học sinh thích nghi nhanh hơn với cuộc sống đại học."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "同事",
+          "cn": "经理，打扰您一下。市场调查的计划书我昨天发到您邮箱了。在内容方面，您觉得有需要改的吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我看过了，写得不错，就是调查的地点只有超市，不太够。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "同事",
+          "cn": "好的，那我再加一些网店。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "行。做调查的时候要细心，注意了解客户真正的想法。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "同事",
+          "cn": "明白了，我会认真准备，按时完成任务。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "嗯，如果遇到什么问题，及时跟我联系。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Đồng nghiệp: Giám đốc, làm phiền chị một chút. Bản kế hoạch khảo sát thị trường em đã gửi vào email của chị hôm qua rồi. Về mặt nội dung, chị thấy có cần sửa gì không ạ?\nVương Nhất Tuyết: Chị xem rồi, viết khá tốt, chỉ có điều địa điểm khảo sát chỉ có siêu thị, chưa đủ.\nĐồng nghiệp: Vâng, vậy em sẽ thêm một số cửa hàng trực tuyến.\nVương Nhất Tuyết: Được. Khi khảo sát phải cẩn thận, chú ý tìm hiểu suy nghĩ thực sự của khách hàng.\nĐồng nghiệp: Em hiểu rồi, em sẽ chuẩn bị kỹ càng, hoàn thành nhiệm vụ đúng hạn.\nVương Nhất Tuyết: Ừ, nếu gặp vấn đề gì thì liên hệ với chị kịp thời nhé.",
+      "audio_dialogue": "7-1.mp3",
+      "audio_vocab": "7-2.mp3",
+      "questions": [
+        {
+          "q_cn": "那位同事把计划书发到经理邮箱是什么时候？",
+          "q_vn": "Đồng nghiệp đó gửi bản kế hoạch vào email của giám đốc khi nào?",
+          "a_cn": "她昨天把市场调查的计划书发到了经理的邮箱。",
+          "a_vn": "Cô ấy đã gửi bản kế hoạch khảo sát thị trường vào email của giám đốc từ hôm qua."
+        },
+        {
+          "q_cn": "经理觉得计划书哪方面不太够，需要改进？",
+          "q_vn": "Giám đốc thấy mặt nào của bản kế hoạch chưa đủ, cần cải thiện?",
+          "a_cn": "经理觉得调查的地点只有超市，不太够，需要再加一些网店。",
+          "a_vn": "Giám đốc thấy địa điểm khảo sát chỉ có siêu thị, chưa đủ, cần thêm một số cửa hàng trực tuyến."
+        },
+        {
+          "q_cn": "经理提醒她做调查时要注意什么？",
+          "q_vn": "Giám đốc nhắc nhở cô ấy khi khảo sát cần chú ý điều gì?",
+          "a_cn": "经理提醒她做调查的时候要细心，注意了解客户真正的想法。",
+          "a_vn": "Giám đốc nhắc cô ấy khi khảo sát phải cẩn thận, chú ý tìm hiểu suy nghĩ thực sự của khách hàng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "同事",
+          "cn": "杨哥，经理让我下周去上海出差，做市场调查，你有这方面的经验吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "你要去几天？主要调查什么内容？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "同事",
+          "cn": "去四天，打算采访一些客户，了解他们对新产品的看法。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "那你要提前准备好问题，便于和客户交流。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "同事",
+          "cn": "好的，我已经准备了一些问题。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "很好。既然出差时间不长，就要安排好时间，多获得有用的信息。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Đồng nghiệp: Anh Dương, giám đốc bảo em tuần sau đi công tác Thượng Hải, làm khảo sát thị trường, anh có kinh nghiệm về việc này không?\nDương Đồng Lạc: Em đi mấy ngày? Chủ yếu khảo sát nội dung gì?\nĐồng nghiệp: Đi bốn ngày, em định phỏng vấn một số khách hàng, tìm hiểu ý kiến của họ về sản phẩm mới.\nDương Đồng Lạc: Vậy em phải chuẩn bị trước các câu hỏi, để thuận tiện giao tiếp với khách hàng.\nĐồng nghiệp: Vâng, em đã chuẩn bị sẵn một số câu hỏi rồi.\nDương Đồng Lạc: Tốt lắm. Đã đi công tác không lâu thì phải sắp xếp thời gian tốt, thu thập nhiều thông tin hữu ích.",
+      "audio_dialogue": "7-3.mp3",
+      "audio_vocab": "7-4.mp3",
+      "questions": [
+        {
+          "q_cn": "经理让这位同事下周去哪里出差，做什么？",
+          "q_vn": "Giám đốc bảo đồng nghiệp này tuần sau đi công tác ở đâu, để làm gì?",
+          "a_cn": "经理让她下周去上海出差，做市场调查。",
+          "a_vn": "Giám đốc bảo cô ấy tuần sau đi công tác Thượng Hải để làm khảo sát thị trường."
+        },
+        {
+          "q_cn": "她打算去几天？主要想了解客户什么方面的看法？",
+          "q_vn": "Cô ấy định đi mấy ngày? Chủ yếu muốn tìm hiểu ý kiến khách hàng về điều gì?",
+          "a_cn": "她打算去四天，想采访客户，了解他们对新产品的看法。",
+          "a_vn": "Cô ấy định đi bốn ngày, muốn phỏng vấn khách hàng để tìm hiểu ý kiến của họ về sản phẩm mới."
+        },
+        {
+          "q_cn": "杨哥建议她提前做什么准备？",
+          "q_vn": "Anh Dương đề nghị cô ấy chuẩn bị trước điều gì?",
+          "a_cn": "杨哥建议她提前准备好问题，便于和客户交流。",
+          "a_vn": "Anh Dương đề nghị cô ấy chuẩn bị trước các câu hỏi, để thuận tiện giao tiếp với khách hàng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "前段时间，杨同乐的同事谈成了一笔不错的生意。刚开始，这位同事也遇到了一些困难。拿和客户交流来说，虽然她能把产品的优缺点说得很清楚，但实际效果并不理想。杨同乐告诉她，这是因为她介绍的方式都一样。其实，不同年龄、不同性别的客户对产品的关注点是不一样的。于是，这位同事又认真地进行了几次市场调查，了解不同客户的想法。后来她在面对不同客户时，能根据他们的情况介绍产品，效果一下就好了很多。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Một thời gian trước, đồng nghiệp của Dương Đồng Lạc đã đàm phán thành công một thương vụ khá tốt. Lúc đầu, đồng nghiệp này cũng gặp phải một số khó khăn. Lấy việc giao tiếp với khách hàng mà nói, tuy cô ấy có thể trình bày rõ ràng ưu nhược điểm của sản phẩm, nhưng hiệu quả thực tế lại không như ý. Dương Đồng Lạc nói với cô ấy rằng đó là vì cách giới thiệu của cô lúc nào cũng giống nhau. Thực ra, khách hàng ở độ tuổi khác nhau, giới tính khác nhau sẽ có những điểm quan tâm khác nhau đối với sản phẩm. Thế là, đồng nghiệp này lại nghiêm túc tiến hành khảo sát thị trường thêm vài lần nữa, tìm hiểu suy nghĩ của các khách hàng khác nhau. Sau đó khi đối diện với các khách hàng khác nhau, cô ấy có thể giới thiệu sản phẩm theo tình hình của từng người, hiệu quả nhờ đó tốt lên rất nhiều.",
+      "audio_dialogue": "7-5.mp3",
+      "audio_vocab": "7-6.mp3",
+      "questions": [
+        {
+          "q_cn": "杨同乐的同事在和客户交流时遇到了什么问题？",
+          "q_vn": "Đồng nghiệp của Dương Đồng Lạc gặp vấn đề gì khi giao tiếp với khách hàng?",
+          "a_cn": "她虽然能把产品的优缺点说得很清楚，但实际效果并不理想，因为她介绍的方式都一样。",
+          "a_vn": "Tuy cô ấy trình bày rõ ràng ưu nhược điểm sản phẩm, nhưng hiệu quả thực tế không như ý, vì cách giới thiệu của cô lúc nào cũng giống nhau."
+        },
+        {
+          "q_cn": "杨同乐告诉她问题的原因是什么？",
+          "q_vn": "Dương Đồng Lạc nói với cô ấy nguyên nhân của vấn đề là gì?",
+          "a_cn": "因为不同年龄、不同性别的客户对产品的关注点是不一样的，而她介绍的方式却都一样。",
+          "a_vn": "Vì khách hàng ở độ tuổi, giới tính khác nhau có điểm quan tâm khác nhau về sản phẩm, nhưng cách giới thiệu của cô lại giống nhau."
+        },
+        {
+          "q_cn": "这位同事后来是怎么改进的，结果如何？",
+          "q_vn": "Sau đó đồng nghiệp này đã cải thiện như thế nào, kết quả ra sao?",
+          "a_cn": "她认真地进行了几次市场调查，了解不同客户的想法，后来能根据客户情况介绍产品，效果好了很多。",
+          "a_vn": "Cô ấy nghiêm túc tiến hành khảo sát thị trường thêm vài lần, tìm hiểu suy nghĩ của các khách hàng khác nhau, sau đó có thể giới thiệu sản phẩm theo tình hình từng người, hiệu quả tốt lên rất nhiều."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "有的年轻人经常换工作，总觉得下一份工作会更好。但是，适应新工作往往需要比较长的时间。如果总是换工作，不但很难积累经验，还可能会使自己的发展受到影响。我认为，年轻人刚进入社会时，不能只关心工资的高低，更要重视学习。比如，学习课本中没有的专业知识，了解公司的管理方式，学会和同事有效交流，等等。只有把这些基础打好，提高工作能力，今后才会有更好的发展机会。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Có những người trẻ thường xuyên đổi việc, luôn cảm thấy công việc tiếp theo sẽ tốt hơn. Nhưng thích nghi với công việc mới thường cần một khoảng thời gian khá dài. Nếu cứ liên tục đổi việc, không những khó tích lũy kinh nghiệm, mà còn có thể khiến sự phát triển của bản thân bị ảnh hưởng. Tôi cho rằng, khi người trẻ mới bước vào xã hội, không nên chỉ quan tâm đến mức lương cao hay thấp, mà càng phải coi trọng việc học hỏi. Ví dụ như học những kiến thức chuyên môn không có trong sách giáo khoa, tìm hiểu cách quản lý của công ty, học cách giao tiếp hiệu quả với đồng nghiệp, v.v. Chỉ khi xây dựng tốt những nền tảng này, nâng cao năng lực làm việc, thì sau này mới có cơ hội phát triển tốt hơn.",
+      "audio_dialogue": "7-7.mp3",
+      "audio_vocab": "7-8.mp3",
+      "questions": [
+        {
+          "q_cn": "有的年轻人经常换工作的原因是什么？",
+          "q_vn": "Nguyên nhân khiến một số người trẻ thường xuyên đổi việc là gì?",
+          "a_cn": "他们总觉得下一份工作会更好。",
+          "a_vn": "Họ luôn cảm thấy công việc tiếp theo sẽ tốt hơn."
+        },
+        {
+          "q_cn": "经常换工作会带来什么不好的影响？",
+          "q_vn": "Thường xuyên đổi việc sẽ gây ra ảnh hưởng xấu gì?",
+          "a_cn": "不但很难积累经验，还可能会使自己的发展受到影响。",
+          "a_vn": "Không những khó tích lũy kinh nghiệm, mà còn có thể khiến sự phát triển của bản thân bị ảnh hưởng."
+        },
+        {
+          "q_cn": "作者认为年轻人刚进入社会时应该重视什么？",
+          "q_vn": "Tác giả cho rằng người trẻ khi mới vào xã hội nên coi trọng điều gì?",
+          "a_cn": "应该重视学习，比如学习课本中没有的专业知识、了解公司的管理方式、学会和同事有效交流等。",
+          "a_vn": "Nên coi trọng việc học hỏi, ví dụ học kiến thức chuyên môn không có trong sách, tìm hiểu cách quản lý của công ty, học cách giao tiếp hiệu quả với đồng nghiệp."
+        }
+      ]
+    }
+  ]
+}

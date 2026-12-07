@@ -1,0 +1,627 @@
+{
+  "vocab": [
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "pos": "phó.",
+      "vn": "chính (là), thì",
+      "examples": [
+        {
+          "cn": "我就是你说的那个人。",
+          "pinyin": "Wǒ jiù shì nǐ shuō de nàge rén.",
+          "vn": "Tôi chính là người mà bạn nói đó."
+        },
+        {
+          "cn": "你明天来,我们就一起吃饭。",
+          "pinyin": "Nǐ míngtiān lái, wǒmen jiù yìqǐ chīfàn.",
+          "vn": "Mai bạn đến thì chúng ta cùng ăn cơm."
+        },
+        {
+          "cn": "他说完就走了。",
+          "pinyin": "Tā shuōwán jiù zǒu le.",
+          "vn": "Anh ấy nói xong thì đi luôn."
+        }
+      ]
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": "giới.",
+      "vn": "cho",
+      "examples": [
+        {
+          "cn": "我给你买了一本书。",
+          "pinyin": "Wǒ gěi nǐ mǎi le yì běn shū.",
+          "vn": "Tôi mua cho bạn một quyển sách."
+        },
+        {
+          "cn": "请给我一杯水。",
+          "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+          "vn": "Làm ơn cho tôi một cốc nước."
+        },
+        {
+          "cn": "他给妈妈打电话了。",
+          "pinyin": "Tā gěi māma dǎ diànhuà le.",
+          "vn": "Anh ấy gọi điện cho mẹ rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "pos": "dgt.",
+      "vn": "bảo, để, cho phép, nhờ",
+      "examples": [
+        {
+          "cn": "妈妈让我早点儿回家。",
+          "pinyin": "Māma ràng wǒ zǎo diǎnr huí jiā.",
+          "vn": "Mẹ bảo tôi về nhà sớm chút."
+        },
+        {
+          "cn": "老师让我们明天考试。",
+          "pinyin": "Lǎoshī ràng wǒmen míngtiān kǎoshì.",
+          "vn": "Thầy giáo bảo chúng tôi mai thi."
+        },
+        {
+          "cn": "请让我想一想。",
+          "pinyin": "Qǐng ràng wǒ xiǎng yi xiǎng.",
+          "vn": "Xin hãy để tôi suy nghĩ một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "dgt.",
+      "vn": "đón",
+      "examples": [
+        {
+          "cn": "我去机场接你。",
+          "pinyin": "Wǒ qù jīchǎng jiē nǐ.",
+          "vn": "Tôi đi ra sân bay đón bạn."
+        },
+        {
+          "cn": "爸爸每天去学校接我。",
+          "pinyin": "Bàba měitiān qù xuéxiào jiē wǒ.",
+          "vn": "Bố hàng ngày đến trường đón tôi."
+        },
+        {
+          "cn": "你几点来接我?",
+          "pinyin": "Nǐ jǐ diǎn lái jiē wǒ?",
+          "vn": "Mấy giờ bạn đến đón tôi?"
+        }
+      ]
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "pos": "lượng.",
+      "vn": "lần",
+      "examples": [
+        {
+          "cn": "我去过两次北京。",
+          "pinyin": "Wǒ qùguo liǎng cì Běijīng.",
+          "vn": "Tôi đã đi Bắc Kinh hai lần."
+        },
+        {
+          "cn": "这是我第一次吃北京烤鸭。",
+          "pinyin": "Zhè shì wǒ dì yī cì chī Běijīng Kǎoyā.",
+          "vn": "Đây là lần đầu tiên tôi ăn vịt quay Bắc Kinh."
+        },
+        {
+          "cn": "下次我们再见面吧。",
+          "pinyin": "Xià cì wǒmen zài jiànmiàn ba.",
+          "vn": "Lần sau chúng ta gặp lại nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "pos": "dgt.",
+      "vn": "du lịch",
+      "examples": [
+        {
+          "cn": "我很喜欢去国外旅游。",
+          "pinyin": "Wǒ hěn xǐhuan qù guówài lǚyóu.",
+          "vn": "Tôi rất thích đi du lịch nước ngoài."
+        },
+        {
+          "cn": "暑假我们去上海旅游了。",
+          "pinyin": "Shǔjià wǒmen qù Shànghǎi lǚyóu le.",
+          "vn": "Kỳ nghỉ hè chúng tôi đã đi du lịch Thượng Hải."
+        },
+        {
+          "cn": "你打算什么时候去旅游?",
+          "pinyin": "Nǐ dǎsuan shénme shíhou qù lǚyóu?",
+          "vn": "Bạn định khi nào đi du lịch?"
+        }
+      ]
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "pos": "dgt.",
+      "vn": "giúp đỡ",
+      "examples": [
+        {
+          "cn": "你能帮我一个忙吗?",
+          "pinyin": "Nǐ néng bāng wǒ yí ge máng ma?",
+          "vn": "Bạn có thể giúp tôi một việc không?"
+        },
+        {
+          "cn": "谢谢你的帮忙。",
+          "pinyin": "Xièxie nǐ de bāngmáng.",
+          "vn": "Cảm ơn sự giúp đỡ của bạn."
+        },
+        {
+          "cn": "我可以来帮忙吗?",
+          "pinyin": "Wǒ kěyǐ lái bāngmáng ma?",
+          "vn": "Tôi có thể đến giúp không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "pos": "",
+      "vn": "xin lỗi, áy náy, ngại",
+      "examples": [
+        {
+          "cn": "不好意思,我来晚了。",
+          "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+          "vn": "Xin lỗi, tôi đến muộn rồi."
+        },
+        {
+          "cn": "不好意思,请问洗手间在哪儿?",
+          "pinyin": "Bù hǎoyìsi, qǐngwèn xǐshǒujiān zài nǎr?",
+          "vn": "Xin lỗi, cho hỏi nhà vệ sinh ở đâu ạ?"
+        },
+        {
+          "cn": "真不好意思,麻烦你了。",
+          "pinyin": "Zhēn bù hǎoyìsi, máfan nǐ le.",
+          "vn": "Thật ngại quá, làm phiền bạn rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "pos": "phó.",
+      "vn": "đã",
+      "examples": [
+        {
+          "cn": "我已经吃过饭了。",
+          "pinyin": "Wǒ yǐjīng chīguo fàn le.",
+          "vn": "Tôi đã ăn cơm rồi."
+        },
+        {
+          "cn": "他已经走了。",
+          "pinyin": "Tā yǐjīng zǒu le.",
+          "vn": "Anh ấy đã đi rồi."
+        },
+        {
+          "cn": "现在已经十点了。",
+          "pinyin": "Xiànzài yǐjīng shí diǎn le.",
+          "vn": "Bây giờ đã mười giờ rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "liên.",
+      "vn": "vậy, vậy thì, thế thì",
+      "examples": [
+        {
+          "cn": "你不想去,那我们就别去了。",
+          "pinyin": "Nǐ bù xiǎng qù, nà wǒmen jiù bié qù le.",
+          "vn": "Bạn không muốn đi, vậy thì chúng ta đừng đi nữa."
+        },
+        {
+          "cn": "那你觉得怎么样?",
+          "pinyin": "Nà nǐ juéde zěnmeyàng?",
+          "vn": "Vậy bạn thấy thế nào?"
+        },
+        {
+          "cn": "那我先走了。",
+          "pinyin": "Nà wǒ xiān zǒu le.",
+          "vn": "Vậy thì tôi đi trước nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "pos": "dgt.",
+      "vn": "giới thiệu",
+      "examples": [
+        {
+          "cn": "我来介绍一下我的朋友。",
+          "pinyin": "Wǒ lái jièshào yíxià wǒ de péngyou.",
+          "vn": "Để tôi giới thiệu một chút về bạn tôi."
+        },
+        {
+          "cn": "你能给我介绍一个好老师吗?",
+          "pinyin": "Nǐ néng gěi wǒ jièshào yí ge hǎo lǎoshī ma?",
+          "vn": "Bạn có thể giới thiệu cho tôi một giáo viên tốt không?"
+        },
+        {
+          "cn": "他给我们介绍了北京大学。",
+          "pinyin": "Tā gěi wǒmen jièshào le Běijīng Dàxué.",
+          "vn": "Anh ấy đã giới thiệu cho chúng tôi về Đại học Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "有时",
+      "pinyin": "yǒushí",
+      "pos": "phó.",
+      "vn": "có lúc, có khi",
+      "examples": [
+        {
+          "cn": "我有时也会想家。",
+          "pinyin": "Wǒ yǒushí yě huì xiǎngjiā.",
+          "vn": "Tôi có lúc cũng nhớ nhà."
+        },
+        {
+          "cn": "他有时很忙,有时很闲。",
+          "pinyin": "Tā yǒushí hěn máng, yǒushí hěn xián.",
+          "vn": "Anh ấy có lúc rất bận, có lúc rất rảnh."
+        },
+        {
+          "cn": "有时我自己做饭,有时去饭馆吃。",
+          "pinyin": "Yǒushí wǒ zìjǐ zuò fàn, yǒushí qù fànguǎn chī.",
+          "vn": "Có lúc tôi tự nấu cơm, có lúc đi ăn quán."
+        }
+      ]
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "pos": "dgt.",
+      "vn": "hiểu",
+      "examples": [
+        {
+          "cn": "你懂我的意思吗?",
+          "pinyin": "Nǐ dǒng wǒ de yìsi ma?",
+          "vn": "Bạn hiểu ý tôi không?"
+        },
+        {
+          "cn": "这个汉字我不懂。",
+          "pinyin": "Zhège hànzì wǒ bù dǒng.",
+          "vn": "Chữ Hán này tôi không hiểu."
+        },
+        {
+          "cn": "他听懂了老师的话。",
+          "pinyin": "Tā tīngdǒng le lǎoshī de huà.",
+          "vn": "Anh ấy nghe hiểu lời thầy giáo nói."
+        }
+      ]
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "pos": "dt.",
+      "vn": "ý, ý nghĩa",
+      "examples": [
+        {
+          "cn": "这个词是什么意思?",
+          "pinyin": "Zhège cí shì shénme yìsi?",
+          "vn": "Từ này có nghĩa là gì?"
+        },
+        {
+          "cn": "我明白你的意思了。",
+          "pinyin": "Wǒ míngbai nǐ de yìsi le.",
+          "vn": "Tôi hiểu ý của bạn rồi."
+        },
+        {
+          "cn": "他说的话很有意思。",
+          "pinyin": "Tā shuō de huà hěn yǒu yìsi.",
+          "vn": "Lời anh ấy nói rất thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "北京烤鸭",
+      "pinyin": "Běijīng Kǎoyā",
+      "pos": "danh từ riêng",
+      "vn": "vịt quay Bắc Kinh",
+      "examples": [
+        {
+          "cn": "我很想吃北京烤鸭。",
+          "pinyin": "Wǒ hěn xiǎng chī Běijīng Kǎoyā.",
+          "vn": "Tôi rất muốn ăn vịt quay Bắc Kinh."
+        },
+        {
+          "cn": "北京烤鸭非常有名。",
+          "pinyin": "Běijīng Kǎoyā fēicháng yǒumíng.",
+          "vn": "Vịt quay Bắc Kinh rất nổi tiếng."
+        },
+        {
+          "cn": "我们今天晚上去吃北京烤鸭吧。",
+          "pinyin": "Wǒmen jīntiān wǎnshang qù chī Běijīng Kǎoyā ba.",
+          "vn": "Tối nay chúng ta đi ăn vịt quay Bắc Kinh nhé."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "语气助词“吧”(2)",
+      "explanation_vn": "Trợ từ ngữ khí \"吧\" đặt cuối câu nghi vấn để diễn đạt ngữ khí suy đoán hoặc ước tính. Lưu ý: \"吗\" dùng khi người nói chưa biết gì cả (hỏi thật), còn \"吧\" dùng khi người nói đã đoán gần chắc, chỉ hỏi lại để xác nhận. \"吗\" và \"吧\" không bao giờ đi cùng nhau trong một câu, và nếu câu đã có từ để hỏi (谁, 什么, 哪儿...) thì không thêm \"吧\" nữa.",
+      "examples": [
+        {
+          "cn": "你们就是她的学生吧？",
+          "pinyin": "Nǐmen jiù shì tā de xuésheng ba?",
+          "vn": "Các em chính là học sinh của cô ấy phải không?"
+        },
+        {
+          "cn": "她唱歌很好听吧？",
+          "pinyin": "Tā chànggē hěn hǎotīng ba?",
+          "vn": "Cô ấy hát hay lắm nhỉ?"
+        },
+        {
+          "cn": "陈天中是泰国人吧？",
+          "pinyin": "Chén Tiānzhōng shì Tàiguó rén ba?",
+          "vn": "Trần Thiên Trung là người Thái Lan phải không?"
+        }
+      ]
+    },
+    {
+      "title": "“是……的”句",
+      "explanation_vn": "Câu \"是……的\" dùng để nhấn mạnh thời gian, địa điểm, cách thức, người thực hiện động tác, mục đích... của sự việc. Trong câu khẳng định và câu nghi vấn có thể lược bỏ \"是\", trong câu phủ định không được lược bỏ \"是\". Lưu ý về vị trí: \"是\" đặt ngay trước phần được nhấn mạnh (thời gian, địa điểm, cách thức, người thực hiện...), \"的\" luôn đặt ở cuối câu. Trong câu khẳng định và câu hỏi có thể lược bỏ \"是\" (ví dụ: 苹果在哪儿买的?), nhưng câu phủ định bắt buộc phải giữ \"不是\". Việc chưa xảy ra (ở tương lai) thì không dùng cấu trúc \"是……的\".",
+      "examples": [
+        {
+          "cn": "我们是来旅游的。",
+          "pinyin": "Wǒmen shì lái lǚyóu de.",
+          "vn": "Chúng tôi đến để du lịch."
+        },
+        {
+          "cn": "苹果在哪儿买的？",
+          "pinyin": "Píngguǒ zài nǎr mǎi de?",
+          "vn": "Táo mua ở đâu vậy?"
+        },
+        {
+          "cn": "我们不是坐出租车去的。",
+          "pinyin": "Wǒmen bú shì zuò chūzūchē qù de.",
+          "vn": "Chúng tôi không phải đi bằng taxi."
+        }
+      ]
+    },
+    {
+      "title": "兼语句",
+      "explanation_vn": "Vị ngữ của câu kiêm ngữ được tạo thành bởi hai cụm động từ, trong đó tân ngữ của động từ thứ nhất là chủ ngữ của động từ thứ hai. Khi động từ thứ nhất là \"请\", \"让\", \"叫\", dùng để biểu thị ý mời, phiền, nhờ, cho phép, yêu cầu, sai bảo... ai đó làm gì. Cấu trúc cơ bản: Chủ ngữ + 请/让/叫 + tân ngữ (→ chủ ngữ) + động từ hoặc cụm động từ. Lưu ý: phó từ phủ định \"不\" đặt trước \"请/让/叫\", không đặt trước động từ phía sau (妈妈不让我出去, không nói 妈妈让我不出去). \"叫\" trong câu kiêm ngữ nghĩa là \"bảo/gọi ai làm gì\", khác với \"叫\" nghĩa \"tên là\" (我叫李文).",
+      "examples": [
+        {
+          "cn": "我想请你帮个忙。",
+          "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+          "vn": "Tôi muốn nhờ bạn giúp một việc."
+        },
+        {
+          "cn": "王老师让我们说中文。",
+          "pinyin": "Wáng lǎoshī ràng wǒmen shuō Zhōngwén.",
+          "vn": "Cô Vương bảo chúng tôi nói tiếng Trung."
+        },
+        {
+          "cn": "妈妈叫孩子们回家。",
+          "pinyin": "Māma jiào háizimen huí jiā.",
+          "vn": "Mẹ gọi bọn trẻ về nhà."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "请问，您是王一飞老师的姐姐吗？",
+          "pinyin": "Qǐngwèn, nín shì Wáng Yīfēi lǎoshī de jiějie ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "是的，你们就是她的学生吧？",
+          "pinyin": "Shì de, nǐmen jiù shì tā de xuésheng ba?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "对。我是白家月，她是安妮。",
+          "pinyin": "Duì. Wǒ shì Bái Jiāyuè, tā shì Ānní."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你们好，我叫王一雪。一飞给我打电话了，让我来接你们。",
+          "pinyin": "Nǐmen hǎo, wǒ jiào Wáng Yīxuě. Yīfēi gěi wǒ dǎ diànhuà le, ràng wǒ lái jiē nǐmen."
+        },
+        {
+          "speaker": "白家月/安妮",
+          "cn": "谢谢您。",
+          "pinyin": "Xièxie nín."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "不客气。",
+          "pinyin": "Bù kèqi."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Xin hỏi, chị là chị gái của cô Vương Nhất Phi phải không ạ?\nVương Nhất Tuyết: Đúng rồi, các em là học sinh của cô ấy phải không?\nBạch Gia Nguyệt: Vâng ạ, em là Bạch Gia Nguyệt, bạn ấy là Annie.\nVương Nhất Tuyết: Chào các em. Chị tên là Vương Nhất Tuyết. Nhất Phi đã gọi điện thoại cho chị, nhờ chị đến đón các em.\nBạch Gia Nguyệt, Annie: Chúng em cảm ơn chị ạ.\nVương Nhất Tuyết: Đừng khách sáo vậy.",
+      "audio_dialogue": "1-1.mp3",
+      "audio_vocab": "1-2.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪是谁的姐姐？",
+          "q_vn": "Vương Nhất Tuyết là chị gái của ai?",
+          "a_cn": "她是王一飞的姐姐。",
+          "a_vn": "Chị ấy là chị gái của Vương Nhất Phi."
+        },
+        {
+          "q_cn": "王一雪为什么来接白家月和安妮？",
+          "q_vn": "Vì sao Vương Nhất Tuyết đến đón Bạch Gia Nguyệt và Annie?",
+          "a_cn": "因为王一飞给她打电话，让她来接她们。",
+          "a_vn": "Vì Vương Nhất Phi đã gọi điện cho chị ấy, nhờ chị ấy đến đón họ."
+        },
+        {
+          "q_cn": "白家月和安妮是谁的学生？",
+          "q_vn": "Bạch Gia Nguyệt và Annie là học sinh của ai?",
+          "a_cn": "她们是王一飞老师的学生。",
+          "a_vn": "Họ là học sinh của cô giáo Vương Nhất Phi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "你们是第一次来北京吗？",
+          "pinyin": "Nǐmen shì dì-yī cì lái Běijīng ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是的，我们都是第一次来。",
+          "pinyin": "Shì de, wǒmen dōu shì dì-yī cì lái."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你们是来学中文的吗？",
+          "pinyin": "Nǐmen shì lái xué Zhōngwén de ma?"
+        },
+        {
+          "speaker": "安妮",
+          "cn": "不是，我们是来旅游的。",
+          "pinyin": "Bú shì, wǒmen shì lái lǚyóu de."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我这几天都不忙，你们有事就找我。",
+          "pinyin": "Wǒ zhè jǐ tiān dōu bù máng, nǐmen yǒu shì jiù zhǎo wǒ."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好的，谢谢您。",
+          "pinyin": "Hǎo de, xièxie nín."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Đây là lần đầu các em đến Bắc Kinh phải không?\nBạch Gia Nguyệt: Vâng ạ, chúng em đều là lần đầu tiên đến đây ạ.\nVương Nhất Tuyết: Các em đến học tiếng Trung Quốc à?\nAnnie: Không phải, chúng em đến du lịch ạ.\nVương Nhất Tuyết: Mấy hôm nay chị đều không bận, các em có việc gì thì cứ tìm chị nhé.\nBạch Gia Nguyệt: Vâng ạ, cảm ơn chị.",
+      "audio_dialogue": "1-3.mp3",
+      "audio_vocab": "1-4.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月和安妮是第一次来北京吗？",
+          "q_vn": "Bạch Gia Nguyệt và Annie có phải lần đầu đến Bắc Kinh không?",
+          "a_cn": "对，她们都是第一次来北京。",
+          "a_vn": "Đúng vậy, họ đều là lần đầu tiên đến Bắc Kinh."
+        },
+        {
+          "q_cn": "她们是来北京做什么的？",
+          "q_vn": "Họ đến Bắc Kinh để làm gì?",
+          "a_cn": "她们是来北京旅游的，不是来学中文的。",
+          "a_vn": "Họ đến Bắc Kinh để du lịch, không phải để học tiếng Trung."
+        },
+        {
+          "q_cn": "王一雪这几天忙吗？",
+          "q_vn": "Mấy ngày này Vương Nhất Tuyết có bận không?",
+          "a_cn": "她这几天都不忙。",
+          "a_vn": "Mấy ngày này chị ấy đều không bận."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "喂，家月，你明天有时间吗？我想请你帮个忙。",
+          "pinyin": "Wéi, Jiāyuè, nǐ míngtiān yǒu shíjiān ma? Wǒ xiǎng qǐng nǐ bāng ge máng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "不好意思，天中，我已经到北京了。",
+          "pinyin": "Bù hǎoyìsi, Tiānzhōng, wǒ yǐjīng dào Běijīng le."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "你是什么时候到的？",
+          "pinyin": "Nǐ shì shénme shíhou dào de?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。",
+          "pinyin": "Wǒ shì jīntiān zǎoshang dào de. Nǐ yǒu shì kěyǐ jiào Lǐ Wén bāngmáng, tā hái zài xuéxiào ne."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "好的，那我给他打个电话。",
+          "pinyin": "Hǎo de, nà wǒ gěi tā dǎ ge diànhuà."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好，再见！",
+          "pinyin": "Hǎo, zàijiàn!"
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Alô, Gia Nguyệt à, mai bạn có thời gian không? Mình muốn nhờ bạn giúp một việc.\nBạch Gia Nguyệt: Xin lỗi Thiên Trung nhé, mình đã đến Bắc Kinh rồi.\nTrần Thiên Trung: Bạn đến khi nào vậy?\nBạch Gia Nguyệt: Sáng hôm nay mình đến. Nếu bạn cần giúp đỡ gì thì có thể nhờ Lý Văn nhé, bạn ấy vẫn đang ở trường.\nTrần Thiên Trung: Được rồi, vậy mình sẽ gọi điện thoại cho bạn ấy.\nBạch Gia Nguyệt: Ừ, tạm biệt nhé.",
+      "audio_dialogue": "1-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "1-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月是什么时候到北京的？",
+          "q_vn": "Bạch Gia Nguyệt đến Bắc Kinh khi nào?",
+          "a_cn": "她是今天早上到的。",
+          "a_vn": "Cô ấy đến vào sáng hôm nay."
+        },
+        {
+          "q_cn": "白家月让陈天中去找谁帮忙？",
+          "q_vn": "Bạch Gia Nguyệt bảo Trần Thiên Trung đi tìm ai giúp đỡ?",
+          "a_cn": "她让他去找李文帮忙。",
+          "a_vn": "Cô ấy bảo anh đi tìm Lý Văn giúp đỡ."
+        },
+        {
+          "q_cn": "李文现在在哪儿？",
+          "q_vn": "Lý Văn hiện đang ở đâu?",
+          "a_cn": "他还在学校。",
+          "a_vn": "Anh ấy vẫn còn ở trường."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "王老师，我们已经到北京了，是您姐姐来接的我们。她请我们吃了北京烤鸭，还给我们介绍了很多东西。我们的中文不太好，有时不太懂她的意思。",
+          "pinyin": "Wáng lǎoshī, wǒmen yǐjīng dào Běijīng le, shì nín jiějie lái jiē de wǒmen. Tā qǐng wǒmen chīle Běijīng Kǎoyā, hái gěi wǒmen jièshàole hěnduō dōngxi. Wǒmen de Zhōngwén bù tài hǎo, yǒushí bù tài dǒng tā de yìsi."
+        }
+      ],
+      "translation_vn": "Thưa cô Vương, chúng em đã tới Bắc Kinh rồi, chị gái của cô đã tới đón chúng em. Chị ấy đã mời chúng em ăn vịt quay Bắc Kinh, còn giới thiệu cho chúng em rất nhiều thứ. Tiếng Trung Quốc của chúng em không tốt lắm, đôi khi chưa hiểu hết ý của chị ấy.",
+      "audio_dialogue": "1-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "1-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "谁请他们吃了北京烤鸭？",
+          "q_vn": "Ai đã mời họ ăn vịt quay Bắc Kinh?",
+          "a_cn": "王老师的姐姐请他们吃了北京烤鸭。",
+          "a_vn": "Chị gái của cô giáo Vương đã mời họ ăn vịt quay Bắc Kinh."
+        },
+        {
+          "q_cn": "他们的中文怎么样？",
+          "q_vn": "Tiếng Trung của họ như thế nào?",
+          "a_cn": "他们的中文不太好。",
+          "a_vn": "Tiếng Trung của họ không tốt lắm."
+        },
+        {
+          "q_cn": "他们为什么有时候不懂王老师姐姐的意思？",
+          "q_vn": "Vì sao đôi khi họ không hiểu ý của chị gái cô giáo Vương?",
+          "a_cn": "因为他们的中文不太好，所以有时不太懂她的意思。",
+          "a_vn": "Vì tiếng Trung của họ không tốt lắm nên đôi khi chưa hiểu hết ý của chị ấy."
+        }
+      ]
+    }
+  ]
+}

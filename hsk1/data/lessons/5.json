@@ -1,0 +1,739 @@
+{
+  "vocab": [
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "pos": "dt.",
+      "vn": "hôm nay",
+      "examples": [
+        {
+          "cn": "今天几号？",
+          "pinyin": "Jīntiān jǐ hào?",
+          "vn": "Hôm nay là ngày mấy?"
+        },
+        {
+          "cn": "今天我不上班。",
+          "pinyin": "Jīntiān wǒ bú shàngbān.",
+          "vn": "Hôm nay tôi không đi làm."
+        },
+        {
+          "cn": "今天天气真好。",
+          "pinyin": "Jīntiān tiānqì zhēn hǎo.",
+          "vn": "Hôm nay thời tiết thật đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "lượng.",
+      "vn": "ngày (trong tháng)",
+      "examples": [
+        {
+          "cn": "今天十五号。",
+          "pinyin": "Jīntiān shíwǔ hào.",
+          "vn": "Hôm nay là ngày mười lăm."
+        },
+        {
+          "cn": "我的生日是五月一号。",
+          "pinyin": "Wǒ de shēngrì shì wǔ yuè yī hào.",
+          "vn": "Sinh nhật tôi là ngày một tháng năm."
+        },
+        {
+          "cn": "明天几号？",
+          "pinyin": "Míngtiān jǐ hào?",
+          "vn": "Ngày mai là ngày mấy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "pos": "dt.",
+      "vn": "tháng",
+      "examples": [
+        {
+          "cn": "现在是几月？",
+          "pinyin": "Xiànzài shì jǐ yuè?",
+          "vn": "Bây giờ là tháng mấy?"
+        },
+        {
+          "cn": "我十月去中国。",
+          "pinyin": "Wǒ shí yuè qù Zhōngguó.",
+          "vn": "Tháng mười tôi đi Trung Quốc."
+        },
+        {
+          "cn": "一年有十二个月。",
+          "pinyin": "Yì nián yǒu shí'èr gè yuè.",
+          "vn": "Một năm có mười hai tháng."
+        }
+      ]
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "pos": "lượng.",
+      "vn": "ngày",
+      "examples": [
+        {
+          "cn": "今天是几月几日？",
+          "pinyin": "Jīntiān shì jǐ yuè jǐ rì?",
+          "vn": "Hôm nay là ngày mấy tháng mấy?"
+        },
+        {
+          "cn": "十月一日是国庆节。",
+          "pinyin": "Shí yuè yī rì shì Guóqìngjié.",
+          "vn": "Ngày mùng một tháng mười là Quốc khánh."
+        },
+        {
+          "cn": "我的生日是三月八日。",
+          "pinyin": "Wǒ de shēngrì shì sān yuè bā rì.",
+          "vn": "Sinh nhật tôi là ngày tám tháng ba."
+        }
+      ]
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "pos": "dt.",
+      "vn": "tuần",
+      "examples": [
+        {
+          "cn": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "vn": "Hôm nay thứ mấy?"
+        },
+        {
+          "cn": "我星期一上班。",
+          "pinyin": "Wǒ xīngqīyī shàngbān.",
+          "vn": "Tôi đi làm vào thứ Hai."
+        },
+        {
+          "cn": "下星期我休息。",
+          "pinyin": "Xià xīngqī wǒ xiūxi.",
+          "vn": "Tuần sau tôi nghỉ."
+        }
+      ]
+    },
+    {
+      "hanzi": "星期日",
+      "pinyin": "Xīngqīrì",
+      "pos": "dt.",
+      "vn": "Chủ nhật",
+      "examples": [
+        {
+          "cn": "今天星期日。",
+          "pinyin": "Jīntiān Xīngqīrì.",
+          "vn": "Hôm nay là Chủ nhật."
+        },
+        {
+          "cn": "星期日我不上班。",
+          "pinyin": "Xīngqīrì wǒ bú shàngbān.",
+          "vn": "Chủ nhật tôi không đi làm."
+        },
+        {
+          "cn": "星期日我去超市。",
+          "pinyin": "Xīngqīrì wǒ qù chāoshì.",
+          "vn": "Chủ nhật tôi đi siêu thị."
+        }
+      ]
+    },
+    {
+      "hanzi": "星期天",
+      "pinyin": "Xīngqītiān",
+      "pos": "dt.",
+      "vn": "Chủ nhật",
+      "examples": [
+        {
+          "cn": "明天是星期天。",
+          "pinyin": "Míngtiān shì Xīngqītiān.",
+          "vn": "Ngày mai là Chủ nhật."
+        },
+        {
+          "cn": "星期天我在家休息。",
+          "pinyin": "Xīngqītiān wǒ zài jiā xiūxi.",
+          "vn": "Chủ nhật tôi ở nhà nghỉ ngơi."
+        },
+        {
+          "cn": "星期天你想做什么？",
+          "pinyin": "Xīngqītiān nǐ xiǎng zuò shénme?",
+          "vn": "Chủ nhật bạn muốn làm gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "pos": "dgt.",
+      "vn": "nghỉ ngơi",
+      "examples": [
+        {
+          "cn": "我今天休息。",
+          "pinyin": "Wǒ jīntiān xiūxi.",
+          "vn": "Hôm nay tôi nghỉ ngơi."
+        },
+        {
+          "cn": "你累了吗？休息一下吧。",
+          "pinyin": "Nǐ lèi le ma? Xiūxi yíxià ba.",
+          "vn": "Bạn mệt chưa? Nghỉ một chút đi."
+        },
+        {
+          "cn": "星期天我在家休息。",
+          "pinyin": "Xīngqītiān wǒ zài jiā xiūxi.",
+          "vn": "Chủ nhật tôi ở nhà nghỉ ngơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": "đtnn.",
+      "vn": "biết, có thể",
+      "examples": [
+        {
+          "cn": "我会做饭。",
+          "pinyin": "Wǒ huì zuò fàn.",
+          "vn": "Tôi biết nấu ăn."
+        },
+        {
+          "cn": "你会说中文吗？",
+          "pinyin": "Nǐ huì shuō Zhōngwén ma?",
+          "vn": "Bạn biết nói tiếng Trung không?"
+        },
+        {
+          "cn": "我妈妈会做饺子。",
+          "pinyin": "Wǒ māma huì zuò jiǎozi.",
+          "vn": "Mẹ tôi biết làm sủi cảo."
+        }
+      ]
+    },
+    {
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "pos": "",
+      "vn": "nấu cơm, nấu ăn",
+      "examples": [
+        {
+          "cn": "我在做饭。",
+          "pinyin": "Wǒ zài zuò fàn.",
+          "vn": "Tôi đang nấu cơm."
+        },
+        {
+          "cn": "谁会做饭？",
+          "pinyin": "Shéi huì zuò fàn?",
+          "vn": "Ai biết nấu ăn?"
+        },
+        {
+          "cn": "妈妈每天做饭。",
+          "pinyin": "Māma měitiān zuò fàn.",
+          "vn": "Mẹ nấu cơm mỗi ngày."
+        }
+      ]
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "pos": "dgt.",
+      "vn": "làm, chế biến",
+      "examples": [
+        {
+          "cn": "你在做什么？",
+          "pinyin": "Nǐ zài zuò shénme?",
+          "vn": "Bạn đang làm gì?"
+        },
+        {
+          "cn": "我做了一些菜。",
+          "pinyin": "Wǒ zuòle yìxiē cài.",
+          "vn": "Tôi đã làm một vài món ăn."
+        },
+        {
+          "cn": "妈妈做的饺子真好吃。",
+          "pinyin": "Māma zuò de jiǎozi zhēn hǎochī.",
+          "vn": "Sủi cảo mẹ làm thật ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "pos": "dt.",
+      "vn": "mì sợi",
+      "examples": [
+        {
+          "cn": "我喜欢吃面条儿。",
+          "pinyin": "Wǒ xǐhuan chī miàntiáor.",
+          "vn": "Tôi thích ăn mì."
+        },
+        {
+          "cn": "妈妈做了面条儿。",
+          "pinyin": "Māma zuòle miàntiáor.",
+          "vn": "Mẹ đã làm mì."
+        },
+        {
+          "cn": "这个面条儿真好吃。",
+          "pinyin": "Zhège miàntiáor zhēn hǎochī.",
+          "vn": "Mì này thật ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "pos": "dt.",
+      "vn": "sủi cảo (jiaozi)",
+      "examples": [
+        {
+          "cn": "我们吃饺子吧。",
+          "pinyin": "Wǒmen chī jiǎozi ba.",
+          "vn": "Chúng ta ăn sủi cảo nhé."
+        },
+        {
+          "cn": "妈妈会做饺子。",
+          "pinyin": "Māma huì zuò jiǎozi.",
+          "vn": "Mẹ biết làm sủi cảo."
+        },
+        {
+          "cn": "这些饺子真好吃。",
+          "pinyin": "Zhèxiē jiǎozi zhēn hǎochī.",
+          "vn": "Những cái sủi cảo này thật ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "pos": "sl.",
+      "vn": "một ít, một vài",
+      "examples": [
+        {
+          "cn": "我买了一些东西。",
+          "pinyin": "Wǒ mǎile yìxiē dōngxi.",
+          "vn": "Tôi đã mua một ít đồ."
+        },
+        {
+          "cn": "妈妈做了一些菜。",
+          "pinyin": "Māma zuòle yìxiē cài.",
+          "vn": "Mẹ đã làm một vài món ăn."
+        },
+        {
+          "cn": "我想买一些牛奶。",
+          "pinyin": "Wǒ xiǎng mǎi yìxiē niúnǎi.",
+          "vn": "Tôi muốn mua một ít sữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": "dt.",
+      "vn": "món ăn",
+      "examples": [
+        {
+          "cn": "妈妈做了很多菜。",
+          "pinyin": "Māma zuòle hěn duō cài.",
+          "vn": "Mẹ đã làm rất nhiều món ăn."
+        },
+        {
+          "cn": "这个菜真好吃。",
+          "pinyin": "Zhège cài zhēn hǎochī.",
+          "vn": "Món này thật ngon."
+        },
+        {
+          "cn": "你喜欢吃什么菜？",
+          "pinyin": "Nǐ xǐhuan chī shénme cài?",
+          "vn": "Bạn thích ăn món gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "pos": "dgt.",
+      "vn": "tan làm, hết giờ làm",
+      "examples": [
+        {
+          "cn": "我六点下班。",
+          "pinyin": "Wǒ liù diǎn xiàbān.",
+          "vn": "Tôi tan làm lúc sáu giờ."
+        },
+        {
+          "cn": "你几点下班？",
+          "pinyin": "Nǐ jǐ diǎn xiàbān?",
+          "vn": "Mấy giờ bạn tan làm?"
+        },
+        {
+          "cn": "爸爸还没下班。",
+          "pinyin": "Bàba hái méi xiàbān.",
+          "vn": "Bố vẫn chưa tan làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "pos": "tt.",
+      "vn": "mới",
+      "examples": [
+        {
+          "cn": "我买了一个新手机。",
+          "pinyin": "Wǒ mǎile yí gè xīn shǒujī.",
+          "vn": "Tôi đã mua một chiếc điện thoại mới."
+        },
+        {
+          "cn": "这是我的新电脑。",
+          "pinyin": "Zhè shì wǒ de xīn diànnǎo.",
+          "vn": "Đây là máy tính mới của tôi."
+        },
+        {
+          "cn": "他有一个新家。",
+          "pinyin": "Tā yǒu yí gè xīn jiā.",
+          "vn": "Anh ấy có một ngôi nhà mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": "dt.",
+      "vn": "máy tính",
+      "examples": [
+        {
+          "cn": "我买了一台电脑。",
+          "pinyin": "Wǒ mǎile yì tái diànnǎo.",
+          "vn": "Tôi đã mua một cái máy tính."
+        },
+        {
+          "cn": "这是我的新电脑。",
+          "pinyin": "Zhè shì wǒ de xīn diànnǎo.",
+          "vn": "Đây là máy tính mới của tôi."
+        },
+        {
+          "cn": "他的电脑真好看。",
+          "pinyin": "Tā de diànnǎo zhēn hǎokàn.",
+          "vn": "Máy tính của anh ấy thật đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "pos": "phó.",
+      "vn": "thật, thật sự",
+      "examples": [
+        {
+          "cn": "这个菜真好吃。",
+          "pinyin": "Zhège cài zhēn hǎochī.",
+          "vn": "Món này thật ngon."
+        },
+        {
+          "cn": "你真好。",
+          "pinyin": "Nǐ zhēn hǎo.",
+          "vn": "Bạn thật tốt."
+        },
+        {
+          "cn": "今天真冷。",
+          "pinyin": "Jīntiān zhēn lěng.",
+          "vn": "Hôm nay thật lạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "pos": "tt.",
+      "vn": "đẹp, đẹp mắt",
+      "examples": [
+        {
+          "cn": "这件衣服真好看。",
+          "pinyin": "Zhè jiàn yīfu zhēn hǎokàn.",
+          "vn": "Cái áo này thật đẹp."
+        },
+        {
+          "cn": "你的手机很好看。",
+          "pinyin": "Nǐ de shǒujī hěn hǎokàn.",
+          "vn": "Điện thoại của bạn rất đẹp."
+        },
+        {
+          "cn": "我女儿真好看。",
+          "pinyin": "Wǒ nǚ'ér zhēn hǎokàn.",
+          "vn": "Con gái tôi thật xinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "pos": "dgt.",
+      "vn": "thích",
+      "examples": [
+        {
+          "cn": "我喜欢吃饺子。",
+          "pinyin": "Wǒ xǐhuan chī jiǎozi.",
+          "vn": "Tôi thích ăn sủi cảo."
+        },
+        {
+          "cn": "你喜欢它吗？",
+          "pinyin": "Nǐ xǐhuan tā ma?",
+          "vn": "Bạn có thích nó không?"
+        },
+        {
+          "cn": "我妹妹喜欢喝牛奶。",
+          "pinyin": "Wǒ mèimei xǐhuan hē niúnǎi.",
+          "vn": "Em gái tôi thích uống sữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "pos": "đt.",
+      "vn": "nó",
+      "examples": [
+        {
+          "cn": "这是我的电脑，我很喜欢它。",
+          "pinyin": "Zhè shì wǒ de diànnǎo, wǒ hěn xǐhuan tā.",
+          "vn": "Đây là máy tính của tôi, tôi rất thích nó."
+        },
+        {
+          "cn": "这只猫，它真好看。",
+          "pinyin": "Zhè zhī māo, tā zhēn hǎokàn.",
+          "vn": "Con mèo này, nó thật đẹp."
+        },
+        {
+          "cn": "手机在那边，你看到它了吗？",
+          "pinyin": "Shǒujī zài nàbiān, nǐ kàndào tā le ma?",
+          "vn": "Điện thoại ở đằng kia, bạn thấy nó chưa?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "时间的表达（1） Expression of Time (1)",
+      "explanation_vn": "Bài này học cách biểu đạt ngày tháng và thứ trong tuần. Thứ tự biểu đạt ngày tháng, thứ trong tiếng Hán là: năm → tháng → ngày/số → thứ. Lưu ý: năm phải đọc TỪNG CHỮ SỐ một (1992年 = 一九九二年, không đọc như số thông thường). 星期一 = thứ Hai: mẹo nhớ là \"số tiếng Trung + 1 = thứ tiếng Việt\" (星期三 = thứ Tư). 日 thường dùng trong văn viết, khi nói chuyện thường dùng 号. Hỏi ngày/thứ: 今天几号？今天星期几？",
+      "examples": [
+        {
+          "cn": "1992年5月16日/号，星期六",
+          "pinyin": "yī jiǔ jiǔ èr nián wǔ yuè shíliù rì/hào, Xīngqīliù",
+          "vn": "Thứ Bảy, ngày 16 tháng 5 năm 1992"
+        },
+        {
+          "cn": "2024年10月22日/号，星期二",
+          "pinyin": "èr líng èr sì nián shí yuè èrshí'èr rì/hào, Xīngqī'èr",
+          "vn": "Thứ Ba, ngày 22 tháng 10 năm 2024"
+        },
+        {
+          "cn": "今天9月8号。",
+          "pinyin": "Jīntiān jiǔ yuè bā hào.",
+          "vn": "Hôm nay là ngày 8 tháng 9."
+        },
+        {
+          "cn": "今天是2025年5月22号。",
+          "pinyin": "Jīntiān shì èr líng èr wǔ nián wǔ yuè èrshí'èr hào.",
+          "vn": "Hôm nay là ngày 22 tháng 5 năm 2025."
+        },
+        {
+          "cn": "明天是2024年8月18号，星期天。",
+          "pinyin": "Míngtiān shì èr líng èr sì nián bā yuè shíbā hào, Xīngqītiān.",
+          "vn": "Ngày mai là Chủ nhật, ngày 18 tháng 8 năm 2024."
+        }
+      ]
+    },
+    {
+      "title": "名词谓语句 Nominal-Predicate Sentences",
+      "explanation_vn": "Trong câu có vị ngữ là danh từ, phần vị ngữ chỉ gồm danh từ hoặc thành phần mang tính danh từ, các từ ngữ này thường biểu thị thời gian, ngày tháng, tuổi tác, v.v. Lưu ý: câu khẳng định có thể thêm 是 cũng đúng (今天是2025年5月22号), nhưng câu phủ định BẮT BUỘC phải dùng 不是, không được bỏ 是 (không nói 今天不5月1号。 mà phải nói 今天不是5月1号。).",
+      "examples": [
+        {
+          "cn": "今天几号？今天5月1号。",
+          "pinyin": "Jīntiān jǐ hào? Jīntiān wǔ yuè yī hào.",
+          "vn": "Hôm nay là ngày mấy? Hôm nay là ngày 1 tháng 5."
+        },
+        {
+          "cn": "我妹妹12岁。",
+          "pinyin": "Wǒ mèimei shí'èr suì.",
+          "vn": "Em gái tôi 12 tuổi."
+        }
+      ]
+    },
+    {
+      "title": "能愿动词\"会\" Modal Verb \"会\"",
+      "explanation_vn": "\"会\" đặt trước động từ, biểu thị việc thông qua học tập mà biết cách làm hoặc có khả năng làm việc gì đó. Lưu ý: trả lời ngắn chỉ dùng chính 会/不会 (không trả lời bằng 是/对). Phó từ phủ định 不 luôn đứng trước 会 (不会), không bao giờ đứng sau. Các bài sau sẽ so sánh 会 với 能 (Bài 8, chỉ điều kiện/hoàn cảnh) và 可以 (Bài 13, chỉ sự cho phép).",
+      "examples": [
+        {
+          "cn": "你会做饭吗？",
+          "pinyin": "Nǐ huì zuò fàn ma?",
+          "vn": "Bạn có biết nấu ăn không?"
+        },
+        {
+          "cn": "我会做面条儿。",
+          "pinyin": "Wǒ huì zuò miàntiáor.",
+          "vn": "Tôi biết làm mì."
+        },
+        {
+          "cn": "我不会做菜。",
+          "pinyin": "Wǒ bú huì zuò cài.",
+          "vn": "Tôi không biết nấu món ăn."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "今天几号？",
+          "pinyin": "Jīntiān jǐ hào?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "今天9月8号。",
+          "pinyin": "Jīntiān jiǔ yuè bā hào."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "星期几？",
+          "pinyin": "Xīngqī jǐ?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "星期日。今天我休息。",
+          "pinyin": "Xīngqīrì. Jīntiān wǒ xiūxi."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Hôm nay là ngày mấy?\nLưu Minh: Hôm nay là ngày 8 tháng 9.\nVương Nhất Tuyết: Thứ mấy?\nLưu Minh: Chủ nhật. Hôm nay tôi nghỉ.",
+      "audio_dialogue": "5-1.mp3",
+      "audio_vocab": "5-2.mp3",
+      "questions": [
+        {
+          "q_cn": "今天几号？",
+          "q_vn": "Hôm nay là ngày mấy?",
+          "a_cn": "今天9月8号。",
+          "a_vn": "Hôm nay là ngày 8 tháng 9."
+        },
+        {
+          "q_cn": "今天星期几？",
+          "q_vn": "Hôm nay là thứ mấy?",
+          "a_cn": "今天星期日。",
+          "a_vn": "Hôm nay là chủ nhật."
+        },
+        {
+          "q_cn": "今天王一雪休息吗？",
+          "q_vn": "Hôm nay Vương Nhất Tuyết có nghỉ không?",
+          "a_cn": "是的，今天她休息。",
+          "a_vn": "Đúng vậy, hôm nay chị ấy nghỉ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "你会做饭吗？",
+          "pinyin": "Nǐ huì zuò fàn ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我会做。",
+          "pinyin": "Wǒ huì zuò."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你会做什么？",
+          "pinyin": "Nǐ huì zuò shénme?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我会做面条儿、饺子，也会做一些菜。星期天我也做饭。",
+          "pinyin": "Wǒ huì zuò miàntiáor, jiǎozi, yě huì zuò yìxiē cài. Xīngqītiān wǒ yě zuò fàn."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Bạn có biết nấu ăn không?\nDương Đồng Lạc: Tôi biết nấu.\nVương Nhất Tuyết: Bạn biết làm món gì?\nDương Đồng Lạc: Tôi biết làm mì, sủi cảo, cũng biết nấu một vài món ăn. Chủ nhật tôi cũng nấu cơm.",
+      "audio_dialogue": "5-3.mp3",
+      "audio_vocab": "5-4.mp3",
+      "questions": [
+        {
+          "q_cn": "杨同乐会做饭吗？",
+          "q_vn": "Dương Đồng Lạc có biết nấu ăn không?",
+          "a_cn": "他会做饭。",
+          "a_vn": "Anh ấy biết nấu ăn."
+        },
+        {
+          "q_cn": "他会做什么？",
+          "q_vn": "Anh ấy biết làm món gì?",
+          "a_cn": "他会做面条儿、饺子，也会做一些菜。",
+          "a_vn": "Anh ấy biết làm mì, sủi cảo, cũng biết nấu một vài món ăn."
+        },
+        {
+          "q_cn": "他星期天做什么？",
+          "q_vn": "Chủ nhật anh ấy làm gì?",
+          "a_cn": "星期天他也做饭。",
+          "a_vn": "Chủ nhật anh ấy cũng nấu cơm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "同乐，下班吗？",
+          "pinyin": "Tóngle, xiàbān ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "下班。",
+          "pinyin": "Xiàbān."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "这是你的新电脑吗？",
+          "pinyin": "Zhè shì nǐ de xīn diànnǎo ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "是的，是我的新电脑。",
+          "pinyin": "Shì de, shì wǒ de xīn diànnǎo."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "真好看！",
+          "pinyin": "Zhēn hǎokàn!"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我也很喜欢它。",
+          "pinyin": "Wǒ yě hěn xǐhuan tā."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Đồng Lạc, tan làm rồi à?\nDương Đồng Lạc: Tan làm rồi.\nVương Nhất Tuyết: Đây là máy tính mới của bạn à?\nDương Đồng Lạc: Đúng vậy, là máy tính mới của tôi.\nVương Nhất Tuyết: Đẹp thật đấy!\nDương Đồng Lạc: Tôi cũng rất thích nó.",
+      "audio_dialogue": "5-5.mp3",
+      "audio_vocab": "5-6.mp3",
+      "questions": [
+        {
+          "q_cn": "杨同乐下班了吗？",
+          "q_vn": "Dương Đồng Lạc đã tan làm chưa?",
+          "a_cn": "他下班了。",
+          "a_vn": "Anh ấy đã tan làm."
+        },
+        {
+          "q_cn": "那是谁的新电脑？",
+          "q_vn": "Đó là máy tính mới của ai?",
+          "a_cn": "那是杨同乐的新电脑。",
+          "a_vn": "Đó là máy tính mới của Dương Đồng Lạc."
+        },
+        {
+          "q_cn": "杨同乐喜欢他的新电脑吗？",
+          "q_vn": "Dương Đồng Lạc có thích máy tính mới của anh ấy không?",
+          "a_cn": "他也很喜欢它。",
+          "a_vn": "Anh ấy cũng rất thích nó."
+        }
+      ]
+    }
+  ]
+}

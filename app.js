@@ -6,21 +6,66 @@ const CARDS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon
 const SWITCH_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M7 6.5h11.19l-2.6-2.6L17 2.5l4.5 4.5L17 11.5l-1.41-1.41 2.6-2.59H7Z"/><path d="M17 17.5H5.81l2.6 2.6L7 21.5l-4.5-4.5L7 12.5l1.41 1.41-2.6 2.59H17Z"/></svg>';
 const CHECK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M9.55 17.65 4.4 12.5l1.65-1.65 3.5 3.5 8.4-8.4 1.65 1.65Z"/></svg>';
 const STAR_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" class="icon-ui" aria-hidden="true"><path d="M12,3 L13.6,9.1 L20.56,9.22 L15.42,13.11 L17.29,19.28 L12,15.6 L6.71,19.28 L8.58,13.11 L3.44,9.22 L10.4,9.1 Z"/></svg>';
-const LESSONS = APP_CONFIG.data.lessons;
-const POS_TABLE = APP_CONFIG.data.pos_table;
-
-/* Build flattened vocab list with unique keys */
+/* ===== Lazy per-lesson data loading =====
+   APP_CONFIG.dataDir points at a folder containing manifest.json (lesson
+   metadata + counts, small) and lessons/{id}.json (full vocab/grammar/texts
+   for that lesson, fetched only when the lesson is actually opened). This
+   keeps the initial page load down to the manifest instead of the whole
+   level's data. */
+let LESSONS = [];
+let POS_TABLE = [];
 const ALL_VOCAB = [];
-LESSONS.forEach(l => {
-  l.vocab.forEach((v, i) => {
-    ALL_VOCAB.push({
-      ...v,
-      lessonId: l.id,
-      lessonTitleVn: l.title_vn,
-      key: `${l.id}__${i}__${v.hanzi}`
-    });
+const lessonLoadPromises = new Map();
+
+function fetchJson(url) {
+  return fetch(url).then(res => {
+    if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
+    return res.json();
   });
-});
+}
+
+function vocabEntry(v, lesson, i) {
+  return { ...v, lessonId: lesson.id, lessonTitleVn: lesson.title_vn, key: `${lesson.id}__${i}__${v.hanzi}` };
+}
+
+function populateAllVocab(lesson) {
+  lesson.vocab.forEach((v, i) => ALL_VOCAB.push(vocabEntry(v, lesson, i)));
+}
+
+async function loadManifest() {
+  const manifest = await fetchJson(APP_CONFIG.dataDir + 'manifest.json');
+  POS_TABLE = manifest.pos_table;
+  LESSONS = manifest.lessons.map(l => ({ ...l, vocab: [], grammar: [], texts: [], _loaded: false }));
+}
+
+/* Fetches lessons/{id}.json once and fills it into the matching LESSONS
+   stub in place, so every existing reference to that lesson object sees
+   the real vocab/grammar/texts arrays once this resolves. Concurrent calls
+   for the same id share one in-flight fetch. */
+function ensureLessonLoaded(id) {
+  const lesson = LESSONS.find(l => l.id === id);
+  if (!lesson) return Promise.resolve(undefined);
+  if (lesson._loaded) return Promise.resolve(lesson);
+  if (!lessonLoadPromises.has(id)) {
+    lessonLoadPromises.set(id, fetchJson(`${APP_CONFIG.dataDir}lessons/${id}.json`).then(data => {
+      lesson.vocab = data.vocab;
+      lesson.grammar = data.grammar;
+      lesson.texts = data.texts;
+      lesson._loaded = true;
+      populateAllVocab(lesson);
+      return lesson;
+    }));
+  }
+  return lessonLoadPromises.get(id);
+}
+
+function ensureAllLessonsLoaded() {
+  return Promise.all(LESSONS.filter(l => !l._loaded).map(l => ensureLessonLoaded(l.id)));
+}
+
+function totalVocabCount() { return LESSONS.reduce((s, l) => s + l.vocabCount, 0); }
+function totalGrammarCount() { return LESSONS.reduce((s, l) => s + l.grammarCount, 0); }
+function totalTextsCount() { return LESSONS.reduce((s, l) => s + l.textsCount, 0); }
 
 /* ===== Known-word tracking (localStorage) ===== */
 const KNOWN_KEY = APP_CONFIG.storageKey;
@@ -86,7 +131,10 @@ function parseRoute() {
   return parts;
 }
 
-function route() {
+let routeGen = 0;
+
+async function route() {
+  const myGen = ++routeGen;
   const parts = parseRoute();
   const main = document.getElementById('main');
   closeMobileSidebar();
@@ -95,9 +143,25 @@ function route() {
     const id = parseInt(parts[1], 10);
     const tab = parts[2] || 'vocab';
     const lesson = LESSONS.find(l => l.id === id);
-    if (lesson) { renderLesson(main, lesson, tab); highlightNav(`lesson-${id}`); return; }
+    if (lesson) {
+      highlightNav(`lesson-${id}`);
+      if (!lesson._loaded) {
+        main.innerHTML = `<div class="main-inner"><div class="empty-state">Đang tải bài học…</div></div>`;
+        await ensureLessonLoaded(id);
+        if (myGen !== routeGen) return; // a newer navigation took over while we were fetching
+      }
+      renderLesson(main, lesson, tab);
+      return;
+    }
   }
-  if (parts[0] === 'vocab-all') { renderVocabAll(main); highlightNav('vocab-all'); return; }
+  if (parts[0] === 'vocab-all') {
+    highlightNav('vocab-all');
+    main.innerHTML = `<div class="main-inner"><div class="empty-state">Đang tải toàn bộ từ vựng…</div></div>`;
+    await ensureAllLessonsLoaded();
+    if (myGen !== routeGen) return;
+    renderVocabAll(main);
+    return;
+  }
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
   renderHome(main); highlightNav('home');
 }
@@ -130,9 +194,9 @@ function buildSidebar() {
 
 /* ===== Home ===== */
 function renderHome(main) {
-  const totalVocab = ALL_VOCAB.length;
-  const totalGrammar = LESSONS.reduce((s, l) => s + l.grammar.length, 0);
-  const totalTexts = LESSONS.reduce((s, l) => s + l.texts.length, 0);
+  const totalVocab = totalVocabCount();
+  const totalGrammar = totalGrammarCount();
+  const totalTexts = totalTextsCount();
   main.innerHTML = `
     <div class="main-inner">
       <div class="hero">
@@ -158,7 +222,7 @@ function renderHome(main) {
             <span class="tag">Bài ${l.id}</span>
             <div class="lc-cn hanzi">${l.title_cn}</div>
             <div class="lc-vn">${l.title_vn}</div>
-            <div class="lc-meta">${l.vocab.length} từ vựng · ${l.grammar.length} ngữ pháp · ${l.texts.length} bài khóa</div>
+            <div class="lc-meta">${l.vocabCount} từ vựng · ${l.grammarCount} ngữ pháp · ${l.textsCount} bài khóa</div>
           </a>
         `).join('')}
       </div>
@@ -613,9 +677,9 @@ function renderFlashcardSetup(main) {
       <div class="fc-setup">
         <label>Phạm vi ôn tập</label>
         <select id="fcScope">
-          <option value="all">Toàn bộ ${LESSONS.length} bài (${ALL_VOCAB.length} từ)</option>
-          <option value="unknown">Chỉ từ chưa thuộc (${ALL_VOCAB.length - knownCount()} từ)</option>
-          ${LESSONS.map(l => `<option value="lesson-${l.id}">Bài ${l.id}: ${l.title_vn} (${l.vocab.length} từ)</option>`).join('')}
+          <option value="all">Toàn bộ ${LESSONS.length} bài (${totalVocabCount()} từ)</option>
+          <option value="unknown">Chỉ từ chưa thuộc (${totalVocabCount() - knownCount()} từ)</option>
+          ${LESSONS.map(l => `<option value="lesson-${l.id}">Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}
         </select>
 
         <label>Mặt trước thẻ</label>
@@ -637,8 +701,19 @@ function renderFlashcardSetup(main) {
       fcMode = chip.getAttribute('data-mode');
     });
   });
-  document.getElementById('fcStart').addEventListener('click', () => {
+  document.getElementById('fcStart').addEventListener('click', async () => {
     const scope = document.getElementById('fcScope').value;
+    const btn = document.getElementById('fcStart');
+    const originalLabel = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Đang tải…';
+    try {
+      if (scope === 'all' || scope === 'unknown') await ensureAllLessonsLoaded();
+      else await ensureLessonLoaded(parseInt(scope.replace('lesson-', ''), 10));
+    } finally {
+      btn.disabled = false;
+      btn.textContent = originalLabel;
+    }
     let deck;
     if (scope === 'all') deck = ALL_VOCAB.slice();
     else if (scope === 'unknown') deck = ALL_VOCAB.filter(v => !isKnown(v.key));
@@ -951,10 +1026,12 @@ function closeMobileSidebar() {
   document.getElementById('sidebarBackdrop').classList.remove('show');
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
   document.title = APP_CONFIG.pageTitle;
   document.querySelector('.brand-badge').textContent = APP_CONFIG.level;
   document.querySelector('.brand-title').innerHTML = `Ôn tập <strong>${APP_CONFIG.bookLabelHtml}</strong> · chuẩn 3.0`;
+
+  await loadManifest();
   document.querySelector('.sidebar-label').textContent = `${LESSONS.length} Bài học`;
 
   buildSidebar();

@@ -1,0 +1,1198 @@
+{
+  "vocab": [
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "pos": "dgt.",
+      "vn": "chúc",
+      "examples": [
+        {
+          "cn": "祝你生日快乐！",
+          "pinyin": "Zhù nǐ shēngrì kuàilè!",
+          "vn": "Chúc bạn sinh nhật vui vẻ!"
+        },
+        {
+          "cn": "我祝你们俩百年好合。",
+          "pinyin": "Wǒ zhù nǐmen liǎ bǎinián hǎohé.",
+          "vn": "Tôi chúc hai bạn trăm năm hạnh phúc."
+        },
+        {
+          "cn": "老师祝我们考试顺利。",
+          "pinyin": "Lǎoshī zhù wǒmen kǎoshì shùnlì.",
+          "vn": "Thầy giáo chúc chúng tôi thi cử thuận lợi."
+        }
+      ]
+    },
+    {
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "pos": "dt.",
+      "vn": "sô-cô-la",
+      "examples": [
+        {
+          "cn": "我特别喜欢吃巧克力。",
+          "pinyin": "Wǒ tèbié xǐhuan chī qiǎokèlì.",
+          "vn": "Tôi đặc biệt thích ăn sô-cô-la."
+        },
+        {
+          "cn": "情人节他送了我一盒巧克力。",
+          "pinyin": "Qíngrénjié tā sòngle wǒ yì hé qiǎokèlì.",
+          "vn": "Ngày lễ tình nhân anh ấy tặng tôi một hộp sô-cô-la."
+        },
+        {
+          "cn": "这个蛋糕里加了很多巧克力。",
+          "pinyin": "Zhège dàngāo lǐ jiāle hěn duō qiǎokèlì.",
+          "vn": "Chiếc bánh này cho rất nhiều sô-cô-la."
+        }
+      ]
+    },
+    {
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "pos": "tt./dgt.",
+      "vn": "cảm động; làm cảm động",
+      "examples": [
+        {
+          "cn": "看完这部电影我特别感动。",
+          "pinyin": "Kànwán zhè bù diànyǐng wǒ tèbié gǎndòng.",
+          "vn": "Xem xong bộ phim này tôi rất cảm động."
+        },
+        {
+          "cn": "他的话深深地感动了大家。",
+          "pinyin": "Tā de huà shēnshēn de gǎndòngle dàjiā.",
+          "vn": "Lời nói của anh ấy làm mọi người cảm động sâu sắc."
+        },
+        {
+          "cn": "她被朋友们的关心感动得哭了。",
+          "pinyin": "Tā bèi péngyoumen de guānxīn gǎndòng de kūle.",
+          "vn": "Cô ấy được bạn bè quan tâm nên cảm động đến phát khóc."
+        }
+      ]
+    },
+    {
+      "hanzi": "浪漫",
+      "pinyin": "làngmàn",
+      "pos": "tt.",
+      "vn": "lãng mạn",
+      "examples": [
+        {
+          "cn": "他是个很浪漫的人，总是给我惊喜。",
+          "pinyin": "Tā shì ge hěn làngmàn de rén, zǒngshì gěi wǒ jīngxǐ.",
+          "vn": "Anh ấy là người rất lãng mạn, luôn cho tôi bất ngờ."
+        },
+        {
+          "cn": "巴黎是个充满浪漫气息的城市。",
+          "pinyin": "Bālí shì ge chōngmǎn làngmàn qìxī de chéngshì.",
+          "vn": "Paris là thành phố tràn đầy không khí lãng mạn."
+        },
+        {
+          "cn": "他们在海边看日落，气氛特别浪漫。",
+          "pinyin": "Tāmen zài hǎibiān kàn rìluò, qìfēn tèbié làngmàn.",
+          "vn": "Họ ngắm hoàng hôn trên biển, không khí rất lãng mạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "幽默",
+      "pinyin": "yōumò",
+      "pos": "tt.",
+      "vn": "hài hước",
+      "examples": [
+        {
+          "cn": "他说话很幽默，大家都喜欢跟他聊天。",
+          "pinyin": "Tā shuōhuà hěn yōumò, dàjiā dōu xǐhuan gēn tā liáotiān.",
+          "vn": "Anh ấy nói chuyện rất hài hước, mọi người đều thích trò chuyện với anh ấy."
+        },
+        {
+          "cn": "这个老师讲课很幽默，一点都不无聊。",
+          "pinyin": "Zhège lǎoshī jiǎngkè hěn yōumò, yìdiǎn dōu bù wúliáo.",
+          "vn": "Thầy giáo này giảng bài rất hài hước, chẳng chán tí nào."
+        },
+        {
+          "cn": "她有很强的幽默感。",
+          "pinyin": "Tā yǒu hěn qiáng de yōumògǎn.",
+          "vn": "Cô ấy có khiếu hài hước rất mạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "耐心",
+      "pinyin": "nàixīn",
+      "pos": "tt./dt.",
+      "vn": "kiên nhẫn; sự kiên nhẫn",
+      "examples": [
+        {
+          "cn": "教小孩子一定要有耐心。",
+          "pinyin": "Jiāo xiǎoháizi yídìng yào yǒu nàixīn.",
+          "vn": "Dạy trẻ con nhất định phải có kiên nhẫn."
+        },
+        {
+          "cn": "她很耐心地给我解释了好几遍。",
+          "pinyin": "Tā hěn nàixīn de gěi wǒ jiěshìle hǎo jǐ biàn.",
+          "vn": "Cô ấy rất kiên nhẫn giải thích cho tôi mấy lần."
+        },
+        {
+          "cn": "老板对我们一直很有耐心。",
+          "pinyin": "Lǎobǎn duì wǒmen yìzhí hěn yǒu nàixīn.",
+          "vn": "Sếp luôn rất kiên nhẫn với chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "吸引",
+      "pinyin": "xīyǐn",
+      "pos": "dgt.",
+      "vn": "thu hút",
+      "examples": [
+        {
+          "cn": "这家店的橱窗设计很吸引人。",
+          "pinyin": "Zhè jiā diàn de chúchuāng shèjì hěn xīyǐn rén.",
+          "vn": "Cách thiết kế tủ kính của cửa hàng này rất thu hút người xem."
+        },
+        {
+          "cn": "她的笑容一下子就吸引了我。",
+          "pinyin": "Tā de xiàoróng yíxiàzi jiù xīyǐnle wǒ.",
+          "vn": "Nụ cười của cô ấy ngay lập tức thu hút tôi."
+        },
+        {
+          "cn": "这个活动吸引了很多年轻人参加。",
+          "pinyin": "Zhège huódòng xīyǐnle hěn duō niánqīngrén cānjiā.",
+          "vn": "Hoạt động này thu hút rất nhiều bạn trẻ tham gia."
+        }
+      ]
+    },
+    {
+      "hanzi": "当时",
+      "pinyin": "dāngshí",
+      "pos": "dt.",
+      "vn": "lúc đó, khi đó",
+      "examples": [
+        {
+          "cn": "我当时太紧张了，什么都忘了。",
+          "pinyin": "Wǒ dāngshí tài jǐnzhāng le, shénme dōu wàngle.",
+          "vn": "Lúc đó tôi quá hồi hộp nên quên hết cả."
+        },
+        {
+          "cn": "当时我们都还是学生。",
+          "pinyin": "Dāngshí wǒmen dōu hái shì xuésheng.",
+          "vn": "Khi đó chúng tôi vẫn còn là học sinh."
+        },
+        {
+          "cn": "他当时并没有意识到问题的严重性。",
+          "pinyin": "Tā dāngshí bìng méiyǒu yìshí dào wèntí de yánzhòngxìng.",
+          "vn": "Lúc đó anh ấy hoàn toàn chưa nhận ra mức độ nghiêm trọng của vấn đề."
+        }
+      ]
+    },
+    {
+      "hanzi": "错过",
+      "pinyin": "cuòguò",
+      "pos": "dgt.",
+      "vn": "bỏ lỡ",
+      "examples": [
+        {
+          "cn": "我差点错过了这班飞机。",
+          "pinyin": "Wǒ chàdiǎn cuòguòle zhè bān fēijī.",
+          "vn": "Tôi suýt lỡ chuyến bay này."
+        },
+        {
+          "cn": "别错过这次难得的机会。",
+          "pinyin": "Bié cuòguò zhè cì nándé de jīhuì.",
+          "vn": "Đừng bỏ lỡ cơ hội hiếm có này."
+        },
+        {
+          "cn": "他因为睡过头错过了面试。",
+          "pinyin": "Tā yīnwèi shuìguòtóu cuòguòle miànshì.",
+          "vn": "Anh ấy vì ngủ quên nên lỡ buổi phỏng vấn."
+        }
+      ]
+    },
+    {
+      "hanzi": "幸运",
+      "pinyin": "xìngyùn",
+      "pos": "tt./dt.",
+      "vn": "may mắn",
+      "examples": [
+        {
+          "cn": "能认识你真是我的幸运。",
+          "pinyin": "Néng rènshi nǐ zhēnshi wǒ de xìngyùn.",
+          "vn": "Được quen biết bạn thực sự là may mắn của tôi."
+        },
+        {
+          "cn": "他很幸运，中了彩票。",
+          "pinyin": "Tā hěn xìngyùn, zhòngle cǎipiào.",
+          "vn": "Anh ấy rất may mắn, trúng số."
+        },
+        {
+          "cn": "我觉得自己是个幸运的人。",
+          "pinyin": "Wǒ juéde zìjǐ shì ge xìngyùn de rén.",
+          "vn": "Tôi cảm thấy mình là người may mắn."
+        }
+      ]
+    },
+    {
+      "hanzi": "幸福",
+      "pinyin": "xìngfú",
+      "pos": "tt./dt.",
+      "vn": "hạnh phúc",
+      "examples": [
+        {
+          "cn": "一家人在一起就是幸福。",
+          "pinyin": "Yì jiā rén zài yìqǐ jiùshì xìngfú.",
+          "vn": "Cả nhà bên nhau chính là hạnh phúc."
+        },
+        {
+          "cn": "她现在的生活很幸福。",
+          "pinyin": "Tā xiànzài de shēnghuó hěn xìngfú.",
+          "vn": "Cuộc sống hiện tại của cô ấy rất hạnh phúc."
+        },
+        {
+          "cn": "他们俩看起来很幸福。",
+          "pinyin": "Tāmen liǎ kànqǐlái hěn xìngfú.",
+          "vn": "Hai người họ trông rất hạnh phúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "尽管",
+      "pinyin": "jǐnguǎn",
+      "pos": "liên.",
+      "vn": "mặc dù",
+      "examples": [
+        {
+          "cn": "尽管下着大雨，他还是坚持去上班。",
+          "pinyin": "Jǐnguǎn xiàzhe dàyǔ, tā háishi jiānchí qù shàngbān.",
+          "vn": "Mặc dù trời mưa to, anh ấy vẫn kiên quyết đi làm."
+        },
+        {
+          "cn": "尽管很累，她还是把作业做完了。",
+          "pinyin": "Jǐnguǎn hěn lèi, tā háishi bǎ zuòyè zuòwánle.",
+          "vn": "Mặc dù rất mệt, cô ấy vẫn làm xong bài tập."
+        },
+        {
+          "cn": "尽管工资不高，他依然很喜欢这份工作。",
+          "pinyin": "Jǐnguǎn gōngzī bù gāo, tā yīrán hěn xǐhuan zhè fèn gōngzuò.",
+          "vn": "Mặc dù lương không cao, anh ấy vẫn rất thích công việc này."
+        }
+      ]
+    },
+    {
+      "hanzi": "性格",
+      "pinyin": "xìnggé",
+      "pos": "dt.",
+      "vn": "tính cách",
+      "examples": [
+        {
+          "cn": "他的性格很开朗。",
+          "pinyin": "Tā de xìnggé hěn kāilǎng.",
+          "vn": "Tính cách của anh ấy rất cởi mở."
+        },
+        {
+          "cn": "我们俩性格差别很大。",
+          "pinyin": "Wǒmen liǎ xìnggé chābié hěn dà.",
+          "vn": "Tính cách của hai chúng tôi khác nhau nhiều."
+        },
+        {
+          "cn": "这个孩子性格有点内向。",
+          "pinyin": "Zhège háizi xìnggé yǒudiǎn nèixiàng.",
+          "vn": "Đứa trẻ này tính cách hơi hướng nội."
+        }
+      ]
+    },
+    {
+      "hanzi": "共同",
+      "pinyin": "gòngtóng",
+      "pos": "tt.",
+      "vn": "chung",
+      "examples": [
+        {
+          "cn": "我们有共同的爱好。",
+          "pinyin": "Wǒmen yǒu gòngtóng de àihào.",
+          "vn": "Chúng tôi có sở thích chung."
+        },
+        {
+          "cn": "这是大家共同努力的结果。",
+          "pinyin": "Zhè shì dàjiā gòngtóng nǔlì de jiéguǒ.",
+          "vn": "Đây là kết quả nỗ lực chung của mọi người."
+        },
+        {
+          "cn": "他们俩有很多共同语言。",
+          "pinyin": "Tāmen liǎ yǒu hěn duō gòngtóng yǔyán.",
+          "vn": "Hai người họ có rất nhiều điểm chung để nói chuyện."
+        }
+      ]
+    },
+    {
+      "hanzi": "责任",
+      "pinyin": "zérèn",
+      "pos": "dt.",
+      "vn": "trách nhiệm",
+      "examples": [
+        {
+          "cn": "这是我的责任，我会负责到底。",
+          "pinyin": "Zhè shì wǒ de zérèn, wǒ huì fùzé dàodǐ.",
+          "vn": "Đây là trách nhiệm của tôi, tôi sẽ chịu trách nhiệm đến cùng."
+        },
+        {
+          "cn": "家长要对孩子的教育负责任。",
+          "pinyin": "Jiāzhǎng yào duì háizi de jiàoyù fù zérèn.",
+          "vn": "Phụ huynh phải có trách nhiệm với việc giáo dục con cái."
+        },
+        {
+          "cn": "他把责任都推给了别人。",
+          "pinyin": "Tā bǎ zérèn dōu tuī gěile biérén.",
+          "vn": "Anh ấy đẩy hết trách nhiệm cho người khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "相互",
+      "pinyin": "xiānghù",
+      "pos": "phó.",
+      "vn": "lẫn nhau, qua lại",
+      "examples": [
+        {
+          "cn": "我们应该相互理解，相互帮助。",
+          "pinyin": "Wǒmen yīnggāi xiānghù lǐjiě, xiānghù bāngzhù.",
+          "vn": "Chúng ta nên hiểu nhau và giúp đỡ lẫn nhau."
+        },
+        {
+          "cn": "朋友之间要相互信任。",
+          "pinyin": "Péngyou zhījiān yào xiānghù xìnrèn.",
+          "vn": "Bạn bè với nhau phải tin tưởng lẫn nhau."
+        },
+        {
+          "cn": "这两件事相互影响。",
+          "pinyin": "Zhè liǎng jiàn shì xiānghù yǐngxiǎng.",
+          "vn": "Hai việc này ảnh hưởng lẫn nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "pos": "dgt.",
+      "vn": "hiểu, thấu hiểu",
+      "examples": [
+        {
+          "cn": "我完全理解你的感受。",
+          "pinyin": "Wǒ wánquán lǐjiě nǐ de gǎnshòu.",
+          "vn": "Tôi hoàn toàn hiểu cảm nhận của bạn."
+        },
+        {
+          "cn": "父母有时候很难理解孩子的想法。",
+          "pinyin": "Fùmǔ yǒu shíhou hěn nán lǐjiě háizi de xiǎngfǎ.",
+          "vn": "Cha mẹ đôi khi rất khó hiểu suy nghĩ của con cái."
+        },
+        {
+          "cn": "谢谢你的理解。",
+          "pinyin": "Xièxie nǐ de lǐjiě.",
+          "vn": "Cảm ơn sự thấu hiểu của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "pos": "dgt.",
+      "vn": "ủng hộ",
+      "examples": [
+        {
+          "cn": "不管你做什么决定，我都支持你。",
+          "pinyin": "Bùguǎn nǐ zuò shénme juédìng, wǒ dōu zhīchí nǐ.",
+          "vn": "Dù bạn quyết định thế nào, tôi đều ủng hộ bạn."
+        },
+        {
+          "cn": "家人的支持对我很重要。",
+          "pinyin": "Jiārén de zhīchí duì wǒ hěn zhòngyào.",
+          "vn": "Sự ủng hộ của gia đình rất quan trọng với tôi."
+        },
+        {
+          "cn": "这个计划得到了大家的支持。",
+          "pinyin": "Zhège jìhuà dédàole dàjiā de zhīchí.",
+          "vn": "Kế hoạch này nhận được sự ủng hộ của mọi người."
+        }
+      ]
+    },
+    {
+      "hanzi": "印象",
+      "pinyin": "yìnxiàng",
+      "pos": "dt.",
+      "vn": "ấn tượng",
+      "examples": [
+        {
+          "cn": "她给我留下了很深的印象。",
+          "pinyin": "Tā gěi wǒ liúxiàle hěn shēn de yìnxiàng.",
+          "vn": "Cô ấy để lại cho tôi ấn tượng rất sâu sắc."
+        },
+        {
+          "cn": "我对那个城市印象特别好。",
+          "pinyin": "Wǒ duì nàge chéngshì yìnxiàng tèbié hǎo.",
+          "vn": "Tôi có ấn tượng rất tốt về thành phố đó."
+        },
+        {
+          "cn": "第一印象很重要。",
+          "pinyin": "Dì yī yìnxiàng hěn zhòngyào.",
+          "vn": "Ấn tượng ban đầu rất quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "实在",
+      "pinyin": "shízài",
+      "pos": "tt./phó.",
+      "vn": "thật thà; thực ra",
+      "examples": [
+        {
+          "cn": "他是个实在人，从不说谎。",
+          "pinyin": "Tā shì ge shízài rén, cóngbù shuōhuǎng.",
+          "vn": "Anh ấy là người thật thà, chưa bao giờ nói dối."
+        },
+        {
+          "cn": "这件事实在太麻烦了。",
+          "pinyin": "Zhè jiàn shì shízài tài máfan le.",
+          "vn": "Việc này thực sự quá phiền phức."
+        },
+        {
+          "cn": "我实在不知道该怎么办。",
+          "pinyin": "Wǒ shízài bù zhīdào gāi zěnme bàn.",
+          "vn": "Tôi thực sự không biết nên làm thế nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "阳光",
+      "pinyin": "yángguāng",
+      "pos": "tt./dt.",
+      "vn": "rạng rỡ; ánh nắng",
+      "examples": [
+        {
+          "cn": "今天阳光真好。",
+          "pinyin": "Jīntiān yángguāng zhēn hǎo.",
+          "vn": "Hôm nay nắng thật đẹp."
+        },
+        {
+          "cn": "她笑起来特别阳光。",
+          "pinyin": "Tā xiào qǐlái tèbié yángguāng.",
+          "vn": "Cô ấy cười lên trông thật rạng rỡ."
+        },
+        {
+          "cn": "我喜欢躺在阳光下晒太阳。",
+          "pinyin": "Wǒ xǐhuan tǎng zài yángguāng xià shài tàiyáng.",
+          "vn": "Tôi thích nằm phơi nắng dưới ánh mặt trời."
+        }
+      ]
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "pos": "tt./dgt.",
+      "vn": "có trách nhiệm; phụ trách",
+      "examples": [
+        {
+          "cn": "这个项目由我负责。",
+          "pinyin": "Zhège xiàngmù yóu wǒ fùzé.",
+          "vn": "Dự án này do tôi phụ trách."
+        },
+        {
+          "cn": "他做事很负责任。",
+          "pinyin": "Tā zuòshì hěn fùzérèn.",
+          "vn": "Anh ấy làm việc rất có trách nhiệm."
+        },
+        {
+          "cn": "谁负责今天的会议记录？",
+          "pinyin": "Shéi fùzé jīntiān de huìyì jìlù?",
+          "vn": "Ai phụ trách ghi biên bản cuộc họp hôm nay?"
+        }
+      ]
+    },
+    {
+      "hanzi": "积极",
+      "pinyin": "jījí",
+      "pos": "tt.",
+      "vn": "tích cực",
+      "examples": [
+        {
+          "cn": "他工作一直很积极。",
+          "pinyin": "Tā gōngzuò yìzhí hěn jījí.",
+          "vn": "Anh ấy làm việc luôn rất tích cực."
+        },
+        {
+          "cn": "我们要积极面对困难。",
+          "pinyin": "Wǒmen yào jījí miànduì kùnnan.",
+          "vn": "Chúng ta phải tích cực đối mặt với khó khăn."
+        },
+        {
+          "cn": "她对生活态度很积极。",
+          "pinyin": "Tā duì shēnghuó tàidu hěn jījí.",
+          "vn": "Cô ấy có thái độ sống rất tích cực."
+        }
+      ]
+    },
+    {
+      "hanzi": "此",
+      "pinyin": "cǐ",
+      "pos": "đt.",
+      "vn": "này",
+      "examples": [
+        {
+          "cn": "由此可见，他真的很努力。",
+          "pinyin": "Yóucǐ kějiàn, tā zhēn de hěn nǔlì.",
+          "vn": "Từ đó có thể thấy, anh ấy thực sự rất nỗ lực."
+        },
+        {
+          "cn": "就此打住吧，别再说了。",
+          "pinyin": "Jiù cǐ dǎzhù ba, bié zài shuōle.",
+          "vn": "Dừng tại đây thôi, đừng nói nữa."
+        },
+        {
+          "cn": "特此通知，请大家注意。",
+          "pinyin": "Tècǐ tōngzhī, qǐng dàjiā zhùyì.",
+          "vn": "Đặc biệt thông báo điều này, xin mọi người lưu ý."
+        }
+      ]
+    },
+    {
+      "hanzi": "从此",
+      "pinyin": "cóngcǐ",
+      "pos": "phó.",
+      "vn": "từ đó",
+      "examples": [
+        {
+          "cn": "从此以后，我们再也没见过面。",
+          "pinyin": "Cóngcǐ yǐhòu, wǒmen zài yě méi jiànguò miàn.",
+          "vn": "Từ đó về sau, chúng tôi không bao giờ gặp lại nhau nữa."
+        },
+        {
+          "cn": "从此他改掉了坏习惯。",
+          "pinyin": "Cóngcǐ tā gǎidiàole huài xíguàn.",
+          "vn": "Từ đó anh ấy bỏ được thói quen xấu."
+        },
+        {
+          "cn": "从此，她爱上了画画。",
+          "pinyin": "Cóngcǐ, tā àishàngle huàhuà.",
+          "vn": "Từ đó, cô ấy yêu thích vẽ tranh."
+        }
+      ]
+    },
+    {
+      "hanzi": "产生",
+      "pinyin": "chǎnshēng",
+      "pos": "dgt.",
+      "vn": "nảy sinh",
+      "examples": [
+        {
+          "cn": "这件事让我对他产生了怀疑。",
+          "pinyin": "Zhè jiàn shì ràng wǒ duì tā chǎnshēngle huáiyí.",
+          "vn": "Việc này khiến tôi nảy sinh nghi ngờ với anh ta."
+        },
+        {
+          "cn": "两人之间渐渐产生了感情。",
+          "pinyin": "Liǎng rén zhījiān jiànjiàn chǎnshēngle gǎnqíng.",
+          "vn": "Hai người dần dần nảy sinh tình cảm."
+        },
+        {
+          "cn": "这个决定会产生很大的影响。",
+          "pinyin": "Zhège juédìng huì chǎnshēng hěn dà de yǐngxiǎng.",
+          "vn": "Quyết định này sẽ gây ra ảnh hưởng rất lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "爱情",
+      "pinyin": "àiqíng",
+      "pos": "dt.",
+      "vn": "tình yêu",
+      "examples": [
+        {
+          "cn": "他们的爱情故事很感人。",
+          "pinyin": "Tāmen de àiqíng gùshi hěn gǎnrén.",
+          "vn": "Câu chuyện tình yêu của họ rất cảm động."
+        },
+        {
+          "cn": "爱情需要用心经营。",
+          "pinyin": "Àiqíng xūyào yòngxīn jīngyíng.",
+          "vn": "Tình yêu cần được vun đắp bằng cả tấm lòng."
+        },
+        {
+          "cn": "她还没遇到真正的爱情。",
+          "pinyin": "Tā hái méi yùdào zhēnzhèng de àiqíng.",
+          "vn": "Cô ấy vẫn chưa gặp được tình yêu đích thực."
+        }
+      ]
+    },
+    {
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "pos": "dt.",
+      "vn": "khoảng giữa",
+      "examples": [
+        {
+          "cn": "他们之间的关系越来越好。",
+          "pinyin": "Tāmen zhījiān de guānxi yuè lái yuè hǎo.",
+          "vn": "Mối quan hệ giữa họ ngày càng tốt đẹp."
+        },
+        {
+          "cn": "中美两国之间有很多合作项目。",
+          "pinyin": "Zhōng Měi liǎng guó zhījiān yǒu hěn duō hézuò xiàngmù.",
+          "vn": "Giữa hai nước Trung-Mỹ có rất nhiều dự án hợp tác."
+        },
+        {
+          "cn": "朋友之间应该坦诚相待。",
+          "pinyin": "Péngyou zhījiān yīnggāi tǎnchéng xiāngdài.",
+          "vn": "Bạn bè với nhau nên đối xử chân thành."
+        }
+      ]
+    },
+    {
+      "hanzi": "友情",
+      "pinyin": "yǒuqíng",
+      "pos": "dt.",
+      "vn": "tình bạn",
+      "examples": [
+        {
+          "cn": "我们的友情已经十年了。",
+          "pinyin": "Wǒmen de yǒuqíng yǐjīng shí nián le.",
+          "vn": "Tình bạn của chúng tôi đã mười năm rồi."
+        },
+        {
+          "cn": "她很珍惜这段友情。",
+          "pinyin": "Tā hěn zhēnxī zhè duàn yǒuqíng.",
+          "vn": "Cô ấy rất trân trọng tình bạn này."
+        },
+        {
+          "cn": "友情比金钱更珍贵。",
+          "pinyin": "Yǒuqíng bǐ jīnqián gèng zhēnguì.",
+          "vn": "Tình bạn quý giá hơn tiền bạc."
+        }
+      ]
+    },
+    {
+      "hanzi": "美好",
+      "pinyin": "měihǎo",
+      "pos": "tt.",
+      "vn": "tốt đẹp",
+      "examples": [
+        {
+          "cn": "祝你有一个美好的明天。",
+          "pinyin": "Zhù nǐ yǒu yí ge měihǎo de míngtiān.",
+          "vn": "Chúc bạn có một ngày mai tốt đẹp."
+        },
+        {
+          "cn": "那是我童年最美好的回忆。",
+          "pinyin": "Nà shì wǒ tóngnián zuì měihǎo de huíyì.",
+          "vn": "Đó là kỷ niệm đẹp nhất thời thơ ấu của tôi."
+        },
+        {
+          "cn": "愿你的生活一直这么美好。",
+          "pinyin": "Yuàn nǐ de shēnghuó yìzhí zhème měihǎo.",
+          "vn": "Mong cuộc sống của bạn luôn tốt đẹp như thế này."
+        }
+      ]
+    },
+    {
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "pos": "dt.",
+      "vn": "cuộc đời, nhân sinh",
+      "examples": [
+        {
+          "cn": "人生就像一场旅行。",
+          "pinyin": "Rénshēng jiù xiàng yì chǎng lǚxíng.",
+          "vn": "Cuộc đời giống như một chuyến du hành."
+        },
+        {
+          "cn": "他的人生经历很丰富。",
+          "pinyin": "Tā de rénshēng jīnglì hěn fēngfù.",
+          "vn": "Trải nghiệm cuộc đời của anh ấy rất phong phú."
+        },
+        {
+          "cn": "这是我人生中最重要的决定。",
+          "pinyin": "Zhè shì wǒ rénshēng zhōng zuì zhòngyào de juédìng.",
+          "vn": "Đây là quyết định quan trọng nhất trong cuộc đời tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "精彩",
+      "pinyin": "jīngcǎi",
+      "pos": "tt.",
+      "vn": "tuyệt vời, đặc sắc",
+      "examples": [
+        {
+          "cn": "这场比赛太精彩了。",
+          "pinyin": "Zhè chǎng bǐsài tài jīngcǎi le.",
+          "vn": "Trận đấu này thật tuyệt vời."
+        },
+        {
+          "cn": "他的演讲非常精彩。",
+          "pinyin": "Tā de yǎnjiǎng fēicháng jīngcǎi.",
+          "vn": "Bài diễn thuyết của anh ấy rất đặc sắc."
+        },
+        {
+          "cn": "这部电影的结局很精彩。",
+          "pinyin": "Zhè bù diànyǐng de jiéjú hěn jīngcǎi.",
+          "vn": "Kết thúc của bộ phim này rất hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "感情",
+      "pinyin": "gǎnqíng",
+      "pos": "dt.",
+      "vn": "tình cảm",
+      "examples": [
+        {
+          "cn": "他们俩的感情越来越好。",
+          "pinyin": "Tāmen liǎ de gǎnqíng yuè lái yuè hǎo.",
+          "vn": "Tình cảm của hai người ngày càng tốt."
+        },
+        {
+          "cn": "我对这个地方有很深的感情。",
+          "pinyin": "Wǒ duì zhège dìfang yǒu hěn shēn de gǎnqíng.",
+          "vn": "Tôi có tình cảm sâu đậm với nơi này."
+        },
+        {
+          "cn": "感情的事不能勉强。",
+          "pinyin": "Gǎnqíng de shì bùnéng miǎnqiǎng.",
+          "vn": "Chuyện tình cảm không thể miễn cưỡng."
+        }
+      ]
+    },
+    {
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "pos": "tt.",
+      "vn": "sâu đậm",
+      "examples": [
+        {
+          "cn": "他们之间的感情很深。",
+          "pinyin": "Tāmen zhījiān de gǎnqíng hěn shēn.",
+          "vn": "Tình cảm giữa họ rất sâu đậm."
+        },
+        {
+          "cn": "这条河很深，小心别掉进去。",
+          "pinyin": "Zhè tiáo hé hěn shēn, xiǎoxīn bié diào jìnqù.",
+          "vn": "Con sông này rất sâu, cẩn thận đừng ngã xuống."
+        },
+        {
+          "cn": "她对他的印象很深。",
+          "pinyin": "Tā duì tā de yìnxiàng hěn shēn.",
+          "vn": "Cô ấy có ấn tượng rất sâu sắc về anh ta."
+        }
+      ]
+    },
+    {
+      "hanzi": "经营",
+      "pinyin": "jīngyíng",
+      "pos": "dgt.",
+      "vn": "vun đắp, quản lý",
+      "examples": [
+        {
+          "cn": "他在经营一家小餐馆。",
+          "pinyin": "Tā zài jīngyíng yì jiā xiǎo cānguǎn.",
+          "vn": "Anh ấy đang quản lý một nhà hàng nhỏ."
+        },
+        {
+          "cn": "婚姻需要双方共同经营。",
+          "pinyin": "Hūnyīn xūyào shuāngfāng gòngtóng jīngyíng.",
+          "vn": "Hôn nhân cần cả hai bên cùng vun đắp."
+        },
+        {
+          "cn": "这家公司经营得不错。",
+          "pinyin": "Zhè jiā gōngsī jīngyíng de búcuò.",
+          "vn": "Công ty này quản lý kinh doanh khá tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "对方",
+      "pinyin": "duìfāng",
+      "pos": "dt.",
+      "vn": "đối phương",
+      "examples": [
+        {
+          "cn": "吵架的时候也要听听对方的想法。",
+          "pinyin": "Chǎojià de shíhou yě yào tīngting duìfāng de xiǎngfǎ.",
+          "vn": "Khi cãi nhau cũng nên lắng nghe suy nghĩ của đối phương."
+        },
+        {
+          "cn": "打电话的时候要先确认对方是谁。",
+          "pinyin": "Dǎ diànhuà de shíhou yào xiān quèrèn duìfāng shì shéi.",
+          "vn": "Khi gọi điện phải xác nhận trước người ở đầu dây là ai."
+        },
+        {
+          "cn": "他总是能站在对方的角度考虑问题。",
+          "pinyin": "Tā zǒngshì néng zhàn zài duìfāng de jiǎodù kǎolǜ wèntí.",
+          "vn": "Anh ấy luôn có thể suy nghĩ vấn đề từ góc độ của đối phương."
+        }
+      ]
+    },
+    {
+      "hanzi": "感受",
+      "pinyin": "gǎnshòu",
+      "pos": "dt./dgt.",
+      "vn": "cảm nhận",
+      "examples": [
+        {
+          "cn": "说说你对这件事的感受吧。",
+          "pinyin": "Shuōshuo nǐ duì zhè jiàn shì de gǎnshòu ba.",
+          "vn": "Nói xem cảm nhận của bạn về việc này đi."
+        },
+        {
+          "cn": "我能感受到你的真诚。",
+          "pinyin": "Wǒ néng gǎnshòu dào nǐ de zhēnchéng.",
+          "vn": "Tôi có thể cảm nhận được sự chân thành của bạn."
+        },
+        {
+          "cn": "每个人的感受都不一样。",
+          "pinyin": "Měi ge rén de gǎnshòu dōu bù yíyàng.",
+          "vn": "Cảm nhận của mỗi người đều khác nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "尤其",
+      "pinyin": "yóuqí",
+      "pos": "phó.",
+      "vn": "đặc biệt là",
+      "examples": [
+        {
+          "cn": "我喜欢吃水果，尤其是西瓜。",
+          "pinyin": "Wǒ xǐhuan chī shuǐguǒ, yóuqí shì xīguā.",
+          "vn": "Tôi thích ăn trái cây, đặc biệt là dưa hấu."
+        },
+        {
+          "cn": "夏天很热，尤其是在南方。",
+          "pinyin": "Xiàtiān hěn rè, yóuqí shì zài nánfāng.",
+          "vn": "Mùa hè rất nóng, đặc biệt là ở miền Nam."
+        },
+        {
+          "cn": "他对历史很感兴趣，尤其是中国古代史。",
+          "pinyin": "Tā duì lìshǐ hěn gǎn xìngqù, yóuqí shì Zhōngguó gǔdàishǐ.",
+          "vn": "Anh ấy rất thích lịch sử, đặc biệt là lịch sử cổ đại Trung Quốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "日子",
+      "pinyin": "rìzi",
+      "pos": "dt.",
+      "vn": "ngày tháng, cuộc sống",
+      "examples": [
+        {
+          "cn": "这些日子你过得怎么样？",
+          "pinyin": "Zhèxiē rìzi nǐ guò de zěnmeyàng?",
+          "vn": "Những ngày qua bạn sống thế nào?"
+        },
+        {
+          "cn": "结婚的日子已经定好了。",
+          "pinyin": "Jiéhūn de rìzi yǐjīng dìnghǎole.",
+          "vn": "Ngày cưới đã được ấn định rồi."
+        },
+        {
+          "cn": "他们俩的日子过得很幸福。",
+          "pinyin": "Tāmen liǎ de rìzi guò de hěn xìngfú.",
+          "vn": "Ngày tháng của hai người họ sống rất hạnh phúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cónglái",
+      "pos": "phó.",
+      "vn": "từ trước đến nay",
+      "examples": [
+        {
+          "cn": "他从来不迟到。",
+          "pinyin": "Tā cónglái bù chídào.",
+          "vn": "Anh ấy từ trước đến nay chưa bao giờ đến muộn."
+        },
+        {
+          "cn": "我从来没去过国外。",
+          "pinyin": "Wǒ cónglái méi qùguò guówài.",
+          "vn": "Tôi chưa bao giờ ra nước ngoài."
+        },
+        {
+          "cn": "她从来都这么热情。",
+          "pinyin": "Tā cónglái dōu zhème rèqíng.",
+          "vn": "Cô ấy từ trước đến nay luôn nhiệt tình như vậy."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "紧缩复句\"不……也……\"",
+      "explanation_vn": "Câu phức rút gọn \"不……也……\" biểu thị rằng dù trong một điều kiện phủ định nào đó, kết quả phía sau vẫn chắc chắn xảy ra. Thường dùng trong khẩu ngữ. Cấu trúc: CN + 不 + điều kiện, (chủ ngữ 2) + 也 + kết quả vẫn chắc chắn (dạng rút gọn của 即使不..., 也..., bỏ liên từ 即使, thường bỏ cả dấu phẩy). Biểu thị: dù điều kiện phía trước KHÔNG xảy ra thì kết quả phía sau vẫn chắc chắn như vậy; hai vế có thể khác chủ ngữ nhưng chủ ngữ vế sau phải đứng TRƯỚC 也 (我不说你也懂, không nói 我不说也你懂).",
+      "examples": [
+        {
+          "cn": "我不说你也懂我在想什么。",
+          "pinyin": "",
+          "vn": "Em không nói mà anh vẫn hiểu em đang nghĩ gì."
+        },
+        {
+          "cn": "他不复习也能考出好成绩。",
+          "pinyin": "",
+          "vn": "Cậu ấy không ôn bài vẫn thi được điểm cao."
+        },
+        {
+          "cn": "我很清楚他为什么生气，不问我也知道。",
+          "pinyin": "",
+          "vn": "Tôi biết rất rõ tại sao anh ấy giận, không cần hỏi tôi cũng biết."
+        }
+      ]
+    },
+    {
+      "title": "转折复句\"尽管……，但是/可是……\"",
+      "explanation_vn": "Câu phức chuyển ý \"尽管……，但是/可是……\" biểu thị sự chuyển ý. \"尽管\" có nghĩa là \"mặc dù\", dùng để dẫn ra một tình huống nào đó, còn \"但是、可是\" dẫn ra tình huống hoặc kết quả trái ngược. Cấu trúc: 尽管 + sự thật cụ thể, 但是/可是 + (还是/也/却) + kết quả trái với dự đoán. 尽管 ≈ tuy, mặc dù, nhưng vế sau 尽管 phải là MỘT SỰ THẬT CỤ THỂ ĐÃ XẢY RA (không có từ để hỏi), khác với 不管 ở bài 8 (nêu mọi khả năng, có từ để hỏi hoặc A不A/A还是B).",
+      "examples": [
+        {
+          "cn": "他们尽管性格不同，但是有很多共同爱好。",
+          "pinyin": "",
+          "vn": "Mặc dù tính cách họ khác nhau, nhưng họ có rất nhiều sở thích chung."
+        },
+        {
+          "cn": "尽管时间紧张、压力很大，但是他们还是完成了任务。",
+          "pinyin": "",
+          "vn": "Dù thời gian gấp gáp, áp lực lớn, nhưng họ vẫn hoàn thành nhiệm vụ."
+        },
+        {
+          "cn": "尽管她已经很累了，可是还是很耐心地给女儿读睡前故事。",
+          "pinyin": "",
+          "vn": "Dù cô ấy đã rất mệt, nhưng vẫn kiên nhẫn đọc truyện trước khi ngủ cho con gái."
+        }
+      ]
+    },
+    {
+      "title": "指示代词\"此\"",
+      "explanation_vn": "Đại từ chỉ định \"此\" biểu thị \"này, cái này\", thường dùng trong văn viết hoặc các trường hợp trang trọng. Cấu trúc: 此 + danh từ/lượng từ đơn âm tiết (= 这/这个, dùng trong văn viết/trường hợp trang trọng): 此次 (lần này), 此人 (người này), 从此 (từ đó), 因此 (vì thế), 此外 (ngoài ra), 在此 (tại đây). 此 luôn đi thẳng với danh từ/lượng từ đơn âm tiết, không nói 此个 (như 这个).",
+      "examples": [
+        {
+          "cn": "此次出差，让两人熟悉了起来，从此成了好朋友。",
+          "pinyin": "",
+          "vn": "Chuyến công tác này đã giúp hai người trở nên thân thiết, từ đó trở thành bạn tốt."
+        },
+        {
+          "cn": "此人聪明、有能力，一定能顺利完成任务。",
+          "pinyin": "",
+          "vn": "Người này thông minh, có năng lực, nhất định sẽ hoàn thành nhiệm vụ thuận lợi."
+        },
+        {
+          "cn": "此材料很重要，必须直接交给他。",
+          "pinyin": "",
+          "vn": "Tài liệu này rất quan trọng, phải trực tiếp đưa cho anh ấy."
+        }
+      ]
+    },
+    {
+      "title": "时间副词\"从来\"",
+      "explanation_vn": "Phó từ chỉ thời gian \"从来\" chỉ việc gì đó luôn như vậy từ trước đến nay. Thường dùng trong câu phủ định, đôi khi cũng dùng trong câu khẳng định. Cấu trúc: 从来 + 不/没(有) + ĐT (xưa nay không/chưa bao giờ...); câu khẳng định phải có 都/就 đi kèm: 他从来都很认真 (không nói 他从来很认真). 从来 nhấn mạnh tính NHẤT QUÁN từ quá khứ đến hiện tại, chủ yếu dùng trong câu phủ định (thói quen, ý muốn xưa nay không có) hoặc với 没(有)...过 (chưa từng trải qua).",
+      "examples": [
+        {
+          "cn": "爱，从来都是相互尊重、理解与支持，不是吗？",
+          "pinyin": "",
+          "vn": "Tình yêu, từ trước đến nay vẫn luôn là sự tôn trọng, thấu hiểu và ủng hộ lẫn nhau, phải không?"
+        },
+        {
+          "cn": "我从来没见过这个颜色的花，它叫什么名字啊？",
+          "pinyin": "",
+          "vn": "Tôi chưa từng thấy bông hoa màu này bao giờ, nó tên là gì vậy?"
+        },
+        {
+          "cn": "我从来不喜欢一个人旅游，每次都要和家人或朋友一起去。",
+          "pinyin": "",
+          "vn": "Tôi chưa bao giờ thích đi du lịch một mình, lần nào cũng phải đi cùng gia đình hoặc bạn bè."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "家月，给你的，祝你生日快乐！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "啊，好漂亮的花！还有巧克力！你怎么知道我喜欢这个巧克力？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "上次咱们去超市，看你拿起来看了看又放下了，我就记住了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好感动！我不说你也懂我在想什么，你真是细心又浪漫。其实刚认识不久，你的幽默与耐心就很吸引我，不过我当时也只把你当普通朋友。如果你没有一直找我聊天儿，我们可能就错过了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "我终于遇见了对的人，哪能错过呢？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "遇见你，我也觉得很幸运。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lý Văn: Gia Nguyệt, tặng em này, chúc em sinh nhật vui vẻ!\nBạch Gia Nguyệt: A, hoa đẹp quá! Còn có cả sô-cô-la nữa! Sao anh biết em thích loại sô-cô-la này?\nLý Văn: Lần trước mình đi siêu thị, anh thấy em cầm lên xem rồi lại đặt xuống, nên anh nhớ luôn.\nBạch Gia Nguyệt: Cảm động quá! Em không nói mà anh vẫn hiểu em đang nghĩ gì, anh đúng là người tinh tế lại lãng mạn. Thật ra mới quen nhau không lâu, sự hài hước và kiên nhẫn của anh đã rất thu hút em rồi, nhưng lúc đó em cũng chỉ coi anh là bạn bình thường thôi. Nếu anh không liên tục tìm em trò chuyện, có lẽ chúng ta đã bỏ lỡ nhau rồi.\nLý Văn: Cuối cùng anh cũng gặp được đúng người, sao có thể bỏ lỡ được chứ?\nBạch Gia Nguyệt: Gặp được anh, em cũng thấy mình thật may mắn.",
+      "audio_dialogue": "9-1.mp3",
+      "audio_vocab": "9-2.mp3",
+      "questions": [
+        {
+          "q_cn": "李文为什么知道家月喜欢那种巧克力？",
+          "q_vn": "Vì sao Lý Văn biết Gia Nguyệt thích loại sô-cô-la đó?",
+          "a_cn": "因为上次他们去超市时，李文看到家月拿起那种巧克力看了看又放下，就记住了。",
+          "a_vn": "Vì lần trước đi siêu thị, Lý Văn thấy Gia Nguyệt cầm loại sô-cô-la đó lên xem rồi lại đặt xuống, nên anh đã nhớ."
+        },
+        {
+          "q_cn": "家月认为李文是个什么样的人？",
+          "q_vn": "Gia Nguyệt cho rằng Lý Văn là người như thế nào？",
+          "a_cn": "家月认为李文很细心又浪漫，而且幽默、有耐心。",
+          "a_vn": "Gia Nguyệt cho rằng Lý Văn rất tinh tế lại lãng mạn, hơn nữa còn hài hước và kiên nhẫn."
+        },
+        {
+          "q_cn": "如果李文没有一直找家月聊天儿，会怎么样？",
+          "q_vn": "Nếu Lý Văn không liên tục tìm Gia Nguyệt trò chuyện thì sẽ ra sao？",
+          "a_cn": "他们可能就会错过彼此，没能在一起。",
+          "a_vn": "Họ có thể đã bỏ lỡ nhau, không thể đến với nhau."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "看到一飞和同乐结婚后这么幸福，我这个介绍人也特别开心。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是啊，同乐是你的好朋友，一飞是你妹妹，你都很了解。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "嗯，他们尽管性格不同，但是有很多共同爱好。特别是同乐人好，性格也好，很有责任感。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是的，一飞也算在对的时间遇到了对的人。后边的路还很长，希望他们能一直相互理解、相互支持。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我了解同乐，更了解一飞，相信他们会一直走下去的。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "祝他们越来越幸福。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Thấy Nhất Phi và Đồng Lạc kết hôn hạnh phúc như vậy, mình là người mai mối cũng thấy đặc biệt vui.\nLưu Minh: Đúng vậy, Đồng Lạc là bạn thân của em, Nhất Phi là em gái em, em hiểu rõ cả hai người.\nVương Nhất Tuyết: Ừm, dù hai người tính cách khác nhau, nhưng có rất nhiều sở thích chung. Đặc biệt Đồng Lạc là người tốt, tính cách cũng tốt, rất có trách nhiệm.\nLưu Minh: Đúng vậy, Nhất Phi cũng coi như đã gặp đúng người vào đúng thời điểm. Con đường phía trước còn dài, hy vọng họ sẽ luôn thấu hiểu và ủng hộ lẫn nhau.\nVương Nhất Tuyết: Em hiểu Đồng Lạc, lại càng hiểu Nhất Phi hơn, tin rằng họ sẽ đi cùng nhau đến cuối con đường.\nLưu Minh: Chúc họ ngày càng hạnh phúc.",
+      "audio_dialogue": "9-3.mp3",
+      "audio_vocab": "9-4.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪和刘明分别是同乐、一飞的什么人？",
+          "q_vn": "Vương Nhất Tuyết và Lưu Minh là ai của Đồng Lạc và Nhất Phi？",
+          "a_cn": "同乐是王一雪的好朋友，一飞是刘明的妹妹（也是王一雪的妹妹）。",
+          "a_vn": "Đồng Lạc là bạn thân của Vương Nhất Tuyết, Nhất Phi là em gái của Vương Nhất Tuyết."
+        },
+        {
+          "q_cn": "王一雪认为同乐是个什么样的人？",
+          "q_vn": "Vương Nhất Tuyết cho rằng Đồng Lạc là người như thế nào？",
+          "a_cn": "王一雪认为同乐人好，性格也好，很有责任感。",
+          "a_vn": "Vương Nhất Tuyết cho rằng Đồng Lạc là người tốt, tính cách cũng tốt, rất có trách nhiệm."
+        },
+        {
+          "q_cn": "对话中希望一飞和同乐以后怎样相处？",
+          "q_vn": "Trong đoạn hội thoại, họ mong Nhất Phi và Đồng Lạc sau này đối xử với nhau như thế nào？",
+          "a_cn": "希望他们能一直相互理解、相互支持。",
+          "a_vn": "Mong họ sẽ luôn thấu hiểu và ủng hộ lẫn nhau."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "王一雪比杨同乐更早进入公司。杨同乐刚来不久，王一雪对他印象就非常好：人很实在，性格阳光，工作负责，表现积极……后来他们一起出了次差，此次出差，让两人熟悉了起来，从此成了好朋友。一次聊天儿时，王一雪了解到杨同乐还没女朋友，正好自己的妹妹王一飞也没有男朋友，于是王一雪就把王一飞介绍给了他。杨同乐和王一飞认识后，很聊得来，两人之间慢慢产生了爱情，最后成了夫妻。杨同乐说自己很幸运，和王一雪这份同事间的友情，给他带来了美好的爱情。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết vào công ty sớm hơn Dương Đồng Lạc. Dương Đồng Lạc mới đến chưa lâu, Vương Nhất Tuyết đã có ấn tượng rất tốt về anh: con người thật thà, tính cách rạng rỡ, làm việc có trách nhiệm, thể hiện tích cực... Sau đó hai người cùng đi công tác một lần, chuyến công tác này đã giúp hai người trở nên thân thiết, từ đó trở thành bạn tốt của nhau. Trong một lần trò chuyện, Vương Nhất Tuyết biết được Dương Đồng Lạc vẫn chưa có bạn gái, đúng lúc em gái mình là Vương Nhất Phi cũng chưa có bạn trai, thế là Vương Nhất Tuyết liền giới thiệu Nhất Phi cho anh. Sau khi Dương Đồng Lạc và Vương Nhất Phi quen biết nhau, hai người rất hợp chuyện, tình cảm giữa họ dần dần nảy sinh, cuối cùng trở thành vợ chồng. Dương Đồng Lạc nói rằng mình thật may mắn, chính tình bạn đồng nghiệp này với Vương Nhất Tuyết đã mang đến cho anh một tình yêu tốt đẹp.",
+      "audio_dialogue": "9-5.mp3",
+      "audio_vocab": "9-6.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪对刚来公司的杨同乐印象怎么样？",
+          "q_vn": "Vương Nhất Tuyết có ấn tượng thế nào về Dương Đồng Lạc khi anh mới vào công ty？",
+          "a_cn": "印象非常好，觉得他人很实在，性格阳光，工作负责，表现积极。",
+          "a_vn": "Ấn tượng rất tốt, cảm thấy anh thật thà, tính cách rạng rỡ, làm việc có trách nhiệm, thể hiện tích cực."
+        },
+        {
+          "q_cn": "王一雪是怎么把杨同乐和王一飞联系到一起的？",
+          "q_vn": "Vương Nhất Tuyết đã kết nối Dương Đồng Lạc và Vương Nhất Phi với nhau như thế nào？",
+          "a_cn": "王一雪知道杨同乐没有女朋友，正好自己妹妹王一飞也没有男朋友，就把妹妹介绍给了他。",
+          "a_vn": "Vương Nhất Tuyết biết Dương Đồng Lạc chưa có bạn gái, đúng lúc em gái mình Vương Nhất Phi cũng chưa có bạn trai, nên đã giới thiệu em gái cho anh."
+        },
+        {
+          "q_cn": "杨同乐和王一雪是怎么熟悉起来的？",
+          "q_vn": "Dương Đồng Lạc và Vương Nhất Tuyết đã trở nên thân thiết với nhau như thế nào？",
+          "a_cn": "他们一起出了一次差，这次出差让两人熟悉起来，成了好朋友。",
+          "a_vn": "Họ cùng đi công tác một lần, chuyến công tác đó đã giúp hai người trở nên thân thiết và thành bạn tốt."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "李文在校园里遇见白家月，从此，他们的人生变得更加精彩；王一飞和杨同乐通过王一雪介绍认识后，感情越来越深，最后两人幸福地走到了一起。在我看来，遇见爱情的方式并不重要，重要的是在合适的时间遇到了合适的人。遇见你，刚刚好。不过美好的遇见只是爱的开始，爱更需要经营。在一段感情中，两个人要多关注对方的感受，尤其是结婚后，更要共同经营好家庭，日子才能越过越好。爱，从来都是相互尊重、理解与支持，不是吗？",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lý Văn gặp Bạch Gia Nguyệt trong khuôn viên trường, từ đó, cuộc sống của họ trở nên rực rỡ hơn; Vương Nhất Phi và Dương Đồng Lạc quen nhau qua sự giới thiệu của Vương Nhất Tuyết, tình cảm ngày càng sâu đậm, cuối cùng hai người đã hạnh phúc đến với nhau. Theo tôi, cách thức gặp được tình yêu không quan trọng, điều quan trọng là đã gặp đúng người vào đúng thời điểm. Gặp em, thật vừa vặn. Nhưng cuộc gặp gỡ tốt đẹp chỉ là khởi đầu của tình yêu, tình yêu còn cần được vun đắp nhiều hơn nữa. Trong một mối quan hệ, hai người cần quan tâm nhiều hơn đến cảm nhận của đối phương, đặc biệt là sau khi kết hôn, càng cần cùng nhau vun đắp tổ ấm, để cuộc sống ngày càng tốt đẹp hơn. Tình yêu, từ trước đến nay vẫn luôn là sự tôn trọng, thấu hiểu và ủng hộ lẫn nhau, phải không?",
+      "audio_dialogue": "9-7.mp3",
+      "audio_vocab": "9-8.mp3",
+      "questions": [
+        {
+          "q_cn": "作者认为遇见爱情最重要的是什么？",
+          "q_vn": "Tác giả cho rằng điều quan trọng nhất khi gặp được tình yêu là gì？",
+          "a_cn": "重要的是在合适的时间遇到了合适的人，方式并不重要。",
+          "a_vn": "Điều quan trọng là gặp đúng người vào đúng thời điểm, còn cách thức gặp gỡ không quan trọng."
+        },
+        {
+          "q_cn": "作者认为美好的遇见之后还需要做什么？",
+          "q_vn": "Tác giả cho rằng sau cuộc gặp gỡ tốt đẹp còn cần làm gì？",
+          "a_cn": "美好的遇见只是爱的开始，爱更需要经营，两个人要多关注对方的感受。",
+          "a_vn": "Cuộc gặp gỡ tốt đẹp chỉ là khởi đầu của tình yêu, tình yêu cần được vun đắp nhiều hơn, hai người cần quan tâm nhiều hơn đến cảm nhận của đối phương."
+        },
+        {
+          "q_cn": "李文和白家月、王一飞和杨同乐是怎么认识的？",
+          "q_vn": "Lý Văn và Bạch Gia Nguyệt, Vương Nhất Phi và Dương Đồng Lạc đã quen nhau như thế nào？",
+          "a_cn": "李文在校园里遇见了白家月，王一飞和杨同乐是通过王一雪介绍认识的。",
+          "a_vn": "Lý Văn gặp Bạch Gia Nguyệt trong khuôn viên trường, còn Vương Nhất Phi và Dương Đồng Lạc quen nhau qua sự giới thiệu của Vương Nhất Tuyết."
+        }
+      ]
+    }
+  ]
+}

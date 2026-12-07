@@ -1,0 +1,1005 @@
+{
+  "vocab": [
+    {
+      "hanzi": "怎样",
+      "pinyin": "zěnyàng",
+      "pos": "đt.",
+      "vn": "như thế nào",
+      "examples": [
+        {
+          "cn": "你觉得这个办法怎样?",
+          "pinyin": "Nǐ juéde zhège bànfǎ zěnyàng?",
+          "vn": "Bạn thấy cách này thế nào?"
+        },
+        {
+          "cn": "我们应该怎样解决这个问题?",
+          "pinyin": "Wǒmen yīnggāi zěnyàng jiějué zhège wèntí?",
+          "vn": "Chúng ta nên giải quyết vấn đề này như thế nào?"
+        },
+        {
+          "cn": "不管生活怎样变化,他都很乐观。",
+          "pinyin": "Bùguǎn shēnghuó zěnyàng biànhuà, tā dōu hěn lèguān.",
+          "vn": "Dù cuộc sống thay đổi thế nào, anh ấy vẫn luôn lạc quan."
+        }
+      ]
+    },
+    {
+      "hanzi": "过节",
+      "pinyin": "guòjié",
+      "pos": "dgt.",
+      "vn": "ăn mừng lễ, đón lễ",
+      "examples": [
+        {
+          "cn": "春节的时候,大家都回家过节。",
+          "pinyin": "Chūnjié de shíhou, dàjiā dōu huí jiā guòjié.",
+          "vn": "Vào dịp Tết, mọi người đều về nhà ăn Tết."
+        },
+        {
+          "cn": "我们今年打算在国外过节。",
+          "pinyin": "Wǒmen jīnnián dǎsuàn zài guówài guòjié.",
+          "vn": "Năm nay chúng tôi dự định đón lễ ở nước ngoài."
+        },
+        {
+          "cn": "过节的时候街上特别热闹。",
+          "pinyin": "Guòjié de shíhou jiē shang tèbié rènao.",
+          "vn": "Những ngày lễ phố xá đặc biệt nhộn nhịp."
+        }
+      ]
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "pos": "dt.",
+      "vn": "lễ, tết",
+      "examples": [
+        {
+          "cn": "中秋节是中国重要的节日。",
+          "pinyin": "Zhōngqiūjié shì Zhōngguó zhòngyào de jiérì.",
+          "vn": "Tết Trung Thu là ngày lễ quan trọng của Trung Quốc."
+        },
+        {
+          "cn": "快到过节的时候了,我们准备买些礼物。",
+          "pinyin": "Kuài dào guòjié de shíhou le, wǒmen zhǔnbèi mǎi xiē lǐwù.",
+          "vn": "Sắp đến ngày lễ rồi, chúng tôi chuẩn bị mua ít quà."
+        },
+        {
+          "cn": "每年这个节我们全家都会一起聚聚。",
+          "pinyin": "Měi nián zhège jié wǒmen quánjiā dōu huì yìqǐ jùju.",
+          "vn": "Mỗi năm vào dịp lễ này cả nhà tôi đều sum họp."
+        }
+      ]
+    },
+    {
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "pos": "dt.",
+      "vn": "ngày lễ",
+      "examples": [
+        {
+          "cn": "春节是中国最重要的节日。",
+          "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+          "vn": "Tết Nguyên Đán là ngày lễ quan trọng nhất của Trung Quốc."
+        },
+        {
+          "cn": "这个节日你们是怎么过的?",
+          "pinyin": "Zhège jiérì nǐmen shì zěnme guò de?",
+          "vn": "Ngày lễ này các bạn đón như thế nào?"
+        },
+        {
+          "cn": "每个国家都有自己独特的节日。",
+          "pinyin": "Měi ge guójiā dōu yǒu zìjǐ dútè de jiérì.",
+          "vn": "Mỗi quốc gia đều có ngày lễ đặc trưng riêng."
+        }
+      ]
+    },
+    {
+      "hanzi": "联欢",
+      "pinyin": "liánhuān",
+      "pos": "dgt.",
+      "vn": "liên hoan, họp mặt vui vẻ",
+      "examples": [
+        {
+          "cn": "学校今晚举行新年联欢晚会。",
+          "pinyin": "Xuéxiào jīnwǎn jǔxíng xīnnián liánhuān wǎnhuì.",
+          "vn": "Tối nay trường tổ chức dạ hội liên hoan mừng năm mới."
+        },
+        {
+          "cn": "我们班打算周五晚上联欢一下。",
+          "pinyin": "Wǒmen bān dǎsuàn zhōuwǔ wǎnshang liánhuān yíxià.",
+          "vn": "Lớp chúng tôi dự định tối thứ sáu liên hoan một chút."
+        },
+        {
+          "cn": "春节联欢晚会每年都有很多人看。",
+          "pinyin": "Chūnjié liánhuān wǎnhuì měi nián dōu yǒu hěn duō rén kàn.",
+          "vn": "Chương trình liên hoan Tết mỗi năm đều có rất nhiều người xem."
+        }
+      ]
+    },
+    {
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "pos": "phó.",
+      "vn": "khoảng, đại khái",
+      "examples": [
+        {
+          "cn": "这个工作大概需要三天才能完成。",
+          "pinyin": "Zhège gōngzuò dàgài xūyào sān tiān cái néng wánchéng.",
+          "vn": "Công việc này đại khái cần ba ngày mới hoàn thành được."
+        },
+        {
+          "cn": "他大概不会来了。",
+          "pinyin": "Tā dàgài bú huì lái le.",
+          "vn": "Anh ấy có lẽ sẽ không đến nữa."
+        },
+        {
+          "cn": "现在大概是晚上八点。",
+          "pinyin": "Xiànzài dàgài shì wǎnshang bā diǎn.",
+          "vn": "Bây giờ khoảng tám giờ tối."
+        }
+      ]
+    },
+    {
+      "hanzi": "春节",
+      "pinyin": "Chūnjié",
+      "pos": "danh từ riêng",
+      "vn": "Tết Nguyên Đán (Xuân Tiết)",
+      "examples": [
+        {
+          "cn": "春节的时候我们都要吃饺子。",
+          "pinyin": "Chūnjié de shíhou wǒmen dōu yào chī jiǎozi.",
+          "vn": "Vào dịp Tết chúng tôi đều phải ăn sủi cảo."
+        },
+        {
+          "cn": "今年春节我打算回老家看爷爷奶奶。",
+          "pinyin": "Jīnnián Chūnjié wǒ dǎsuàn huí lǎojiā kàn yéye nǎinai.",
+          "vn": "Tết năm nay mình dự định về quê thăm ông bà."
+        },
+        {
+          "cn": "春节前,街上到处都挂着红灯笼。",
+          "pinyin": "Chūnjié qián, jiē shang dàochù dōu guà zhe hóng dēnglong.",
+          "vn": "Trước Tết, trên phố khắp nơi treo đèn lồng đỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "pos": "dt.",
+      "vn": "dì, cô",
+      "examples": [
+        {
+          "cn": "这是我妈妈的妹妹,我叫她阿姨。",
+          "pinyin": "Zhè shì wǒ māma de mèimei, wǒ jiào tā āyí.",
+          "vn": "Đây là em gái của mẹ mình, mình gọi là dì."
+        },
+        {
+          "cn": "阿姨,请问洗手间在哪儿?",
+          "pinyin": "Āyí, qǐngwèn xǐshǒujiān zài nǎr?",
+          "vn": "Cô ơi, cho hỏi nhà vệ sinh ở đâu ạ?"
+        },
+        {
+          "cn": "楼下那位阿姨对我们特别好。",
+          "pinyin": "Lóuxià nà wèi āyí duì wǒmen tèbié hǎo.",
+          "vn": "Cô hàng xóm ở tầng dưới đối xử với chúng tôi rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "pos": "dt.",
+      "vn": "chú, bác",
+      "examples": [
+        {
+          "cn": "这是我爸爸的弟弟,我叫他叔叔。",
+          "pinyin": "Zhè shì wǒ bàba de dìdi, wǒ jiào tā shūshu.",
+          "vn": "Đây là em trai của bố mình, mình gọi là chú."
+        },
+        {
+          "cn": "叔叔,您好,请坐。",
+          "pinyin": "Shūshu, nín hǎo, qǐng zuò.",
+          "vn": "Chào chú, mời chú ngồi."
+        },
+        {
+          "cn": "我叔叔是一名医生。",
+          "pinyin": "Wǒ shūshu shì yì míng yīshēng.",
+          "vn": "Chú của mình là bác sĩ."
+        }
+      ]
+    },
+    {
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "pos": "dgt.",
+      "vn": "nhận",
+      "examples": [
+        {
+          "cn": "我收到了你寄来的礼物。",
+          "pinyin": "Wǒ shōudào le nǐ jì lái de lǐwù.",
+          "vn": "Mình đã nhận được món quà bạn gửi."
+        },
+        {
+          "cn": "过年的时候,孩子们都能收到压岁钱。",
+          "pinyin": "Guònián de shíhou, háizimen dōu néng shōudào yāsuìqián.",
+          "vn": "Vào dịp Tết, bọn trẻ đều nhận được tiền lì xì."
+        },
+        {
+          "cn": "这家店不收现金,只收手机支付。",
+          "pinyin": "Zhè jiā diàn bù shōu xiànjīn, zhǐ shōu shǒujī zhīfù.",
+          "vn": "Cửa hàng này không nhận tiền mặt, chỉ nhận thanh toán qua điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "pos": "phó.",
+      "vn": "luôn luôn",
+      "examples": [
+        {
+          "cn": "他工作总是很认真。",
+          "pinyin": "Tā gōngzuò zǒngshì hěn rènzhēn.",
+          "vn": "Anh ấy làm việc lúc nào cũng rất nghiêm túc."
+        },
+        {
+          "cn": "下雨天我总想睡觉。",
+          "pinyin": "Xiàyǔ tiān wǒ zǒng xiǎng shuìjiào.",
+          "vn": "Ngày mưa mình luôn muốn ngủ."
+        },
+        {
+          "cn": "她总是第一个到教室。",
+          "pinyin": "Tā zǒngshì dì-yī ge dào jiàoshì.",
+          "vn": "Cô ấy luôn luôn là người đến lớp đầu tiên."
+        }
+      ]
+    },
+    {
+      "hanzi": "起",
+      "pinyin": "qǐ",
+      "pos": "dgt.",
+      "vn": "lên (bổ ngữ chỉ sự đề cập/bắt đầu, đi sau động từ)",
+      "examples": [
+        {
+          "cn": "我突然想起了一件重要的事。",
+          "pinyin": "Wǒ tūrán xiǎngqǐ le yí jiàn zhòngyào de shì.",
+          "vn": "Mình đột nhiên nhớ ra một việc quan trọng."
+        },
+        {
+          "cn": "说起这件事,我就觉得很好笑。",
+          "pinyin": "Shuōqǐ zhè jiàn shì, wǒ jiù juéde hěn hǎoxiào.",
+          "vn": "Nhắc đến chuyện này, mình thấy buồn cười quá."
+        },
+        {
+          "cn": "他拿起手机看了看时间。",
+          "pinyin": "Tā náqǐ shǒujī kàn le kàn shíjiān.",
+          "vn": "Anh ấy cầm điện thoại lên xem giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "pos": "dgt.",
+      "vn": "gặp mặt",
+      "examples": [
+        {
+          "cn": "我们好久没见面了。",
+          "pinyin": "Wǒmen hǎojiǔ méi jiànmiàn le.",
+          "vn": "Chúng ta lâu rồi không gặp mặt."
+        },
+        {
+          "cn": "我们明天下午三点见面吧。",
+          "pinyin": "Wǒmen míngtiān xiàwǔ sān diǎn jiànmiàn ba.",
+          "vn": "Ngày mai ba giờ chiều chúng ta gặp nhau nhé."
+        },
+        {
+          "cn": "第一次见面,他给我留下了很好的印象。",
+          "pinyin": "Dì-yī cì jiànmiàn, tā gěi wǒ liúxià le hěn hǎo de yìnxiàng.",
+          "vn": "Lần đầu gặp mặt, anh ấy để lại cho mình ấn tượng rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "矿泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "pos": "dt.",
+      "vn": "nước khoáng",
+      "examples": [
+        {
+          "cn": "请给我一瓶矿泉水。",
+          "pinyin": "Qǐng gěi wǒ yì píng kuàngquánshuǐ.",
+          "vn": "Cho mình xin một chai nước khoáng."
+        },
+        {
+          "cn": "出门旅行,记得带几瓶矿泉水。",
+          "pinyin": "Chūmén lǚxíng, jìde dài jǐ píng kuàngquánshuǐ.",
+          "vn": "Ra ngoài du lịch nhớ mang theo vài chai nước khoáng."
+        },
+        {
+          "cn": "天气太热了,我一天要喝好几瓶矿泉水。",
+          "pinyin": "Tiānqì tài rè le, wǒ yì tiān yào hē hǎo jǐ píng kuàngquánshuǐ.",
+          "vn": "Thời tiết nóng quá, mình một ngày phải uống mấy chai nước khoáng."
+        }
+      ]
+    },
+    {
+      "hanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "pos": "phó.",
+      "vn": "vừa mới",
+      "examples": [
+        {
+          "cn": "他刚刚还在这儿,怎么突然不见了?",
+          "pinyin": "Tā gānggāng hái zài zhèr, zěnme tūrán bú jiàn le?",
+          "vn": "Anh ấy vừa mới còn ở đây, sao đột nhiên biến mất rồi?"
+        },
+        {
+          "cn": "我刚刚吃完饭,现在不饿。",
+          "pinyin": "Wǒ gānggāng chī wán fàn, xiànzài bú è.",
+          "vn": "Mình vừa mới ăn cơm xong, bây giờ không đói."
+        },
+        {
+          "cn": "这件事是我刚刚才知道的。",
+          "pinyin": "Zhè jiàn shì shì wǒ gānggāng cái zhīdào de.",
+          "vn": "Chuyện này là mình vừa mới biết thôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "pos": "dgt.",
+      "vn": "xuất phát, khởi hành",
+      "examples": [
+        {
+          "cn": "我们明天早上八点出发。",
+          "pinyin": "Wǒmen míngtiān zǎoshang bā diǎn chūfā.",
+          "vn": "Chúng ta sáng mai tám giờ xuất phát."
+        },
+        {
+          "cn": "快点儿,再不出发就赶不上火车了。",
+          "pinyin": "Kuài diǎnr, zài bù chūfā jiù gǎn bu shàng huǒchē le.",
+          "vn": "Nhanh lên, không xuất phát ngay là lỡ tàu đấy."
+        },
+        {
+          "cn": "飞机已经出发了,我们只好改签。",
+          "pinyin": "Fēijī yǐjīng chūfā le, wǒmen zhǐhǎo gǎiqiān.",
+          "vn": "Máy bay đã khởi hành rồi, chúng tôi đành phải đổi vé."
+        }
+      ]
+    },
+    {
+      "hanzi": "不久",
+      "pinyin": "bùjiǔ",
+      "pos": "tt.",
+      "vn": "chẳng bao lâu, không lâu sau",
+      "examples": [
+        {
+          "cn": "他来中国不久,汉语说得已经不错了。",
+          "pinyin": "Tā lái Zhōngguó bùjiǔ, Hànyǔ shuō de yǐjīng búcuò le.",
+          "vn": "Anh ấy đến Trung Quốc chưa lâu mà tiếng Hán đã nói khá tốt rồi."
+        },
+        {
+          "cn": "不久之后,我们就要毕业了。",
+          "pinyin": "Bùjiǔ zhīhòu, wǒmen jiù yào bìyè le.",
+          "vn": "Chẳng bao lâu nữa chúng tôi sẽ tốt nghiệp."
+        },
+        {
+          "cn": "他们结婚不久就有了孩子。",
+          "pinyin": "Tāmen jiéhūn bùjiǔ jiù yǒu le háizi.",
+          "vn": "Họ kết hôn không lâu thì có con."
+        }
+      ]
+    },
+    {
+      "hanzi": "发生",
+      "pinyin": "fāshēng",
+      "pos": "dgt.",
+      "vn": "xảy ra, phát sinh",
+      "examples": [
+        {
+          "cn": "昨天这儿发生了一件奇怪的事。",
+          "pinyin": "Zuótiān zhèr fāshēng le yí jiàn qíguài de shì.",
+          "vn": "Hôm qua ở đây đã xảy ra một chuyện kỳ lạ."
+        },
+        {
+          "cn": "这种事情是怎么发生的?",
+          "pinyin": "Zhè zhǒng shìqing shì zěnme fāshēng de?",
+          "vn": "Chuyện như thế này xảy ra như thế nào vậy?"
+        },
+        {
+          "cn": "希望这样的事情不要再发生了。",
+          "pinyin": "Xīwàng zhèyàng de shìqing bú yào zài fāshēng le.",
+          "vn": "Hy vọng chuyện như thế này đừng xảy ra nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "pos": "phó.",
+      "vn": "vừa, vừa mới (cách đây không lâu)",
+      "examples": [
+        {
+          "cn": "我刚到家,你就打电话来了。",
+          "pinyin": "Wǒ gāng dào jiā, nǐ jiù dǎ diànhuà lái le.",
+          "vn": "Mình vừa về đến nhà thì bạn gọi điện đến."
+        },
+        {
+          "cn": "他刚走,你再等一会儿也许能追上他。",
+          "pinyin": "Tā gāng zǒu, nǐ zài děng yíhuìr yěxǔ néng zhuīshang tā.",
+          "vn": "Anh ấy vừa mới đi, bạn đợi thêm một chút có lẽ đuổi kịp."
+        },
+        {
+          "cn": "这件衣服刚买的,还没穿过呢。",
+          "pinyin": "Zhè jiàn yīfu gāng mǎi de, hái méi chuān guo ne.",
+          "vn": "Cái áo này vừa mới mua, còn chưa mặc lần nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "pos": "liên.",
+      "vn": "chỉ cần",
+      "examples": [
+        {
+          "cn": "只要你努力,就一定能成功。",
+          "pinyin": "Zhǐyào nǐ nǔlì, jiù yídìng néng chénggōng.",
+          "vn": "Chỉ cần bạn nỗ lực là nhất định sẽ thành công."
+        },
+        {
+          "cn": "只要天气好,我们就去爬山。",
+          "pinyin": "Zhǐyào tiānqì hǎo, wǒmen jiù qù páshān.",
+          "vn": "Chỉ cần thời tiết đẹp là chúng ta sẽ đi leo núi."
+        },
+        {
+          "cn": "只要你需要,我随时都可以帮你。",
+          "pinyin": "Zhǐyào nǐ xūyào, wǒ suíshí dōu kěyǐ bāng nǐ.",
+          "vn": "Chỉ cần bạn cần, mình lúc nào cũng có thể giúp bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "学期",
+      "pinyin": "xuéqī",
+      "pos": "dt.",
+      "vn": "học kỳ",
+      "examples": [
+        {
+          "cn": "这个学期我选了五门课。",
+          "pinyin": "Zhège xuéqī wǒ xuǎn le wǔ mén kè.",
+          "vn": "Học kỳ này mình đăng ký năm môn học."
+        },
+        {
+          "cn": "下个学期我们要换教室了。",
+          "pinyin": "Xià ge xuéqī wǒmen yào huàn jiàoshì le.",
+          "vn": "Học kỳ sau chúng tôi phải đổi phòng học."
+        },
+        {
+          "cn": "这个学期快结束了,大家都在准备考试。",
+          "pinyin": "Zhège xuéqī kuài jiéshù le, dàjiā dōu zài zhǔnbèi kǎoshì.",
+          "vn": "Học kỳ này sắp kết thúc rồi, mọi người đều đang chuẩn bị thi."
+        }
+      ]
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "pos": "dgt.",
+      "vn": "tốt nghiệp",
+      "examples": [
+        {
+          "cn": "我明年就要大学毕业了。",
+          "pinyin": "Wǒ míngnián jiù yào dàxué bìyè le.",
+          "vn": "Sang năm mình sẽ tốt nghiệp đại học."
+        },
+        {
+          "cn": "毕业以后你打算做什么工作?",
+          "pinyin": "Bìyè yǐhòu nǐ dǎsuàn zuò shénme gōngzuò?",
+          "vn": "Sau khi tốt nghiệp bạn dự định làm công việc gì?"
+        },
+        {
+          "cn": "他大学毕业后就去了上海工作。",
+          "pinyin": "Tā dàxué bìyè hòu jiù qù le Shànghǎi gōngzuò.",
+          "vn": "Sau khi tốt nghiệp đại học anh ấy liền đi làm ở Thượng Hải."
+        }
+      ]
+    },
+    {
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "pos": "dgt.",
+      "vn": "sinh ra, ra đời",
+      "examples": [
+        {
+          "cn": "我出生在一个小城市。",
+          "pinyin": "Wǒ chūshēng zài yí ge xiǎo chéngshì.",
+          "vn": "Mình sinh ra ở một thành phố nhỏ."
+        },
+        {
+          "cn": "他是1995年出生的。",
+          "pinyin": "Tā shì yī jiǔ jiǔ wǔ nián chūshēng de.",
+          "vn": "Anh ấy sinh năm 1995."
+        },
+        {
+          "cn": "孩子出生以后,他们的生活完全变了。",
+          "pinyin": "Háizi chūshēng yǐhòu, tāmen de shēnghuó wánquán biàn le.",
+          "vn": "Sau khi con ra đời, cuộc sống của họ hoàn toàn thay đổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "pos": "dt.",
+      "vn": "quá khứ",
+      "examples": [
+        {
+          "cn": "过去的事情就让它过去吧。",
+          "pinyin": "Guòqù de shìqing jiù ràng tā guòqù ba.",
+          "vn": "Chuyện quá khứ thì cứ để nó qua đi."
+        },
+        {
+          "cn": "我比过去更喜欢读书了。",
+          "pinyin": "Wǒ bǐ guòqù gèng xǐhuan dúshū le.",
+          "vn": "Mình thích đọc sách hơn so với trước kia."
+        },
+        {
+          "cn": "那已经是过去的事了,别再提了。",
+          "pinyin": "Nà yǐjīng shì guòqù de shì le, bié zài tí le.",
+          "vn": "Đó đã là chuyện quá khứ rồi, đừng nhắc lại nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "懂得",
+      "pinyin": "dǒngde",
+      "pos": "dgt.",
+      "vn": "hiểu được",
+      "examples": [
+        {
+          "cn": "他很懂得照顾别人。",
+          "pinyin": "Tā hěn dǒngde zhàogù biérén.",
+          "vn": "Anh ấy rất biết cách chăm sóc người khác."
+        },
+        {
+          "cn": "我们要懂得珍惜时间。",
+          "pinyin": "Wǒmen yào dǒngde zhēnxī shíjiān.",
+          "vn": "Chúng ta phải biết trân trọng thời gian."
+        },
+        {
+          "cn": "长大以后,我才懂得父母的辛苦。",
+          "pinyin": "Zhǎngdà yǐhòu, wǒ cái dǒngde fùmǔ de xīnkǔ.",
+          "vn": "Sau khi lớn lên mình mới hiểu được sự vất vả của cha mẹ."
+        }
+      ]
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "pos": "dgt.",
+      "vn": "kiên trì",
+      "examples": [
+        {
+          "cn": "他每天坚持跑步半个小时。",
+          "pinyin": "Tā měitiān jiānchí pǎobù bàn ge xiǎoshí.",
+          "vn": "Mỗi ngày anh ấy kiên trì chạy bộ nửa tiếng."
+        },
+        {
+          "cn": "学习外语最重要的是坚持。",
+          "pinyin": "Xuéxí wàiyǔ zuì zhòngyào de shì jiānchí.",
+          "vn": "Học ngoại ngữ điều quan trọng nhất là kiên trì."
+        },
+        {
+          "cn": "虽然很累,但他还是坚持完成了比赛。",
+          "pinyin": "Suīrán hěn lèi, dàn tā háishi jiānchí wánchéng le bǐsài.",
+          "vn": "Dù rất mệt nhưng anh ấy vẫn kiên trì hoàn thành cuộc thi."
+        }
+      ]
+    },
+    {
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "pos": "dgt.",
+      "vn": "hoàn thành",
+      "examples": [
+        {
+          "cn": "我今天要完成这份作业。",
+          "pinyin": "Wǒ jīntiān yào wánchéng zhè fèn zuòyè.",
+          "vn": "Hôm nay mình phải hoàn thành bài tập này."
+        },
+        {
+          "cn": "这个项目终于完成了。",
+          "pinyin": "Zhège xiàngmù zhōngyú wánchéng le.",
+          "vn": "Dự án này cuối cùng đã hoàn thành."
+        },
+        {
+          "cn": "他用三天时间完成了这幅画。",
+          "pinyin": "Tā yòng sān tiān shíjiān wánchéng le zhè fú huà.",
+          "vn": "Anh ấy dùng ba ngày để hoàn thành bức tranh này."
+        }
+      ]
+    },
+    {
+      "hanzi": "目标",
+      "pinyin": "mùbiāo",
+      "pos": "dt.",
+      "vn": "mục tiêu",
+      "examples": [
+        {
+          "cn": "我的目标是学好汉语。",
+          "pinyin": "Wǒ de mùbiāo shì xuéhǎo Hànyǔ.",
+          "vn": "Mục tiêu của mình là học giỏi tiếng Hán."
+        },
+        {
+          "cn": "我们要为自己的目标努力奋斗。",
+          "pinyin": "Wǒmen yào wèi zìjǐ de mùbiāo nǔlì fèndòu.",
+          "vn": "Chúng ta phải nỗ lực phấn đấu vì mục tiêu của mình."
+        },
+        {
+          "cn": "这个目标太高了,恐怕很难实现。",
+          "pinyin": "Zhège mùbiāo tài gāo le, kǒngpà hěn nán shíxiàn.",
+          "vn": "Mục tiêu này quá cao, e rằng khó thực hiện được."
+        }
+      ]
+    },
+    {
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "pos": "dgt.",
+      "vn": "phát triển",
+      "examples": [
+        {
+          "cn": "这几年这座城市发展得很快。",
+          "pinyin": "Zhè jǐ nián zhè zuò chéngshì fāzhǎn de hěn kuài.",
+          "vn": "Mấy năm nay thành phố này phát triển rất nhanh."
+        },
+        {
+          "cn": "我们公司正在向国际市场发展。",
+          "pinyin": "Wǒmen gōngsī zhèngzài xiàng guójì shìchǎng fāzhǎn.",
+          "vn": "Công ty chúng tôi đang phát triển ra thị trường quốc tế."
+        },
+        {
+          "cn": "科技的发展改变了我们的生活方式。",
+          "pinyin": "Kējì de fāzhǎn gǎibiàn le wǒmen de shēnghuó fāngshì.",
+          "vn": "Sự phát triển của khoa học kỹ thuật đã thay đổi cách sống của chúng ta."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "概数表达法 - Cách diễn đạt số ước lượng",
+      "explanation_vn": "Trong tiếng Hán, hai con số liền kề nhau dùng chung với nhau để biểu thị một số lượng không chắc chắn, ước chừng. Công thức: hai số liền kề+LT → 五六个、七八天、三四年 (khoảng 5-6, 7-8, 3-4); 大概+Số+LT → \"khoảng...\" (nói ước chừng). Lưu ý: viết liền hai số liền kề, chỉ dùng một lượng từ; với số lớn, chỉ ghép hai số cuối như 二十三四个; 大概 có thể đứng trước động từ hoặc số từ.",
+      "examples": [
+        {
+          "cn": "春节大概放七八天假。",
+          "pinyin": "Chūnjié dàgài fàng qī-bā tiān jià.",
+          "vn": "Tết Nguyên đán được nghỉ khoảng bảy tám ngày."
+        },
+        {
+          "cn": "教室里来了五六个学生。",
+          "pinyin": "Jiàoshì lǐ láile wǔ-liù ge xuésheng.",
+          "vn": "Trong lớp có khoảng năm sáu học sinh đến."
+        },
+        {
+          "cn": "这些照片是三四年前照的吧？",
+          "pinyin": "Zhèxiē zhàopiàn shì sān-sì nián qián zhào de ba?",
+          "vn": "Những bức ảnh này chụp từ ba bốn năm trước đúng không?"
+        }
+      ]
+    },
+    {
+      "title": "\"刚才\"和\"刚刚\" - So sánh \"刚才\" và \"刚刚\"",
+      "explanation_vn": "\"刚才\" là danh từ chỉ thời gian, biểu thị một khoảng thời gian rất ngắn trước đó, thường là vài phút trước; có thể đặt ở đầu câu hoặc sau chủ ngữ, trước động từ. \"刚刚\" là phó từ chỉ thời gian, biểu thị khoảng thời gian không dài đối với người nói, có thể là vài phút, vài ngày thậm chí vài tháng; \"刚刚\" nên đặt sau chủ ngữ, trước động từ. Công thức: 刚才 (danh từ thời gian): đứng trước động từ hoặc đầu câu → \"vừa nãy\" (vài phút trước); 刚刚 (phó từ): đứng sau chủ ngữ, trước động từ → \"vừa mới\" (vài phút, vài ngày, vài tháng). Lưu ý: 刚才 chỉ vài phút trước, là danh từ thời gian, có thể làm định ngữ như 刚才的电话; 刚刚 là phó từ, với khoảng thời gian dài hơn vài ngày/tháng thì dùng 刚刚.",
+      "examples": [
+        {
+          "cn": "刚才的电话是我妈妈打来的。",
+          "pinyin": "Gāngcái de diànhuà shì wǒ māma dǎlái de.",
+          "vn": "Cuộc điện thoại vừa nãy là mẹ tôi gọi đến."
+        },
+        {
+          "cn": "我刚才看过一遍，不想再看了。",
+          "pinyin": "Wǒ gāngcái kànguo yí biàn, bù xiǎng zài kàn le.",
+          "vn": "Vừa nãy tôi đã xem qua một lần rồi, không muốn xem lại nữa."
+        },
+        {
+          "cn": "我刚刚看视频学会了包饺子。",
+          "pinyin": "Wǒ gānggāng kàn shìpín xuéhuìle bāo jiǎozi.",
+          "vn": "Tôi vừa mới xem video học được cách gói sủi cảo."
+        },
+        {
+          "cn": "他刚刚来北京两个月。",
+          "pinyin": "Tā gānggāng lái Běijīng liǎng ge yuè.",
+          "vn": "Anh ấy mới đến Bắc Kinh được hai tháng."
+        }
+      ]
+    },
+    {
+      "title": "条件复句\"只要……，就……\" - Câu phức điều kiện \"只要……，就……\"",
+      "explanation_vn": "Trong câu phức điều kiện \"只要……，就……\", vế đi sau \"只要\" là điều kiện đủ cần thiết, chỉ cần có điều kiện này là có thể tạo ra kết quả nêu sau \"就\". Chủ ngữ có thể đặt trước hoặc sau \"只要\". Nếu câu có hai chủ ngữ, chủ ngữ thứ hai phải đặt trước \"就\". Công thức: 只要+điều kiện đủ, CN+就+kết quả → \"chỉ cần... là...\". Lưu ý: 只要A，就B nghĩa là chỉ cần có A là có B, không cần thêm điều kiện nào khác; chủ ngữ vế sau đứng trước 就; so sánh với 只有......才...... ở bài 17, dùng khi thiếu điều kiện đó thì không có kết quả.",
+      "examples": [
+        {
+          "cn": "我只要几天不跟他视频，就很想他。",
+          "pinyin": "Wǒ zhǐyào jǐ tiān bù gēn tā shìpín, jiù hěn xiǎng tā.",
+          "vn": "Chỉ cần vài ngày không gọi video với anh ấy, tôi đã rất nhớ anh ấy."
+        },
+        {
+          "cn": "只要你同意，我们就这么决定了。",
+          "pinyin": "Zhǐyào nǐ tóngyì, wǒmen jiù zhème juédìng le.",
+          "vn": "Chỉ cần bạn đồng ý, chúng ta quyết định như vậy."
+        },
+        {
+          "cn": "只要你坚持每天早睡，身体就一定会好起来。",
+          "pinyin": "Zhǐyào nǐ jiānchí měitiān zǎo shuì, shēntǐ jiù yídìng huì hǎo qǐlái.",
+          "vn": "Chỉ cần bạn kiên trì ngủ sớm mỗi ngày, sức khỏe chắc chắn sẽ tốt lên."
+        },
+        {
+          "cn": "只要你每天听一遍，就能记住。",
+          "pinyin": "Zhǐyào nǐ měitiān tīng yí biàn, jiù néng jìzhù.",
+          "vn": "Chỉ cần mỗi ngày bạn nghe một lượt là nhớ được."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"从……起\" - Cấu trúc cố định \"从……起\"",
+      "explanation_vn": "Cấu trúc cố định \"从……起\" có nghĩa là \"从……开始\" (bắt đầu từ...), phần lớn dùng để biểu thị thời gian, thường đặt ở đầu câu làm trạng ngữ. Công thức: 从+mốc thời gian/sự kiện+起,... → \"từ... trở đi\". Lưu ý: nêu điểm bắt đầu, từ mốc đó trở về sau có sự thay đổi hoặc việc tiếp diễn; hay đi với 就/一直/都 ở vế sau; dùng được cho cả mốc quá khứ và tương lai; so sánh với 从......到...... nêu cả điểm bắt đầu và kết thúc.",
+      "examples": [
+        {
+          "cn": "他从那时起就努力学习。",
+          "pinyin": "Tā cóng nàshí qǐ jiù nǔlì xuéxí.",
+          "vn": "Từ lúc đó anh ấy đã bắt đầu học tập chăm chỉ."
+        },
+        {
+          "cn": "从那天起，我们就变成了好朋友。",
+          "pinyin": "Cóng nà tiān qǐ, wǒmen jiù biànchéngle hǎo péngyou.",
+          "vn": "Từ ngày đó, chúng tôi trở thành bạn tốt."
+        },
+        {
+          "cn": "从那次旅游起，我对中国文化更有兴趣了。",
+          "pinyin": "Cóng nà cì lǚyóu qǐ, wǒ duì Zhōngguó wénhuà gèng yǒu xìngqù le.",
+          "vn": "Từ chuyến du lịch đó, tôi càng có hứng thú hơn với văn hóa Trung Quốc."
+        },
+        {
+          "cn": "从下个月起，我每天早上跑步。",
+          "pinyin": "Cóng xià gè yuè qǐ, wǒ měitiān zǎoshang pǎobù.",
+          "vn": "Từ tháng sau, mỗi sáng mình chạy bộ."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "我要在中国过年，真开心。",
+          "pinyin": "Wǒ yào zài Zhōngguó guònián, zhēn kāixīn."
+        },
+        {
+          "speaker": "李文",
+          "cn": "第一次请外国朋友来家里过春节，我也很高兴。",
+          "pinyin": "Dì-yī cì qǐng wàiguó péngyou lái jiā lǐ guò Chūnjié, wǒ yě hěn gāoxìng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你们怎样过节？",
+          "pinyin": "Nǐmen zěnyàng guòjié?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "春节是中国最重要的节日，我们一般会回家，跟家人一起过。",
+          "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì, wǒmen yìbān huì huíjiā, gēn jiārén yìqǐ guò."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "那你跟家人会一起做什么？",
+          "pinyin": "Nà nǐ gēn jiārén huì yìqǐ zuò shénme?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "我们家会一边包饺子，一边看春节联欢晚会，一直到十二点以后才睡觉。",
+          "pinyin": "Wǒmen jiā huì yìbiān bāo jiǎozi, yìbiān kàn Chūnjié Liánhuān Wǎnhuì, yìzhí dào shí'èr diǎn yǐhòu cái shuìjiào."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "听起来很有意思。春节放几天假？",
+          "pinyin": "Tīng qǐlái hěn yǒu yìsi. Chūnjié fàng jǐ tiān jià?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "大概七八天。",
+          "pinyin": "Dàgài qī-bā tiān."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Mình sắp được đón Tết ở Trung Quốc, thật vui quá.\nLý Văn: Lần đầu tiên mời bạn nước ngoài đến nhà ăn Tết, mình cũng rất vui.\nBạch Gia Nguyệt: Các bạn đón Tết như thế nào?\nLý Văn: Tết Nguyên Đán là ngày lễ quan trọng nhất của Trung Quốc, chúng mình thường sẽ về nhà, đón Tết cùng người thân.\nBạch Gia Nguyệt: Vậy cậu sẽ cùng gia đình làm những gì?\nLý Văn: Nhà mình sẽ vừa gói sủi cảo, vừa xem Chương trình Liên hoan Xuân Tiết, mãi đến sau mười hai giờ mới đi ngủ.\nBạch Gia Nguyệt: Nghe có vẻ rất thú vị. Tết được nghỉ mấy ngày vậy?\nLý Văn: Khoảng bảy tám ngày.",
+      "audio_dialogue": "18-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "18-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "李文家过春节一般会一边做什么，一边做什么？",
+          "q_vn": "Nhà Lý Văn đón Tết thường vừa làm gì, vừa làm gì?",
+          "a_cn": "他们会一边包饺子，一边看春节联欢晚会。",
+          "a_vn": "Họ vừa gói sủi cảo, vừa xem Chương trình Liên hoan Xuân Tiết."
+        },
+        {
+          "q_cn": "李文家过春节一般几点以后才睡觉？",
+          "q_vn": "Nhà Lý Văn đón Tết thường mấy giờ mới đi ngủ?",
+          "a_cn": "他们一直到十二点以后才睡觉。",
+          "a_vn": "Họ mãi đến sau mười hai giờ mới đi ngủ."
+        },
+        {
+          "q_cn": "中国春节一般放几天假？",
+          "q_vn": "Tết Nguyên Đán ở Trung Quốc thường được nghỉ mấy ngày?",
+          "a_cn": "大概放七八天假。",
+          "a_vn": "Khoảng được nghỉ bảy tám ngày."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "张阿姨，李叔叔。过年好！这是我准备的礼物，请收下。",
+          "pinyin": "Zhāng āyí, Lǐ shūshu. Guònián hǎo! Zhè shì wǒ zhǔnbèi de lǐwù, qǐng shōuxià."
+        },
+        {
+          "speaker": "李叔叔",
+          "cn": "谢谢家月，你太客气了！",
+          "pinyin": "Xièxie Jiāyuè, nǐ tài kèqi le!"
+        },
+        {
+          "speaker": "张阿姨",
+          "cn": "总听小文说起你，今天终于有机会见面了。",
+          "pinyin": "Zǒng tīng Xiǎowén shuōqǐ nǐ, jīntiān zhōngyú yǒu jīhuì jiànmiàn le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "谢谢您和叔叔请我来家里做客。",
+          "pinyin": "Xièxie nín hé shūshu qǐng wǒ lái jiā lǐ zuòkè."
+        },
+        {
+          "speaker": "李叔叔",
+          "cn": "桌子上有饮料，还有矿泉水，你想喝什么就自己拿。",
+          "pinyin": "Zhuōzi shàng yǒu yǐnliào, hái yǒu kuàngquánshuǐ, nǐ xiǎng hē shénme jiù zìjǐ ná."
+        },
+        {
+          "speaker": "张阿姨",
+          "cn": "你先坐着看会儿电视，饺子很快就包好了。",
+          "pinyin": "Nǐ xiān zuòzhe kàn huìr diànshì, jiǎozi hěn kuài jiù bāohǎo le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我刚刚看视频学会了包饺子，我跟你们一起包吧。",
+          "pinyin": "Wǒ gānggāng kàn shìpín xuéhuìle bāo jiǎozi, wǒ gēn nǐmen yìqǐ bāo ba."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Dì Trương, chú Lý, chúc mừng năm mới! Đây là món quà con chuẩn bị, mời dì chú nhận cho.\nChú Lý: Cảm ơn Gia Nguyệt, con khách sáo quá!\nDì Trương: Dì vẫn luôn nghe Tiểu Văn nhắc đến con, hôm nay cuối cùng cũng có dịp gặp mặt rồi.\nBạch Gia Nguyệt: Cảm ơn dì và chú đã mời con đến nhà chơi.\nChú Lý: Trên bàn có nước giải khát, còn có nước khoáng nữa, con muốn uống gì thì tự lấy nhé.\nDì Trương: Con cứ ngồi xem ti vi một lát, sủi cảo sắp gói xong rồi.\nBạch Gia Nguyệt: Con vừa mới xem video học được cách gói sủi cảo, con gói cùng mọi người nhé.",
+      "audio_dialogue": "18-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "18-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月到张阿姨家做客，带了什么？",
+          "q_vn": "Bạch Gia Nguyệt đến nhà dì Trương làm khách, mang theo gì?",
+          "a_cn": "她带了自己准备的礼物。",
+          "a_vn": "Cô ấy mang theo món quà tự mình chuẩn bị."
+        },
+        {
+          "q_cn": "张阿姨为什么说\"今天终于有机会见面了\"？",
+          "q_vn": "Vì sao dì Trương nói \"hôm nay cuối cùng cũng có dịp gặp mặt rồi\"？",
+          "a_cn": "因为她总听小文说起家月，一直没机会见面，今天终于见到了。",
+          "a_vn": "Vì dì luôn nghe Tiểu Văn nhắc đến Gia Nguyệt, chưa có dịp gặp, hôm nay cuối cùng gặp được."
+        },
+        {
+          "q_cn": "白家月是怎么学会包饺子的？",
+          "q_vn": "Bạch Gia Nguyệt đã học cách gói sủi cảo như thế nào?",
+          "a_cn": "她刚刚看视频学会了包饺子。",
+          "a_vn": "Cô ấy vừa mới xem video học được cách gói sủi cảo."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "这张照片是李文出国前照的吗？",
+          "pinyin": "Zhè zhāng zhàopiàn shì Lǐ Wén chūguó qián zhào de ma?"
+        },
+        {
+          "speaker": "张阿姨",
+          "cn": "对，这是他从北京出发时，我们全家在机场照的。",
+          "pinyin": "Duì, zhè shì tā cóng Běijīng chūfā shí, wǒmen quánjiā zài jīchǎng zhào de."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "那是三四年前吧？",
+          "pinyin": "Nà shì sān-sì nián qián ba?"
+        },
+        {
+          "speaker": "张阿姨",
+          "cn": "是啊，时间过得真快，好像是不久前发生的一样。",
+          "pinyin": "Shì a, shíjiān guò de zhēn kuài, hǎoxiàng shì bùjiǔ qián fāshēng de yíyàng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "您一定特别想李文吧？",
+          "pinyin": "Nín yídìng tèbié xiǎng Lǐ Wén ba?"
+        },
+        {
+          "speaker": "张阿姨",
+          "cn": "他刚离开家时，我很不习惯，只要几天不跟他视频，就很想他。",
+          "pinyin": "Tā gāng líkāi jiā shí, wǒ hěn bù xíguàn, zhǐyào jǐ tiān bù gēn tā shìpín, jiù hěn xiǎng tā."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "还有最后一个学期就要毕业了，他很快就会回来了。",
+          "pinyin": "Hái yǒu zuìhòu yí ge xuéqī jiù yào bìyè le, tā hěn kuài jiù huì huílái le."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Tấm ảnh này là chụp trước khi Lý Văn ra nước ngoài ạ?\nDì Trương: Đúng rồi, đây là lúc nó xuất phát từ Bắc Kinh, cả nhà dì chụp ở sân bay.\nBạch Gia Nguyệt: Lúc đó là khoảng ba bốn năm trước ạ?\nDì Trương: Đúng vậy, thời gian trôi nhanh thật, cứ như mới xảy ra gần đây vậy.\nBạch Gia Nguyệt: Chắc dì nhớ Lý Văn lắm phải không ạ?\nDì Trương: Lúc nó vừa rời nhà, dì rất không quen, chỉ cần vài ngày không gọi video với nó là dì nhớ nó lắm.\nBạch Gia Nguyệt: Còn một học kỳ cuối nữa là anh ấy sẽ tốt nghiệp rồi, anh ấy sẽ sớm trở về thôi ạ.",
+      "audio_dialogue": "18-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "18-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "那张照片是在哪里、什么时候照的？",
+          "q_vn": "Tấm ảnh đó được chụp ở đâu và vào lúc nào?",
+          "a_cn": "那是李文从北京出发出国前，他们全家在机场照的，大概是三四年前。",
+          "a_vn": "Đó là lúc Lý Văn xuất phát từ Bắc Kinh ra nước ngoài, cả nhà chụp ở sân bay, khoảng ba bốn năm trước."
+        },
+        {
+          "q_cn": "李文刚离开家时，张阿姨感觉怎么样？",
+          "q_vn": "Lúc Lý Văn mới rời nhà, dì Trương cảm thấy thế nào?",
+          "a_cn": "她很不习惯，只要几天不跟他视频，就很想他。",
+          "a_vn": "Dì rất không quen, chỉ cần vài ngày không gọi video với anh ấy là dì nhớ anh ấy lắm."
+        },
+        {
+          "q_cn": "李文什么时候会回国？",
+          "q_vn": "Lý Văn khi nào sẽ về nước?",
+          "a_cn": "还有最后一个学期就要毕业了，他很快就会回来了。",
+          "a_vn": "Còn một học kỳ cuối nữa là anh ấy sẽ tốt nghiệp, anh ấy sẽ sớm trở về."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "这次来中国，我最高兴的是认识了李文的父母。他们给我看了李文出生时的照片，还给我讲了很多他过去的故事。李文高中的时候想学医，从那时起就努力学习。高三的时候，因为成绩特别好，他得到了出国留学的机会。在他身上，我懂得了，只要一直坚持，就能完成自己的目标。我相信，他以后一定会发展得更好。",
+          "pinyin": "Zhè cì lái Zhōngguó, wǒ zuì gāoxìng de shì rènshile Lǐ Wén de fùmǔ. Tāmen gěi wǒ kànle Lǐ Wén chūshēng shí de zhàopiàn, hái gěi wǒ jiǎngle hěn duō tā guòqù de gùshi. Lǐ Wén gāozhōng de shíhou xiǎng xué yī, cóng nàshí qǐ jiù nǔlì xuéxí. Gāosān de shíhou, yīnwèi chéngjì tèbié hǎo, tā dédàole chūguó liúxué de jīhuì. Zài tā shēnshang, wǒ dǒngde le, zhǐyào yìzhí jiānchí, jiù néng wánchéng zìjǐ de mùbiāo. Wǒ xiāngxìn, tā yǐhòu yídìng huì fāzhǎn de gèng hǎo."
+        }
+      ],
+      "translation_vn": "Lần này đến Trung Quốc, điều khiến tôi vui nhất là được quen biết bố mẹ của Lý Văn. Họ cho tôi xem những tấm ảnh lúc Lý Văn mới sinh ra, còn kể cho tôi nghe rất nhiều câu chuyện trong quá khứ của anh ấy. Khi học trung học phổ thông, Lý Văn muốn học y, từ đó anh đã nỗ lực học tập. Năm lớp mười hai, vì thành tích đặc biệt tốt, anh đã có được cơ hội đi du học nước ngoài. Qua anh ấy, tôi đã hiểu ra rằng, chỉ cần luôn kiên trì, thì sẽ có thể hoàn thành mục tiêu của bản thân. Tôi tin rằng, sau này anh ấy chắc chắn sẽ phát triển tốt hơn nữa.",
+      "audio_dialogue": "18-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "18-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "这次来中国，作者最高兴的事情是什么？",
+          "q_vn": "Lần này đến Trung Quốc, điều khiến tác giả vui nhất là gì?",
+          "a_cn": "是认识了李文的父母。",
+          "a_vn": "Là được quen biết bố mẹ của Lý Văn."
+        },
+        {
+          "q_cn": "李文高三的时候为什么得到了出国留学的机会？",
+          "q_vn": "Vì sao năm lớp mười hai Lý Văn có được cơ hội đi du học？",
+          "a_cn": "因为他成绩特别好。",
+          "a_vn": "Vì thành tích của anh ấy đặc biệt tốt."
+        },
+        {
+          "q_cn": "作者从李文身上懂得了什么道理？",
+          "q_vn": "Tác giả hiểu ra đạo lý gì qua Lý Văn?",
+          "a_cn": "她懂得了只要一直坚持，就能完成自己的目标。",
+          "a_vn": "Cô ấy hiểu ra chỉ cần luôn kiên trì thì sẽ có thể hoàn thành mục tiêu của bản thân."
+        }
+      ]
+    }
+  ]
+}

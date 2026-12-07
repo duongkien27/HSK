@@ -1,0 +1,1246 @@
+{
+  "vocab": [
+    {
+      "hanzi": "老年",
+      "pinyin": "lǎonián",
+      "pos": "dt.",
+      "vn": "tuổi già, người cao tuổi",
+      "examples": [
+        {
+          "cn": "小区里有不少老年人每天早上散步。",
+          "pinyin": "Xiǎoqū lǐ yǒu bùshǎo lǎonián rén měitiān zǎoshang sànbù.",
+          "vn": "Trong khu dân cư có khá nhiều người cao tuổi đi dạo mỗi sáng."
+        },
+        {
+          "cn": "我奶奶已经进入老年了，但身体还很好。",
+          "pinyin": "Wǒ nǎinai yǐjīng jìnrù lǎonián le, dàn shēntǐ hái hěn hǎo.",
+          "vn": "Bà tôi đã bước vào tuổi già nhưng sức khỏe vẫn rất tốt."
+        },
+        {
+          "cn": "老年生活应该过得丰富一些。",
+          "pinyin": "Lǎonián shēnghuó yīnggāi guò de fēngfù yìxiē.",
+          "vn": "Cuộc sống tuổi già nên sống cho phong phú một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sànbù",
+      "pos": "dgt.",
+      "vn": "đi dạo, tản bộ",
+      "examples": [
+        {
+          "cn": "吃完晚饭，我们去公园散步吧。",
+          "pinyin": "Chīwán wǎnfàn, wǒmen qù gōngyuán sànbù ba.",
+          "vn": "Ăn tối xong chúng ta đi dạo công viên nhé."
+        },
+        {
+          "cn": "他每天都要在小区里散散步。",
+          "pinyin": "Tā měitiān dōu yào zài xiǎoqū lǐ sànsan bù.",
+          "vn": "Anh ấy ngày nào cũng đi tản bộ trong khu dân cư."
+        },
+        {
+          "cn": "散步是一种很简单的运动方式。",
+          "pinyin": "Sànbù shì yì zhǒng hěn jiǎndān de yùndòng fāngshì.",
+          "vn": "Đi dạo là một hình thức vận động rất đơn giản."
+        }
+      ]
+    },
+    {
+      "hanzi": "丰富",
+      "pinyin": "fēngfù",
+      "pos": "tt.",
+      "vn": "phong phú",
+      "examples": [
+        {
+          "cn": "退休以后，他的生活变得更加丰富了。",
+          "pinyin": "Tuìxiū yǐhòu, tā de shēnghuó biàn de gèngjiā fēngfù le.",
+          "vn": "Sau khi nghỉ hưu, cuộc sống của ông ấy trở nên phong phú hơn."
+        },
+        {
+          "cn": "这本书的内容很丰富。",
+          "pinyin": "Zhè běn shū de nèiróng hěn fēngfù.",
+          "vn": "Nội dung cuốn sách này rất phong phú."
+        },
+        {
+          "cn": "学校组织了丰富多彩的活动。",
+          "pinyin": "Xuéxiào zǔzhī le fēngfù duōcǎi de huódòng.",
+          "vn": "Nhà trường đã tổ chức các hoạt động phong phú, đa dạng."
+        }
+      ]
+    },
+    {
+      "hanzi": "羡慕",
+      "pinyin": "xiànmù",
+      "pos": "dgt.",
+      "vn": "ngưỡng mộ",
+      "examples": [
+        {
+          "cn": "大家都很羡慕他的生活。",
+          "pinyin": "Dàjiā dōu hěn xiànmù tā de shēnghuó.",
+          "vn": "Mọi người đều rất ngưỡng mộ cuộc sống của anh ấy."
+        },
+        {
+          "cn": "我羡慕你会说这么多种语言。",
+          "pinyin": "Wǒ xiànmù nǐ huì shuō zhème duō zhǒng yǔyán.",
+          "vn": "Tôi ngưỡng mộ vì bạn biết nói nhiều ngôn ngữ như vậy."
+        },
+        {
+          "cn": "她的工作让很多人羡慕。",
+          "pinyin": "Tā de gōngzuò ràng hěn duō rén xiànmù.",
+          "vn": "Công việc của cô ấy khiến nhiều người ngưỡng mộ."
+        }
+      ]
+    },
+    {
+      "hanzi": "即使",
+      "pinyin": "jíshǐ",
+      "pos": "liên.",
+      "vn": "dù, cho dù, ngay cả khi",
+      "examples": [
+        {
+          "cn": "即使下雨，我们也要出发。",
+          "pinyin": "Jíshǐ xiàyǔ, wǒmen yě yào chūfā.",
+          "vn": "Dù trời mưa, chúng tôi cũng phải xuất phát."
+        },
+        {
+          "cn": "即使再忙，他也坚持锻炼身体。",
+          "pinyin": "Jíshǐ zài máng, tā yě jiānchí duànliàn shēntǐ.",
+          "vn": "Dù bận đến đâu, anh ấy vẫn kiên trì tập thể dục."
+        },
+        {
+          "cn": "即使没人帮忙，我也能完成。",
+          "pinyin": "Jíshǐ méi rén bāngmáng, wǒ yě néng wánchéng.",
+          "vn": "Dù không có ai giúp, tôi cũng có thể hoàn thành."
+        }
+      ]
+    },
+    {
+      "hanzi": "活",
+      "pinyin": "huó",
+      "pos": "dgt./tt.",
+      "vn": "sống; sôi nổi, linh hoạt",
+      "examples": [
+        {
+          "cn": "他活到了九十多岁。",
+          "pinyin": "Tā huódào le jiǔshí duō suì.",
+          "vn": "Ông ấy đã sống đến hơn chín mươi tuổi."
+        },
+        {
+          "cn": "这孩子性格很活，大家都喜欢他。",
+          "pinyin": "Zhè háizi xìnggé hěn huó, dàjiā dōu xǐhuan tā.",
+          "vn": "Đứa trẻ này tính cách rất hoạt bát, mọi người đều thích nó."
+        },
+        {
+          "cn": "人要活到老学到老。",
+          "pinyin": "Rén yào huódào lǎo xuédào lǎo.",
+          "vn": "Con người phải sống đến già, học đến già."
+        }
+      ]
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "pos": "dgt.",
+      "vn": "tiếp tục",
+      "examples": [
+        {
+          "cn": "休息一下，我们继续工作吧。",
+          "pinyin": "Xiūxi yíxià, wǒmen jìxù gōngzuò ba.",
+          "vn": "Nghỉ một chút rồi chúng ta tiếp tục làm việc nhé."
+        },
+        {
+          "cn": "他毕业以后继续读研究生。",
+          "pinyin": "Tā bìyè yǐhòu jìxù dú yánjiūshēng.",
+          "vn": "Sau khi tốt nghiệp anh ấy tiếp tục học lên thạc sĩ."
+        },
+        {
+          "cn": "老年人也要继续学习新知识。",
+          "pinyin": "Lǎonián rén yě yào jìxù xuéxí xīn zhīshi.",
+          "vn": "Người cao tuổi cũng cần tiếp tục học kiến thức mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "网友",
+      "pinyin": "wǎngyǒu",
+      "pos": "dt.",
+      "vn": "bạn qua mạng, bạn online",
+      "examples": [
+        {
+          "cn": "他和一位网友约好周末见面。",
+          "pinyin": "Tā hé yí wèi wǎngyǒu yuēhǎo zhōumò jiànmiàn.",
+          "vn": "Anh ấy hẹn với một người bạn qua mạng gặp mặt vào cuối tuần."
+        },
+        {
+          "cn": "我爷爷也有几个聊得来的网友。",
+          "pinyin": "Wǒ yéye yě yǒu jǐ ge liáo de lái de wǎngyǒu.",
+          "vn": "Ông tôi cũng có vài người bạn qua mạng hợp chuyện."
+        },
+        {
+          "cn": "网友们都在讨论这件事。",
+          "pinyin": "Wǎngyǒumen dōu zài tǎolùn zhè jiàn shì.",
+          "vn": "Các bạn mạng đều đang bàn luận về việc này."
+        }
+      ]
+    },
+    {
+      "hanzi": "无聊",
+      "pinyin": "wúliáo",
+      "pos": "tt.",
+      "vn": "buồn chán, nhàm chán",
+      "examples": [
+        {
+          "cn": "一个人在家太无聊了。",
+          "pinyin": "Yí ge rén zài jiā tài wúliáo le.",
+          "vn": "Ở nhà một mình thật buồn chán."
+        },
+        {
+          "cn": "他觉得这部电影有点儿无聊。",
+          "pinyin": "Tā juéde zhè bù diànyǐng yǒudiǎnr wúliáo.",
+          "vn": "Anh ấy thấy bộ phim này hơi nhàm chán."
+        },
+        {
+          "cn": "退休后生活一点儿都不无聊。",
+          "pinyin": "Tuìxiū hòu shēnghuó yìdiǎnr dōu bù wúliáo.",
+          "vn": "Sau khi nghỉ hưu cuộc sống chẳng hề nhàm chán chút nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "pos": "dt./tt.",
+      "vn": "con số; kỹ thuật số",
+      "examples": [
+        {
+          "cn": "请把这些数字加起来。",
+          "pinyin": "Qǐng bǎ zhèxiē shùzì jiā qǐlai.",
+          "vn": "Hãy cộng những con số này lại."
+        },
+        {
+          "cn": "现在很多学校都有数字教室。",
+          "pinyin": "Xiànzài hěn duō xuéxiào dōu yǒu shùzì jiàoshì.",
+          "vn": "Hiện nay nhiều trường học đều có phòng học kỹ thuật số."
+        },
+        {
+          "cn": "数字技术正在改变我们的生活。",
+          "pinyin": "Shùzì jìshù zhèngzài gǎibiàn wǒmen de shēnghuó.",
+          "vn": "Công nghệ kỹ thuật số đang thay đổi cuộc sống của chúng ta."
+        }
+      ]
+    },
+    {
+      "hanzi": "点名",
+      "pinyin": "diǎnmíng",
+      "pos": "dgt.",
+      "vn": "điểm danh",
+      "examples": [
+        {
+          "cn": "上课前老师先点名。",
+          "pinyin": "Shàngkè qián lǎoshī xiān diǎnmíng.",
+          "vn": "Trước khi vào học giáo viên điểm danh trước."
+        },
+        {
+          "cn": "今天的会议没有点名。",
+          "pinyin": "Jīntiān de huìyì méiyǒu diǎnmíng.",
+          "vn": "Cuộc họp hôm nay không điểm danh."
+        },
+        {
+          "cn": "教授在线上给学生点名。",
+          "pinyin": "Jiàoshòu zài xiànshàng gěi xuésheng diǎnmíng.",
+          "vn": "Giáo sư điểm danh sinh viên trực tuyến."
+        }
+      ]
+    },
+    {
+      "hanzi": "教授",
+      "pinyin": "jiàoshòu",
+      "pos": "dt.",
+      "vn": "giáo sư",
+      "examples": [
+        {
+          "cn": "这位教授讲课讲得很好。",
+          "pinyin": "Zhè wèi jiàoshòu jiǎngkè jiǎng de hěn hǎo.",
+          "vn": "Vị giáo sư này giảng bài rất hay."
+        },
+        {
+          "cn": "我想请教授帮我看看论文。",
+          "pinyin": "Wǒ xiǎng qǐng jiàoshòu bāng wǒ kànkan lùnwén.",
+          "vn": "Tôi muốn nhờ giáo sư xem giúp luận văn."
+        },
+        {
+          "cn": "他是我们学校最年轻的教授。",
+          "pinyin": "Tā shì wǒmen xuéxiào zuì niánqīng de jiàoshòu.",
+          "vn": "Ông ấy là giáo sư trẻ nhất trường chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "线上",
+      "pinyin": "xiànshàng",
+      "pos": "dt.",
+      "vn": "trực tuyến, online",
+      "examples": [
+        {
+          "cn": "这学期我们都是线上上课。",
+          "pinyin": "Zhè xuéqī wǒmen dōu shì xiànshàng shàngkè.",
+          "vn": "Học kỳ này chúng tôi đều học trực tuyến."
+        },
+        {
+          "cn": "你可以线上预约挂号。",
+          "pinyin": "Nǐ kěyǐ xiànshàng yùyuē guàhào.",
+          "vn": "Bạn có thể đặt lịch khám trực tuyến."
+        },
+        {
+          "cn": "线上购物越来越方便了。",
+          "pinyin": "Xiànshàng gòuwù yuè lái yuè fāngbiàn le.",
+          "vn": "Mua sắm trực tuyến ngày càng tiện lợi hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "线下",
+      "pinyin": "xiànxià",
+      "pos": "dt.",
+      "vn": "ngoại tuyến, offline",
+      "examples": [
+        {
+          "cn": "我们下周线下见面聊聊吧。",
+          "pinyin": "Wǒmen xià zhōu xiànxià jiànmiàn liáoliao ba.",
+          "vn": "Tuần sau chúng ta gặp mặt trực tiếp nói chuyện nhé."
+        },
+        {
+          "cn": "这家店只能线下购买。",
+          "pinyin": "Zhè jiā diàn zhǐ néng xiànxià gòumǎi.",
+          "vn": "Cửa hàng này chỉ có thể mua trực tiếp."
+        },
+        {
+          "cn": "线下活动比线上更有气氛。",
+          "pinyin": "Xiànxià huódòng bǐ xiànshàng gèng yǒu qìfēn.",
+          "vn": "Hoạt động trực tiếp có không khí hơn trực tuyến."
+        }
+      ]
+    },
+    {
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "pos": "dt.",
+      "vn": "video",
+      "examples": [
+        {
+          "cn": "老师把上课视频发到了群里。",
+          "pinyin": "Lǎoshī bǎ shàngkè shìpín fādào le qún lǐ.",
+          "vn": "Giáo viên đã gửi video buổi học vào nhóm."
+        },
+        {
+          "cn": "我喜欢看做饭的视频。",
+          "pinyin": "Wǒ xǐhuan kàn zuòfàn de shìpín.",
+          "vn": "Tôi thích xem video nấu ăn."
+        },
+        {
+          "cn": "这个视频点赞的人很多。",
+          "pinyin": "Zhège shìpín diǎnzàn de rén hěn duō.",
+          "vn": "Video này có rất nhiều người thích."
+        }
+      ]
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jìlù",
+      "pos": "dt.",
+      "vn": "ghi chép, bản ghi",
+      "examples": [
+        {
+          "cn": "课后还能在网上找到视频记录。",
+          "pinyin": "Kèhòu hái néng zài wǎng shàng zhǎodào shìpín jìlù.",
+          "vn": "Sau giờ học vẫn có thể tìm thấy bản ghi video trên mạng."
+        },
+        {
+          "cn": "医生看了一下我的健康记录。",
+          "pinyin": "Yīshēng kàn le yíxià wǒ de jiànkāng jìlù.",
+          "vn": "Bác sĩ đã xem qua hồ sơ sức khỏe của tôi."
+        },
+        {
+          "cn": "他每天都写学习记录。",
+          "pinyin": "Tā měitiān dōu xiě xuéxí jìlù.",
+          "vn": "Anh ấy ngày nào cũng viết nhật ký học tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "pos": "dt.",
+      "vn": "tài liệu",
+      "examples": [
+        {
+          "cn": "网上到处是学习资料。",
+          "pinyin": "Wǎng shàng dàochù shì xuéxí zīliào.",
+          "vn": "Trên mạng khắp nơi đều là tài liệu học tập."
+        },
+        {
+          "cn": "写论文前要先查资料。",
+          "pinyin": "Xiě lùnwén qián yào xiān chá zīliào.",
+          "vn": "Trước khi viết luận văn phải tra tài liệu trước."
+        },
+        {
+          "cn": "这些资料对我很有帮助。",
+          "pinyin": "Zhèxiē zīliào duì wǒ hěn yǒu bāngzhù.",
+          "vn": "Những tài liệu này rất hữu ích với tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "自学",
+      "pinyin": "zìxué",
+      "pos": "dgt.",
+      "vn": "tự học",
+      "examples": [
+        {
+          "cn": "他是靠自学学会弹钢琴的。",
+          "pinyin": "Tā shì kào zìxué xuéhuì tán gāngqín de.",
+          "vn": "Anh ấy tự học mà biết chơi đàn piano."
+        },
+        {
+          "cn": "现在自学中文也更方便了。",
+          "pinyin": "Xiànzài zìxué Zhōngwén yě gèng fāngbiàn le.",
+          "vn": "Bây giờ tự học tiếng Trung cũng tiện hơn rồi."
+        },
+        {
+          "cn": "她每天晚上都自学一小时英语。",
+          "pinyin": "Tā měitiān wǎnshang dōu zìxué yì xiǎoshí Yīngyǔ.",
+          "vn": "Tối nào cô ấy cũng tự học tiếng Anh một tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ",
+      "pos": "dt.",
+      "vn": "khẩu ngữ, kỹ năng nói",
+      "examples": [
+        {
+          "cn": "我想找人练习口语。",
+          "pinyin": "Wǒ xiǎng zhǎo rén liànxí kǒuyǔ.",
+          "vn": "Tôi muốn tìm người luyện kỹ năng nói."
+        },
+        {
+          "cn": "他的口语说得非常流利。",
+          "pinyin": "Tā de kǒuyǔ shuō de fēicháng liúlì.",
+          "vn": "Khẩu ngữ của anh ấy nói rất trôi chảy."
+        },
+        {
+          "cn": "学口语最好的办法就是多说。",
+          "pinyin": "Xué kǒuyǔ zuì hǎo de bànfǎ jiùshì duō shuō.",
+          "vn": "Cách học khẩu ngữ tốt nhất chính là nói nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "科技",
+      "pinyin": "kējì",
+      "pos": "dt.",
+      "vn": "khoa học công nghệ",
+      "examples": [
+        {
+          "cn": "科技让获取知识变得更简单了。",
+          "pinyin": "Kējì ràng huòqǔ zhīshi biàn de gèng jiǎndān le.",
+          "vn": "Khoa học công nghệ khiến việc thu nhận kiến thức trở nên đơn giản hơn."
+        },
+        {
+          "cn": "这是一家科技公司。",
+          "pinyin": "Zhè shì yì jiā kējì gōngsī.",
+          "vn": "Đây là một công ty công nghệ."
+        },
+        {
+          "cn": "科技发展得非常快。",
+          "pinyin": "Kējì fāzhǎn de fēicháng kuài.",
+          "vn": "Khoa học công nghệ phát triển rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "获取",
+      "pinyin": "huòqǔ",
+      "pos": "dgt.",
+      "vn": "đạt được, có được",
+      "examples": [
+        {
+          "cn": "我们可以通过网络获取各种知识。",
+          "pinyin": "Wǒmen kěyǐ tōngguò wǎngluò huòqǔ gèzhǒng zhīshi.",
+          "vn": "Chúng ta có thể thu nhận đủ loại kiến thức qua mạng."
+        },
+        {
+          "cn": "他获取了很多宝贵的经验。",
+          "pinyin": "Tā huòqǔ le hěn duō bǎoguì de jīngyàn.",
+          "vn": "Anh ấy đã có được rất nhiều kinh nghiệm quý báu."
+        },
+        {
+          "cn": "这样做可以获取更多信息。",
+          "pinyin": "Zhèyàng zuò kěyǐ huòqǔ gèng duō xìnxī.",
+          "vn": "Làm như vậy có thể thu được nhiều thông tin hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "礼貌",
+      "pinyin": "lǐmào",
+      "pos": "dt./tt.",
+      "vn": "lễ phép, lịch sự",
+      "examples": [
+        {
+          "cn": "这个孩子对人很有礼貌。",
+          "pinyin": "Zhège háizi duì rén hěn yǒu lǐmào.",
+          "vn": "Đứa trẻ này đối với người khác rất lễ phép."
+        },
+        {
+          "cn": "见面打招呼是一种礼貌。",
+          "pinyin": "Jiànmiàn dǎ zhāohu shì yì zhǒng lǐmào.",
+          "vn": "Chào hỏi khi gặp mặt là một phép lịch sự."
+        },
+        {
+          "cn": "他说话很礼貌。",
+          "pinyin": "Tā shuōhuà hěn lǐmào.",
+          "vn": "Anh ấy nói chuyện rất lịch sự."
+        }
+      ]
+    },
+    {
+      "hanzi": "打招呼",
+      "pinyin": "dǎ zhāohu",
+      "pos": "dgt.",
+      "vn": "chào hỏi",
+      "examples": [
+        {
+          "cn": "看到老师要主动打招呼。",
+          "pinyin": "Kàndào lǎoshī yào zhǔdòng dǎ zhāohu.",
+          "vn": "Nhìn thấy giáo viên phải chủ động chào hỏi."
+        },
+        {
+          "cn": "他朝我笑了笑，打了个招呼。",
+          "pinyin": "Tā cháo wǒ xiào le xiào, dǎ le ge zhāohu.",
+          "vn": "Anh ấy cười với tôi một cái, chào hỏi một tiếng."
+        },
+        {
+          "cn": "孩子们一进门就和我们打招呼。",
+          "pinyin": "Háizimen yí jìnmén jiù hé wǒmen dǎ zhāohu.",
+          "vn": "Bọn trẻ vừa vào cửa đã chào hỏi chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "家长",
+      "pinyin": "jiāzhǎng",
+      "pos": "dt.",
+      "vn": "phụ huynh",
+      "examples": [
+        {
+          "cn": "明天下午要开家长会。",
+          "pinyin": "Míngtiān xiàwǔ yào kāi jiāzhǎng huì.",
+          "vn": "Chiều mai sẽ họp phụ huynh."
+        },
+        {
+          "cn": "很多家长都很关心孩子的分数。",
+          "pinyin": "Hěn duō jiāzhǎng dōu hěn guānxīn háizi de fēnshù.",
+          "vn": "Nhiều phụ huynh đều rất quan tâm đến điểm số của con cái."
+        },
+        {
+          "cn": "老师经常和家长沟通。",
+          "pinyin": "Lǎoshī jīngcháng hé jiāzhǎng gōutōng.",
+          "vn": "Giáo viên thường xuyên trao đổi với phụ huynh."
+        }
+      ]
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "pos": "tt./dgt.",
+      "vn": "thành công",
+      "examples": [
+        {
+          "cn": "他终于成功了。",
+          "pinyin": "Tā zhōngyú chénggōng le.",
+          "vn": "Cuối cùng anh ấy đã thành công."
+        },
+        {
+          "cn": "成功需要不断努力。",
+          "pinyin": "Chénggōng xūyào búduàn nǔlì.",
+          "vn": "Thành công cần phải không ngừng nỗ lực."
+        },
+        {
+          "cn": "这次活动办得很成功。",
+          "pinyin": "Zhè cì huódòng bàn de hěn chénggōng.",
+          "vn": "Hoạt động lần này tổ chức rất thành công."
+        }
+      ]
+    },
+    {
+      "hanzi": "分数",
+      "pinyin": "fēnshù",
+      "pos": "dt.",
+      "vn": "điểm số",
+      "examples": [
+        {
+          "cn": "这次考试他的分数很高。",
+          "pinyin": "Zhè cì kǎoshì tā de fēnshù hěn gāo.",
+          "vn": "Kỳ thi lần này điểm số của cậu ấy rất cao."
+        },
+        {
+          "cn": "家长不应该只关心孩子的分数。",
+          "pinyin": "Jiāzhǎng bù yīnggāi zhǐ guānxīn háizi de fēnshù.",
+          "vn": "Phụ huynh không nên chỉ quan tâm điểm số của con."
+        },
+        {
+          "cn": "分数不能代表一切。",
+          "pinyin": "Fēnshù bù néng dàibiǎo yíqiè.",
+          "vn": "Điểm số không thể đại diện cho tất cả."
+        }
+      ]
+    },
+    {
+      "hanzi": "目的",
+      "pinyin": "mùdì",
+      "pos": "dt.",
+      "vn": "mục đích",
+      "examples": [
+        {
+          "cn": "教育的目的是帮助孩子养成好习惯。",
+          "pinyin": "Jiàoyù de mùdì shì bāngzhù háizi yǎngchéng hǎo xíguàn.",
+          "vn": "Mục đích của giáo dục là giúp trẻ hình thành thói quen tốt."
+        },
+        {
+          "cn": "他学习中文的目的是去中国工作。",
+          "pinyin": "Tā xuéxí Zhōngwén de mùdì shì qù Zhōngguó gōngzuò.",
+          "vn": "Mục đích anh ấy học tiếng Trung là để sang Trung Quốc làm việc."
+        },
+        {
+          "cn": "我们这次会议的目的很明确。",
+          "pinyin": "Wǒmen zhè cì huìyì de mùdì hěn míngquè.",
+          "vn": "Mục đích cuộc họp lần này của chúng ta rất rõ ràng."
+        }
+      ]
+    },
+    {
+      "hanzi": "养成",
+      "pinyin": "yǎngchéng",
+      "pos": "dgt.",
+      "vn": "hình thành, rèn luyện (thói quen)",
+      "examples": [
+        {
+          "cn": "从小就要养成好习惯。",
+          "pinyin": "Cóngxiǎo jiù yào yǎngchéng hǎo xíguàn.",
+          "vn": "Phải hình thành thói quen tốt từ nhỏ."
+        },
+        {
+          "cn": "他养成了每天运动的习惯。",
+          "pinyin": "Tā yǎngchéng le měitiān yùndòng de xíguàn.",
+          "vn": "Anh ấy đã rèn được thói quen vận động mỗi ngày."
+        },
+        {
+          "cn": "养成好习惯不是一天就能做到的。",
+          "pinyin": "Yǎngchéng hǎo xíguàn búshì yì tiān jiù néng zuòdào de.",
+          "vn": "Hình thành thói quen tốt không phải một ngày là làm được."
+        }
+      ]
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "pos": "dgt.",
+      "vn": "dành ra, giữ lại, ở lại",
+      "examples": [
+        {
+          "cn": "每天给孩子留出时间运动。",
+          "pinyin": "Měitiān gěi háizi liúchū shíjiān yùndòng.",
+          "vn": "Mỗi ngày dành ra thời gian cho con vận động."
+        },
+        {
+          "cn": "他毕业以后留在了北京工作。",
+          "pinyin": "Tā bìyè yǐhòu liúzài le Běijīng gōngzuò.",
+          "vn": "Sau khi tốt nghiệp anh ấy ở lại Bắc Kinh làm việc."
+        },
+        {
+          "cn": "老师给我们留了一些作业。",
+          "pinyin": "Lǎoshī gěi wǒmen liú le yìxiē zuòyè.",
+          "vn": "Giáo viên giao cho chúng tôi một ít bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "pos": "dt.",
+      "vn": "cách làm",
+      "examples": [
+        {
+          "cn": "我觉得他们的做法真棒。",
+          "pinyin": "Wǒ juéde tāmen de zuòfǎ zhēn bàng.",
+          "vn": "Tôi thấy cách làm của họ thật tuyệt."
+        },
+        {
+          "cn": "这种做法值得大家学习。",
+          "pinyin": "Zhè zhǒng zuòfǎ zhíde dàjiā xuéxí.",
+          "vn": "Cách làm này đáng để mọi người học hỏi."
+        },
+        {
+          "cn": "你对这个做法有什么看法？",
+          "pinyin": "Nǐ duì zhège zuòfǎ yǒu shénme kànfǎ?",
+          "vn": "Bạn có ý kiến gì về cách làm này?"
+        }
+      ]
+    },
+    {
+      "hanzi": "棒",
+      "pinyin": "bàng",
+      "pos": "tt.",
+      "vn": "tuyệt vời, giỏi",
+      "examples": [
+        {
+          "cn": "你弹钢琴弹得真棒！",
+          "pinyin": "Nǐ tán gāngqín tán de zhēn bàng!",
+          "vn": "Bạn chơi piano thật tuyệt!"
+        },
+        {
+          "cn": "这个主意太棒了。",
+          "pinyin": "Zhège zhǔyi tài bàng le.",
+          "vn": "Ý tưởng này quá tuyệt."
+        },
+        {
+          "cn": "他的口语说得很棒。",
+          "pinyin": "Tā de kǒuyǔ shuō de hěn bàng.",
+          "vn": "Anh ấy nói khẩu ngữ rất giỏi."
+        }
+      ]
+    },
+    {
+      "hanzi": "一生",
+      "pinyin": "yìshēng",
+      "pos": "dt.",
+      "vn": "cả đời, cả cuộc đời",
+      "examples": [
+        {
+          "cn": "学习是人一生的事情。",
+          "pinyin": "Xuéxí shì rén yìshēng de shìqing.",
+          "vn": "Học tập là việc của cả đời người."
+        },
+        {
+          "cn": "他一生都在研究历史。",
+          "pinyin": "Tā yìshēng dōu zài yánjiū lìshǐ.",
+          "vn": "Cả đời ông ấy đều nghiên cứu lịch sử."
+        },
+        {
+          "cn": "这是我一生难忘的经历。",
+          "pinyin": "Zhè shì wǒ yìshēng nánwàng de jīnglì.",
+          "vn": "Đây là trải nghiệm cả đời tôi khó quên."
+        }
+      ]
+    },
+    {
+      "hanzi": "快速",
+      "pinyin": "kuàisù",
+      "pos": "tt.",
+      "vn": "nhanh chóng",
+      "examples": [
+        {
+          "cn": "世界正在快速变化。",
+          "pinyin": "Shìjiè zhèngzài kuàisù biànhuà.",
+          "vn": "Thế giới đang thay đổi nhanh chóng."
+        },
+        {
+          "cn": "科技快速发展，给生活带来很多方便。",
+          "pinyin": "Kējì kuàisù fāzhǎn, gěi shēnghuó dàilái hěn duō fāngbiàn.",
+          "vn": "Khoa học công nghệ phát triển nhanh chóng, mang lại nhiều tiện ích cho cuộc sống."
+        },
+        {
+          "cn": "他快速地读完了这篇文章。",
+          "pinyin": "Tā kuàisù de dú wán le zhè piān wénzhāng.",
+          "vn": "Anh ấy nhanh chóng đọc xong bài viết này."
+        }
+      ]
+    },
+    {
+      "hanzi": "优秀",
+      "pinyin": "yōuxiù",
+      "pos": "tt.",
+      "vn": "ưu tú, xuất sắc",
+      "examples": [
+        {
+          "cn": "他是一位很优秀的律师。",
+          "pinyin": "Tā shì yí wèi hěn yōuxiù de lǜshī.",
+          "vn": "Anh ấy là một luật sư rất ưu tú."
+        },
+        {
+          "cn": "这个班的学生都很优秀。",
+          "pinyin": "Zhège bān de xuésheng dōu hěn yōuxiù.",
+          "vn": "Học sinh lớp này đều rất xuất sắc."
+        },
+        {
+          "cn": "她获得了优秀员工的称号。",
+          "pinyin": "Tā huòdé le yōuxiù yuángōng de chēnghào.",
+          "vn": "Cô ấy đã nhận được danh hiệu nhân viên xuất sắc."
+        }
+      ]
+    },
+    {
+      "hanzi": "律师",
+      "pinyin": "lǜshī",
+      "pos": "dt.",
+      "vn": "luật sư",
+      "examples": [
+        {
+          "cn": "他想当一名律师。",
+          "pinyin": "Tā xiǎng dāng yì míng lǜshī.",
+          "vn": "Anh ấy muốn trở thành một luật sư."
+        },
+        {
+          "cn": "这位律师一直在学习新的法律知识。",
+          "pinyin": "Zhè wèi lǜshī yìzhí zài xuéxí xīn de fǎlǜ zhīshi.",
+          "vn": "Vị luật sư này luôn học hỏi kiến thức pháp luật mới."
+        },
+        {
+          "cn": "遇到这种问题最好问问律师。",
+          "pinyin": "Yùdào zhè zhǒng wèntí zuìhǎo wènwen lǜshī.",
+          "vn": "Gặp vấn đề kiểu này tốt nhất nên hỏi luật sư."
+        }
+      ]
+    },
+    {
+      "hanzi": "仍",
+      "pinyin": "réng",
+      "pos": "phó.",
+      "vn": "vẫn",
+      "examples": [
+        {
+          "cn": "虽然很累，他仍坚持工作。",
+          "pinyin": "Suīrán hěn lèi, tā réng jiānchí gōngzuò.",
+          "vn": "Dù rất mệt, anh ấy vẫn kiên trì làm việc."
+        },
+        {
+          "cn": "他仍住在以前那个小区。",
+          "pinyin": "Tā réng zhù zài yǐqián nàge xiǎoqū.",
+          "vn": "Anh ấy vẫn sống ở khu dân cư trước kia."
+        },
+        {
+          "cn": "坚持学习仍很重要。",
+          "pinyin": "Jiānchí xuéxí réng hěn zhòngyào.",
+          "vn": "Kiên trì học tập vẫn rất quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "pos": "tt.",
+      "vn": "đúng giờ",
+      "examples": [
+        {
+          "cn": "他每天都准时去上课。",
+          "pinyin": "Tā měitiān dōu zhǔnshí qù shàngkè.",
+          "vn": "Ngày nào anh ấy cũng đi học đúng giờ."
+        },
+        {
+          "cn": "会议九点准时开始。",
+          "pinyin": "Huìyì jiǔ diǎn zhǔnshí kāishǐ.",
+          "vn": "Cuộc họp bắt đầu đúng giờ lúc 9 giờ."
+        },
+        {
+          "cn": "爷爷每天准时去老年大学上课。",
+          "pinyin": "Yéye měitiān zhǔnshí qù lǎonián dàxué shàngkè.",
+          "vn": "Ông tôi ngày nào cũng đi học đúng giờ ở trường đại học dành cho người cao tuổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "网页",
+      "pinyin": "wǎngyè",
+      "pos": "dt.",
+      "vn": "trang web",
+      "examples": [
+        {
+          "cn": "他正在学习做网页。",
+          "pinyin": "Tā zhèngzài xuéxí zuò wǎngyè.",
+          "vn": "Ông ấy đang học làm trang web."
+        },
+        {
+          "cn": "这个网页打不开了。",
+          "pinyin": "Zhège wǎngyè dǎ bù kāi le.",
+          "vn": "Trang web này không mở được nữa."
+        },
+        {
+          "cn": "你可以在这个网页上查到资料。",
+          "pinyin": "Nǐ kěyǐ zài zhège wǎngyè shang chádào zīliào.",
+          "vn": "Bạn có thể tra tài liệu trên trang web này."
+        }
+      ]
+    },
+    {
+      "hanzi": "弹",
+      "pinyin": "tán",
+      "pos": "dgt.",
+      "vn": "chơi, đánh (đàn)",
+      "examples": [
+        {
+          "cn": "她从小就学弹钢琴。",
+          "pinyin": "Tā cóngxiǎo jiù xué tán gāngqín.",
+          "vn": "Cô ấy học chơi piano từ nhỏ."
+        },
+        {
+          "cn": "爷爷喜欢弹钢琴。",
+          "pinyin": "Yéye xǐhuan tán gāngqín.",
+          "vn": "Ông thích chơi đàn piano."
+        },
+        {
+          "cn": "他弹了一首很好听的曲子。",
+          "pinyin": "Tā tán le yì shǒu hěn hǎotīng de qǔzi.",
+          "vn": "Anh ấy đã đánh một bản nhạc rất hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "钢琴",
+      "pinyin": "gāngqín",
+      "pos": "dt.",
+      "vn": "đàn piano",
+      "examples": [
+        {
+          "cn": "这是一架很贵的钢琴。",
+          "pinyin": "Zhè shì yí jià hěn guì de gāngqín.",
+          "vn": "Đây là một cây đàn piano rất đắt."
+        },
+        {
+          "cn": "她每天练习一个小时钢琴。",
+          "pinyin": "Tā měitiān liànxí yí ge xiǎoshí gāngqín.",
+          "vn": "Mỗi ngày cô ấy luyện piano một tiếng."
+        },
+        {
+          "cn": "爷爷重新学起了钢琴。",
+          "pinyin": "Yéye chóngxīn xué qǐ le gāngqín.",
+          "vn": "Ông lại bắt đầu học đàn piano."
+        }
+      ]
+    },
+    {
+      "hanzi": "重新",
+      "pinyin": "chóngxīn",
+      "pos": "phó.",
+      "vn": "lại, một lần nữa",
+      "examples": [
+        {
+          "cn": "这个计划需要重新安排。",
+          "pinyin": "Zhège jìhuà xūyào chóngxīn ānpái.",
+          "vn": "Kế hoạch này cần sắp xếp lại."
+        },
+        {
+          "cn": "他重新当了一回学生。",
+          "pinyin": "Tā chóngxīn dāng le yì huí xuésheng.",
+          "vn": "Ông ấy lại một lần nữa trở thành học sinh."
+        },
+        {
+          "cn": "如果不对，就重新做一遍。",
+          "pinyin": "Rúguǒ bú duì, jiù chóngxīn zuò yí biàn.",
+          "vn": "Nếu không đúng thì làm lại một lần nữa."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "让步复句 \"即使……，也……\"",
+      "explanation_vn": "Câu phức nhượng bộ \"即使……，也……\" (ngay cả khi... thì cũng...): vế trước đưa ra một giả thiết, thường là tình huống bất lợi hoặc cực đoan, vế sau cho biết kết quả vẫn không thay đổi hay không bị ảnh hưởng. Công thức: 即使 + giả thiết (thường bất lợi/cực đoan), (CN) + 也 + kết quả không đổi; 即使 có thể đứng trước hoặc sau chủ ngữ của vế trước, còn 也 luôn đứng sau chủ ngữ vế sau. So với 虽然 (sự thật đã xảy ra), 即使 nêu một giả thiết (có thể chưa xảy ra). Lưu ý: vế sau dùng 也, không dùng 但是/所以. Lỗi hay gặp: 即使明天下大雨，但是我们按时出发 (sai) → 即使明天下大雨，我们也会按时出发 (đúng, bỏ 但是).",
+      "examples": [
+        {
+          "cn": "有些人即使年龄大了，也坚持去老年班学习。",
+          "pinyin": "",
+          "vn": "Có những người dù tuổi đã cao vẫn kiên trì đi học lớp dành cho người cao tuổi."
+        },
+        {
+          "cn": "即使明天下大雨，我们也会按时出发。",
+          "pinyin": "",
+          "vn": "Dù ngày mai mưa to, chúng tôi vẫn sẽ xuất phát đúng giờ."
+        },
+        {
+          "cn": "即使大家都说很难，我也要试一试。",
+          "pinyin": "",
+          "vn": "Dù mọi người đều nói là khó, tôi cũng muốn thử xem sao."
+        },
+        {
+          "cn": "有些人即使年龄大了，也坚持去老年班学习。",
+          "pinyin": "Yǒuxiē rén jíshǐ niánlíng dà le, yě jiānchí qù lǎoniánbān xuéxí.",
+          "vn": "Có những người dù tuổi đã cao vẫn kiên trì đến lớp học dành cho người cao tuổi."
+        }
+      ]
+    },
+    {
+      "title": "让步复句 \"就是……，也……\"",
+      "explanation_vn": "Câu phức nhượng bộ \"就是……，也……\", trong đó \"就是\" là liên từ, thường dùng trong khẩu ngữ. Vế trước đưa ra một giả thiết hoặc điều kiện nhượng bộ cực đoan, vế sau cho biết trong điều kiện đó kết quả vẫn không đổi, hoặc vẫn giữ một thái độ, hành động nào đó. Công thức: CN + 就是 + giả thiết cực đoan + 也 + kết quả/thái độ không đổi; mẫu hay dùng 就是再 + tính từ + 也. 就是 là liên từ ≈ 即使 nhưng mang sắc thái khẩu ngữ hơn (即使 trang trọng hơn). Lưu ý không được thiếu 也 ở vế sau: 就是再忙，我们要坚持运动 (sai) → 就是再忙，我们也要坚持运动 (đúng).",
+      "examples": [
+        {
+          "cn": "我就是不在教室，也可以学习中文，和同学一起练口语。",
+          "pinyin": "",
+          "vn": "Tôi dù không ở trong lớp, cũng có thể học tiếng Trung, cùng bạn học luyện khẩu ngữ."
+        },
+        {
+          "cn": "锻炼身体很重要，就是再忙，也要坚持运动。",
+          "pinyin": "",
+          "vn": "Rèn luyện sức khỏe rất quan trọng, dù có bận đến đâu cũng phải kiên trì vận động."
+        },
+        {
+          "cn": "明天开会需要这份材料，我就是今晚不睡觉，也要把它改完。",
+          "pinyin": "",
+          "vn": "Ngày mai họp cần tài liệu này, dù tối nay không ngủ tôi cũng phải sửa xong nó."
+        },
+        {
+          "cn": "我就是不在教室，也可以学习中文，和同学一起练口语。",
+          "pinyin": "Wǒ jiùshì bú zài jiàoshì, yě kěyǐ xuéxí Zhōngwén, hé tóngxué yìqǐ liàn kǒuyǔ.",
+          "vn": "Cho dù không ở trong lớp, tôi cũng có thể học tiếng Trung, luyện khẩu ngữ cùng bạn học."
+        }
+      ]
+    },
+    {
+      "title": "并列复句 \"不是……，而是……\"",
+      "explanation_vn": "Câu phức song song \"不是……，而是……\" phủ định vế trước, khẳng định vế sau, nhấn mạnh sự khác biệt hoặc đối lập giữa hai vế. Công thức: CN + 不是 + A, 而是 + B (A, B phải cùng loại, đối lập nhau; ý chính nằm ở vế 而是). Vế sau phải dùng 而是, không dùng 但是/就是. Lỗi hay gặp: 我不是想喝茶，但是想喝水 (sai) → 我不是想喝茶，而是想喝水 (đúng).",
+      "examples": [
+        {
+          "cn": "教育的目的不是让孩子考高分，而是帮助孩子养成好习惯。",
+          "pinyin": "",
+          "vn": "Mục đích của giáo dục không phải là để trẻ đạt điểm cao, mà là giúp trẻ hình thành thói quen tốt."
+        },
+        {
+          "cn": "我不是想喝茶，而是想喝水。",
+          "pinyin": "",
+          "vn": "Tôi không phải muốn uống trà, mà là muốn uống nước."
+        },
+        {
+          "cn": "我放学后不是直接回家，而是先去超市买笔。",
+          "pinyin": "",
+          "vn": "Tan học tôi không về nhà ngay, mà đi siêu thị mua bút trước."
+        },
+        {
+          "cn": "教育的目的不是让孩子考高分，而是帮助孩子养成好习惯。",
+          "pinyin": "Jiàoyù de mùdì bú shì ràng háizi kǎo gāo fēn, ér shì bāngzhù háizi yǎngchéng hǎo xíguàn.",
+          "vn": "Mục đích của giáo dục không phải là để trẻ thi được điểm cao, mà là giúp trẻ hình thành thói quen tốt."
+        }
+      ]
+    },
+    {
+      "title": "固定短语 \"就是说\"",
+      "explanation_vn": "Cụm cố định \"就是说\" dùng để giải thích thêm hoặc nói theo một cách khác cho nội dung phía trước. Công thức: Nội dung trước, 就是说 + giải thích lại/nói rõ hơn; dạng đầy đủ là 也就是说. Phần sau 就是说 không thêm ý mới, chỉ nói lại ý trước theo cách cụ thể, dễ hiểu hơn, thường đứng đầu vế sau, tách bằng dấu phẩy.",
+      "examples": [
+        {
+          "cn": "人要一直坚持学习，就是说，学习是人一生的事情，要活到老学到老。",
+          "pinyin": "",
+          "vn": "Con người phải luôn kiên trì học tập, tức là, học tập là việc của cả đời người, phải sống đến già học đến già."
+        },
+        {
+          "cn": "别着急写，就是说，别着急动笔，想好后再写。",
+          "pinyin": "",
+          "vn": "Đừng vội viết, tức là, đừng vội cầm bút, nghĩ kỹ rồi hãy viết."
+        },
+        {
+          "cn": "这份工作的工资是根据你工作的完成情况来发的，就是说，你完成得越多，工资越高。",
+          "pinyin": "",
+          "vn": "Lương của công việc này được trả theo tình hình hoàn thành công việc của bạn, tức là, bạn hoàn thành càng nhiều thì lương càng cao."
+        },
+        {
+          "cn": "人要一直坚持学习，就是说，学习是人一生的事情，要活到老学到老。",
+          "pinyin": "Rén yào yìzhí jiānchí xuéxí, jiùshì shuō, xuéxí shì rén yìshēng de shìqing, yào huó dào lǎo xué dào lǎo.",
+          "vn": "Con người phải luôn kiên trì học tập, tức là học tập là việc cả đời, phải sống đến già học đến già."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "这里的老年人真不少。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "嗯，住在附近的老年人都会来这儿，有的散步，有的唱歌、跳舞，还有的打太极拳。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "他们的生活真丰富，让人羡慕。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "是的。有些人即使年龄大了，也坚持去老年班学习。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "真是活到老学到老啊。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "对，我爷爷就每周都去老年班学电脑。他总说，老年人也要继续学习，\"你看，我都七八十岁了，还上网和网友们聊天儿呢，生活一点儿都不无聊。\"",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Người già ở đây thật là nhiều nhỉ.\nLý Văn: Ừ, người già sống gần đây đều hay ra đây, có người đi dạo, có người hát, nhảy múa, còn có người đánh Thái Cực Quyền nữa.\nBạch Gia Nguyệt: Cuộc sống của họ thật phong phú, khiến người ta ngưỡng mộ.\nLý Văn: Đúng vậy. Có những người dù tuổi đã cao vẫn kiên trì đi học lớp dành cho người cao tuổi.\nBạch Gia Nguyệt: Đúng là sống đến già, học đến già mà.\nLý Văn: Đúng vậy, ông mình thì tuần nào cũng đi học lớp người cao tuổi để học máy tính. Ông luôn nói, người già cũng phải tiếp tục học tập, \"Cháu xem, ông đã bảy tám mươi tuổi rồi, vẫn lên mạng trò chuyện với bạn bè trên mạng, cuộc sống chẳng hề nhàm chán chút nào.\"",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "在公园里，老年人都会做些什么活动？",
+          "q_vn": "Ở trong công viên, người già thường làm những hoạt động gì?",
+          "a_cn": "他们有的散步，有的唱歌、跳舞，还有的打太极拳。",
+          "a_vn": "Có người đi dạo, có người hát, nhảy múa, còn có người đánh Thái Cực Quyền."
+        },
+        {
+          "q_cn": "李文的爷爷为什么去老年班学习？",
+          "q_vn": "Vì sao ông của Lý Văn đi học lớp người cao tuổi?",
+          "a_cn": "因为他认为老年人也要继续学习，所以每周都去老年班学电脑。",
+          "a_vn": "Vì ông cho rằng người già cũng phải tiếp tục học tập, nên tuần nào cũng đi học lớp người cao tuổi để học máy tính."
+        },
+        {
+          "q_cn": "白家月听了李文的话后有什么感受？",
+          "q_vn": "Sau khi nghe Lý Văn nói, Bạch Gia Nguyệt cảm thấy thế nào?",
+          "a_cn": "她觉得真是活到老学到老，对老年人的生活态度感到很佩服。",
+          "a_vn": "Cô ấy cảm thấy đúng là sống đến già học đến già, rất khâm phục thái độ sống của người già."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "家月，我们今天的课是在数字教室上的，感觉挺不一样的。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是的，数字教室可以拍照点名，教授在线上点名，不用像线下那样一个个叫名字，特别节约时间。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "最方便的是，课上没听明白时，课后还能在学校网站上找到视频记录看。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "对，上课我都不用着急记笔记了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "不仅数字教室很方便，现在网上到处是学习资料，想查什么都能查到，自学也更方便了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是的，只要有手机或电脑，我就是不在教室，也可以学习中文，和同学一起练口语。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "科技真是让获取知识变得简单多了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Annie: Gia Nguyệt, hôm nay tiết học của chúng ta học ở phòng học kỹ thuật số, cảm giác khác hẳn nhỉ.\nBạch Gia Nguyệt: Đúng vậy, phòng học kỹ thuật số có thể chụp ảnh điểm danh, giáo sư điểm danh trực tuyến, không cần gọi tên từng người như học trực tiếp, tiết kiệm thời gian lắm.\nLý Văn: Tiện nhất là, khi trên lớp nghe chưa hiểu, sau giờ học vẫn có thể tìm bản ghi video trên trang web của trường để xem.\nAnnie: Đúng vậy, học tôi cũng không cần vội vàng ghi chép nữa.\nLý Văn: Không chỉ phòng học kỹ thuật số tiện lợi, bây giờ trên mạng khắp nơi đều là tài liệu học tập, muốn tra gì cũng tra được, tự học cũng tiện hơn rồi.\nBạch Gia Nguyệt: Đúng vậy, chỉ cần có điện thoại hoặc máy tính, tôi dù không ở trong lớp, cũng có thể học tiếng Trung, cùng bạn học luyện khẩu ngữ.\nAnnie: Khoa học công nghệ đúng là khiến việc thu nhận kiến thức trở nên đơn giản hơn nhiều.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "数字教室点名方式有什么好处？",
+          "q_vn": "Cách điểm danh ở phòng học kỹ thuật số có lợi ích gì?",
+          "a_cn": "可以拍照或线上点名，不用一个个叫名字，特别节约时间。",
+          "a_vn": "Có thể chụp ảnh hoặc điểm danh trực tuyến, không cần gọi tên từng người, rất tiết kiệm thời gian."
+        },
+        {
+          "q_cn": "李文说，课上没听明白时课后可以怎么办？",
+          "q_vn": "Lý Văn nói, khi trên lớp chưa nghe hiểu thì sau giờ học có thể làm gì?",
+          "a_cn": "可以在学校网站上找到视频记录再看一遍。",
+          "a_vn": "Có thể tìm bản ghi video trên trang web của trường để xem lại."
+        },
+        {
+          "q_cn": "白家月说，就算不在教室也能做什么？",
+          "q_vn": "Bạch Gia Nguyệt nói, dù không ở trong lớp cũng có thể làm gì?",
+          "a_cn": "只要有手机或电脑，她就是不在教室，也可以学习中文，和同学一起练口语。",
+          "a_vn": "Chỉ cần có điện thoại hoặc máy tính, dù không ở trong lớp cô ấy cũng có thể học tiếng Trung, luyện khẩu ngữ cùng bạn học."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "今天星期六，我们去了一雪姐姐家。姐姐家的两个孩子很有礼貌，我们一进门，就马上和我们打招呼。在姐姐家，我们也聊到了孩子的教育。姐姐说，以前他们和很多家长一样，觉得孩子上个好大学，人生才是成功的。所以，他们只关心孩子的分数，结果孩子压力特别大，每天都很不开心。后来，他们认识到，教育的目的不是让孩子考高分，而是帮助孩子养成好习惯。于是，他们做出改变，每天都给孩子留出时间外出锻炼身体，或者看些自己感兴趣的书。我觉得他们的做法真棒。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Hôm nay là thứ Bảy, chúng tôi đến nhà chị Nhất Tuyết. Hai đứa con nhà chị rất lễ phép, chúng tôi vừa vào cửa, chúng đã lập tức chào hỏi chúng tôi. Ở nhà chị, chúng tôi cũng nói chuyện về việc giáo dục con cái. Chị kể, trước đây họ cũng giống như nhiều bậc phụ huynh khác, cho rằng con cái vào được đại học tốt thì cuộc đời mới thành công. Vì vậy, họ chỉ quan tâm đến điểm số của con, kết quả là con cái áp lực rất lớn, ngày nào cũng không vui. Sau đó, họ nhận ra rằng, mục đích của giáo dục không phải là để con đạt điểm cao, mà là giúp con hình thành thói quen tốt. Thế là, họ đã thay đổi, mỗi ngày đều dành thời gian cho con ra ngoài vận động, hoặc đọc những cuốn sách mà con thích. Tôi thấy cách làm của họ thật tuyệt.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "以前，王一雪和刘明觉得孩子怎样才算人生成功？",
+          "q_vn": "Trước đây, Vương Nhất Tuyết và Lưu Minh cho rằng con cái như thế nào mới là thành công trong cuộc đời?",
+          "a_cn": "他们觉得孩子上个好大学，人生才是成功的。",
+          "a_vn": "Họ cho rằng con cái vào được đại học tốt thì cuộc đời mới thành công."
+        },
+        {
+          "q_cn": "后来他们对教育的目的有了什么新的认识？",
+          "q_vn": "Sau đó họ đã có nhận thức mới gì về mục đích giáo dục?",
+          "a_cn": "他们认识到，教育的目的不是让孩子考高分，而是帮助孩子养成好习惯。",
+          "a_vn": "Họ nhận ra rằng mục đích của giáo dục không phải là để con đạt điểm cao, mà là giúp con hình thành thói quen tốt."
+        },
+        {
+          "q_cn": "他们做出了什么样的改变？",
+          "q_vn": "Họ đã có những thay đổi như thế nào?",
+          "a_cn": "他们每天都给孩子留出时间外出锻炼身体，或者看些自己感兴趣的书。",
+          "a_vn": "Họ mỗi ngày đều dành thời gian cho con ra ngoài vận động, hoặc đọc những cuốn sách con thích."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "\"学而不厌\"是两千多年前中国教育家孔子说过的话，意思是人要一直坚持学习，就是说，学习是人一生的事情，要活到老学到老。在世界快速变化的今天，\"学而不厌\"变得更加重要。我有一位很优秀的律师朋友，他一直在学习新的法律知识。他说，这不仅是律师的要求和责任，也是提高自己能力的重要方法。同时我也认为，人就是不再工作了，坚持学习仍很重要。就像我爷爷，虽然七十多岁了，每天还准时去老年大学上课，学习做网页、弹钢琴。他说，重新当一回学生，生活更有意思了，也感觉自己变年轻了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "\"Học mà không chán\" là câu nói của nhà giáo dục Khổng Tử Trung Quốc từ hơn hai nghìn năm trước, có nghĩa là con người phải luôn kiên trì học tập, tức là, học tập là việc của cả đời người, phải sống đến già học đến già. Trong thời đại thế giới thay đổi nhanh chóng ngày nay, \"học mà không chán\" càng trở nên quan trọng hơn. Tôi có một người bạn luật sư rất ưu tú, anh ấy luôn học hỏi những kiến thức pháp luật mới. Anh ấy nói, đây không chỉ là yêu cầu và trách nhiệm của luật sư, mà còn là phương pháp quan trọng để nâng cao năng lực bản thân. Đồng thời tôi cũng cho rằng, dù con người không còn làm việc nữa thì việc kiên trì học tập vẫn rất quan trọng. Giống như ông tôi, tuy đã hơn bảy mươi tuổi, nhưng ngày nào cũng đúng giờ đến trường đại học dành cho người cao tuổi để học làm trang web, chơi đàn piano. Ông nói, một lần nữa trở thành học sinh khiến cuộc sống thú vị hơn, cũng cảm thấy bản thân trẻ lại.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "\"学而不厌\"是什么意思？",
+          "q_vn": "\"Học mà không chán\" có nghĩa là gì?",
+          "a_cn": "意思是人要一直坚持学习，学习是人一生的事情，要活到老学到老。",
+          "a_vn": "Nghĩa là con người phải luôn kiên trì học tập, học tập là việc của cả đời người, phải sống đến già học đến già."
+        },
+        {
+          "q_cn": "作者的律师朋友为什么一直学习新的法律知识？",
+          "q_vn": "Vì sao người bạn luật sư của tác giả luôn học hỏi kiến thức pháp luật mới?",
+          "a_cn": "因为这不仅是律师的要求和责任，也是提高自己能力的重要方法。",
+          "a_vn": "Vì đây không chỉ là yêu cầu và trách nhiệm của luật sư, mà còn là phương pháp quan trọng để nâng cao năng lực bản thân."
+        },
+        {
+          "q_cn": "作者的爷爷重新当学生后感觉怎么样？",
+          "q_vn": "Ông của tác giả cảm thấy thế nào sau khi lại trở thành học sinh?",
+          "a_cn": "他觉得生活更有意思了，也感觉自己变年轻了。",
+          "a_vn": "Ông cảm thấy cuộc sống thú vị hơn, cũng cảm thấy bản thân trẻ lại."
+        }
+      ]
+    }
+  ]
+}

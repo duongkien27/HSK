@@ -1,0 +1,619 @@
+{
+  "vocab": [
+    {
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "pos": "dt.",
+      "vn": "sinh nhật",
+      "examples": [
+        {
+          "cn": "今天是我的生日。",
+          "pinyin": "Jīntiān shì wǒ de shēngrì.",
+          "vn": "Hôm nay là sinh nhật của tôi."
+        },
+        {
+          "cn": "祝你生日快乐！",
+          "pinyin": "Zhù nǐ shēngrì kuàilè!",
+          "vn": "Chúc bạn sinh nhật vui vẻ!"
+        },
+        {
+          "cn": "我们一起过生日吧。",
+          "pinyin": "Wǒmen yìqǐ guò shēngrì ba.",
+          "vn": "Chúng ta cùng đón sinh nhật nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "pos": "đgt.",
+      "vn": "quên",
+      "examples": [
+        {
+          "cn": "我忘了带手机。",
+          "pinyin": "Wǒ wàngle dài shǒujī.",
+          "vn": "Tôi quên mang điện thoại."
+        },
+        {
+          "cn": "别忘了关门。",
+          "pinyin": "Bié wàngle guān mén.",
+          "vn": "Đừng quên đóng cửa."
+        },
+        {
+          "cn": "我差点儿忘了你的生日。",
+          "pinyin": "Wǒ chàdiǎnr wàngle nǐ de shēngrì.",
+          "vn": "Tôi suýt nữa quên mất sinh nhật của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "pos": "đgt./dt.",
+      "vn": "vẽ, tranh",
+      "examples": [
+        {
+          "cn": "妹妹喜欢画画儿。",
+          "pinyin": "Mèimei xǐhuan huà huàr.",
+          "vn": "Em gái thích vẽ tranh."
+        },
+        {
+          "cn": "这幅画真好看。",
+          "pinyin": "Zhè fú huà zhēn hǎokàn.",
+          "vn": "Bức tranh này thật đẹp."
+        },
+        {
+          "cn": "他给我画了一张画。",
+          "pinyin": "Tā gěi wǒ huàle yì zhāng huà.",
+          "vn": "Anh ấy đã vẽ cho tôi một bức tranh."
+        }
+      ]
+    },
+    {
+      "hanzi": "画笔",
+      "pinyin": "huàbǐ",
+      "pos": "dt.",
+      "vn": "bút màu, bút vẽ",
+      "examples": [
+        {
+          "cn": "这是我的画笔。",
+          "pinyin": "Zhè shì wǒ de huàbǐ.",
+          "vn": "Đây là bút vẽ của tôi."
+        },
+        {
+          "cn": "她送了我一盒画笔。",
+          "pinyin": "Tā sòngle wǒ yì hé huàbǐ.",
+          "vn": "Cô ấy tặng tôi một hộp bút vẽ."
+        },
+        {
+          "cn": "我用画笔画了一只小鸟。",
+          "pinyin": "Wǒ yòng huàbǐ huàle yì zhī xiǎoniǎo.",
+          "vn": "Tôi dùng bút vẽ vẽ một con chim nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": "dt.",
+      "vn": "bánh kem, bánh ga tô",
+      "examples": [
+        {
+          "cn": "妈妈给我买了一个生日蛋糕。",
+          "pinyin": "Māma gěi wǒ mǎile yí gè shēngrì dàngāo.",
+          "vn": "Mẹ mua cho tôi một cái bánh kem sinh nhật."
+        },
+        {
+          "cn": "这个蛋糕很甜，很好吃。",
+          "pinyin": "Zhège dàngāo hěn tián, hěn hǎochī.",
+          "vn": "Cái bánh kem này rất ngọt và ngon."
+        },
+        {
+          "cn": "我们一起吃蛋糕吧。",
+          "pinyin": "Wǒmen yìqǐ chī dàngāo ba.",
+          "vn": "Chúng ta cùng ăn bánh kem nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "pos": "tt.",
+      "vn": "vui vẻ",
+      "examples": [
+        {
+          "cn": "祝你每天都快乐。",
+          "pinyin": "Zhù nǐ měitiān dōu kuàilè.",
+          "vn": "Chúc bạn ngày nào cũng vui vẻ."
+        },
+        {
+          "cn": "今天我很快乐。",
+          "pinyin": "Jīntiān wǒ hěn kuàilè.",
+          "vn": "Hôm nay tôi rất vui."
+        },
+        {
+          "cn": "他看起来很快乐。",
+          "pinyin": "Tā kànqǐlái hěn kuàilè.",
+          "vn": "Trông anh ấy có vẻ rất vui vẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "pos": "đgt.",
+      "vn": "mở ra, bóc ra",
+      "examples": [
+        {
+          "cn": "请打开窗户。",
+          "pinyin": "Qǐng dǎkāi chuānghu.",
+          "vn": "Làm ơn mở cửa sổ."
+        },
+        {
+          "cn": "我打开礼物看了看。",
+          "pinyin": "Wǒ dǎkāi lǐwù kànle kàn.",
+          "vn": "Tôi mở quà ra xem thử."
+        },
+        {
+          "cn": "你能帮我打开这个瓶子吗？",
+          "pinyin": "Nǐ néng bāng wǒ dǎkāi zhège píngzi ma?",
+          "vn": "Bạn có thể giúp tôi mở cái chai này không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "pos": "tt.",
+      "vn": "dài",
+      "examples": [
+        {
+          "cn": "她的头发很长。",
+          "pinyin": "Tā de tóufa hěn cháng.",
+          "vn": "Tóc của cô ấy rất dài."
+        },
+        {
+          "cn": "这条路很长。",
+          "pinyin": "Zhè tiáo lù hěn cháng.",
+          "vn": "Con đường này rất dài."
+        },
+        {
+          "cn": "这件衣服太长了。",
+          "pinyin": "Zhè jiàn yīfu tài cháng le.",
+          "vn": "Cái áo này dài quá."
+        }
+      ]
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "pos": "dt.",
+      "vn": "cá",
+      "examples": [
+        {
+          "cn": "我喜欢吃鱼。",
+          "pinyin": "Wǒ xǐhuan chī yú.",
+          "vn": "Tôi thích ăn cá."
+        },
+        {
+          "cn": "河里有很多鱼。",
+          "pinyin": "Hé lǐ yǒu hěn duō yú.",
+          "vn": "Dưới sông có nhiều cá."
+        },
+        {
+          "cn": "爸爸周末喜欢去钓鱼。",
+          "pinyin": "Bàba zhōumò xǐhuan qù diàoyú.",
+          "vn": "Cuối tuần bố thích đi câu cá."
+        }
+      ]
+    },
+    {
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "pos": "dt.",
+      "vn": "thịt",
+      "examples": [
+        {
+          "cn": "我不喜欢吃肉。",
+          "pinyin": "Wǒ bù xǐhuan chī ròu.",
+          "vn": "Tôi không thích ăn thịt."
+        },
+        {
+          "cn": "这个菜里有很多肉。",
+          "pinyin": "Zhège cài lǐ yǒu hěn duō ròu.",
+          "vn": "Món này có nhiều thịt."
+        },
+        {
+          "cn": "妈妈买了一些牛肉。",
+          "pinyin": "Māma mǎile yìxiē niúròu.",
+          "vn": "Mẹ đã mua một ít thịt bò."
+        }
+      ]
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "pos": "đgt.",
+      "vn": "trải qua, đón (sinh nhật)",
+      "examples": [
+        {
+          "cn": "我们在家过生日。",
+          "pinyin": "Wǒmen zài jiā guò shēngrì.",
+          "vn": "Chúng tôi đón sinh nhật ở nhà."
+        },
+        {
+          "cn": "你今年怎么过年？",
+          "pinyin": "Nǐ jīnnián zěnme guònián?",
+          "vn": "Năm nay bạn đón Tết thế nào?"
+        },
+        {
+          "cn": "他每天过得很开心。",
+          "pinyin": "Tā měitiān guò de hěn kāixīn.",
+          "vn": "Mỗi ngày anh ấy sống rất vui vẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "pos": "trợ.",
+      "vn": "dùng để nối trạng ngữ với động từ",
+      "examples": [
+        {
+          "cn": "他高兴地笑了。",
+          "pinyin": "Tā gāoxìng de xiào le.",
+          "vn": "Anh ấy cười một cách vui vẻ."
+        },
+        {
+          "cn": "孩子们快乐地玩儿。",
+          "pinyin": "Háizimen kuàilè de wánr.",
+          "vn": "Bọn trẻ vui vẻ chơi đùa."
+        },
+        {
+          "cn": "她慢慢地走进来了。",
+          "pinyin": "Tā mànmàn de zǒu jìnlái le.",
+          "vn": "Cô ấy từ từ đi vào."
+        }
+      ]
+    },
+    {
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "pos": "dt.",
+      "vn": "giường",
+      "examples": [
+        {
+          "cn": "我的床很舒服。",
+          "pinyin": "Wǒ de chuáng hěn shūfu.",
+          "vn": "Giường của tôi rất thoải mái."
+        },
+        {
+          "cn": "他坐在床上看书。",
+          "pinyin": "Tā zuò zài chuáng shàng kàn shū.",
+          "vn": "Anh ấy ngồi trên giường đọc sách."
+        },
+        {
+          "cn": "猫在床下面睡觉。",
+          "pinyin": "Māo zài chuáng xiàmiàn shuìjiào.",
+          "vn": "Con mèo ngủ dưới giường."
+        }
+      ]
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "pos": "tt.",
+      "vn": "thoải mái, dễ chịu",
+      "examples": [
+        {
+          "cn": "这张床很舒服。",
+          "pinyin": "Zhè zhāng chuáng hěn shūfu.",
+          "vn": "Cái giường này rất thoải mái."
+        },
+        {
+          "cn": "我今天不太舒服。",
+          "pinyin": "Wǒ jīntiān bú tài shūfu.",
+          "vn": "Hôm nay tôi thấy không khỏe lắm."
+        },
+        {
+          "cn": "穿这双鞋很舒服。",
+          "pinyin": "Chuān zhè shuāng xié hěn shūfu.",
+          "vn": "Đi đôi giày này rất thoải mái."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "形容词重叠 - Tính từ lặp lại",
+      "explanation_vn": "Hình thức lặp lại của tính từ đơn âm tiết \"A\" là \"AA\", hình thức lặp lại của tính từ song âm tiết \"AB\" là \"AABB\". Tính từ lặp lại dùng để biểu thị mức độ cao hoặc tình cảm yêu thích, thân mật. Lưu ý: tính từ lặp đã mang sắc thái \"rất\" nên tuyệt đối không thêm 很/非常/太 phía trước, và không dùng \"不\" để phủ định dạng lặp. Phân biệt: AABB là lặp cả hai chữ của tính từ song âm tiết (漂漂亮亮), khác với ABAB là dạng lặp của động từ (休息休息, xem mục 3.2).",
+      "examples": [
+        {
+          "cn": "我再给她买个大大的生日蛋糕。",
+          "pinyin": "Wǒ zài gěi tā mǎi ge dàdà de shēngrì dàngāo.",
+          "vn": "Mình mua thêm cho em ấy một cái bánh sinh nhật thật to."
+        },
+        {
+          "cn": "这只猫小小的，真让人喜欢。",
+          "pinyin": "Zhè zhī māo xiǎoxiǎo de, zhēn ràng rén xǐhuan.",
+          "vn": "Con mèo này nhỏ xíu, thật đáng yêu."
+        },
+        {
+          "cn": "一雪的女儿每天都漂漂亮亮的。",
+          "pinyin": "Yīxuě de nǚ'ér měitiān dōu piàopiàoliàngliàng de.",
+          "vn": "Con gái của Nhất Tuyết ngày nào cũng xinh xắn."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"什么的\" - Cụm từ cố định \"什么的\"",
+      "explanation_vn": "Cụm từ cố định \"什么的\" có ý nghĩa là \"vân vân (...)\". Cấu trúc cơ bản: ……什么的. Lưu ý về vị trí: \"什么的\" luôn đứng ở cuối một chuỗi liệt kê (thường sau khi đã liệt kê 2-3 thứ), không bao giờ đứng ở đầu câu; đây không phải là từ để hỏi, câu vẫn là câu kể và kết thúc bằng dấu chấm.",
+      "examples": [
+        {
+          "cn": "画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗，白色的猫什么的。",
+          "pinyin": "Huà wǒmen de jiā! Yǒu bàba, māma, dìdi, hái yǒu hēisè de gǒu, báisè de māo shénmede.",
+          "vn": "Vẽ nhà mình! Có bố, mẹ, em trai, còn có con chó đen, con mèo trắng các thứ."
+        },
+        {
+          "cn": "桌子上有电脑、杯子、书和画笔什么的。",
+          "pinyin": "Zhuōzi shang yǒu diànnǎo, bēizi, shū hé huàbǐ shénmede.",
+          "vn": "Trên bàn có máy tính, cốc, sách và bút vẽ các thứ."
+        },
+        {
+          "cn": "她拿来了一些水、面包和苹果什么的。",
+          "pinyin": "Tā nálái le yìxiē shuǐ, miànbāo hé píngguǒ shénmede.",
+          "vn": "Cô ấy mang tới một ít nước, bánh mì, táo các thứ."
+        }
+      ]
+    },
+    {
+      "title": "结构助词\"地\" - Trợ từ kết cấu \"地\"",
+      "explanation_vn": "Trợ từ kết cấu \"地\" thường đặt giữa tính từ và động từ để biểu thị cách thức hoặc trạng thái của hành động. Phân biệt \"地\" với \"的\" và \"得\": \"的\" + danh từ (红色的书包), \"地\" + động từ (高高兴兴地玩, đọc giống \"de\"), \"得\" đứng sau động từ để chỉ kết quả/trạng thái (xem mục 7.2). \"地\" thường đứng trước động từ, phần đứng trước nó hay là tính từ lặp (高高兴兴) hoặc có phó từ \"很\" đi kèm.",
+      "examples": [
+        {
+          "cn": "过生日就要吃好吃的，还要高高兴兴地玩。",
+          "pinyin": "Guò shēngrì jiù yào chī hǎochī de, hái yào gāogāoxìngxìng de wán.",
+          "vn": "Sinh nhật thì phải ăn đồ ngon, còn phải chơi thật vui vẻ."
+        },
+        {
+          "cn": "老师早早地到了教室。",
+          "pinyin": "Lǎoshī zǎozǎo de dàole jiàoshì.",
+          "vn": "Cô giáo đến lớp từ sớm."
+        },
+        {
+          "cn": "爸爸很快地吃完早饭，就去上班了。",
+          "pinyin": "Bàba hěn kuài de chīwán zǎofàn, jiù qù shàngbān le.",
+          "vn": "Bố ăn sáng thật nhanh rồi đi làm."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "明天就是女儿的生日了。",
+          "pinyin": "Míngtiān jiù shì nǚ'ér de shēngrì le."
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "你不说，我还真忘了。我们给她准备个什么礼物呢？",
+          "pinyin": "Nǐ bù shuō, wǒ hái zhēn wàng le. Wǒmen gěi tā zhǔnbèi ge shénme lǐwù ne?"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "她喜欢画画，你觉得画笔怎么样？",
+          "pinyin": "Tā xǐhuan huàhuà, nǐ juéde huàbǐ zěnmeyàng?"
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "就送画笔吧！",
+          "pinyin": "Jiù sòng huàbǐ ba!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "那我明天上午就去买。",
+          "pinyin": "Nà wǒ míngtiān shàngwǔ jiù qù mǎi."
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "好的！我再给她买个大大的生日蛋糕。",
+          "pinyin": "Hǎo de! Wǒ zài gěi tā mǎi ge dàdà de shēngrì dàngāo."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Ngày mai là sinh nhật con gái rồi.\nLưu Minh: Nếu em không nhắc thì anh đã quên mất rồi. Chúng ta nên chuẩn bị quà gì cho con nhỉ?\nVương Nhất Tuyết: Con thích vẽ tranh. Anh thấy tặng con bút vẽ màu có được không?\nLưu Minh: Thế thì tặng bút màu nhé!\nVương Nhất Tuyết: Vậy thì sáng mai em sẽ đi mua.\nLưu Minh: Được! Anh cũng sẽ mua thêm cho con một chiếc bánh sinh nhật to.",
+      "audio_dialogue": "6-1.mp3",
+      "audio_vocab": "6-2.mp3",
+      "questions": [
+        {
+          "q_cn": "明天是谁的生日？",
+          "q_vn": "Ngày mai là sinh nhật của ai?",
+          "a_cn": "明天是女儿（小雪）的生日。",
+          "a_vn": "Ngày mai là sinh nhật của con gái (Tiểu Tuyết)."
+        },
+        {
+          "q_cn": "爸爸妈妈决定送小雪什么礼物？",
+          "q_vn": "Bố mẹ quyết định tặng Tiểu Tuyết quà gì?",
+          "a_cn": "他们决定送她画笔。",
+          "a_vn": "Họ quyết định tặng cô bút vẽ màu."
+        },
+        {
+          "q_cn": "爸爸还打算给她买什么？",
+          "q_vn": "Bố còn định mua thêm gì cho con?",
+          "a_cn": "爸爸还打算买一个大大的生日蛋糕。",
+          "a_vn": "Bố còn định mua thêm một chiếc bánh sinh nhật to."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "小雪，生日快乐！",
+          "pinyin": "Xiǎoxuě, shēngrì kuàilè!"
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "姐姐，生日快乐！",
+          "pinyin": "Jiějie, shēngrì kuàilè!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "小雪，这是爸爸、妈妈送你的礼物。",
+          "pinyin": "Xiǎoxuě, zhè shì bàba, māma sòng nǐ de lǐwù."
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "你打开看看喜欢不喜欢。",
+          "pinyin": "Nǐ dǎkāi kànkan xǐhuan bu xǐhuan."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "画笔！我很喜欢！",
+          "pinyin": "Huàbǐ! Wǒ hěn xǐhuan!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "那你想画点儿什么？",
+          "pinyin": "Nà nǐ xiǎng huà diǎnr shénme?"
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗，白色的猫什么的。",
+          "pinyin": "Huà wǒmen de jiā! Yǒu bàba, māma, dìdi, hái yǒu hēisè de gǒu, báisè de māo shénmede."
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "那我要画一个穿白色衣服的姐姐。",
+          "pinyin": "Nà wǒ yào huà yí ge chuān báisè yīfu de jiějie."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Chúc mừng sinh nhật Tiểu Tuyết!\nLưu Tiểu Minh: Chúc mừng sinh nhật chị!\nVương Nhất Tuyết: Tiểu Tuyết, đây là quà bố mẹ tặng con.\nLưu Minh: Con mở ra xem có thích không.\nLưu Tiểu Tuyết: Bút vẽ à, con rất thích ạ!\nVương Nhất Tuyết: Thế con muốn vẽ gì đây?\nLưu Tiểu Tuyết: Vẽ cả gia đình mình. Có bố, mẹ, em trai, có thêm con chó màu đen, con mèo trắng...\nLưu Tiểu Minh: Vậy em muốn vẽ một chị gái mặc quần áo màu trắng.",
+      "audio_dialogue": "6-3.mp3",
+      "audio_vocab": "6-4.mp3",
+      "questions": [
+        {
+          "q_cn": "爸爸妈妈送给小雪的礼物是什么？",
+          "q_vn": "Quà bố mẹ tặng Tiểu Tuyết là gì?",
+          "a_cn": "是画笔。",
+          "a_vn": "Là bút vẽ màu."
+        },
+        {
+          "q_cn": "小雪打算画什么？",
+          "q_vn": "Tiểu Tuyết định vẽ gì?",
+          "a_cn": "她打算画他们的家，有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫等。",
+          "a_vn": "Cô định vẽ gia đình mình, có bố, mẹ, em trai, còn có con chó màu đen, con mèo trắng."
+        },
+        {
+          "q_cn": "弟弟想让姐姐在画里画成什么样子？",
+          "q_vn": "Em trai muốn chị gái được vẽ trong tranh như thế nào?",
+          "a_cn": "弟弟想画一个穿白色衣服的姐姐。",
+          "a_vn": "Em trai muốn vẽ một người chị mặc quần áo màu trắng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "小雪，看看今天有什么好吃的。",
+          "pinyin": "Xiǎoxuě, kànkan jīntiān yǒu shénme hǎochī de."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "长长的面条儿，大大的蛋糕。",
+          "pinyin": "Chángcháng de miàntiáor, dàdà de dàngāo."
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "你看，还有鱼啊肉啊什么的，都是你喜欢吃的。",
+          "pinyin": "Nǐ kàn, hái yǒu yú a ròu a shénmede, dōu shì nǐ xǐhuan chī de."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "谢谢爸爸、妈妈！",
+          "pinyin": "Xièxie bàba, māma!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "快去叫弟弟过来吃饭吧，吃完饭我们还要出去玩呢。",
+          "pinyin": "Kuài qù jiào dìdi guòlái chī fàn ba, chīwán fàn wǒmen hái yào chūqù wán ne."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "过生日真好啊！",
+          "pinyin": "Guò shēngrì zhēn hǎo a!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "是的，过生日就要吃好吃的，还要高高兴兴地玩。",
+          "pinyin": "Shì de, guò shēngrì jiù yào chī hǎochī de, hái yào gāogāoxìngxìng de wán."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Tiểu Tuyết, con nhìn xem hôm nay có những món gì ngon nào.\nLưu Tiểu Tuyết: Mì sợi dài và chiếc bánh ga tô lớn.\nLưu Minh: Con nhìn xem, còn có cá, thịt và những món khác nữa. Tất cả đều là những món con thích ăn.\nLưu Tiểu Tuyết: Cảm ơn bố mẹ ạ!\nVương Nhất Tuyết: Mau gọi em trai con ra ăn cơm đi. Ăn xong chúng ta sẽ đi chơi nhé.\nLưu Tiểu Tuyết: Sinh nhật thật tuyệt!\nVương Nhất Tuyết: Đúng vậy, sinh nhật thì phải ăn món ngon, còn phải chơi vui nữa.",
+      "audio_dialogue": "6-5.mp3",
+      "audio_vocab": "6-6.mp3",
+      "questions": [
+        {
+          "q_cn": "生日那天桌上有哪些好吃的东西？",
+          "q_vn": "Hôm sinh nhật trên bàn có những món ngon gì?",
+          "a_cn": "有长长的面条儿、大大的蛋糕，还有鱼、肉等。",
+          "a_vn": "Có mì sợi dài, bánh ga tô lớn, còn có cá, thịt."
+        },
+        {
+          "q_cn": "吃完饭后他们打算做什么？",
+          "q_vn": "Sau khi ăn xong họ định làm gì?",
+          "a_cn": "他们还要出去玩。",
+          "a_vn": "Họ còn định ra ngoài chơi."
+        },
+        {
+          "q_cn": "妈妈说过生日要做什么？",
+          "q_vn": "Mẹ nói sinh nhật thì phải làm gì?",
+          "a_cn": "妈妈说过生日就要吃好吃的，还要高高兴兴地玩。",
+          "a_vn": "Mẹ nói sinh nhật thì phải ăn món ngon, còn phải chơi vui vẻ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "今天是女儿的生日。我们买了蛋糕，做了面条儿，还做了鱼啊肉啊什么的。吃完晚饭，一家人去看了个电影。回家后，孩子们早早地就上床了。明天不上学，他们说要舒舒服服地睡一觉，让我们晚点儿叫他们起床。这是很忙，很累，但很快乐的一天。",
+          "pinyin": "Jīntiān shì nǚ'ér de shēngrì. Wǒmen mǎile dàngāo, zuòle miàntiáor, hái zuòle yú a ròu a shénmede. Chīwán wǎnfàn, yì jiā rén qù kànle gè diànyǐng. Huí jiā hòu, háizimen zǎozǎo de jiù shàng chuáng le. Míngtiān bú shàngxué, tāmen shuō yào shūshūfúfú de shuì yí jiào, ràng wǒmen wǎn diǎnr jiào tāmen qǐchuáng. Zhè shì hěn máng, hěn lèi, dàn hěn kuàilè de yì tiān."
+        }
+      ],
+      "translation_vn": "Hôm nay là sinh nhật con gái. Chúng tôi đã mua một chiếc bánh ga tô, nấu mì sợi, còn làm các món như cá, thịt... Sau khi ăn tối xong, cả gia đình chúng tôi đã đi xem phim. Sau khi về nhà, bọn trẻ đi ngủ sớm. Ngày mai không phải đi học, chúng nói muốn ngủ một giấc thật thoải mái, bảo chúng tôi gọi chúng dậy muộn hơn một chút. Hôm nay là một ngày rất bận rộn và rất mệt, nhưng cũng là một ngày rất vui.",
+      "audio_dialogue": "6-7.mp3",
+      "audio_vocab": "6-8.mp3",
+      "questions": [
+        {
+          "q_cn": "吃完晚饭后，一家人做了什么？",
+          "q_vn": "Sau khi ăn tối xong, cả nhà đã làm gì?",
+          "a_cn": "一家人去看了个电影。",
+          "a_vn": "Cả nhà đã đi xem một bộ phim."
+        },
+        {
+          "q_cn": "孩子们为什么想晚点儿起床？",
+          "q_vn": "Vì sao các con muốn dậy muộn hơn?",
+          "a_cn": "因为明天不上学，他们想舒舒服服地睡一觉。",
+          "a_vn": "Vì ngày mai không phải đi học, các con muốn ngủ một giấc thật thoải mái."
+        },
+        {
+          "q_cn": "\"我们\"觉得这一天怎么样？",
+          "q_vn": "\"Chúng tôi\" cảm thấy ngày này thế nào?",
+          "a_cn": "这是很忙、很累，但很快乐的一天。",
+          "a_vn": "Đây là một ngày rất bận rộn, rất mệt, nhưng cũng rất vui."
+        }
+      ]
+    }
+  ]
+}

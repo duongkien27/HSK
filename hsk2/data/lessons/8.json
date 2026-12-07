@@ -1,0 +1,655 @@
+{
+  "vocab": [
+    {
+      "hanzi": "手表",
+      "pinyin": "shǒubiǎo",
+      "pos": "dt.",
+      "vn": "đồng hồ đeo tay",
+      "examples": [
+        {
+          "cn": "这块手表很漂亮。",
+          "pinyin": "Zhè kuài shǒubiǎo hěn piàoliang.",
+          "vn": "Chiếc đồng hồ đeo tay này rất đẹp."
+        },
+        {
+          "cn": "我的手表坏了。",
+          "pinyin": "Wǒ de shǒubiǎo huài le.",
+          "vn": "Đồng hồ của tôi bị hỏng rồi."
+        },
+        {
+          "cn": "这是爸爸送我的手表。",
+          "pinyin": "Zhè shì bàba sòng wǒ de shǒubiǎo.",
+          "vn": "Đây là chiếc đồng hồ bố tặng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "pos": "dt.",
+      "vn": "bên trái",
+      "examples": [
+        {
+          "cn": "银行在超市的左边。",
+          "pinyin": "Yínháng zài chāoshì de zuǒbian.",
+          "vn": "Ngân hàng ở bên trái siêu thị."
+        },
+        {
+          "cn": "请坐在我的左边。",
+          "pinyin": "Qǐng zuò zài wǒ de zuǒbian.",
+          "vn": "Xin ngồi bên trái tôi."
+        },
+        {
+          "cn": "往左边走就到了。",
+          "pinyin": "Wǎng zuǒbian zǒu jiù dào le.",
+          "vn": "Đi về bên trái là tới."
+        }
+      ]
+    },
+    {
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "pos": "dt.",
+      "vn": "trái",
+      "examples": [
+        {
+          "cn": "请举起左手。",
+          "pinyin": "Qǐng jǔqǐ zuǒ shǒu.",
+          "vn": "Xin giơ tay trái lên."
+        },
+        {
+          "cn": "我的左脚有点疼。",
+          "pinyin": "Wǒ de zuǒ jiǎo yǒudiǎn téng.",
+          "vn": "Chân trái tôi hơi đau."
+        },
+        {
+          "cn": "他往左转了。",
+          "pinyin": "Tā wǎng zuǒ zhuǎn le.",
+          "vn": "Anh ấy rẽ trái."
+        }
+      ]
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "pos": "giới./dgt.",
+      "vn": "so, so với, hơn (so sánh)",
+      "examples": [
+        {
+          "cn": "今天比昨天冷。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng.",
+          "vn": "Hôm nay lạnh hơn hôm qua."
+        },
+        {
+          "cn": "他比我高。",
+          "pinyin": "Tā bǐ wǒ gāo.",
+          "vn": "Anh ấy cao hơn tôi."
+        },
+        {
+          "cn": "我的中文比以前好多了。",
+          "pinyin": "Wǒ de Zhōngwén bǐ yǐqián hǎo duō le.",
+          "vn": "Tiếng Trung của tôi tốt hơn trước nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "pos": "dt.",
+      "vn": "bên phải",
+      "examples": [
+        {
+          "cn": "请看右边的那张桌子。",
+          "pinyin": "Qǐng kàn yòubian de nà zhāng zhuōzi.",
+          "vn": "Xin nhìn cái bàn ở bên phải."
+        },
+        {
+          "cn": "洗手间在右边。",
+          "pinyin": "Xǐshǒujiān zài yòubian.",
+          "vn": "Nhà vệ sinh ở bên phải."
+        },
+        {
+          "cn": "他坐在我右边。",
+          "pinyin": "Tā zuò zài wǒ yòubian.",
+          "vn": "Anh ấy ngồi bên phải tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "pos": "dt.",
+      "vn": "phải",
+      "examples": [
+        {
+          "cn": "请用右手写字。",
+          "pinyin": "Qǐng yòng yòu shǒu xiě zì.",
+          "vn": "Xin dùng tay phải viết chữ."
+        },
+        {
+          "cn": "前面右转就是公司。",
+          "pinyin": "Qiánmiàn yòu zhuǎn jiù shì gōngsī.",
+          "vn": "Phía trước rẽ phải là công ty."
+        },
+        {
+          "cn": "他的右眼有点红。",
+          "pinyin": "Tā de yòu yǎn yǒudiǎn hóng.",
+          "vn": "Mắt phải của anh ấy hơi đỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "pos": "dgt.",
+      "vn": "nhớ, nhớ ra",
+      "examples": [
+        {
+          "cn": "我记得他的名字。",
+          "pinyin": "Wǒ jìde tā de míngzi.",
+          "vn": "Tôi nhớ tên anh ấy."
+        },
+        {
+          "cn": "你还记得我吗?",
+          "pinyin": "Nǐ hái jìde wǒ ma?",
+          "vn": "Bạn còn nhớ tôi không?"
+        },
+        {
+          "cn": "我不记得把钥匙放在哪儿了。",
+          "pinyin": "Wǒ bú jìde bǎ yàoshi fàng zài nǎr le.",
+          "vn": "Tôi không nhớ đã để chìa khóa ở đâu."
+        }
+      ]
+    },
+    {
+      "hanzi": "爱情片",
+      "pinyin": "àiqíngpiàn",
+      "pos": "dt.",
+      "vn": "phim tình cảm",
+      "examples": [
+        {
+          "cn": "我喜欢看爱情片。",
+          "pinyin": "Wǒ xǐhuan kàn àiqíngpiàn.",
+          "vn": "Tôi thích xem phim tình cảm."
+        },
+        {
+          "cn": "这部爱情片很感人。",
+          "pinyin": "Zhè bù àiqíngpiàn hěn gǎnrén.",
+          "vn": "Bộ phim tình cảm này rất cảm động."
+        },
+        {
+          "cn": "她不喜欢爱情片,喜欢看喜剧。",
+          "pinyin": "Tā bù xǐhuan àiqíngpiàn, xǐhuan kàn xǐjù.",
+          "vn": "Cô ấy không thích phim tình cảm, thích xem phim hài."
+        }
+      ]
+    },
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒuyìsi",
+      "pos": "",
+      "vn": "hay, thú vị",
+      "examples": [
+        {
+          "cn": "这本书很有意思。",
+          "pinyin": "Zhè běn shū hěn yǒuyìsi.",
+          "vn": "Cuốn sách này rất thú vị."
+        },
+        {
+          "cn": "他讲的笑话真有意思。",
+          "pinyin": "Tā jiǎng de xiàohua zhēn yǒuyìsi.",
+          "vn": "Câu chuyện cười anh ấy kể thật thú vị."
+        },
+        {
+          "cn": "这个电影没有意思。",
+          "pinyin": "Zhège diànyǐng méiyǒu yìsi.",
+          "vn": "Bộ phim này không hay."
+        }
+      ]
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "dgt.",
+      "vn": "gọi, chọn (món)",
+      "examples": [
+        {
+          "cn": "你想点什么菜?",
+          "pinyin": "Nǐ xiǎng diǎn shénme cài?",
+          "vn": "Bạn muốn gọi món gì?"
+        },
+        {
+          "cn": "我们点了三个菜。",
+          "pinyin": "Wǒmen diǎn le sān ge cài.",
+          "vn": "Chúng tôi gọi ba món."
+        },
+        {
+          "cn": "服务员,我可以点菜了。",
+          "pinyin": "Fúwùyuán, wǒ kěyǐ diǎn cài le.",
+          "vn": "Phục vụ ơi, tôi có thể gọi món rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "pos": "liên.",
+      "vn": "mặc dù, tuy",
+      "examples": [
+        {
+          "cn": "虽然下雨,但是我们还是去了。",
+          "pinyin": "Suīrán xiàyǔ, dànshì wǒmen háishi qù le.",
+          "vn": "Mặc dù trời mưa nhưng chúng tôi vẫn đi."
+        },
+        {
+          "cn": "虽然他很忙,但是还来看我。",
+          "pinyin": "Suīrán tā hěn máng, dànshì hái lái kàn wǒ.",
+          "vn": "Mặc dù anh ấy rất bận nhưng vẫn đến thăm tôi."
+        },
+        {
+          "cn": "虽然这个菜很贵,但是很好吃。",
+          "pinyin": "Suīrán zhège cài hěn guì, dànshì hěn hǎochī.",
+          "vn": "Mặc dù món này đắt nhưng rất ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "pos": "liên.",
+      "vn": "nhưng",
+      "examples": [
+        {
+          "cn": "我很想去,但是没有时间。",
+          "pinyin": "Wǒ hěn xiǎng qù, dànshì méiyǒu shíjiān.",
+          "vn": "Tôi rất muốn đi nhưng không có thời gian."
+        },
+        {
+          "cn": "他个子不高,但是跑得很快。",
+          "pinyin": "Tā gèzi bù gāo, dànshì pǎo de hěn kuài.",
+          "vn": "Anh ấy không cao nhưng chạy rất nhanh."
+        },
+        {
+          "cn": "东西很便宜,但是质量不好。",
+          "pinyin": "Dōngxi hěn piányi, dànshì zhìliàng bù hǎo.",
+          "vn": "Đồ rất rẻ nhưng chất lượng không tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pos": "dgt.",
+      "vn": "tiêu, chi tiêu",
+      "examples": [
+        {
+          "cn": "我今天花了很多钱。",
+          "pinyin": "Wǒ jīntiān huā le hěn duō qián.",
+          "vn": "Hôm nay tôi tiêu rất nhiều tiền."
+        },
+        {
+          "cn": "买这个手表花了多少钱?",
+          "pinyin": "Mǎi zhège shǒubiǎo huā le duōshao qián?",
+          "vn": "Mua cái đồng hồ này tốn bao nhiêu tiền?"
+        },
+        {
+          "cn": "他花了两个小时做作业。",
+          "pinyin": "Tā huā le liǎng ge xiǎoshí zuò zuòyè.",
+          "vn": "Anh ấy mất hai tiếng để làm bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "pos": "dt.",
+      "vn": "vợ",
+      "examples": [
+        {
+          "cn": "这是我的妻子。",
+          "pinyin": "Zhè shì wǒ de qīzi.",
+          "vn": "Đây là vợ tôi."
+        },
+        {
+          "cn": "他的妻子是老师。",
+          "pinyin": "Tā de qīzi shì lǎoshī.",
+          "vn": "Vợ anh ấy là giáo viên."
+        },
+        {
+          "cn": "我妻子做饭做得很好吃。",
+          "pinyin": "Wǒ qīzi zuòfàn zuò de hěn hǎochī.",
+          "vn": "Vợ tôi nấu ăn rất ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "丈夫",
+      "pinyin": "zhàngfū",
+      "pos": "dt.",
+      "vn": "chồng",
+      "examples": [
+        {
+          "cn": "她的丈夫在北京工作。",
+          "pinyin": "Tā de zhàngfū zài Běijīng gōngzuò.",
+          "vn": "Chồng cô ấy làm việc ở Bắc Kinh."
+        },
+        {
+          "cn": "我丈夫很喜欢运动。",
+          "pinyin": "Wǒ zhàngfū hěn xǐhuan yùndòng.",
+          "vn": "Chồng tôi rất thích thể thao."
+        },
+        {
+          "cn": "她和丈夫一起去旅游。",
+          "pinyin": "Tā hé zhàngfū yìqǐ qù lǚyóu.",
+          "vn": "Cô ấy cùng chồng đi du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "pos": "dt.",
+      "vn": "nhà hàng, quán ăn",
+      "examples": [
+        {
+          "cn": "我们去饭馆吃饭吧。",
+          "pinyin": "Wǒmen qù fànguǎn chīfàn ba.",
+          "vn": "Chúng ta đi nhà hàng ăn cơm nhé."
+        },
+        {
+          "cn": "这家饭馆的菜很好吃。",
+          "pinyin": "Zhè jiā fànguǎn de cài hěn hǎochī.",
+          "vn": "Món ăn ở nhà hàng này rất ngon."
+        },
+        {
+          "cn": "附近有一家新饭馆。",
+          "pinyin": "Fùjìn yǒu yì jiā xīn fànguǎn.",
+          "vn": "Gần đây có một nhà hàng mới."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "比较句 (1) (Câu so sánh (1))",
+      "explanation_vn": "Trong bài này, chúng ta học cách dùng giới từ \"比\" để so sánh sự khác biệt về tính chất và trạng thái của sự vật. Cấu trúc cơ bản: A 比 B + tính từ/cụm tính từ. Lưu ý: trật tự câu so sánh với \"比\" ngược với tiếng Việt — tiếng Việt nói \"A lạnh hơn B\" (tính từ trước), tiếng Hán nói \"A 比 B + tính từ\" (tính từ ở cuối). Hai vế A và B so sánh phải cùng loại sự vật (今天 với 昨天, 左边 với 右边), và vị ngữ là tính từ nên không dùng \"是\" trước tính từ.",
+      "examples": [
+        {
+          "cn": "我也觉得左边的比右边的好看。",
+          "pinyin": "Wǒ yě juéde zuǒbian de bǐ yòubian de hǎokàn.",
+          "vn": "Mình cũng thấy cái bên trái đẹp hơn cái bên phải."
+        },
+        {
+          "cn": "今天比昨天冷。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng.",
+          "vn": "Hôm nay lạnh hơn hôm qua."
+        },
+        {
+          "cn": "他觉得篮球比足球有意思。",
+          "pinyin": "Tā juéde lánqiú bǐ zúqiú yǒu yìsi.",
+          "vn": "Anh ấy thấy bóng rổ thú vị hơn bóng đá."
+        }
+      ]
+    },
+    {
+      "title": "比较句 (2) (Câu so sánh (2))",
+      "explanation_vn": "Trong câu so sánh dùng \"比\", không thể thêm phó từ chỉ mức độ như \"很\", \"非常\" vào trước tính từ, có thể thêm \"还\" và \"更\" để chỉ mức độ cao hơn. Lưu ý: trong câu so sánh dùng \"比\", tuyệt đối không thêm 很/非常/太 trước tính từ; nếu muốn nhấn mạnh mức độ cao hơn thì dùng \"更\" hoặc \"还\" (còn... hơn) đặt ngay trước tính từ.",
+      "examples": [
+        {
+          "cn": "我看网上说这个电影比那个爱情片更有意思。（爱情片很有意思，这个电影更有意思）",
+          "pinyin": "Wǒ kàn wǎngshang shuō zhège diànyǐng bǐ nàge àiqíngpiàn gèng yǒu yìsi. (Àiqíngpiàn hěn yǒu yìsi, zhège diànyǐng gèng yǒu yìsi.)",
+          "vn": "Mình xem trên mạng nói phim này hay hơn phim tình cảm kia."
+        },
+        {
+          "cn": "今天比昨天更热。（昨天很热，今天更热）",
+          "pinyin": "Jīntiān bǐ zuótiān gèng rè. (Zuótiān hěn rè, jīntiān gèng rè.)",
+          "vn": "Hôm nay còn nóng hơn hôm qua."
+        },
+        {
+          "cn": "我觉得奶茶比牛奶还好喝。（我觉得牛奶很好喝，奶茶更好喝）",
+          "pinyin": "Wǒ juéde nǎichá bǐ niúnǎi hái hǎohē. (Wǒ juéde niúnǎi hěn hǎohē, nǎichá gèng hǎohē.)",
+          "vn": "Mình thấy trà sữa còn ngon hơn sữa."
+        }
+      ]
+    },
+    {
+      "title": "转折复句 \"虽然……，但是……\" (Câu ghép chuyển ý \"虽然……，但是……\")",
+      "explanation_vn": "Câu ghép chuyển ý được tạo bởi cấu trúc \"虽然……，但是……\". \"虽然\" và \"但是\" có thể sử dụng thành cặp, cũng có thể lược bớt một trong hai từ này. Lưu ý về vị trí: \"但是\" luôn đứng đầu vế sau, trước chủ ngữ của vế đó; \"虽然\" có thể đứng đầu câu hoặc sau chủ ngữ của vế trước. Vế sau thường có thêm \"还是\" hoặc \"也\" (vẫn/cũng) đi kèm \"但是\" để nhấn mạnh sự tương phản.",
+      "examples": [
+        {
+          "cn": "虽然你忘了，但是我记得。",
+          "pinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde.",
+          "vn": "Tuy bạn quên rồi, nhưng mình vẫn nhớ."
+        },
+        {
+          "cn": "外边下雪了，但是不太冷。",
+          "pinyin": "Wàibian xiàxuě le, dànshì bú tài lěng.",
+          "vn": "Bên ngoài có tuyết rồi, nhưng không lạnh lắm."
+        },
+        {
+          "cn": "虽然觉得有点儿累，我还是走回家了。",
+          "pinyin": "Suīrán juéde yǒudiǎnr lèi, wǒ háishi zǒu huí jiā le.",
+          "vn": "Tuy thấy hơi mệt, mình vẫn đi bộ về nhà."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "你看，这两块手表怎么样？",
+          "pinyin": "Nǐ kàn, zhè liǎng kuài shǒubiǎo zěnmeyàng?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "都不错！",
+          "pinyin": "Dōu búcuò!"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "我喜欢左边的这个。",
+          "pinyin": "Wǒ xǐhuan zuǒbian de zhège."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "我也觉得左边的比右边的好看。",
+          "pinyin": "Wǒ yě juéde zuǒbian de bǐ yòubian de hǎokàn."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "你知道要多少钱？",
+          "pinyin": "Nǐ zhīdào yào duōshao qián?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "真不便宜！八千八！",
+          "pinyin": "Zhēn bù piányi! Bāqiān bā!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Anh nhìn này, hai chiếc đồng hồ này thế nào?\nLưu Minh: Đều rất đẹp!\nVương Nhất Tuyết: Em thích chiếc bên trái.\nLưu Minh: Anh cũng thấy chiếc bên trái đẹp hơn chiếc bên phải.\nVương Nhất Tuyết: Anh nhìn xem bao nhiêu tiền!\nLưu Minh: Thật không rẻ! 8800 đồng!",
+      "audio_dialogue": "8-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "8-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪喜欢哪个手表？",
+          "q_vn": "Vương Nhất Tuyết thích chiếc đồng hồ nào?",
+          "a_cn": "她喜欢左边的这个。",
+          "a_vn": "Cô ấy thích chiếc bên trái."
+        },
+        {
+          "q_cn": "刘明觉得哪个手表更好看？",
+          "q_vn": "Lưu Minh thấy chiếc đồng hồ nào đẹp hơn?",
+          "a_cn": "他觉得左边的比右边的好看。",
+          "a_vn": "Anh ấy thấy chiếc bên trái đẹp hơn chiếc bên phải."
+        },
+        {
+          "q_cn": "那块手表多少钱？",
+          "q_vn": "Chiếc đồng hồ đó bao nhiêu tiền?",
+          "a_cn": "八千八。",
+          "a_vn": "8800 đồng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "今天有不少电影，我们看个电影吧。",
+          "pinyin": "Jīntiān yǒu bù shǎo diànyǐng, wǒmen kàn gè diànyǐng ba."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "好啊！我们看哪个？",
+          "pinyin": "Hǎo a! Wǒmen kàn nǎge?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "我记得你喜欢看爱情片，我们看那个爱情片，怎么样？",
+          "pinyin": "Wǒ jìde nǐ xǐhuan kàn àiqíngpiàn, wǒmen kàn nàge àiqíngpiàn, zěnmeyàng?"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "还是看这个吧，我看网上说这个电影比那个爱情片更有意思。",
+          "pinyin": "Háishì kàn zhège ba, wǒ kàn wǎngshang shuō zhège diànyǐng bǐ nàge àiqíngpiàn gèng yǒu yìsi."
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "好。我去买票。",
+          "pinyin": "Hǎo. Wǒ qù mǎi piào."
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "到网上买吧，网上买比在这里买便宜。",
+          "pinyin": "Dào wǎngshang mǎi ba, wǎngshang mǎi bǐ zài zhèlǐ mǎi piányi."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Hôm nay có rất nhiều phim, chúng ta đi xem phim nhé.\nVương Nhất Tuyết: Hay quá! Chúng ta xem phim nào?\nLưu Minh: Anh nhớ là em thích xem phim tình cảm, hay chúng ta xem bộ phim tình cảm kia, được không?\nVương Nhất Tuyết: Xem bộ phim này đi, em thấy trên mạng nói bộ phim này hay hơn bộ phim tình cảm đó.\nLưu Minh: Được, anh đi mua vé.\nVương Nhất Tuyết: Mua trên mạng đi à, mua trên mạng rẻ hơn mua ở đây.",
+      "audio_dialogue": "8-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "8-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪喜欢看什么样的电影？",
+          "q_vn": "Vương Nhất Tuyết thích xem loại phim gì?",
+          "a_cn": "她喜欢看爱情片。",
+          "a_vn": "Cô ấy thích xem phim tình cảm."
+        },
+        {
+          "q_cn": "他们最后决定在哪儿买票？",
+          "q_vn": "Cuối cùng họ quyết định mua vé ở đâu?",
+          "a_cn": "到网上买。",
+          "a_vn": "Mua trên mạng."
+        },
+        {
+          "q_cn": "为什么在网上买票？",
+          "q_vn": "Vì sao lại mua vé trên mạng?",
+          "a_cn": "因为网上买比在这里买便宜。",
+          "a_vn": "Vì mua trên mạng rẻ hơn mua ở đây."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "您好！就要这几个菜吧，谢谢！",
+          "pinyin": "Nínhǎo! Jiù yào zhè jǐ gè cài ba, xièxiè!"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "怎么点这么多菜？",
+          "pinyin": "Zěnme diǎn zhème duō cài?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "你想想，今天是几月几号？",
+          "pinyin": "Nǐ xiǎngxiang, jīntiān shì jǐ yuè jǐ hào?"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "8月27号。啊！我的生日！",
+          "pinyin": "Bā yuè èrshíqī hào. À! Wǒ de shēngrì!"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "生日快乐！虽然你忘了，但是我记得。看看这是什么？",
+          "pinyin": "Shēngrì kuàilè! Suīrán nǐ wàng le, dànshì wǒ jìde. Kànkan zhè shì shénme?"
+        },
+        {
+          "speaker": "Wáng Yīxuě (王一雪)",
+          "cn": "手表！吃饭、看电影、买手表，今天花了不少钱吧？",
+          "pinyin": "Shǒubiǎo! Chī fàn, kàn diànyǐng, mǎi shǒubiǎo, jīntiān huāle bù shǎo qián ba?"
+        },
+        {
+          "speaker": "Liú Míng (刘明)",
+          "cn": "虽然花了一些钱，但是我们过了一个快乐的生日。",
+          "pinyin": "Suīrán huāle yìxiē qián, dànshì wǒmen guòle yí gè kuàilè de shēngrì."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Chào chị! Chúng tôi sẽ gọi những món này thôi, cảm ơn!\nVương Nhất Tuyết: Sao anh gọi nhiều thế?\nLưu Minh: Em nghĩ xem, hôm nay là ngày mấy tháng mấy?\nVương Nhất Tuyết: Ngày 27 tháng 8. À! Là ngày sinh nhật của em!\nLưu Minh: Chúc mừng sinh nhật! Mặc dù em quên, nhưng anh vẫn nhớ. Em nhìn xem, đây là cái gì nào?\nVương Nhất Tuyết: Đồng hồ đeo tay! Ăn cơm, xem phim, rồi còn mua đồng hồ nữa. Hôm nay anh đã tiêu tốn không ít tiền nhỉ?\nLưu Minh: Mặc dù đã tiêu một ít tiền, nhưng chúng ta đã đón một sinh nhật vui vẻ.",
+      "audio_dialogue": "8-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "8-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "今天是几月几号？",
+          "q_vn": "Hôm nay là ngày mấy tháng mấy?",
+          "a_cn": "8月27号。",
+          "a_vn": "Ngày 27 tháng 8."
+        },
+        {
+          "q_cn": "今天是谁的生日？",
+          "q_vn": "Hôm nay là sinh nhật của ai?",
+          "a_cn": "是王一雪的生日。",
+          "a_vn": "Là sinh nhật của Vương Nhất Tuyết."
+        },
+        {
+          "q_cn": "刘明送了王一雪什么生日礼物？",
+          "q_vn": "Lưu Minh đã tặng Vương Nhất Tuyết món quà sinh nhật gì?",
+          "a_cn": "他送了一块手表。",
+          "a_vn": "Anh ấy tặng một chiếc đồng hồ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "虽然妻子忘了今天是自己的生日，但是丈夫记得。丈夫请妻子去饭馆吃饭，去电影院看电影，还给妻子买了一块非常漂亮的手表。妻子觉得今天很快乐。",
+          "pinyin": "Suīrán qīzi wàngle jīntiān shì zìjǐ de shēngrì, dànshì zhàngfū jìde. Zhàngfū qǐng qīzi qù fànguǎn chī fàn, qù diànyǐngyuàn kàn diànyǐng, hái gěi qīzi mǎile yí kuài fēicháng piàoliang de shǒubiǎo. Qīzi juéde jīntiān hěn kuàilè."
+        }
+      ],
+      "translation_vn": "Mặc dù người vợ quên mất hôm nay là sinh nhật của mình, nhưng người chồng vẫn nhớ. Anh ấy mời vợ đi ăn ở nhà hàng, đi xem phim ở rạp chiếu phim, còn mua cho cô ấy một chiếc đồng hồ rất đẹp. Vợ cảm thấy hôm nay rất vui vẻ.",
+      "audio_dialogue": "8-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "8-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "谁忘了今天是自己的生日？",
+          "q_vn": "Ai đã quên hôm nay là sinh nhật của mình?",
+          "a_cn": "妻子忘了。",
+          "a_vn": "Người vợ đã quên."
+        },
+        {
+          "q_cn": "丈夫给妻子买了什么？",
+          "q_vn": "Người chồng đã mua gì cho vợ?",
+          "a_cn": "丈夫给妻子买了一块非常漂亮的手表。",
+          "a_vn": "Người chồng đã mua cho vợ một chiếc đồng hồ rất đẹp."
+        },
+        {
+          "q_cn": "丈夫请妻子去哪儿吃饭？",
+          "q_vn": "Người chồng mời vợ đi ăn ở đâu?",
+          "a_cn": "丈夫请妻子去饭馆吃饭。",
+          "a_vn": "Người chồng mời vợ đi ăn ở nhà hàng."
+        }
+      ]
+    }
+  ]
+}

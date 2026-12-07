@@ -1,0 +1,1281 @@
+{
+  "vocab": [
+    {
+      "hanzi": "堵车",
+      "pinyin": "dǔchē",
+      "pos": "dgt.",
+      "vn": "tắc đường",
+      "examples": [
+        {
+          "cn": "路上堵车，我们差点儿晚了。",
+          "pinyin": "Lùshàng dǔchē, wǒmen chàdiǎnr wǎn le.",
+          "vn": "Trên đường tắc xe, chúng tôi suýt bị muộn."
+        },
+        {
+          "cn": "早上下班高峰堵车很严重。",
+          "pinyin": "Zǎoshang xiàbān gāofēng dǔchē hěn yánzhòng.",
+          "vn": "Giờ cao điểm sáng tắc đường rất nghiêm trọng."
+        },
+        {
+          "cn": "因为堵车，他迟到了半小时。",
+          "pinyin": "Yīnwèi dǔchē, tā chídàole bàn xiǎoshí.",
+          "vn": "Vì tắc đường, anh ấy đến muộn nửa giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "乘",
+      "pinyin": "chéng",
+      "pos": "dgt.",
+      "vn": "đi, đáp (tàu xe)",
+      "examples": [
+        {
+          "cn": "我们乘动车去杭州。",
+          "pinyin": "Wǒmen chéng dòngchē qù Hángzhōu.",
+          "vn": "Chúng tôi đi tàu cao tốc đến Hàng Châu."
+        },
+        {
+          "cn": "他乘飞机去了北京。",
+          "pinyin": "Tā chéng fēijī qùle Běijīng.",
+          "vn": "Anh ấy đi máy bay đến Bắc Kinh."
+        },
+        {
+          "cn": "晚了就改乘下一趟车。",
+          "pinyin": "Wǎnle jiù gǎi chéng xià yí tàng chē.",
+          "vn": "Muộn rồi thì đổi sang chuyến tàu sau."
+        }
+      ]
+    },
+    {
+      "hanzi": "难道",
+      "pinyin": "nándào",
+      "pos": "phó.",
+      "vn": "chẳng lẽ, lẽ nào",
+      "examples": [
+        {
+          "cn": "难道你不认识我了吗？",
+          "pinyin": "Nándào nǐ bú rènshi wǒ le ma?",
+          "vn": "Chẳng lẽ anh không nhận ra tôi sao?"
+        },
+        {
+          "cn": "他没来，难道有什么事？",
+          "pinyin": "Tā méi lái, nándào yǒu shénme shì?",
+          "vn": "Anh ấy không đến, chẳng lẽ có việc gì chăng?"
+        },
+        {
+          "cn": "难道我们应该放弃吗？",
+          "pinyin": "Nándào wǒmen yīnggāi fàngqì ma?",
+          "vn": "Chẳng lẽ chúng ta nên bỏ cuộc sao?"
+        }
+      ]
+    },
+    {
+      "hanzi": "无",
+      "pinyin": "wú",
+      "pos": "dgt.",
+      "vn": "không có",
+      "examples": [
+        {
+          "cn": "他买的是无座票。",
+          "pinyin": "Tā mǎi de shì wú zuò piào.",
+          "vn": "Vé anh ấy mua là vé không có chỗ ngồi."
+        },
+        {
+          "cn": "这件事无关紧要。",
+          "pinyin": "Zhè jiàn shì wú guān jǐnyào.",
+          "vn": "Việc này không quan trọng."
+        },
+        {
+          "cn": "他无话可说。",
+          "pinyin": "Tā wú huà kě shuō.",
+          "vn": "Anh ấy không có gì để nói."
+        }
+      ]
+    },
+    {
+      "hanzi": "动车",
+      "pinyin": "dòngchē",
+      "pos": "dt.",
+      "vn": "tàu cao tốc (động xa)",
+      "examples": [
+        {
+          "cn": "我们坐动车去苏州。",
+          "pinyin": "Wǒmen zuò dòngchē qù Sūzhōu.",
+          "vn": "Chúng tôi đi tàu cao tốc đến Tô Châu."
+        },
+        {
+          "cn": "动车比大巴快多了。",
+          "pinyin": "Dòngchē bǐ dàbā kuài duōle.",
+          "vn": "Tàu cao tốc nhanh hơn xe khách nhiều."
+        },
+        {
+          "cn": "动车票要提前订。",
+          "pinyin": "Dòngchē piào yào tíqián dìng.",
+          "vn": "Vé tàu cao tốc phải đặt trước."
+        }
+      ]
+    },
+    {
+      "hanzi": "车速",
+      "pinyin": "chēsù",
+      "pos": "dt.",
+      "vn": "tốc độ xe",
+      "examples": [
+        {
+          "cn": "这辆车的车速很快。",
+          "pinyin": "Zhè liàng chē de chēsù hěn kuài.",
+          "vn": "Tốc độ của chiếc xe này rất nhanh."
+        },
+        {
+          "cn": "高速路上要控制车速。",
+          "pinyin": "Gāosù lù shàng yào kòngzhì chēsù.",
+          "vn": "Trên đường cao tốc phải kiểm soát tốc độ xe."
+        },
+        {
+          "cn": "动车的车速比普通火车快。",
+          "pinyin": "Dòngchē de chēsù bǐ pǔtōng huǒchē kuài.",
+          "vn": "Tốc độ tàu cao tốc nhanh hơn tàu thường."
+        }
+      ]
+    },
+    {
+      "hanzi": "列",
+      "pinyin": "liè",
+      "pos": "lượng.",
+      "vn": "chuyến (tàu)",
+      "examples": [
+        {
+          "cn": "这列火车马上要开了。",
+          "pinyin": "Zhè liè huǒchē mǎshàng yào kāi le.",
+          "vn": "Chuyến tàu này sắp khởi hành."
+        },
+        {
+          "cn": "那列动车晚点了。",
+          "pinyin": "Nà liè dòngchē wǎndiǎn le.",
+          "vn": "Chuyến tàu cao tốc đó bị trễ giờ."
+        },
+        {
+          "cn": "下一列车十分钟后到。",
+          "pinyin": "Xià yí liè chē shí fēnzhōng hòu dào.",
+          "vn": "Chuyến tàu tiếp theo mười phút nữa sẽ đến."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚餐",
+      "pinyin": "wǎncān",
+      "pos": "dt.",
+      "vn": "bữa tối",
+      "examples": [
+        {
+          "cn": "我们在车上吃晚餐。",
+          "pinyin": "Wǒmen zài chē shàng chī wǎncān.",
+          "vn": "Chúng tôi ăn tối trên tàu."
+        },
+        {
+          "cn": "今天的晚餐很丰盛。",
+          "pinyin": "Jīntiān de wǎncān hěn fēngshèng.",
+          "vn": "Bữa tối hôm nay rất thịnh soạn."
+        },
+        {
+          "cn": "我们约好一起吃晚餐。",
+          "pinyin": "Wǒmen yuē hǎo yìqǐ chī wǎncān.",
+          "vn": "Chúng tôi hẹn nhau cùng ăn tối."
+        }
+      ]
+    },
+    {
+      "hanzi": "夜",
+      "pinyin": "yè",
+      "pos": "dt./lượng.",
+      "vn": "đêm",
+      "examples": [
+        {
+          "cn": "夜里的西湖更美。",
+          "pinyin": "Yèlǐ de Xī Hú gèng měi.",
+          "vn": "Tây Hồ về đêm càng đẹp hơn."
+        },
+        {
+          "cn": "我们在那里住了三夜。",
+          "pinyin": "Wǒmen zài nàlǐ zhùle sān yè.",
+          "vn": "Chúng tôi đã nghỉ ở đó ba đêm."
+        },
+        {
+          "cn": "昨夜下了一场雨。",
+          "pinyin": "Zuóyè xiàle yì chǎng yǔ.",
+          "vn": "Đêm qua có một trận mưa."
+        }
+      ]
+    },
+    {
+      "hanzi": "大巴",
+      "pinyin": "dàbā",
+      "pos": "dt.",
+      "vn": "xe khách lớn",
+      "examples": [
+        {
+          "cn": "我们坐大巴去苏州。",
+          "pinyin": "Wǒmen zuò dàbā qù Sūzhōu.",
+          "vn": "Chúng tôi đi xe khách đến Tô Châu."
+        },
+        {
+          "cn": "大巴车上人很多。",
+          "pinyin": "Dàbā chē shàng rén hěn duō.",
+          "vn": "Trên xe khách có rất nhiều người."
+        },
+        {
+          "cn": "大巴票比动车票便宜。",
+          "pinyin": "Dàbā piào bǐ dòngchē piào piányi.",
+          "vn": "Vé xe khách rẻ hơn vé tàu cao tốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "安检",
+      "pinyin": "ānjiǎn",
+      "pos": "dgt.",
+      "vn": "kiểm tra an ninh",
+      "examples": [
+        {
+          "cn": "我们安检完就去登机口。",
+          "pinyin": "Wǒmen ānjiǎn wán jiù qù dēngjī kǒu.",
+          "vn": "Chúng tôi kiểm tra an ninh xong là ra cổng lên máy bay."
+        },
+        {
+          "cn": "机场安检很严格。",
+          "pinyin": "Jīchǎng ānjiǎn hěn yángé.",
+          "vn": "Kiểm tra an ninh ở sân bay rất nghiêm ngặt."
+        },
+        {
+          "cn": "排队安检用了很长时间。",
+          "pinyin": "Páiduì ānjiǎn yòngle hěn cháng shíjiān.",
+          "vn": "Xếp hàng kiểm tra an ninh mất rất nhiều thời gian."
+        }
+      ]
+    },
+    {
+      "hanzi": "登机",
+      "pinyin": "dēngjī",
+      "pos": "dgt.",
+      "vn": "lên máy bay",
+      "examples": [
+        {
+          "cn": "现在开始登机了。",
+          "pinyin": "Xiànzài kāishǐ dēngjī le.",
+          "vn": "Bây giờ bắt đầu lên máy bay rồi."
+        },
+        {
+          "cn": "请大家拿好登机牌登机。",
+          "pinyin": "Qǐng dàjiā náhǎo dēngjīpái dēngjī.",
+          "vn": "Xin mọi người cầm sẵn thẻ lên máy bay để lên máy bay."
+        },
+        {
+          "cn": "我们还有半小时就登机了。",
+          "pinyin": "Wǒmen háiyǒu bàn xiǎoshí jiù dēngjī le.",
+          "vn": "Chúng tôi còn nửa giờ nữa là lên máy bay."
+        }
+      ]
+    },
+    {
+      "hanzi": "小说",
+      "pinyin": "xiǎoshuō",
+      "pos": "dt.",
+      "vn": "tiểu thuyết",
+      "examples": [
+        {
+          "cn": "我在读一本小说。",
+          "pinyin": "Wǒ zài dú yì běn xiǎoshuō.",
+          "vn": "Tôi đang đọc một cuốn tiểu thuyết."
+        },
+        {
+          "cn": "这本小说很有名。",
+          "pinyin": "Zhè běn xiǎoshuō hěn yǒumíng.",
+          "vn": "Cuốn tiểu thuyết này rất nổi tiếng."
+        },
+        {
+          "cn": "他写了很多小说。",
+          "pinyin": "Tā xiěle hěnduō xiǎoshuō.",
+          "vn": "Ông ấy đã viết rất nhiều tiểu thuyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "航班",
+      "pinyin": "hángbān",
+      "pos": "dt.",
+      "vn": "chuyến bay",
+      "examples": [
+        {
+          "cn": "我们的航班几点起飞？",
+          "pinyin": "Wǒmen de hángbān jǐ diǎn qǐfēi?",
+          "vn": "Chuyến bay của chúng ta mấy giờ cất cánh?"
+        },
+        {
+          "cn": "航班延误了两个小时。",
+          "pinyin": "Hángbān yánwùle liǎng gè xiǎoshí.",
+          "vn": "Chuyến bay bị trễ hai giờ."
+        },
+        {
+          "cn": "这个航班直飞西安。",
+          "pinyin": "Zhège hángbān zhífēi Xī'ān.",
+          "vn": "Chuyến bay này bay thẳng đến Tây An."
+        }
+      ]
+    },
+    {
+      "hanzi": "值机",
+      "pinyin": "zhíjī",
+      "pos": "dgt.",
+      "vn": "làm thủ tục check-in",
+      "examples": [
+        {
+          "cn": "值机员在叫大家登机。",
+          "pinyin": "Zhíjīyuán zài jiào dàjiā dēngjī.",
+          "vn": "Nhân viên check-in đang gọi mọi người lên máy bay."
+        },
+        {
+          "cn": "我们先去值机柜台办手续。",
+          "pinyin": "Wǒmen xiān qù zhíjī guìtái bàn shǒuxù.",
+          "vn": "Chúng tôi đi đến quầy check-in làm thủ tục trước."
+        },
+        {
+          "cn": "网上值机很方便。",
+          "pinyin": "Wǎngshàng zhíjī hěn fāngbiàn.",
+          "vn": "Check-in online rất thuận tiện."
+        }
+      ]
+    },
+    {
+      "hanzi": "旅客",
+      "pinyin": "lǚkè",
+      "pos": "dt.",
+      "vn": "hành khách, du khách",
+      "examples": [
+        {
+          "cn": "去西安的旅客请登机。",
+          "pinyin": "Qù Xī'ān de lǚkè qǐng dēngjī.",
+          "vn": "Hành khách đi Tây An xin lên máy bay."
+        },
+        {
+          "cn": "机场里有很多旅客。",
+          "pinyin": "Jīchǎng lǐ yǒu hěnduō lǚkè.",
+          "vn": "Trong sân bay có rất nhiều hành khách."
+        },
+        {
+          "cn": "旅客们排队等候登机。",
+          "pinyin": "Lǚkèmen páiduì děnghòu dēngjī.",
+          "vn": "Các hành khách xếp hàng chờ lên máy bay."
+        }
+      ]
+    },
+    {
+      "hanzi": "牌",
+      "pinyin": "pái",
+      "pos": "dt.",
+      "vn": "thẻ, bảng",
+      "examples": [
+        {
+          "cn": "请拿好登机牌。",
+          "pinyin": "Qǐng náhǎo dēngjīpái.",
+          "vn": "Xin cầm sẵn thẻ lên máy bay."
+        },
+        {
+          "cn": "门口有个指示牌。",
+          "pinyin": "Ménkǒu yǒu gè zhǐshìpái.",
+          "vn": "Ở cửa có một tấm bảng chỉ dẫn."
+        },
+        {
+          "cn": "他挂了一个牌子。",
+          "pinyin": "Tā guàle yí gè páizi.",
+          "vn": "Anh ấy treo một cái bảng."
+        }
+      ]
+    },
+    {
+      "hanzi": "靠",
+      "pinyin": "kào",
+      "pos": "dgt.",
+      "vn": "dựa vào, kề sát",
+      "examples": [
+        {
+          "cn": "我的座位靠窗户。",
+          "pinyin": "Wǒ de zuòwèi kào chuānghu.",
+          "vn": "Chỗ ngồi của tôi ở sát cửa sổ."
+        },
+        {
+          "cn": "他靠在椅子上睡着了。",
+          "pinyin": "Tā kào zài yǐzi shàng shuìzháo le.",
+          "vn": "Anh ấy dựa vào ghế rồi ngủ."
+        },
+        {
+          "cn": "这家酒店靠近西湖。",
+          "pinyin": "Zhè jiā jiǔdiàn kàojìn Xī Hú.",
+          "vn": "Khách sạn này gần Tây Hồ."
+        }
+      ]
+    },
+    {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu",
+      "pos": "dt.",
+      "vn": "cửa sổ",
+      "examples": [
+        {
+          "cn": "我喜欢靠窗户的座位。",
+          "pinyin": "Wǒ xǐhuan kào chuānghu de zuòwèi.",
+          "vn": "Tôi thích chỗ ngồi cạnh cửa sổ."
+        },
+        {
+          "cn": "请把窗户打开。",
+          "pinyin": "Qǐng bǎ chuānghu dǎkāi.",
+          "vn": "Xin hãy mở cửa sổ ra."
+        },
+        {
+          "cn": "窗户外面是美丽的风景。",
+          "pinyin": "Chuānghu wàimiàn shì měilì de fēngjǐng.",
+          "vn": "Bên ngoài cửa sổ là cảnh đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "转机",
+      "pinyin": "zhuǎnjī",
+      "pos": "dgt.",
+      "vn": "chuyển chuyến bay (transit)",
+      "examples": [
+        {
+          "cn": "我们要在西安转机。",
+          "pinyin": "Wǒmen yào zài Xī'ān zhuǎnjī.",
+          "vn": "Chúng tôi phải chuyển chuyến bay ở Tây An."
+        },
+        {
+          "cn": "转机比直飞便宜一些。",
+          "pinyin": "Zhuǎnjī bǐ zhífēi piányi yìxiē.",
+          "vn": "Chuyến bay transit rẻ hơn một chút so với bay thẳng."
+        },
+        {
+          "cn": "转机时间只有一个小时。",
+          "pinyin": "Zhuǎnjī shíjiān zhǐyǒu yí gè xiǎoshí.",
+          "vn": "Thời gian transit chỉ có một giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "从中",
+      "pinyin": "cóngzhōng",
+      "pos": "phó.",
+      "vn": "từ trong đó",
+      "examples": [
+        {
+          "cn": "他们常去旅行，从中了解中国。",
+          "pinyin": "Tāmen cháng qù lǜxíng, cóngzhōng liǎojiě Zhōngguó.",
+          "vn": "Họ thường đi du lịch, từ đó hiểu thêm về Trung Quốc."
+        },
+        {
+          "cn": "我从中学到了很多东西。",
+          "pinyin": "Wǒ cóngzhōng xuédàole hěnduō dōngxi.",
+          "vn": "Tôi đã học được nhiều điều từ trong đó."
+        },
+        {
+          "cn": "从中可以看出他很认真。",
+          "pinyin": "Cóngzhōng kěyǐ kànchū tā hěn rènzhēn.",
+          "vn": "Từ đó có thể thấy anh ấy rất nghiêm túc."
+        }
+      ]
+    },
+    {
+      "hanzi": "总结",
+      "pinyin": "zǒngjié",
+      "pos": "dgt.",
+      "vn": "tổng kết",
+      "examples": [
+        {
+          "cn": "他们总结了几点旅行经验。",
+          "pinyin": "Tāmen zǒngjiéle jǐ diǎn lǜxíng jīngyàn.",
+          "vn": "Họ đã tổng kết vài kinh nghiệm du lịch."
+        },
+        {
+          "cn": "老师让我们总结这节课的内容。",
+          "pinyin": "Lǎoshī ràng wǒmen zǒngjié zhè jié kè de nèiróng.",
+          "vn": "Thầy giáo yêu cầu chúng tôi tổng kết nội dung bài học."
+        },
+        {
+          "cn": "我来总结一下今天的安排。",
+          "pinyin": "Wǒ lái zǒngjié yíxià jīntiān de ānpái.",
+          "vn": "Để tôi tổng kết lại kế hoạch hôm nay."
+        }
+      ]
+    },
+    {
+      "hanzi": "道路",
+      "pinyin": "dàolù",
+      "pos": "dt.",
+      "vn": "đường đi, con đường",
+      "examples": [
+        {
+          "cn": "这条道路很宽。",
+          "pinyin": "Zhè tiáo dàolù hěn kuān.",
+          "vn": "Con đường này rất rộng."
+        },
+        {
+          "cn": "要了解目的地的道路交通。",
+          "pinyin": "Yào liǎojiě mùdìdì de dàolù jiāotōng.",
+          "vn": "Phải tìm hiểu giao thông đường bộ của điểm đến."
+        },
+        {
+          "cn": "山上的道路不好走。",
+          "pinyin": "Shān shàng de dàolù bù hǎo zǒu.",
+          "vn": "Đường trên núi không dễ đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "pos": "dt.",
+      "vn": "đặc điểm",
+      "examples": [
+        {
+          "cn": "这个地方有什么特点？",
+          "pinyin": "Zhège dìfāng yǒu shénme tèdiǎn?",
+          "vn": "Nơi này có đặc điểm gì?"
+        },
+        {
+          "cn": "每个城市都有自己的特点。",
+          "pinyin": "Měi gè chéngshì dōu yǒu zìjǐ de tèdiǎn.",
+          "vn": "Mỗi thành phố đều có đặc điểm riêng."
+        },
+        {
+          "cn": "了解天气特点很重要。",
+          "pinyin": "Liǎojiě tiānqì tèdiǎn hěn zhòngyào.",
+          "vn": "Tìm hiểu đặc điểm thời tiết rất quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "pos": "tt.",
+      "vn": "tất cả, toàn bộ",
+      "examples": [
+        {
+          "cn": "所有人都同意这个计划。",
+          "pinyin": "Suǒyǒu rén dōu tóngyì zhège jìhuà.",
+          "vn": "Tất cả mọi người đều đồng ý kế hoạch này."
+        },
+        {
+          "cn": "这是我所有的钱。",
+          "pinyin": "Zhè shì wǒ suǒyǒu de qián.",
+          "vn": "Đây là tất cả số tiền của tôi."
+        },
+        {
+          "cn": "所有问题都解决了。",
+          "pinyin": "Suǒyǒu wèntí dōu jiějué le.",
+          "vn": "Tất cả vấn đề đều đã được giải quyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "意见",
+      "pinyin": "yìjiàn",
+      "pos": "dt.",
+      "vn": "ý kiến (thường chỉ sự bất đồng)",
+      "examples": [
+        {
+          "cn": "大家对这个计划没有意见。",
+          "pinyin": "Dàjiā duì zhège jìhuà méiyǒu yìjiàn.",
+          "vn": "Mọi người không có ý kiến gì về kế hoạch này."
+        },
+        {
+          "cn": "他对我的安排有意见。",
+          "pinyin": "Tā duì wǒ de ānpái yǒu yìjiàn.",
+          "vn": "Anh ấy có ý kiến về cách sắp xếp của tôi."
+        },
+        {
+          "cn": "请大家提提意见。",
+          "pinyin": "Qǐng dàjiā títi yìjiàn.",
+          "vn": "Xin mọi người đóng góp ý kiến."
+        }
+      ]
+    },
+    {
+      "hanzi": "细",
+      "pinyin": "xì",
+      "pos": "tt.",
+      "vn": "tỉ mỉ, nhỏ, mỏng",
+      "examples": [
+        {
+          "cn": "准备越细，烦恼越少。",
+          "pinyin": "Zhǔnbèi yuè xì, fánnǎo yuè shǎo.",
+          "vn": "Chuẩn bị càng kỹ, phiền toái càng ít."
+        },
+        {
+          "cn": "他做事很细心。",
+          "pinyin": "Tā zuòshì hěn xìxīn.",
+          "vn": "Anh ấy làm việc rất cẩn thận."
+        },
+        {
+          "cn": "这条线很细。",
+          "pinyin": "Zhè tiáo xiàn hěn xì.",
+          "vn": "Sợi dây này rất mỏng."
+        }
+      ]
+    },
+    {
+      "hanzi": "烦恼",
+      "pinyin": "fánnǎo",
+      "pos": "tt.",
+      "vn": "phiền não, lo lắng",
+      "examples": [
+        {
+          "cn": "他最近有点儿烦恼。",
+          "pinyin": "Tā zuìjìn yǒudiǎnr fánnǎo.",
+          "vn": "Gần đây anh ấy có chút phiền não."
+        },
+        {
+          "cn": "不要为小事烦恼。",
+          "pinyin": "Bùyào wèi xiǎoshì fánnǎo.",
+          "vn": "Đừng phiền lòng vì những việc nhỏ."
+        },
+        {
+          "cn": "准备充分可以减少烦恼。",
+          "pinyin": "Zhǔnbèi chōngfèn kěyǐ jiǎnshǎo fánnǎo.",
+          "vn": "Chuẩn bị đầy đủ có thể giảm bớt phiền não."
+        }
+      ]
+    },
+    {
+      "hanzi": "百分之",
+      "pinyin": "bǎifēnzhī",
+      "pos": "dt.",
+      "vn": "phần trăm",
+      "examples": [
+        {
+          "cn": "机票便宜了百分之四十。",
+          "pinyin": "Jīpiào piányile bǎifēnzhī sìshí.",
+          "vn": "Vé máy bay rẻ hơn bốn mươi phần trăm."
+        },
+        {
+          "cn": "百分之九十的学生都通过了考试。",
+          "pinyin": "Bǎifēnzhī jiǔshí de xuésheng dōu tōngguòle kǎoshì.",
+          "vn": "Chín mươi phần trăm học sinh đã qua kỳ thi."
+        },
+        {
+          "cn": "价格上涨了百分之十。",
+          "pinyin": "Jiàgé shàngzhǎngle bǎifēnzhī shí.",
+          "vn": "Giá đã tăng mười phần trăm."
+        }
+      ]
+    },
+    {
+      "hanzi": "节省",
+      "pinyin": "jiéshěng",
+      "pos": "dgt.",
+      "vn": "tiết kiệm",
+      "examples": [
+        {
+          "cn": "转机可以节省一些钱。",
+          "pinyin": "Zhuǎnjī kěyǐ jiéshěng yìxiē qián.",
+          "vn": "Transit có thể tiết kiệm một ít tiền."
+        },
+        {
+          "cn": "我们要节省时间。",
+          "pinyin": "Wǒmen yào jiéshěng shíjiān.",
+          "vn": "Chúng ta phải tiết kiệm thời gian."
+        },
+        {
+          "cn": "他很节省，很少乱花钱。",
+          "pinyin": "Tā hěn jiéshěng, hěn shǎo luàn huā qián.",
+          "vn": "Anh ấy rất tiết kiệm, ít khi tiêu tiền lung tung."
+        }
+      ]
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dàng",
+      "pos": "dgt.",
+      "vn": "coi như, xem như",
+      "examples": [
+        {
+          "cn": "把节省的钱当成大红包。",
+          "pinyin": "Bǎ jiéshěng de qián dàngchéng dà hóngbāo.",
+          "vn": "Coi số tiền tiết kiệm được như một bao lì xì lớn."
+        },
+        {
+          "cn": "别把这件事当回事。",
+          "pinyin": "Bié bǎ zhè jiàn shì dàng huí shì.",
+          "vn": "Đừng xem việc này là chuyện lớn."
+        },
+        {
+          "cn": "我把他当成好朋友。",
+          "pinyin": "Wǒ bǎ tā dàngchéng hǎo péngyou.",
+          "vn": "Tôi coi anh ấy như bạn tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "红包",
+      "pinyin": "hóngbāo",
+      "pos": "dt.",
+      "vn": "bao lì xì, tiền thưởng",
+      "examples": [
+        {
+          "cn": "过年的时候会收到红包。",
+          "pinyin": "Guònián de shíhou huì shōudào hóngbāo.",
+          "vn": "Vào ngày Tết sẽ nhận được bao lì xì."
+        },
+        {
+          "cn": "公司给员工发了红包。",
+          "pinyin": "Gōngsī gěi yuángōng fāle hóngbāo.",
+          "vn": "Công ty đã phát bao lì xì cho nhân viên."
+        },
+        {
+          "cn": "这笔钱就当是给自己的红包。",
+          "pinyin": "Zhè bǐ qián jiù dàng shì gěi zìjǐ de hóngbāo.",
+          "vn": "Số tiền này coi như là bao lì xì cho chính mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "卷",
+      "pinyin": "juàn",
+      "pos": "lượng.",
+      "vn": "cuốn, quyển",
+      "examples": [
+        {
+          "cn": "读万卷书，行万里路。",
+          "pinyin": "Dú wàn juàn shū, xíng wàn lǐ lù.",
+          "vn": "Đọc vạn cuốn sách, đi vạn dặm đường."
+        },
+        {
+          "cn": "这部书共有十卷。",
+          "pinyin": "Zhè bù shū gòng yǒu shí juàn.",
+          "vn": "Bộ sách này có tổng cộng mười cuốn."
+        },
+        {
+          "cn": "他每年读很多卷书。",
+          "pinyin": "Tā měinián dú hěnduō juàn shū.",
+          "vn": "Mỗi năm anh ấy đọc rất nhiều cuốn sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "pos": "lượng.",
+      "vn": "lý (đơn vị đo chiều dài)",
+      "examples": [
+        {
+          "cn": "行万里路。",
+          "pinyin": "Xíng wàn lǐ lù.",
+          "vn": "Đi vạn dặm đường."
+        },
+        {
+          "cn": "这里离城里有十里远。",
+          "pinyin": "Zhèlǐ lí chéng lǐ yǒu shí lǐ yuǎn.",
+          "vn": "Từ đây đến thành phố xa mười lý."
+        },
+        {
+          "cn": "他走了几十里路。",
+          "pinyin": "Tā zǒule jǐshí lǐ lù.",
+          "vn": "Anh ấy đã đi mấy chục lý đường."
+        }
+      ]
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "pos": "liên.",
+      "vn": "nếu, nếu như",
+      "examples": [
+        {
+          "cn": "要是你同意，我们就出发。",
+          "pinyin": "Yàoshi nǐ tóngyì, wǒmen jiù chūfā.",
+          "vn": "Nếu bạn đồng ý, chúng ta sẽ xuất phát."
+        },
+        {
+          "cn": "要是下雨，我们就不去了。",
+          "pinyin": "Yàoshi xiàyǔ, wǒmen jiù bú qù le.",
+          "vn": "Nếu trời mưa, chúng ta sẽ không đi nữa."
+        },
+        {
+          "cn": "要是有时间，我想去旅行。",
+          "pinyin": "Yàoshi yǒu shíjiān, wǒ xiǎng qù lǜxíng.",
+          "vn": "Nếu có thời gian, tôi muốn đi du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "少数",
+      "pinyin": "shǎoshù",
+      "pos": "dt.",
+      "vn": "số ít, thiểu số",
+      "examples": [
+        {
+          "cn": "只有少数人去过那里。",
+          "pinyin": "Zhǐyǒu shǎoshù rén qùguò nàlǐ.",
+          "vn": "Chỉ có một số ít người đã đến đó."
+        },
+        {
+          "cn": "少数意见也要被尊重。",
+          "pinyin": "Shǎoshù yìjiàn yě yào bèi zūnzhòng.",
+          "vn": "Ý kiến thiểu số cũng cần được tôn trọng."
+        },
+        {
+          "cn": "这是少数民族的传统节日。",
+          "pinyin": "Zhè shì shǎoshù mínzú de chuántǒng jiérì.",
+          "vn": "Đây là ngày lễ truyền thống của dân tộc thiểu số."
+        }
+      ]
+    },
+    {
+      "hanzi": "民族",
+      "pinyin": "mínzú",
+      "pos": "dt.",
+      "vn": "dân tộc",
+      "examples": [
+        {
+          "cn": "中国有五十六个民族。",
+          "pinyin": "Zhōngguó yǒu wǔshíliù gè mínzú.",
+          "vn": "Trung Quốc có năm mươi sáu dân tộc."
+        },
+        {
+          "cn": "每个民族都有自己的文化。",
+          "pinyin": "Měi gè mínzú dōu yǒu zìjǐ de wénhuà.",
+          "vn": "Mỗi dân tộc đều có văn hóa riêng của mình."
+        },
+        {
+          "cn": "他是少数民族。",
+          "pinyin": "Tā shì shǎoshù mínzú.",
+          "vn": "Anh ấy là người dân tộc thiểu số."
+        }
+      ]
+    },
+    {
+      "hanzi": "导游",
+      "pinyin": "dǎoyóu",
+      "pos": "dt./dgt.",
+      "vn": "hướng dẫn viên du lịch",
+      "examples": [
+        {
+          "cn": "导游向我们介绍了这里的历史。",
+          "pinyin": "Dǎoyóu xiàng wǒmen jièshàole zhèlǐ de lìshǐ.",
+          "vn": "Hướng dẫn viên đã giới thiệu cho chúng tôi lịch sử nơi này."
+        },
+        {
+          "cn": "她是一名优秀的导游。",
+          "pinyin": "Tā shì yì míng yōuxiù de dǎoyóu.",
+          "vn": "Cô ấy là một hướng dẫn viên du lịch xuất sắc."
+        },
+        {
+          "cn": "导游带我们参观了景点。",
+          "pinyin": "Dǎoyóu dài wǒmen cānguānle jǐngdiǎn.",
+          "vn": "Hướng dẫn viên đã đưa chúng tôi đi thăm các điểm du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "解释",
+      "pinyin": "jiěshì",
+      "pos": "dgt.",
+      "vn": "giải thích",
+      "examples": [
+        {
+          "cn": "导游向他们解释了泼水节的意思。",
+          "pinyin": "Dǎoyóu xiàng tāmen jiěshìle Pōshuǐjié de yìsi.",
+          "vn": "Hướng dẫn viên giải thích cho họ ý nghĩa Lễ hội té nước."
+        },
+        {
+          "cn": "请你解释一下这个词。",
+          "pinyin": "Qǐng nǐ jiěshì yíxià zhège cí.",
+          "vn": "Xin bạn giải thích giúp từ này."
+        },
+        {
+          "cn": "他解释了自己迟到的原因。",
+          "pinyin": "Tā jiěshìle zìjǐ chídào de yuányīn.",
+          "vn": "Anh ấy đã giải thích lý do mình đến muộn."
+        }
+      ]
+    },
+    {
+      "hanzi": "泼",
+      "pinyin": "pō",
+      "pos": "dgt.",
+      "vn": "té, hắt (nước)",
+      "examples": [
+        {
+          "cn": "他们互相泼水庆祝节日。",
+          "pinyin": "Tāmen hùxiāng pōshuǐ qìngzhù jiérì.",
+          "vn": "Họ té nước lên nhau để chúc mừng lễ hội."
+        },
+        {
+          "cn": "小心别把水泼在地上。",
+          "pinyin": "Xiǎoxīn bié bǎ shuǐ pō zài dì shàng.",
+          "vn": "Cẩn thận đừng làm đổ nước xuống đất."
+        },
+        {
+          "cn": "泼水节上大家都很开心。",
+          "pinyin": "Pōshuǐjié shàng dàjiā dōu hěn kāixīn.",
+          "vn": "Trong Lễ hội té nước mọi người đều rất vui."
+        }
+      ]
+    },
+    {
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "pos": "tt.",
+      "vn": "lưu loát, trôi chảy",
+      "examples": [
+        {
+          "cn": "他说中文很流利。",
+          "pinyin": "Tā shuō Zhōngwén hěn liúlì.",
+          "vn": "Anh ấy nói tiếng Trung rất lưu loát."
+        },
+        {
+          "cn": "她能流利地对出下句。",
+          "pinyin": "Tā néng liúlì de duìchū xià jù.",
+          "vn": "Cô ấy có thể đối đáp câu sau một cách lưu loát."
+        },
+        {
+          "cn": "经过练习，他的英语越来越流利。",
+          "pinyin": "Jīngguò liànxí, tā de Yīngyǔ yuè lái yuè liúlì.",
+          "vn": "Qua luyện tập, tiếng Anh của anh ấy ngày càng trôi chảy."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "语气副词\"难道\"",
+      "explanation_vn": "Phó từ ngữ khí \"难道\" có thể biểu thị ý suy đoán, cũng có thể dùng trong câu hỏi tu từ \"难道……吗？\" để nhấn mạnh ngữ khí khẳng định hoặc phủ định. Nếu là hình thức khẳng định thì biểu đạt ý phủ định; nếu là hình thức phủ định thì biểu đạt ý khẳng định. Công thức: 难道 + câu khẳng định + 吗? → ý phủ định (lẽ nào lại...= không phải...); 难道 + câu phủ định (不/没) + 吗? → ý khẳng định (lẽ nào không...= phải...). Ngoài ra 难道 còn biểu thị phỏng đoán, ngạc nhiên. Mẹo đọc ngược nghĩa: 难道 + khẳng định + 吗 = không; 难道 + phủ định/没 + 吗 = có, phải.",
+      "examples": [
+        {
+          "cn": "难道你买的是无座票吗？",
+          "pinyin": "",
+          "vn": "Chẳng lẽ vé bạn mua là vé không có chỗ ngồi sao?"
+        },
+        {
+          "cn": "车快开了他还没到，难道他不去了？",
+          "pinyin": "",
+          "vn": "Xe sắp chạy mà anh ấy vẫn chưa đến, chẳng lẽ anh ấy không đi nữa?"
+        },
+        {
+          "cn": "难道我们不应该保护环境吗？",
+          "pinyin": "",
+          "vn": "Chẳng lẽ chúng ta không nên bảo vệ môi trường sao?"
+        },
+        {
+          "cn": "难道你买的是无座票吗？",
+          "pinyin": "Nándào nǐ mǎi de shì wúzuò piào ma?",
+          "vn": "Lẽ nào bạn mua vé không có chỗ ngồi à?"
+        }
+      ]
+    },
+    {
+      "title": "反问句：由疑问代词构成的反问句",
+      "explanation_vn": "Câu hỏi tu từ được cấu tạo từ các đại từ nghi vấn như \"谁、什么、怎么、哪里、为什么\"... có tác dụng nhấn mạnh ngữ khí. Nếu là hình thức khẳng định thì biểu đạt ý phủ định; nếu là hình thức phủ định thì biểu đạt ý khẳng định. Câu phản vấn dùng đại từ nghi vấn 谁/什么/怎么/哪里/为什么... nhưng không dùng để hỏi mà để nhấn mạnh. Hình thức khẳng định → nghĩa phủ định (谁说不是吗? = đúng thế còn gì); hình thức phủ định → nghĩa khẳng định. Mẹo đọc ngược: có 不/没 thì hiểu là khẳng định; không có thì hiểu là phủ định. Mẫu hay gặp: 谁说...?, 怎么能/怎么会...?, 哪里/哪儿...?, 为什么不...呢?",
+      "examples": [
+        {
+          "cn": "谁说不是呢？",
+          "pinyin": "",
+          "vn": "Ai nói không phải vậy chứ?"
+        },
+        {
+          "cn": "这里离苏州这么近，我们为什么不去苏州玩玩呢？",
+          "pinyin": "",
+          "vn": "Ở đây cách Tô Châu gần vậy, tại sao chúng ta không đến Tô Châu chơi một chuyến?"
+        },
+        {
+          "cn": "我们连手机都没有，怎么能查到这些信息啊？",
+          "pinyin": "",
+          "vn": "Chúng ta đến điện thoại cũng không có, làm sao mà tra được những thông tin này?"
+        },
+        {
+          "cn": "谁说不是呢？",
+          "pinyin": "Shéi shuō bú shì ne?",
+          "vn": "Ai bảo không phải chứ! (= Đúng thế còn gì!)"
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"×就×（点儿）吧\"",
+      "explanation_vn": "Cấu trúc cố định \"X就X（点儿）吧\" biểu thị sự nhượng bộ, thỏa hiệp, nghĩa là tạm chấp nhận như vậy cũng được, không cần quá so đo. Thường dùng trong văn nói. Công thức: x + 就 + x + (点儿) + 吧, + lý do chấp nhận (x là cùng một từ, thường là tính từ một âm tiết: 累, 远, 慢, 贵, 忙, 堵...) → ...thì...(một chút) cũng chẳng sao, biểu thị thỏa hiệp, nhượng bộ — chấp nhận một điểm chưa tốt vì có điều quan trọng hơn. Khẩu ngữ. Lỗi hay gặp: 远就近吧，至少房租便宜 (sai, hai chữ x phải là cùng một từ) → 远就远吧，至少房租便宜 (đúng).",
+      "examples": [
+        {
+          "cn": "累就累点儿吧，花更少的钱去看更多的地方，很值得。",
+          "pinyin": "",
+          "vn": "Mệt thì mệt một chút vậy, bỏ ít tiền hơn để xem được nhiều nơi hơn, rất đáng."
+        },
+        {
+          "cn": "我租的房子离公司有些远，我想，远就远点儿吧，至少房租便宜。",
+          "pinyin": "",
+          "vn": "Nhà tôi thuê cách công ty khá xa, tôi nghĩ, xa thì xa một chút vậy, ít nhất tiền thuê nhà rẻ."
+        },
+        {
+          "cn": "慢就慢点儿吧，安全最重要。",
+          "pinyin": "",
+          "vn": "Chậm thì chậm một chút vậy, an toàn là quan trọng nhất."
+        },
+        {
+          "cn": "累就累点儿吧，花更少的钱去看更多的地方，很值得。",
+          "pinyin": "Lèi jiù lèi diǎnr ba, huā gèng shǎo de qián qù kàn gèng duō de dìfang, hěn zhíde.",
+          "vn": "Mệt thì mệt một chút cũng được, tốn ít tiền hơn mà được đi nhiều nơi hơn, rất đáng."
+        }
+      ]
+    },
+    {
+      "title": "假设复句\"要是……，（就）……，否则……\"",
+      "explanation_vn": "\"要是……，（就）……，否则……\" là câu phức được cấu tạo từ giả thiết và kết quả. \"要是……，（就）……\" biểu thị trong điều kiện hoặc tình huống giả định nào đó, sẽ có hành động hoặc kết quả tương ứng; \"否则\" biểu thị nếu không như vậy thì sẽ dẫn đến kết quả khác. Công thức: 要是 + điều kiện, (就) + việc nên làm/kết quả, 否则 + hậu quả nếu không như vậy (ghép hai cấu trúc đã học: 要是...就... và ...否则...). 否则 luôn đứng đầu vế cuối, nói về trường hợp ngược lại với vế 要是...就.",
+      "examples": [
+        {
+          "cn": "你们要是想多了解中国，就不能只通过读书，还要多出门旅行，否则只能认识课本里的中国。",
+          "pinyin": "",
+          "vn": "Nếu các bạn muốn hiểu thêm về Trung Quốc, thì không thể chỉ thông qua đọc sách, mà còn phải đi du lịch nhiều hơn, nếu không thì chỉ có thể biết đến Trung Quốc trong sách giáo khoa."
+        },
+        {
+          "cn": "要是出去的话，咱们就爬山，否则我哪儿都不去。",
+          "pinyin": "",
+          "vn": "Nếu đi ra ngoài thì chúng ta sẽ leo núi, nếu không thì tôi sẽ không đi đâu cả."
+        },
+        {
+          "cn": "要是你同意的话，这个计划就通过，否则可能需要重新讨论。",
+          "pinyin": "",
+          "vn": "Nếu bạn đồng ý thì kế hoạch này sẽ được thông qua, nếu không thì có thể cần phải thảo luận lại."
+        },
+        {
+          "cn": "你们要是想了解中国，就不能只通过读书，还要多出门旅行，否则只能认识课本里的中国。",
+          "pinyin": "Nǐmen yàoshi xiǎng duō liǎojiě Zhōngguó, jiù bù néng zhǐ tōngguò dú shū, hái yào duō chū mén lǚxíng, fǒuzé zhǐ néng rènshi kèběn lǐ de Zhōngguó.",
+          "vn": "Các bạn nếu muốn hiểu nhiều hơn về Trung Quốc thì không thể chỉ qua sách vở, còn phải đi du lịch nhiều, nếu không thì chỉ biết một Trung Quốc trong sách giáo khoa."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "终于上车了，刚刚路上堵车，差点儿晚了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "没关系，晚了就改乘下一趟。天中，你坐哪儿？看你一直不坐下，我还在想，难道你买的是无座票吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我的座位就在前边，我想先站这儿跟你们说说话。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "动车车速也挺快啊！对了，这列车晚上七点多到杭州，咱们在车上吃晚餐，到站后就先去西湖吧，夜里的西湖更美。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "好！后天我们坐大巴去苏州，看苏州园林。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "嗯。中国太大了！真是看也看不完啊。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Anni: Cuối cùng cũng lên tàu rồi, vừa nãy trên đường tắc xe, suýt nữa thì muộn.\nBạch Gia Nguyệt: Không sao, muộn thì đổi sang chuyến sau. Thiên Trung, bạn ngồi ở đâu? Thấy bạn cứ không ngồi xuống, tôi còn đang nghĩ, chẳng lẽ vé bạn mua là vé không có chỗ ngồi sao?\nTrần Thiên Trung: Chỗ của tôi ở phía trước, tôi muốn đứng đây nói chuyện với các bạn trước.\nAnni: Tốc độ tàu cao tốc cũng nhanh thật đấy! Đúng rồi, chuyến tàu này hơn bảy giờ tối sẽ đến Hàng Châu, chúng ta ăn tối trên tàu, đến nơi rồi thì đi Tây Hồ trước, Tây Hồ về đêm càng đẹp hơn.\nTrần Thiên Trung: Được! Ngày kia chúng ta đi xe khách đến Tô Châu, xem vườn cảnh Tô Châu.\nBạch Gia Nguyệt: Ừ. Trung Quốc rộng lớn quá! Xem thật không hết được.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "他们差点儿晚了的原因是什么？",
+          "q_vn": "Nguyên nhân họ suýt bị muộn là gì?",
+          "a_cn": "因为刚刚路上堵车了。",
+          "a_vn": "Vì vừa nãy trên đường bị tắc xe."
+        },
+        {
+          "q_cn": "到站后他们打算先去哪里？为什么？",
+          "q_vn": "Sau khi đến nơi họ định đi đâu trước? Vì sao?",
+          "a_cn": "他们打算先去西湖，因为夜里的西湖更美。",
+          "a_vn": "Họ định đi Tây Hồ trước, vì Tây Hồ về đêm càng đẹp hơn."
+        },
+        {
+          "q_cn": "后天他们计划做什么？",
+          "q_vn": "Ngày kia họ dự định làm gì?",
+          "a_cn": "他们计划坐大巴去苏州看苏州园林。",
+          "a_vn": "Họ dự định đi xe khách đến Tô Châu xem vườn cảnh Tô Châu."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "安检完就等着登机了。你们在看什么？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我在读老舍的小说。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我读的是一本中国历史书。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我读唐诗呢。几千年的中国文化，真是读也读不完。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "谁说不是呢？不过，现在咱们得去排队，航班的值机员在叫大家登机呢——",
+          "pinyin": ""
+        },
+        {
+          "speaker": "值机员",
+          "cn": "去西安的旅客开始登机，请拿好登机牌按顺序排队。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "终于上来了，我的座位靠窗户。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我在最外边。这么多人，是不是跟咱们一样，都是去感受泼水节的啊？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "应该不是。很多人的目的地是西安，你别忘了，咱们是在西安转机，然后再飞西双版纳。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lý Văn: Kiểm tra an ninh xong là chỉ chờ lên máy bay thôi. Các bạn đang xem gì vậy?\nBạch Gia Nguyệt: Tôi đang đọc tiểu thuyết của Lão Xá.\nTrần Thiên Trung: Tôi đang đọc một cuốn sách lịch sử Trung Quốc.\nAnni: Tôi đang đọc thơ Đường đây. Mấy nghìn năm văn hóa Trung Quốc, đọc thật không hết được.\nLý Văn: Ai nói không phải vậy chứ? Nhưng bây giờ chúng ta phải đi xếp hàng rồi, nhân viên check-in của chuyến bay đang gọi mọi người lên máy bay kìa—\n(Lời nhân viên check-in) Hành khách đi Tây An bắt đầu lên máy bay, xin cầm sẵn thẻ lên máy bay và xếp hàng theo thứ tự.\n……\nBạch Gia Nguyệt: Cuối cùng cũng lên được rồi, chỗ ngồi của tôi sát cửa sổ.\nAnni: Tôi ở ngoài cùng. Nhiều người thế này, có phải giống chúng ta, đều đi để trải nghiệm Lễ hội té nước không?\nLý Văn: Chắc là không phải đâu. Rất nhiều người có điểm đến là Tây An, bạn đừng quên, chúng ta là chuyển chuyến ở Tây An, sau đó mới bay tiếp đến Tây Song Bản Nạp.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "安妮在飞机上读什么？",
+          "q_vn": "Anni đọc gì trên máy bay?",
+          "a_cn": "她在读唐诗。",
+          "a_vn": "Cô ấy đang đọc thơ Đường."
+        },
+        {
+          "q_cn": "他们这次旅行的最终目的地是哪里？",
+          "q_vn": "Điểm đến cuối cùng của chuyến đi này là đâu?",
+          "a_cn": "他们的最终目的地是西双版纳，在西安转机。",
+          "a_vn": "Điểm đến cuối cùng của họ là Tây Song Bản Nạp, họ chuyển chuyến ở Tây An."
+        },
+        {
+          "q_cn": "安妮猜很多旅客是去做什么的？李文怎么回应？",
+          "q_vn": "Anni đoán nhiều hành khách đi để làm gì? Lý Văn trả lời thế nào?",
+          "a_cn": "安妮猜很多人是去感受泼水节的，但李文说应该不是，很多人的目的地是西安。",
+          "a_vn": "Anni đoán nhiều người đi để trải nghiệm Lễ hội té nước, nhưng Lý Văn nói chắc không phải, nhiều người có điểm đến là Tây An."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "来中国留学后，白家月、安妮和陈天中常外出旅行，从中了解中国。他们还总结出几点旅行经验：",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "第一，好计划是成功的一半。旅行前，要了解目的地天气、道路交通特点等，安排好每天的活动，保证所有人对计划都没意见。准备越细，烦恼越少。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "第二，节假日早点儿订机票、酒店和各种门票，否则很难订到。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "第三，转机会比直飞更便宜。此次去西双版纳，在西安转机，机票价格比直飞便宜了百分之四十多。虽然有些累，但累就累点儿吧，花更少的钱去看更多的地方，很值得，节省下来的钱就当是给自己的大\"红包\"了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Sau khi đến Trung Quốc du học, Bạch Gia Nguyệt, Anni và Trần Thiên Trung thường đi du lịch, từ đó hiểu thêm về Trung Quốc. Họ còn tổng kết ra vài kinh nghiệm du lịch:\nThứ nhất, kế hoạch tốt là một nửa của thành công. Trước khi đi du lịch, phải tìm hiểu thời tiết, đặc điểm giao thông đường bộ của điểm đến, sắp xếp tốt hoạt động mỗi ngày, bảo đảm tất cả mọi người đều không có ý kiến gì về kế hoạch. Chuẩn bị càng kỹ, phiền toái càng ít.\nThứ hai, vào các ngày lễ nên đặt sớm vé máy bay, khách sạn và các loại vé tham quan, nếu không rất khó đặt được.\nThứ ba, chuyển chuyến bay sẽ rẻ hơn bay thẳng. Lần này đi Tây Song Bản Nạp, chuyển chuyến ở Tây An, giá vé máy bay rẻ hơn bay thẳng hơn bốn mươi phần trăm. Tuy có hơi mệt, nhưng mệt thì mệt một chút vậy, bỏ ít tiền hơn để xem được nhiều nơi hơn, rất đáng, số tiền tiết kiệm được coi như là bao \"lì xì\" lớn cho chính mình.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "文章提到的第一条旅行经验是什么？",
+          "q_vn": "Kinh nghiệm du lịch thứ nhất được nhắc đến trong bài là gì?",
+          "a_cn": "是好计划是成功的一半，旅行前要了解目的地情况并安排好活动。",
+          "a_vn": "Là kế hoạch tốt là một nửa của thành công, trước khi đi phải tìm hiểu tình hình điểm đến và sắp xếp tốt hoạt động."
+        },
+        {
+          "q_cn": "为什么节假日要早点儿订票？",
+          "q_vn": "Vì sao vào ngày lễ cần đặt vé sớm?",
+          "a_cn": "因为节假日出行的人很多，不早点儿订很难订到机票、酒店和门票。",
+          "a_vn": "Vì vào ngày lễ nhiều người đi du lịch, không đặt sớm thì rất khó đặt được vé máy bay, khách sạn và vé tham quan."
+        },
+        {
+          "q_cn": "他们这次去西双版纳为什么选择转机？",
+          "q_vn": "Vì sao lần này đi Tây Song Bản Nạp họ chọn chuyển chuyến bay?",
+          "a_cn": "因为转机比直飞便宜了百分之四十多，虽然累一点儿，但很值得。",
+          "a_vn": "Vì chuyển chuyến rẻ hơn bay thẳng hơn bốn mươi phần trăm, tuy có mệt một chút nhưng rất đáng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "王一飞常对她的学生说：\"读万卷书，行万里路。你们要是想多了解中国，就不能只通过读书，还要多出门旅行，否则只能认识课本里的中国。\"",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "旅行，不仅能看到自然美景，还能近距离感受不同的历史文化。比如，白家月等人想了解少数民族泼水节，就去了西双版纳。泼水节上，导游向他们解释说，被泼的水越多，新的一年就会越健康、幸福。安妮喜欢唐诗，就来到了西安，在那里遇到身穿唐装的\"对诗人\"，对诗人说上句，游客就能流利地说出下句。安妮觉得在西安，唐诗活了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "虽然已经去了很多地方，但是白家月他们觉得还不够。他们也认为，美丽中国，不只是在书中，更是在脚下。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi thường nói với học sinh của mình: \"Đọc vạn cuốn sách, đi vạn dặm đường. Nếu các em muốn hiểu thêm về Trung Quốc, thì không thể chỉ thông qua đọc sách, mà còn phải đi du lịch nhiều hơn, nếu không thì chỉ có thể biết đến Trung Quốc trong sách giáo khoa.\"\nDu lịch không chỉ giúp nhìn thấy cảnh đẹp tự nhiên, mà còn có thể cảm nhận gần hơn các nền văn hóa lịch sử khác nhau. Ví dụ, Bạch Gia Nguyệt và mọi người muốn tìm hiểu Lễ hội té nước của dân tộc thiểu số, nên đã đến Tây Song Bản Nạp. Tại Lễ hội té nước, hướng dẫn viên giải thích với họ rằng, bị té càng nhiều nước thì năm mới sẽ càng khỏe mạnh, hạnh phúc. Anni thích thơ Đường, nên đã đến Tây An, ở đó gặp \"người đối thơ\" mặc trang phục nhà Đường, người đối thơ nói câu trước, du khách có thể đối lại câu sau một cách lưu loát. Anni cảm thấy ở Tây An, thơ Đường như sống lại.\nTuy đã đi nhiều nơi, nhưng Bạch Gia Nguyệt và mọi người vẫn cảm thấy chưa đủ. Họ cũng cho rằng, Trung Quốc tươi đẹp không chỉ ở trong sách, mà còn ở dưới chân mình.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "王一飞常对学生说什么道理？",
+          "q_vn": "Vương Nhất Phi thường nói với học sinh đạo lý gì?",
+          "a_cn": "她常说\"读万卷书，行万里路\"，要多出门旅行才能真正了解中国。",
+          "a_vn": "Bà thường nói \"đọc vạn cuốn sách, đi vạn dặm đường\", phải đi du lịch nhiều mới thực sự hiểu được Trung Quốc."
+        },
+        {
+          "q_cn": "在泼水节上，导游解释了什么？",
+          "q_vn": "Tại Lễ hội té nước, hướng dẫn viên đã giải thích điều gì?",
+          "a_cn": "导游解释说，被泼的水越多，新的一年就会越健康、幸福。",
+          "a_vn": "Hướng dẫn viên giải thích rằng, bị té càng nhiều nước thì năm mới sẽ càng khỏe mạnh, hạnh phúc."
+        },
+        {
+          "q_cn": "安妮在西安有什么特别的体验？",
+          "q_vn": "Anni có trải nghiệm đặc biệt gì ở Tây An?",
+          "a_cn": "她遇到了身穿唐装的对诗人，和对诗人对诗，觉得唐诗活了。",
+          "a_vn": "Cô gặp người đối thơ mặc trang phục nhà Đường, đối thơ cùng người đó, cảm thấy thơ Đường như sống lại."
+        }
+      ]
+    }
+  ]
+}

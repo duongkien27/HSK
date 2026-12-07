@@ -1,0 +1,1266 @@
+{
+  "vocab": [
+    {
+      "hanzi": "路过",
+      "pinyin": "lùguò",
+      "pos": "dgt.",
+      "vn": "đi qua",
+      "examples": [
+        {
+          "cn": "我路过你家的时候看到你在门口。",
+          "pinyin": "Wǒ lùguò nǐ jiā de shíhou kàndào nǐ zài ménkǒu.",
+          "vn": "Lúc đi qua nhà bạn tôi thấy bạn đứng ở cửa."
+        },
+        {
+          "cn": "他每天上班都会路过这家咖啡店。",
+          "pinyin": "Tā měitiān shàngbān dōu huì lùguò zhè jiā kāfēidiàn.",
+          "vn": "Ngày nào đi làm anh ấy cũng đi qua tiệm cà phê này."
+        },
+        {
+          "cn": "路过超市的时候帮我买瓶水吧。",
+          "pinyin": "Lùguò chāoshì de shíhou bāng wǒ mǎi píng shuǐ ba.",
+          "vn": "Khi đi qua siêu thị thì mua giúp mình chai nước nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "趟",
+      "pinyin": "tàng",
+      "pos": "lượng.",
+      "vn": "lượt, chuyến",
+      "examples": [
+        {
+          "cn": "我今天要去一趟医院。",
+          "pinyin": "Wǒ jīntiān yào qù yí tàng yīyuàn.",
+          "vn": "Hôm nay tôi phải đi bệnh viện một chuyến."
+        },
+        {
+          "cn": "他下午要去一趟银行。",
+          "pinyin": "Tā xiàwǔ yào qù yí tàng yínháng.",
+          "vn": "Chiều nay anh ấy phải đi ngân hàng một chuyến."
+        },
+        {
+          "cn": "我每周都去一趟健身房。",
+          "pinyin": "Wǒ měi zhōu dōu qù yí tàng jiànshēnfáng.",
+          "vn": "Mỗi tuần tôi đều đi phòng gym một lần."
+        }
+      ]
+    },
+    {
+      "hanzi": "健身房",
+      "pinyin": "jiànshēnfáng",
+      "pos": "dt.",
+      "vn": "phòng tập gym",
+      "examples": [
+        {
+          "cn": "这个健身房设备很全。",
+          "pinyin": "Zhège jiànshēnfáng shèbèi hěn quán.",
+          "vn": "Phòng gym này trang thiết bị rất đầy đủ."
+        },
+        {
+          "cn": "他下班后常去健身房锻炼。",
+          "pinyin": "Tā xiàbān hòu cháng qù jiànshēnfáng duànliàn.",
+          "vn": "Sau khi tan làm anh ấy thường đến phòng gym rèn luyện."
+        },
+        {
+          "cn": "小区附近新开了一家健身房。",
+          "pinyin": "Xiǎoqū fùjìn xīn kāi le yì jiā jiànshēnfáng.",
+          "vn": "Gần khu dân cư mới mở một phòng gym."
+        }
+      ]
+    },
+    {
+      "hanzi": "健身",
+      "pinyin": "jiànshēn",
+      "pos": "dgt.",
+      "vn": "tập luyện thể hình, giữ gìn sức khỏe",
+      "examples": [
+        {
+          "cn": "他每天都会健身一个小时。",
+          "pinyin": "Tā měitiān dōu huì jiànshēn yí ge xiǎoshí.",
+          "vn": "Ngày nào anh ấy cũng tập gym một giờ."
+        },
+        {
+          "cn": "健身可以让身体更结实。",
+          "pinyin": "Jiànshēn kěyǐ ràng shēntǐ gèng jiēshi.",
+          "vn": "Tập thể hình có thể giúp cơ thể khỏe mạnh hơn."
+        },
+        {
+          "cn": "她最近开始健身了。",
+          "pinyin": "Tā zuìjìn kāishǐ jiànshēn le.",
+          "vn": "Gần đây cô ấy bắt đầu tập gym."
+        }
+      ]
+    },
+    {
+      "hanzi": "体重",
+      "pinyin": "tǐzhòng",
+      "pos": "dt.",
+      "vn": "thể trọng, cân nặng",
+      "examples": [
+        {
+          "cn": "他最近体重增加了不少。",
+          "pinyin": "Tā zuìjìn tǐzhòng zēngjiā le bùshǎo.",
+          "vn": "Gần đây cân nặng của anh ấy tăng lên khá nhiều."
+        },
+        {
+          "cn": "我想通过运动控制体重。",
+          "pinyin": "Wǒ xiǎng tōngguò yùndòng kòngzhì tǐzhòng.",
+          "vn": "Tôi muốn kiểm soát cân nặng thông qua vận động."
+        },
+        {
+          "cn": "你最近体重有变化吗？",
+          "pinyin": "Nǐ zuìjìn tǐzhòng yǒu biànhuà ma?",
+          "vn": "Gần đây cân nặng của bạn có thay đổi không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "会员",
+      "pinyin": "huìyuán",
+      "pos": "dt.",
+      "vn": "hội viên, thành viên",
+      "examples": [
+        {
+          "cn": "我办了一张健身房的会员卡。",
+          "pinyin": "Wǒ bàn le yì zhāng jiànshēnfáng de huìyuán kǎ.",
+          "vn": "Tôi đã làm một thẻ hội viên phòng gym."
+        },
+        {
+          "cn": "会员可以享受打折优惠。",
+          "pinyin": "Huìyuán kěyǐ xiǎngshòu dǎzhé yōuhuì.",
+          "vn": "Hội viên có thể được ưu đãi giảm giá."
+        },
+        {
+          "cn": "这家店的会员越来越多了。",
+          "pinyin": "Zhè jiā diàn de huìyuán yuè lái yuè duō le.",
+          "vn": "Hội viên của cửa hàng này ngày càng nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "饼干",
+      "pinyin": "bǐnggān",
+      "pos": "dt.",
+      "vn": "bánh quy",
+      "examples": [
+        {
+          "cn": "我包里有几块饼干。",
+          "pinyin": "Wǒ bāo lǐ yǒu jǐ kuài bǐnggān.",
+          "vn": "Trong túi tôi có vài cái bánh quy."
+        },
+        {
+          "cn": "这种饼干味道不错。",
+          "pinyin": "Zhè zhǒng bǐnggān wèidào búcuò.",
+          "vn": "Loại bánh quy này vị khá ngon."
+        },
+        {
+          "cn": "运动前吃点儿饼干补充体力。",
+          "pinyin": "Yùndòng qián chī diǎnr bǐnggān bǔchōng tǐlì.",
+          "vn": "Trước khi vận động ăn chút bánh quy để bổ sung thể lực."
+        }
+      ]
+    },
+    {
+      "hanzi": "酸奶",
+      "pinyin": "suānnǎi",
+      "pos": "dt.",
+      "vn": "sữa chua",
+      "examples": [
+        {
+          "cn": "我每天早上都喝一杯酸奶。",
+          "pinyin": "Wǒ měitiān zǎoshang dōu hē yì bēi suānnǎi.",
+          "vn": "Mỗi sáng tôi đều uống một cốc sữa chua."
+        },
+        {
+          "cn": "这个牌子的酸奶很好喝。",
+          "pinyin": "Zhège páizi de suānnǎi hěn hǎohē.",
+          "vn": "Sữa chua của hãng này rất ngon."
+        },
+        {
+          "cn": "健身后喝点酸奶对身体好。",
+          "pinyin": "Jiànshēn hòu hē diǎn suānnǎi duì shēntǐ hǎo.",
+          "vn": "Sau khi tập gym uống chút sữa chua tốt cho cơ thể."
+        }
+      ]
+    },
+    {
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "pos": "dt.",
+      "vn": "nước ép quả",
+      "examples": [
+        {
+          "cn": "她喜欢喝新鲜的果汁。",
+          "pinyin": "Tā xǐhuan hē xīnxiān de guǒzhī.",
+          "vn": "Cô ấy thích uống nước ép quả tươi."
+        },
+        {
+          "cn": "我带了一瓶果汁。",
+          "pinyin": "Wǒ dài le yì píng guǒzhī.",
+          "vn": "Tôi đã mang theo một chai nước ép."
+        },
+        {
+          "cn": "这家店的果汁很新鲜。",
+          "pinyin": "Zhè jiā diàn de guǒzhī hěn xīnxiān.",
+          "vn": "Nước ép quả của cửa hàng này rất tươi."
+        }
+      ]
+    },
+    {
+      "hanzi": "教练",
+      "pinyin": "jiàoliàn",
+      "pos": "dt.",
+      "vn": "huấn luyện viên",
+      "examples": [
+        {
+          "cn": "健身房的教练很专业。",
+          "pinyin": "Jiànshēnfáng de jiàoliàn hěn zhuānyè.",
+          "vn": "Huấn luyện viên của phòng gym rất chuyên nghiệp."
+        },
+        {
+          "cn": "教练教了我们很多动作。",
+          "pinyin": "Jiàoliàn jiāo le wǒmen hěn duō dòngzuò.",
+          "vn": "Huấn luyện viên đã dạy chúng tôi nhiều động tác."
+        },
+        {
+          "cn": "他想当一名篮球教练。",
+          "pinyin": "Tā xiǎng dāng yì míng lánqiú jiàoliàn.",
+          "vn": "Anh ấy muốn trở thành một huấn luyện viên bóng rổ."
+        }
+      ]
+    },
+    {
+      "hanzi": "动作",
+      "pinyin": "dòngzuò",
+      "pos": "dt.",
+      "vn": "động tác",
+      "examples": [
+        {
+          "cn": "这个动作需要多练习才能标准。",
+          "pinyin": "Zhège dòngzuò xūyào duō liànxí cái néng biāozhǔn.",
+          "vn": "Động tác này cần luyện tập nhiều mới chuẩn được."
+        },
+        {
+          "cn": "教练把每个动作都讲得很清楚。",
+          "pinyin": "Jiàoliàn bǎ měi ge dòngzuò dōu jiǎng de hěn qīngchu.",
+          "vn": "Huấn luyện viên giảng giải rất rõ từng động tác."
+        },
+        {
+          "cn": "她的动作做得非常标准。",
+          "pinyin": "Tā de dòngzuò zuò de fēicháng biāozhǔn.",
+          "vn": "Động tác của cô ấy làm rất chuẩn."
+        }
+      ]
+    },
+    {
+      "hanzi": "科学",
+      "pinyin": "kēxué",
+      "pos": "tt./dt.",
+      "vn": "khoa học",
+      "examples": [
+        {
+          "cn": "锻炼身体要讲科学。",
+          "pinyin": "Duànliàn shēntǐ yào jiǎng kēxué.",
+          "vn": "Rèn luyện thân thể phải khoa học."
+        },
+        {
+          "cn": "他是一位科学家。",
+          "pinyin": "Tā shì yí wèi kēxuéjiā.",
+          "vn": "Ông ấy là một nhà khoa học."
+        },
+        {
+          "cn": "这种饮食方式不太科学。",
+          "pinyin": "Zhè zhǒng yǐnshí fāngshì bú tài kēxué.",
+          "vn": "Phương thức ăn uống này không khoa học lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "受伤",
+      "pinyin": "shòushāng",
+      "pos": "dgt.",
+      "vn": "bị thương",
+      "examples": [
+        {
+          "cn": "他打球的时候受伤了。",
+          "pinyin": "Tā dǎqiú de shíhou shòushāng le.",
+          "vn": "Anh ấy bị thương khi đang chơi bóng."
+        },
+        {
+          "cn": "运动前要热身，不然容易受伤。",
+          "pinyin": "Yùndòng qián yào rèshēn, bùrán róngyì shòushāng.",
+          "vn": "Trước khi vận động phải khởi động, không thì dễ bị thương."
+        },
+        {
+          "cn": "他受伤后一直在休养。",
+          "pinyin": "Tā shòushāng hòu yìzhí zài xiūyǎng.",
+          "vn": "Sau khi bị thương anh ấy vẫn đang nghỉ dưỡng."
+        }
+      ]
+    },
+    {
+      "hanzi": "操场",
+      "pinyin": "cāochǎng",
+      "pos": "dt.",
+      "vn": "sân vận động, sân tập",
+      "examples": [
+        {
+          "cn": "同学们在操场上跑步。",
+          "pinyin": "Tóngxuémen zài cāochǎng shang pǎobù.",
+          "vn": "Các bạn học sinh đang chạy bộ trên sân vận động."
+        },
+        {
+          "cn": "学校的操场很大。",
+          "pinyin": "Xuéxiào de cāochǎng hěn dà.",
+          "vn": "Sân vận động của trường rất rộng."
+        },
+        {
+          "cn": "晚饭后他常去操场散步。",
+          "pinyin": "Wǎnfàn hòu tā cháng qù cāochǎng sànbù.",
+          "vn": "Sau bữa tối anh ấy thường đi dạo ở sân vận động."
+        }
+      ]
+    },
+    {
+      "hanzi": "其中",
+      "pinyin": "qízhōng",
+      "pos": "dt.",
+      "vn": "trong đó",
+      "examples": [
+        {
+          "cn": "这些学生中，其中一半是女生。",
+          "pinyin": "Zhèxiē xuésheng zhōng, qízhōng yíbàn shì nǚshēng.",
+          "vn": "Trong số các học sinh này, một nửa là học sinh nữ."
+        },
+        {
+          "cn": "很多人喜欢运动，杨同乐就是其中之一。",
+          "pinyin": "Hěn duō rén xǐhuan yùndòng, Yáng Tónglè jiùshì qízhōng zhī yī.",
+          "vn": "Nhiều người thích vận động, Dương Đồng Lạc là một trong số đó."
+        },
+        {
+          "cn": "这几本书里，其中一本很有意思。",
+          "pinyin": "Zhè jǐ běn shū lǐ, qízhōng yì běn hěn yǒuyìsi.",
+          "vn": "Trong mấy cuốn sách này, một cuốn rất thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "pos": "trợ.",
+      "vn": "của (trợ từ chỉ sở hữu)",
+      "examples": [
+        {
+          "cn": "这是我最喜欢的运动之一。",
+          "pinyin": "Zhè shì wǒ zuì xǐhuan de yùndòng zhī yī.",
+          "vn": "Đây là một trong những môn thể thao tôi thích nhất."
+        },
+        {
+          "cn": "长城是中国有名的建筑之一。",
+          "pinyin": "Chángchéng shì Zhōngguó yǒumíng de jiànzhù zhī yī.",
+          "vn": "Trường Thành là một trong những công trình nổi tiếng của Trung Quốc."
+        },
+        {
+          "cn": "健康是人生最重要的事之一。",
+          "pinyin": "Jiànkāng shì rénshēng zuì zhòngyào de shì zhī yī.",
+          "vn": "Sức khỏe là một trong những việc quan trọng nhất của đời người."
+        }
+      ]
+    },
+    {
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "pos": "tt./dt.",
+      "vn": "nổi tiếng, hot; lửa",
+      "examples": [
+        {
+          "cn": "这家健身房最近特别火。",
+          "pinyin": "Zhè jiā jiànshēnfáng zuìjìn tèbié huǒ.",
+          "vn": "Phòng gym này gần đây rất hot."
+        },
+        {
+          "cn": "这首歌火了很长时间。",
+          "pinyin": "Zhè shǒu gē huǒ le hěn cháng shíjiān.",
+          "vn": "Bài hát này nổi tiếng trong thời gian dài."
+        },
+        {
+          "cn": "厨房里着火了，大家都跑出来了。",
+          "pinyin": "Chúfáng lǐ zháohuǒ le, dàjiā dōu pǎo chūlái le.",
+          "vn": "Nhà bếp bị cháy, mọi người đều chạy ra ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "好处",
+      "pinyin": "hǎochù",
+      "pos": "dt.",
+      "vn": "lợi ích, điểm tốt",
+      "examples": [
+        {
+          "cn": "运动对身体有很多好处。",
+          "pinyin": "Yùndòng duì shēntǐ yǒu hěn duō hǎochù.",
+          "vn": "Vận động có nhiều lợi ích cho sức khỏe."
+        },
+        {
+          "cn": "早睡早起的好处很多。",
+          "pinyin": "Zǎoshuì zǎoqǐ de hǎochù hěn duō.",
+          "vn": "Ngủ sớm dậy sớm có nhiều lợi ích."
+        },
+        {
+          "cn": "这个方法有什么好处？",
+          "pinyin": "Zhège fāngfǎ yǒu shénme hǎochù?",
+          "vn": "Phương pháp này có lợi ích gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "pos": "dt.",
+      "vn": "thiết bị",
+      "examples": [
+        {
+          "cn": "这家健身房的设备很全。",
+          "pinyin": "Zhè jiā jiànshēnfáng de shèbèi hěn quán.",
+          "vn": "Thiết bị của phòng gym này rất đầy đủ."
+        },
+        {
+          "cn": "公司新买了一批设备。",
+          "pinyin": "Gōngsī xīn mǎi le yì pī shèbèi.",
+          "vn": "Công ty mới mua một loạt thiết bị."
+        },
+        {
+          "cn": "这些设备需要定期检查。",
+          "pinyin": "Zhèxiē shèbèi xūyào dìngqī jiǎnchá.",
+          "vn": "Những thiết bị này cần được kiểm tra định kỳ."
+        }
+      ]
+    },
+    {
+      "hanzi": "全身",
+      "pinyin": "quánshēn",
+      "pos": "dt.",
+      "vn": "toàn thân",
+      "examples": [
+        {
+          "cn": "游泳可以锻炼全身。",
+          "pinyin": "Yóuyǒng kěyǐ duànliàn quánshēn.",
+          "vn": "Bơi lội có thể rèn luyện toàn thân."
+        },
+        {
+          "cn": "运动后他全身都很累。",
+          "pinyin": "Yùndòng hòu tā quánshēn dōu hěn lèi.",
+          "vn": "Sau khi vận động toàn thân anh ấy đều mệt."
+        },
+        {
+          "cn": "这项运动能让全身都得到锻炼。",
+          "pinyin": "Zhè xiàng yùndòng néng ràng quánshēn dōu dédào duànliàn.",
+          "vn": "Môn thể thao này có thể giúp toàn thân được rèn luyện."
+        }
+      ]
+    },
+    {
+      "hanzi": "准确",
+      "pinyin": "zhǔnquè",
+      "pos": "tt.",
+      "vn": "chính xác",
+      "examples": [
+        {
+          "cn": "他发音很准确。",
+          "pinyin": "Tā fāyīn hěn zhǔnquè.",
+          "vn": "Anh ấy phát âm rất chính xác."
+        },
+        {
+          "cn": "教练帮助我把动作做得更准确。",
+          "pinyin": "Jiàoliàn bāngzhù wǒ bǎ dòngzuò zuò de gèng zhǔnquè.",
+          "vn": "Huấn luyện viên giúp tôi làm động tác chính xác hơn."
+        },
+        {
+          "cn": "这个数字不太准确。",
+          "pinyin": "Zhège shùzì bú tài zhǔnquè.",
+          "vn": "Con số này không chính xác lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "仅仅",
+      "pinyin": "jǐnjǐn",
+      "pos": "phó.",
+      "vn": "chỉ, chỉ vừa",
+      "examples": [
+        {
+          "cn": "仅仅一个月，他就瘦了很多。",
+          "pinyin": "Jǐnjǐn yí ge yuè, tā jiù shòu le hěn duō.",
+          "vn": "Chỉ trong một tháng, anh ấy đã giảm cân khá nhiều."
+        },
+        {
+          "cn": "这件事仅仅是开始。",
+          "pinyin": "Zhè jiàn shì jǐnjǐn shì kāishǐ.",
+          "vn": "Việc này chỉ mới là bắt đầu."
+        },
+        {
+          "cn": "他仅仅用了十分钟就完成了。",
+          "pinyin": "Tā jǐnjǐn yòng le shí fēnzhōng jiù wánchéng le.",
+          "vn": "Anh ấy chỉ dùng mười phút là hoàn thành."
+        }
+      ]
+    },
+    {
+      "hanzi": "表扬",
+      "pinyin": "biǎoyáng",
+      "pos": "dgt.",
+      "vn": "khen ngợi",
+      "examples": [
+        {
+          "cn": "老师表扬了他的进步。",
+          "pinyin": "Lǎoshī biǎoyáng le tā de jìnbù.",
+          "vn": "Giáo viên đã khen ngợi sự tiến bộ của anh ấy."
+        },
+        {
+          "cn": "教练表扬了我们这周的表现。",
+          "pinyin": "Jiàoliàn biǎoyáng le wǒmen zhè zhōu de biǎoxiàn.",
+          "vn": "Huấn luyện viên đã khen ngợi biểu hiện của chúng tôi tuần này."
+        },
+        {
+          "cn": "他因为认真工作受到了表扬。",
+          "pinyin": "Tā yīnwèi rènzhēn gōngzuò shòudào le biǎoyáng.",
+          "vn": "Anh ấy được khen ngợi vì làm việc nghiêm túc."
+        }
+      ]
+    },
+    {
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "pos": "dgt./tt.",
+      "vn": "tiến bộ",
+      "examples": [
+        {
+          "cn": "他的中文进步很快。",
+          "pinyin": "Tā de Zhōngwén jìnbù hěn kuài.",
+          "vn": "Tiếng Trung của anh ấy tiến bộ rất nhanh."
+        },
+        {
+          "cn": "坚持锻炼让他取得了很大的进步。",
+          "pinyin": "Jiānchí duànliàn ràng tā qǔdé le hěn dà de jìnbù.",
+          "vn": "Kiên trì rèn luyện giúp anh ấy có tiến bộ lớn."
+        },
+        {
+          "cn": "这是一个很进步的想法。",
+          "pinyin": "Zhè shì yí ge hěn jìnbù de xiǎngfǎ.",
+          "vn": "Đây là một ý tưởng rất tiến bộ."
+        }
+      ]
+    },
+    {
+      "hanzi": "鼓励",
+      "pinyin": "gǔlì",
+      "pos": "dgt.",
+      "vn": "khuyến khích, động viên",
+      "examples": [
+        {
+          "cn": "教练鼓励我们坚持下去。",
+          "pinyin": "Jiàoliàn gǔlì wǒmen jiānchí xiàqù.",
+          "vn": "Huấn luyện viên động viên chúng tôi kiên trì tiếp tục."
+        },
+        {
+          "cn": "父母一直鼓励他追求自己的梦想。",
+          "pinyin": "Fùmǔ yìzhí gǔlì tā zhuīqiú zìjǐ de mèngxiǎng.",
+          "vn": "Cha mẹ luôn khuyến khích anh ấy theo đuổi ước mơ của mình."
+        },
+        {
+          "cn": "老师鼓励学生多提问。",
+          "pinyin": "Lǎoshī gǔlì xuésheng duō tíwèn.",
+          "vn": "Giáo viên khuyến khích học sinh đặt nhiều câu hỏi."
+        }
+      ]
+    },
+    {
+      "hanzi": "帅",
+      "pinyin": "shuài",
+      "pos": "tt.",
+      "vn": "đẹp trai, phong độ",
+      "examples": [
+        {
+          "cn": "他穿西装很帅。",
+          "pinyin": "Tā chuān xīzhuāng hěn shuài.",
+          "vn": "Anh ấy mặc vest rất đẹp trai."
+        },
+        {
+          "cn": "坚持健身让他看起来更帅了。",
+          "pinyin": "Jiānchí jiànshēn ràng tā kàn qǐlái gèng shuài le.",
+          "vn": "Kiên trì tập gym khiến anh ấy trông đẹp trai hơn."
+        },
+        {
+          "cn": "这个动作做得真帅。",
+          "pinyin": "Zhège dòngzuò zuò de zhēn shuài.",
+          "vn": "Động tác này làm thật đẹp mắt."
+        }
+      ]
+    },
+    {
+      "hanzi": "乒乓球",
+      "pinyin": "pīngpāngqiú",
+      "pos": "dt.",
+      "vn": "bóng bàn",
+      "examples": [
+        {
+          "cn": "他每周都打乒乓球。",
+          "pinyin": "Tā měi zhōu dōu dǎ pīngpāngqiú.",
+          "vn": "Hàng tuần anh ấy đều chơi bóng bàn."
+        },
+        {
+          "cn": "乒乓球是中国很受欢迎的运动。",
+          "pinyin": "Pīngpāngqiú shì Zhōngguó hěn shòu huānyíng de yùndòng.",
+          "vn": "Bóng bàn là môn thể thao rất được yêu thích ở Trung Quốc."
+        },
+        {
+          "cn": "我们学校有乒乓球队。",
+          "pinyin": "Wǒmen xuéxiào yǒu pīngpāngqiú duì.",
+          "vn": "Trường chúng tôi có đội bóng bàn."
+        }
+      ]
+    },
+    {
+      "hanzi": "队",
+      "pinyin": "duì",
+      "pos": "dt.",
+      "vn": "đội",
+      "examples": [
+        {
+          "cn": "他是校队的一名队员。",
+          "pinyin": "Tā shì xiàoduì de yì míng duìyuán.",
+          "vn": "Anh ấy là một thành viên của đội trường."
+        },
+        {
+          "cn": "中国乒乓球队非常有名。",
+          "pinyin": "Zhōngguó pīngpāngqiú duì fēicháng yǒumíng.",
+          "vn": "Đội bóng bàn Trung Quốc rất nổi tiếng."
+        },
+        {
+          "cn": "我们队赢了这场比赛。",
+          "pinyin": "Wǒmen duì yíng le zhè chǎng bǐsài.",
+          "vn": "Đội chúng tôi đã thắng trận đấu này."
+        }
+      ]
+    },
+    {
+      "hanzi": "项",
+      "pinyin": "xiàng",
+      "pos": "lượng.",
+      "vn": "hạng mục, mục",
+      "examples": [
+        {
+          "cn": "这次比赛有十个项目。",
+          "pinyin": "Zhè cì bǐsài yǒu shí ge xiàngmù.",
+          "vn": "Cuộc thi lần này có mười hạng mục."
+        },
+        {
+          "cn": "他擅长很多项运动。",
+          "pinyin": "Tā shàncháng hěn duō xiàng yùndòng.",
+          "vn": "Anh ấy giỏi nhiều môn thể thao."
+        },
+        {
+          "cn": "这是一项重要的工作。",
+          "pinyin": "Zhè shì yì xiàng zhòngyào de gōngzuò.",
+          "vn": "Đây là một công việc quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "赢得",
+      "pinyin": "yíngdé",
+      "pos": "dgt.",
+      "vn": "giành được",
+      "examples": [
+        {
+          "cn": "他们赢得了这次比赛的冠军。",
+          "pinyin": "Tāmen yíngdé le zhè cì bǐsài de guànjūn.",
+          "vn": "Họ đã giành được quán quân của cuộc thi lần này."
+        },
+        {
+          "cn": "他的努力赢得了大家的尊重。",
+          "pinyin": "Tā de nǔlì yíngdé le dàjiā de zūnzhòng.",
+          "vn": "Sự nỗ lực của anh ấy đã giành được sự tôn trọng của mọi người."
+        },
+        {
+          "cn": "这个产品赢得了很多顾客的喜爱。",
+          "pinyin": "Zhège chǎnpǐn yíngdé le hěn duō gùkè de xǐ'ài.",
+          "vn": "Sản phẩm này đã giành được sự yêu thích của nhiều khách hàng."
+        }
+      ]
+    },
+    {
+      "hanzi": "叫作",
+      "pinyin": "jiàozuò",
+      "pos": "dgt.",
+      "vn": "được gọi là",
+      "examples": [
+        {
+          "cn": "中国乒乓球队被叫作\"梦之队\"。",
+          "pinyin": "Zhōngguó pīngpāngqiú duì bèi jiàozuò \"Mèng Zhī Duì\".",
+          "vn": "Đội bóng bàn Trung Quốc được gọi là \"Đội của những giấc mơ\"."
+        },
+        {
+          "cn": "这种花叫作玫瑰。",
+          "pinyin": "Zhè zhǒng huā jiàozuò méiguī.",
+          "vn": "Loại hoa này được gọi là hoa hồng."
+        },
+        {
+          "cn": "他的这种做法叫作坚持不懈。",
+          "pinyin": "Tā de zhè zhǒng zuòfǎ jiàozuò jiānchí búxiè.",
+          "vn": "Cách làm này của anh ấy được gọi là sự kiên trì không ngừng."
+        }
+      ]
+    },
+    {
+      "hanzi": "梦",
+      "pinyin": "mèng",
+      "pos": "dt./dgt.",
+      "vn": "mơ, giấc mơ",
+      "examples": [
+        {
+          "cn": "他昨晚做了一个有趣的梦。",
+          "pinyin": "Tā zuówǎn zuò le yí ge yǒuqù de mèng.",
+          "vn": "Tối qua anh ấy đã có một giấc mơ thú vị."
+        },
+        {
+          "cn": "每个人都有自己的梦。",
+          "pinyin": "Měi ge rén dōu yǒu zìjǐ de mèng.",
+          "vn": "Mỗi người đều có giấc mơ của riêng mình."
+        },
+        {
+          "cn": "我梦见自己去了北京。",
+          "pinyin": "Wǒ mèng jiàn zìjǐ qù le Běijīng.",
+          "vn": "Tôi mơ thấy mình đã đến Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "不断",
+      "pinyin": "búduàn",
+      "pos": "phó./dgt.",
+      "vn": "không ngừng",
+      "examples": [
+        {
+          "cn": "他不断努力，终于取得了成功。",
+          "pinyin": "Tā búduàn nǔlì, zhōngyú qǔdé le chénggōng.",
+          "vn": "Anh ấy không ngừng cố gắng, cuối cùng đã thành công."
+        },
+        {
+          "cn": "队员们不断进行严格的训练。",
+          "pinyin": "Duìyuánmen búduàn jìnxíng yángé de xùnliàn.",
+          "vn": "Các thành viên đội không ngừng tiến hành huấn luyện nghiêm khắc."
+        },
+        {
+          "cn": "科技在不断发展。",
+          "pinyin": "Kējì zài búduàn fāzhǎn.",
+          "vn": "Khoa học công nghệ không ngừng phát triển."
+        }
+      ]
+    },
+    {
+      "hanzi": "队员",
+      "pinyin": "duìyuán",
+      "pos": "dt.",
+      "vn": "thành viên đội",
+      "examples": [
+        {
+          "cn": "每个队员都很努力。",
+          "pinyin": "Měi ge duìyuán dōu hěn nǔlì.",
+          "vn": "Mỗi thành viên trong đội đều rất cố gắng."
+        },
+        {
+          "cn": "他是球队里最年轻的队员。",
+          "pinyin": "Tā shì qiúduì lǐ zuì niánqīng de duìyuán.",
+          "vn": "Anh ấy là thành viên trẻ nhất trong đội."
+        },
+        {
+          "cn": "队员们每天都要训练。",
+          "pinyin": "Duìyuánmen měitiān dōu yào xùnliàn.",
+          "vn": "Các thành viên đội ngày nào cũng phải tập luyện."
+        }
+      ]
+    },
+    {
+      "hanzi": "训练",
+      "pinyin": "xùnliàn",
+      "pos": "dgt.",
+      "vn": "huấn luyện, tập luyện",
+      "examples": [
+        {
+          "cn": "运动员每天都要训练。",
+          "pinyin": "Yùndòngyuán měitiān dōu yào xùnliàn.",
+          "vn": "Vận động viên ngày nào cũng phải tập luyện."
+        },
+        {
+          "cn": "这是一次很严格的训练。",
+          "pinyin": "Zhè shì yí cì hěn yángé de xùnliàn.",
+          "vn": "Đây là một lần tập luyện rất nghiêm khắc."
+        },
+        {
+          "cn": "教练安排了新的训练计划。",
+          "pinyin": "Jiàoliàn ānpái le xīn de xùnliàn jìhuà.",
+          "vn": "Huấn luyện viên đã sắp xếp kế hoạch tập luyện mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "球队",
+      "pinyin": "qiúduì",
+      "pos": "dt.",
+      "vn": "đội bóng",
+      "examples": [
+        {
+          "cn": "这支球队很有实力。",
+          "pinyin": "Zhè zhī qiúduì hěn yǒu shílì.",
+          "vn": "Đội bóng này rất có thực lực."
+        },
+        {
+          "cn": "他是这支球队的队长。",
+          "pinyin": "Tā shì zhè zhī qiúduì de duìzhǎng.",
+          "vn": "Anh ấy là đội trưởng của đội bóng này."
+        },
+        {
+          "cn": "球队赢得了很多球迷的喜爱。",
+          "pinyin": "Qiúduì yíngdé le hěn duō qiúmí de xǐ'ài.",
+          "vn": "Đội bóng đã giành được sự yêu thích của nhiều người hâm mộ."
+        }
+      ]
+    },
+    {
+      "hanzi": "球迷",
+      "pinyin": "qiúmí",
+      "pos": "dt.",
+      "vn": "người hâm mộ bóng",
+      "examples": [
+        {
+          "cn": "他是一名忠实的球迷。",
+          "pinyin": "Tā shì yì míng zhōngshí de qiúmí.",
+          "vn": "Anh ấy là một người hâm mộ trung thành."
+        },
+        {
+          "cn": "球迷们在现场为队员加油。",
+          "pinyin": "Qiúmímen zài xiànchǎng wèi duìyuán jiāyóu.",
+          "vn": "Các fan hâm mộ cổ vũ cho thành viên đội trực tiếp tại sân."
+        },
+        {
+          "cn": "这支球队有很多球迷。",
+          "pinyin": "Zhè zhī qiúduì yǒu hěn duō qiúmí.",
+          "vn": "Đội bóng này có rất nhiều người hâm mộ."
+        }
+      ]
+    },
+    {
+      "hanzi": "梦想",
+      "pinyin": "mèngxiǎng",
+      "pos": "dt./dgt.",
+      "vn": "mơ ước, lý tưởng",
+      "examples": [
+        {
+          "cn": "他的梦想是成为一名运动员。",
+          "pinyin": "Tā de mèngxiǎng shì chéngwéi yì míng yùndòngyuán.",
+          "vn": "Mơ ước của anh ấy là trở thành một vận động viên."
+        },
+        {
+          "cn": "每个人都应该有自己的梦想。",
+          "pinyin": "Měi ge rén dōu yīnggāi yǒu zìjǐ de mèngxiǎng.",
+          "vn": "Mỗi người đều nên có mơ ước riêng của mình."
+        },
+        {
+          "cn": "他一直梦想着去中国留学。",
+          "pinyin": "Tā yìzhí mèngxiǎng zhe qù Zhōngguó liúxué.",
+          "vn": "Anh ấy luôn mơ ước được đi du học Trung Quốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "大赛",
+      "pinyin": "dàsài",
+      "pos": "dt.",
+      "vn": "giải đấu lớn",
+      "examples": [
+        {
+          "cn": "他参加了世界大赛。",
+          "pinyin": "Tā cānjiā le shìjiè dàsài.",
+          "vn": "Anh ấy đã tham gia giải đấu lớn của thế giới."
+        },
+        {
+          "cn": "这是一场重要的大赛。",
+          "pinyin": "Zhè shì yì chǎng zhòngyào de dàsài.",
+          "vn": "Đây là một giải đấu lớn quan trọng."
+        },
+        {
+          "cn": "运动员们都希望能进入大赛。",
+          "pinyin": "Yùndòngyuánmen dōu xīwàng néng jìnrù dàsài.",
+          "vn": "Các vận động viên đều hy vọng có thể vào được giải đấu lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "pos": "dgt.",
+      "vn": "thắng",
+      "examples": [
+        {
+          "cn": "我们队赢了这场比赛。",
+          "pinyin": "Wǒmen duì yíng le zhè chǎng bǐsài.",
+          "vn": "Đội chúng tôi đã thắng trận đấu này."
+        },
+        {
+          "cn": "他想为球队赢下比赛。",
+          "pinyin": "Tā xiǎng wèi qiúduì yíng xià bǐsài.",
+          "vn": "Anh ấy muốn giành thắng lợi cho đội bóng."
+        },
+        {
+          "cn": "这次他终于赢了。",
+          "pinyin": "Zhè cì tā zhōngyú yíng le.",
+          "vn": "Lần này cuối cùng anh ấy đã thắng."
+        }
+      ]
+    },
+    {
+      "hanzi": "连",
+      "pinyin": "lián",
+      "pos": "giới.",
+      "vn": "ngay cả, liền",
+      "examples": [
+        {
+          "cn": "他连早饭都没吃就去上班了。",
+          "pinyin": "Tā lián zǎofàn dōu méi chī jiù qù shàngbān le.",
+          "vn": "Anh ấy ngay cả bữa sáng cũng chưa ăn đã đi làm rồi."
+        },
+        {
+          "cn": "连小孩子都喜欢打乒乓球。",
+          "pinyin": "Lián xiǎoháizi dōu xǐhuan dǎ pīngpāngqiú.",
+          "vn": "Ngay cả trẻ nhỏ cũng thích chơi bóng bàn."
+        },
+        {
+          "cn": "这件事连他自己也没想到。",
+          "pinyin": "Zhè jiàn shì lián tā zìjǐ yě méi xiǎngdào.",
+          "vn": "Việc này ngay cả bản thân anh ấy cũng không ngờ tới."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式 \"你×你的吧\"",
+      "explanation_vn": "Cấu trúc cố định \"你×你的吧\" biểu thị mỗi người làm việc của mình, không cần phải cùng làm một việc gì đó, thường dùng để từ chối một cách lịch sự. Công thức: 你 + ĐT + 你的 + 吧 (mỗi người làm việc của mình, không cần làm cùng nhau); mở rộng: 您 + V + 您的, 他们 + V + 他们的. Hai đại từ phải giống nhau (你...你的, 您...您的); thường dùng để từ chối lịch sự một lời mời hay đề nghị giúp đỡ. Động từ thường là động từ một âm tiết.",
+      "examples": [
+        {
+          "cn": "您走您的吧，我一会儿还要去一趟健身房。",
+          "pinyin": "",
+          "vn": "Bạn cứ đi đi, tôi chút nữa còn phải đi phòng gym một chuyến."
+        },
+        {
+          "cn": "你忙你的吧，我自己就能完成。",
+          "pinyin": "",
+          "vn": "Bạn cứ làm việc của bạn, tự tôi có thể hoàn thành được."
+        },
+        {
+          "cn": "你们玩你们的吧，我今天想在家休息。",
+          "pinyin": "",
+          "vn": "Các bạn cứ chơi đi, hôm nay tôi muốn ở nhà nghỉ ngơi."
+        },
+        {
+          "cn": "您走您的吧，我一会儿还要去一趟健身房。",
+          "pinyin": "Nín zǒu nín de ba, wǒ yíhuìr hái yào qù yí tàng jiànshēnfáng.",
+          "vn": "Bác cứ về trước đi ạ, lát nữa cháu còn phải ghé phòng tập một chuyến."
+        }
+      ]
+    },
+    {
+      "title": "固定短语 \"一A一B\"",
+      "explanation_vn": "Cụm từ cố định \"一A一B\" biểu thị sự đối xứng hoặc hai phương diện của một tình huống, trong đó A và B là các từ đơn âm tiết. Công thức: 一 + A + 一 + B (A, B là từ một âm tiết); hai dạng: (1) A, B đối xứng/trái nghĩa, diễn tả hai mặt đối xứng (一来一回, 一问一答, 一大一小, 一长一短); (2) A, B cùng loại, diễn tả từng... từng... (一字一句). Lỗi hay gặp: 一来回得半个小时 (sai, thiếu chữ 一) → 一来一回得半个小时 (đúng).",
+      "examples": [
+        {
+          "cn": "一来一回得半个小时，太浪费时间了。",
+          "pinyin": "",
+          "vn": "Đi một lượt về một lượt mất nửa giờ, quá lãng phí thời gian."
+        },
+        {
+          "cn": "她说话的声音不大，但是一字一句说得很清楚。",
+          "pinyin": "",
+          "vn": "Giọng nói của cô ấy không lớn, nhưng từng chữ từng câu đều nói rất rõ ràng."
+        },
+        {
+          "cn": "记者和运动员一问一答，谈到了很多比赛中的事情。",
+          "pinyin": "",
+          "vn": "Nhà báo và vận động viên một hỏi một đáp, nói đến nhiều việc trong trận đấu."
+        },
+        {
+          "cn": "一来一回得半个小时，太浪费时间了。",
+          "pinyin": "Yì lái yì huí děi bàn ge xiǎoshí, tài làngfèi shíjiān le.",
+          "vn": "Đi rồi về mất nửa tiếng, quá phí thời gian."
+        }
+      ]
+    },
+    {
+      "title": "兼语句 \"主语+表扬/批评+宾语1+动词+宾语2\"",
+      "explanation_vn": "Câu kiêm ngữ \"主语+表扬/批评+宾语1+动词+宾语2\" biểu thị việc đưa ra đánh giá về một việc mà ai đó đã làm. Công thức: CN + 表扬/批评 + người (tân ngữ 1) + ĐT + tân ngữ 2 — người ở giữa vừa là tân ngữ của 表扬/批评, vừa là chủ ngữ của động từ phía sau. Trật tự giống tiếng Việt: khen/phê bình ai + việc người đó làm. Lỗi hay gặp: 老师表扬努力学习他 (sai thứ tự) → 老师表扬他努力学习 (đúng).",
+      "examples": [
+        {
+          "cn": "教练也表扬他取得了很大的进步。",
+          "pinyin": "",
+          "vn": "Huấn luyện viên cũng khen ngợi anh ấy đã có tiến bộ lớn."
+        },
+        {
+          "cn": "老师表扬白家月坚持每天学习中文。",
+          "pinyin": "",
+          "vn": "Giáo viên khen ngợi Bạch Gia Nguyệt kiên trì học tiếng Trung mỗi ngày."
+        },
+        {
+          "cn": "经理批评他没有按时完成工作。",
+          "pinyin": "",
+          "vn": "Giám đốc phê bình anh ấy không hoàn thành công việc đúng giờ."
+        },
+        {
+          "cn": "教练也表扬他取得了很大的进步。",
+          "pinyin": "Jiàoliàn yě biǎoyáng tā qǔdéle hěn dà de jìnbù.",
+          "vn": "Huấn luyện viên cũng khen anh ấy đã tiến bộ rất nhiều."
+        }
+      ]
+    },
+    {
+      "title": "递进复句 \"连……也/都……，……更……\"",
+      "explanation_vn": "Câu phức tăng tiến \"连……也/都……，……更……\" biểu thị việc nhấn mạnh một tình huống bằng cách đưa ra một ví dụ cực đoan. Công thức: 连 + ví dụ cực đoan (khó nhất/dễ nhất) + 也/都 + ..., trường hợp khác + 更 + ... — nêu một ví dụ cực đoan bằng 连...也/都..., rồi suy ra trường hợp thông thường ở vế sau bằng 更 (lại càng...). Ở thể phủ định, vế sau 更 cũng phải ở thể phủ định.",
+      "examples": [
+        {
+          "cn": "连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。",
+          "pinyin": "",
+          "vn": "Ngay cả một số người già tuổi cao vẫn kiên trì chơi bóng, người trẻ càng coi đó là một cách rèn luyện hàng ngày."
+        },
+        {
+          "cn": "我有时候连老师说的话也听不懂，听广播就更难了。",
+          "pinyin": "",
+          "vn": "Có lúc ngay cả lời giáo viên nói tôi cũng không hiểu, nghe radio thì càng khó hơn."
+        },
+        {
+          "cn": "今天早上他连脸都没来得及洗，更没有时间准备早饭了。",
+          "pinyin": "",
+          "vn": "Sáng nay anh ấy ngay cả rửa mặt cũng không kịp, càng không có thời gian chuẩn bị bữa sáng."
+        },
+        {
+          "cn": "连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。",
+          "pinyin": "Lián yìxiē niánlíng bǐjiào dà de lǎorén dōu jiānchí dǎqiú, niánqīngrén gèng shì bǎ tā zuòwéi yì zhǒng rìcháng duànliàn de fāngshì.",
+          "vn": "Ngay cả một số người lớn tuổi còn kiên trì chơi bóng, người trẻ lại càng coi đó là một cách rèn luyện hằng ngày."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "下班了！同乐，我今天正好要路过你们家那边，用不用我开车送你？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "谢谢一雪姐，不过您走您的吧，我一会儿还要去一趟健身房。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "去健身房？你什么时候开始健身的？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我上个星期发现单位旁边新开了一家健身房。我最近体重增加了不少，正好想运动一下，就进去看了看。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "感觉怎么样？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "挺不错的。当时正好有打折活动，我就办了一张会员卡。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Tan làm rồi! Đồng Lạc, hôm nay mình vừa tiện đi qua khu nhà các bạn, có cần mình lái xe đưa bạn về không?\nDương Đồng Lạc: Cảm ơn chị Nhất Tuyết, nhưng chị cứ đi đi, em còn phải đi phòng gym một chuyến nữa.\nVương Nhất Tuyết: Đi phòng gym? Em bắt đầu tập gym từ khi nào vậy?\nDương Đồng Lạc: Tuần trước em phát hiện bên cạnh cơ quan mới mở một phòng gym. Gần đây cân nặng của em tăng lên khá nhiều, đúng lúc muốn vận động một chút, nên vào xem thử.\nVương Nhất Tuyết: Cảm thấy thế nào?\nDương Đồng Lạc: Khá tốt. Lúc đó đúng lúc có hoạt động giảm giá, em liền làm luôn một thẻ hội viên.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "杨同乐为什么拒绝了王一雪开车送他？",
+          "q_vn": "Vì sao Dương Đồng Lạc từ chối việc Vương Nhất Tuyết lái xe đưa về?",
+          "a_cn": "因为他一会儿还要去一趟健身房。",
+          "a_vn": "Vì anh còn phải đi phòng gym một chuyến nữa."
+        },
+        {
+          "q_cn": "杨同乐是怎么开始健身的？",
+          "q_vn": "Dương Đồng Lạc đã bắt đầu tập gym như thế nào?",
+          "a_cn": "他发现单位旁边新开了一家健身房，正好最近体重增加了，就进去看了看，后来办了会员卡。",
+          "a_vn": "Anh phát hiện bên cạnh cơ quan mới mở một phòng gym, đúng lúc gần đây cân nặng tăng lên, nên vào xem thử, sau đó làm thẻ hội viên."
+        },
+        {
+          "q_cn": "杨同乐为什么会办会员卡？",
+          "q_vn": "Vì sao Dương Đồng Lạc đã làm thẻ hội viên?",
+          "a_cn": "因为当时正好有打折活动。",
+          "a_vn": "Vì lúc đó đúng lúc có hoạt động giảm giá."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "同乐，你晚上不吃饭就去健身，不会饿吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我带了饼干、酸奶和果汁，一会儿吃完了再去。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那你为什么不在家附近找健身房？吃完晚饭，休息一下再去，不是更好吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "离我家最近的健身房也要坐两站公交车，一来一回得半个小时，太浪费时间了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "确实。那这家健身房的教练怎么样？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "教练很热情，也非常专业，动作讲得很清楚。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "听你这么一说，我也想试试了。我现在都是在家看着视频练，动作不一定标准。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "好啊，那您也来吧。锻炼要科学，否则容易受伤。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Đồng Lạc, tối không ăn cơm mà đi tập gym, không đói sao?\nDương Đồng Lạc: Em mang theo bánh quy, sữa chua và nước ép, chút nữa ăn xong rồi đi.\nVương Nhất Tuyết: Vậy sao em không tìm phòng gym gần nhà? Ăn tối xong, nghỉ ngơi một chút rồi đi, không tốt hơn sao?\nDương Đồng Lạc: Phòng gym gần nhà em nhất cũng phải đi hai trạm xe buýt, đi một lượt về một lượt mất nửa giờ, quá lãng phí thời gian.\nVương Nhất Tuyết: Đúng vậy. Vậy huấn luyện viên của phòng gym đó thế nào?\nDương Đồng Lạc: Huấn luyện viên rất nhiệt tình, cũng rất chuyên nghiệp, giảng động tác rất rõ ràng.\nVương Nhất Tuyết: Nghe em nói vậy, chị cũng muốn thử xem. Giờ chị chỉ toàn xem video ở nhà để tập, động tác chưa chắc đã chuẩn.\nDương Đồng Lạc: Được đó, vậy chị cũng đến đi. Rèn luyện phải khoa học, không thì dễ bị thương.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "杨同乐晚上健身前是怎么解决吃饭问题的？",
+          "q_vn": "Trước khi tập gym vào buổi tối Dương Đồng Lạc giải quyết vấn đề ăn uống như thế nào?",
+          "a_cn": "他带了饼干、酸奶和果汁，吃完再去健身。",
+          "a_vn": "Anh mang theo bánh quy, sữa chua và nước ép, ăn xong rồi mới đi tập gym."
+        },
+        {
+          "q_cn": "杨同乐为什么不选择家附近的健身房？",
+          "q_vn": "Vì sao Dương Đồng Lạc không chọn phòng gym gần nhà?",
+          "a_cn": "因为离他家最近的健身房也要坐两站公交车，一来一回得半个小时，太浪费时间了。",
+          "a_vn": "Vì phòng gym gần nhà anh nhất cũng phải đi hai trạm xe buýt, đi về mất nửa giờ, quá lãng phí thời gian."
+        },
+        {
+          "q_cn": "杨同乐提醒王一雪锻炼时要注意什么？",
+          "q_vn": "Dương Đồng Lạc nhắc nhở Vương Nhất Tuyết cần chú ý điều gì khi rèn luyện?",
+          "a_cn": "他提醒锻炼要科学，否则容易受伤。",
+          "a_vn": "Anh nhắc rằng rèn luyện phải khoa học, không thì dễ bị thương."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "有人爱在操场跑步，有人喜欢通过打球锻炼身体，还有一部分人愿意去健身房健身，杨同乐就是其中之一。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "杨同乐认为健身房火起来是因为它有很多好处——环境好、设备全，可以锻炼全身。另外，健身房里一般还有专业教练，能帮助大家把动作做准确，练习的效果也更好。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "仅仅经过一个月左右的锻炼，杨同乐就感觉自己的身体比以前更健康了。教练也表扬他取得了很大的进步，并鼓励他坚持下去，还说随着身体越来越好，人看起来也会更帅。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Có người thích chạy bộ ở sân vận động, có người thích rèn luyện thân thể qua chơi bóng, còn có một số người thích đến phòng gym tập luyện, Dương Đồng Lạc chính là một trong số đó.\nDương Đồng Lạc cho rằng phòng gym trở nên hot là vì nó có nhiều lợi ích—môi trường tốt, thiết bị đầy đủ, có thể rèn luyện toàn thân. Ngoài ra, trong phòng gym thường còn có huấn luyện viên chuyên nghiệp, có thể giúp mọi người làm động tác chính xác hơn, hiệu quả luyện tập cũng tốt hơn.\nChỉ sau khoảng một tháng rèn luyện, Dương Đồng Lạc đã cảm thấy cơ thể mình khỏe mạnh hơn trước. Huấn luyện viên cũng khen ngợi anh đã có tiến bộ lớn, và khuyến khích anh tiếp tục kiên trì, còn nói rằng khi cơ thể ngày càng tốt hơn, nhìn người cũng sẽ đẹp trai hơn.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "杨同乐认为健身房为什么会火起来？",
+          "q_vn": "Dương Đồng Lạc cho rằng vì sao phòng gym trở nên hot?",
+          "a_cn": "因为健身房环境好、设备全，可以锻炼全身，还有专业教练帮助大家把动作做准确。",
+          "a_vn": "Vì phòng gym có môi trường tốt, thiết bị đầy đủ, có thể rèn luyện toàn thân, lại có huấn luyện viên chuyên nghiệp giúp mọi người làm động tác chính xác."
+        },
+        {
+          "q_cn": "经过一个月的锻炼，杨同乐有什么变化？",
+          "q_vn": "Sau một tháng rèn luyện, Dương Đồng Lạc có thay đổi gì?",
+          "a_cn": "他感觉自己的身体比以前更健康了，教练也表扬他取得了很大的进步。",
+          "a_vn": "Anh cảm thấy cơ thể mình khỏe mạnh hơn trước, huấn luyện viên cũng khen ngợi anh đã có tiến bộ lớn."
+        },
+        {
+          "q_cn": "教练是怎么鼓励杨同乐的？",
+          "q_vn": "Huấn luyện viên đã động viên Dương Đồng Lạc như thế nào?",
+          "a_cn": "教练鼓励他坚持下去，还说随着身体越来越好，人看起来也会更帅。",
+          "a_vn": "Huấn luyện viên khuyến khích anh tiếp tục kiên trì, còn nói khi cơ thể ngày càng tốt hơn, nhìn người cũng sẽ đẹp trai hơn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "中国乒乓球队非常有名，常在各项比赛中赢得第一名，被叫作\"梦之队\"。为了不断提高自己的水平，队员们每天都要进行严格的训练。正因为这样，球队才能在比赛中取得更好的成绩，获得更多球迷的喜爱。许多年轻的乒乓球运动员都有一个梦想，那就是进入国家队，参加世界大赛，为球队赢下比赛。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "在中国，除了专业运动员，喜欢打乒乓球的普通人也特别多。连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。可以说，乒乓球是中国人生活中最常见的运动之一。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Đội bóng bàn Trung Quốc rất nổi tiếng, thường giành được vị trí thứ nhất trong các cuộc thi, được gọi là \"Đội của những giấc mơ\". Để không ngừng nâng cao trình độ của mình, các thành viên đội ngày nào cũng phải tiến hành huấn luyện nghiêm khắc. Chính vì vậy, đội bóng mới có thể đạt được thành tích tốt hơn trong các cuộc thi, giành được sự yêu thích của nhiều người hâm mộ hơn. Nhiều vận động viên bóng bàn trẻ tuổi đều có một ước mơ, đó là được vào đội tuyển quốc gia, tham gia giải đấu lớn của thế giới, giành thắng lợi cho đội bóng.\nỞ Trung Quốc, ngoài các vận động viên chuyên nghiệp, những người bình thường thích chơi bóng bàn cũng rất nhiều. Ngay cả một số người già tuổi cao vẫn kiên trì chơi bóng, người trẻ càng coi đó là một cách rèn luyện hàng ngày. Có thể nói, bóng bàn là một trong những môn thể thao phổ biến nhất trong cuộc sống của người Trung Quốc.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "中国乒乓球队为什么被叫作\"梦之队\"？",
+          "q_vn": "Vì sao đội bóng bàn Trung Quốc được gọi là \"Đội của những giấc mơ\"?",
+          "a_cn": "因为他们非常有名，常在各项比赛中赢得第一名。",
+          "a_vn": "Vì họ rất nổi tiếng, thường giành được vị trí thứ nhất trong các cuộc thi."
+        },
+        {
+          "q_cn": "许多年轻的乒乓球运动员有什么梦想？",
+          "q_vn": "Nhiều vận động viên bóng bàn trẻ tuổi có ước mơ gì?",
+          "a_cn": "他们的梦想是进入国家队，参加世界大赛，为球队赢下比赛。",
+          "a_vn": "Ước mơ của họ là được vào đội tuyển quốc gia, tham gia giải đấu lớn của thế giới, giành thắng lợi cho đội bóng."
+        },
+        {
+          "q_cn": "乒乓球在中国普通人中的受欢迎程度如何？",
+          "q_vn": "Mức độ phổ biến của bóng bàn trong người dân bình thường ở Trung Quốc như thế nào?",
+          "a_cn": "喜欢打乒乓球的普通人特别多，连一些年龄比较大的老人都坚持打球，年轻人更是把它作为日常锻炼的方式。",
+          "a_vn": "Những người bình thường thích chơi bóng bàn rất nhiều, ngay cả một số người già tuổi cao vẫn kiên trì chơi bóng, người trẻ càng coi đó là cách rèn luyện hàng ngày."
+        }
+      ]
+    }
+  ]
+}

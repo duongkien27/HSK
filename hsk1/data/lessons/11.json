@@ -1,0 +1,833 @@
+{
+  "vocab": [
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "pos": "dt.",
+      "vn": "lúc, thời điểm",
+      "examples": [
+        {
+          "cn": "什么时候？",
+          "pinyin": "Shénme shíhou?",
+          "vn": "Lúc nào?"
+        },
+        {
+          "cn": "我吃饭的时候看电视。",
+          "pinyin": "Wǒ chīfàn de shíhou kàn diànshì.",
+          "vn": "Lúc tôi ăn cơm tôi xem ti vi."
+        },
+        {
+          "cn": "那时候我很小。",
+          "pinyin": "Nà shíhou wǒ hěn xiǎo.",
+          "vn": "Lúc đó tôi còn nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "pos": "dt.",
+      "vn": "nhà hàng, khách sạn",
+      "examples": [
+        {
+          "cn": "我们去饭店吃饭。",
+          "pinyin": "Wǒmen qù fàndiàn chīfàn.",
+          "vn": "Chúng tôi đi nhà hàng ăn cơm."
+        },
+        {
+          "cn": "饭店在这儿。",
+          "pinyin": "Fàndiàn zài zhèr.",
+          "vn": "Nhà hàng ở đây."
+        },
+        {
+          "cn": "这个饭店很好。",
+          "pinyin": "Zhège fàndiàn hěn hǎo.",
+          "vn": "Nhà hàng này rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "pos": "dgt.",
+      "vn": "biết",
+      "examples": [
+        {
+          "cn": "我知道了。",
+          "pinyin": "Wǒ zhīdào le.",
+          "vn": "Tôi biết rồi."
+        },
+        {
+          "cn": "你知道吗？",
+          "pinyin": "Nǐ zhīdào ma?",
+          "vn": "Bạn biết không?"
+        },
+        {
+          "cn": "我不知道。",
+          "pinyin": "Wǒ bù zhīdào.",
+          "vn": "Tôi không biết."
+        }
+      ]
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "pos": "phó.",
+      "vn": "đang",
+      "examples": [
+        {
+          "cn": "他正在睡觉。",
+          "pinyin": "Tā zhèngzài shuìjiào.",
+          "vn": "Anh ấy đang ngủ."
+        },
+        {
+          "cn": "我正在吃饭。",
+          "pinyin": "Wǒ zhèngzài chīfàn.",
+          "vn": "Tôi đang ăn cơm."
+        },
+        {
+          "cn": "她正在看书。",
+          "pinyin": "Tā zhèngzài kàn shū.",
+          "vn": "Cô ấy đang đọc sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "pos": "dgt.",
+      "vn": "tìm",
+      "examples": [
+        {
+          "cn": "我找你呢。",
+          "pinyin": "Wǒ zhǎo nǐ ne.",
+          "vn": "Tôi đang tìm bạn."
+        },
+        {
+          "cn": "你找谁？",
+          "pinyin": "Nǐ zhǎo shéi?",
+          "vn": "Bạn tìm ai?"
+        },
+        {
+          "cn": "我找不到钱包。",
+          "pinyin": "Wǒ zhǎo bú dào qiánbāo.",
+          "vn": "Tôi không tìm thấy ví."
+        }
+      ]
+    },
+    {
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "pos": "dgt.",
+      "vn": "lái xe",
+      "examples": [
+        {
+          "cn": "他在开车。",
+          "pinyin": "Tā zài kāichē.",
+          "vn": "Anh ấy đang lái xe."
+        },
+        {
+          "cn": "我不会开车。",
+          "pinyin": "Wǒ bú huì kāichē.",
+          "vn": "Tôi không biết lái xe."
+        },
+        {
+          "cn": "爸爸每天开车上班。",
+          "pinyin": "Bàba měitiān kāichē shàngbān.",
+          "vn": "Bố hàng ngày lái xe đi làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "pos": "dt.",
+      "vn": "xe",
+      "examples": [
+        {
+          "cn": "这是我的车。",
+          "pinyin": "Zhè shì wǒ de chē.",
+          "vn": "Đây là xe của tôi."
+        },
+        {
+          "cn": "车在那儿。",
+          "pinyin": "Chē zài nàr.",
+          "vn": "Xe ở đó."
+        },
+        {
+          "cn": "我没有车。",
+          "pinyin": "Wǒ méiyǒu chē.",
+          "vn": "Tôi không có xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "phó.",
+      "vn": "đang",
+      "examples": [
+        {
+          "cn": "他在睡觉。",
+          "pinyin": "Tā zài shuìjiào.",
+          "vn": "Anh ấy đang ngủ."
+        },
+        {
+          "cn": "我在吃饭。",
+          "pinyin": "Wǒ zài chīfàn.",
+          "vn": "Tôi đang ăn cơm."
+        },
+        {
+          "cn": "她在看书。",
+          "pinyin": "Tā zài kàn shū.",
+          "vn": "Cô ấy đang đọc sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "读",
+      "pinyin": "dú",
+      "pos": "dgt.",
+      "vn": "học, theo học",
+      "examples": [
+        {
+          "cn": "我在读大学。",
+          "pinyin": "Wǒ zài dú dàxué.",
+          "vn": "Tôi đang học đại học."
+        },
+        {
+          "cn": "他读医科。",
+          "pinyin": "Tā dú yīkē.",
+          "vn": "Anh ấy học y khoa."
+        },
+        {
+          "cn": "弟弟在读书。",
+          "pinyin": "Dìdi zài dú shū.",
+          "vn": "Em trai đang đọc sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "pos": "dt.",
+      "vn": "đại học",
+      "examples": [
+        {
+          "cn": "我上大学。",
+          "pinyin": "Wǒ shàng dàxué.",
+          "vn": "Tôi học đại học."
+        },
+        {
+          "cn": "这是一个大学。",
+          "pinyin": "Zhè shì yí gè dàxué.",
+          "vn": "Đây là một trường đại học."
+        },
+        {
+          "cn": "他在大学工作。",
+          "pinyin": "Tā zài dàxué gōngzuò.",
+          "vn": "Anh ấy làm việc ở trường đại học."
+        }
+      ]
+    },
+    {
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "pos": "dt.",
+      "vn": "sinh viên đại học",
+      "examples": [
+        {
+          "cn": "我是大学生。",
+          "pinyin": "Wǒ shì dàxuéshēng.",
+          "vn": "Tôi là sinh viên đại học."
+        },
+        {
+          "cn": "他是大学生吗？",
+          "pinyin": "Tā shì dàxuéshēng ma?",
+          "vn": "Anh ấy là sinh viên đại học à?"
+        },
+        {
+          "cn": "大学生很忙。",
+          "pinyin": "Dàxuéshēng hěn máng.",
+          "vn": "Sinh viên đại học rất bận."
+        }
+      ]
+    },
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "pos": "dgt.",
+      "vn": "học",
+      "examples": [
+        {
+          "cn": "我学中文。",
+          "pinyin": "Wǒ xué Zhōngwén.",
+          "vn": "Tôi học tiếng Trung."
+        },
+        {
+          "cn": "他学开车。",
+          "pinyin": "Tā xué kāichē.",
+          "vn": "Anh ấy học lái xe."
+        },
+        {
+          "cn": "弟弟在学说话。",
+          "pinyin": "Dìdi zài xué shuōhuà.",
+          "vn": "Em trai đang học nói."
+        }
+      ]
+    },
+    {
+      "hanzi": "医",
+      "pinyin": "yī",
+      "pos": "dt.",
+      "vn": "y, y học",
+      "examples": [
+        {
+          "cn": "他学医。",
+          "pinyin": "Tā xué yī.",
+          "vn": "Anh ấy học y."
+        },
+        {
+          "cn": "她是学医的。",
+          "pinyin": "Tā shì xué yī de.",
+          "vn": "Cô ấy học y."
+        },
+        {
+          "cn": "我哥哥学医。",
+          "pinyin": "Wǒ gēge xué yī.",
+          "vn": "Anh trai tôi học y."
+        }
+      ]
+    },
+    {
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "pos": "dt.",
+      "vn": "em trai",
+      "examples": [
+        {
+          "cn": "这是我弟弟。",
+          "pinyin": "Zhè shì wǒ dìdi.",
+          "vn": "Đây là em trai tôi."
+        },
+        {
+          "cn": "我弟弟在读大学。",
+          "pinyin": "Wǒ dìdi zài dú dàxué.",
+          "vn": "Em trai tôi đang học đại học."
+        },
+        {
+          "cn": "弟弟在睡觉。",
+          "pinyin": "Dìdi zài shuìjiào.",
+          "vn": "Em trai đang ngủ."
+        }
+      ]
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "pos": "dgt.",
+      "vn": "dậy, thức dậy",
+      "examples": [
+        {
+          "cn": "我七点起床。",
+          "pinyin": "Wǒ qī diǎn qǐchuáng.",
+          "vn": "Tôi dậy lúc bảy giờ."
+        },
+        {
+          "cn": "他还没起床。",
+          "pinyin": "Tā hái méi qǐchuáng.",
+          "vn": "Anh ấy vẫn chưa dậy."
+        },
+        {
+          "cn": "快起床吧。",
+          "pinyin": "Kuài qǐchuáng ba.",
+          "vn": "Mau dậy đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "pos": "dgt.",
+      "vn": "ngủ",
+      "examples": [
+        {
+          "cn": "我要睡觉了。",
+          "pinyin": "Wǒ yào shuìjiào le.",
+          "vn": "Tôi sắp đi ngủ rồi."
+        },
+        {
+          "cn": "他在睡觉。",
+          "pinyin": "Tā zài shuìjiào.",
+          "vn": "Anh ấy đang ngủ."
+        },
+        {
+          "cn": "弟弟还在睡觉。",
+          "pinyin": "Dìdi hái zài shuìjiào.",
+          "vn": "Em trai vẫn đang ngủ."
+        }
+      ]
+    },
+    {
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "pos": "dgt.",
+      "vn": "ngủ",
+      "examples": [
+        {
+          "cn": "我睡了八个小时。",
+          "pinyin": "Wǒ shuì le bā gè xiǎoshí.",
+          "vn": "Tôi đã ngủ tám tiếng."
+        },
+        {
+          "cn": "他睡得很好。",
+          "pinyin": "Tā shuì de hěn hǎo.",
+          "vn": "Anh ấy ngủ rất ngon."
+        },
+        {
+          "cn": "我没睡好。",
+          "pinyin": "Wǒ méi shuì hǎo.",
+          "vn": "Tôi ngủ không ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "pos": "đt.",
+      "vn": "ở đó",
+      "examples": [
+        {
+          "cn": "他在那里。",
+          "pinyin": "Tā zài nàlǐ.",
+          "vn": "Anh ấy ở đó."
+        },
+        {
+          "cn": "那里有大学。",
+          "pinyin": "Nàlǐ yǒu dàxué.",
+          "vn": "Ở đó có trường đại học."
+        },
+        {
+          "cn": "我们去那里吧。",
+          "pinyin": "Wǒmen qù nàlǐ ba.",
+          "vn": "Chúng ta đi đó đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "pos": "đt.",
+      "vn": "ở đâu",
+      "examples": [
+        {
+          "cn": "你在哪里？",
+          "pinyin": "Nǐ zài nǎlǐ?",
+          "vn": "Bạn đang ở đâu?"
+        },
+        {
+          "cn": "饭店在哪里？",
+          "pinyin": "Fàndiàn zài nǎlǐ?",
+          "vn": "Nhà hàng ở đâu?"
+        },
+        {
+          "cn": "他去哪里了？",
+          "pinyin": "Tā qù nǎlǐ le?",
+          "vn": "Anh ấy đi đâu rồi?"
+        }
+      ]
+    },
+    {
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "pos": "dt.",
+      "vn": "hôm qua",
+      "examples": [
+        {
+          "cn": "昨天我很忙。",
+          "pinyin": "Zuótiān wǒ hěn máng.",
+          "vn": "Hôm qua tôi rất bận."
+        },
+        {
+          "cn": "昨天下雨了。",
+          "pinyin": "Zuótiān xià yǔ le.",
+          "vn": "Hôm qua trời mưa."
+        },
+        {
+          "cn": "他昨天来了。",
+          "pinyin": "Tā zuótiān lái le.",
+          "vn": "Anh ấy hôm qua đã đến."
+        }
+      ]
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "pos": "dgt.",
+      "vn": "hỏi",
+      "examples": [
+        {
+          "cn": "我问他一个问题。",
+          "pinyin": "Wǒ wèn tā yí gè wèntí.",
+          "vn": "Tôi hỏi anh ấy một câu hỏi."
+        },
+        {
+          "cn": "你问老师吧。",
+          "pinyin": "Nǐ wèn lǎoshī ba.",
+          "vn": "Bạn hỏi thầy giáo đi."
+        },
+        {
+          "cn": "我想问你。",
+          "pinyin": "Wǒ xiǎng wèn nǐ.",
+          "vn": "Tôi muốn hỏi bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "giới.",
+      "vn": "đối với, với",
+      "examples": [
+        {
+          "cn": "他对我很好。",
+          "pinyin": "Tā duì wǒ hěn hǎo.",
+          "vn": "Anh ấy đối với tôi rất tốt."
+        },
+        {
+          "cn": "这对你很重要。",
+          "pinyin": "Zhè duì nǐ hěn zhòngyào.",
+          "vn": "Cái này đối với bạn rất quan trọng."
+        },
+        {
+          "cn": "老师对学生很好。",
+          "pinyin": "Lǎoshī duì xuéshēng hěn hǎo.",
+          "vn": "Thầy giáo đối với học sinh rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "pos": "dgt.",
+      "vn": "nói",
+      "examples": [
+        {
+          "cn": "他在说话。",
+          "pinyin": "Tā zài shuōhuà.",
+          "vn": "Anh ấy đang nói chuyện."
+        },
+        {
+          "cn": "我说中文。",
+          "pinyin": "Wǒ shuō Zhōngwén.",
+          "vn": "Tôi nói tiếng Trung."
+        },
+        {
+          "cn": "你说什么？",
+          "pinyin": "Nǐ shuō shénme?",
+          "vn": "Bạn nói gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "đtnn.",
+      "vn": "muốn, định",
+      "examples": [
+        {
+          "cn": "我要吃饭。",
+          "pinyin": "Wǒ yào chīfàn.",
+          "vn": "Tôi muốn ăn cơm."
+        },
+        {
+          "cn": "他要去商店。",
+          "pinyin": "Tā yào qù shāngdiàn.",
+          "vn": "Anh ấy định đi cửa hàng."
+        },
+        {
+          "cn": "你要什么？",
+          "pinyin": "Nǐ yào shénme?",
+          "vn": "Bạn muốn gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "小朋友",
+      "pinyin": "xiǎopéngyǒu",
+      "pos": "dt.",
+      "vn": "bạn nhỏ, trẻ con",
+      "examples": [
+        {
+          "cn": "小朋友在玩儿。",
+          "pinyin": "Xiǎopéngyǒu zài wánr.",
+          "vn": "Trẻ con đang chơi."
+        },
+        {
+          "cn": "这个小朋友很可爱。",
+          "pinyin": "Zhège xiǎopéngyǒu hěn kě'ài.",
+          "vn": "Bạn nhỏ này rất dễ thương."
+        },
+        {
+          "cn": "小朋友们好。",
+          "pinyin": "Xiǎopéngyǒumen hǎo.",
+          "vn": "Chào các bạn nhỏ."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "正反问",
+      "explanation_vn": "Câu hỏi chính phản có cấu trúc \"×+不/没+×\", trong đó \"×\" là động từ hoặc tính từ. Câu hỏi chính phản với động từ dùng \"不/没\", còn với tính từ dùng \"不\". Lưu ý: câu chính phản ghép khẳng định + phủ định ngay trong câu (贵不贵 = đắt hay không đắt?) nên KHÔNG được thêm 吗 nữa. Chữ phủ định ở giữa (不/没) thường đọc nhẹ thanh. Dùng 不 để hỏi về thói quen, ý định, tính chất (去不去？忙不忙？); dùng 没 để hỏi việc ĐÃ xảy ra hay chưa (去没去？). Với tính từ chỉ dùng 不, không dùng 没. Câu chính phản cũng không đi kèm với 很.",
+      "examples": [
+        {
+          "cn": "它是不是在超市后边？",
+          "pinyin": "Tā shì bu shì zài chāoshì hòubian?",
+          "vn": "Nó có phải ở phía sau siêu thị không?"
+        },
+        {
+          "cn": "你去没去学校？",
+          "pinyin": "Nǐ qù méi qù xuéxiào?",
+          "vn": "Anh đã đi học chưa?"
+        },
+        {
+          "cn": "这件衣服好看不好看？",
+          "pinyin": "Zhè jiàn yīfu hǎokàn bu hǎokàn?",
+          "vn": "Cái áo này có đẹp không?"
+        },
+        {
+          "cn": "他去哪儿了？你知道不知道？",
+          "pinyin": "Tā qù nǎr le? Nǐ zhīdào bu zhīdào?",
+          "vn": "Anh ấy đi đâu rồi? Em có biết không?"
+        },
+        {
+          "cn": "昨天你去没去书店？",
+          "pinyin": "Zuótiān nǐ qù méi qù shūdiàn?",
+          "vn": "Hôm qua anh có đi hiệu sách không?"
+        },
+        {
+          "cn": "这件衣服贵不贵？",
+          "pinyin": "Zhè jiàn yīfu guì bu guì?",
+          "vn": "Cái áo này có đắt không?"
+        }
+      ]
+    },
+    {
+      "title": "时间副词“在/正在”",
+      "explanation_vn": "Phó từ chỉ thời gian \"在/正在\" đặt trước động từ, biểu thị động tác đang diễn ra hoặc tình huống đang tiếp diễn. Bài học này giới thiệu hai cấu trúc: (1) 在/正在 + động từ; (2) 在/正在 + động từ + 呢. Ngoài ra còn có cấu trúc thứ ba để diễn đạt việc đang làm: (3) động từ + 呢. Khi trả lời phủ định, dùng phó từ \"没(有)\". Phân biệt hai chữ 在: 在 + nơi chốn + động từ (Bài 8, nghĩa là “ở đâu làm gì”) khác với 在 + động từ (Bài 11, nghĩa là “đang làm gì”). Phủ định “không đang làm” dùng 没/没在, KHÔNG dùng 不 + động từ. Có thể kết hợp với 还 (vẫn): 你还在读大学吗？",
+      "examples": [
+        {
+          "cn": "你还在读大学吗？",
+          "pinyin": "Nǐ hái zài dú dàxué ma?",
+          "vn": "Anh vẫn đang học đại học à?"
+        },
+        {
+          "cn": "学生们在/正在上课呢。",
+          "pinyin": "Xuéshengmen zài/zhèngzài shàngkè ne.",
+          "vn": "Các học sinh đang học trên lớp."
+        },
+        {
+          "cn": "我们读书呢。",
+          "pinyin": "Wǒmen dúshū ne.",
+          "vn": "Chúng tôi đang đọc sách."
+        },
+        {
+          "cn": "你在做什么呢？我正在看电视。",
+          "pinyin": "Nǐ zài zuò shénme ne? Wǒ zhèngzài kàn diànshì.",
+          "vn": "Anh đang làm gì vậy? Tôi đang xem ti vi."
+        },
+        {
+          "cn": "我去看电影，你去不去？我在学习呢，不想去。",
+          "pinyin": "Wǒ qù kàn diànyǐng, nǐ qù bu qù? Wǒ zài xuéxí ne, bù xiǎng qù.",
+          "vn": "Tôi đi xem phim, anh đi không? Tôi đang học, không muốn đi."
+        },
+        {
+          "cn": "你在买菜吗？我没买菜，买水果呢。",
+          "pinyin": "Nǐ zài mǎi cài ma? Wǒ méi mǎi cài, mǎi shuǐguǒ ne.",
+          "vn": "Anh đang mua rau à? Tôi không mua rau, đang mua hoa quả."
+        }
+      ]
+    },
+    {
+      "title": "能愿动词“要”",
+      "explanation_vn": "Động từ năng nguyện \"要\" đứng trước động từ, biểu thị ý muốn làm hoặc dự định làm việc gì đó. Phân biệt 想 với 要: 想 = mong muốn, có thể chỉ là một ước muốn chưa chắc thực hiện; 要 = ý định đã rõ ràng, đang chuẩn bị làm (我明天要去北京 = mai chắc chắn sẽ đi, so với 我想去北京 = tôi muốn đi, có thể chưa chắc). Lưu ý: phủ định của “muốn” dùng 不想; còn 不要 + động từ lại mang nghĩa khác hẳn là “đừng…” (câu khuyên/cấm). Bài 13 còn có cách dùng khác: 要 + danh từ = cần/muốn (gọi món): 我要一杯茶。",
+      "examples": [
+        {
+          "cn": "他今天要和小朋友玩。",
+          "pinyin": "Tā jīntiān yào hé xiǎopéngyǒu wán.",
+          "vn": "Hôm nay nó định chơi với các bạn."
+        },
+        {
+          "cn": "妈妈要去超市。",
+          "pinyin": "Māma yào qù chāoshì.",
+          "vn": "Mẹ định đi siêu thị."
+        },
+        {
+          "cn": "白家月要在家里学中文。",
+          "pinyin": "Bái Jiāyuè yào zài jiā li xué Zhōngwén.",
+          "vn": "Bạch Gia Nguyệt định học tiếng Trung ở nhà."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "喂，李文，你什么时候能到饭店？",
+          "pinyin": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "还不知道，正在找呢。它是不是在超市后边？",
+          "pinyin": "Hái bù zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "是的。你开车没开车？",
+          "pinyin": "Shì de. Nǐ kāichē méi kāichē?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "我没开车，坐车呢。",
+          "pinyin": "Wǒ méi kāichē, zuò chē ne."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Alô, Lý Văn, khi nào anh đến được nhà hàng?\nLý Văn: Vẫn chưa biết, đang tìm đây. Nó có phải ở phía sau siêu thị không?\nVương Nhất Phi: Đúng vậy. Anh có lái xe không?\nLý Văn: Tôi không lái xe, đang ngồi xe đây.",
+      "audio_dialogue": "11-1.mp3",
+      "audio_vocab": "11-2.mp3",
+      "questions": [
+        {
+          "q_cn": "李文在做什么？",
+          "q_vn": "Lý Văn đang làm gì?",
+          "a_cn": "他正在找饭店。",
+          "a_vn": "Anh ấy đang tìm nhà hàng."
+        },
+        {
+          "q_cn": "饭店在哪儿？",
+          "q_vn": "Nhà hàng ở đâu?",
+          "a_cn": "饭店在超市后边。",
+          "a_vn": "Nhà hàng ở phía sau siêu thị."
+        },
+        {
+          "q_cn": "李文开车了吗？",
+          "q_vn": "Lý Văn có lái xe không?",
+          "a_cn": "没有，他坐车呢。",
+          "a_vn": "Không, anh ấy đang ngồi xe."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "你还在读大学吗？",
+          "pinyin": "Nǐ hái zài dú dàxué ma?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "对，我读大学呢，还是大学生。",
+          "pinyin": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "你们学习忙不忙？",
+          "pinyin": "Nǐmen xuéxí máng bu máng?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "非常忙，我学医，我们的课很多。",
+          "pinyin": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Anh vẫn đang học đại học à?\nLý Văn: Đúng vậy, tôi đang học đại học, vẫn còn là sinh viên.\nVương Nhất Phi: Các bạn học hành có bận không?\nLý Văn: Bận lắm, tôi học y, lớp chúng tôi có rất nhiều tiết học.",
+      "audio_dialogue": "11-3.mp3",
+      "audio_vocab": "11-4.mp3",
+      "questions": [
+        {
+          "q_cn": "李文学什么？",
+          "q_vn": "Lý Văn học gì?",
+          "a_cn": "他学医。",
+          "a_vn": "Anh ấy học y."
+        },
+        {
+          "q_cn": "李文他们学习忙吗？",
+          "q_vn": "Việc học của Lý Văn và các bạn có bận không?",
+          "a_cn": "非常忙。",
+          "a_vn": "Bận lắm."
+        },
+        {
+          "q_cn": "李文还是大学生吗？",
+          "q_vn": "Lý Văn vẫn còn là sinh viên đại học không?",
+          "a_cn": "是，他还是大学生。",
+          "a_vn": "Đúng, anh ấy vẫn còn là sinh viên."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "弟弟起床没起床呢？",
+          "pinyin": "Dìdi qǐchuáng méi qǐchuáng ne?"
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "没起床呢，还在睡觉。",
+          "pinyin": "Méi qǐchuáng ne, hái zài shuìjiào."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "还睡呢？他今天去不去那里？",
+          "pinyin": "Hái shuì ne? Tā jīntiān qù bu qù nàlǐ?"
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "去哪里？",
+          "pinyin": "Qù nǎlǐ?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "去超市。",
+          "pinyin": "Qù chāoshì."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "我昨天问他，他对我说，他不去，他今天要和小朋友玩。",
+          "pinyin": "Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Em trai dậy chưa?\nLưu Tiểu Tuyết: Chưa dậy đâu, vẫn đang ngủ.\nLưu Minh: Vẫn còn ngủ à? Hôm nay nó có đi đến đó không?\nLưu Tiểu Tuyết: Đi đâu cơ?\nLưu Minh: Đi siêu thị.\nLưu Tiểu Tuyết: Hôm qua con hỏi nó rồi, nó bảo con là nó không đi, hôm nay nó định chơi với bạn.",
+      "audio_dialogue": "11-5.mp3",
+      "audio_vocab": "11-6.mp3",
+      "questions": [
+        {
+          "q_cn": "弟弟起床了吗？",
+          "q_vn": "Em trai đã dậy chưa?",
+          "a_cn": "没起床，他还在睡觉。",
+          "a_vn": "Chưa dậy, em vẫn còn đang ngủ."
+        },
+        {
+          "q_cn": "刘明问弟弟今天去不去哪里？",
+          "q_vn": "Lưu Minh hỏi em trai hôm nay có đi đâu không?",
+          "a_cn": "问他今天去不去超市。",
+          "a_vn": "Hỏi hôm nay em có đi siêu thị không."
+        },
+        {
+          "q_cn": "弟弟今天想做什么？",
+          "q_vn": "Hôm nay em trai muốn làm gì?",
+          "a_cn": "他今天要和小朋友玩。",
+          "a_vn": "Hôm nay em định chơi với bạn."
+        }
+      ]
+    }
+  ]
+}

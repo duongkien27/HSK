@@ -1,0 +1,646 @@
+{
+  "vocab": [
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "pos": "dgt.",
+      "vn": "yêu thích, thích",
+      "examples": [
+        {
+          "cn": "我爱我的家人。",
+          "pinyin": "Wǒ ài wǒ de jiārén.",
+          "vn": "Tôi yêu gia đình tôi."
+        },
+        {
+          "cn": "他爱她。",
+          "pinyin": "Tā ài tā.",
+          "vn": "Anh ấy yêu cô ấy."
+        },
+        {
+          "cn": "我爱喝茶。",
+          "pinyin": "Wǒ ài hē chá.",
+          "vn": "Tôi rất thích uống trà."
+        }
+      ]
+    },
+    {
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "pos": "đt.",
+      "vn": "cái nào",
+      "examples": [
+        {
+          "cn": "你要哪个？",
+          "pinyin": "Nǐ yào nǎge?",
+          "vn": "Bạn muốn cái nào?"
+        },
+        {
+          "cn": "哪个是你的？",
+          "pinyin": "Nǎge shì nǐ de?",
+          "vn": "Cái nào là của bạn?"
+        },
+        {
+          "cn": "你喜欢哪个？",
+          "pinyin": "Nǐ xǐhuan nǎge?",
+          "vn": "Bạn thích cái nào?"
+        }
+      ]
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "pos": "dt.",
+      "vn": "năm ngoái",
+      "examples": [
+        {
+          "cn": "去年我去了北京。",
+          "pinyin": "Qùnián wǒ qù le Běijīng.",
+          "vn": "Năm ngoái tôi đã đi Bắc Kinh."
+        },
+        {
+          "cn": "去年他上中学。",
+          "pinyin": "Qùnián tā shàng zhōngxué.",
+          "vn": "Năm ngoái anh ấy học trung học."
+        },
+        {
+          "cn": "我去年认识她。",
+          "pinyin": "Wǒ qùnián rènshi tā.",
+          "vn": "Năm ngoái tôi quen cô ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "pos": "dt.",
+      "vn": "bạn trai",
+      "examples": [
+        {
+          "cn": "她有男朋友了。",
+          "pinyin": "Tā yǒu nánpéngyou le.",
+          "vn": "Cô ấy có bạn trai rồi."
+        },
+        {
+          "cn": "这是我男朋友。",
+          "pinyin": "Zhè shì wǒ nánpéngyou.",
+          "vn": "Đây là bạn trai của tôi."
+        },
+        {
+          "cn": "她男朋友很帅。",
+          "pinyin": "Tā nánpéngyou hěn shuài.",
+          "vn": "Bạn trai của cô ấy rất đẹp trai."
+        }
+      ]
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": "số.",
+      "vn": "vài, mấy",
+      "examples": [
+        {
+          "cn": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "vn": "Bây giờ mấy giờ?"
+        },
+        {
+          "cn": "你家有几个人？",
+          "pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+          "vn": "Nhà bạn có mấy người?"
+        },
+        {
+          "cn": "我有几本书。",
+          "pinyin": "Wǒ yǒu jǐ běn shū.",
+          "vn": "Tôi có vài cuốn sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "pos": "dt.",
+      "vn": "năm",
+      "examples": [
+        {
+          "cn": "今年我二十岁。",
+          "pinyin": "Jīnnián wǒ èrshí suì.",
+          "vn": "Năm nay tôi hai mươi tuổi."
+        },
+        {
+          "cn": "他在北京住了三年。",
+          "pinyin": "Tā zài Běijīng zhù le sān nián.",
+          "vn": "Anh ấy đã sống ở Bắc Kinh ba năm."
+        },
+        {
+          "cn": "明年见。",
+          "pinyin": "Míngnián jiàn.",
+          "vn": "Sang năm gặp lại."
+        }
+      ]
+    },
+    {
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "pos": "tt.",
+      "vn": "thú vị, hay",
+      "examples": [
+        {
+          "cn": "北京很好玩儿。",
+          "pinyin": "Běijīng hěn hǎowánr.",
+          "vn": "Bắc Kinh rất thú vị."
+        },
+        {
+          "cn": "这个很好玩儿。",
+          "pinyin": "Zhège hěn hǎowánr.",
+          "vn": "Cái này rất vui."
+        },
+        {
+          "cn": "西安很好玩儿。",
+          "pinyin": "Xī'ān hěn hǎowánr.",
+          "vn": "Tây An rất thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "西安",
+      "pinyin": "Xī'ān",
+      "pos": "danh từ riêng",
+      "vn": "Tây An",
+      "examples": [
+        {
+          "cn": "我想去西安。",
+          "pinyin": "Wǒ xiǎng qù Xī'ān.",
+          "vn": "Tôi muốn đi Tây An."
+        },
+        {
+          "cn": "西安很好玩儿。",
+          "pinyin": "Xī'ān hěn hǎowánr.",
+          "vn": "Tây An rất thú vị."
+        },
+        {
+          "cn": "他住在西安。",
+          "pinyin": "Tā zhù zài Xī'ān.",
+          "vn": "Anh ấy sống ở Tây An."
+        }
+      ]
+    },
+    {
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "pos": "danh từ riêng",
+      "vn": "Bắc Kinh",
+      "examples": [
+        {
+          "cn": "我在北京工作。",
+          "pinyin": "Wǒ zài Běijīng gōngzuò.",
+          "vn": "Tôi làm việc ở Bắc Kinh."
+        },
+        {
+          "cn": "北京是中国的首都。",
+          "pinyin": "Běijīng shì Zhōngguó de shǒudū.",
+          "vn": "Bắc Kinh là thủ đô của Trung Quốc."
+        },
+        {
+          "cn": "我想去北京。",
+          "pinyin": "Wǒ xiǎng qù Běijīng.",
+          "vn": "Tôi muốn đi Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "pos": "dt.",
+      "vn": "máy bay",
+      "examples": [
+        {
+          "cn": "我坐飞机去北京。",
+          "pinyin": "Wǒ zuò fēijī qù Běijīng.",
+          "vn": "Tôi đi máy bay đến Bắc Kinh."
+        },
+        {
+          "cn": "飞机几点起飞？",
+          "pinyin": "Fēijī jǐ diǎn qǐfēi?",
+          "vn": "Mấy giờ máy bay cất cánh?"
+        },
+        {
+          "cn": "这是去西安的飞机。",
+          "pinyin": "Zhè shì qù Xī'ān de fēijī.",
+          "vn": "Đây là máy bay đi Tây An."
+        }
+      ]
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "dgt.",
+      "vn": "cần, mất (thời gian)",
+      "examples": [
+        {
+          "cn": "坐飞机要两个小时。",
+          "pinyin": "Zuò fēijī yào liǎng ge xiǎoshí.",
+          "vn": "Đi máy bay mất hai tiếng."
+        },
+        {
+          "cn": "去机场要多长时间？",
+          "pinyin": "Qù jīchǎng yào duō cháng shíjiān?",
+          "vn": "Đến sân bay mất bao lâu?"
+        },
+        {
+          "cn": "这个要三天。",
+          "pinyin": "Zhège yào sān tiān.",
+          "vn": "Cái này cần ba ngày."
+        }
+      ]
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "pos": "dt.",
+      "vn": "giờ, tiếng đồng hồ",
+      "examples": [
+        {
+          "cn": "我等了一个小时。",
+          "pinyin": "Wǒ děng le yí ge xiǎoshí.",
+          "vn": "Tôi đã đợi một tiếng đồng hồ."
+        },
+        {
+          "cn": "坐火车要三个小时。",
+          "pinyin": "Zuò huǒchē yào sān ge xiǎoshí.",
+          "vn": "Đi tàu hỏa mất ba tiếng."
+        },
+        {
+          "cn": "还有一个小时。",
+          "pinyin": "Hái yǒu yí ge xiǎoshí.",
+          "vn": "Còn một tiếng nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "pos": "dt.",
+      "vn": "người nhà",
+      "examples": [
+        {
+          "cn": "我爱我的家人。",
+          "pinyin": "Wǒ ài wǒ de jiārén.",
+          "vn": "Tôi yêu gia đình tôi."
+        },
+        {
+          "cn": "他的家人在北京。",
+          "pinyin": "Tā de jiārén zài Běijīng.",
+          "vn": "Gia đình anh ấy ở Bắc Kinh."
+        },
+        {
+          "cn": "家人去机场接我。",
+          "pinyin": "Jiārén qù jīchǎng jiē wǒ.",
+          "vn": "Gia đình đến sân bay đón tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "pos": "dt.",
+      "vn": "thời gian",
+      "examples": [
+        {
+          "cn": "我没有时间。",
+          "pinyin": "Wǒ méiyǒu shíjiān.",
+          "vn": "Tôi không có thời gian."
+        },
+        {
+          "cn": "你有时间吗？",
+          "pinyin": "Nǐ yǒu shíjiān ma?",
+          "vn": "Bạn có thời gian không?"
+        },
+        {
+          "cn": "时间不早了。",
+          "pinyin": "Shíjiān bù zǎo le.",
+          "vn": "Thời gian không còn sớm nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "dt.",
+      "vn": "sân bay",
+      "examples": [
+        {
+          "cn": "我在机场等你。",
+          "pinyin": "Wǒ zài jīchǎng děng nǐ.",
+          "vn": "Tôi đợi bạn ở sân bay."
+        },
+        {
+          "cn": "他去机场接朋友。",
+          "pinyin": "Tā qù jīchǎng jiē péngyou.",
+          "vn": "Anh ấy đến sân bay đón bạn."
+        },
+        {
+          "cn": "机场很大。",
+          "pinyin": "Jīchǎng hěn dà.",
+          "vn": "Sân bay rất lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "dgt.",
+      "vn": "đón",
+      "examples": [
+        {
+          "cn": "我去机场接你。",
+          "pinyin": "Wǒ qù jīchǎng jiē nǐ.",
+          "vn": "Tôi đến sân bay đón bạn."
+        },
+        {
+          "cn": "谁接你？",
+          "pinyin": "Shéi jiē nǐ?",
+          "vn": "Ai đón bạn?"
+        },
+        {
+          "cn": "他来接我了。",
+          "pinyin": "Tā lái jiē wǒ le.",
+          "vn": "Anh ấy đến đón tôi rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "pos": "dgt.",
+      "vn": "ở, sống, lưu trú",
+      "examples": [
+        {
+          "cn": "我住在北京。",
+          "pinyin": "Wǒ zhù zài Běijīng.",
+          "vn": "Tôi sống ở Bắc Kinh."
+        },
+        {
+          "cn": "你住哪儿？",
+          "pinyin": "Nǐ zhù nǎr?",
+          "vn": "Bạn ở đâu?"
+        },
+        {
+          "cn": "他住在学校。",
+          "pinyin": "Tā zhù zài xuéxiào.",
+          "vn": "Anh ấy ở trong trường."
+        }
+      ]
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "pos": "tt.",
+      "vn": "sớm",
+      "examples": [
+        {
+          "cn": "你来早了。",
+          "pinyin": "Nǐ lái zǎo le.",
+          "vn": "Bạn đến sớm rồi."
+        },
+        {
+          "cn": "我们早点走吧。",
+          "pinyin": "Wǒmen zǎo diǎn zǒu ba.",
+          "vn": "Chúng ta đi sớm một chút đi."
+        },
+        {
+          "cn": "早上好。",
+          "pinyin": "Zǎoshang hǎo.",
+          "vn": "Chào buổi sáng."
+        }
+      ]
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "liên.",
+      "vn": "vậy thì, thế thì",
+      "examples": [
+        {
+          "cn": "那我们走吧。",
+          "pinyin": "Nà wǒmen zǒu ba.",
+          "vn": "Vậy thì chúng ta đi thôi."
+        },
+        {
+          "cn": "那好吧。",
+          "pinyin": "Nà hǎo ba.",
+          "vn": "Vậy thì được rồi."
+        },
+        {
+          "cn": "那你呢？",
+          "pinyin": "Nà nǐ ne?",
+          "vn": "Vậy còn bạn thì sao?"
+        }
+      ]
+    },
+    {
+      "hanzi": "大兴机场",
+      "pinyin": "Dàxīng Jīchǎng",
+      "pos": "danh từ riêng",
+      "vn": "sân bay Đại Hưng",
+      "examples": [
+        {
+          "cn": "我在大兴机场下飞机。",
+          "pinyin": "Wǒ zài Dàxīng Jīchǎng xià fēijī.",
+          "vn": "Tôi xuống máy bay ở sân bay Đại Hưng."
+        },
+        {
+          "cn": "大兴机场很大。",
+          "pinyin": "Dàxīng Jīchǎng hěn dà.",
+          "vn": "Sân bay Đại Hưng rất lớn."
+        },
+        {
+          "cn": "他去大兴机场接我。",
+          "pinyin": "Tā qù Dàxīng Jīchǎng jiē wǒ.",
+          "vn": "Anh ấy đến sân bay Đại Hưng đón tôi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "并列复句“……，还/也……”",
+      "explanation_vn": "Câu phức liên hợp do hai hoặc nhiều mệnh đề có quan hệ lô-gic và kết cấu đối xứng tạo thành. Trong quyển này, chúng ta học câu phức liên hợp \"……, 还/也……\". Phân biệt cách dùng: nếu HAI NGƯỜI KHÁC NHAU cùng có một đặc điểm giống nhau thì chỉ dùng 也 (王老师是北京人，李文也是北京人); nếu CÙNG MỘT NGƯỜI làm thêm một việc khác nữa (muốn nhấn mạnh “ngoài ra còn”) thì dùng 还, nghe nhấn mạnh hơn 也 (我喜欢喝中国茶，还喜欢吃中国菜). Về vị trí: 也/还 luôn đứng sau chủ ngữ, trước động từ.",
+      "examples": [
+        {
+          "cn": "我喜欢这个，也喜欢那个。",
+          "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+          "vn": "Tôi thích cái này, cũng thích cái kia."
+        },
+        {
+          "cn": "王老师是北京人，李文也是北京人。",
+          "pinyin": "Wáng lǎoshī shì Běijīng rén, Lǐ Wén yě shì Běijīng rén.",
+          "vn": "Cô Vương là người Bắc Kinh, Lý Văn cũng là người Bắc Kinh."
+        },
+        {
+          "cn": "我喜欢喝中国茶，还喜欢吃中国菜。",
+          "pinyin": "Wǒ xǐhuan hē Zhōngguó chá, hái xǐhuan chī Zhōngguó cài.",
+          "vn": "Tôi thích uống trà Trung Quốc, còn thích ăn món Trung Quốc nữa."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "你们爱吃哪个菜？",
+          "pinyin": "Nǐmen ài chī nǎge cài?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我喜欢这个，也喜欢那个。",
+          "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "这些菜都好吃，还很好看。",
+          "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+          "pinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr."
+        }
+      ],
+      "translation_vn": "Lý Văn: Các bạn thích ăn món nào?\nBạch Gia Nguyệt: Mình thích món này, cũng thích món kia.\nTrần Thiên Trung: Mấy món này đều ngon, lại còn đẹp mắt nữa.\nLý Văn: Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều vào nhé.",
+      "audio_dialogue": "15-1.mp3",
+      "audio_vocab": "15-2.mp3",
+      "questions": [
+        {
+          "q_cn": "李文爱吃什么菜？",
+          "q_vn": "Lý Văn thích ăn món gì?",
+          "a_cn": "李文爱吃中国菜。",
+          "a_vn": "Lý Văn thích ăn món Trung Quốc."
+        },
+        {
+          "q_cn": "这些菜怎么样？",
+          "q_vn": "Mấy món ăn này thế nào?",
+          "a_cn": "这些菜都好吃，还很好看。",
+          "a_vn": "Mấy món này đều ngon, lại còn đẹp mắt."
+        },
+        {
+          "q_cn": "李文除了爱吃中国菜，还喜欢做什么？",
+          "q_vn": "Ngoài thích ăn món Trung Quốc, Lý Văn còn thích làm gì?",
+          "a_cn": "她也喜欢做中国菜。",
+          "a_vn": "Cô ấy cũng thích nấu món Trung Quốc."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "你们都想去哪儿？",
+          "pinyin": "Nǐmen dōu xiǎng qù nǎr?"
+        },
+        {
+          "speaker": "安妮",
+          "cn": "去年我和男朋友去了西安，今年我想去北京。",
+          "pinyin": "Qùnián wǒ hé nánpéngyou qùle Xī'ān, jīnnián wǒ xiǎng qù Běijīng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "前几年我去了西安，非常好玩儿。今年我也想去北京。",
+          "pinyin": "Qián jǐ nián wǒ qùle Xī'ān, fēicháng hǎowánr. Jīnnián wǒ yě xiǎng qù Běijīng."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我和王老师都是北京人，北京非常漂亮。",
+          "pinyin": "Wǒ hé Wáng lǎoshī dōu shì Běijīng rén, Běijīng fēicháng piàoliang."
+        }
+      ],
+      "translation_vn": "Lý Văn: Mọi người đều muốn đi đâu vậy?\nAnnie: Năm ngoái mình và bạn trai đã đi Tây An, năm nay mình muốn đi Bắc Kinh.\nBạch Gia Nguyệt: Mấy năm trước mình đã đi Tây An, rất thú vị. Năm nay mình cũng muốn đi Bắc Kinh.\nLý Văn: Mình và cô Vương đều là người Bắc Kinh, Bắc Kinh rất đẹp.",
+      "audio_dialogue": "15-3.mp3",
+      "audio_vocab": "15-4.mp3",
+      "questions": [
+        {
+          "q_cn": "Annie去年和男朋友去了哪儿？",
+          "q_vn": "Năm ngoái Annie và bạn trai đã đi đâu?",
+          "a_cn": "她们去年去了西安。",
+          "a_vn": "Năm ngoái họ đã đi Tây An."
+        },
+        {
+          "q_cn": "今年大家都想去哪儿？",
+          "q_vn": "Năm nay mọi người đều muốn đi đâu?",
+          "a_cn": "今年他们都想去北京。",
+          "a_vn": "Năm nay họ đều muốn đi Bắc Kinh."
+        },
+        {
+          "q_cn": "李文和王老师是哪里人？",
+          "q_vn": "Lý Văn và cô Vương là người ở đâu?",
+          "a_cn": "她们都是北京人。",
+          "a_vn": "Họ đều là người Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "你们的飞机到北京要几个小时？",
+          "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "九个小时。",
+          "pinyin": "Jiǔ gè xiǎoshí."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "我家人都在北京，星期天我姐姐也有时间，她可以去机场接你们，你们也可以住我家。",
+          "pinyin": "Wǒ jiārén dōu zài Běijīng, xīngqītiān wǒ jiějie yě yǒu shíjiān, tā kěyǐ qù jīchǎng jiē nǐmen, nǐmen yě kěyǐ zhù wǒ jiā."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我们星期日早上八点到大兴机场，早不早？",
+          "pinyin": "Wǒmen xīngqīrì zǎoshang bā diǎn dào Dàxīng Jīchǎng, zǎo bu zǎo?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "不早。",
+          "pinyin": "Bù zǎo."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "谢谢老师！那我们和您姐姐在大兴机场见！",
+          "pinyin": "Xièxie lǎoshī! Nà wǒmen hé nín jiějie zài Dàxīng Jīchǎng jiàn!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Máy bay của các em đến Bắc Kinh mất mấy tiếng?\nBạch Gia Nguyệt: Chín tiếng ạ.\nVương Nhất Phi: Người nhà cô đều ở Bắc Kinh, chủ nhật chị gái cô cũng rảnh, chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà cô.\nAnnie: Chúng em đến sân bay Đại Hưng lúc tám giờ sáng chủ nhật, có sớm quá không ạ?\nVương Nhất Phi: Không sớm đâu.\nBạch Gia Nguyệt: Cảm ơn cô! Vậy chúng em sẽ gặp chị gái cô ở sân bay Đại Hưng nhé!",
+      "audio_dialogue": "15-5.mp3",
+      "audio_vocab": "15-6.mp3",
+      "questions": [
+        {
+          "q_cn": "他们的飞机到北京要几个小时？",
+          "q_vn": "Máy bay của họ đến Bắc Kinh mất mấy tiếng?",
+          "a_cn": "要九个小时。",
+          "a_vn": "Mất chín tiếng."
+        },
+        {
+          "q_cn": "谁可以去机场接他们？",
+          "q_vn": "Ai có thể ra sân bay đón họ?",
+          "a_cn": "王老师的姐姐可以去机场接他们。",
+          "a_vn": "Chị gái của cô Vương có thể ra sân bay đón họ."
+        },
+        {
+          "q_cn": "他们星期日几点到大兴机场？",
+          "q_vn": "Chủ nhật họ đến sân bay Đại Hưng lúc mấy giờ?",
+          "a_cn": "他们早上八点到大兴机场。",
+          "a_vn": "Họ đến sân bay Đại Hưng lúc tám giờ sáng."
+        }
+      ]
+    }
+  ]
+}

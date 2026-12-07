@@ -1,0 +1,870 @@
+{
+  "vocab": [
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "pos": "dt.",
+      "vn": "hiện nay, bây giờ",
+      "examples": [
+        {
+          "cn": "现在几点?",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "vn": "Bây giờ mấy giờ?"
+        },
+        {
+          "cn": "我现在很忙。",
+          "pinyin": "Wǒ xiànzài hěn máng.",
+          "vn": "Bây giờ tôi rất bận."
+        },
+        {
+          "cn": "现在是几月?",
+          "pinyin": "Xiànzài shì jǐ yuè?",
+          "vn": "Bây giờ là tháng mấy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "lượng.",
+      "vn": "giờ",
+      "examples": [
+        {
+          "cn": "现在三点。",
+          "pinyin": "Xiànzài sān diǎn.",
+          "vn": "Bây giờ là 3 giờ."
+        },
+        {
+          "cn": "我们八点见。",
+          "pinyin": "Wǒmen bā diǎn jiàn.",
+          "vn": "Chúng ta gặp nhau lúc 8 giờ."
+        },
+        {
+          "cn": "现在几点了?",
+          "pinyin": "Xiànzài jǐ diǎn le?",
+          "vn": "Bây giờ mấy giờ rồi?"
+        }
+      ]
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "pos": "dt.",
+      "vn": "buổi sáng sớm",
+      "examples": [
+        {
+          "cn": "早上好!",
+          "pinyin": "Zǎoshang hǎo!",
+          "vn": "Chào buổi sáng!"
+        },
+        {
+          "cn": "我早上七点起床。",
+          "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+          "vn": "Tôi dậy lúc 7 giờ sáng."
+        },
+        {
+          "cn": "他早上不喝水。",
+          "pinyin": "Tā zǎoshang bù hē shuǐ.",
+          "vn": "Buổi sáng anh ấy không uống nước."
+        }
+      ]
+    },
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "pos": "dt.",
+      "vn": "buổi sáng",
+      "examples": [
+        {
+          "cn": "上午我有课。",
+          "pinyin": "Shàngwǔ wǒ yǒu kè.",
+          "vn": "Buổi sáng tôi có tiết học."
+        },
+        {
+          "cn": "他上午去医院。",
+          "pinyin": "Tā shàngwǔ qù yīyuàn.",
+          "vn": "Buổi sáng anh ấy đi bệnh viện."
+        },
+        {
+          "cn": "上午九点上班。",
+          "pinyin": "Shàngwǔ jiǔ diǎn shàngbān.",
+          "vn": "9 giờ sáng đi làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": "lượng.",
+      "vn": "phút",
+      "examples": [
+        {
+          "cn": "现在三点五分。",
+          "pinyin": "Xiànzài sān diǎn wǔ fēn.",
+          "vn": "Bây giờ là 3 giờ 5 phút."
+        },
+        {
+          "cn": "八点十分见。",
+          "pinyin": "Bā diǎn shí fēn jiàn.",
+          "vn": "Gặp lúc 8 giờ 10 phút."
+        },
+        {
+          "cn": "现在两点二十分。",
+          "pinyin": "Xiànzài liǎng diǎn èrshí fēn.",
+          "vn": "Bây giờ là 2 giờ 20 phút."
+        }
+      ]
+    },
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "pos": "dt.",
+      "vn": "tiết học; bài học",
+      "examples": [
+        {
+          "cn": "我今天有三节课。",
+          "pinyin": "Wǒ jīntiān yǒu sān jié kè.",
+          "vn": "Hôm nay tôi có 3 tiết học."
+        },
+        {
+          "cn": "这节课很有意思。",
+          "pinyin": "Zhè jié kè hěn yǒu yìsi.",
+          "vn": "Tiết học này rất thú vị."
+        },
+        {
+          "cn": "下午没有课。",
+          "pinyin": "Xiàwǔ méiyǒu kè.",
+          "vn": "Buổi chiều không có tiết học."
+        }
+      ]
+    },
+    {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "pos": "dt.",
+      "vn": "buổi chiều",
+      "examples": [
+        {
+          "cn": "下午我们见。",
+          "pinyin": "Xiàwǔ wǒmen jiàn.",
+          "vn": "Chiều chúng ta gặp nhau."
+        },
+        {
+          "cn": "他下午去书店。",
+          "pinyin": "Tā xiàwǔ qù shūdiàn.",
+          "vn": "Chiều anh ấy đi hiệu sách."
+        },
+        {
+          "cn": "下午三点上课。",
+          "pinyin": "Xiàwǔ sān diǎn shàngkè.",
+          "vn": "3 giờ chiều vào học."
+        }
+      ]
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "pos": "dgt.",
+      "vn": "gặp",
+      "examples": [
+        {
+          "cn": "我们明天见。",
+          "pinyin": "Wǒmen míngtiān jiàn.",
+          "vn": "Mai chúng ta gặp nhau."
+        },
+        {
+          "cn": "很高兴见到你。",
+          "pinyin": "Hěn gāoxìng jiàn dào nǐ.",
+          "vn": "Rất vui được gặp bạn."
+        },
+        {
+          "cn": "晚上八点见。",
+          "pinyin": "Wǎnshang bā diǎn jiàn.",
+          "vn": "Gặp lúc 8 giờ tối."
+        }
+      ]
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "pos": "trợ.",
+      "vn": "trợ từ ngữ khí biểu thị đề nghị, bàn bạc, khuyên bảo, yêu cầu",
+      "examples": [
+        {
+          "cn": "我们走吧。",
+          "pinyin": "Wǒmen zǒu ba.",
+          "vn": "Chúng ta đi thôi."
+        },
+        {
+          "cn": "你看吧。",
+          "pinyin": "Nǐ kàn ba.",
+          "vn": "Bạn xem đi."
+        },
+        {
+          "cn": "吃饭吧!",
+          "pinyin": "Chīfàn ba!",
+          "vn": "Ăn cơm thôi!"
+        }
+      ]
+    },
+    {
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "pos": "dt.",
+      "vn": "rạp chiếu phim",
+      "examples": [
+        {
+          "cn": "我们去电影院吧。",
+          "pinyin": "Wǒmen qù diànyǐngyuàn ba.",
+          "vn": "Chúng ta đi rạp chiếu phim đi."
+        },
+        {
+          "cn": "电影院在哪儿?",
+          "pinyin": "Diànyǐngyuàn zài nǎr?",
+          "vn": "Rạp chiếu phim ở đâu?"
+        },
+        {
+          "cn": "电影院里人很多。",
+          "pinyin": "Diànyǐngyuàn lǐ rén hěn duō.",
+          "vn": "Trong rạp chiếu phim rất đông người."
+        }
+      ]
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "pos": "dgt.",
+      "vn": "xem; nhìn; đọc",
+      "examples": [
+        {
+          "cn": "我喜欢看书。",
+          "pinyin": "Wǒ xǐhuan kàn shū.",
+          "vn": "Tôi thích đọc sách."
+        },
+        {
+          "cn": "你看什么?",
+          "pinyin": "Nǐ kàn shénme?",
+          "vn": "Bạn đang xem gì?"
+        },
+        {
+          "cn": "我们去看电影。",
+          "pinyin": "Wǒmen qù kàn diànyǐng.",
+          "vn": "Chúng ta đi xem phim."
+        }
+      ]
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "pos": "dt.",
+      "vn": "phim",
+      "examples": [
+        {
+          "cn": "这个电影很好看。",
+          "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+          "vn": "Bộ phim này rất hay."
+        },
+        {
+          "cn": "你喜欢看电影吗?",
+          "pinyin": "Nǐ xǐhuan kàn diànyǐng ma?",
+          "vn": "Bạn có thích xem phim không?"
+        },
+        {
+          "cn": "我们晚上看电影。",
+          "pinyin": "Wǒmen wǎnshang kàn diànyǐng.",
+          "vn": "Tối nay chúng ta xem phim."
+        }
+      ]
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "pos": "dt.",
+      "vn": "việc, chuyện",
+      "examples": [
+        {
+          "cn": "你有事吗?",
+          "pinyin": "Nǐ yǒu shì ma?",
+          "vn": "Bạn có việc gì không?"
+        },
+        {
+          "cn": "我今天没有事。",
+          "pinyin": "Wǒ jīntiān méiyǒu shì.",
+          "vn": "Hôm nay tôi không có việc gì."
+        },
+        {
+          "cn": "这是我的事。",
+          "pinyin": "Zhè shì wǒ de shì.",
+          "vn": "Đây là việc của tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "pos": "dgt.",
+      "vn": "lên lớp, học",
+      "examples": [
+        {
+          "cn": "我们九点上课。",
+          "pinyin": "Wǒmen jiǔ diǎn shàngkè.",
+          "vn": "Chúng tôi vào học lúc 9 giờ."
+        },
+        {
+          "cn": "他正在上课。",
+          "pinyin": "Tā zhèngzài shàngkè.",
+          "vn": "Anh ấy đang học."
+        },
+        {
+          "cn": "快上课了。",
+          "pinyin": "Kuài shàngkè le.",
+          "vn": "Sắp vào học rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "pos": "trợ.",
+      "vn": "trợ từ ngữ khí xác nhận sự việc",
+      "examples": [
+        {
+          "cn": "我很好,你呢?",
+          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "vn": "Tôi khỏe, còn bạn thì sao?"
+        },
+        {
+          "cn": "他在哪儿呢?",
+          "pinyin": "Tā zài nǎr ne?",
+          "vn": "Anh ấy đang ở đâu nhỉ?"
+        },
+        {
+          "cn": "我的书呢?",
+          "pinyin": "Wǒ de shū ne?",
+          "vn": "Sách của tôi đâu rồi?"
+        }
+      ]
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "pos": "số.",
+      "vn": "rưỡi, nửa",
+      "examples": [
+        {
+          "cn": "现在三点半。",
+          "pinyin": "Xiànzài sān diǎn bàn.",
+          "vn": "Bây giờ là 3 giờ rưỡi."
+        },
+        {
+          "cn": "我只吃了一半。",
+          "pinyin": "Wǒ zhǐ chīle yíbàn.",
+          "vn": "Tôi chỉ ăn một nửa."
+        },
+        {
+          "cn": "八点半见。",
+          "pinyin": "Bā diǎn bàn jiàn.",
+          "vn": "Gặp lúc 8 giờ rưỡi."
+        }
+      ]
+    },
+    {
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "pos": "dgt.",
+      "vn": "tan học, hết tiết",
+      "examples": [
+        {
+          "cn": "我们十二点下课。",
+          "pinyin": "Wǒmen shí'èr diǎn xiàkè.",
+          "vn": "Chúng tôi tan học lúc 12 giờ."
+        },
+        {
+          "cn": "下课了!",
+          "pinyin": "Xiàkè le!",
+          "vn": "Tan học rồi!"
+        },
+        {
+          "cn": "下课以后我们去吃饭。",
+          "pinyin": "Xiàkè yǐhòu wǒmen qù chīfàn.",
+          "vn": "Tan học xong chúng ta đi ăn cơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "dgt.",
+      "vn": "ở, tại",
+      "examples": [
+        {
+          "cn": "我在家。",
+          "pinyin": "Wǒ zài jiā.",
+          "vn": "Tôi đang ở nhà."
+        },
+        {
+          "cn": "他在学校。",
+          "pinyin": "Tā zài xuéxiào.",
+          "vn": "Anh ấy đang ở trường."
+        },
+        {
+          "cn": "你在哪儿?",
+          "pinyin": "Nǐ zài nǎr?",
+          "vn": "Bạn đang ở đâu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "dt.",
+      "vn": "nhà",
+      "examples": [
+        {
+          "cn": "我家很大。",
+          "pinyin": "Wǒ jiā hěn dà.",
+          "vn": "Nhà tôi rất to."
+        },
+        {
+          "cn": "我回家了。",
+          "pinyin": "Wǒ huí jiā le.",
+          "vn": "Tôi về nhà rồi."
+        },
+        {
+          "cn": "你家在哪儿?",
+          "pinyin": "Nǐ jiā zài nǎr?",
+          "vn": "Nhà bạn ở đâu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "pos": "dt.",
+      "vn": "bên trong, trong",
+      "examples": [
+        {
+          "cn": "书在包里。",
+          "pinyin": "Shū zài bāo lǐ.",
+          "vn": "Sách ở trong cặp."
+        },
+        {
+          "cn": "家里有五个人。",
+          "pinyin": "Jiā lǐ yǒu wǔ gè rén.",
+          "vn": "Trong nhà có 5 người."
+        },
+        {
+          "cn": "房间里很干净。",
+          "pinyin": "Fángjiān lǐ hěn gānjìng.",
+          "vn": "Trong phòng rất sạch sẽ."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "pos": "dt.",
+      "vn": "buổi tối",
+      "examples": [
+        {
+          "cn": "晚上好!",
+          "pinyin": "Wǎnshang hǎo!",
+          "vn": "Chào buổi tối!"
+        },
+        {
+          "cn": "我晚上七点吃饭。",
+          "pinyin": "Wǒ wǎnshang qī diǎn chīfàn.",
+          "vn": "Tôi ăn cơm lúc 7 giờ tối."
+        },
+        {
+          "cn": "晚上我们看电影。",
+          "pinyin": "Wǎnshang wǒmen kàn diànyǐng.",
+          "vn": "Tối nay chúng ta xem phim."
+        }
+      ]
+    },
+    {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "pos": "dt.",
+      "vn": "bệnh viện",
+      "examples": [
+        {
+          "cn": "他在医院工作。",
+          "pinyin": "Tā zài yīyuàn gōngzuò.",
+          "vn": "Anh ấy làm việc ở bệnh viện."
+        },
+        {
+          "cn": "医院在前边。",
+          "pinyin": "Yīyuàn zài qiánbian.",
+          "vn": "Bệnh viện ở phía trước."
+        },
+        {
+          "cn": "我去医院看病。",
+          "pinyin": "Wǒ qù yīyuàn kànbìng.",
+          "vn": "Tôi đi khám bệnh ở bệnh viện."
+        }
+      ]
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "pos": "dgt.",
+      "vn": "đi làm",
+      "examples": [
+        {
+          "cn": "我八点上班。",
+          "pinyin": "Wǒ bā diǎn shàngbān.",
+          "vn": "Tôi đi làm lúc 8 giờ."
+        },
+        {
+          "cn": "他每天上班。",
+          "pinyin": "Tā měitiān shàngbān.",
+          "vn": "Anh ấy ngày nào cũng đi làm."
+        },
+        {
+          "cn": "你几点上班?",
+          "pinyin": "Nǐ jǐ diǎn shàngbān?",
+          "vn": "Mấy giờ bạn đi làm?"
+        }
+      ]
+    },
+    {
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "pos": "dt.",
+      "vn": "cửa hàng",
+      "examples": [
+        {
+          "cn": "那个店很好。",
+          "pinyin": "Nàge diàn hěn hǎo.",
+          "vn": "Cửa hàng đó rất tốt."
+        },
+        {
+          "cn": "店里人很多。",
+          "pinyin": "Diàn lǐ rén hěn duō.",
+          "vn": "Trong cửa hàng rất đông người."
+        },
+        {
+          "cn": "这是我家的店。",
+          "pinyin": "Zhè shì wǒ jiā de diàn.",
+          "vn": "Đây là cửa hàng nhà tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": "dt.",
+      "vn": "rau; món ăn",
+      "examples": [
+        {
+          "cn": "这个菜很好吃。",
+          "pinyin": "Zhège cài hěn hǎochī.",
+          "vn": "Món ăn này rất ngon."
+        },
+        {
+          "cn": "妈妈做菜。",
+          "pinyin": "Māma zuò cài.",
+          "vn": "Mẹ nấu món ăn."
+        },
+        {
+          "cn": "我喜欢吃菜。",
+          "pinyin": "Wǒ xǐhuan chī cài.",
+          "vn": "Tôi thích ăn rau."
+        }
+      ]
+    },
+    {
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "pos": "lượng.",
+      "vn": "phút",
+      "examples": [
+        {
+          "cn": "等五分钟。",
+          "pinyin": "Děng wǔ fēnzhōng.",
+          "vn": "Đợi 5 phút."
+        },
+        {
+          "cn": "我十分钟就到。",
+          "pinyin": "Wǒ shí fēnzhōng jiù dào.",
+          "vn": "10 phút nữa tôi sẽ đến."
+        },
+        {
+          "cn": "这节课四十分钟。",
+          "pinyin": "Zhè jié kè sìshí fēnzhōng.",
+          "vn": "Tiết học này 40 phút."
+        }
+      ]
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "pos": "dt.",
+      "vn": "sau, sau đó",
+      "examples": [
+        {
+          "cn": "下课后我们去吃饭。",
+          "pinyin": "Xiàkè hòu wǒmen qù chīfàn.",
+          "vn": "Tan học xong chúng ta đi ăn cơm."
+        },
+        {
+          "cn": "以后再说。",
+          "pinyin": "Yǐhòu zài shuō.",
+          "vn": "Sau này nói tiếp."
+        },
+        {
+          "cn": "两天后他回家。",
+          "pinyin": "Liǎng tiān hòu tā huí jiā.",
+          "vn": "2 ngày nữa anh ấy về nhà."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "时间的表达（2）",
+      "explanation_vn": "Dùng \"点\" và \"分\" để diễn đạt mốc thời gian cụ thể: \"点\" dùng cho giờ chẵn, không phải giờ chẵn thì dùng \"分\" (phút); \"分\" có thể lược bỏ, nhưng khi là \"mười phút\" thì không được lược bỏ \"分\"; khi thời gian dưới mười phút phải đọc \"零\". Ngoài ra, các danh từ chỉ thời gian như \"上午, 中午, 下午, 晚上\" có thể dùng để diễn đạt khoảng thời gian, và có thể đứng trước mốc thời gian cụ thể. Có 2 ngoại lệ cần nhớ: đúng 10 phút vẫn phải giữ chữ 分 (九点十分, không bỏ thành 九点十); dưới 10 phút phải đọc thêm 零 (二十二点零五). Ngoài ra, 2 giờ không nói 二点 mà phải nói 两点; 12 giờ là 十二点 (không có cách nói khác).",
+      "examples": [
+        {
+          "cn": "现在二十一点十分。",
+          "pinyin": "Xiànzài èrshíyī diǎn shí fēn.",
+          "vn": "Bây giờ là 21 giờ 10 phút."
+        },
+        {
+          "cn": "下午两点半。",
+          "pinyin": "Xiàwǔ liǎng diǎn bàn.",
+          "vn": "Hai giờ rưỡi chiều."
+        },
+        {
+          "cn": "晚上九点十分。",
+          "pinyin": "Wǎnshang jiǔ diǎn shí fēn.",
+          "vn": "Chín giờ mười phút tối."
+        }
+      ]
+    },
+    {
+      "title": "语气助词“吧”(1)",
+      "explanation_vn": "Trong bài này, trợ từ ngữ khí \"吧\" đọc nhẹ (ba), đặt ở cuối câu, biểu thị sự đề nghị, bàn bạc, khuyên bảo hoặc yêu cầu. Phân biệt 吧 với 吗: 吗 hỏi “có hay không” và chờ câu trả lời thông tin; còn 吧 dùng để đề nghị, rủ rê, chờ người nghe đồng ý hoặc từ chối. Đồng ý thường nói 好的/好; từ chối thường nói 对不起，我…(có việc/có lịch bận). Ba trợ từ cuối câu cần phân biệt: 吗 (hỏi có/không), 呢 (còn…thì sao?), 吧 (…nhé/…đi).",
+      "examples": [
+        {
+          "cn": "我们下午三点见吧。",
+          "pinyin": "Wǒmen xiàwǔ sān diǎn jiàn ba.",
+          "vn": "Chúng ta gặp nhau lúc ba giờ chiều nhé."
+        },
+        {
+          "cn": "你去超市买吧。",
+          "pinyin": "Nǐ qù chāoshì mǎi ba.",
+          "vn": "Bạn đi siêu thị mua đi."
+        },
+        {
+          "cn": "我们去西安饭店吃晚饭吧。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chī wǎnfàn ba.",
+          "vn": "Chúng ta đi nhà hàng Tây An ăn tối nhé."
+        }
+      ]
+    },
+    {
+      "title": "副词、时间词语作状语的位置",
+      "explanation_vn": "Trong tiếng Hán, khi phó từ, từ ngữ chỉ thời gian làm trạng ngữ, thường phải đặt trước động từ hoặc tính từ. Lưu ý: từ chỉ thời gian có thể đứng ở một trong hai vị trí — đầu câu hoặc ngay sau chủ ngữ — nhưng luôn luôn đứng TRƯỚC động từ/tính từ, không bao giờ để ở cuối câu như tiếng Việt. Có nhiều phó từ cùng xuất hiện thì cũng đứng trước 不/很: 我也不想去。",
+      "examples": [
+        {
+          "cn": "我不想去。",
+          "pinyin": "Wǒ bù xiǎng qù.",
+          "vn": "Tôi không muốn đi."
+        },
+        {
+          "cn": "妹妹很高兴。",
+          "pinyin": "Mèimei hěn gāoxìng.",
+          "vn": "Em gái rất vui."
+        },
+        {
+          "cn": "她上午十点半上课。",
+          "pinyin": "Tā shàngwǔ shí diǎn bàn shàngkè.",
+          "vn": "Cô ấy mười giờ rưỡi sáng lên lớp."
+        }
+      ]
+    },
+    {
+      "title": "语气助词“呢”(2)",
+      "explanation_vn": "Trợ từ ngữ khí \"呢\" trong bài này đặt ở cuối câu, biểu thị sự xác nhận một sự việc. Cấu trúc cơ bản: ……呢。 Phân biệt 呢(1) ở Bài 4 (câu hỏi, dùng để hỏi lại “còn…thì sao”) với 呢(2) ở đây (câu trần thuật, có dấu chấm, dùng để khẳng định/nhấn mạnh một sự thật). 呢(2) hay đi cùng với 还 (vẫn còn): 还上课呢, 还有事呢.",
+      "examples": [
+        {
+          "cn": "我明天下午两点还上课呢。",
+          "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne.",
+          "vn": "Ngày mai lúc hai giờ chiều tôi vẫn còn phải học đấy."
+        },
+        {
+          "cn": "妹妹会做两个菜呢。",
+          "pinyin": "Mèimei huì zuò liǎng gè cài ne.",
+          "vn": "Em gái biết nấu hai món ăn đấy."
+        },
+        {
+          "cn": "李文晚上还有事呢。",
+          "pinyin": "Lǐ Wén wǎnshang hái yǒu shì ne.",
+          "vn": "Lý Văn tối nay vẫn còn việc đấy."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?"
+        },
+        {
+          "speaker": "安妮",
+          "cn": "早上八点四十。",
+          "pinyin": "Zǎoshang bā diǎn sìshí."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我上午十点十分有课。",
+          "pinyin": "Wǒ shàngwǔ shí diǎn shí fēn yǒu kè."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "好的，我们下午两点见吧。",
+          "pinyin": "Hǎo de, wǒmen xiàwǔ liǎng diǎn jiàn ba."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Bây giờ là mấy giờ?\nAnnie: Tám giờ bốn mươi sáng.\nBạch Gia Nguyệt: Tôi có tiết học lúc mười giờ mười phút sáng.\nAnnie: Được, chiều chúng ta gặp nhau lúc hai giờ nhé.",
+      "audio_dialogue": "7-1.mp3",
+      "audio_vocab": "7-2.mp3",
+      "questions": [
+        {
+          "q_cn": "现在几点？",
+          "q_vn": "Bây giờ là mấy giờ?",
+          "a_cn": "现在早上八点四十。",
+          "a_vn": "Bây giờ là tám giờ bốn mươi sáng."
+        },
+        {
+          "q_cn": "白嘉月上午几点有课？",
+          "q_vn": "Sáng nay Bạch Gia Nguyệt có tiết học lúc mấy giờ?",
+          "a_cn": "她上午十点十分有课。",
+          "a_vn": "Cô ấy có tiết học lúc mười giờ mười phút sáng."
+        },
+        {
+          "q_cn": "他们下午几点见？",
+          "q_vn": "Chiều nay họ gặp nhau lúc mấy giờ?",
+          "a_cn": "他们下午两点见。",
+          "a_vn": "Họ gặp nhau lúc hai giờ chiều."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "下午我想去电影院看电影，你去吗？",
+          "pinyin": "Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我不想去，下午还有事。",
+          "pinyin": "Wǒ bù xiǎng qù, xiàwǔ hái yǒu shì."
+        },
+        {
+          "speaker": "李文",
+          "cn": "好的。明天呢？",
+          "pinyin": "Hǎo de. Míngtiān ne?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我明天下午两点还上课呢，四点半下课。",
+          "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè."
+        }
+      ],
+      "translation_vn": "Lý Văn: Chiều nay tôi muốn đi rạp xem phim, bạn đi không?\nBạch Gia Nguyệt: Tôi không muốn đi, chiều nay tôi còn có việc.\nLý Văn: Được rồi. Thế ngày mai thì sao?\nBạch Gia Nguyệt: Ngày mai chiều tôi vẫn còn phải học đến hai giờ, bốn giờ rưỡi mới tan học.",
+      "audio_dialogue": "7-3.mp3",
+      "audio_vocab": "7-4.mp3",
+      "questions": [
+        {
+          "q_cn": "李文下午想去哪儿？",
+          "q_vn": "Chiều nay Lý Văn muốn đi đâu?",
+          "a_cn": "他想去电影院看电影。",
+          "a_vn": "Anh ấy muốn đi rạp chiếu phim xem phim."
+        },
+        {
+          "q_cn": "白嘉月下午去看电影吗？",
+          "q_vn": "Chiều nay Bạch Gia Nguyệt có đi xem phim không?",
+          "a_cn": "她不去，因为她下午还有事。",
+          "a_vn": "Cô ấy không đi, vì chiều nay cô ấy còn có việc."
+        },
+        {
+          "q_cn": "白嘉月明天下午几点下课？",
+          "q_vn": "Chiều mai Bạch Gia Nguyệt tan học lúc mấy giờ?",
+          "a_cn": "她明天下午四点半下课。",
+          "a_vn": "Chiều mai cô ấy tan học lúc bốn giờ rưỡi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "喂，你在哪儿呢？",
+          "pinyin": "Wèi, nǐ zài nǎr ne?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我在家里呢。",
+          "pinyin": "Wǒ zài jiā li ne."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我晚上六点半下班。",
+          "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我八点去医院上班。",
+          "pinyin": "Wǒ bā diǎn qù yīyuàn shàngbān."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好的，你去店里买些菜吧。",
+          "pinyin": "Hǎo de, nǐ qù diàn li mǎi xiē cài ba."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好，我十分钟后去。",
+          "pinyin": "Hǎo, wǒ shí fēnzhōng hòu qù."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Alo, anh đang ở đâu thế?\nLưu Minh: Anh đang ở nhà.\nVương Nhất Tuyết: Tối nay em tan làm lúc sáu giờ rưỡi.\nLưu Minh: Anh đi làm ở bệnh viện lúc tám giờ.\nVương Nhất Tuyết: Được rồi, anh ghé cửa hàng mua ít rau nhé.\nLưu Minh: Được, mười phút nữa anh đi.",
+      "audio_dialogue": "7-5.mp3",
+      "audio_vocab": "7-6.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明在哪儿？",
+          "q_vn": "Lưu Minh đang ở đâu?",
+          "a_cn": "他在家里。",
+          "a_vn": "Anh ấy đang ở nhà."
+        },
+        {
+          "q_cn": "王一雪晚上几点下班？",
+          "q_vn": "Tối nay Vương Nhất Tuyết tan làm lúc mấy giờ?",
+          "a_cn": "她晚上六点半下班。",
+          "a_vn": "Cô ấy tan làm lúc sáu giờ rưỡi tối."
+        },
+        {
+          "q_cn": "刘明几点去医院上班？",
+          "q_vn": "Lưu Minh đi làm ở bệnh viện lúc mấy giờ?",
+          "a_cn": "他八点去医院上班。",
+          "a_vn": "Anh ấy đi làm ở bệnh viện lúc tám giờ."
+        }
+      ]
+    }
+  ]
+}

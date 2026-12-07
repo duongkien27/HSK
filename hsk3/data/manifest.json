@@ -1,0 +1,345 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title_cn": "我们去机场接你们",
+      "title_pinyin": "Wǒmen qù jīchǎng jiē nǐmen",
+      "title_vn": "Chúng tôi đi đón các bạn ở sân bay",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng định ngữ nhiều lớp để miêu tả đặc điểm của người hoặc sự vật.",
+        "Có thể nghe hiểu và giải quyết các vấn đề liên quan đến việc làm mất đồ vật.",
+        "Nắm vững cách dùng của đại từ nghi vấn, có thể diễn đạt thông tin về người, sự vật hoặc địa điểm không xác định."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 2,
+      "title_cn": "你们想吃什么就点什么",
+      "title_pinyin": "Nǐmen xiǎng chī shénme jiù diǎn shénme",
+      "title_vn": "Các bạn muốn ăn gì thì gọi món đó",
+      "goals": [
+        "Có thể nghe hiểu và nói về món ăn, dịch vụ của nhà hàng và thói quen ăn uống cá nhân.",
+        "Có thể nghe hiểu và sử dụng đại từ nghi vấn để chỉ bất kỳ đối tượng nào.",
+        "Hiểu biết về dụng cụ ăn uống mà người Trung Quốc sử dụng khi dùng bữa."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 3,
+      "title_cn": "这个小区挺好的",
+      "title_pinyin": "Zhège xiǎoqū tǐng hǎo de",
+      "title_vn": "Khu dân cư này khá tốt",
+      "goals": [
+        "Có thể nghe hiểu và trò chuyện về môi trường sống và tình hình nhà cửa.",
+        "Có thể nghe hiểu và sử dụng \"挺\" (tǐng), \"坏了\" (huài le) để biểu thị mức độ.",
+        "Nắm vững cách dùng \"就\" (jiù) và \"才\" (cái), có thể diễn đạt thông tin về thời điểm sớm/muộn, nhanh/chậm của hành động."
+      ],
+      "vocabCount": 26,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 4,
+      "title_cn": "这家宾馆跟别的都不一样",
+      "title_pinyin": "Zhè jiā bīnguǎn gēn biéde dōu bù yíyàng",
+      "title_vn": "Khách sạn này khác hẳn những nơi khác",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về kế hoạch kỳ nghỉ, diễn đạt cảm nhận trong quá trình du lịch.",
+        "Có thể nghe hiểu và diễn đạt ý nghĩa phủ định hoàn toàn.",
+        "Nắm được cách dùng của \"除了\", có thể diễn đạt ý loại trừ hoặc bổ sung."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 5,
+      "title_cn": "这样的照片才好看",
+      "title_pinyin": "Zhèyàng de zhàopiàn cái hǎokàn",
+      "title_vn": "Ảnh như thế này mới đẹp",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu về cuộc sống giải trí yêu thích của bản thân.",
+        "Có thể nghe hiểu và diễn đạt hai hành động xảy ra kế tiếp nhau.",
+        "Nắm được cách dùng của câu tồn hiện (3), có thể diễn đạt sự xuất hiện hoặc biến mất của người hay sự vật."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 6,
+      "title_cn": "高铁上还可以点外卖",
+      "title_pinyin": "Gāotiě shàng hái kěyǐ diǎn wàimài",
+      "title_vn": "Trên tàu cao tốc còn có thể gọi đồ ăn mang tới",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu về đặc điểm các phương tiện giao thông cũng như trải nghiệm đi lại.",
+        "Có thể nghe hiểu và sử dụng \"如果\" để diễn đạt tình huống giả thiết và kết quả.",
+        "Nắm được cụm từ \"越来越\", có thể miêu tả xu hướng biến đổi của sự vật.",
+        "Tìm hiểu phương thức giao thông hiện đại của Trung Quốc — tàu cao tốc."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 7,
+      "title_cn": "那条裙子比短裤更好看",
+      "title_pinyin": "Nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn",
+      "title_vn": "Chiếc váy đó đẹp hơn cái quần short",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu về trải nghiệm mua sắm.",
+        "Có thể nghe hiểu và đánh giá đặc điểm của sản phẩm.",
+        "Nắm vững cách dùng câu so sánh (10), có thể so sánh các sản phẩm.",
+        "Hiểu được phương thức mua sắm của người Trung Quốc."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 8,
+      "title_cn": "今天我出院了",
+      "title_pinyin": "Jīntiān wǒ chūyuàn le",
+      "title_vn": "Hôm nay tôi đã xuất viện",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả trải nghiệm khám bệnh cùng cách dùng thuốc.",
+        "Có thể nghe hiểu và trao đổi về tình trạng sức khỏe và thói quen sống lành mạnh.",
+        "Nắm vững cách dùng bổ ngữ thời lượng (2), có thể diễn đạt khoảng thời gian kéo dài từ khi động tác kết thúc đến hiện tại."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 9,
+      "title_cn": "打不好没关系",
+      "title_pinyin": "Dǎ bù hǎo méi guānxi",
+      "title_vn": "Chơi không giỏi cũng không sao",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu tên gọi, vận động viên, ảnh hưởng... của các cuộc thi đấu thể thao.",
+        "Có thể nghe hiểu và sử dụng bổ ngữ khả năng để diễn đạt khả năng xảy ra của một tình huống.",
+        "Nắm vững cách dùng cấu trúc \"越A越B\", có thể diễn đạt sự thay đổi của sự vật hoặc tình huống."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 10,
+      "title_cn": "你明天再把书还给我",
+      "title_pinyin": "Nǐ Míngtiān Zài Bǎ Shū Huán Gěi Wǒ",
+      "title_vn": "Ngày mai bạn trả sách lại cho tôi nhé",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu về tình hình học tập và thi cử.",
+        "Có thể nghe hiểu và trao đổi về những vấn đề gặp phải trong học tập, chia sẻ phương pháp học tập.",
+        "Nắm vững cách dùng câu chữ \"把\" (1), có thể miêu tả sự thay đổi vị trí của sự vật.",
+        "Hiểu biết về hệ thống giáo dục và chế độ chuyển cấp học của Trung Quốc."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 11,
+      "title_cn": "看来我没办法解决这个问题",
+      "title_pinyin": "Kànlái wǒ méi bànfǎ jiějué zhège wèntí",
+      "title_vn": "Có vẻ như tôi không có cách nào giải quyết vấn đề này",
+      "goals": [
+        "Có thể nghe hiểu và trao đổi về tình hình công việc.",
+        "Có thể nghe hiểu và bàn luận về lựa chọn nghề nghiệp và cảm nhận về công việc.",
+        "Nắm vững cách dùng \"看来\" (có vẻ như), có thể suy đoán và phân tích sự việc."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 12,
+      "title_cn": "这个季节天气变化很快",
+      "title_pinyin": "Zhège jìjié tiānqì biànhuà hěn kuài",
+      "title_vn": "Mùa này thời tiết thay đổi rất nhanh",
+      "goals": [
+        "Có thể nghe hiểu và nói chuyện về sự thay đổi của thời tiết.",
+        "Có thể nghe hiểu và giới thiệu tình hình khí hậu của một nơi cũng như sở thích của bản thân về các mùa.",
+        "Nắm được cách dùng của \"就\", có thể nhấn mạnh số lượng ít hoặc trường hợp ngoại lệ.",
+        "Hiểu được đặc điểm bốn mùa ở Bắc Kinh."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 13,
+      "title_cn": "我的新邻居来自英国",
+      "title_pinyin": "Wǒ de xīn línjū láizì Yīngguó",
+      "title_vn": "Người hàng xóm mới của tôi đến từ Anh",
+      "goals": [
+        "Có thể nghe hiểu và thảo luận về sự khác biệt trong thói quen sinh hoạt giữa các vùng miền khác nhau.",
+        "Có thể nghe hiểu và sử dụng các cách nói lịch sự như cảm ơn, chúc phúc và khen ngợi.",
+        "Nắm vững cách dùng \"一边……, 一边……\" để miêu tả các hành động diễn ra đồng thời."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 14,
+      "title_cn": "这本书被别人借走了",
+      "title_pinyin": "Zhè běn shū bèi biérén jiè zǒu le",
+      "title_vn": "Cuốn sách này đã bị người khác mượn mất rồi",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu về các hoạt động trong khuôn viên trường học.",
+        "Có thể nghe hiểu và bày tỏ sự động viên, khích lệ đối với người khác.",
+        "Nắm vững cách dùng câu bị động (1) để biểu đạt ý nghĩa bị động."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 15,
+      "title_cn": "我是半个南京人",
+      "title_pinyin": "Wǒ shì bàn gè Nánjīngrén",
+      "title_vn": "Tôi coi như nửa người Nam Kinh",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả vị trí cũng như thông tin môi trường xung quanh của một địa điểm.",
+        "Có thể nghe hiểu và giới thiệu về cảnh quan thiên nhiên hoặc lịch sử văn hóa của một địa điểm.",
+        "Nắm vững cụm từ \"在……看来\" để biểu đạt quan điểm của cá nhân hoặc một nhóm người.",
+        "Tìm hiểu những thông tin cơ bản về Nam Kinh và sông Hoàng Hà."
+      ],
+      "vocabCount": 26,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 16,
+      "title_cn": "我听说有的熊猫出国了",
+      "title_pinyin": "Wǒ tīngshuō yǒude xióngmāo chūguó le",
+      "title_vn": "Tôi nghe nói có con gấu trúc đã ra nước ngoài",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả đặc điểm, tập tính và môi trường sống của động vật.",
+        "Có thể nghe hiểu và bày tỏ quan điểm cá nhân về động vật.",
+        "Nắm vững cách dùng câu so sánh (11), có thể diễn đạt sự khác biệt về số lượng hoặc thời gian giữa các sự vật.",
+        "Tìm hiểu những thông tin cơ bản về gấu trúc lớn."
+      ],
+      "vocabCount": 26,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 17,
+      "title_cn": "我要多向认真的人学习",
+      "title_pinyin": "Wǒ yào duō xiàng rènzhēn de rén xuéxí",
+      "title_vn": "Tôi phải học hỏi nhiều hơn từ những người làm việc nghiêm túc",
+      "goals": [
+        "Có thể nghe hiểu và bày tỏ các cảm xúc như buồn bã, bối rối, không hài lòng trong lòng.",
+        "Có thể nghe hiểu và sử dụng câu hỏi phản vấn \"不是……吗？\" để biểu đạt tình cảm và ngữ khí.",
+        "Nắm vững cách dùng \"只有\", có thể diễn đạt điều kiện duy nhất và kết quả."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 4,
+      "textsCount": 4
+    },
+    {
+      "id": 18,
+      "title_cn": "我学会了包饺子",
+      "title_pinyin": "Wǒ xuéhuìle bāo jiǎozi",
+      "title_vn": "Tôi đã học được cách gói sủi cảo",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả những thay đổi trong cuộc sống và trải nghiệm trưởng thành.",
+        "Có thể nghe hiểu và sử dụng số ước lượng để diễn đạt số lượng không chắc chắn.",
+        "Nắm vững cách dùng \"只要\", có thể diễn đạt điều kiện đủ và kết quả.",
+        "Tìm hiểu phong tục của ngày lễ truyền thống Trung Quốc \"Xuân Tiết\" (Tết Nguyên Đán)."
+      ],
+      "vocabCount": 29,
+      "grammarCount": 4,
+      "textsCount": 4
+    }
+  ],
+  "pos_table": [
+    {
+      "pos_cn": "名词",
+      "pos_vn": "Danh từ",
+      "abbr": "dt."
+    },
+    {
+      "pos_cn": "动词",
+      "pos_vn": "Động từ",
+      "abbr": "dgt."
+    },
+    {
+      "pos_cn": "形容词",
+      "pos_vn": "Tính từ",
+      "abbr": "tt."
+    },
+    {
+      "pos_cn": "代词",
+      "pos_vn": "Đại từ",
+      "abbr": "đt."
+    },
+    {
+      "pos_cn": "副词",
+      "pos_vn": "Phó từ",
+      "abbr": "phó."
+    },
+    {
+      "pos_cn": "介词",
+      "pos_vn": "Giới từ",
+      "abbr": "giới."
+    },
+    {
+      "pos_cn": "连词",
+      "pos_vn": "Liên từ",
+      "abbr": "liên."
+    },
+    {
+      "pos_cn": "助词",
+      "pos_vn": "Trợ từ",
+      "abbr": "trợ."
+    },
+    {
+      "pos_cn": "数词",
+      "pos_vn": "Từ chỉ số đếm",
+      "abbr": "số."
+    },
+    {
+      "pos_cn": "量词",
+      "pos_vn": "Lượng từ",
+      "abbr": "lượng."
+    },
+    {
+      "pos_cn": "数量词",
+      "pos_vn": "Từ chỉ số lượng",
+      "abbr": "sl."
+    },
+    {
+      "pos_cn": "叹词",
+      "pos_vn": "Từ cảm thán",
+      "abbr": "ct."
+    },
+    {
+      "pos_cn": "拟声词",
+      "pos_vn": "Từ tượng thanh",
+      "abbr": "tượng."
+    },
+    {
+      "pos_cn": "能愿动词",
+      "pos_vn": "Động từ năng nguyện",
+      "abbr": "đtnn."
+    },
+    {
+      "pos_cn": "前缀",
+      "pos_vn": "Tiền tố",
+      "abbr": "ttố."
+    },
+    {
+      "pos_cn": "后缀",
+      "pos_vn": "Hậu tố",
+      "abbr": "htố."
+    }
+  ]
+}

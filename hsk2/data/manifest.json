@@ -1,0 +1,301 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title_cn": "她请我们吃了北京烤鸭",
+      "title_pinyin": "Tā qǐng wǒmen chīle Běijīng Kǎoyā",
+      "title_vn": "Chị ấy đã mời chúng em ăn vịt quay Bắc Kinh",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng được \"请\", \"让\" và \"叫\" để bày tỏ yêu cầu hoặc thỉnh cầu.",
+        "Nắm vững cách dùng của trợ từ ngữ khí \"吧\" (2) để diễn đạt ngữ khí suy đoán hoặc ước tính.",
+        "Nắm vững câu \"是……的\" để nhấn mạnh các thông tin như thời gian, địa điểm và cách thức tiến hành của sự việc.",
+        "Hiểu về vịt quay Bắc Kinh và cách thưởng thức món ăn này."
+      ],
+      "vocabCount": 15,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 2,
+      "title_cn": "还是打车去北大吧",
+      "title_pinyin": "Háishi dǎchē qù Běidà ba",
+      "title_vn": "Chúng ta vẫn nên gọi taxi đi Đại học Bắc Kinh nhé",
+      "goals": [
+        "Có thể nghe hiểu và giới thiệu được thông tin cơ bản của một trường học.",
+        "Có thể nghe hiểu và sử dụng được \"多\" để diễn đạt số lượng ước lượng.",
+        "Nắm vững cách dùng của cấu trúc cố định \"还是……吧\" để diễn đạt sự lựa chọn.",
+        "Hiểu về Đại học Bắc Kinh – một trường đại học danh tiếng của Trung Quốc."
+      ],
+      "vocabCount": 17,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 3,
+      "title_cn": "我想去西安旅游",
+      "title_pinyin": "Wǒ xiǎng qù Xī'ān lǚyóu",
+      "title_vn": "Em muốn đi Tây An du lịch",
+      "goals": [
+        "Có thể nghe hiểu và hỏi được nguyên nhân của sự việc.",
+        "Nắm vững cách dùng của bổ ngữ kết quả để miêu tả kết quả của hành động.",
+        "Nắm vững cách dùng của động từ lặp lại để diễn đạt thời gian ngắn của hành động, số lượng ít hoặc thử làm gì.",
+        "Hiểu về các điểm tham quan du lịch ở Tây An."
+      ],
+      "vocabCount": 15,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 4,
+      "title_cn": "你穿红色的很好看",
+      "title_pinyin": "Nǐ chuān hóngsè de hěn hǎokàn",
+      "title_vn": "Con mặc đồ màu đỏ rất đẹp",
+      "goals": [
+        "Có thể nghe hiểu và hỏi về những trải nghiệm trong quá khứ.",
+        "Có thể nghe hiểu và sử dụng được cách thức miêu tả đối tượng được đề cập đến.",
+        "Nắm vững cách dùng của câu ghép nhân quả \"因为……，所以……\", để diễn đạt nguyên nhân và kết quả của sự việc."
+      ],
+      "vocabCount": 16,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 5,
+      "title_cn": "第一次去中国朋友家",
+      "title_pinyin": "Dì-yī cì qù Zhōngguó péngyou jiā",
+      "title_vn": "Lần đầu đến thăm nhà bạn người Trung Quốc",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng được bổ ngữ xu hướng để diễn đạt phương hướng của động tác.",
+        "Nắm được cấu trúc cố định \"都……了\" để diễn đạt được ý đã làm gì hoặc đạt được điều gì.",
+        "Hiểu về cách chào hỏi của người Trung Quốc khi gặp mặt."
+      ],
+      "vocabCount": 18,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 6,
+      "title_cn": "小雪，生日快乐！",
+      "title_pinyin": "Xiǎoxuě, shēngrì kuàilè!",
+      "title_vn": "Chúc mừng sinh nhật Tiểu Tuyết!",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng được tính từ lặp lại để miêu tả tính chất hoặc trạng thái.",
+        "Nắm vững cách dùng của cụm từ cố định \"什么的\" để diễn đạt ý liệt kê chưa đầy đủ.",
+        "Nắm vững cách dùng của trợ từ kết cấu \"地\" để miêu tả cách thức hoặc trạng thái của hành động.",
+        "Hiểu về cách người Trung Quốc tổ chức sinh nhật."
+      ],
+      "vocabCount": 14,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 7,
+      "title_cn": "他篮球打得很好",
+      "title_pinyin": "Tā lánqiú dǎ de hěn hǎo",
+      "title_vn": "Bạn ấy chơi bóng rổ rất hay",
+      "goals": [
+        "能听懂并描述动作进行的状态。Có thể nghe hiểu và miêu tả được trạng thái của hành động đang diễn ra.",
+        "掌握紧缩复句 \"一……就……\" 的用法，能表达动作接连发生的意思。Nắm vững cách dùng của câu ghép rút gọn \"一……就……\" để diễn đạt các hành động xảy ra liên tiếp.",
+        "能谈论常做的运动。Có thể nói về những môn thể thao thường tập luyện."
+      ],
+      "vocabCount": 15,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 8,
+      "title_cn": "虽然你忘了，但是我记得",
+      "title_pinyin": "Suīrán nǐ wàng le, dànshì wǒ jìde",
+      "title_vn": "Mặc dù em quên, nhưng anh vẫn nhớ",
+      "goals": [
+        "能听懂并谈论生日的庆祝活动。Có thể nghe hiểu và nói được các hoạt động chúc mừng sinh nhật.",
+        "能听懂并使用\"比\"描述事物之间的差别。Có thể nghe hiểu và sử dụng được \"比\" để miêu tả sự khác biệt giữa các sự vật.",
+        "掌握转折复句 \"虽然……，但是……\" 的用法，能表达语义的转折。Nắm vững cách dùng của câu ghép chuyển ý \"虽然……，但是……\" để diễn đạt quan hệ ý nghĩa chuyển ý.",
+        "了解中国人对一些数字的喜好。Hiểu về sở thích của người Trung Quốc với một số con số nhất định."
+      ],
+      "vocabCount": 16,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 9,
+      "title_cn": "我去买杯奶茶",
+      "title_pinyin": "Wǒ qù mǎi bēi nǎichá",
+      "title_vn": "Em đi mua một cốc trà sữa",
+      "goals": [
+        "能听懂并使用\"没有\"描述事物之间的差别。Có thể nghe hiểu và sử dụng được \"没有\" để miêu tả sự khác biệt giữa các sự vật.",
+        "掌握动词\"离\"的用法，能表达处所或时间的距离。Nắm vững cách dùng của động từ \"离\" để diễn đạt khoảng cách không gian hoặc thời gian.",
+        "掌握时量补语(1)的用法，能描述动作持续的时间。Nắm vững cách dùng của bổ ngữ thời lượng (1) để miêu tả một hành động kéo dài trong bao lâu."
+      ],
+      "vocabCount": 13,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 10,
+      "title_cn": "就要考试了",
+      "title_pinyin": "Jiù yào kǎoshì le",
+      "title_vn": "Sắp thi rồi",
+      "goals": [
+        "能听懂并使用主谓谓语句对人、事物或情况进行说明。Có thể nghe hiểu và sử dụng được câu có cụm chủ vị làm vị ngữ để miêu tả người, sự vật hoặc tình huống.",
+        "能听懂并使用选择问句表示疑问。Có thể nghe hiểu và sử dụng được câu hỏi lựa chọn để biểu thị nghi vấn.",
+        "掌握固定格式“要/快/快要/就要……了”的用法,能表达某事即将发生。Nắm vững cách dùng của cấu trúc cố định “要/快/快要/就要……了” để diễn đạt một việc nào đó sắp xảy ra."
+      ],
+      "vocabCount": 14,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 11,
+      "title_cn": "我最喜欢吃中国菜",
+      "title_pinyin": "Wǒ zuì xǐhuan chī Zhōngguó cài",
+      "title_vn": "Em thích ăn món Trung Quốc nhất",
+      "goals": [
+        "能听懂并描述身体状况和病情。Có thể nghe hiểu và miêu tả được tình trạng sức khoẻ.",
+        "能听懂并使用动态助词“着”表达动作或状态的持续。Có thể nghe hiểu và sử dụng được trợ từ động thái “着” để diễn đạt sự duy trì của động tác hoặc trạng thái.",
+        "掌握程度副词“最”的用法,能表达某种属性超过所有同类的人或事物。Nắm vững cách dùng của phó từ chỉ mức độ “最” để diễn đạt một thuộc tính nào đó vượt trội hơn tất cả mọi người hoặc sự vật cùng loại."
+      ],
+      "vocabCount": 13,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 12,
+      "title_cn": "这里比北京冷多了",
+      "title_pinyin": "Zhèlǐ bǐ Běijīng lěng duō le",
+      "title_vn": "Ở đây lạnh hơn Bắc Kinh nhiều",
+      "goals": [
+        "能听懂并谈论天气情况。Có thể nghe hiểu và thảo luận được tình hình thời tiết.",
+        "能听懂并描述动作状态之间的差别。Có thể nghe hiểu và miêu tả được sự khác biệt giữa các trạng thái của động tác.",
+        "掌握比较句的用法,能说明事物之间的差别很大。Nắm vững cách dùng của câu so sánh để nói rõ sự khác biệt lớn giữa các sự vật."
+      ],
+      "vocabCount": 11,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 13,
+      "title_cn": "我们爱上中文课",
+      "title_pinyin": "Wǒmen ài shàng Zhōngwén kè",
+      "title_vn": "Chúng tôi yêu thích môn tiếng Trung Quốc",
+      "goals": [
+        "能听懂并使用比较句说明事物之间的具体差别。Có thể nghe hiểu và sử dụng được câu so sánh để nói rõ sự khác biệt cụ thể giữa các sự vật.",
+        "能听懂并使用比较句说明事物之间的差别很小。Có thể nghe hiểu và sử dụng được câu so sánh để nói rõ về sự khác biệt nhỏ giữa các sự vật.",
+        "掌握双宾语句的用法，能表达给予的意思。Nắm vững cách dùng của câu có hai tân ngữ để diễn đạt ý nghĩa cho, tặng."
+      ],
+      "vocabCount": 13,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 14,
+      "title_cn": "一个人过年多没意思啊",
+      "title_pinyin": "Yí gè rén guònián duō méi yìsi a",
+      "title_vn": "Một mình đón năm mới thì thật vô vị",
+      "goals": [
+        "能听懂并描述某处存在某人或某物。Có thể nghe hiểu và miêu tả một ai đó hoặc vật gì đó đang tồn tại ở nơi nào đó.",
+        "能听懂并使用复合趋向补语表达动作的方向。Có thể nghe hiểu và sử dụng được bổ ngữ xu hướng kép để diễn đạt phương hướng của động tác.",
+        "掌握程度副词\"多\"的用法，能表达程度很高的意思。Nắm vững cách dùng của phó từ chỉ mức độ \"多\" để diễn đạt ý nghĩa mức độ rất cao."
+      ],
+      "vocabCount": 12,
+      "grammarCount": 3,
+      "textsCount": 4
+    },
+    {
+      "id": 15,
+      "title_cn": "我想再去一次中国",
+      "title_pinyin": "Wǒ xiǎng zài qù yí cì Zhōngguó",
+      "title_vn": "Em muốn đi Trung Quốc một lần nữa",
+      "goals": [
+        "能听懂并谈论旅游的计划。Có thể nghe hiểu và thảo luận được kế hoạch du lịch.",
+        "能听懂并使用动量补语表达动作或事情发生的次数。Có thể nghe hiểu và sử dụng được bổ ngữ động lượng để diễn đạt số lần phát sinh của động tác hoặc sự việc.",
+        "掌握\"有\"字句(2)的用法，能说明达到了一定的数量。Nắm vững cách dùng của câu chữ \"有\"(2) để nói rõ về việc đạt tới một số lượng nhất định."
+      ],
+      "vocabCount": 12,
+      "grammarCount": 3,
+      "textsCount": 4
+    }
+  ],
+  "pos_table": [
+    {
+      "pos_cn": "名词",
+      "pos_vn": "Danh từ",
+      "abbr": "dt."
+    },
+    {
+      "pos_cn": "动词",
+      "pos_vn": "Động từ",
+      "abbr": "dgt."
+    },
+    {
+      "pos_cn": "形容词",
+      "pos_vn": "Tính từ",
+      "abbr": "tt."
+    },
+    {
+      "pos_cn": "代词",
+      "pos_vn": "Đại từ",
+      "abbr": "đt."
+    },
+    {
+      "pos_cn": "副词",
+      "pos_vn": "Phó từ",
+      "abbr": "phó."
+    },
+    {
+      "pos_cn": "介词",
+      "pos_vn": "Giới từ",
+      "abbr": "giới."
+    },
+    {
+      "pos_cn": "连词",
+      "pos_vn": "Liên từ",
+      "abbr": "liên."
+    },
+    {
+      "pos_cn": "助词",
+      "pos_vn": "Trợ từ",
+      "abbr": "trợ."
+    },
+    {
+      "pos_cn": "数词",
+      "pos_vn": "Từ chỉ số đếm",
+      "abbr": "số."
+    },
+    {
+      "pos_cn": "量词",
+      "pos_vn": "Lượng từ",
+      "abbr": "lượng."
+    },
+    {
+      "pos_cn": "数量词",
+      "pos_vn": "Từ chỉ số lượng",
+      "abbr": "sl."
+    },
+    {
+      "pos_cn": "叹词",
+      "pos_vn": "Từ cảm thán",
+      "abbr": "ct."
+    },
+    {
+      "pos_cn": "拟声词",
+      "pos_vn": "Từ tượng thanh",
+      "abbr": "tượng."
+    },
+    {
+      "pos_cn": "能愿动词",
+      "pos_vn": "Động từ năng nguyện",
+      "abbr": "đtnn."
+    },
+    {
+      "pos_cn": "前缀",
+      "pos_vn": "Tiền tố",
+      "abbr": "ttố."
+    },
+    {
+      "pos_cn": "后缀",
+      "pos_vn": "Hậu tố",
+      "abbr": "htố."
+    }
+  ]
+}

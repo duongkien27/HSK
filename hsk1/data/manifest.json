@@ -1,0 +1,306 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title_cn": "AI小语，你好！",
+      "title_pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+      "title_vn": "Chào AI Tiểu Ngữ!",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng các cách diễn đạt lịch sự để chào hỏi, cảm ơn và tạm biệt.",
+        "Hiểu lễ nghi giao tiếp của người Trung Quốc, có thể nghe hiểu và sử dụng đại từ nhân xưng ngôi thứ hai kính ngữ \"您\"."
+      ],
+      "vocabCount": 13,
+      "grammarCount": 0,
+      "textsCount": 3
+    },
+    {
+      "id": 2,
+      "title_cn": "我叫李文",
+      "title_pinyin": "Wǒ jiào Lǐ Wén",
+      "title_vn": "Tôi tên là Lý Văn",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng tên tiếng Trung để tự giới thiệu bản thân.",
+        "Có thể nghe hiểu và sử dụng ngôn ngữ xin lỗi, dùng \"对不起\" để xin lỗi và \"没关系\" để đáp lại.",
+        "Nắm được trật tự từ cơ bản trong tiếng Hán.",
+        "Hiểu được cấu tạo của tên người Trung Quốc."
+      ],
+      "vocabCount": 15,
+      "grammarCount": 1,
+      "textsCount": 3
+    },
+    {
+      "id": 3,
+      "title_cn": "我是中国人",
+      "title_pinyin": "Wǒ shì Zhōngguó rén",
+      "title_vn": "Tôi là người Trung Quốc",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng câu chữ \"是\" để biểu đạt sự đồng nhất hoặc phân loại.",
+        "Nắm được cách dùng trợ từ kết cấu \"的\".",
+        "Nắm được cách dùng câu hỏi có/không với \"吗\"."
+      ],
+      "vocabCount": 22,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 4,
+      "title_cn": "我有两个孩子",
+      "title_pinyin": "Wǒ yǒu liǎng gè háizi",
+      "title_vn": "Tôi có hai con",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng câu \"有\" (1) để biểu đạt sự sở hữu người hoặc vật.",
+        "Nắm vững cách dùng cấu trúc \"A……, B呢？\".",
+        "Nắm vững cách dùng số từ, lượng từ được học trong bài này.",
+        "Hiểu cách người Trung Quốc hỏi đáp về tuổi tác, có thể sử dụng từ ngữ phù hợp để hỏi đáp về tuổi."
+      ],
+      "vocabCount": 21,
+      "grammarCount": 4,
+      "textsCount": 3
+    },
+    {
+      "id": 5,
+      "title_cn": "今天我休息",
+      "title_pinyin": "Jīntiān wǒ xiūxi",
+      "title_vn": "Hôm nay tôi nghỉ",
+      "goals": [
+        "Có thể nghe hiểu, đọc hiểu và miêu tả ngày tháng xảy ra sự việc, hành vi theo thói quen của tiếng Trung.",
+        "Có thể nghe hiểu và sử dụng động từ năng nguyện \"会\" để biểu đạt việc biết làm hoặc có khả năng làm việc gì đó.",
+        "Nắm vững cách dùng câu có vị ngữ là danh từ."
+      ],
+      "vocabCount": 22,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 6,
+      "title_cn": "你的手机号是多少？",
+      "title_pinyin": "Nǐ de shǒujīhào shì duōshao?",
+      "title_vn": "Số điện thoại di động của bạn là bao nhiêu?",
+      "goals": [
+        "Có thể nghe hiểu số điện thoại di động và sử dụng số để gọi điện.",
+        "Có thể nghe hiểu và sử dụng hai hoặc nhiều cụm động từ để biểu đạt mục đích hoặc cách thức của hành động.",
+        "Nắm vững cách dùng động từ năng nguyện \"想\".",
+        "Nắm vững cách dùng đại từ nghi vấn \"怎么\" để hỏi về cách thức."
+      ],
+      "vocabCount": 23,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 7,
+      "title_cn": "我晚上六点半下班",
+      "title_pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān",
+      "title_vn": "Tôi tan làm lúc sáu giờ rưỡi tối",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả thời gian xảy ra sự việc.",
+        "Nắm vững cách dùng trợ từ ngữ khí \"吧\" (1) để diễn đạt đề nghị, bàn bạc, v.v.",
+        "Nắm vững cách dùng trợ từ ngữ khí \"呢\" (2) để diễn đạt sự việc đã được xác nhận.",
+        "Nắm vững vị trí của phó từ, từ ngữ chỉ thời gian khi làm trạng ngữ."
+      ],
+      "vocabCount": 27,
+      "grammarCount": 4,
+      "textsCount": 3
+    },
+    {
+      "id": 8,
+      "title_cn": "我爸爸也在医院工作",
+      "title_pinyin": "Wǒ bàba yě zài yīyuàn gōngzuò",
+      "title_vn": "Bố tôi cũng làm việc ở bệnh viện",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả thông tin về nơi chốn, vị trí.",
+        "Nắm vững cách dùng giới từ \"在\" để biểu thị phương vị.",
+        "Nắm vững cách dùng động từ năng nguyện \"能\"."
+      ],
+      "vocabCount": 24,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 9,
+      "title_cn": "我明天上午在学校学习",
+      "title_pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí",
+      "title_vn": "Ngày mai sáng tôi học ở trường",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng \"有/是\" để biểu thị sự tồn tại.",
+        "Nắm vững trật tự khi từ ngữ chỉ thời gian và từ ngữ chỉ nơi chốn cùng xuất hiện làm trạng ngữ.",
+        "Nắm vững cách dùng \"第\".",
+        "Hiểu biết về các hoạt động giải trí của người Trung Quốc hiện đại."
+      ],
+      "vocabCount": 23,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 10,
+      "title_cn": "这儿的苹果真便宜！",
+      "title_pinyin": "Zhèr de píngguǒ zhēn piányi!",
+      "title_vn": "Táo ở đây rẻ thật đấy!",
+      "goals": [
+        "Có thể nghe hiểu, đọc hiểu và nói đơn giản về giá cả hàng hóa.",
+        "Nắm vững cách dùng câu có vị ngữ là tính từ.",
+        "Nắm vững cách dùng đại từ nghi vấn \"怎么样\".",
+        "Nhận biết đồng Nhân dân tệ (RMB)."
+      ],
+      "vocabCount": 23,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 11,
+      "title_cn": "我读大学呢",
+      "title_pinyin": "Wǒ dú dàxué ne",
+      "title_vn": "Em đang học đại học đây",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng ba cấu trúc để diễn đạt việc đang làm.",
+        "Có thể nghe hiểu và sử dụng dạng câu hỏi chính phản (khẳng định - phủ định) để đặt câu hỏi.",
+        "Nắm vững cách dùng động từ năng nguyện \"要\" để diễn đạt ý muốn làm, dự định làm việc gì đó."
+      ],
+      "vocabCount": 25,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 12,
+      "title_cn": "昨天下雪了",
+      "title_pinyin": "Zuótiān xià xuě le",
+      "title_vn": "Hôm qua trời đã có tuyết",
+      "goals": [
+        "Có thể nghe hiểu và miêu tả tình hình thời tiết.",
+        "Có thể nghe hiểu và miêu tả đơn giản về tình trạng bệnh.",
+        "Nắm vững cách dùng trợ từ ngữ khí \"了(1)\".",
+        "Nắm vững cách dùng cấu trúc \"太……了\".",
+        "Hiểu được lợi ích của việc \"uống nước ấm\" mà người Trung Quốc thường khuyên khi bị ốm."
+      ],
+      "vocabCount": 24,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 13,
+      "title_cn": "请给我一杯茶",
+      "title_pinyin": "Qǐng gěi wǒ yì bēi chá",
+      "title_vn": "Làm ơn cho tôi một cốc trà",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng câu song tân ngữ (1) để diễn đạt việc hỏi người khác hoặc cho người khác đồ vật, v.v.",
+        "Nắm vững cách dùng động từ năng nguyện \"可以\".",
+        "Nắm vững cách dùng cấu trúc \"động từ + 一下\".",
+        "Hiểu các cách diễn đạt thường dùng khi gọi món ăn."
+      ],
+      "vocabCount": 20,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 14,
+      "title_cn": "我看了一个电影",
+      "title_pinyin": "Wǒ kànle yí gè diànyǐng",
+      "title_vn": "Tôi đã xem một bộ phim",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng trợ từ động thái \"了(2)\" để diễn đạt hành động đã xảy ra hoặc đã hoàn thành.",
+        "Nắm vững cách dùng phó từ phạm vi \"都\".",
+        "Nắm vững cách dùng cơ bản của một số từ ly hợp.",
+        "Hiểu và có thể miêu tả tình hình học tập."
+      ],
+      "vocabCount": 28,
+      "grammarCount": 3,
+      "textsCount": 3
+    },
+    {
+      "id": 15,
+      "title_cn": "大兴机场见！",
+      "title_pinyin": "Dàxīng Jīchǎng jiàn!",
+      "title_vn": "Hẹn gặp ở sân bay Đại Hưng!",
+      "goals": [
+        "Có thể nghe hiểu và sử dụng các từ ngữ liên quan để diễn đạt ý định, kế hoạch đi du lịch.",
+        "Nắm vững câu phức liên hợp \"……, 还/也……\".",
+        "Hiểu văn hóa bàn ăn và lễ nghi đãi khách của Trung Quốc.",
+        "Hiểu về thủ đô của Trung Quốc — Bắc Kinh."
+      ],
+      "vocabCount": 20,
+      "grammarCount": 1,
+      "textsCount": 3
+    }
+  ],
+  "pos_table": [
+    {
+      "pos_cn": "名词",
+      "pos_vn": "Danh từ",
+      "abbr": "dt."
+    },
+    {
+      "pos_cn": "动词",
+      "pos_vn": "Động từ",
+      "abbr": "dgt."
+    },
+    {
+      "pos_cn": "形容词",
+      "pos_vn": "Tính từ",
+      "abbr": "tt."
+    },
+    {
+      "pos_cn": "代词",
+      "pos_vn": "Đại từ",
+      "abbr": "đt."
+    },
+    {
+      "pos_cn": "副词",
+      "pos_vn": "Phó từ",
+      "abbr": "phó."
+    },
+    {
+      "pos_cn": "介词",
+      "pos_vn": "Giới từ",
+      "abbr": "giới."
+    },
+    {
+      "pos_cn": "连词",
+      "pos_vn": "Liên từ",
+      "abbr": "liên."
+    },
+    {
+      "pos_cn": "助词",
+      "pos_vn": "Trợ từ",
+      "abbr": "trợ."
+    },
+    {
+      "pos_cn": "数词",
+      "pos_vn": "Từ chỉ số đếm",
+      "abbr": "số."
+    },
+    {
+      "pos_cn": "量词",
+      "pos_vn": "Lượng từ",
+      "abbr": "lượng."
+    },
+    {
+      "pos_cn": "数量词",
+      "pos_vn": "Từ chỉ số lượng",
+      "abbr": "sl."
+    },
+    {
+      "pos_cn": "叹词",
+      "pos_vn": "Từ cảm thán",
+      "abbr": "ct."
+    },
+    {
+      "pos_cn": "拟声词",
+      "pos_vn": "Từ tượng thanh",
+      "abbr": "tượng."
+    },
+    {
+      "pos_cn": "能愿动词",
+      "pos_vn": "Động từ năng nguyện",
+      "abbr": "đtnn."
+    },
+    {
+      "pos_cn": "前缀",
+      "pos_vn": "Tiền tố",
+      "abbr": "ttố."
+    },
+    {
+      "pos_cn": "后缀",
+      "pos_vn": "Hậu tố",
+      "abbr": "htố."
+    }
+  ]
+}

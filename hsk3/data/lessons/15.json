@@ -1,0 +1,946 @@
+{
+  "vocab": [
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "pos": "tt.",
+      "vn": "xanh lam",
+      "examples": [
+        {
+          "cn": "今天天空特别蓝。",
+          "pinyin": "Jīntiān tiānkōng tèbié lán.",
+          "vn": "Hôm nay bầu trời xanh lam đặc biệt đẹp."
+        },
+        {
+          "cn": "她穿了一条蓝色的裙子。",
+          "pinyin": "Tā chuānle yì tiáo lánsè de qúnzi.",
+          "vn": "Cô ấy mặc một chiếc váy màu xanh lam."
+        },
+        {
+          "cn": "我最喜欢的颜色是蓝色。",
+          "pinyin": "Wǒ zuì xǐhuan de yánsè shì lánsè.",
+          "vn": "Màu tôi thích nhất là màu xanh lam."
+        }
+      ]
+    },
+    {
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "pos": "lượng.",
+      "vn": "đoạn (quãng thời gian hoặc quãng đường)",
+      "examples": [
+        {
+          "cn": "这段路不长,走路十分钟就到了。",
+          "pinyin": "Zhè duàn lù bù cháng, zǒulù shí fēnzhōng jiù dào le.",
+          "vn": "Đoạn đường này không dài, đi bộ mười phút là tới."
+        },
+        {
+          "cn": "那段时间我特别忙。",
+          "pinyin": "Nà duàn shíjiān wǒ tèbié máng.",
+          "vn": "Khoảng thời gian đó tôi rất bận."
+        },
+        {
+          "cn": "请你再读一遍这段课文。",
+          "pinyin": "Qǐng nǐ zài dú yí biàn zhè duàn kèwén.",
+          "vn": "Xin bạn đọc lại đoạn văn này một lần nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "pos": "dt.",
+      "vn": "gần đó, lân cận",
+      "examples": [
+        {
+          "cn": "我家附近有一个公园。",
+          "pinyin": "Wǒ jiā fùjìn yǒu yí gè gōngyuán.",
+          "vn": "Gần nhà tôi có một công viên."
+        },
+        {
+          "cn": "学校附近新开了一家饭店。",
+          "pinyin": "Xuéxiào fùjìn xīn kāile yì jiā fàndiàn.",
+          "vn": "Gần trường mới mở một nhà hàng."
+        },
+        {
+          "cn": "我在附近找了一下,没看到他。",
+          "pinyin": "Wǒ zài fùjìn zhǎole yíxià, méi kàndào tā.",
+          "vn": "Tôi tìm quanh đây một chút nhưng không thấy anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "马路",
+      "pinyin": "mǎlù",
+      "pos": "dt.",
+      "vn": "đường phố, đường cái",
+      "examples": [
+        {
+          "cn": "过马路的时候要小心。",
+          "pinyin": "Guò mǎlù de shíhou yào xiǎoxīn.",
+          "vn": "Khi qua đường phải cẩn thận."
+        },
+        {
+          "cn": "这条马路上的车特别多。",
+          "pinyin": "Zhè tiáo mǎlù shàng de chē tèbié duō.",
+          "vn": "Con đường này xe cộ rất nhiều."
+        },
+        {
+          "cn": "不要在马路中间停车。",
+          "pinyin": "Búyào zài mǎlù zhōngjiān tíngchē.",
+          "vn": "Đừng dừng xe giữa đường."
+        }
+      ]
+    },
+    {
+      "hanzi": "平时",
+      "pinyin": "píngshí",
+      "pos": "dt.",
+      "vn": "lúc bình thường",
+      "examples": [
+        {
+          "cn": "我平时六点半起床。",
+          "pinyin": "Wǒ píngshí liù diǎn bàn qǐchuáng.",
+          "vn": "Lúc bình thường tôi dậy lúc sáu rưỡi."
+        },
+        {
+          "cn": "她平时话不多,今天却说了很多。",
+          "pinyin": "Tā píngshí huà bù duō, jīntiān què shuōle hěn duō.",
+          "vn": "Bình thường cô ấy ít nói, hôm nay lại nói rất nhiều."
+        },
+        {
+          "cn": "平时我很少喝咖啡。",
+          "pinyin": "Píngshí wǒ hěn shǎo hē kāfēi.",
+          "vn": "Bình thường tôi rất ít khi uống cà phê."
+        }
+      ]
+    },
+    {
+      "hanzi": "放学",
+      "pinyin": "fàngxué",
+      "pos": "dgt.",
+      "vn": "tan học",
+      "examples": [
+        {
+          "cn": "我们下午四点放学。",
+          "pinyin": "Wǒmen xiàwǔ sì diǎn fàngxué.",
+          "vn": "Chúng tôi tan học lúc bốn giờ chiều."
+        },
+        {
+          "cn": "放学后,我喜欢和朋友一起去打球。",
+          "pinyin": "Fàngxué hòu, wǒ xǐhuan hé péngyou yìqǐ qù dǎqiú.",
+          "vn": "Sau khi tan học, tôi thích cùng bạn đi chơi bóng."
+        },
+        {
+          "cn": "妈妈每天去学校接我放学。",
+          "pinyin": "Māma měitiān qù xuéxiào jiē wǒ fàngxué.",
+          "vn": "Mỗi ngày mẹ đều đến trường đón tôi tan học."
+        }
+      ]
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì",
+      "pos": "dt.",
+      "vn": "trò chơi",
+      "examples": [
+        {
+          "cn": "他每天晚上都要玩一会儿游戏。",
+          "pinyin": "Tā měitiān wǎnshang dōu yào wán yíhuìr yóuxì.",
+          "vn": "Mỗi tối cậu ấy đều chơi game một lúc."
+        },
+        {
+          "cn": "这个游戏特别受年轻人欢迎。",
+          "pinyin": "Zhège yóuxì tèbié shòu niánqīng rén huānyíng.",
+          "vn": "Trò chơi này đặc biệt được giới trẻ yêu thích."
+        },
+        {
+          "cn": "我们来玩一个游戏吧。",
+          "pinyin": "Wǒmen lái wán yí gè yóuxì ba.",
+          "vn": "Chúng ta chơi một trò chơi đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "老人",
+      "pinyin": "lǎorén",
+      "pos": "dt.",
+      "vn": "người già",
+      "examples": [
+        {
+          "cn": "公园里有很多老人在锻炼身体。",
+          "pinyin": "Gōngyuán lǐ yǒu hěn duō lǎorén zài duànliàn shēntǐ.",
+          "vn": "Trong công viên có nhiều người già đang tập thể dục."
+        },
+        {
+          "cn": "我们应该多关心家里的老人。",
+          "pinyin": "Wǒmen yīnggāi duō guānxīn jiālǐ de lǎorén.",
+          "vn": "Chúng ta nên quan tâm nhiều hơn đến người già trong nhà."
+        },
+        {
+          "cn": "那位老人每天都来这条街散步。",
+          "pinyin": "Nà wèi lǎorén měitiān dōu lái zhè tiáo jiē sànbù.",
+          "vn": "Cụ già đó ngày nào cũng đến con phố này đi dạo."
+        }
+      ]
+    },
+    {
+      "hanzi": "根据",
+      "pinyin": "gēnjù",
+      "pos": "giới.",
+      "vn": "căn cứ vào, dựa vào",
+      "examples": [
+        {
+          "cn": "根据天气预报,明天会下雨。",
+          "pinyin": "Gēnjù tiānqì yùbào, míngtiān huì xiàyǔ.",
+          "vn": "Căn cứ vào dự báo thời tiết, ngày mai sẽ có mưa."
+        },
+        {
+          "cn": "我们应该根据实际情况做决定。",
+          "pinyin": "Wǒmen yīnggāi gēnjù shíjì qíngkuàng zuò juédìng.",
+          "vn": "Chúng ta nên dựa vào tình hình thực tế để đưa ra quyết định."
+        },
+        {
+          "cn": "根据调查,很多人都喜欢这个产品。",
+          "pinyin": "Gēnjù diàochá, hěn duō rén dōu xǐhuan zhège chǎnpǐn.",
+          "vn": "Căn cứ vào khảo sát, rất nhiều người thích sản phẩm này."
+        }
+      ]
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "pos": "dgt.",
+      "vn": "hiểu, tìm hiểu",
+      "examples": [
+        {
+          "cn": "我想更多地了解中国文化。",
+          "pinyin": "Wǒ xiǎng gèng duō de liǎojiě Zhōngguó wénhuà.",
+          "vn": "Tôi muốn tìm hiểu nhiều hơn về văn hóa Trung Quốc."
+        },
+        {
+          "cn": "你了解他吗?他是个什么样的人?",
+          "pinyin": "Nǐ liǎojiě tā ma? Tā shì gè shénme yàng de rén?",
+          "vn": "Bạn hiểu anh ấy không? Anh ấy là người thế nào?"
+        },
+        {
+          "cn": "通过这次旅行,我了解了很多历史知识。",
+          "pinyin": "Tōngguò zhè cì lǚxíng, wǒ liǎojiěle hěn duō lìshǐ zhīshi.",
+          "vn": "Qua chuyến đi này, tôi đã hiểu thêm rất nhiều kiến thức lịch sử."
+        }
+      ]
+    },
+    {
+      "hanzi": "可是",
+      "pinyin": "kěshì",
+      "pos": "liên.",
+      "vn": "nhưng, tuy nhiên",
+      "examples": [
+        {
+          "cn": "我很想去,可是没有时间。",
+          "pinyin": "Wǒ hěn xiǎng qù, kěshì méiyǒu shíjiān.",
+          "vn": "Tôi rất muốn đi, nhưng không có thời gian."
+        },
+        {
+          "cn": "他个子不高,可是篮球打得很好。",
+          "pinyin": "Tā gèzi bù gāo, kěshì lánqiú dǎ de hěn hǎo.",
+          "vn": "Anh ấy không cao nhưng chơi bóng rổ rất giỏi."
+        },
+        {
+          "cn": "这道题看起来简单,可是做起来很难。",
+          "pinyin": "Zhè dào tí kàn qǐlái jiǎndān, kěshì zuò qǐlái hěn nán.",
+          "vn": "Câu hỏi này nhìn có vẻ đơn giản nhưng làm lại rất khó."
+        }
+      ]
+    },
+    {
+      "hanzi": "以上",
+      "pinyin": "yǐshàng",
+      "pos": "dt.",
+      "vn": "trở lên",
+      "examples": [
+        {
+          "cn": "十八岁以上才能开车。",
+          "pinyin": "Shíbā suì yǐshàng cái néng kāichē.",
+          "vn": "Mười tám tuổi trở lên mới được lái xe."
+        },
+        {
+          "cn": "这件衣服一百块以上才包邮。",
+          "pinyin": "Zhè jiàn yīfu yìbǎi kuài yǐshàng cái bāo yóu.",
+          "vn": "Quần áo này phải từ một trăm tệ trở lên mới được miễn phí vận chuyển."
+        },
+        {
+          "cn": "参加这个活动的人有一百以上。",
+          "pinyin": "Cānjiā zhège huódòng de rén yǒu yìbǎi yǐshàng.",
+          "vn": "Số người tham gia hoạt động này có hơn một trăm người."
+        }
+      ]
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒumíng",
+      "pos": "tt.",
+      "vn": "nổi tiếng",
+      "examples": [
+        {
+          "cn": "这家饭店因为烤鸭很有名。",
+          "pinyin": "Zhè jiā fàndiàn yīnwèi kǎoyā hěn yǒumíng.",
+          "vn": "Nhà hàng này nổi tiếng vì món vịt quay."
+        },
+        {
+          "cn": "他是我们学校最有名的老师。",
+          "pinyin": "Tā shì wǒmen xuéxiào zuì yǒumíng de lǎoshī.",
+          "vn": "Thầy ấy là thầy giáo nổi tiếng nhất trường chúng tôi."
+        },
+        {
+          "cn": "这个地方风景很美,很有名。",
+          "pinyin": "Zhège dìfang fēngjǐng hěn měi, hěn yǒumíng.",
+          "vn": "Nơi này phong cảnh rất đẹp, rất nổi tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "景点",
+      "pinyin": "jǐngdiǎn",
+      "pos": "dt.",
+      "vn": "điểm tham quan, thắng cảnh",
+      "examples": [
+        {
+          "cn": "这个城市有很多有名的景点。",
+          "pinyin": "Zhège chéngshì yǒu hěn duō yǒumíng de jǐngdiǎn.",
+          "vn": "Thành phố này có rất nhiều điểm tham quan nổi tiếng."
+        },
+        {
+          "cn": "暑假我们去了好几个景点旅游。",
+          "pinyin": "Shǔjià wǒmen qùle hǎojǐ gè jǐngdiǎn lǚyóu.",
+          "vn": "Kỳ nghỉ hè chúng tôi đã đi du lịch ở mấy điểm tham quan."
+        },
+        {
+          "cn": "这个景点每天都有很多游客。",
+          "pinyin": "Zhège jǐngdiǎn měitiān dōu yǒu hěn duō yóukè.",
+          "vn": "Điểm tham quan này ngày nào cũng có rất nhiều du khách."
+        }
+      ]
+    },
+    {
+      "hanzi": "游客",
+      "pinyin": "yóukè",
+      "pos": "dt.",
+      "vn": "du khách",
+      "examples": [
+        {
+          "cn": "暑假期间,这里挤满了游客。",
+          "pinyin": "Shǔjià qījiān, zhèlǐ jǐmǎnle yóukè.",
+          "vn": "Trong dịp nghỉ hè, nơi đây đông nghịt du khách."
+        },
+        {
+          "cn": "很多外国游客喜欢来中国旅游。",
+          "pinyin": "Hěn duō wàiguó yóukè xǐhuan lái Zhōngguó lǚyóu.",
+          "vn": "Nhiều du khách nước ngoài thích đến Trung Quốc du lịch."
+        },
+        {
+          "cn": "导游带着游客参观了博物馆。",
+          "pinyin": "Dǎoyóu dàizhe yóukè cānguānle bówùguǎn.",
+          "vn": "Hướng dẫn viên đã dẫn du khách tham quan bảo tàng."
+        }
+      ]
+    },
+    {
+      "hanzi": "外地",
+      "pinyin": "wàidì",
+      "pos": "dt.",
+      "vn": "nơi khác, tỉnh ngoài",
+      "examples": [
+        {
+          "cn": "他是外地人,刚搬到这个城市不久。",
+          "pinyin": "Tā shì wàidì rén, gāng bāndào zhège chéngshì bùjiǔ.",
+          "vn": "Anh ấy là người tỉnh ngoài, mới chuyển đến thành phố này không lâu."
+        },
+        {
+          "cn": "过年的时候,很多在外地工作的人都会回家。",
+          "pinyin": "Guònián de shíhou, hěn duō zài wàidì gōngzuò de rén dōu huì huíjiā.",
+          "vn": "Dịp Tết, nhiều người làm việc ở nơi khác đều về nhà."
+        },
+        {
+          "cn": "他要去外地出差一个星期。",
+          "pinyin": "Tā yào qù wàidì chūchāi yí gè xīngqī.",
+          "vn": "Anh ấy phải đi công tác ở nơi khác một tuần."
+        }
+      ]
+    },
+    {
+      "hanzi": "聊",
+      "pinyin": "liáo",
+      "pos": "dgt.",
+      "vn": "trò chuyện",
+      "examples": [
+        {
+          "cn": "我们聊了一会儿就散了。",
+          "pinyin": "Wǒmen liáole yíhuìr jiù sàn le.",
+          "vn": "Chúng tôi trò chuyện một lúc rồi giải tán."
+        },
+        {
+          "cn": "有空的时候,我喜欢和朋友聊聊天。",
+          "pinyin": "Yǒu kòng de shíhou, wǒ xǐhuan hé péngyou liáoliao tiān.",
+          "vn": "Lúc rảnh, tôi thích trò chuyện cùng bạn bè."
+        },
+        {
+          "cn": "我们聊了很多关于未来的计划。",
+          "pinyin": "Wǒmen liáole hěn duō guānyú wèilái de jìhuà.",
+          "vn": "Chúng tôi đã trò chuyện nhiều về kế hoạch tương lai."
+        }
+      ]
+    },
+    {
+      "hanzi": "南京",
+      "pinyin": "Nánjīng",
+      "pos": "danh từ riêng",
+      "vn": "Nam Kinh",
+      "examples": [
+        {
+          "cn": "南京是一座历史悠久的城市。",
+          "pinyin": "Nánjīng shì yí zuò lìshǐ yōujiǔ de chéngshì.",
+          "vn": "Nam Kinh là một thành phố có lịch sử lâu đời."
+        },
+        {
+          "cn": "我打算暑假去南京旅游。",
+          "pinyin": "Wǒ dǎsuan shǔjià qù Nánjīng lǚyóu.",
+          "vn": "Tôi dự định nghỉ hè sẽ đi du lịch Nam Kinh."
+        },
+        {
+          "cn": "他大学毕业以后留在南京工作了。",
+          "pinyin": "Tā dàxué bìyè yǐhòu liú zài Nánjīng gōngzuò le.",
+          "vn": "Sau khi tốt nghiệp đại học, anh ấy đã ở lại Nam Kinh làm việc."
+        }
+      ]
+    },
+    {
+      "hanzi": "河",
+      "pinyin": "hé",
+      "pos": "dt.",
+      "vn": "sông",
+      "examples": [
+        {
+          "cn": "这条河又长又宽。",
+          "pinyin": "Zhè tiáo hé yòu cháng yòu kuān.",
+          "vn": "Con sông này vừa dài vừa rộng."
+        },
+        {
+          "cn": "孩子们喜欢在河边玩儿。",
+          "pinyin": "Háizimen xǐhuan zài hébiān wánr.",
+          "vn": "Bọn trẻ thích chơi đùa bên bờ sông."
+        },
+        {
+          "cn": "夏天的时候,有人在河里游泳。",
+          "pinyin": "Xiàtiān de shíhou, yǒu rén zài hé lǐ yóuyǒng.",
+          "vn": "Vào mùa hè, có người bơi lội trên sông."
+        }
+      ]
+    },
+    {
+      "hanzi": "关系",
+      "pinyin": "guānxì",
+      "pos": "dt.",
+      "vn": "quan hệ, liên quan",
+      "examples": [
+        {
+          "cn": "他们俩关系很好,经常一起出去玩。",
+          "pinyin": "Tāmen liǎ guānxi hěn hǎo, jīngcháng yìqǐ chūqù wán.",
+          "vn": "Quan hệ của hai người họ rất tốt, hay cùng nhau đi chơi."
+        },
+        {
+          "cn": "这件事和我没有关系。",
+          "pinyin": "Zhè jiàn shì hé wǒ méiyǒu guānxi.",
+          "vn": "Chuyện này không liên quan gì đến tôi."
+        },
+        {
+          "cn": "多运动和身体健康有很大关系。",
+          "pinyin": "Duō yùndòng hé shēntǐ jiànkāng yǒu hěn dà guānxi.",
+          "vn": "Vận động nhiều có liên quan rất lớn đến sức khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "养",
+      "pinyin": "yǎng",
+      "pos": "dgt.",
+      "vn": "nuôi",
+      "examples": [
+        {
+          "cn": "我家养了一只小猫。",
+          "pinyin": "Wǒ jiā yǎngle yì zhī xiǎo māo.",
+          "vn": "Nhà tôi nuôi một con mèo nhỏ."
+        },
+        {
+          "cn": "他从小就想养一只狗。",
+          "pinyin": "Tā cóngxiǎo jiù xiǎng yǎng yì zhī gǒu.",
+          "vn": "Từ nhỏ cậu ấy đã muốn nuôi một con chó."
+        },
+        {
+          "cn": "养孩子不容易,需要花很多时间和精力。",
+          "pinyin": "Yǎng háizi bù róngyì, xūyào huā hěn duō shíjiān hé jīnglì.",
+          "vn": "Nuôi con không dễ, cần phải dành nhiều thời gian và công sức."
+        }
+      ]
+    },
+    {
+      "hanzi": "黄河",
+      "pinyin": "Huáng Hé",
+      "pos": "danh từ riêng",
+      "vn": "sông Hoàng Hà",
+      "examples": [
+        {
+          "cn": "黄河是中国有名的大河。",
+          "pinyin": "Huáng Hé shì Zhōngguó yǒumíng de dà hé.",
+          "vn": "Sông Hoàng Hà là con sông lớn nổi tiếng của Trung Quốc."
+        },
+        {
+          "cn": "我们去参观了黄河边上的景点。",
+          "pinyin": "Wǒmen qù cānguānle Huáng Hé biānshàng de jǐngdiǎn.",
+          "vn": "Chúng tôi đã đi tham quan điểm du lịch bên bờ sông Hoàng Hà."
+        },
+        {
+          "cn": "黄河流经中国的西北地区。",
+          "pinyin": "Huáng Hé liújīng Zhōngguó de xīběi dìqū.",
+          "vn": "Sông Hoàng Hà chảy qua khu vực tây bắc Trung Quốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "西北",
+      "pinyin": "xīběi",
+      "pos": "dt.",
+      "vn": "tây bắc",
+      "examples": [
+        {
+          "cn": "这个城市在中国的西北方向。",
+          "pinyin": "Zhège chéngshì zài Zhōngguó de xīběi fāngxiàng.",
+          "vn": "Thành phố này nằm ở hướng tây bắc Trung Quốc."
+        },
+        {
+          "cn": "西北地区的气候比较干燥。",
+          "pinyin": "Xīběi dìqū de qìhòu bǐjiào gānzào.",
+          "vn": "Khí hậu vùng tây bắc tương đối khô."
+        },
+        {
+          "cn": "我们打算下个月去西北旅游。",
+          "pinyin": "Wǒmen dǎsuan xià gè yuè qù xīběi lǚyóu.",
+          "vn": "Chúng tôi dự định tháng sau sẽ đi du lịch vùng tây bắc."
+        }
+      ]
+    },
+    {
+      "hanzi": "经过",
+      "pinyin": "jīngguò",
+      "pos": "dgt.",
+      "vn": "đi qua, trải qua",
+      "examples": [
+        {
+          "cn": "上班路上,我每天都会经过那座桥。",
+          "pinyin": "Shàngbān lùshàng, wǒ měitiān dōu huì jīngguò nà zuò qiáo.",
+          "vn": "Trên đường đi làm, hằng ngày tôi đều đi qua cây cầu đó."
+        },
+        {
+          "cn": "经过几年的努力,他终于成功了。",
+          "pinyin": "Jīngguò jǐ nián de nǔlì, tā zhōngyú chénggōng le.",
+          "vn": "Trải qua mấy năm nỗ lực, cuối cùng anh ấy đã thành công."
+        },
+        {
+          "cn": "这列火车经过三个城市。",
+          "pinyin": "Zhè liè huǒchē jīngguò sān gè chéngshì.",
+          "vn": "Chuyến tàu này đi qua ba thành phố."
+        }
+      ]
+    },
+    {
+      "hanzi": "草地",
+      "pinyin": "cǎodì",
+      "pos": "dt.",
+      "vn": "bãi cỏ",
+      "examples": [
+        {
+          "cn": "孩子们在草地上踢足球。",
+          "pinyin": "Háizimen zài cǎodì shàng tī zúqiú.",
+          "vn": "Bọn trẻ đang đá bóng trên bãi cỏ."
+        },
+        {
+          "cn": "我们在草地上坐了一会儿,聊了聊天。",
+          "pinyin": "Wǒmen zài cǎodì shàng zuòle yíhuìr, liáole liáotiān.",
+          "vn": "Chúng tôi ngồi trên bãi cỏ một lúc, trò chuyện với nhau."
+        },
+        {
+          "cn": "公园里有一大片绿色的草地。",
+          "pinyin": "Gōngyuán lǐ yǒu yí dà piàn lǜsè de cǎodì.",
+          "vn": "Trong công viên có một bãi cỏ xanh rộng lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "遇见",
+      "pinyin": "yùjiàn",
+      "pos": "dgt.",
+      "vn": "gặp gỡ, gặp",
+      "examples": [
+        {
+          "cn": "我昨天在超市遇见了一个老朋友。",
+          "pinyin": "Wǒ zuótiān zài chāoshì yùjiànle yí gè lǎo péngyou.",
+          "vn": "Hôm qua tôi gặp một người bạn cũ ở siêu thị."
+        },
+        {
+          "cn": "我们是在大学里遇见的。",
+          "pinyin": "Wǒmen shì zài dàxué lǐ yùjiàn de.",
+          "vn": "Chúng tôi đã gặp nhau ở trường đại học."
+        },
+        {
+          "cn": "旅行的时候,我遇见了很多有意思的人。",
+          "pinyin": "Lǚxíng de shíhou, wǒ yùjiànle hěn duō yǒu yìsi de rén.",
+          "vn": "Trong chuyến du lịch, tôi đã gặp rất nhiều người thú vị."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "介词\"根据\" - Giới từ \"根据\"",
+      "explanation_vn": "Giới từ \"根据\" dùng trong câu để đưa ra căn cứ hoặc lý do của sự việc. Công thức: 根据+căn cứ, CN+việc làm/kết luận; CN+根据+căn cứ+việc làm. Lưu ý: 根据 là giới từ \"dựa theo/căn cứ vào\"; sau nó là danh từ/cụm danh từ chỉ căn cứ cụ thể như 需要、要求、兴趣; cả cụm đứng đầu câu hoặc sau chủ ngữ, trước động từ; 因为 nêu nguyên nhân, khác với 根据 nêu căn cứ.",
+      "examples": [
+        {
+          "cn": "这几年小区根据他们的需要，有了很多变化。",
+          "pinyin": "Zhè jǐ nián xiǎoqū gēnjù tāmen de xūyào, yǒu le hěn duō biànhuà.",
+          "vn": "Mấy năm nay, khu dân cư đã có nhiều thay đổi dựa theo nhu cầu của họ."
+        },
+        {
+          "cn": "根据要求，我们必须参加明天的会议。",
+          "pinyin": "Gēnjù yāoqiú, wǒmen bìxū cānjiā míngtiān de huìyì.",
+          "vn": "Theo yêu cầu, chúng tôi phải tham gia cuộc họp ngày mai."
+        },
+        {
+          "cn": "老师根据每个学生的兴趣，选择了不一样的书。",
+          "pinyin": "Lǎoshī gēnjù měi gè xuéshēng de xìngqù, xuǎnzé le bù yíyàng de shū.",
+          "vn": "Giáo viên dựa theo hứng thú của từng học sinh mà chọn những cuốn sách khác nhau."
+        }
+      ]
+    },
+    {
+      "title": "数量重叠\"数词+量词+数词+量词\" - Dạng láy số lượng từ \"Số từ + Lượng từ + Số từ + Lượng từ\"",
+      "explanation_vn": "Cụm số lượng từ có thể láy lại, sau khi láy có thể làm trạng ngữ, thường biểu thị phương thức của động tác, có tác dụng miêu tả sinh động. Cấu trúc cơ bản: Số từ+Lượng từ+Số từ+Lượng từ+(地)+Động từ. Công thức: Số+LT+Số+LT(+地)+ĐT → cách thức \"từng... một, dần dần\". Lưu ý: lặp cả số và lượng từ, đặt trước động từ; 地 đứng sau cụm lặp và có thể lược; lượng từ lặp ở bài 5 (张张、本本) chỉ \"mỗi/tất cả\", khác với số lượng lặp ở đây chỉ cách thức tuần tự.",
+      "examples": [
+        {
+          "cn": "我得一点儿一点儿给您讲。",
+          "pinyin": "Wǒ děi yìdiǎnr yìdiǎnr gěi nín jiǎng.",
+          "vn": "Tôi phải giải thích cho bạn từng chút một."
+        },
+        {
+          "cn": "学生们的汉语水平一天一天地提高了。",
+          "pinyin": "Xuéshēngmen de Hànyǔ shuǐpíng yì tiān yì tiān de tígāo le.",
+          "vn": "Trình độ tiếng Trung của học sinh ngày một tiến bộ."
+        },
+        {
+          "cn": "他们两个两个地走进去了。",
+          "pinyin": "Tāmen liǎng gè liǎng gè de zǒu jìnqù le.",
+          "vn": "Họ đi vào từng hai người một."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"在……看来\" - Cụm cố định \"在……看来\"",
+      "explanation_vn": "Cụm cố định \"在……看来\" dùng để biểu đạt quan điểm của một cá nhân hoặc một nhóm người. Công thức: 在+người/nhóm người+看来, nhận định/quan điểm. Lưu ý: nêu quan điểm, cách nhìn của đối tượng \"theo... thì...\"; cả cụm làm trạng ngữ đứng đầu câu; so sánh: 对......来说 nêu lập trường liên quan, còn 看来 đứng riêng chỉ suy đoán/cách nhìn chủ quan.",
+      "examples": [
+        {
+          "cn": "在我们中国人看来，黄河像妈妈一样，养了我们几千年。",
+          "pinyin": "Zài wǒmen Zhōngguórén kàn lái, Huáng Hé xiàng māma yíyàng, yǎng le wǒmen jǐ qiān nián.",
+          "vn": "Trong mắt người Trung Quốc chúng tôi, sông Hoàng Hà như người mẹ, đã nuôi dưỡng chúng ta mấy nghìn năm."
+        },
+        {
+          "cn": "在同事们看来，她工作非常认真。",
+          "pinyin": "Zài tóngshìmen kàn lái, tā gōngzuò fēicháng rènzhēn.",
+          "vn": "Trong mắt các đồng nghiệp, cô ấy làm việc rất nghiêm túc."
+        },
+        {
+          "cn": "在我看来，每天读书是一种很好的习惯。",
+          "pinyin": "Zài wǒ kàn lái, měitiān dúshū shì yì zhǒng hěn hǎo de xíguàn.",
+          "vn": "Theo tôi thấy, đọc sách mỗi ngày là một thói quen rất tốt."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"不一会儿\" - Cụm cố định \"不一会儿\"",
+      "explanation_vn": "Cụm cố định \"不一会儿\" biểu thị khoảng thời gian rất ngắn, trong câu làm trạng ngữ, thường dùng trong khẩu ngữ. Công thức: 不一会儿，CN+就+ĐT+了. Lưu ý: chỉ thời gian rất ngắn trước khi một việc xảy ra \"chỉ một lát, chẳng bao lâu\"; hay dùng với 就 và 了 khi kể việc xảy ra nhanh hoặc khi nhận xét chung; muốn nói \"đợi một chút\", dùng 一会儿 (không có 不).",
+      "examples": [
+        {
+          "cn": "难过的事情不一会儿就忘了。",
+          "pinyin": "Nánguò de shìqing bù yíhuìr jiù wàng le.",
+          "vn": "Những chuyện buồn chẳng mấy mà quên ngay."
+        },
+        {
+          "cn": "不一会儿，张校长就来了。",
+          "pinyin": "Bù yíhuìr, Zhāng xiàozhǎng jiù lái le.",
+          "vn": "Chẳng mấy mà hiệu trưởng Trương đã đến."
+        },
+        {
+          "cn": "两个小时看起来长，但是不一会儿就过去了。",
+          "pinyin": "Liǎng ge xiǎoshí kànqǐlái cháng, dànshì bù yíhuìr jiù guòqù le.",
+          "vn": "Hai giờ nhìn thì có vẻ dài, nhưng thoáng cái đã qua rồi."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "您搬到蓝天小区一段时间了，觉得怎么样？",
+          "pinyin": "Nín bān dào Lántiān Xiǎoqū yí duàn shíjiān le, juéde zěnmeyàng?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "小区环境挺好的，附近买东西也很方便，过马路就是超市。",
+          "pinyin": "Xiǎoqū huánjìng tǐng hǎo de, fùjìn mǎi dōngxi yě hěn fāngbiàn, guò mǎlù jiù shì chāoshì."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "平时孩子们在哪儿玩？",
+          "pinyin": "Píngshí háizimen zài nǎr wán?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "小区里有很多树，孩子们放学后就在树下做游戏。你想买房子吗？",
+          "pinyin": "Xiǎoqū lǐ yǒu hěn duō shù, háizimen fàngxué hòu jiù zài shù xià zuò yóuxì. Nǐ xiǎng mǎi fángzi ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "是。我想买一个大房子，让我爸妈过来跟我一起住。",
+          "pinyin": "Shì. Wǒ xiǎng mǎi yí gè dà fángzi, ràng wǒ bàmā guòlái gēn wǒ yìqǐ zhù."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "蓝天小区的老人挺多的，这几年小区根据他们的需要，有了很多变化。",
+          "pinyin": "Lántiān Xiǎoqū de lǎorén tǐng duō de, zhè jǐ nián xiǎoqū gēnjù tāmen de xūyào, yǒu le hěn duō biànhuà."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "真不错！过几天我去蓝天小区看看。",
+          "pinyin": "Zhēn búcuò! Guò jǐ tiān wǒ qù Lántiān Xiǎoqū kànkan."
+        }
+      ],
+      "translation_vn": "Dương Đồng Nhạc: Chị chuyển đến khu Lam Thiên được một thời gian rồi, chị thấy thế nào?\nVương Nhất Tuyết: Môi trường khu này khá tốt, gần đó mua đồ cũng rất tiện, qua đường là đến siêu thị luôn.\nDương Đồng Nhạc: Bình thường bọn trẻ chơi ở đâu?\nVương Nhất Tuyết: Trong khu có rất nhiều cây, sau khi tan học bọn trẻ liền chơi trò chơi dưới gốc cây. Anh muốn mua nhà à?\nDương Đồng Nhạc: Đúng vậy. Tôi muốn mua một căn nhà lớn, để bố mẹ tôi chuyển đến ở cùng tôi.\nVương Nhất Tuyết: Khu Lam Thiên có khá nhiều người già, mấy năm nay khu này đã căn cứ vào nhu cầu của họ mà có nhiều thay đổi.\nDương Đồng Nhạc: Thật tốt quá! Vài hôm nữa tôi sẽ đến khu Lam Thiên xem thử.",
+      "audio_dialogue": "15-1.mp3",
+      "audio_vocab": "15-2.mp3",
+      "questions": [
+        {
+          "q_cn": "蓝天小区附近买东西方便吗？",
+          "q_vn": "Gần khu Lam Thiên mua đồ có tiện không?",
+          "a_cn": "方便，过马路就是超市。",
+          "a_vn": "Rất tiện, qua đường là đến siêu thị."
+        },
+        {
+          "q_cn": "孩子们放学后在哪儿做游戏？",
+          "q_vn": "Sau khi tan học bọn trẻ chơi trò chơi ở đâu?",
+          "a_cn": "在小区的树下做游戏。",
+          "a_vn": "Chơi trò chơi dưới gốc cây trong khu."
+        },
+        {
+          "q_cn": "男的想买大房子做什么？",
+          "q_vn": "Người nam muốn mua nhà lớn để làm gì?",
+          "a_cn": "想让他爸妈过来跟他一起住。",
+          "a_vn": "Để bố mẹ anh ấy chuyển đến ở cùng anh ấy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "假期我想去南京旅游，但是我不太了解那里。",
+          "pinyin": "Jiàqī wǒ xiǎng qù Nánjīng lǚyóu, dànshì wǒ bú tài liǎojiě nàlǐ."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我虽然不是南京人，可是我是在南京上的大学，可以说是半个南京人。",
+          "pinyin": "Wǒ suīrán bú shì Nánjīngrén, kěshì wǒ shì zài Nánjīng shàng de dàxué, kěyǐ shuō shì bàn gè Nánjīngrén."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "太好了！你快给我介绍一下南京吧。",
+          "pinyin": "Tài hǎo le! Nǐ kuài gěi wǒ jièshào yíxià Nánjīng ba."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "南京有两千年以上的历史，有老城、老街，还有很多有名的景点，每年去旅游的游客特别多。",
+          "pinyin": "Nánjīng yǒu liǎng qiān nián yǐshàng de lìshǐ, yǒu lǎochéng, lǎojiē, hái yǒu hěn duō yǒumíng de jǐngdiǎn, měi nián qù lǚyóu de yóukè tèbié duō."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "除了这些以外，你再告诉我一些外地人不知道的地方。",
+          "pinyin": "Chúle zhèxiē yǐwài, nǐ zài gàosu wǒ yìxiē wàidìrén bù zhīdào de dìfāng."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "那太多了，我得一点儿一点儿给您讲。",
+          "pinyin": "Nà tài duō le, wǒ děi yìdiǎnr yìdiǎnr gěi nín jiǎng."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "行，下班后我请你吃晚饭，咱们边吃边聊。",
+          "pinyin": "Xíng, xiàbān hòu wǒ qǐng nǐ chī wǎnfàn, zánmen biān chī biān liáo."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Kỳ nghỉ này tôi muốn đi Nam Kinh du lịch, nhưng tôi không hiểu rõ về nơi đó lắm.\nDương Đồng Nhạc: Tôi tuy không phải người Nam Kinh, nhưng tôi học đại học ở Nam Kinh, có thể nói là coi như nửa người Nam Kinh rồi.\nVương Nhất Tuyết: Tuyệt quá! Anh mau giới thiệu cho tôi về Nam Kinh đi.\nDương Đồng Nhạc: Nam Kinh có lịch sử hơn hai nghìn năm, có thành cổ, phố cổ, còn có rất nhiều điểm tham quan nổi tiếng, mỗi năm du khách đến du lịch rất đông.\nVương Nhất Tuyết: Ngoài những điều đó ra, anh nói cho tôi biết thêm vài nơi mà người ở tỉnh khác không biết đến.\nDương Đồng Nhạc: Vậy thì nhiều lắm, tôi phải kể cho chị từ từ từng chút một.\nVương Nhất Tuyết: Được, tan làm tôi mời anh ăn tối, chúng ta vừa ăn vừa nói chuyện.",
+      "audio_dialogue": "15-3.mp3",
+      "audio_vocab": "15-4.mp3",
+      "questions": [
+        {
+          "q_cn": "男的为什么说自己是半个南京人？",
+          "q_vn": "Tại sao người nam nói mình coi như nửa người Nam Kinh?",
+          "a_cn": "因为他虽然不是南京人，但是在南京上的大学。",
+          "a_vn": "Vì anh ấy tuy không phải người Nam Kinh, nhưng học đại học ở Nam Kinh."
+        },
+        {
+          "q_cn": "南京有多少年以上的历史？",
+          "q_vn": "Nam Kinh có lịch sử hơn bao nhiều năm?",
+          "a_cn": "有两千年以上的历史。",
+          "a_vn": "Có lịch sử hơn hai nghìn năm."
+        },
+        {
+          "q_cn": "下班后他们打算做什么？",
+          "q_vn": "Sau khi tan làm họ định làm gì?",
+          "a_cn": "女的请男的吃晚饭，他们边吃边聊。",
+          "a_vn": "Người nữ mời người nam ăn tối, họ vừa ăn vừa nói chuyện."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "小明，中国有一条大河，它的名字跟颜色有关系，你知道是什么河吗？",
+          "pinyin": "Xiǎomíng, Zhōngguó yǒu yì tiáo dà hé, tā de míngzi gēn yánsè yǒu guānxì, nǐ zhīdào shì shénme hé ma?"
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "我知道，是黄河！",
+          "pinyin": "Wǒ zhīdào, shì Huáng Hé!"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你说对了。我再问问你，你知道它为什么叫黄河吗？",
+          "pinyin": "Nǐ shuō duì le. Wǒ zài wènwèn nǐ, nǐ zhīdào tā wèishénme jiào Huáng Hé ma?"
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "因为河水看起来是黄色的，所以叫这个名字。黄河是中国最长的河吗？",
+          "pinyin": "Yīnwèi héshuǐ kànqǐlái shì huángsè de, suǒyǐ jiào zhège míngzi. Huáng Hé shì Zhōngguó zuì cháng de hé ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "不是。黄河虽然不是最长的，可是在历史上很重要。",
+          "pinyin": "Bú shì. Huáng Hé suīrán bú shì zuì cháng de, kěshì zài lìshǐ shàng hěn zhòngyào."
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "这个我知道。很久以前，很多中国人都住在黄河边上。",
+          "pinyin": "Zhège wǒ zhīdào. Hěn jiǔ yǐqián, hěn duō Zhōngguórén dōu zhù zài Huáng Hé biān shàng."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对。在我们中国人看来，黄河像妈妈一样，养了我们几千年。",
+          "pinyin": "Duì. Zài wǒmen Zhōngguórén kàn lái, Huáng Hé xiàng māma yíyàng, yǎng le wǒmen jǐ qiān nián."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Tiểu Minh, Trung Quốc có một con sông lớn, tên của nó có liên quan đến màu sắc, con có biết đó là sông gì không?\nLưu Tiểu Minh: Con biết, là sông Hoàng Hà!\nVương Nhất Tuyết: Con nói đúng rồi. Mẹ hỏi thêm con nhé, con có biết tại sao nó lại gọi là Hoàng Hà không?\nLưu Tiểu Minh: Vì nhìn nước sông có màu vàng, nên mới gọi tên như vậy. Hoàng Hà có phải là con sông dài nhất Trung Quốc không ạ?\nVương Nhất Tuyết: Không phải. Hoàng Hà tuy không phải là con sông dài nhất, nhưng rất quan trọng trong lịch sử.\nLưu Tiểu Minh: Cái này con biết. Rất lâu trước đây, rất nhiều người Trung Quốc đều sống ở ven sông Hoàng Hà.\nVương Nhất Tuyết: Đúng vậy. Trong mắt người Trung Quốc chúng ta, sông Hoàng Hà giống như người mẹ, đã nuôi dưỡng chúng ta mấy nghìn năm nay.",
+      "audio_dialogue": "15-5.mp3",
+      "audio_vocab": "15-6.mp3",
+      "questions": [
+        {
+          "q_cn": "黄河为什么叫这个名字？",
+          "q_vn": "Tại sao sông Hoàng Hà lại có tên như vậy?",
+          "a_cn": "因为河水看起来是黄色的。",
+          "a_vn": "Vì nhìn nước sông có màu vàng."
+        },
+        {
+          "q_cn": "黄河是中国最长的河吗？",
+          "q_vn": "Hoàng Hà có phải là con sông dài nhất Trung Quốc không?",
+          "a_cn": "不是，黄河虽然不是最长的，但在历史上很重要。",
+          "a_vn": "Không phải, Hoàng Hà tuy không phải dài nhất nhưng rất quan trọng trong lịch sử."
+        },
+        {
+          "q_cn": "中国人把黄河看作什么？",
+          "q_vn": "Người Trung Quốc coi Hoàng Hà như thế nào?",
+          "a_cn": "把黄河看作像妈妈一样，养了他们几千年。",
+          "a_vn": "Coi Hoàng Hà giống như người mẹ, đã nuôi dưỡng họ mấy nghìn năm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我小时候住在北京的西北边，有一条非常有名的河经过那里。",
+          "pinyin": "Wǒ xiǎoshíhou zhù zài Běijīng de xīběi biān, yǒu yì tiáo fēicháng yǒumíng de hé jīngguò nàlǐ."
+        },
+        {
+          "speaker": "",
+          "cn": "我家就住在河边。",
+          "pinyin": "Wǒ jiā jiù zhù zài hébiān."
+        },
+        {
+          "speaker": "",
+          "cn": "那里有高高的大树和绿绿的草地。",
+          "pinyin": "Nàlǐ yǒu gāogāo de dàshù hé lǜlǜ de cǎodì."
+        },
+        {
+          "speaker": "",
+          "cn": "春天，河边的花都开了，看起来特别漂亮。",
+          "pinyin": "Chūntiān, hébiān de huā dōu kāi le, kànqǐlái tèbié piàoliang."
+        },
+        {
+          "speaker": "",
+          "cn": "还记得小时候，一到夏天我就去河里游泳。",
+          "pinyin": "Hái jìde xiǎoshíhou, yí dào xiàtiān wǒ jiù qù hé lǐ yóuyǒng."
+        },
+        {
+          "speaker": "",
+          "cn": "长大以后，遇到什么不开心的事情，我就去河边的树下坐着，听听鸟叫，看看河水，跟遇见的朋友聊聊天儿，难过的事情不一会儿就忘了。",
+          "pinyin": "Zhǎngdà yǐhòu, yùdào shénme bù kāixīn de shìqing, wǒ jiù qù hébiān de shù xià zuò zhe, tīngting niǎojiào, kànkan héshuǐ, gēn yùjiàn de péngyou liáoliao tiānr, nánguò de shìqing bù yíhuìr jiù wàng le."
+        },
+        {
+          "speaker": "",
+          "cn": "那是我最喜欢的地方。",
+          "pinyin": "Nà shì wǒ zuì xǐhuan de dìfāng."
+        }
+      ],
+      "translation_vn": "Hồi nhỏ tôi sống ở phía tây bắc Bắc Kinh, có một con sông rất nổi tiếng chảy qua nơi đó. Nhà tôi ở ngay bên bờ sông. Nơi đó có những cây cổ thụ cao vút và những bãi cỏ xanh mướt. Mùa xuân, hoa bên bờ sông nở rộ, trông đặc biệt đẹp. Vẫn còn nhớ hồi nhỏ, cứ đến mùa hè là tôi lại xuống sông bơi. Lớn lên rồi, mỗi khi gặp chuyện gì không vui, tôi lại ra ngồi dưới gốc cây bên bờ sông, nghe tiếng chim hót, ngắm dòng nước, trò chuyện cùng những người bạn gặp được, những chuyện buồn chẳng mấy chốc là quên hết. Đó là nơi tôi yêu thích nhất.",
+      "audio_dialogue": "15-7.mp3",
+      "audio_vocab": "15-8.mp3",
+      "questions": [
+        {
+          "q_cn": "作者小时候住在哪里？",
+          "q_vn": "Lúc nhỏ tác giả sống ở đâu?",
+          "a_cn": "住在北京的西北边，一条有名的河经过那里。",
+          "a_vn": "Sống ở phía tây bắc Bắc Kinh, có một con sông nổi tiếng chảy qua đó."
+        },
+        {
+          "q_cn": "作者小时候夏天常做什么？",
+          "q_vn": "Lúc nhỏ vào mùa hè tác giả thường làm gì?",
+          "a_cn": "一到夏天就去河里游泳。",
+          "a_vn": "Cứ đến mùa hè là xuống sông bơi."
+        },
+        {
+          "q_cn": "长大后遇到不开心的事情，作者会怎么做？",
+          "q_vn": "Sau khi lớn lên, khi gặp chuyện không vui tác giả sẽ làm gì?",
+          "a_cn": "去河边的树下坐着，听鸟叫、看河水、跟朋友聊天。",
+          "a_vn": "Ra ngồi dưới gốc cây bên bờ sông, nghe chim hót, ngắm nước sông, trò chuyện với bạn."
+        }
+      ]
+    }
+  ]
+}

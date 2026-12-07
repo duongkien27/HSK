@@ -1,0 +1,596 @@
+{
+  "vocab": [
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "pos": "dt.",
+      "vn": "năm mới",
+      "examples": [
+        {
+          "cn": "新年快乐!",
+          "pinyin": "Xīnnián kuàilè!",
+          "vn": "Chúc mừng năm mới!"
+        },
+        {
+          "cn": "新年的时候我们一起吃饺子。",
+          "pinyin": "Xīnnián de shíhou wǒmen yìqǐ chī jiǎozi.",
+          "vn": "Vào dịp năm mới chúng tôi cùng nhau ăn sủi cảo."
+        },
+        {
+          "cn": "新年你有什么打算?",
+          "pinyin": "Xīnnián nǐ yǒu shénme dǎsuan?",
+          "vn": "Năm mới bạn có dự định gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "pos": "đgt.",
+      "vn": "dạy",
+      "examples": [
+        {
+          "cn": "妈妈教我做饭。",
+          "pinyin": "Māma jiāo wǒ zuò fàn.",
+          "vn": "Mẹ dạy tôi nấu ăn."
+        },
+        {
+          "cn": "他是教汉语的老师。",
+          "pinyin": "Tā shì jiāo Hànyǔ de lǎoshī.",
+          "vn": "Anh ấy là giáo viên dạy tiếng Hán."
+        },
+        {
+          "cn": "你能教我跳舞吗?",
+          "pinyin": "Nǐ néng jiāo wǒ tiàowǔ ma?",
+          "vn": "Bạn có thể dạy tôi nhảy múa không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pos": "dt.",
+      "vn": "hoa",
+      "examples": [
+        {
+          "cn": "这些花真漂亮。",
+          "pinyin": "Zhèxiē huā zhēn piàoliang.",
+          "vn": "Những bông hoa này thật đẹp."
+        },
+        {
+          "cn": "我想买一束花送给她。",
+          "pinyin": "Wǒ xiǎng mǎi yí shù huā sòng gěi tā.",
+          "vn": "Tôi muốn mua một bó hoa tặng cô ấy."
+        },
+        {
+          "cn": "春天到了,公园里开满了花。",
+          "pinyin": "Chūntiān dào le, gōngyuán lǐ kāi mǎn le huā.",
+          "vn": "Mùa xuân đến rồi, trong công viên hoa nở đầy."
+        }
+      ]
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "pos": "đgt.",
+      "vn": "hy vọng, mong muốn",
+      "examples": [
+        {
+          "cn": "我希望明天不下雨。",
+          "pinyin": "Wǒ xīwàng míngtiān bú xiàyǔ.",
+          "vn": "Tôi hy vọng ngày mai không mưa."
+        },
+        {
+          "cn": "她希望能早点儿见到你。",
+          "pinyin": "Tā xīwàng néng zǎo diǎnr jiàndào nǐ.",
+          "vn": "Cô ấy hy vọng có thể sớm gặp bạn."
+        },
+        {
+          "cn": "希望你一切都好。",
+          "pinyin": "Xīwàng nǐ yíqiè dōu hǎo.",
+          "vn": "Hy vọng mọi chuyện của bạn đều tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "上面",
+      "pinyin": "shàngmiàn",
+      "pos": "dt.",
+      "vn": "phía trên, bên trên",
+      "examples": [
+        {
+          "cn": "桌子上面有一本书。",
+          "pinyin": "Zhuōzi shàngmiàn yǒu yì běn shū.",
+          "vn": "Trên bàn có một quyển sách."
+        },
+        {
+          "cn": "照片上面写着你的名字。",
+          "pinyin": "Zhàopiàn shàngmiàn xiězhe nǐ de míngzi.",
+          "vn": "Phía trên bức ảnh có viết tên bạn."
+        },
+        {
+          "cn": "请把杯子放在上面。",
+          "pinyin": "Qǐng bǎ bēizi fàng zài shàngmiàn.",
+          "vn": "Làm ơn đặt cốc lên phía trên."
+        }
+      ]
+    },
+    {
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "pos": "dt.",
+      "vn": "nhà vệ sinh",
+      "examples": [
+        {
+          "cn": "请问洗手间在哪儿?",
+          "pinyin": "Qǐngwèn xǐshǒujiān zài nǎr?",
+          "vn": "Xin hỏi nhà vệ sinh ở đâu?"
+        },
+        {
+          "cn": "我想去一下洗手间。",
+          "pinyin": "Wǒ xiǎng qù yíxià xǐshǒujiān.",
+          "vn": "Tôi muốn đi nhà vệ sinh một chút."
+        },
+        {
+          "cn": "洗手间里没有纸了。",
+          "pinyin": "Xǐshǒujiān lǐ méiyǒu zhǐ le.",
+          "vn": "Trong nhà vệ sinh hết giấy rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "pos": "dt.",
+      "vn": "bên trong",
+      "examples": [
+        {
+          "cn": "包里面有什么?",
+          "pinyin": "Bāo lǐmiàn yǒu shénme?",
+          "vn": "Bên trong túi có gì?"
+        },
+        {
+          "cn": "房间里面很干净。",
+          "pinyin": "Fángjiān lǐmiàn hěn gānjìng.",
+          "vn": "Bên trong phòng rất sạch sẽ."
+        },
+        {
+          "cn": "他走进房子里面。",
+          "pinyin": "Tā zǒu jìn fángzi lǐmiàn.",
+          "vn": "Anh ấy đi vào bên trong ngôi nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "pos": "lượng.",
+      "vn": "nét, nét bút",
+      "examples": [
+        {
+          "cn": "这个字一共有几笔?",
+          "pinyin": "Zhège zì yígòng yǒu jǐ bǐ?",
+          "vn": "Chữ này tổng cộng có bao nhiêu nét?"
+        },
+        {
+          "cn": "第一笔要先写横。",
+          "pinyin": "Dì yī bǐ yào xiān xiě héng.",
+          "vn": "Nét đầu tiên phải viết nét ngang trước."
+        },
+        {
+          "cn": "他的字每一笔都很好看。",
+          "pinyin": "Tā de zì měi yì bǐ dōu hěn hǎokàn.",
+          "vn": "Chữ của anh ấy nét nào cũng đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "pos": "đgt.",
+      "vn": "có thể, có lẽ",
+      "examples": [
+        {
+          "cn": "他可能不来了。",
+          "pinyin": "Tā kěnéng bù lái le.",
+          "vn": "Có lẽ anh ấy không đến nữa."
+        },
+        {
+          "cn": "明天可能会下雨。",
+          "pinyin": "Míngtiān kěnéng huì xiàyǔ.",
+          "vn": "Ngày mai có thể sẽ mưa."
+        },
+        {
+          "cn": "你说的有可能是对的。",
+          "pinyin": "Nǐ shuō de yǒu kěnéng shì duì de.",
+          "vn": "Điều bạn nói có thể là đúng."
+        }
+      ]
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "pos": "đgt.",
+      "vn": "lên mạng",
+      "examples": [
+        {
+          "cn": "我每天晚上都上网。",
+          "pinyin": "Wǒ měitiān wǎnshang dōu shàngwǎng.",
+          "vn": "Mỗi tối tôi đều lên mạng."
+        },
+        {
+          "cn": "你在上网吗?",
+          "pinyin": "Nǐ zài shàngwǎng ma?",
+          "vn": "Bạn đang lên mạng à?"
+        },
+        {
+          "cn": "他喜欢上网看新闻。",
+          "pinyin": "Tā xǐhuan shàngwǎng kàn xīnwén.",
+          "vn": "Anh ấy thích lên mạng xem tin tức."
+        }
+      ]
+    },
+    {
+      "hanzi": "那样",
+      "pinyin": "nàyàng",
+      "pos": "dt.",
+      "vn": "như vậy, thế kia",
+      "examples": [
+        {
+          "cn": "别那样说话。",
+          "pinyin": "Bié nàyàng shuōhuà.",
+          "vn": "Đừng nói chuyện như vậy."
+        },
+        {
+          "cn": "我从来没见过那样的事。",
+          "pinyin": "Wǒ cónglái méi jiànguò nàyàng de shì.",
+          "vn": "Tôi chưa từng thấy chuyện như thế bao giờ."
+        },
+        {
+          "cn": "你为什么那样看着我?",
+          "pinyin": "Nǐ wèishénme nàyàng kànzhe wǒ?",
+          "vn": "Sao bạn lại nhìn tôi như vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "pos": "đgt.",
+      "vn": "nói cho biết, kể",
+      "examples": [
+        {
+          "cn": "请告诉我你的名字。",
+          "pinyin": "Qǐng gàosu wǒ nǐ de míngzi.",
+          "vn": "Làm ơn cho tôi biết tên bạn."
+        },
+        {
+          "cn": "我告诉她明天的计划了。",
+          "pinyin": "Wǒ gàosu tā míngtiān de jìhuà le.",
+          "vn": "Tôi đã nói cho cô ấy biết kế hoạch ngày mai."
+        },
+        {
+          "cn": "别告诉别人这件事。",
+          "pinyin": "Bié gàosu biérén zhè jiàn shì.",
+          "vn": "Đừng nói cho người khác biết chuyện này."
+        }
+      ]
+    },
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "pos": "dt.",
+      "vn": "lớp",
+      "examples": [
+        {
+          "cn": "我在三班上课。",
+          "pinyin": "Wǒ zài sān bān shàngkè.",
+          "vn": "Tôi học ở lớp ba."
+        },
+        {
+          "cn": "他是我们班的班长。",
+          "pinyin": "Tā shì wǒmen bān de bānzhǎng.",
+          "vn": "Anh ấy là lớp trưởng của lớp chúng tôi."
+        },
+        {
+          "cn": "这个班有二十个学生。",
+          "pinyin": "Zhège bān yǒu èrshí gè xuésheng.",
+          "vn": "Lớp này có hai mươi học sinh."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "双宾语句 (2) Câu có hai tân ngữ (2)",
+      "explanation_vn": "Câu có hai tân ngữ là câu mà động từ mang hai tân ngữ, thông thường tân ngữ thứ nhất chỉ người, tân ngữ thứ hai chỉ sự vật. Trong bài này, câu hai tân ngữ được tạo bởi các động từ \"拿\", \"送\", \"卖\" với \"给\". Lưu ý: nếu thiếu \"给\" thì câu sẽ mất đi ý nghĩa \"trao cho ai\" (拿我一杯水 ≠ 拿给我一杯水); thứ tự luôn cố định là người nhận đứng trước, vật đứng sau, giống trật tự trong tiếng Việt \"tặng cô ấy hoa\".",
+      "examples": [
+        {
+          "cn": "王老师喜欢花，就送给她花吧。",
+          "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+          "vn": "Cô Vương thích hoa, vậy tặng cô ấy hoa đi."
+        },
+        {
+          "cn": "她拿给我一杯水。",
+          "pinyin": "Tā ná gěi wǒ yì bēi shuǐ.",
+          "vn": "Cô ấy đưa cho tôi một cốc nước."
+        },
+        {
+          "cn": "他卖给我一本中文书。",
+          "pinyin": "Tā mài gěi wǒ yì běn Zhōngwén shū.",
+          "vn": "Anh ấy bán cho tôi một cuốn sách tiếng Trung."
+        }
+      ]
+    },
+    {
+      "title": "比较句 (7) Câu so sánh (7)",
+      "explanation_vn": "Trong câu so sánh sử dụng \"比\", cụm từ chỉ số lượng được đặt sau tính từ để biểu thị sự khác biệt cụ thể. Cấu trúc cơ bản: A bỉ B + tính từ + cụm từ chỉ số lượng. Lưu ý: một khi đã có cụm từ chỉ số lượng cụ thể (大三岁, 多五个小时) thì không được thêm 很/更 vào câu, vì số lượng đã nói rõ mức chênh lệch rồi.",
+      "examples": [
+        {
+          "cn": "今天的词比昨天多了十个。",
+          "pinyin": "Jīntiān de cí bǐ zuótiān duō le shí ge.",
+          "vn": "Từ mới hôm nay nhiều hơn hôm qua mười từ."
+        },
+        {
+          "cn": "姐姐比我大三岁。",
+          "pinyin": "Jiějie bǐ wǒ dà sān suì.",
+          "vn": "Chị gái lớn hơn tôi ba tuổi."
+        },
+        {
+          "cn": "坐飞机比坐火车快五个多小时。",
+          "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài wǔ ge duō xiǎoshí.",
+          "vn": "Đi máy bay nhanh hơn đi tàu hơn năm tiếng."
+        }
+      ]
+    },
+    {
+      "title": "比较句 (8) Câu so sánh (8)",
+      "explanation_vn": "Trong câu so sánh dùng \"比\", \"一点儿\" hoặc \"一些\" được đặt sau tính từ để biểu thị sự khác biệt không lớn. Cấu trúc cơ bản: A bỉ B + tính từ + 一点儿/一些. Phân biệt \"一点儿\" (đặt sau tính từ trong câu so sánh 比, chỉ sự chênh lệch nhỏ) với \"有点儿\" (đặt trước tính từ, mang sắc thái không hài lòng, không dùng trong câu so sánh 比). Tổng kết các mức chênh lệch đã học: 一点儿/一些 (ít) → 多了/得多 (nhiều) → số lượng cụ thể (chính xác bao nhiêu).",
+      "examples": [
+        {
+          "cn": "比我们一起买的那个本子贵一点儿。",
+          "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+          "vn": "Đắt hơn cuốn vở chúng mình mua cùng nhau một chút."
+        },
+        {
+          "cn": "姐姐比我高一点儿。",
+          "pinyin": "Jiějie bǐ wǒ gāo yìdiǎnr.",
+          "vn": "Chị gái cao hơn tôi một chút."
+        },
+        {
+          "cn": "那间教室比这间大一些。",
+          "pinyin": "Nà jiān jiàoshì bǐ zhè jiān dà yìxiē.",
+          "vn": "Phòng học kia rộng hơn phòng này một chút."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "时间过得真快啊！新年就要到了。",
+          "pinyin": "Shíjiān guò de zhēn kuài a! Xīnnián jiù yào dào le."
+        },
+        {
+          "speaker": "Trần Thiên Trung",
+          "cn": "这一年王老师教我们中文，每天工作都很累。",
+          "pinyin": "Zhè yì nián Wáng lǎoshī jiāo wǒmen Zhōngwén, měitiān gōngzuò dōu hěn lèi."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "是啊，她教得很好。因为她，我们都非常爱上中文课。",
+          "pinyin": "Shì a, tā jiāo de hěn hǎo. Yīnwèi tā, wǒmen dōu fēicháng ài shàng Zhōngwén kè."
+        },
+        {
+          "speaker": "Trần Thiên Trung",
+          "cn": "我们给她准备个新年礼物吧。你觉得送给她什么好呢？",
+          "pinyin": "Wǒmen gěi tā zhǔnbèi ge xīnnián lǐwù ba. Nǐ juéde sòng gěi tā shénme hǎo ne?"
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "王老师喜欢花，就送给她花吧。",
+          "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba."
+        },
+        {
+          "speaker": "Trần Thiên Trung",
+          "cn": "那我们去花店看看，现在买花的人多，希望花店还有漂亮的花。",
+          "pinyin": "Nà wǒmen qù huādiàn kànkan, xiànzài mǎi huā de rén duō, xīwàng huādiàn hái yǒu piàoliang de huā."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Thời gian trôi nhanh thật đấy! Sắp đến năm mới rồi. Trần Thiên Trung: Một năm nay, cô Vương dạy chúng ta tiếng Trung Quốc, ngày nào làm việc cũng đều rất mệt. Bạch Gia Nguyệt: Đúng vậy, cô dạy rất hay. Nhờ có cô mà chúng ta ai cũng yêu thích môn tiếng Trung Quốc. Trần Thiên Trung: Chúng ta hãy chuẩn bị một món quà năm mới tặng cô nhé. Bạn thấy tặng cô quà gì thì hợp nhỉ? Bạch Gia Nguyệt: Cô Vương thích hoa đấy, cứ tặng hoa cho cô đi. Trần Thiên Trung: Vậy chúng ta ra cửa hàng hoa xem thử. Bây giờ người mua hoa rất đông, hy vọng ở đó vẫn còn hoa đẹp.",
+      "audio_dialogue": "13-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "13-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "王老师教他们什么？",
+          "q_vn": "Cô Vương dạy họ môn gì?",
+          "a_cn": "王老师教他们中文。",
+          "a_vn": "Cô Vương dạy họ môn tiếng Trung Quốc."
+        },
+        {
+          "q_cn": "他们打算送给王老师什么新年礼物？",
+          "q_vn": "Họ định tặng cô Vương món quà năm mới gì?",
+          "a_cn": "他们打算送给她花。",
+          "a_vn": "Họ định tặng cô hoa."
+        },
+        {
+          "q_cn": "他们为什么要去花店？",
+          "q_vn": "Vì sao họ phải đi đến cửa hàng hoa?",
+          "a_cn": "因为他们要买花送给王老师，希望花店还有漂亮的花。",
+          "a_vn": "Vì họ muốn mua hoa tặng cô Vương, hy vọng cửa hàng hoa vẫn còn hoa đẹp."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "王老师，今天的词语比昨天多了十个。",
+          "pinyin": "Wáng lǎoshī, jīntiān de cíyǔ bǐ zuótiān duō le shí ge."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "是啊！你们都学会了吗？",
+          "pinyin": "Shì a! Nǐmen dōu xuéhuì le ma?"
+        },
+        {
+          "speaker": "Annie",
+          "cn": "学会了，没有问题。",
+          "pinyin": "Xuéhuì le, méiyǒu wèntí."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "好。现在我来说，你们在本子上面写。",
+          "pinyin": "Hǎo. Xiànzài wǒ lái shuō, nǐmen zài běnzi shàngmiàn xiě."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "同学们，\"洗手间\"的\"间\"字写错了，它的里面是\"日\"，不是\"口\"。",
+          "pinyin": "Tóngxuémen, \"xǐshǒujiān\" de \"jiān\" zì xiěcuò le, tā de lǐmiàn shì \"rì\", bú shì \"kǒu\"."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "\"日\"比\"口\"多一笔，写\"口\"就是\"问题\"的\"问\"了。",
+          "pinyin": "\"Rì\" bǐ \"kǒu\" duō yì bǐ, xiě \"kǒu\" jiù shì \"wèntí\" de \"wèn\" le."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "没错，你说得很对。",
+          "pinyin": "Méi cuò, nǐ shuō de hěn duì."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Cô Vương ơi, từ mới của ngày hôm nay nhiều hơn hôm qua mười từ ạ. Vương Nhất Phi: Đúng vậy! Các em đã nắm được hết chưa? Annie: Dạ, chúng em đã nắm được rồi ạ, không có vấn đề gì đâu ạ. Vương Nhất Phi: Tốt. Bây giờ cô sẽ đọc, các em viết vào vở nhé. Vương Nhất Phi: Các em ơi, chữ \"间\" trong từ \"洗手间\" viết sai rồi, bên trong nó là chữ \"日\" (nhật) chứ không phải chữ \"口\" (khẩu) đâu nhé. Bạch Gia Nguyệt: Chữ \"日\" nhiều hơn chữ \"口\" một nét, nếu viết thành \"口\" thì sẽ thành chữ \"问\" trong từ \"问题\" rồi ạ. Vương Nhất Phi: Đúng rồi, em nói rất chính xác.",
+      "audio_dialogue": "13-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "13-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "今天的词语比昨天多多少个？",
+          "q_vn": "Từ mới hôm nay nhiều hơn hôm qua bao nhiêu từ?",
+          "a_cn": "今天的词语比昨天多了十个。",
+          "a_vn": "Từ mới hôm nay nhiều hơn hôm qua mười từ."
+        },
+        {
+          "q_cn": "“洗手间”的“间”字里面应该写什么字？",
+          "q_vn": "Bên trong chữ \"间\" trong \"洗手间\" nên viết chữ gì?",
+          "a_cn": "应该写“日”，不是“口”。",
+          "a_vn": "Nên viết chữ \"日\", không phải chữ \"口\"."
+        },
+        {
+          "q_cn": "“日”字比“口”字多几笔？",
+          "q_vn": "Chữ \"日\" nhiều hơn chữ \"口\" mấy nét?",
+          "a_cn": "“日”比“口”多一笔。",
+          "a_vn": "Chữ \"日\" nhiều hơn chữ \"口\" một nét."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Annie",
+          "cn": "家月，你觉得这个本子怎么样？",
+          "pinyin": "Jiāyuè, nǐ juéde zhège běnzi zěnmeyàng?"
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "很漂亮，多少钱一个？",
+          "pinyin": "Hěn piàoliang, duōshao qián yí ge?"
+        },
+        {
+          "speaker": "Annie",
+          "cn": "比我们一起买的那个本子贵一点儿。",
+          "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "这么漂亮的本子，不可能贵一点儿吧？",
+          "pinyin": "Zhème piàoliang de běnzi, bù kěnéng guì yìdiǎnr ba?"
+        },
+        {
+          "speaker": "Annie",
+          "cn": "我是上网买的，真没那么贵。我买了两个，送你一个。",
+          "pinyin": "Wǒ shì shàngwǎng mǎi de, zhēn méi nàme guì. Wǒ mǎile liǎng ge, sòng nǐ yí ge."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "谢谢！那我送给你什么呢？",
+          "pinyin": "Xièxie! Nà wǒ sòng gěi nǐ shénme ne?"
+        },
+        {
+          "speaker": "Annie",
+          "cn": "咖啡杯吧。我最喜欢喝咖啡了。",
+          "pinyin": "Kāfēibēi ba. Wǒ zuì xǐhuan hē kāfēi le."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "好，那样我们就都有新年礼物了！",
+          "pinyin": "Hǎo, nàyàng wǒmen jiù dōu yǒu xīnnián lǐwù le!"
+        }
+      ],
+      "translation_vn": "Annie: Gia Nguyệt, bạn thấy cuốn vở này thế nào? Bạch Gia Nguyệt: Rất đẹp. Bao nhiêu tiền một cuốn vậy? Annie: Đắt hơn hôm trước mà chúng ta cùng đi mua một chút. Bạch Gia Nguyệt: Cuốn vở đẹp thế này, không thể chỉ đắt hơn một chút nhỉ? Annie: Mình mua trên mạng đấy, thật sự không đắt đến thế đâu. Mình mua hai cuốn, tặng bạn một cuốn này. Bạch Gia Nguyệt: Cảm ơn nhé! Vậy mình nên tặng lại bạn cái gì đây? Annie: Tặng cốc uống cà phê đi, mình thích uống cà phê nhất. Bạch Gia Nguyệt: Được, như vậy là chúng ta ai cũng đều có quà năm mới rồi!",
+      "audio_dialogue": "13-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "13-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "安妮的本子是在哪儿买的？",
+          "q_vn": "Cuốn vở của Annie được mua ở đâu?",
+          "a_cn": "是在网上买的。",
+          "a_vn": "Được mua trên mạng."
+        },
+        {
+          "q_cn": "安妮买了几个本子？",
+          "q_vn": "Annie mua mấy cuốn vở?",
+          "a_cn": "安妮买了两个本子。",
+          "a_vn": "Annie mua hai cuốn vở."
+        },
+        {
+          "q_cn": "家月打算送安妮什么新年礼物？",
+          "q_vn": "Gia Nguyệt định tặng Annie món quà năm mới gì?",
+          "a_cn": "家月打算送安妮咖啡杯。",
+          "a_vn": "Gia Nguyệt định tặng Annie cốc uống cà phê."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "新年就要到了，安妮送给我一个新本子。她告诉我是在网上买的，比我的本子贵一点儿。我们班同学也送了王老师漂亮的花，希望她高高兴兴地过个新年。",
+          "pinyin": "Xīnnián jiù yào dào le, Ānnī sòng gěi wǒ yí ge xīn běnzi. Tā gàosu wǒ shì zài wǎngshàng mǎi de, bǐ wǒ de běnzi guì yìdiǎnr. Wǒmen bān tóngxué yě sòngle Wáng lǎoshī piàoliang de huā, xīwàng tā gāogāoxìngxìng de guò ge xīnnián."
+        }
+      ],
+      "translation_vn": "Sắp năm mới rồi, Annie tặng tôi một cuốn vở mới. Bạn ấy kể với tôi là mua trên mạng, đắt hơn cuốn của tôi một chút. Các bạn trong lớp cũng tặng cô Vương những bông hoa đẹp, hy vọng cô vui vẻ đón một năm mới thật vui.",
+      "audio_dialogue": "13-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "13-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "安妮送给“我”什么东西？",
+          "q_vn": "Annie tặng \"tôi\" cái gì?",
+          "a_cn": "安妮送给我一个新本子。",
+          "a_vn": "Annie tặng tôi một cuốn vở mới."
+        },
+        {
+          "q_cn": "那个本子是在哪儿买的？",
+          "q_vn": "Cuốn vở đó được mua ở đâu?",
+          "a_cn": "是在网上买的。",
+          "a_vn": "Được mua trên mạng."
+        },
+        {
+          "q_cn": "班里的同学送给王老师什么？",
+          "q_vn": "Các bạn trong lớp tặng cô Vương cái gì?",
+          "a_cn": "班里的同学送给王老师漂亮的花。",
+          "a_vn": "Các bạn trong lớp tặng cô Vương những bông hoa đẹp."
+        }
+      ]
+    }
+  ]
+}

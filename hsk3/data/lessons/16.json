@@ -1,0 +1,936 @@
+{
+  "vocab": [
+    {
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "pos": "tt.",
+      "vn": "bẩn, dơ",
+      "examples": [
+        {
+          "cn": "你的手太脏了,快去洗一洗。",
+          "pinyin": "Nǐ de shǒu tài zāng le, kuài qù xǐ yi xǐ.",
+          "vn": "Tay bạn bẩn quá, mau đi rửa đi."
+        },
+        {
+          "cn": "这件衣服穿了一天,已经脏了。",
+          "pinyin": "Zhè jiàn yīfu chuān le yì tiān, yǐjīng zāng le.",
+          "vn": "Cái áo này mặc một ngày đã bị bẩn rồi."
+        },
+        {
+          "cn": "别把地板弄脏了。",
+          "pinyin": "Bié bǎ dìbǎn nòng zāng le.",
+          "vn": "Đừng làm bẩn sàn nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě'ài",
+      "pos": "tt.",
+      "vn": "dễ thương, đáng yêu",
+      "examples": [
+        {
+          "cn": "这只小狗太可爱了,我想抱抱它。",
+          "pinyin": "Zhè zhī xiǎo gǒu tài kě'ài le, wǒ xiǎng bàobào tā.",
+          "vn": "Con chó con này dễ thương quá, mình muốn ôm nó."
+        },
+        {
+          "cn": "她笑起来很可爱。",
+          "pinyin": "Tā xiào qǐlái hěn kě'ài.",
+          "vn": "Cô ấy cười trông rất dễ thương."
+        },
+        {
+          "cn": "孩子们都觉得熊猫很可爱。",
+          "pinyin": "Háizimen dōu juéde xióngmāo hěn kě'ài.",
+          "vn": "Bọn trẻ đều thấy gấu trúc rất đáng yêu."
+        }
+      ]
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "pos": "phó.",
+      "vn": "lúc...lúc... (chỉ sự thay đổi liên tục)",
+      "examples": [
+        {
+          "cn": "他一会儿说要去,一会儿又说不去,真难猜。",
+          "pinyin": "Tā yíhuìr shuō yào qù, yíhuìr yòu shuō bú qù, zhēn nán cāi.",
+          "vn": "Anh ấy lúc thì nói muốn đi, lúc lại nói không đi, thật khó đoán."
+        },
+        {
+          "cn": "天气一会儿晴一会儿阴。",
+          "pinyin": "Tiānqì yíhuìr qíng yíhuìr yīn.",
+          "vn": "Thời tiết lúc nắng lúc âm u."
+        },
+        {
+          "cn": "你等我一会儿,我马上就好。",
+          "pinyin": "Nǐ děng wǒ yíhuìr, wǒ mǎshàng jiù hǎo.",
+          "vn": "Bạn đợi mình một lát, mình xong ngay đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "pos": "dt.",
+      "vn": "chân",
+      "examples": [
+        {
+          "cn": "我走了一天路,脚都疼了。",
+          "pinyin": "Wǒ zǒu le yì tiān lù, jiǎo dōu téng le.",
+          "vn": "Mình đi bộ cả ngày, chân đau quá."
+        },
+        {
+          "cn": "小心,别踩到我的脚。",
+          "pinyin": "Xiǎoxīn, bié cǎi dào wǒ de jiǎo.",
+          "vn": "Cẩn thận, đừng giẫm vào chân mình."
+        },
+        {
+          "cn": "他的脚受伤了,不能跑步。",
+          "pinyin": "Tā de jiǎo shòushāng le, bù néng pǎobù.",
+          "vn": "Chân anh ấy bị thương, không chạy bộ được."
+        }
+      ]
+    },
+    {
+      "hanzi": "照顾",
+      "pinyin": "zhàogù",
+      "pos": "dgt.",
+      "vn": "chăm sóc",
+      "examples": [
+        {
+          "cn": "妈妈每天都在家照顾孩子。",
+          "pinyin": "Māma měitiān dōu zài jiā zhàogù háizi.",
+          "vn": "Mẹ ngày nào cũng ở nhà chăm sóc con cái."
+        },
+        {
+          "cn": "谢谢你这几天对我的照顾。",
+          "pinyin": "Xièxie nǐ zhè jǐ tiān duì wǒ de zhàogù.",
+          "vn": "Cảm ơn bạn mấy ngày nay đã chăm sóc mình."
+        },
+        {
+          "cn": "爷爷生病了,我们要好好照顾他。",
+          "pinyin": "Yéye shēngbìng le, wǒmen yào hǎohǎo zhàogù tā.",
+          "vn": "Ông bị ốm rồi, chúng ta phải chăm sóc ông thật tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "dgt.",
+      "vn": "dường như, giống như",
+      "examples": [
+        {
+          "cn": "外面好像下雨了。",
+          "pinyin": "Wàimiàn hǎoxiàng xiàyǔ le.",
+          "vn": "Bên ngoài dường như đang mưa."
+        },
+        {
+          "cn": "她今天好像不太高兴。",
+          "pinyin": "Tā jīntiān hǎoxiàng bú tài gāoxìng.",
+          "vn": "Hôm nay cô ấy có vẻ không vui lắm."
+        },
+        {
+          "cn": "这个人我好像在哪儿见过。",
+          "pinyin": "Zhège rén wǒ hǎoxiàng zài nǎr jiàn guo.",
+          "vn": "Người này hình như mình từng gặp ở đâu đó."
+        }
+      ]
+    },
+    {
+      "hanzi": "认得",
+      "pinyin": "rènde",
+      "pos": "dgt.",
+      "vn": "nhận ra, quen biết",
+      "examples": [
+        {
+          "cn": "这个字我不认得。",
+          "pinyin": "Zhège zì wǒ bú rènde.",
+          "vn": "Chữ này mình không nhận ra."
+        },
+        {
+          "cn": "你还认得我吗?我们以前是同学。",
+          "pinyin": "Nǐ hái rènde wǒ ma? Wǒmen yǐqián shì tóngxué.",
+          "vn": "Bạn còn nhận ra mình không? Chúng ta từng là bạn học."
+        },
+        {
+          "cn": "这条路我认得,跟我走吧。",
+          "pinyin": "Zhè tiáo lù wǒ rènde, gēn wǒ zǒu ba.",
+          "vn": "Con đường này mình quen, đi theo mình nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "pos": "dt.",
+      "vn": "cuối tuần",
+      "examples": [
+        {
+          "cn": "周末你有什么安排?",
+          "pinyin": "Zhōumò nǐ yǒu shénme ānpái?",
+          "vn": "Cuối tuần bạn có kế hoạch gì không?"
+        },
+        {
+          "cn": "我们周末一起去爬山吧。",
+          "pinyin": "Wǒmen zhōumò yìqǐ qù páshān ba.",
+          "vn": "Cuối tuần chúng ta cùng đi leo núi nhé."
+        },
+        {
+          "cn": "这个周末我要在家休息。",
+          "pinyin": "Zhège zhōumò wǒ yào zài jiā xiūxi.",
+          "vn": "Cuối tuần này mình sẽ nghỉ ngơi ở nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "动物园",
+      "pinyin": "dòngwùyuán",
+      "pos": "dt.",
+      "vn": "vườn thú, sở thú",
+      "examples": [
+        {
+          "cn": "周末爸爸带我去动物园看大熊猫。",
+          "pinyin": "Zhōumò bàba dài wǒ qù dòngwùyuán kàn dàxióngmāo.",
+          "vn": "Cuối tuần bố đưa mình đi sở thú xem gấu trúc."
+        },
+        {
+          "cn": "动物园里有很多种动物。",
+          "pinyin": "Dòngwùyuán lǐ yǒu hěn duō zhǒng dòngwù.",
+          "vn": "Trong sở thú có rất nhiều loài động vật."
+        },
+        {
+          "cn": "我小时候最喜欢去动物园玩。",
+          "pinyin": "Wǒ xiǎoshíhou zuì xǐhuan qù dòngwùyuán wán.",
+          "vn": "Lúc nhỏ mình thích nhất là đi chơi sở thú."
+        }
+      ]
+    },
+    {
+      "hanzi": "动物",
+      "pinyin": "dòngwù",
+      "pos": "dt.",
+      "vn": "động vật",
+      "examples": [
+        {
+          "cn": "我女儿很喜欢小动物。",
+          "pinyin": "Wǒ nǚ'ér hěn xǐhuan xiǎo dòngwù.",
+          "vn": "Con gái mình rất thích động vật nhỏ."
+        },
+        {
+          "cn": "大象是一种很大的动物。",
+          "pinyin": "Dàxiàng shì yì zhǒng hěn dà de dòngwù.",
+          "vn": "Voi là một loài động vật rất to lớn."
+        },
+        {
+          "cn": "我们应该保护野生动物。",
+          "pinyin": "Wǒmen yīnggāi bǎohù yěshēng dòngwù.",
+          "vn": "Chúng ta nên bảo vệ động vật hoang dã."
+        }
+      ]
+    },
+    {
+      "hanzi": "大熊猫",
+      "pinyin": "dàxióngmāo",
+      "pos": "dt.",
+      "vn": "gấu trúc lớn",
+      "examples": [
+        {
+          "cn": "大熊猫是中国的国宝。",
+          "pinyin": "Dàxióngmāo shì Zhōngguó de guóbǎo.",
+          "vn": "Gấu trúc lớn là quốc bảo của Trung Quốc."
+        },
+        {
+          "cn": "大熊猫最喜欢吃竹子。",
+          "pinyin": "Dàxióngmāo zuì xǐhuan chī zhúzi.",
+          "vn": "Gấu trúc lớn thích ăn tre nhất."
+        },
+        {
+          "cn": "我在动物园第一次见到真的大熊猫。",
+          "pinyin": "Wǒ zài dòngwùyuán dì-yī cì jiàndào zhēn de dàxióngmāo.",
+          "vn": "Mình lần đầu tiên nhìn thấy gấu trúc thật ở sở thú."
+        }
+      ]
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "pos": "tt.",
+      "vn": "kỳ lạ",
+      "examples": [
+        {
+          "cn": "他今天的样子有点儿奇怪。",
+          "pinyin": "Tā jīntiān de yàngzi yǒudiǎnr qíguài.",
+          "vn": "Dáng vẻ của anh ấy hôm nay hơi kỳ lạ."
+        },
+        {
+          "cn": "我觉得很奇怪,他怎么突然不说话了。",
+          "pinyin": "Wǒ juéde hěn qíguài, tā zěnme tūrán bù shuōhuà le.",
+          "vn": "Mình thấy lạ, sao anh ấy đột nhiên không nói gì nữa."
+        },
+        {
+          "cn": "这件事说起来有点儿奇怪。",
+          "pinyin": "Zhè jiàn shì shuō qǐlái yǒudiǎnr qíguài.",
+          "vn": "Chuyện này nói ra hơi kỳ lạ."
+        }
+      ]
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "pos": "phó.",
+      "vn": "thực ra",
+      "examples": [
+        {
+          "cn": "他看起来很严肃,其实人很好。",
+          "pinyin": "Tā kàn qǐlái hěn yánsù, qíshí rén hěn hǎo.",
+          "vn": "Anh ấy trông có vẻ nghiêm nghị, nhưng thực ra rất tốt bụng."
+        },
+        {
+          "cn": "我其实不太喜欢吃辣的。",
+          "pinyin": "Wǒ qíshí bú tài xǐhuan chī là de.",
+          "vn": "Thực ra mình không thích ăn cay lắm."
+        },
+        {
+          "cn": "这件事其实没那么复杂。",
+          "pinyin": "Zhè jiàn shì qíshí méi nàme fùzá.",
+          "vn": "Chuyện này thực ra không phức tạp đến thế."
+        }
+      ]
+    },
+    {
+      "hanzi": "竹子",
+      "pinyin": "zhúzi",
+      "pos": "dt.",
+      "vn": "tre",
+      "examples": [
+        {
+          "cn": "熊猫一天要吃很多竹子。",
+          "pinyin": "Xióngmāo yì tiān yào chī hěn duō zhúzi.",
+          "vn": "Gấu trúc một ngày phải ăn rất nhiều tre."
+        },
+        {
+          "cn": "这座山上长满了竹子。",
+          "pinyin": "Zhè zuò shān shàng zhǎngmǎn le zhúzi.",
+          "vn": "Ngọn núi này mọc đầy tre."
+        },
+        {
+          "cn": "中国南方有很多竹子。",
+          "pinyin": "Zhōngguó nánfāng yǒu hěn duō zhúzi.",
+          "vn": "Miền nam Trung Quốc có rất nhiều tre."
+        }
+      ]
+    },
+    {
+      "hanzi": "国宝",
+      "pinyin": "guóbǎo",
+      "pos": "dt.",
+      "vn": "quốc bảo",
+      "examples": [
+        {
+          "cn": "大熊猫被称为中国的国宝。",
+          "pinyin": "Dàxióngmāo bèi chēngwéi Zhōngguó de guóbǎo.",
+          "vn": "Gấu trúc lớn được gọi là quốc bảo của Trung Quốc."
+        },
+        {
+          "cn": "这件古代文物是国宝级的。",
+          "pinyin": "Zhè jiàn gǔdài wénwù shì guóbǎo jí de.",
+          "vn": "Cổ vật này thuộc cấp quốc bảo."
+        },
+        {
+          "cn": "能看到这些国宝,我特别激动。",
+          "pinyin": "Néng kàndào zhèxiē guóbǎo, wǒ tèbié jīdòng.",
+          "vn": "Được xem những quốc bảo này, mình rất xúc động."
+        }
+      ]
+    },
+    {
+      "hanzi": "全",
+      "pinyin": "quán",
+      "pos": "tt.",
+      "vn": "toàn bộ, cả",
+      "examples": [
+        {
+          "cn": "这件事全班同学都知道了。",
+          "pinyin": "Zhè jiàn shì quán bān tóngxué dōu zhīdào le.",
+          "vn": "Chuyện này cả lớp đều biết rồi."
+        },
+        {
+          "cn": "他把蛋糕全吃完了。",
+          "pinyin": "Tā bǎ dàngāo quán chī wán le.",
+          "vn": "Anh ấy ăn hết sạch cả cái bánh."
+        },
+        {
+          "cn": "全世界的人都喜欢熊猫。",
+          "pinyin": "Quán shìjiè de rén dōu xǐhuan xióngmāo.",
+          "vn": "Người trên toàn thế giới đều yêu thích gấu trúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "野生",
+      "pinyin": "yěshēng",
+      "pos": "tt.",
+      "vn": "hoang dã",
+      "examples": [
+        {
+          "cn": "野生动物应该生活在大自然里。",
+          "pinyin": "Yěshēng dòngwù yīnggāi shēnghuó zài dà zìrán lǐ.",
+          "vn": "Động vật hoang dã nên sống trong tự nhiên."
+        },
+        {
+          "cn": "这里有一片野生竹林。",
+          "pinyin": "Zhèlǐ yǒu yí piàn yěshēng zhúlín.",
+          "vn": "Ở đây có một rừng tre hoang dã."
+        },
+        {
+          "cn": "我们要保护野生大熊猫。",
+          "pinyin": "Wǒmen yào bǎohù yěshēng dàxióngmāo.",
+          "vn": "Chúng ta cần bảo vệ gấu trúc hoang dã."
+        }
+      ]
+    },
+    {
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "pos": "giới.",
+      "vn": "về, liên quan đến",
+      "examples": [
+        {
+          "cn": "这本书是关于中国历史的。",
+          "pinyin": "Zhè běn shū shì guānyú Zhōngguó lìshǐ de.",
+          "vn": "Cuốn sách này viết về lịch sử Trung Quốc."
+        },
+        {
+          "cn": "关于这个问题,我们再讨论一下。",
+          "pinyin": "Guānyú zhège wèntí, wǒmen zài tǎolùn yíxià.",
+          "vn": "Về vấn đề này, chúng ta thảo luận thêm một chút."
+        },
+        {
+          "cn": "老师给我们讲了关于熊猫的故事。",
+          "pinyin": "Lǎoshī gěi wǒmen jiǎng le guānyú xióngmāo de gùshi.",
+          "vn": "Thầy giáo kể cho chúng tôi câu chuyện về gấu trúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "pos": "tt.",
+      "vn": "no",
+      "examples": [
+        {
+          "cn": "我吃饱了,不能再吃了。",
+          "pinyin": "Wǒ chībǎo le, bù néng zài chī le.",
+          "vn": "Mình no rồi, không ăn nổi nữa."
+        },
+        {
+          "cn": "熊猫吃饱了就睡觉。",
+          "pinyin": "Xióngmāo chībǎo le jiù shuìjiào.",
+          "vn": "Gấu trúc ăn no là đi ngủ."
+        },
+        {
+          "cn": "你吃饱了吗?要不要再来一碗?",
+          "pinyin": "Nǐ chībǎo le ma? Yàobuyào zài lái yì wǎn?",
+          "vn": "Bạn ăn no chưa? Có muốn ăn thêm bát nữa không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "pos": "dgt.",
+      "vn": "mở, há (miệng)",
+      "examples": [
+        {
+          "cn": "他张大嘴笑了起来。",
+          "pinyin": "Tā zhāng dà zuǐ xiào le qǐlái.",
+          "vn": "Anh ấy há to miệng cười lên."
+        },
+        {
+          "cn": "医生让我张开嘴看看牙齿。",
+          "pinyin": "Yīshēng ràng wǒ zhāngkāi zuǐ kànkan yáchǐ.",
+          "vn": "Bác sĩ bảo mình há miệng ra để xem răng."
+        },
+        {
+          "cn": "小鸟张着嘴等妈妈喂食。",
+          "pinyin": "Xiǎo niǎo zhāng zhe zuǐ děng māma wèi shí.",
+          "vn": "Chim con há miệng chờ mẹ cho ăn."
+        }
+      ]
+    },
+    {
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "pos": "dt.",
+      "vn": "miệng",
+      "examples": [
+        {
+          "cn": "吃饭的时候别一直说话,把嘴闭上。",
+          "pinyin": "Chīfàn de shíhou bié yìzhí shuōhuà, bǎ zuǐ bì shang.",
+          "vn": "Lúc ăn cơm đừng nói chuyện suốt, ngậm miệng lại."
+        },
+        {
+          "cn": "他嘴里含着一口饭。",
+          "pinyin": "Tā zuǐ lǐ hán zhe yì kǒu fàn.",
+          "vn": "Miệng anh ấy đang ngậm một miếng cơm."
+        },
+        {
+          "cn": "小孩子的嘴很甜,很会说话。",
+          "pinyin": "Xiǎo háizi de zuǐ hěn tián, hěn huì shuōhuà.",
+          "vn": "Đứa trẻ nói chuyện ngọt ngào, rất khéo mồm."
+        }
+      ]
+    },
+    {
+      "hanzi": "身边",
+      "pinyin": "shēnbiān",
+      "pos": "dt.",
+      "vn": "bên cạnh, bên người",
+      "examples": [
+        {
+          "cn": "她一直陪在我身边。",
+          "pinyin": "Tā yìzhí péi zài wǒ shēnbiān.",
+          "vn": "Cô ấy luôn ở bên cạnh mình."
+        },
+        {
+          "cn": "我身边没有带钱包。",
+          "pinyin": "Wǒ shēnbiān méiyǒu dài qiánbāo.",
+          "vn": "Bên người mình không mang theo ví tiền."
+        },
+        {
+          "cn": "每个人身边都有一些可爱的小动物。",
+          "pinyin": "Měi ge rén shēnbiān dōu yǒu yìxiē kě'ài de xiǎo dòngwù.",
+          "vn": "Bên cạnh mỗi người đều có những con vật nhỏ dễ thương."
+        }
+      ]
+    },
+    {
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "pos": "sl.",
+      "vn": "nửa ngày, hồi lâu",
+      "examples": [
+        {
+          "cn": "我等了他半天,他才来。",
+          "pinyin": "Wǒ děng le tā bàntiān, tā cái lái.",
+          "vn": "Mình đợi anh ấy hồi lâu, mãi anh ấy mới đến."
+        },
+        {
+          "cn": "这道题我想了半天也没想明白。",
+          "pinyin": "Zhè dào tí wǒ xiǎng le bàntiān yě méi xiǎng míngbai.",
+          "vn": "Bài này mình nghĩ mãi mà vẫn không hiểu ra."
+        },
+        {
+          "cn": "他找了半天也没找到钥匙。",
+          "pinyin": "Tā zhǎo le bàntiān yě méi zhǎodào yàoshi.",
+          "vn": "Anh ấy tìm mãi mà vẫn không thấy chìa khóa."
+        }
+      ]
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "pos": "dt.",
+      "vn": "mặt",
+      "examples": [
+        {
+          "cn": "她一听这话,脸就红了。",
+          "pinyin": "Tā yì tīng zhè huà, liǎn jiù hóng le.",
+          "vn": "Cô ấy vừa nghe câu đó liền đỏ mặt."
+        },
+        {
+          "cn": "每天早上我都要洗脸。",
+          "pinyin": "Měitiān zǎoshang wǒ dōu yào xǐliǎn.",
+          "vn": "Mỗi sáng mình đều phải rửa mặt."
+        },
+        {
+          "cn": "他的脸上带着笑容。",
+          "pinyin": "Tā de liǎn shang dài zhe xiàoróng.",
+          "vn": "Trên mặt anh ấy nở nụ cười."
+        }
+      ]
+    },
+    {
+      "hanzi": "大人",
+      "pinyin": "dàren",
+      "pos": "dt.",
+      "vn": "người lớn",
+      "examples": [
+        {
+          "cn": "这个问题你应该问大人。",
+          "pinyin": "Zhège wèntí nǐ yīnggāi wèn dàren.",
+          "vn": "Vấn đề này bạn nên hỏi người lớn."
+        },
+        {
+          "cn": "小孩子有时候比大人还聪明。",
+          "pinyin": "Xiǎo háizi yǒushíhou bǐ dàren hái cōngmíng.",
+          "vn": "Trẻ con đôi khi còn thông minh hơn cả người lớn."
+        },
+        {
+          "cn": "大人们在客厅聊天,孩子们在院子里玩。",
+          "pinyin": "Dàrenmen zài kètīng liáotiān, háizimen zài yuànzi lǐ wán.",
+          "vn": "Người lớn trò chuyện trong phòng khách, bọn trẻ chơi ở sân."
+        }
+      ]
+    },
+    {
+      "hanzi": "喜爱",
+      "pinyin": "xǐ'ài",
+      "pos": "dgt.",
+      "vn": "yêu thích",
+      "examples": [
+        {
+          "cn": "大熊猫受到全世界人民的喜爱。",
+          "pinyin": "Dàxióngmāo shòudào quán shìjiè rénmín de xǐ'ài.",
+          "vn": "Gấu trúc lớn được người dân toàn thế giới yêu thích."
+        },
+        {
+          "cn": "这首歌很受年轻人喜爱。",
+          "pinyin": "Zhè shǒu gē hěn shòu niánqīngrén xǐ'ài.",
+          "vn": "Bài hát này rất được giới trẻ yêu thích."
+        },
+        {
+          "cn": "她从小就喜爱画画。",
+          "pinyin": "Tā cóngxiǎo jiù xǐ'ài huàhuà.",
+          "vn": "Cô ấy từ nhỏ đã yêu thích vẽ tranh."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "并列复句\"一会儿……，一会儿……\" - Câu phức song song \"一会儿……，一会儿……\"",
+      "explanation_vn": "Câu phức song song \"一会儿……，一会儿……\" diễn tả những hành động khác nhau xảy ra trong một khoảng thời gian ngắn, hoặc một tình huống đối lập, luân phiên. Công thức: CN+一会儿+ĐT1/TT1,一会儿+ĐT2/TT2 → \"lúc thì..., lúc thì...\". Lưu ý: hai hành động hoặc trạng thái thay phiên nhau trong thời gian ngắn; vế thường cùng chủ ngữ, thường đối nhau hoặc cùng cấu trúc; đứng sau động từ, 一会儿 nghĩa là \"một lát\".",
+      "examples": [
+        {
+          "cn": "它一会儿在你脚边睡觉，一会儿在你身上爬。",
+          "pinyin": "Tā yíhuìr zài nǐ jiǎobiān shuìjiào, yíhuìr zài nǐ shēnshang pá.",
+          "vn": "Nó lúc thì ngủ cạnh chân bạn, lúc thì bò trên người bạn."
+        },
+        {
+          "cn": "他一会儿进来，一会儿出去，忙得很。",
+          "pinyin": "Tā yíhuìr jìnlái, yíhuìr chūqù, máng de hěn.",
+          "vn": "Anh ấy lúc vào lúc ra, bận rộn vô cùng."
+        },
+        {
+          "cn": "最近天气变化很快，一会儿冷，一会儿热。",
+          "pinyin": "Zuìjìn tiānqì biànhuà hěn kuài, yíhuìr lěng, yíhuìr rè.",
+          "vn": "Gần đây thời tiết thay đổi rất nhanh, lúc lạnh lúc nóng."
+        }
+      ]
+    },
+    {
+      "title": "介词\"关于\" - Giới từ \"关于\"",
+      "explanation_vn": "Giới từ \"关于\" đi kèm theo sau là danh từ, dùng để nêu ra đối tượng hoặc chủ đề có liên quan. Công thức: 关于+chủ đề, CN+...; 关于+chủ đề+的+DT. Lưu ý: nêu chủ đề, phạm vi của điều được nói đến \"về, liên quan đến...\"; khi làm trạng ngữ, cụm 关于...... thường đứng đầu câu; khi bổ nghĩa cho danh từ, cần 的; so sánh với 根据 ở bài 15 dùng để nêu căn cứ.",
+      "examples": [
+        {
+          "cn": "关于这个问题，我得慢慢给你讲。",
+          "pinyin": "Guānyú zhège wèntí, wǒ děi mànmàn gěi nǐ jiǎng.",
+          "vn": "Về vấn đề này, tôi phải giải thích từ từ cho bạn."
+        },
+        {
+          "cn": "关于他的要求，我们还要开会以后再决定。",
+          "pinyin": "Guānyú tā de yāoqiú, wǒmen hái yào kāihuì yǐhòu zài juédìng.",
+          "vn": "Về yêu cầu của anh ấy, chúng ta phải họp xong rồi mới quyết định."
+        },
+        {
+          "cn": "关于比赛的时间，我明天一定告诉大家。",
+          "pinyin": "Guānyú bǐsài de shíjiān, wǒ míngtiān yídìng gàosu dàjiā.",
+          "vn": "Về thời gian thi đấu, ngày mai tôi chắc chắn sẽ báo cho mọi người."
+        },
+        {
+          "cn": "我想买一本关于中国文化的书。",
+          "pinyin": "Wǒ xiǎng mǎi yì běn guānyú Zhōngguó wénhuà de shū.",
+          "vn": "Mình muốn mua một quyển sách về văn hóa Trung Quốc."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"一般来说\" - Cụm cố định \"一般来说\"",
+      "explanation_vn": "\"一般来说\" là cụm từ cố định, nghĩa là \"nói chung\", \"trong đa số trường hợp là như vậy\", thường dùng ở đầu câu. Công thức: 一般来说, nhận định chung. Lưu ý: mở đầu một nhận định chung về điều thường xảy ra \"nói chung, thông thường...\"; đặt ở đầu câu và theo sau bằng dấu phẩy; thường nói thói quen/quy luật với 每天/每年/常常/都, tránh dùng cho sự việc cá biệt đã xảy ra.",
+      "examples": [
+        {
+          "cn": "一般来说，熊猫每天要睡很多次觉。",
+          "pinyin": "Yìbān lái shuō, xióngmāo měitiān yào shuì hěn duō cì jiào.",
+          "vn": "Nói chung, gấu trúc mỗi ngày phải ngủ rất nhiều lần."
+        },
+        {
+          "cn": "一般来说，这种树每年开一次花。",
+          "pinyin": "Yìbān lái shuō, zhè zhǒng shù měi nián kāi yí cì huā.",
+          "vn": "Nói chung, loại cây này mỗi năm ra hoa một lần."
+        },
+        {
+          "cn": "一般来说，学习外语需要多练习。",
+          "pinyin": "Yìbān lái shuō, xuéxí wàiyǔ xūyào duō liànxí.",
+          "vn": "Nói chung, học ngoại ngữ cần luyện tập nhiều."
+        }
+      ]
+    },
+    {
+      "title": "比较句（11） - Câu so sánh (11)",
+      "explanation_vn": "Trong câu so sánh dùng \"比\", khi vị ngữ là động từ thường, có thể thêm \"多/少/早/晚\" trước động từ để diễn đạt sự khác biệt về số lượng hoặc thời gian giữa hai đối tượng. Cấu trúc cơ bản: A比B+多/少/早/晚+Động từ+Cụm số lượng. Công thức: A+比+B+多/少/早/晚+ĐT+số lượng. Lưu ý: so sánh hai hành động về số lượng hoặc thời điểm thực hiện; số lượng sau động từ chỉ mức chênh lệch; việc đã xảy ra có thể thêm 了 ngay sau động từ; không thêm 很 trước 多/少/早/晚.",
+      "examples": [
+        {
+          "cn": "冬天比夏天早关门一个小时。",
+          "pinyin": "Dōngtiān bǐ xiàtiān zǎo guānmén yí ge xiǎoshí.",
+          "vn": "Mùa đông đóng cửa sớm hơn mùa hè một giờ."
+        },
+        {
+          "cn": "哥哥比弟弟多吃了三个饺子。",
+          "pinyin": "Gēge bǐ dìdi duō chīle sān ge jiǎozi.",
+          "vn": "Anh trai ăn nhiều hơn em trai ba cái sủi cảo."
+        },
+        {
+          "cn": "我比他晚到了十分钟。",
+          "pinyin": "Wǒ bǐ tā wǎn dàole shí fēnzhōng.",
+          "vn": "Tôi đến muộn hơn anh ấy mười phút."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "cn": "这只小猫你们养了多久了？",
+          "pinyin": "Zhè zhī xiǎo māo nǐmen yǎngle duōjiǔ le?"
+        },
+        {
+          "speaker": "服务员",
+          "cn": "已经一年多了。第一天看见它的时候，它又脏又乱。",
+          "pinyin": "Yǐjīng yì nián duō le. Dì-yī tiān kànjiàn tā de shíhou, tā yòu zāng yòu luàn."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "现在它变得又干净又漂亮。",
+          "pinyin": "Xiànzài tā biàn de yòu gānjìng yòu piàoliang."
+        },
+        {
+          "speaker": "服务员",
+          "cn": "是啊。它还特别可爱，一会儿在你脚边睡觉，一会儿在你身上爬。",
+          "pinyin": "Shì a. Tā hái tèbié kě'ài, yíhuìr zài nǐ jiǎobiān shuìjiào, yíhuìr zài nǐ shēnshang pá."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "你们把它照顾得真好。",
+          "pinyin": "Nǐmen bǎ tā zhàogù de zhēn hǎo."
+        },
+        {
+          "speaker": "服务员",
+          "cn": "它就好像我们的孩子，我们照顾它，它也认得我们了。",
+          "pinyin": "Tā jiù hǎoxiàng wǒmen de háizi, wǒmen zhàogù tā, tā yě rènde wǒmen le."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "妈妈，我们家也养一只小猫吧。",
+          "pinyin": "Māma, wǒmen jiā yě yǎng yì zhī xiǎo māo ba."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "咱们没时间照顾，还是别养了，我周末带你去北京动物园看动物吧。",
+          "pinyin": "Zánmen méi shíjiān zhàogù, háishi bié yǎng le, wǒ zhōumò dài nǐ qù Běijīng Dòngwùyuán kàn dòngwù ba."
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Con mèo con này nhà anh/chị nuôi được bao lâu rồi?\nNhân viên phục vụ: Đã hơn một năm rồi. Ngày đầu tiên nhìn thấy nó, nó vừa bẩn vừa lộn xộn.\nLưu Tiểu Tuyết: Bây giờ nó trở nên vừa sạch sẽ vừa xinh đẹp.\nNhân viên phục vụ: Đúng vậy. Nó còn đặc biệt đáng yêu, lúc thì ngủ bên chân bạn, lúc thì leo trèo trên người bạn.\nLưu Tiểu Tuyết: Các anh chị chăm sóc nó thật tốt.\nNhân viên phục vụ: Nó giống như con của chúng tôi vậy, chúng tôi chăm sóc nó, nó cũng nhận ra chúng tôi rồi.\nLưu Tiểu Tuyết: Mẹ ơi, nhà mình cũng nuôi một con mèo con đi.\nVương Nhất Tuyết: Nhà mình không có thời gian chăm sóc đâu, thôi đừng nuôi nữa, cuối tuần mẹ đưa con đi vườn thú Bắc Kinh xem động vật nhé.",
+      "audio_dialogue": "16-1.mp3",
+      "audio_vocab": "16-2.mp3",
+      "questions": [
+        {
+          "q_cn": "这只小猫养了多久了？",
+          "q_vn": "Con mèo con này đã được nuôi bao lâu rồi?",
+          "a_cn": "已经一年多了。",
+          "a_vn": "Đã hơn một năm rồi."
+        },
+        {
+          "q_cn": "第一天看见这只猫的时候它是什么样子的？",
+          "q_vn": "Ngày đầu tiên nhìn thấy con mèo này nó như thế nào?",
+          "a_cn": "它又脏又乱，现在变得又干净又漂亮。",
+          "a_vn": "Nó vừa bẩn vừa lộn xộn, bây giờ trở nên vừa sạch sẽ vừa xinh đẹp."
+        },
+        {
+          "q_cn": "妈妈为什么不同意家里养猫？",
+          "q_vn": "Tại sao người mẹ không đồng ý nuôi mèo ở nhà?",
+          "a_cn": "因为他们没时间照顾。",
+          "a_vn": "Vì họ không có thời gian chăm sóc."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小明",
+          "cn": "妈妈，大熊猫这个名字很奇怪，它们跟猫有什么关系？",
+          "pinyin": "Māma, dàxióngmāo zhège míngzi hěn qíguài, tāmen gēn māo yǒu shénme guānxi?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "这个问题问得好，它们跟猫没什么关系，其实应该叫大猫熊。",
+          "pinyin": "Zhège wèntí wèn de hǎo, tāmen gēn māo méi shénme guānxi, qíshí yīnggāi jiào dàmāoxióng."
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "大熊猫为什么只吃竹子不吃肉？",
+          "pinyin": "Dàxióngmāo wèishénme zhǐ chī zhúzi bù chī ròu?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "它们跟人一样，也可以吃肉，但是对肉不感兴趣。",
+          "pinyin": "Tāmen gēn rén yíyàng, yě kěyǐ chī ròu, dànshì duì ròu bù gǎn xìngqù."
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "大熊猫为什么是中国的国宝？",
+          "pinyin": "Dàxióngmāo wèishénme shì Zhōngguó de guóbǎo?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "全世界只有中国有野生大熊猫，中国是大熊猫的家。",
+          "pinyin": "Quán shìjiè zhǐyǒu Zhōngguó yǒu yěshēng dàxióngmāo, Zhōngguó shì dàxióngmāo de jiā."
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "我听说有的熊猫出国了，他们去哪儿了？",
+          "pinyin": "Wǒ tīngshuō yǒude xióngmāo chūguó le, tāmen qù nǎr le?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "关于这个问题，我得慢慢给你讲。",
+          "pinyin": "Guānyú zhège wèntí, wǒ děi mànmàn gěi nǐ jiǎng."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "弟弟，你真是\"十万个为什么\"。",
+          "pinyin": "Dìdi, nǐ zhēn shì \"shíwàn gè wèishénme\"."
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Minh: Mẹ ơi, tên gọi gấu trúc lớn này nghe lạ quá, chúng có quan hệ gì với mèo không?\nVương Nhất Tuyết: Câu hỏi này hay đấy, chúng không có quan hệ gì với mèo cả, thực ra nên gọi là gấu mèo lớn mới đúng.\nLưu Tiểu Minh: Tại sao gấu trúc lớn chỉ ăn tre mà không ăn thịt?\nVương Nhất Tuyết: Chúng cũng giống như con người, cũng có thể ăn thịt, nhưng không hứng thú với thịt.\nLưu Tiểu Minh: Tại sao gấu trúc lớn là quốc bảo của Trung Quốc?\nVương Nhất Tuyết: Trên toàn thế giới chỉ có Trung Quốc mới có gấu trúc lớn hoang dã, Trung Quốc là quê nhà của gấu trúc lớn.\nLưu Tiểu Minh: Con nghe nói có con gấu trúc đã ra nước ngoài, chúng đã đi đâu vậy?\nVương Nhất Tuyết: Về vấn đề này thì mẹ phải từ từ kể cho con nghe.\nLưu Tiểu Tuyết: Em trai à, em đúng là \"trăm nghìn câu hỏi vì sao\" mà.",
+      "audio_dialogue": "16-3.mp3",
+      "audio_vocab": "16-4.mp3",
+      "questions": [
+        {
+          "q_cn": "大熊猫跟猫有关系吗？",
+          "q_vn": "Gấu trúc lớn có quan hệ gì với mèo không?",
+          "a_cn": "没什么关系，其实应该叫大猫熊。",
+          "a_vn": "Không có quan hệ gì, thực ra nên gọi là gấu mèo lớn."
+        },
+        {
+          "q_cn": "大熊猫为什么只吃竹子不吃肉？",
+          "q_vn": "Tại sao gấu trúc lớn chỉ ăn tre mà không ăn thịt?",
+          "a_cn": "它们也可以吃肉，但是对肉不感兴趣。",
+          "a_vn": "Chúng cũng có thể ăn thịt, nhưng không hứng thú với thịt."
+        },
+        {
+          "q_cn": "为什么大熊猫是中国的国宝？",
+          "q_vn": "Tại sao gấu trúc lớn là quốc bảo của Trung Quốc?",
+          "a_cn": "因为全世界只有中国有野生大熊猫。",
+          "a_vn": "Vì trên toàn thế giới chỉ có Trung Quốc mới có gấu trúc lớn hoang dã."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "cn": "这只大熊猫一会儿爬上去，一会儿跳下来，可爱极了！",
+          "pinyin": "Zhè zhī dàxióngmāo yíhuìr pá shàngqù, yíhuìr tiào xiàlái, kě'ài jíle!"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "它好像还没吃饱，站起来张着嘴找吃的呢。",
+          "pinyin": "Tā hǎoxiàng hái méi chībǎo, zhàn qǐlái zhāngzhe zuǐ zhǎo chī de ne."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "它身边那只熊猫半天没动，是不是在睡觉呢？",
+          "pinyin": "Tā shēnbiān nà zhī xióngmāo bàntiān méi dòng, shì bú shì zài shuìjiào ne?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我看不见它的脸，可能是吧。一般来说，熊猫每天要睡很多次觉。",
+          "pinyin": "Wǒ kàn bu jiàn tā de liǎn, kěnéng shì ba. Yìbān lái shuō, xióngmāo měitiān yào shuì hěn duō cì jiào."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "对，除了睡觉以外，很多时间都在吃东西。",
+          "pinyin": "Duì, chúle shuìjiào yǐwài, hěn duō shíjiān dōu zài chī dōngxi."
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "大熊猫的生活真舒服啊！",
+          "pinyin": "Dàxióngmāo de shēnghuó zhēn shūfu a!"
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "妈妈，您帮我和这两只大熊猫照一张照片吧。",
+          "pinyin": "Māma, nín bāng wǒ hé zhè liǎng zhī dàxióngmāo zhào yì zhāng zhàopiàn ba."
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Con gấu trúc này lúc thì leo lên, lúc thì nhảy xuống, đáng yêu quá đi mất!\nVương Nhất Tuyết: Nó có vẻ như vẫn chưa ăn no, đứng dậy há miệng tìm đồ ăn kìa.\nLưu Tiểu Tuyết: Con gấu trúc bên cạnh nó nửa ngày rồi không động đậy, có phải đang ngủ không nhỉ?\nVương Nhất Tuyết: Mẹ không nhìn thấy mặt nó, có thể là vậy. Nói chung, gấu trúc mỗi ngày phải ngủ rất nhiều lần.\nLưu Tiểu Tuyết: Đúng vậy, ngoài ngủ ra, phần lớn thời gian đều dùng để ăn.\nLưu Tiểu Minh: Cuộc sống của gấu trúc thật thoải mái!\nLưu Tiểu Tuyết: Mẹ ơi, mẹ giúp con chụp một tấm ảnh với hai con gấu trúc này đi.",
+      "audio_dialogue": "16-5.mp3",
+      "audio_vocab": "16-6.mp3",
+      "questions": [
+        {
+          "q_cn": "那只大熊猫在做什么？",
+          "q_vn": "Con gấu trúc đó đang làm gì?",
+          "a_cn": "它一会儿爬上去，一会儿跳下来，还好像没吃饱在找吃的。",
+          "a_vn": "Nó lúc leo lên lúc nhảy xuống, có vẻ chưa ăn no nên đang tìm đồ ăn."
+        },
+        {
+          "q_cn": "熊猫除了睡觉以外，大部分时间在做什么？",
+          "q_vn": "Ngoài ngủ ra, phần lớn thời gian gấu trúc làm gì?",
+          "a_cn": "大部分时间都在吃东西。",
+          "a_vn": "Phần lớn thời gian dùng để ăn."
+        },
+        {
+          "q_cn": "小雪最后让妈妈帮她做什么？",
+          "q_vn": "Cuối cùng Tiểu Tuyết nhờ mẹ làm gì?",
+          "a_cn": "让妈妈帮她和两只大熊猫照一张照片。",
+          "a_vn": "Nhờ mẹ chụp cho một tấm ảnh với hai con gấu trúc."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "今天我带小雪和小明去动物园玩了。北京动物园是中国很有名的动物园，里面有非常多的动物，当然，大人和孩子最喜爱的还是大熊猫。每天有很多游客去熊猫馆，他们带着相机去给可爱的大熊猫拍照。动物园早上七点半开门，晚上七点关门，冬天比夏天游客少，所以也比平时早关门一个小时。如果第一次来北京旅游，跟家人一起去北京动物园是个不错的选择。",
+          "pinyin": "Jīntiān wǒ dài Xiǎoxuě hé Xiǎomíng qù dòngwùyuán wán le. Běijīng Dòngwùyuán shì Zhōngguó hěn yǒumíng de dòngwùyuán, lǐmiàn yǒu fēicháng duō de dòngwù, dāngrán, dàren hé háizi zuì xǐ'ài de háishi dàxióngmāo. Měitiān yǒu hěn duō yóukè qù xióngmāoguǎn, tāmen dàizhe xiàngjī qù gěi kě'ài de dàxióngmāo pāizhào. Dòngwùyuán zǎoshang qī diǎn bàn kāimén, wǎnshang qī diǎn guānmén, dōngtiān bǐ xiàtiān yóukè shǎo, suǒyǐ yě bǐ píngshí zǎo guānmén yí ge xiǎoshí. Rúguǒ dì-yī cì lái Běijīng lǚyóu, gēn jiārén yìqǐ qù Běijīng Dòngwùyuán shì ge búcuò de xuǎnzé."
+        }
+      ],
+      "translation_vn": "Hôm nay tôi đã đưa Tiểu Tuyết và Tiểu Minh đi chơi sở thú. Vườn thú Bắc Kinh là vườn thú rất nổi tiếng của Trung Quốc, bên trong có rất nhiều động vật, tất nhiên, thứ mà người lớn và trẻ em yêu thích nhất vẫn là gấu trúc lớn. Mỗi ngày có rất nhiều du khách đến nhà gấu trúc, họ mang theo máy ảnh để chụp hình cho những chú gấu trúc đáng yêu. Vườn thú mở cửa lúc bảy giờ rưỡi sáng, đóng cửa lúc bảy giờ tối, mùa đông du khách ít hơn mùa hè, nên cũng đóng cửa sớm hơn bình thường một tiếng. Nếu lần đầu đến Bắc Kinh du lịch, cùng người nhà đi vườn thú Bắc Kinh là một lựa chọn không tồi.",
+      "audio_dialogue": "16-7.mp3",
+      "audio_vocab": "16-8.mp3",
+      "questions": [
+        {
+          "q_cn": "北京动物园里大人和孩子最喜爱的动物是什么？",
+          "q_vn": "Trong vườn thú Bắc Kinh, động vật mà người lớn và trẻ em yêu thích nhất là gì?",
+          "a_cn": "是大熊猫。",
+          "a_vn": "Là gấu trúc lớn."
+        },
+        {
+          "q_cn": "北京动物园几点开门，几点关门？",
+          "q_vn": "Vườn thú Bắc Kinh mở cửa và đóng cửa lúc mấy giờ?",
+          "a_cn": "早上七点半开门，晚上七点关门。",
+          "a_vn": "Mở cửa lúc bảy giờ rưỡi sáng, đóng cửa lúc bảy giờ tối."
+        },
+        {
+          "q_cn": "冬天和夏天比，动物园的关门时间有什么不同？",
+          "q_vn": "So với mùa hè, thời gian đóng cửa vườn thú vào mùa đông khác gì?",
+          "a_cn": "冬天游客比夏天少，所以比平时早关门一个小时。",
+          "a_vn": "Mùa đông du khách ít hơn mùa hè, nên đóng cửa sớm hơn bình thường một tiếng."
+        }
+      ]
+    }
+  ]
+}

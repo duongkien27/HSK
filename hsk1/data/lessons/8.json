@@ -1,0 +1,780 @@
+{
+  "vocab": [
+    {
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "pos": "dt.",
+      "vn": "phòng",
+      "examples": [
+        {
+          "cn": "我的房间很小。",
+          "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+          "vn": "Phòng tôi rất nhỏ."
+        },
+        {
+          "cn": "房间里有桌子。",
+          "pinyin": "Fángjiān lǐ yǒu zhuōzi.",
+          "vn": "Trong phòng có cái bàn."
+        },
+        {
+          "cn": "这个房间很干净。",
+          "pinyin": "Zhège fángjiān hěn gānjìng.",
+          "vn": "Phòng này rất sạch sẽ."
+        }
+      ]
+    },
+    {
+      "hanzi": "外",
+      "pinyin": "wài",
+      "pos": "dt.",
+      "vn": "ngoài, bên ngoài",
+      "examples": [
+        {
+          "cn": "猫在门外。",
+          "pinyin": "Māo zài mén wài.",
+          "vn": "Con mèo ở ngoài cửa."
+        },
+        {
+          "cn": "外边很冷。",
+          "pinyin": "Wàibian hěn lěng.",
+          "vn": "Bên ngoài trời rất lạnh."
+        },
+        {
+          "cn": "他在屋外。",
+          "pinyin": "Tā zài wū wài.",
+          "vn": "Anh ấy ở ngoài nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "pos": "lượng.",
+      "vn": "con (lượng từ chỉ động vật)",
+      "examples": [
+        {
+          "cn": "一只猫。",
+          "pinyin": "Yì zhī māo.",
+          "vn": "Một con mèo."
+        },
+        {
+          "cn": "我家有两只狗。",
+          "pinyin": "Wǒ jiā yǒu liǎng zhī gǒu.",
+          "vn": "Nhà tôi có 2 con chó."
+        },
+        {
+          "cn": "那只猫很小。",
+          "pinyin": "Nà zhī māo hěn xiǎo.",
+          "vn": "Con mèo đó rất nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "pos": "tt.",
+      "vn": "nhỏ, bé",
+      "examples": [
+        {
+          "cn": "这只猫很小。",
+          "pinyin": "Zhè zhī māo hěn xiǎo.",
+          "vn": "Con mèo này rất nhỏ."
+        },
+        {
+          "cn": "我的房间很小。",
+          "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+          "vn": "Phòng tôi rất nhỏ."
+        },
+        {
+          "cn": "这个杯子很小。",
+          "pinyin": "Zhège bēizi hěn xiǎo.",
+          "vn": "Cái cốc này rất nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "pos": "dt.",
+      "vn": "mèo",
+      "examples": [
+        {
+          "cn": "我家有一只猫。",
+          "pinyin": "Wǒ jiā yǒu yì zhī māo.",
+          "vn": "Nhà tôi có một con mèo."
+        },
+        {
+          "cn": "猫在桌子下边。",
+          "pinyin": "Māo zài zhuōzi xiàbian.",
+          "vn": "Con mèo ở dưới bàn."
+        },
+        {
+          "cn": "这只猫很漂亮。",
+          "pinyin": "Zhè zhī māo hěn piàoliang.",
+          "vn": "Con mèo này rất xinh đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "没",
+      "pinyin": "méi",
+      "pos": "phó.",
+      "vn": "không, chưa",
+      "examples": [
+        {
+          "cn": "我没有钱。",
+          "pinyin": "Wǒ méiyǒu qián.",
+          "vn": "Tôi không có tiền."
+        },
+        {
+          "cn": "他没去学校。",
+          "pinyin": "Tā méi qù xuéxiào.",
+          "vn": "Anh ấy chưa đi học."
+        },
+        {
+          "cn": "我没看见他。",
+          "pinyin": "Wǒ méi kànjiàn tā.",
+          "vn": "Tôi không nhìn thấy anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "pos": "dgt.",
+      "vn": "nhìn thấy",
+      "examples": [
+        {
+          "cn": "我看见他了。",
+          "pinyin": "Wǒ kànjiàn tā le.",
+          "vn": "Tôi đã nhìn thấy anh ấy."
+        },
+        {
+          "cn": "你看见我的书了吗?",
+          "pinyin": "Nǐ kànjiàn wǒ de shū le ma?",
+          "vn": "Bạn có thấy sách của tôi không?"
+        },
+        {
+          "cn": "我没看见猫。",
+          "pinyin": "Wǒ méi kànjiàn māo.",
+          "vn": "Tôi không nhìn thấy con mèo."
+        }
+      ]
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "pos": "dt.",
+      "vn": "cái bàn",
+      "examples": [
+        {
+          "cn": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shàng.",
+          "vn": "Sách ở trên bàn."
+        },
+        {
+          "cn": "这张桌子很大。",
+          "pinyin": "Zhè zhāng zhuōzi hěn dà.",
+          "vn": "Cái bàn này rất to."
+        },
+        {
+          "cn": "猫在桌子下边。",
+          "pinyin": "Māo zài zhuōzi xiàbian.",
+          "vn": "Con mèo ở dưới bàn."
+        }
+      ]
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": "dt.",
+      "vn": "dưới, phía dưới",
+      "examples": [
+        {
+          "cn": "书在桌子下边。",
+          "pinyin": "Shū zài zhuōzi xiàbian.",
+          "vn": "Sách ở dưới bàn."
+        },
+        {
+          "cn": "猫在床下。",
+          "pinyin": "Māo zài chuáng xià.",
+          "vn": "Con mèo ở dưới giường."
+        },
+        {
+          "cn": "他在楼下。",
+          "pinyin": "Tā zài lóu xià.",
+          "vn": "Anh ấy ở tầng dưới."
+        }
+      ]
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "pos": "tt.",
+      "vn": "xinh đẹp",
+      "examples": [
+        {
+          "cn": "她很漂亮。",
+          "pinyin": "Tā hěn piàoliang.",
+          "vn": "Cô ấy rất xinh đẹp."
+        },
+        {
+          "cn": "这件衣服很漂亮。",
+          "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+          "vn": "Chiếc áo này rất đẹp."
+        },
+        {
+          "cn": "这个房间很漂亮。",
+          "pinyin": "Zhège fángjiān hěn piàoliang.",
+          "vn": "Căn phòng này rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "giới.",
+      "vn": "ở, tại",
+      "examples": [
+        {
+          "cn": "我在学校学习。",
+          "pinyin": "Wǒ zài xuéxiào xuéxí.",
+          "vn": "Tôi học tập ở trường."
+        },
+        {
+          "cn": "他在家吃饭。",
+          "pinyin": "Tā zài jiā chīfàn.",
+          "vn": "Anh ấy ăn cơm ở nhà."
+        },
+        {
+          "cn": "猫在桌子下边。",
+          "pinyin": "Māo zài zhuōzi xiàbian.",
+          "vn": "Con mèo ở dưới bàn."
+        }
+      ]
+    },
+    {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "pos": "dt.",
+      "vn": "trường học",
+      "examples": [
+        {
+          "cn": "我的学校很大。",
+          "pinyin": "Wǒ de xuéxiào hěn dà.",
+          "vn": "Trường học của tôi rất to."
+        },
+        {
+          "cn": "他在学校工作。",
+          "pinyin": "Tā zài xuéxiào gōngzuò.",
+          "vn": "Anh ấy làm việc ở trường."
+        },
+        {
+          "cn": "学校前边有书店。",
+          "pinyin": "Xuéxiào qiánbian yǒu shūdiàn.",
+          "vn": "Trước trường học có hiệu sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "pos": "dt.",
+      "vn": "hiệu sách",
+      "examples": [
+        {
+          "cn": "书店在学校前边。",
+          "pinyin": "Shūdiàn zài xuéxiào qiánbian.",
+          "vn": "Hiệu sách ở trước trường học."
+        },
+        {
+          "cn": "我们去书店吧。",
+          "pinyin": "Wǒmen qù shūdiàn ba.",
+          "vn": "Chúng ta đi hiệu sách đi."
+        },
+        {
+          "cn": "书店里有很多书。",
+          "pinyin": "Shūdiàn lǐ yǒu hěn duō shū.",
+          "vn": "Trong hiệu sách có rất nhiều sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "pos": "dt.",
+      "vn": "trước, phía trước",
+      "examples": [
+        {
+          "cn": "医院在前边。",
+          "pinyin": "Yīyuàn zài qiánbian.",
+          "vn": "Bệnh viện ở phía trước."
+        },
+        {
+          "cn": "书店在学校前边。",
+          "pinyin": "Shūdiàn zài xuéxiào qiánbian.",
+          "vn": "Hiệu sách ở trước trường học."
+        },
+        {
+          "cn": "他在我前边。",
+          "pinyin": "Tā zài wǒ qiánbian.",
+          "vn": "Anh ấy ở phía trước tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "pos": "đtnn.",
+      "vn": "có thể",
+      "examples": [
+        {
+          "cn": "我能看见你。",
+          "pinyin": "Wǒ néng kànjiàn nǐ.",
+          "vn": "Tôi có thể nhìn thấy bạn."
+        },
+        {
+          "cn": "你能来吗?",
+          "pinyin": "Nǐ néng lái ma?",
+          "vn": "Bạn có thể đến không?"
+        },
+        {
+          "cn": "他不能上班。",
+          "pinyin": "Tā bù néng shàngbān.",
+          "vn": "Anh ấy không thể đi làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pos": "dgt.",
+      "vn": "đến, tới",
+      "examples": [
+        {
+          "cn": "我到家了。",
+          "pinyin": "Wǒ dào jiā le.",
+          "vn": "Tôi đã về đến nhà."
+        },
+        {
+          "cn": "他几点到?",
+          "pinyin": "Tā jǐ diǎn dào?",
+          "vn": "Mấy giờ anh ấy đến?"
+        },
+        {
+          "cn": "我十分钟就到。",
+          "pinyin": "Wǒ shí fēnzhōng jiù dào.",
+          "vn": "10 phút nữa tôi sẽ đến."
+        }
+      ]
+    },
+    {
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "pos": "dt.",
+      "vn": "bữa trưa",
+      "examples": [
+        {
+          "cn": "我们一起吃午饭吧。",
+          "pinyin": "Wǒmen yìqǐ chī wǔfàn ba.",
+          "vn": "Chúng ta cùng ăn trưa đi."
+        },
+        {
+          "cn": "午饭很好吃。",
+          "pinyin": "Wǔfàn hěn hǎochī.",
+          "vn": "Bữa trưa rất ngon."
+        },
+        {
+          "cn": "你吃午饭了吗?",
+          "pinyin": "Nǐ chī wǔfàn le ma?",
+          "vn": "Bạn ăn trưa chưa?"
+        }
+      ]
+    },
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "pos": "dt.",
+      "vn": "cơm, bữa ăn",
+      "examples": [
+        {
+          "cn": "我吃饭了。",
+          "pinyin": "Wǒ chīfàn le.",
+          "vn": "Tôi ăn cơm rồi."
+        },
+        {
+          "cn": "妈妈做饭。",
+          "pinyin": "Māma zuòfàn.",
+          "vn": "Mẹ nấu cơm."
+        },
+        {
+          "cn": "饭很好吃。",
+          "pinyin": "Fàn hěn hǎochī.",
+          "vn": "Cơm rất ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pos": "tt.",
+      "vn": "to, lớn",
+      "examples": [
+        {
+          "cn": "这个房间很大。",
+          "pinyin": "Zhège fángjiān hěn dà.",
+          "vn": "Căn phòng này rất to."
+        },
+        {
+          "cn": "他的狗很大。",
+          "pinyin": "Tā de gǒu hěn dà.",
+          "vn": "Con chó của anh ấy rất to."
+        },
+        {
+          "cn": "学校很大。",
+          "pinyin": "Xuéxiào hěn dà.",
+          "vn": "Trường học rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "pos": "dt.",
+      "vn": "bệnh nhân",
+      "examples": [
+        {
+          "cn": "医院里有很多病人。",
+          "pinyin": "Yīyuàn lǐ yǒu hěn duō bìngrén.",
+          "vn": "Trong bệnh viện có rất nhiều bệnh nhân."
+        },
+        {
+          "cn": "医生在看病人。",
+          "pinyin": "Yīshēng zài kàn bìngrén.",
+          "vn": "Bác sĩ đang khám bệnh nhân."
+        },
+        {
+          "cn": "病人在房间里。",
+          "pinyin": "Bìngrén zài fángjiān lǐ.",
+          "vn": "Bệnh nhân ở trong phòng."
+        }
+      ]
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pos": "tt.",
+      "vn": "nhiều",
+      "examples": [
+        {
+          "cn": "医院里人很多。",
+          "pinyin": "Yīyuàn lǐ rén hěn duō.",
+          "vn": "Trong bệnh viện rất đông người."
+        },
+        {
+          "cn": "他有很多书。",
+          "pinyin": "Tā yǒu hěn duō shū.",
+          "vn": "Anh ấy có rất nhiều sách."
+        },
+        {
+          "cn": "这儿病人很多。",
+          "pinyin": "Zhèr bìngrén hěn duō.",
+          "vn": "Ở đây có rất nhiều bệnh nhân."
+        }
+      ]
+    },
+    {
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "pos": "dt.",
+      "vn": "bác sĩ",
+      "examples": [
+        {
+          "cn": "他是医生。",
+          "pinyin": "Tā shì yīshēng.",
+          "vn": "Anh ấy là bác sĩ."
+        },
+        {
+          "cn": "医生在医院工作。",
+          "pinyin": "Yīshēng zài yīyuàn gōngzuò.",
+          "vn": "Bác sĩ làm việc ở bệnh viện."
+        },
+        {
+          "cn": "我想当医生。",
+          "pinyin": "Wǒ xiǎng dāng yīshēng.",
+          "vn": "Tôi muốn làm bác sĩ."
+        }
+      ]
+    },
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "pos": "dgt.",
+      "vn": "làm việc",
+      "examples": [
+        {
+          "cn": "我每天工作。",
+          "pinyin": "Wǒ měitiān gōngzuò.",
+          "vn": "Tôi làm việc mỗi ngày."
+        },
+        {
+          "cn": "你在哪儿工作?",
+          "pinyin": "Nǐ zài nǎr gōngzuò?",
+          "vn": "Bạn làm việc ở đâu?"
+        },
+        {
+          "cn": "他工作很忙。",
+          "pinyin": "Tā gōngzuò hěn máng.",
+          "vn": "Anh ấy làm việc rất bận."
+        }
+      ]
+    },
+    {
+      "hanzi": "胡医生",
+      "pinyin": "Hú yīshēng",
+      "pos": "danh từ riêng",
+      "vn": "Bác sĩ Hồ",
+      "examples": [
+        {
+          "cn": "胡医生,你好!",
+          "pinyin": "Hú yīshēng, nǐ hǎo!",
+          "vn": "Chào bác sĩ Hồ!"
+        },
+        {
+          "cn": "胡医生在医院工作。",
+          "pinyin": "Hú yīshēng zài yīyuàn gōngzuò.",
+          "vn": "Bác sĩ Hồ làm việc ở bệnh viện."
+        },
+        {
+          "cn": "这是胡医生。",
+          "pinyin": "Zhè shì Hú yīshēng.",
+          "vn": "Đây là bác sĩ Hồ."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "方位词",
+      "explanation_vn": "Các từ chỉ phương vị biểu đạt phương hướng, vị trí được học trong tập này gồm: 上, 下, 里, 外, 前, 后, 外边. Lưu ý: các từ phương vị đầy đủ như 前边/后边/外边 có thể đứng một mình, còn các từ ngắn 上/下/里/外/前/后 bắt buộc phải đi kèm danh từ phía trước (桌子上, không nói 上桌子). Sau danh từ, 上 và 里 thường đọc nhẹ (桌子上 zhuōzi shang, 房间里 fángjiān li). Tên nước, tên thành phố KHÔNG thêm 里: 在中国 (không nói 在中国里).",
+      "examples": [
+        {
+          "cn": "房间里有一只小猫。",
+          "pinyin": "Fángjiān li yǒu yì zhī xiǎo māo.",
+          "vn": "Trong phòng có một con mèo nhỏ."
+        },
+        {
+          "cn": "我们去书店外吧。",
+          "pinyin": "Wǒmen qù shūdiàn wài ba.",
+          "vn": "Chúng ta ra ngoài hiệu sách đi."
+        },
+        {
+          "cn": "小雪的手机在桌子上呢。",
+          "pinyin": "Xiǎoxuě de shǒujī zài zhuōzi shang ne.",
+          "vn": "Điện thoại của Tiểu Tuyết đang ở trên bàn đấy."
+        }
+      ]
+    },
+    {
+      "title": "介词“在”",
+      "explanation_vn": "Giới từ \"在\" kết hợp với từ ngữ chỉ vị trí, nơi chốn, đứng trước động từ, biểu thị làm việc gì đó ở vị trí, nơi chốn nào. Đây là lỗi rất phổ biến của người Việt: tiếng Việt để “ở đâu” ở CUỐI câu, nhưng tiếng Trung luôn đặt 在 + nơi chốn TRƯỚC động từ (我在学校吃午饭, không nói 我吃午饭在学校). Các phó từ 也, 不, 想, 能 đều đứng trước 在. Khi 在 + nơi chốn mà không có động từ nào khác theo sau, thì chính 在 đóng vai trò là động từ “ở”: 手机在桌子上。",
+      "examples": [
+        {
+          "cn": "我在学校吃午饭。",
+          "pinyin": "Wǒ zài xuéxiào chī wǔfàn.",
+          "vn": "Tôi ăn trưa ở trường."
+        },
+        {
+          "cn": "他爸爸在医院工作。",
+          "pinyin": "Tā bàba zài yīyuàn gōngzuò.",
+          "vn": "Bố anh ấy làm việc ở bệnh viện."
+        },
+        {
+          "cn": "你在哪儿买菜？",
+          "pinyin": "Nǐ zài nǎr mǎi cài?",
+          "vn": "Bạn mua rau ở đâu?"
+        }
+      ]
+    },
+    {
+      "title": "能愿动词“能”",
+      "explanation_vn": "Động từ năng nguyện \"能\" đứng trước động từ, biểu thị có năng lực, có điều kiện hoặc có khả năng làm việc gì đó. Phân biệt 会 với 能: 会 = biết làm nhờ học tập, một kỹ năng (我会做饭 = tôi biết nấu ăn); 能 = có điều kiện, hoàn cảnh cho phép (今天很忙，不能做饭 = biết nấu nhưng hôm nay bận nên không nấu được). Trả lời ngắn: 能/不能.",
+      "examples": [
+        {
+          "cn": "下午两点你能到吗？",
+          "pinyin": "Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+          "vn": "Hai giờ chiều bạn đến được không?"
+        },
+        {
+          "cn": "爸爸能去。",
+          "pinyin": "Bàba néng qù.",
+          "vn": "Bố có thể đi được."
+        },
+        {
+          "cn": "我不能去学校吃午饭。",
+          "pinyin": "Wǒ bù néng qù xuéxiào chī wǔfàn.",
+          "vn": "Tôi không thể đến trường ăn trưa được."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "房间外有一只小猫。",
+          "pinyin": "Fángjiān wài yǒu yì zhī xiǎo māo."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我没看见，它在哪儿呢？",
+          "pinyin": "Wǒ méi kànjiàn, tā zài nǎr ne?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "它在桌子下呢。",
+          "pinyin": "Tā zài zhuōzi xià ne."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "这只小猫真漂亮！",
+          "pinyin": "Zhè zhī xiǎo māo zhēn piàoliang!"
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Ngoài phòng có một con mèo nhỏ.\nTrần Thiên Trung: Tôi không nhìn thấy, nó ở đâu vậy?\nBạch Gia Nguyệt: Nó đang ở dưới bàn kìa.\nTrần Thiên Trung: Con mèo này thật đáng yêu!",
+      "audio_dialogue": "8-1.mp3",
+      "audio_vocab": "8-2.mp3",
+      "questions": [
+        {
+          "q_cn": "小猫在哪儿？",
+          "q_vn": "Con mèo nhỏ ở đâu?",
+          "a_cn": "小猫在桌子下。",
+          "a_vn": "Con mèo nhỏ ở dưới bàn."
+        },
+        {
+          "q_cn": "房间外有什么？",
+          "q_vn": "Ngoài phòng có gì?",
+          "a_cn": "房间外有一只小猫。",
+          "a_vn": "Ngoài phòng có một con mèo nhỏ."
+        },
+        {
+          "q_cn": "陈天中看见小猫了吗？",
+          "q_vn": "Trần Thiên Trung có nhìn thấy con mèo không?",
+          "a_cn": "他没看见。",
+          "a_vn": "Anh ấy không nhìn thấy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "我们在哪儿见呢？",
+          "pinyin": "Wǒmen zài nǎr jiàn ne?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "在学校书店前见吧。",
+          "pinyin": "Zài xuéxiào shūdiàn qián jiàn ba."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好的。下午两点你能到吗？",
+          "pinyin": "Hǎo de. Xiàwǔ liǎng diǎn nǐ néng dào ma?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "我能到。我在学校吃午饭。",
+          "pinyin": "Wǒ néng dào. Wǒ zài xuéxiào chī wǔfàn."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Chúng ta gặp nhau ở đâu nhỉ?\nLý Văn: Gặp nhau trước hiệu sách của trường nhé.\nBạch Gia Nguyệt: Được. Hai giờ chiều bạn đến được không?\nLý Văn: Tôi đến được. Tôi ăn trưa ở trường.",
+      "audio_dialogue": "8-3.mp3",
+      "audio_vocab": "8-4.mp3",
+      "questions": [
+        {
+          "q_cn": "他们在哪儿见？",
+          "q_vn": "Họ gặp nhau ở đâu?",
+          "a_cn": "他们在学校书店前见。",
+          "a_vn": "Họ gặp nhau trước hiệu sách của trường."
+        },
+        {
+          "q_cn": "他们下午几点见？",
+          "q_vn": "Chiều nay họ gặp nhau lúc mấy giờ?",
+          "a_cn": "他们下午两点见。",
+          "a_vn": "Họ gặp nhau lúc hai giờ chiều."
+        },
+        {
+          "q_cn": "李文在哪儿吃午饭？",
+          "q_vn": "Lý Văn ăn trưa ở đâu?",
+          "a_cn": "他在学校吃午饭。",
+          "a_vn": "Anh ấy ăn trưa ở trường."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "小胡，还没吃饭呢？",
+          "pinyin": "Xiǎo Hú, hái méi chī fàn ne?"
+        },
+        {
+          "speaker": "胡医生",
+          "cn": "没吃呢。",
+          "pinyin": "Méi chī ne."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "大医院病人多，医生非常忙。",
+          "pinyin": "Dà yīyuàn bìngrén duō, yīshēng fēicháng máng."
+        },
+        {
+          "speaker": "胡医生",
+          "cn": "是的。我爸爸也在医院工作，他也非常忙。",
+          "pinyin": "Shì de. Wǒ bàba yě zài yīyuàn gōngzuò, tā yě fēicháng máng."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "你家有两个医生？",
+          "pinyin": "Nǐ jiā yǒu liǎng gè yīshēng?"
+        },
+        {
+          "speaker": "胡医生",
+          "cn": "对。",
+          "pinyin": "Duì."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Tiểu Hồ, vẫn chưa ăn cơm à?\nBác sĩ Hồ: Chưa ăn.\nLưu Minh: Bệnh viện lớn nhiều bệnh nhân, bác sĩ rất bận rộn.\nBác sĩ Hồ: Đúng vậy. Bố tôi cũng làm việc ở bệnh viện, ông ấy cũng rất bận.\nLưu Minh: Nhà bạn có hai bác sĩ à?\nBác sĩ Hồ: Đúng vậy.",
+      "audio_dialogue": "8-5.mp3",
+      "audio_vocab": "8-6.mp3",
+      "questions": [
+        {
+          "q_cn": "小胡吃饭了吗？",
+          "q_vn": "Tiểu Hồ đã ăn cơm chưa?",
+          "a_cn": "他没吃。",
+          "a_vn": "Anh ấy chưa ăn."
+        },
+        {
+          "q_cn": "大医院病人多吗？",
+          "q_vn": "Bệnh viện lớn có nhiều bệnh nhân không?",
+          "a_cn": "病人很多，医生非常忙。",
+          "a_vn": "Bệnh nhân rất nhiều, bác sĩ rất bận."
+        },
+        {
+          "q_cn": "小胡家有几个医生？",
+          "q_vn": "Nhà Tiểu Hồ có mấy bác sĩ?",
+          "a_cn": "他家有两个医生。",
+          "a_vn": "Nhà anh ấy có hai bác sĩ."
+        }
+      ]
+    }
+  ]
+}

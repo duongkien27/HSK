@@ -1,0 +1,1203 @@
+{
+  "vocab": [
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": "tt.",
+      "vn": "căng thẳng; (nguồn cung) khan hiếm",
+      "examples": [
+        {
+          "cn": "我第一次上台演讲，特别紧张。",
+          "pinyin": "wǒ dì yī cì shàngtái yǎnjiǎng, tèbié jǐnzhāng.",
+          "vn": "Lần đầu tiên lên sân khấu diễn thuyết, tôi rất căng thẳng."
+        },
+        {
+          "cn": "最近工作太忙了，生活节奏一直很紧张。",
+          "pinyin": "zuìjìn gōngzuò tài máng le, shēnghuó jiézòu yìzhí hěn jǐnzhāng.",
+          "vn": "Dạo này công việc quá bận, nhịp sống luôn căng thẳng."
+        },
+        {
+          "cn": "过年期间火车票很紧张，要提前订。",
+          "pinyin": "guònián qījiān huǒchēpiào hěn jǐnzhāng, yào tíqián dìng.",
+          "vn": "Dịp Tết vé tàu rất khan hiếm, phải đặt trước."
+        }
+      ]
+    },
+    {
+      "hanzi": "放松",
+      "pinyin": "fàngsōng",
+      "pos": "dgt.",
+      "vn": "thư giãn, thả lỏng",
+      "examples": [
+        {
+          "cn": "周末我喜欢听听音乐，放松一下。",
+          "pinyin": "zhōumò wǒ xǐhuan tīngting yīnyuè, fàngsōng yíxià.",
+          "vn": "Cuối tuần tôi thích nghe nhạc để thư giãn một chút."
+        },
+        {
+          "cn": "考完试了，终于可以放松放松了。",
+          "pinyin": "kǎowán shì le, zhōngyú kěyǐ fàngsōng fàngsōng le.",
+          "vn": "Thi xong rồi, cuối cùng cũng có thể thư giãn một chút."
+        },
+        {
+          "cn": "深呼吸，放松身体，别那么紧张。",
+          "pinyin": "shēn hūxī, fàngsōng shēntǐ, bié nàme jǐnzhāng.",
+          "vn": "Hít thở sâu, thả lỏng cơ thể, đừng căng thẳng như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "呀",
+      "pinyin": "yā",
+      "pos": "ct.",
+      "vn": "ôi, ồ (thán từ)",
+      "examples": [
+        {
+          "cn": "呀，下雨了！快把衣服收进来。",
+          "pinyin": "yā, xiàyǔ le! kuài bǎ yīfu shōu jìnlái.",
+          "vn": "Ôi, trời mưa rồi! Mau thu quần áo vào đi."
+        },
+        {
+          "cn": "呀，这个蛋糕看起来好好吃啊！",
+          "pinyin": "yā, zhège dàngāo kànqǐlái hǎo hǎochī a!",
+          "vn": "Ồ, cái bánh này trông ngon quá đi!"
+        },
+        {
+          "cn": "呀，我把钥匙忘在家里了。",
+          "pinyin": "yā, wǒ bǎ yàoshi wàng zài jiā lǐ le.",
+          "vn": "Ôi, tôi để quên chìa khóa ở nhà rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "pos": "liên.",
+      "vn": "bất kể, dù cho",
+      "examples": [
+        {
+          "cn": "不管多忙，他每天都抽时间陪孩子。",
+          "pinyin": "bùguǎn duō máng, tā měitiān dōu chōu shíjiān péi háizi.",
+          "vn": "Dù bận đến đâu, anh ấy mỗi ngày đều dành thời gian ở bên con."
+        },
+        {
+          "cn": "不管别人怎么说，我都要坚持自己的想法。",
+          "pinyin": "bùguǎn biéren zěnme shuō, wǒ dōu yào jiānchí zìjǐ de xiǎngfǎ.",
+          "vn": "Dù người khác nói thế nào, tôi vẫn kiên trì suy nghĩ của mình."
+        },
+        {
+          "cn": "不管刮风下雨，他都坚持跑步。",
+          "pinyin": "bùguǎn guāfēng xiàyǔ, tā dōu jiānchí pǎobù.",
+          "vn": "Bất kể mưa gió, anh ấy đều kiên trì chạy bộ."
+        }
+      ]
+    },
+    {
+      "hanzi": "郊区",
+      "pinyin": "jiāoqū",
+      "pos": "dt.",
+      "vn": "ngoại ô",
+      "examples": [
+        {
+          "cn": "我家住在郊区，空气比市区好多了。",
+          "pinyin": "wǒ jiā zhù zài jiāoqū, kōngqì bǐ shìqū hǎo duō le.",
+          "vn": "Nhà tôi ở ngoại ô, không khí tốt hơn nội thành nhiều."
+        },
+        {
+          "cn": "周末我们打算去郊区爬山。",
+          "pinyin": "zhōumò wǒmen dǎsuàn qù jiāoqū páshān.",
+          "vn": "Cuối tuần chúng tôi định đi leo núi ở ngoại ô."
+        },
+        {
+          "cn": "这家餐厅开在郊区，环境特别安静。",
+          "pinyin": "zhè jiā cāntīng kāi zài jiāoqū, huánjìng tèbié ānjìng.",
+          "vn": "Nhà hàng này mở ở ngoại ô, môi trường rất yên tĩnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "游玩",
+      "pinyin": "yóuwán",
+      "pos": "dgt.",
+      "vn": "đi chơi, du ngoạn",
+      "examples": [
+        {
+          "cn": "我们打算这个周末去公园游玩。",
+          "pinyin": "wǒmen dǎsuàn zhège zhōumò qù gōngyuán yóuwán.",
+          "vn": "Chúng tôi định cuối tuần này đi công viên chơi."
+        },
+        {
+          "cn": "暑假我带孩子去海边游玩了几天。",
+          "pinyin": "shǔjià wǒ dài háizi qù hǎibiān yóuwán le jǐ tiān.",
+          "vn": "Nghỉ hè tôi đưa con đi chơi ở biển mấy ngày."
+        },
+        {
+          "cn": "这个景点很适合一家人游玩。",
+          "pinyin": "zhège jǐngdiǎn hěn shìhé yì jiā rén yóuwán.",
+          "vn": "Điểm tham quan này rất thích hợp cho cả gia đình đi chơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔyi",
+      "pos": "dt.",
+      "vn": "ý kiến, chủ ý",
+      "examples": [
+        {
+          "cn": "他突然想到一个好主意。",
+          "pinyin": "tā tūrán xiǎngdào yí ge hǎo zhǔyi.",
+          "vn": "Anh ấy bỗng nghĩ ra một ý kiến hay."
+        },
+        {
+          "cn": "你拿个主意吧，我都行。",
+          "pinyin": "nǐ ná ge zhǔyi ba, wǒ dōu xíng.",
+          "vn": "Bạn quyết định đi, tôi sao cũng được."
+        },
+        {
+          "cn": "别总是改主意，这样很难做决定。",
+          "pinyin": "bié zǒngshì gǎi zhǔyi, zhèyàng hěn nán zuò juédìng.",
+          "vn": "Đừng cứ đổi ý suốt, như vậy rất khó đưa ra quyết định."
+        }
+      ]
+    },
+    {
+      "hanzi": "外出",
+      "pinyin": "wàichū",
+      "pos": "dgt.",
+      "vn": "ra ngoài, đi ra ngoài",
+      "examples": [
+        {
+          "cn": "外出的时候请记得带上雨伞。",
+          "pinyin": "wàichū de shíhou qǐng jìde dàishàng yǔsǎn.",
+          "vn": "Khi ra ngoài xin nhớ mang theo ô."
+        },
+        {
+          "cn": "他经常外出办事，很少在办公室。",
+          "pinyin": "tā jīngcháng wàichū bànshì, hěn shǎo zài bàngōngshì.",
+          "vn": "Anh ấy thường xuyên ra ngoài giải quyết việc, ít khi ở văn phòng."
+        },
+        {
+          "cn": "外出旅行前要检查好所有证件。",
+          "pinyin": "wàichū lǚxíng qián yào jiǎnchá hǎo suǒyǒu zhèngjiàn.",
+          "vn": "Trước khi ra ngoài du lịch phải kiểm tra kỹ tất cả giấy tờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "pos": "dgt.",
+      "vn": "đội, đeo",
+      "examples": [
+        {
+          "cn": "外面很冷，出门记得戴手套。",
+          "pinyin": "wàimian hěn lěng, chūmén jìde dài shǒutào.",
+          "vn": "Bên ngoài rất lạnh, ra ngoài nhớ đeo găng tay."
+        },
+        {
+          "cn": "她戴着一副好看的眼镜。",
+          "pinyin": "tā dàizhe yí fù hǎokàn de yǎnjìng.",
+          "vn": "Cô ấy đang đeo một cặp kính rất đẹp."
+        },
+        {
+          "cn": "骑车的时候一定要戴头盔。",
+          "pinyin": "qíchē de shíhou yídìng yào dài tóukuī.",
+          "vn": "Khi đi xe nhất định phải đội mũ bảo hiểm."
+        }
+      ]
+    },
+    {
+      "hanzi": "帽子",
+      "pinyin": "màozi",
+      "pos": "dt.",
+      "vn": "mũ, nón",
+      "examples": [
+        {
+          "cn": "今天太阳很大，我戴了一顶帽子。",
+          "pinyin": "jīntiān tàiyáng hěn dà, wǒ dài le yì dǐng màozi.",
+          "vn": "Hôm nay nắng to, tôi đã đội một chiếc mũ."
+        },
+        {
+          "cn": "这顶帽子是我妈妈送我的生日礼物。",
+          "pinyin": "zhè dǐng màozi shì wǒ māma sòng wǒ de shēngrì lǐwù.",
+          "vn": "Chiếc mũ này là quà sinh nhật mẹ tặng tôi."
+        },
+        {
+          "cn": "风太大了，他的帽子被吹跑了。",
+          "pinyin": "fēng tài dà le, tā de màozi bèi chuīpǎo le.",
+          "vn": "Gió quá to, mũ của anh ấy bị thổi bay mất."
+        }
+      ]
+    },
+    {
+      "hanzi": "长城",
+      "pinyin": "Chángchéng",
+      "pos": "danh từ riêng",
+      "vn": "Vạn Lý Trường Thành",
+      "examples": [
+        {
+          "cn": "我终于有机会去长城看看了。",
+          "pinyin": "wǒ zhōngyú yǒu jīhuì qù Chángchéng kànkan le.",
+          "vn": "Cuối cùng tôi cũng có cơ hội đi xem Vạn Lý Trường Thành."
+        },
+        {
+          "cn": "长城是中国最有名的景点之一。",
+          "pinyin": "Chángchéng shì Zhōngguó zuì yǒumíng de jǐngdiǎn zhī yī.",
+          "vn": "Vạn Lý Trường Thành là một trong những điểm tham quan nổi tiếng nhất Trung Quốc."
+        },
+        {
+          "cn": "站在长城上，风景真是太美了。",
+          "pinyin": "zhàn zài Chángchéng shàng, fēngjǐng zhēnshi tài měi le.",
+          "vn": "Đứng trên Vạn Lý Trường Thành, phong cảnh thật sự quá đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàngmù",
+      "pos": "dt.",
+      "vn": "dự án",
+      "examples": [
+        {
+          "cn": "我们公司正在做一个新项目。",
+          "pinyin": "wǒmen gōngsī zhèngzài zuò yí ge xīn xiàngmù.",
+          "vn": "Công ty chúng tôi đang làm một dự án mới."
+        },
+        {
+          "cn": "这个项目下个月就要结束了。",
+          "pinyin": "zhège xiàngmù xià ge yuè jiù yào jiéshù le.",
+          "vn": "Dự án này tháng sau sẽ kết thúc."
+        },
+        {
+          "cn": "他被安排负责这个重要项目。",
+          "pinyin": "tā bèi ānpái fùzé zhège zhòngyào xiàngmù.",
+          "vn": "Anh ấy được phân công phụ trách dự án quan trọng này."
+        }
+      ]
+    },
+    {
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "pos": "dgt.",
+      "vn": "làm thêm giờ, tăng ca",
+      "examples": [
+        {
+          "cn": "今天任务太多了，我得加班。",
+          "pinyin": "jīntiān rènwù tài duō le, wǒ děi jiābān.",
+          "vn": "Hôm nay việc quá nhiều, tôi phải làm thêm giờ."
+        },
+        {
+          "cn": "他经常加班到很晚才回家。",
+          "pinyin": "tā jīngcháng jiābān dào hěn wǎn cái huíjiā.",
+          "vn": "Anh ấy thường xuyên tăng ca đến rất khuya mới về nhà."
+        },
+        {
+          "cn": "周末还要加班，真是太累了。",
+          "pinyin": "zhōumò hái yào jiābān, zhēnshi tài lèi le.",
+          "vn": "Cuối tuần còn phải làm thêm giờ, thật sự quá mệt."
+        }
+      ]
+    },
+    {
+      "hanzi": "熬夜",
+      "pinyin": "áoyè",
+      "pos": "dgt.",
+      "vn": "thức khuya",
+      "examples": [
+        {
+          "cn": "为了赶报告，他昨晚熬夜到很晚。",
+          "pinyin": "wèile gǎn bàogào, tā zuówǎn áoyè dào hěn wǎn.",
+          "vn": "Để kịp báo cáo, tối qua anh ấy thức khuya đến rất muộn."
+        },
+        {
+          "cn": "经常熬夜对身体不好。",
+          "pinyin": "jīngcháng áoyè duì shēntǐ bù hǎo.",
+          "vn": "Thức khuya thường xuyên không tốt cho sức khỏe."
+        },
+        {
+          "cn": "我昨天熬夜看球赛，今天特别困。",
+          "pinyin": "wǒ zuótiān áoyè kàn qiúsài, jīntiān tèbié kùn.",
+          "vn": "Hôm qua tôi thức khuya xem bóng đá, hôm nay buồn ngủ ghê."
+        }
+      ]
+    },
+    {
+      "hanzi": "否则",
+      "pinyin": "fǒuzé",
+      "pos": "liên.",
+      "vn": "nếu không thì",
+      "examples": [
+        {
+          "cn": "你得早点出发，否则就赶不上火车了。",
+          "pinyin": "nǐ děi zǎodiǎn chūfā, fǒuzé jiù gǎnbushàng huǒchē le.",
+          "vn": "Bạn phải xuất phát sớm hơn, nếu không sẽ lỡ tàu đấy."
+        },
+        {
+          "cn": "多穿点衣服，否则会感冒的。",
+          "pinyin": "duō chuān diǎn yīfu, fǒuzé huì gǎnmào de.",
+          "vn": "Mặc thêm quần áo, không thì sẽ bị cảm đấy."
+        },
+        {
+          "cn": "我们要抓紧时间完成，否则来不及了。",
+          "pinyin": "wǒmen yào zhuājǐn shíjiān wánchéng, fǒuzé láibují le.",
+          "vn": "Chúng ta phải tranh thủ thời gian hoàn thành, nếu không sẽ không kịp."
+        }
+      ]
+    },
+    {
+      "hanzi": "失去",
+      "pinyin": "shīqù",
+      "pos": "dgt.",
+      "vn": "mất đi, đánh mất",
+      "examples": [
+        {
+          "cn": "他因为一次错误失去了这份工作。",
+          "pinyin": "tā yīnwèi yí cì cuòwù shīqù le zhè fèn gōngzuò.",
+          "vn": "Anh ấy vì một sai lầm mà mất đi công việc này."
+        },
+        {
+          "cn": "健康失去了就很难再找回来。",
+          "pinyin": "jiànkāng shīqù le jiù hěn nán zài zhǎohuílái.",
+          "vn": "Sức khỏe đã mất đi thì rất khó tìm lại được."
+        },
+        {
+          "cn": "别让机会白白失去了。",
+          "pinyin": "bié ràng jīhuì báibái shīqù le.",
+          "vn": "Đừng để cơ hội uổng phí trôi mất."
+        }
+      ]
+    },
+    {
+      "hanzi": "值得",
+      "pinyin": "zhídé",
+      "pos": "dgt.",
+      "vn": "đáng, xứng đáng",
+      "examples": [
+        {
+          "cn": "这部电影真的很值得一看。",
+          "pinyin": "zhè bù diànyǐng zhēnde hěn zhídé yí kàn.",
+          "vn": "Bộ phim này thực sự rất đáng xem."
+        },
+        {
+          "cn": "为了这个结果，一切付出都值得。",
+          "pinyin": "wèile zhège jiéguǒ, yíqiè fùchū dōu zhídé.",
+          "vn": "Vì kết quả này, mọi công sức bỏ ra đều xứng đáng."
+        },
+        {
+          "cn": "他的建议很值得我们参考。",
+          "pinyin": "tā de jiànyì hěn zhídé wǒmen cānkǎo.",
+          "vn": "Gợi ý của anh ấy rất đáng để chúng ta tham khảo."
+        }
+      ]
+    },
+    {
+      "hanzi": "暂停",
+      "pinyin": "zàntíng",
+      "pos": "dgt.",
+      "vn": "tạm dừng",
+      "examples": [
+        {
+          "cn": "因为下大雨，比赛暂停了一会儿。",
+          "pinyin": "yīnwèi xià dàyǔ, bǐsài zàntíng le yíhuìr.",
+          "vn": "Vì mưa to, trận đấu đã tạm dừng một lúc."
+        },
+        {
+          "cn": "这个项目因为资金问题暂停了。",
+          "pinyin": "zhège xiàngmù yīnwèi zījīn wèntí zàntíng le.",
+          "vn": "Dự án này vì vấn đề kinh phí đã bị tạm dừng."
+        },
+        {
+          "cn": "我们先暂停讨论，休息十分钟再继续。",
+          "pinyin": "wǒmen xiān zàntíng tǎolùn, xiūxi shí fēnzhōng zài jìxù.",
+          "vn": "Chúng ta tạm dừng thảo luận trước, nghỉ mười phút rồi tiếp tục."
+        }
+      ]
+    },
+    {
+      "hanzi": "之后",
+      "pinyin": "zhīhòu",
+      "pos": "dt.",
+      "vn": "sau đó, sau khi",
+      "examples": [
+        {
+          "cn": "下班之后我们一起去吃饭吧。",
+          "pinyin": "xiàbān zhīhòu wǒmen yìqǐ qù chīfàn ba.",
+          "vn": "Sau khi tan làm chúng ta cùng đi ăn cơm nhé."
+        },
+        {
+          "cn": "毕业之后他就去北京工作了。",
+          "pinyin": "bìyè zhīhòu tā jiù qù Běijīng gōngzuò le.",
+          "vn": "Sau khi tốt nghiệp, anh ấy đã đi Bắc Kinh làm việc."
+        },
+        {
+          "cn": "之后的事情我们再慢慢商量。",
+          "pinyin": "zhīhòu de shìqing wǒmen zài mànmàn shāngliang.",
+          "vn": "Những việc sau đó chúng ta từ từ bàn bạc tiếp."
+        }
+      ]
+    },
+    {
+      "hanzi": "风景",
+      "pinyin": "fēngjǐng",
+      "pos": "dt.",
+      "vn": "phong cảnh",
+      "examples": [
+        {
+          "cn": "这里的风景真美，让人心情愉快。",
+          "pinyin": "zhèlǐ de fēngjǐng zhēn měi, ràng rén xīnqíng yúkuài.",
+          "vn": "Phong cảnh ở đây thật đẹp, khiến người ta vui vẻ."
+        },
+        {
+          "cn": "我们开车沿着海边，一路风景特别好。",
+          "pinyin": "wǒmen kāichē yánzhe hǎibiān, yílù fēngjǐng tèbié hǎo.",
+          "vn": "Chúng tôi lái xe dọc bờ biển, suốt chặng đường phong cảnh rất đẹp."
+        },
+        {
+          "cn": "这张照片把当地的风景拍得非常漂亮。",
+          "pinyin": "zhè zhāng zhàopiàn bǎ dāngdì de fēngjǐng pāi de fēicháng piàoliang.",
+          "vn": "Bức ảnh này chụp phong cảnh địa phương rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiàolǜ",
+      "pos": "dt.",
+      "vn": "hiệu suất",
+      "examples": [
+        {
+          "cn": "用了新软件以后，工作效率提高了不少。",
+          "pinyin": "yòng le xīn ruǎnjiàn yǐhòu, gōngzuò xiàolǜ tígāo le bùshǎo.",
+          "vn": "Sau khi dùng phần mềm mới, hiệu suất công việc đã tăng lên không ít."
+        },
+        {
+          "cn": "他做事效率很高，总能提前完成任务。",
+          "pinyin": "tā zuòshì xiàolǜ hěn gāo, zǒng néng tíqián wánchéng rènwù.",
+          "vn": "Anh ấy làm việc rất hiệu quả, luôn hoàn thành nhiệm vụ sớm."
+        },
+        {
+          "cn": "开会时间太长会影响大家的效率。",
+          "pinyin": "kāihuì shíjiān tài cháng huì yǐngxiǎng dàjiā de xiàolǜ.",
+          "vn": "Họp quá lâu sẽ ảnh hưởng đến hiệu suất của mọi người."
+        }
+      ]
+    },
+    {
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "pos": "dgt.",
+      "vn": "giảm xuống, hạ xuống",
+      "examples": [
+        {
+          "cn": "最近公司的销售量下降了很多。",
+          "pinyin": "zuìjìn gōngsī de xiāoshòuliàng xiàjiàng le hěn duō.",
+          "vn": "Dạo này doanh số của công ty đã giảm xuống nhiều."
+        },
+        {
+          "cn": "气温下降了，大家要注意保暖。",
+          "pinyin": "qìwēn xiàjiàng le, dàjiā yào zhùyì bǎonuǎn.",
+          "vn": "Nhiệt độ đã giảm xuống, mọi người cần chú ý giữ ấm."
+        },
+        {
+          "cn": "熬夜太多会使记忆力下降。",
+          "pinyin": "áoyè tài duō huì shǐ jìyìlì xiàjiàng.",
+          "vn": "Thức khuya quá nhiều sẽ làm trí nhớ giảm sút."
+        }
+      ]
+    },
+    {
+      "hanzi": "相比",
+      "pinyin": "xiāngbǐ",
+      "pos": "dgt.",
+      "vn": "so với, so sánh",
+      "examples": [
+        {
+          "cn": "跟以前相比，现在的生活方便多了。",
+          "pinyin": "gēn yǐqián xiāngbǐ, xiànzài de shēnghuó fāngbiàn duō le.",
+          "vn": "So với trước đây, cuộc sống hiện nay tiện lợi hơn nhiều."
+        },
+        {
+          "cn": "这两种方法相比，我觉得第二种更有效。",
+          "pinyin": "zhè liǎng zhǒng fāngfǎ xiāngbǐ, wǒ juéde dì èr zhǒng gèng yǒuxiào.",
+          "vn": "So sánh hai phương pháp này, tôi thấy cách thứ hai hiệu quả hơn."
+        },
+        {
+          "cn": "跟城市相比，这里的空气新鲜多了。",
+          "pinyin": "gēn chéngshì xiāngbǐ, zhèlǐ de kōngqì xīnxiān duō le.",
+          "vn": "So với thành phố, không khí ở đây trong lành hơn nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "因此",
+      "pinyin": "yīncǐ",
+      "pos": "liên.",
+      "vn": "do đó, vì vậy",
+      "examples": [
+        {
+          "cn": "他工作很努力，因此得到了老板的赏识。",
+          "pinyin": "tā gōngzuò hěn nǔlì, yīncǐ dédào le lǎobǎn de shǎngshí.",
+          "vn": "Anh ấy làm việc rất chăm chỉ, do đó được sếp đánh giá cao."
+        },
+        {
+          "cn": "最近下雨太多，因此交通变得很堵。",
+          "pinyin": "zuìjìn xiàyǔ tài duō, yīncǐ jiāotōng biàn de hěn dǔ.",
+          "vn": "Gần đây mưa quá nhiều, vì vậy giao thông trở nên ùn tắc."
+        },
+        {
+          "cn": "她身体不舒服，因此今天请假没来上班。",
+          "pinyin": "tā shēntǐ bù shūfu, yīncǐ jīntiān qǐngjià méi lái shàngbān.",
+          "vn": "Cô ấy không khỏe trong người, vì vậy hôm nay xin nghỉ không đi làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "pos": "dgt.",
+      "vn": "nhắc nhở",
+      "examples": [
+        {
+          "cn": "谢谢你提醒我，不然我就忘了。",
+          "pinyin": "xièxie nǐ tíxǐng wǒ, bùrán wǒ jiù wàng le.",
+          "vn": "Cảm ơn bạn đã nhắc tôi, không thì tôi đã quên mất rồi."
+        },
+        {
+          "cn": "妈妈每天都提醒我多穿点衣服。",
+          "pinyin": "māma měitiān dōu tíxǐng wǒ duō chuān diǎn yīfu.",
+          "vn": "Mẹ mỗi ngày đều nhắc tôi mặc thêm quần áo."
+        },
+        {
+          "cn": "老师提醒大家明天考试要带铅笔。",
+          "pinyin": "lǎoshī tíxǐng dàjiā míngtiān kǎoshì yào dài qiānbǐ.",
+          "vn": "Thầy giáo nhắc nhở mọi người ngày mai thi phải mang bút chì."
+        }
+      ]
+    },
+    {
+      "hanzi": "与",
+      "pinyin": "yǔ",
+      "pos": "giới./liên.",
+      "vn": "với; và",
+      "examples": [
+        {
+          "cn": "这件事与你没有任何关系。",
+          "pinyin": "zhè jiàn shì yǔ nǐ méiyǒu rènhé guānxì.",
+          "vn": "Chuyện này không liên quan gì đến bạn."
+        },
+        {
+          "cn": "成功与努力是分不开的。",
+          "pinyin": "chénggōng yǔ nǔlì shì fēnbukāi de.",
+          "vn": "Thành công và sự nỗ lực là không thể tách rời."
+        },
+        {
+          "cn": "他与朋友一起开了一家小店。",
+          "pinyin": "tā yǔ péngyou yìqǐ kāi le yì jiā xiǎo diàn.",
+          "vn": "Anh ấy cùng bạn mở một cửa hàng nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "大自然",
+      "pinyin": "dàzìrán",
+      "pos": "dt.",
+      "vn": "thiên nhiên",
+      "examples": [
+        {
+          "cn": "我们应该保护大自然，爱护环境。",
+          "pinyin": "wǒmen yīnggāi bǎohù dàzìrán, àihù huánjìng.",
+          "vn": "Chúng ta nên bảo vệ thiên nhiên, giữ gìn môi trường."
+        },
+        {
+          "cn": "周末我喜欢去郊外接触大自然。",
+          "pinyin": "zhōumò wǒ xǐhuan qù jiāowài jiēchù dàzìrán.",
+          "vn": "Cuối tuần tôi thích ra ngoại ô để gần gũi với thiên nhiên."
+        },
+        {
+          "cn": "大自然真是太神奇了，什么都能找到答案。",
+          "pinyin": "dàzìrán zhēnshi tài shénqí le, shénme dōu néng zhǎodào dá'àn.",
+          "vn": "Thiên nhiên thật kỳ diệu, cái gì cũng có thể tìm thấy câu trả lời."
+        }
+      ]
+    },
+    {
+      "hanzi": "美丽",
+      "pinyin": "měilì",
+      "pos": "tt.",
+      "vn": "đẹp, xinh đẹp",
+      "examples": [
+        {
+          "cn": "这座城市真美丽，到处都是绿树和花。",
+          "pinyin": "zhè zuò chéngshì zhēn měilì, dàochù dōu shì lǜshù hé huā.",
+          "vn": "Thành phố này thật đẹp, khắp nơi đều là cây xanh và hoa."
+        },
+        {
+          "cn": "她今天穿得特别美丽。",
+          "pinyin": "tā jīntiān chuān de tèbié měilì.",
+          "vn": "Hôm nay cô ấy ăn mặc đặc biệt xinh đẹp."
+        },
+        {
+          "cn": "桂林的山水非常美丽，是著名的旅游景点。",
+          "pinyin": "Guìlín de shānshuǐ fēicháng měilì, shì zhùmíng de lǚyóu jǐngdiǎn.",
+          "vn": "Sơn thủy Quế Lâm rất đẹp, là điểm du lịch nổi tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "景色",
+      "pinyin": "jǐngsè",
+      "pos": "dt.",
+      "vn": "cảnh sắc, phong cảnh",
+      "examples": [
+        {
+          "cn": "山顶上的景色让人看了忘不了。",
+          "pinyin": "shāndǐng shàng de jǐngsè ràng rén kàn le wàngbuliǎo.",
+          "vn": "Cảnh sắc trên đỉnh núi khiến người ta xem rồi không thể quên."
+        },
+        {
+          "cn": "秋天的景色特别好看，到处都是红叶。",
+          "pinyin": "qiūtiān de jǐngsè tèbié hǎokàn, dàochù dōu shì hóngyè.",
+          "vn": "Cảnh sắc mùa thu đặc biệt đẹp, khắp nơi đều là lá đỏ."
+        },
+        {
+          "cn": "从窗户望出去，外面的景色非常漂亮。",
+          "pinyin": "cóng chuānghu wàng chūqù, wàimian de jǐngsè fēicháng piàoliang.",
+          "vn": "Nhìn ra từ cửa sổ, cảnh sắc bên ngoài rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "首都",
+      "pinyin": "shǒudū",
+      "pos": "dt.",
+      "vn": "thủ đô",
+      "examples": [
+        {
+          "cn": "北京是中国的首都。",
+          "pinyin": "Běijīng shì Zhōngguó de shǒudū.",
+          "vn": "Bắc Kinh là thủ đô của Trung Quốc."
+        },
+        {
+          "cn": "我打算暑假去首都旅游。",
+          "pinyin": "wǒ dǎsuàn shǔjià qù shǒudū lǚyóu.",
+          "vn": "Tôi dự định nghỉ hè đi du lịch thủ đô."
+        },
+        {
+          "cn": "首都的交通一般都比较拥挤。",
+          "pinyin": "shǒudū de jiāotōng yìbān dōu bǐjiào yōngjǐ.",
+          "vn": "Giao thông ở thủ đô nhìn chung thường khá đông đúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "市区",
+      "pinyin": "shìqū",
+      "pos": "dt.",
+      "vn": "khu vực nội thành",
+      "examples": [
+        {
+          "cn": "我们公司在市区，交通很方便。",
+          "pinyin": "wǒmen gōngsī zài shìqū, jiāotōng hěn fāngbiàn.",
+          "vn": "Công ty chúng tôi ở khu nội thành, giao thông rất tiện lợi."
+        },
+        {
+          "cn": "市区的房租比郊区贵不少。",
+          "pinyin": "shìqū de fángzū bǐ jiāoqū guì bùshǎo.",
+          "vn": "Tiền thuê nhà ở nội thành đắt hơn ngoại ô nhiều."
+        },
+        {
+          "cn": "周末市区人太多了，我们还是去郊区吧。",
+          "pinyin": "zhōumò shìqū rén tài duō le, wǒmen háishi qù jiāoqū ba.",
+          "vn": "Cuối tuần nội thành đông người quá, chúng ta đi ngoại ô thôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "眼前",
+      "pinyin": "yǎnqián",
+      "pos": "dt.",
+      "vn": "trước mắt",
+      "examples": [
+        {
+          "cn": "眼前的这片风景让大家都惊呆了。",
+          "pinyin": "yǎnqián de zhè piàn fēngjǐng ràng dàjiā dōu jīngdāi le.",
+          "vn": "Cảnh tượng trước mắt khiến mọi người đều sững sờ."
+        },
+        {
+          "cn": "我们先解决眼前的问题，别想太远。",
+          "pinyin": "wǒmen xiān jiějué yǎnqián de wèntí, bié xiǎng tài yuǎn.",
+          "vn": "Chúng ta giải quyết vấn đề trước mắt trước, đừng nghĩ quá xa."
+        },
+        {
+          "cn": "到了山顶，眼前是一片美丽的景色。",
+          "pinyin": "dào le shāndǐng, yǎnqián shì yí piàn měilì de jǐngsè.",
+          "vn": "Lên đến đỉnh núi, trước mắt là một khung cảnh đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "美景",
+      "pinyin": "měijǐng",
+      "pos": "dt.",
+      "vn": "cảnh đẹp",
+      "examples": [
+        {
+          "cn": "这里的美景吸引了很多游客前来参观。",
+          "pinyin": "zhèlǐ de měijǐng xīyǐn le hěn duō yóukè qiánlái cānguān.",
+          "vn": "Cảnh đẹp ở đây đã thu hút rất nhiều du khách đến tham quan."
+        },
+        {
+          "cn": "我想用相机把这片美景拍下来。",
+          "pinyin": "wǒ xiǎng yòng xiàngjī bǎ zhè piàn měijǐng pāixiàlái.",
+          "vn": "Tôi muốn dùng máy ảnh chụp lại cảnh đẹp này."
+        },
+        {
+          "cn": "黄山的美景真是让人流连忘返。",
+          "pinyin": "Huángshān de měijǐng zhēnshi ràng rén liúlián wàngfǎn.",
+          "vn": "Cảnh đẹp của núi Hoàng Sơn thực sự khiến người ta lưu luyến không muốn rời."
+        }
+      ]
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "pos": "dgt.",
+      "vn": "tham quan",
+      "examples": [
+        {
+          "cn": "明天我们要去博物馆参观。",
+          "pinyin": "míngtiān wǒmen yào qù bówùguǎn cānguān.",
+          "vn": "Ngày mai chúng tôi sẽ đi tham quan bảo tàng."
+        },
+        {
+          "cn": "欢迎大家来我们学校参观。",
+          "pinyin": "huānyíng dàjiā lái wǒmen xuéxiào cānguān.",
+          "vn": "Hoan nghênh mọi người đến tham quan trường chúng tôi."
+        },
+        {
+          "cn": "参观完故宫以后，我对中国历史更感兴趣了。",
+          "pinyin": "cānguān wán Gùgōng yǐhòu, wǒ duì Zhōngguó lìshǐ gèng gǎn xìngqù le.",
+          "vn": "Sau khi tham quan Cố Cung xong, tôi càng thêm hứng thú với lịch sử Trung Quốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "景点",
+      "pinyin": "jǐngdiǎn",
+      "pos": "dt.",
+      "vn": "điểm tham quan, danh lam thắng cảnh",
+      "examples": [
+        {
+          "cn": "这个城市有很多著名的景点。",
+          "pinyin": "zhège chéngshì yǒu hěn duō zhùmíng de jǐngdiǎn.",
+          "vn": "Thành phố này có rất nhiều điểm tham quan nổi tiếng."
+        },
+        {
+          "cn": "暑假景点里到处都是游客。",
+          "pinyin": "shǔjià jǐngdiǎn lǐ dàochù dōu shì yóukè.",
+          "vn": "Nghỉ hè ở các điểm tham quan khắp nơi đều là du khách."
+        },
+        {
+          "cn": "我们打算把每个景点都走一遍。",
+          "pinyin": "wǒmen dǎsuàn bǎ měi ge jǐngdiǎn dōu zǒu yí biàn.",
+          "vn": "Chúng tôi dự định đi qua từng điểm tham quan một."
+        }
+      ]
+    },
+    {
+      "hanzi": "交通",
+      "pinyin": "jiāotōng",
+      "pos": "dt.",
+      "vn": "giao thông",
+      "examples": [
+        {
+          "cn": "这个城市的交通特别方便。",
+          "pinyin": "zhège chéngshì de jiāotōng tèbié fāngbiàn.",
+          "vn": "Giao thông của thành phố này đặc biệt thuận tiện."
+        },
+        {
+          "cn": "下班高峰期交通很堵，建议坐地铁。",
+          "pinyin": "xiàbān gāofēngqī jiāotōng hěn dǔ, jiànyì zuò dìtiě.",
+          "vn": "Giờ cao điểm tan tầm giao thông rất tắc, nên đi tàu điện ngầm."
+        },
+        {
+          "cn": "过马路要注意交通安全。",
+          "pinyin": "guò mǎlù yào zhùyì jiāotōng ānquán.",
+          "vn": "Qua đường phải chú ý an toàn giao thông."
+        }
+      ]
+    },
+    {
+      "hanzi": "乘坐",
+      "pinyin": "chéngzuò",
+      "pos": "dgt.",
+      "vn": "đi, ngồi (xe, tàu...)",
+      "examples": [
+        {
+          "cn": "我们乘坐火车去上海。",
+          "pinyin": "wǒmen chéngzuò huǒchē qù Shànghǎi.",
+          "vn": "Chúng tôi đi tàu hỏa đến Thượng Hải."
+        },
+        {
+          "cn": "请乘坐电梯到五楼。",
+          "pinyin": "qǐng chéngzuò diàntī dào wǔ lóu.",
+          "vn": "Xin đi thang máy lên tầng năm."
+        },
+        {
+          "cn": "第一次乘坐飞机，她有点紧张。",
+          "pinyin": "dì yī cì chéngzuò fēijī, tā yǒudiǎn jǐnzhāng.",
+          "vn": "Lần đầu tiên đi máy bay, cô ấy hơi căng thẳng."
+        }
+      ]
+    },
+    {
+      "hanzi": "十分",
+      "pinyin": "shífēn",
+      "pos": "phó.",
+      "vn": "rất, vô cùng",
+      "examples": [
+        {
+          "cn": "这个消息让大家十分兴奋。",
+          "pinyin": "zhège xiāoxi ràng dàjiā shífēn xīngfèn.",
+          "vn": "Tin tức này khiến mọi người vô cùng phấn khích."
+        },
+        {
+          "cn": "他对这次的结果十分满意。",
+          "pinyin": "tā duì zhè cì de jiéguǒ shífēn mǎnyì.",
+          "vn": "Anh ấy rất hài lòng với kết quả lần này."
+        },
+        {
+          "cn": "这里的风景十分美丽，值得一来。",
+          "pinyin": "zhèlǐ de fēngjǐng shífēn měilì, zhídé yì lái.",
+          "vn": "Phong cảnh ở đây vô cùng đẹp, rất đáng để đến."
+        }
+      ]
+    },
+    {
+      "hanzi": "实际上",
+      "pinyin": "shíjìshàng",
+      "pos": "phó.",
+      "vn": "thực tế thì, trên thực tế",
+      "examples": [
+        {
+          "cn": "他看起来很忙，实际上没什么事做。",
+          "pinyin": "tā kànqǐlái hěn máng, shíjìshàng méi shénme shì zuò.",
+          "vn": "Anh ấy trông có vẻ bận, nhưng thực tế thì không có việc gì làm."
+        },
+        {
+          "cn": "大家都以为她很严肃，实际上她很幽默。",
+          "pinyin": "dàjiā dōu yǐwéi tā hěn yánsù, shíjìshàng tā hěn yōumò.",
+          "vn": "Mọi người đều tưởng cô ấy nghiêm túc, nhưng thực tế cô ấy rất hài hước."
+        },
+        {
+          "cn": "这个方法听起来复杂，实际上操作很简单。",
+          "pinyin": "zhège fāngfǎ tīngqǐlái fùzá, shíjìshàng cāozuò hěn jiǎndān.",
+          "vn": "Phương pháp này nghe có vẻ phức tạp, nhưng thực tế thao tác rất đơn giản."
+        }
+      ]
+    },
+    {
+      "hanzi": "故宫",
+      "pinyin": "Gùgōng",
+      "pos": "danh từ riêng",
+      "vn": "Cố Cung (Tử Cấm Thành)",
+      "examples": [
+        {
+          "cn": "去北京旅游一定要去故宫看看。",
+          "pinyin": "qù Běijīng lǚyóu yídìng yào qù Gùgōng kànkan.",
+          "vn": "Đi du lịch Bắc Kinh nhất định phải đến Cố Cung xem thử."
+        },
+        {
+          "cn": "故宫是明清两代的皇宫。",
+          "pinyin": "Gùgōng shì Míng Qīng liǎng dài de huánggōng.",
+          "vn": "Cố Cung là hoàng cung của hai triều đại Minh và Thanh."
+        },
+        {
+          "cn": "故宫里的建筑非常宏伟，让人印象深刻。",
+          "pinyin": "Gùgōng lǐ de jiànzhù fēicháng hóngwěi, ràng rén yìnxiàng shēnkè.",
+          "vn": "Các công trình kiến trúc trong Cố Cung rất hùng vĩ, để lại ấn tượng sâu sắc."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "条件复句\"不管……，都/也……\"",
+      "explanation_vn": "Câu phức điều kiện \"不管……，都/也……\" (bất kể... đều/cũng...): vế trước nêu một điều kiện có khả năng xảy ra, vế sau biểu thị kết quả không thay đổi. Cấu trúc cơ bản: 不管 + điều kiện/tình huống/sự thay đổi, (chủ ngữ) + 都/也 + kết quả. Cấu trúc: 不管 + điều kiện, (CN) + 都/也 + kết quả không đổi; vế sau 不管 BẮT BUỘC phải chứa từ để hỏi (什么/哪儿/谁/怎么/多...) hoặc dạng A不A/A还是B để liệt kê MỌI khả năng, khác với 尽管 (chỉ nêu MỘT sự thật cụ thể). 都/也 là phó từ nên đứng SAU chủ ngữ của vế sau.",
+      "examples": [
+        {
+          "cn": "不管去哪儿，能放松的地方都行。",
+          "pinyin": "",
+          "vn": "Bất kể đi đâu, chỉ cần là nơi có thể thư giãn thì đều được."
+        },
+        {
+          "cn": "不管有什么想法，你都要说出来，让我们知道。",
+          "pinyin": "",
+          "vn": "Bất kể có suy nghĩ gì, bạn đều phải nói ra để chúng tôi biết."
+        },
+        {
+          "cn": "不管遇到多大困难，我们也要坚持，最后一定能完成任务。",
+          "pinyin": "",
+          "vn": "Bất kể gặp phải khó khăn lớn đến đâu, chúng ta cũng phải kiên trì, cuối cùng nhất định sẽ hoàn thành được nhiệm vụ."
+        }
+      ]
+    },
+    {
+      "title": "假设复句\"……，否则……\"",
+      "explanation_vn": "Câu phức giả thiết \"……，否则……\" (…, nếu không thì…): vế trước nêu ra yêu cầu, đề nghị hoặc điều kiện, vế sau nói rõ hậu quả sẽ xảy ra nếu tình huống ở vế trước không được thực hiện. Cấu trúc: yêu cầu/đề nghị/điều kiện, 否则 + hậu quả (nếu không làm như vậy); 否则 luôn đứng ĐẦU vế sau, mang nghĩa \"nếu không thì, bằng không\". Vế trước thường có 要, 得, 应该, 必须, 还是...吧, 别... (lời khuyên/yêu cầu); vế sau nói hậu quả xấu sẽ xảy ra nếu KHÔNG làm theo vế trước.",
+      "examples": [
+        {
+          "cn": "还是别给自己太大压力，否则，失去健康就不值得了。",
+          "pinyin": "",
+          "vn": "Tốt nhất đừng tạo cho mình quá nhiều áp lực, nếu không, đánh mất sức khỏe thì không đáng chút nào."
+        },
+        {
+          "cn": "今晚早点儿睡吧，否则明天早上起不来，又该迟到了。",
+          "pinyin": "",
+          "vn": "Tối nay ngủ sớm một chút đi, nếu không sáng mai dậy không nổi, lại trễ giờ mất."
+        },
+        {
+          "cn": "吃不完的菜要放进冰箱，否则很容易坏。",
+          "pinyin": "",
+          "vn": "Thức ăn không ăn hết phải cho vào tủ lạnh, nếu không rất dễ bị hỏng."
+        }
+      ]
+    },
+    {
+      "title": "比较句\"跟……相比\"",
+      "explanation_vn": "\"跟……相比\" (so với...) là cấu trúc biểu thị sự so sánh. Giới từ \"跟\" thường được dùng trong khẩu ngữ, trong những hoàn cảnh không trang trọng lắm. Trong văn viết, trong những hoàn cảnh trang trọng thường dùng \"与\". Cấu trúc: 跟 + B (mốc so sánh) + 相比, A + 更/比较 + tính từ (văn viết/trang trọng dùng 与...相比); đưa mốc so sánh B lên đầu câu rồi nói A thế nào so với B đó. 跟 dùng trong khẩu ngữ, 与 dùng trong văn viết/hoàn cảnh trang trọng. Vế sau thường có 更/比较/...一些 để thể hiện kết quả so sánh; không dùng 很 cho kết quả so sánh (vì 很 không mang nghĩa so sánh).",
+      "examples": [
+        {
+          "cn": "跟一直加班相比，休息好了再工作，效率更高。",
+          "pinyin": "",
+          "vn": "So với việc cứ liên tục làm thêm giờ, nghỉ ngơi đầy đủ rồi mới làm việc sẽ có hiệu suất cao hơn."
+        },
+        {
+          "cn": "跟读研究生相比，我更想直接工作。",
+          "pinyin": "",
+          "vn": "So với việc học lên thạc sĩ, tôi muốn đi làm trực tiếp hơn."
+        },
+        {
+          "cn": "跟用现金相比，手机支付更方便些。",
+          "pinyin": "",
+          "vn": "So với việc dùng tiền mặt, thanh toán bằng điện thoại tiện lợi hơn một chút."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"有A有B\"",
+      "explanation_vn": "Trong cụm từ cố định \"有A有B\" (có A có B), A và B phần lớn là dạng đơn âm tiết, một số ít là dạng song âm tiết. A và B thường có ý nghĩa liên quan, gần giống hoặc đối lập nhau. Cấu trúc: 有 + A + 有 + B (A, B thường là từ đơn âm tiết, có nghĩa liên quan/gần nhau hoặc trái nghĩa nhau, ví dụ 有山有水, 有大有小, 有男有女); dùng để liệt kê hai mặt/hai loại cùng tồn tại một cách gọn, có nhịp điệu. Lưu ý A và B phải cùng phạm trù (kích thước với kích thước, màu với màu...) và không được thêm 和 vào giữa cấu trúc cố định này (sai: 这里有山和水; đúng: 这里有山有水).",
+      "examples": [
+        {
+          "cn": "郊区有山有水，还有很多农家乐。",
+          "pinyin": "",
+          "vn": "Vùng ngoại ô có núi có sông, còn có rất nhiều nhà nghỉ dưỡng kiểu nông trại."
+        },
+        {
+          "cn": "超市里的苹果有大有小，有红有绿，看起来都非常好吃。",
+          "pinyin": "",
+          "vn": "Táo trong siêu thị có to có nhỏ, có đỏ có xanh, trông đều rất ngon."
+        },
+        {
+          "cn": "春天，公园里到处都是人，有男有女，有大人有孩子，特别热闹。",
+          "pinyin": "",
+          "vn": "Mùa xuân, trong công viên đâu đâu cũng là người, có nam có nữ, có người lớn có trẻ em, rất náo nhiệt."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "家月，最近学习太紧张了，咱们明天出去放松放松吧。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "呀，正好我也想出去呢。咱们去哪儿好呢？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "不管去哪儿，能放松的地方都行。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "郊区怎么样？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "天中说，下周王老师要带咱们去郊区游玩呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是吗？那咱们明天去爬长城吧，不是说\"不到长城非好汉\"吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "好主意！不过明天是个大晴天，外出记得戴帽子。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Annie: Gia Nguyệt, dạo này học hành căng thẳng quá, ngày mai chúng mình ra ngoài thư giãn một chút đi.\nBạch Gia Nguyệt: Ôi, đúng lúc mình cũng muốn ra ngoài đây. Chúng mình đi đâu nhỉ?\nAnnie: Bất kể đi đâu, chỗ nào có thể thư giãn là được.\nBạch Gia Nguyệt: Đi ngoại ô thì sao?\nAnnie: Thiên Trung nói tuần sau thầy Vương sẽ dẫn chúng mình đi chơi ngoại ô đấy.\nBạch Gia Nguyệt: Thật à? Vậy ngày mai chúng mình đi leo Vạn Lý Trường Thành đi, chẳng phải người ta nói \"chưa đến Trường Thành chưa phải hảo hán\" sao?\nAnnie: Ý hay đấy! Nhưng ngày mai trời nắng to, ra ngoài nhớ đội mũ nhé.",
+      "audio_dialogue": "8-1.mp3",
+      "audio_vocab": "8-2.mp3",
+      "questions": [
+        {
+          "q_cn": "Annie为什么建议明天出去放松放松？",
+          "q_vn": "Vì sao Annie đề nghị ngày mai ra ngoài thư giãn một chút?",
+          "a_cn": "因为最近学习太紧张了。",
+          "a_vn": "Vì dạo này học hành quá căng thẳng."
+        },
+        {
+          "q_cn": "她们最后决定明天去哪里？为什么？",
+          "q_vn": "Cuối cùng họ quyết định ngày mai đi đâu? Vì sao?",
+          "a_cn": "她们决定明天去爬长城，因为有句话说\"不到长城非好汉\"。",
+          "a_vn": "Họ quyết định ngày mai đi leo Vạn Lý Trường Thành, vì có câu nói \"chưa đến Trường Thành chưa phải hảo hán\"."
+        },
+        {
+          "q_cn": "Annie提醒家月出门时要注意什么？",
+          "q_vn": "Annie nhắc Gia Nguyệt khi ra ngoài cần chú ý điều gì?",
+          "a_cn": "她提醒因为明天是大晴天，外出要记得戴帽子。",
+          "a_vn": "Cô nhắc vì ngày mai trời nắng to, ra ngoài phải nhớ đội mũ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "同乐哥，你们平时工作忙吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "挺忙的。以前我总觉得年轻时要多学多干，所以参加了公司里的很多项目，经常加班、熬夜，身体也亮起了红灯。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "还是别给自己太大压力，否则，失去健康就不值得了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "是啊，后来我就不接那么多项目了。我发现暂停下来、好好休息之后，我能把工作做得更快更好。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "对，该工作时就工作，该放松时就要放松。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "是的，现在我周末常来郊区，在好山好水好风景中放松自己。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lý Văn: Anh Đồng Lạc, mọi người thường ngày làm việc bận không?\nDương Đồng Lạc: Khá bận. Trước đây anh luôn nghĩ rằng lúc còn trẻ phải học nhiều làm nhiều, nên đã tham gia rất nhiều dự án trong công ty, thường xuyên tăng ca, thức khuya, sức khỏe cũng báo động rồi.\nLý Văn: Vẫn nên đừng tạo cho mình quá nhiều áp lực, nếu không, đánh mất sức khỏe thì không đáng đâu.\nDương Đồng Lạc: Đúng vậy, sau đó anh không nhận nhiều dự án như thế nữa. Anh phát hiện ra rằng sau khi tạm dừng lại, nghỉ ngơi thật tốt, anh có thể làm việc nhanh hơn và tốt hơn.\nLý Văn: Đúng rồi, nên làm việc khi cần làm việc, và nên thư giãn khi cần thư giãn.\nDương Đồng Lạc: Đúng vậy, bây giờ cuối tuần anh thường đến ngoại ô, thư giãn bản thân giữa núi non sông nước và phong cảnh đẹp.",
+      "audio_dialogue": "8-3.mp3",
+      "audio_vocab": "8-4.mp3",
+      "questions": [
+        {
+          "q_cn": "以前杨同乐为什么经常加班、熬夜？",
+          "q_vn": "Trước đây Dương Đồng Lạc vì sao thường xuyên tăng ca, thức khuya?",
+          "a_cn": "因为他觉得年轻时要多学多干，所以参加了公司里的很多项目。",
+          "a_vn": "Vì anh nghĩ lúc còn trẻ phải học nhiều làm nhiều, nên đã tham gia rất nhiều dự án trong công ty."
+        },
+        {
+          "q_cn": "李文提醒杨同乐什么，结果杨同乐做出了什么改变？",
+          "q_vn": "Lý Văn nhắc nhở Dương Đồng Lạc điều gì, kết quả anh đã thay đổi thế nào?",
+          "a_cn": "李文提醒他别给自己太大压力，否则失去健康不值得；后来杨同乐就不接那么多项目了。",
+          "a_vn": "Lý Văn nhắc anh đừng tạo áp lực quá lớn cho mình, nếu không đánh mất sức khỏe thì không đáng; sau đó anh không nhận nhiều dự án như vậy nữa."
+        },
+        {
+          "q_cn": "杨同乐休息之后发现了什么？他现在周末常做什么？",
+          "q_vn": "Sau khi nghỉ ngơi, Dương Đồng Lạc phát hiện ra điều gì? Hiện nay cuối tuần anh thường làm gì?",
+          "a_cn": "他发现暂停下来、好好休息之后能把工作做得更快更好；现在他周末常去郊区，在好山好水好风景中放松自己。",
+          "a_vn": "Anh phát hiện sau khi tạm dừng, nghỉ ngơi tốt có thể làm việc nhanh hơn và tốt hơn; hiện nay cuối tuần anh thường đến ngoại ô, thư giãn giữa núi non sông nước và phong cảnh đẹp."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "以前杨同乐总觉得自己年轻，就应该多学多干、积累经验。很多年轻人和他想法一样。但是，由于工作紧张，他们经常加班、熬夜，休息不够，结果工作效率下降，健康也受到了影响。现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。因此，很多人开始做出改变，提醒自己减轻压力、多多放松。比如，杨同乐周末时或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。休息好了，再回去上班时，心情愉快，工作效率也更高。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trước đây Dương Đồng Lạc luôn nghĩ rằng mình còn trẻ, nên phải học nhiều làm nhiều, tích lũy kinh nghiệm. Rất nhiều người trẻ cũng có suy nghĩ giống anh. Nhưng vì công việc căng thẳng, họ thường xuyên tăng ca, thức khuya, nghỉ ngơi không đủ, kết quả là hiệu suất làm việc giảm xuống, sức khỏe cũng bị ảnh hưởng. Hiện nay ngày càng nhiều người nhận ra rằng, so với việc cứ liên tục tăng ca, nghỉ ngơi đầy đủ rồi mới làm việc sẽ có hiệu suất cao hơn. Vì vậy, nhiều người bắt đầu thay đổi, tự nhắc nhở bản thân giảm bớt áp lực, thư giãn nhiều hơn. Ví dụ, Dương Đồng Lạc vào cuối tuần thường cùng bạn bè đi chơi ở ngoại ô, thư giãn bản thân giữa cảnh sắc thiên nhiên tươi đẹp; hoặc ở nhà yên tĩnh đọc sách. Khi nghỉ ngơi đầy đủ rồi, lúc quay lại đi làm, tâm trạng vui vẻ, hiệu suất làm việc cũng cao hơn.",
+      "audio_dialogue": "8-5.mp3",
+      "audio_vocab": "8-6.mp3",
+      "questions": [
+        {
+          "q_cn": "以前杨同乐和很多年轻人有什么共同的想法？",
+          "q_vn": "Trước đây Dương Đồng Lạc và nhiều người trẻ có suy nghĩ chung gì?",
+          "a_cn": "他们都觉得自己年轻，就应该多学多干、积累经验。",
+          "a_vn": "Họ đều nghĩ mình còn trẻ, nên phải học nhiều làm nhiều, tích lũy kinh nghiệm."
+        },
+        {
+          "q_cn": "因为工作紧张、经常加班熬夜，结果带来了什么问题？",
+          "q_vn": "Vì công việc căng thẳng, thường xuyên tăng ca thức khuya đã dẫn đến vấn đề gì?",
+          "a_cn": "结果工作效率下降，健康也受到了影响。",
+          "a_vn": "Kết quả là hiệu suất làm việc giảm xuống, sức khỏe cũng bị ảnh hưởng."
+        },
+        {
+          "q_cn": "现在越来越多人认识到什么道理？杨同乐是怎样放松自己的？",
+          "q_vn": "Hiện nay ngày càng nhiều người nhận ra điều gì? Dương Đồng Lạc thư giãn bản thân bằng cách nào?",
+          "a_cn": "他们认识到休息好了再工作，效率更高；杨同乐周末常和朋友去郊区游玩，或者在家安安静静地看书。",
+          "a_vn": "Họ nhận ra nghỉ ngơi đầy đủ rồi mới làm việc sẽ có hiệu suất cao hơn; Dương Đồng Lạc cuối tuần thường cùng bạn bè đi chơi ngoại ô, hoặc ở nhà yên tĩnh đọc sách."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "一到周末，很多人都喜欢外出游玩。你一般去哪里呢？我生活在中国的首都——北京。在北京，周末的时候，有人会在市区公园走走，看看眼前的美景；有人喜欢去参观长城、故宫等有名的景点，放松心情的同时，也能了解历史文化。北京交通很方便，所以我和家人更爱乘坐公交车去郊区，偶尔也会自己开车。郊区有山有水，还有很多农家乐，吃、玩、住都十分方便。在我看来，不管去哪里玩，实际上都是为了放松。也可以说，只要能放松，去哪儿都合适。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Cứ đến cuối tuần là rất nhiều người thích ra ngoài đi chơi. Bạn thường đi đâu nhỉ? Tôi sống ở thủ đô của Trung Quốc — Bắc Kinh. Ở Bắc Kinh, vào cuối tuần, có người đi dạo ở công viên trong khu nội thành, ngắm nhìn cảnh đẹp trước mắt; có người thích đi tham quan các điểm du lịch nổi tiếng như Vạn Lý Trường Thành, Cố Cung, vừa thư giãn tâm trạng vừa có thể tìm hiểu lịch sử văn hóa. Giao thông ở Bắc Kinh rất thuận tiện, nên tôi và gia đình thích đi xe buýt ra ngoại ô hơn, thỉnh thoảng cũng tự lái xe. Vùng ngoại ô có núi có sông, còn có rất nhiều nhà nghỉ dưỡng kiểu nông trại, ăn, chơi, ở đều rất thuận tiện. Theo tôi, bất kể đi chơi ở đâu, thực chất đều là để thư giãn. Cũng có thể nói, chỉ cần có thể thư giãn được thì đi đâu cũng thích hợp.",
+      "audio_dialogue": "8-7.mp3",
+      "audio_vocab": "8-8.mp3",
+      "questions": [
+        {
+          "q_cn": "北京的人周末在市区公园和去参观长城、故宫分别能获得什么？",
+          "q_vn": "Người Bắc Kinh dạo công viên trong nội thành và đi tham quan Trường Thành, Cố Cung cuối tuần có thể nhận được điều gì?",
+          "a_cn": "在市区公园能看到眼前的美景，去参观长城、故宫能放松心情，同时了解历史文化。",
+          "a_vn": "Ở công viên nội thành có thể ngắm cảnh đẹp trước mắt, đi tham quan Trường Thành, Cố Cung có thể thư giãn tâm trạng, đồng thời tìm hiểu lịch sử văn hóa."
+        },
+        {
+          "q_cn": "作者和家人去郊区常用什么交通方式？为什么？",
+          "q_vn": "Tác giả và gia đình thường dùng phương tiện gì để đi ngoại ô? Vì sao?",
+          "a_cn": "他们更爱乘坐公交车去郊区，偶尔也会自己开车，因为北京交通很方便。",
+          "a_vn": "Họ thích đi xe buýt ra ngoại ô hơn, thỉnh thoảng cũng tự lái xe, vì giao thông ở Bắc Kinh rất thuận tiện."
+        },
+        {
+          "q_cn": "作者认为不管去哪里玩，实际上是为了什么？",
+          "q_vn": "Tác giả cho rằng bất kể đi chơi ở đâu, thực chất là để làm gì?",
+          "a_cn": "他认为不管去哪里玩，实际上都是为了放松，只要能放松，去哪儿都合适。",
+          "a_vn": "Anh cho rằng bất kể đi chơi ở đâu, thực chất đều là để thư giãn, chỉ cần có thể thư giãn được thì đi đâu cũng thích hợp."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+  "vocab": [
+    {
+      "hanzi": "会议",
+      "pinyin": "huìyì",
+      "pos": "dt.",
+      "vn": "cuộc họp, hội nghị",
+      "examples": [
+        {
+          "cn": "明天上午有一个重要会议。",
+          "pinyin": "Míngtiān shàngwǔ yǒu yí ge zhòngyào huìyì.",
+          "vn": "Sáng mai có một cuộc họp quan trọng."
+        },
+        {
+          "cn": "会议还没开始。",
+          "pinyin": "Huìyì hái méi kāishǐ.",
+          "vn": "Cuộc họp vẫn chưa bắt đầu."
+        },
+        {
+          "cn": "他因为开会议迟到了。",
+          "pinyin": "Tā yīnwèi kāi huìyì chídào le.",
+          "vn": "Anh ấy đến muộn vì phải họp."
+        }
+      ]
+    },
+    {
+      "hanzi": "经理",
+      "pinyin": "jīnglǐ",
+      "pos": "dt.",
+      "vn": "giám đốc, quản lý",
+      "examples": [
+        {
+          "cn": "我们公司的经理很年轻。",
+          "pinyin": "Wǒmen gōngsī de jīnglǐ hěn niánqīng.",
+          "vn": "Giám đốc công ty chúng tôi còn rất trẻ."
+        },
+        {
+          "cn": "经理叫我去他办公室一下。",
+          "pinyin": "Jīnglǐ jiào wǒ qù tā bàngōngshì yíxià.",
+          "vn": "Giám đốc gọi tôi đến văn phòng của ông ấy một chút."
+        },
+        {
+          "cn": "这件事要问一下经理。",
+          "pinyin": "Zhè jiàn shì yào wèn yíxià jīnglǐ.",
+          "vn": "Việc này phải hỏi giám đốc một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "开会",
+      "pinyin": "kāihuì",
+      "pos": "dgt.",
+      "vn": "họp, mở cuộc họp",
+      "examples": [
+        {
+          "cn": "他正在开会，不能接电话。",
+          "pinyin": "Tā zhèngzài kāihuì, bù néng jiē diànhuà.",
+          "vn": "Anh ấy đang họp nên không nghe điện thoại được."
+        },
+        {
+          "cn": "我们明天下午开会。",
+          "pinyin": "Wǒmen míngtiān xiàwǔ kāihuì.",
+          "vn": "Chiều mai chúng tôi họp."
+        },
+        {
+          "cn": "老板叫大家九点开会。",
+          "pinyin": "Lǎobǎn jiào dàjiā jiǔ diǎn kāihuì.",
+          "vn": "Sếp bảo mọi người chín giờ họp."
+        }
+      ]
+    },
+    {
+      "hanzi": "后天",
+      "pinyin": "hòutiān",
+      "pos": "dt.",
+      "vn": "ngày kia",
+      "examples": [
+        {
+          "cn": "后天是我的生日。",
+          "pinyin": "Hòutiān shì wǒ de shēngrì.",
+          "vn": "Ngày kia là sinh nhật của tôi."
+        },
+        {
+          "cn": "我们后天出发去北京。",
+          "pinyin": "Wǒmen hòutiān chūfā qù Běijīng.",
+          "vn": "Ngày kia chúng tôi xuất phát đi Bắc Kinh."
+        },
+        {
+          "cn": "后天有一个重要的考试。",
+          "pinyin": "Hòutiān yǒu yí ge zhòngyào de kǎoshì.",
+          "vn": "Ngày kia có một kỳ thi quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "地点",
+      "pinyin": "dìdiǎn",
+      "pos": "dt.",
+      "vn": "địa điểm",
+      "examples": [
+        {
+          "cn": "会议的地点改了。",
+          "pinyin": "Huìyì de dìdiǎn gǎi le.",
+          "vn": "Địa điểm họp đã thay đổi."
+        },
+        {
+          "cn": "请告诉我见面的地点。",
+          "pinyin": "Qǐng gàosu wǒ jiànmiàn de dìdiǎn.",
+          "vn": "Làm ơn cho tôi biết địa điểm gặp mặt."
+        },
+        {
+          "cn": "这个地点很难找。",
+          "pinyin": "Zhège dìdiǎn hěn nán zhǎo.",
+          "vn": "Địa điểm này rất khó tìm."
+        }
+      ]
+    },
+    {
+      "hanzi": "室",
+      "pinyin": "shì",
+      "pos": "dt.",
+      "vn": "phòng",
+      "examples": [
+        {
+          "cn": "办公室的灯坏了。",
+          "pinyin": "Bàngōngshì de dēng huài le.",
+          "vn": "Đèn văn phòng bị hỏng rồi."
+        },
+        {
+          "cn": "他在教室里写作业。",
+          "pinyin": "Tā zài jiàoshì li xiě zuòyè.",
+          "vn": "Anh ấy đang làm bài tập trong phòng học."
+        },
+        {
+          "cn": "这是会议室。",
+          "pinyin": "Zhè shì huìyìshì.",
+          "vn": "Đây là phòng họp."
+        }
+      ]
+    },
+    {
+      "hanzi": "发",
+      "pinyin": "fā",
+      "pos": "dgt.",
+      "vn": "gửi, phát",
+      "examples": [
+        {
+          "cn": "我给你发了一封邮件。",
+          "pinyin": "Wǒ gěi nǐ fāle yì fēng yóujiàn.",
+          "vn": "Tôi đã gửi cho bạn một email."
+        },
+        {
+          "cn": "请把文件发给我。",
+          "pinyin": "Qǐng bǎ wénjiàn fā gěi wǒ.",
+          "vn": "Làm ơn gửi tài liệu cho tôi."
+        },
+        {
+          "cn": "他发了一条消息给我。",
+          "pinyin": "Tā fāle yì tiáo xiāoxi gěi wǒ.",
+          "vn": "Anh ấy gửi cho tôi một tin nhắn."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔记本（电脑）",
+      "pinyin": "bǐjìběn (diànnǎo)",
+      "pos": "dt.",
+      "vn": "máy tính xách tay",
+      "examples": [
+        {
+          "cn": "我的笔记本电脑坏了。",
+          "pinyin": "Wǒ de bǐjìběn diànnǎo huài le.",
+          "vn": "Máy tính xách tay của tôi bị hỏng rồi."
+        },
+        {
+          "cn": "他每天都带着笔记本电脑上班。",
+          "pinyin": "Tā měitiān dōu dàizhe bǐjìběn diànnǎo shàngbān.",
+          "vn": "Hằng ngày anh ấy đều mang laptop đi làm."
+        },
+        {
+          "cn": "这台笔记本电脑很轻。",
+          "pinyin": "Zhè tái bǐjìběn diànnǎo hěn qīng.",
+          "vn": "Chiếc laptop này rất nhẹ."
+        }
+      ]
+    },
+    {
+      "hanzi": "或者",
+      "pinyin": "huòzhě",
+      "pos": "liên.",
+      "vn": "hoặc, hoặc là",
+      "examples": [
+        {
+          "cn": "你可以喝茶或者咖啡。",
+          "pinyin": "Nǐ kěyǐ hē chá huòzhě kāfēi.",
+          "vn": "Bạn có thể uống trà hoặc cà phê."
+        },
+        {
+          "cn": "我们明天或者后天去看电影。",
+          "pinyin": "Wǒmen míngtiān huòzhě hòutiān qù kàn diànyǐng.",
+          "vn": "Mai hoặc ngày kia chúng ta đi xem phim."
+        },
+        {
+          "cn": "你打电话或者发短信都可以。",
+          "pinyin": "Nǐ dǎ diànhuà huòzhě fā duǎnxìn dōu kěyǐ.",
+          "vn": "Bạn gọi điện hoặc nhắn tin đều được."
+        }
+      ]
+    },
+    {
+      "hanzi": "声音",
+      "pinyin": "shēngyīn",
+      "pos": "dt.",
+      "vn": "âm thanh",
+      "examples": [
+        {
+          "cn": "外面的声音太吵了。",
+          "pinyin": "Wàimiàn de shēngyīn tài chǎo le.",
+          "vn": "Tiếng ồn bên ngoài ồn quá."
+        },
+        {
+          "cn": "她的声音很好听。",
+          "pinyin": "Tā de shēngyīn hěn hǎotīng.",
+          "vn": "Giọng nói của cô ấy rất hay."
+        },
+        {
+          "cn": "请把声音开大一点。",
+          "pinyin": "Qǐng bǎ shēngyīn kāi dà yìdiǎn.",
+          "vn": "Làm ơn mở âm thanh to hơn một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "看来",
+      "pinyin": "kànlái",
+      "pos": "dgt.",
+      "vn": "có vẻ như, xem ra",
+      "examples": [
+        {
+          "cn": "看来他今天不会来了。",
+          "pinyin": "Kànlái tā jīntiān bú huì lái le.",
+          "vn": "Xem ra hôm nay anh ấy sẽ không đến."
+        },
+        {
+          "cn": "看来外面下雨了。",
+          "pinyin": "Kànlái wàimiàn xiàyǔ le.",
+          "vn": "Xem ra bên ngoài trời mưa rồi."
+        },
+        {
+          "cn": "看来这件事没那么简单。",
+          "pinyin": "Kànlái zhè jiàn shì méi nàme jiǎndān.",
+          "vn": "Xem ra việc này không đơn giản như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "pos": "dt.",
+      "vn": "cách, biện pháp",
+      "examples": [
+        {
+          "cn": "我们得想个办法解决这个问题。",
+          "pinyin": "Wǒmen děi xiǎng ge bànfǎ jiějué zhège wèntí.",
+          "vn": "Chúng ta phải nghĩ cách giải quyết vấn đề này."
+        },
+        {
+          "cn": "这个办法不错。",
+          "pinyin": "Zhège bànfǎ búcuò.",
+          "vn": "Cách này khá hay đấy."
+        },
+        {
+          "cn": "他总是有很多办法。",
+          "pinyin": "Tā zǒngshì yǒu hěn duō bànfǎ.",
+          "vn": "Anh ấy lúc nào cũng có nhiều cách."
+        }
+      ]
+    },
+    {
+      "hanzi": "解决",
+      "pinyin": "jiějué",
+      "pos": "dgt.",
+      "vn": "giải quyết",
+      "examples": [
+        {
+          "cn": "这个问题已经解决了。",
+          "pinyin": "Zhège wèntí yǐjīng jiějué le.",
+          "vn": "Vấn đề này đã được giải quyết rồi."
+        },
+        {
+          "cn": "我们一起想办法解决困难。",
+          "pinyin": "Wǒmen yìqǐ xiǎng bànfǎ jiějué kùnnan.",
+          "vn": "Chúng ta cùng nghĩ cách giải quyết khó khăn."
+        },
+        {
+          "cn": "这件事不好解决。",
+          "pinyin": "Zhè jiàn shì bù hǎo jiějué.",
+          "vn": "Việc này không dễ giải quyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "只能",
+      "pinyin": "zhǐ néng",
+      "pos": "",
+      "vn": "chỉ có thể",
+      "examples": [
+        {
+          "cn": "现在下雨了，我们只能待在家里。",
+          "pinyin": "Xiànzài xiàyǔ le, wǒmen zhǐ néng dāi zài jiā li.",
+          "vn": "Bây giờ trời mưa rồi, chúng tôi chỉ có thể ở nhà."
+        },
+        {
+          "cn": "票已经卖完了，我们只能明天再来。",
+          "pinyin": "Piào yǐjīng màiwán le, wǒmen zhǐ néng míngtiān zài lái.",
+          "vn": "Vé đã bán hết rồi, chúng tôi chỉ có thể mai đến lại."
+        },
+        {
+          "cn": "他只能说一点点英语。",
+          "pinyin": "Tā zhǐ néng shuō yìdiǎndiǎn Yīngyǔ.",
+          "vn": "Anh ấy chỉ có thể nói một chút tiếng Anh."
+        }
+      ]
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "pos": "đt.",
+      "vn": "người khác",
+      "examples": [
+        {
+          "cn": "不要总是和别人比较。",
+          "pinyin": "Búyào zǒngshì hé biérén bǐjiào.",
+          "vn": "Đừng luôn so sánh mình với người khác."
+        },
+        {
+          "cn": "这是别人的东西，不是我的。",
+          "pinyin": "Zhè shì biérén de dōngxi, bú shì wǒ de.",
+          "vn": "Đây là đồ của người khác, không phải của tôi."
+        },
+        {
+          "cn": "他很关心别人的感受。",
+          "pinyin": "Tā hěn guānxīn biérén de gǎnshòu.",
+          "vn": "Anh ấy rất quan tâm đến cảm nhận của người khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "请假",
+      "pinyin": "qǐngjià",
+      "pos": "dgt.",
+      "vn": "xin nghỉ phép",
+      "examples": [
+        {
+          "cn": "我今天身体不舒服，想请假。",
+          "pinyin": "Wǒ jīntiān shēntǐ bù shūfu, xiǎng qǐngjià.",
+          "vn": "Hôm nay tôi không khỏe, muốn xin nghỉ phép."
+        },
+        {
+          "cn": "他向老板请了三天假。",
+          "pinyin": "Tā xiàng lǎobǎn qǐngle sān tiān jià.",
+          "vn": "Anh ấy đã xin sếp nghỉ phép ba ngày."
+        },
+        {
+          "cn": "你可以帮我向老师请假吗？",
+          "pinyin": "Nǐ kěyǐ bāng wǒ xiàng lǎoshī qǐngjià ma?",
+          "vn": "Bạn có thể giúp tôi xin nghỉ với thầy giáo không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "pos": "dt.",
+      "vn": "đồng nghiệp",
+      "examples": [
+        {
+          "cn": "他是我的同事。",
+          "pinyin": "Tā shì wǒ de tóngshì.",
+          "vn": "Anh ấy là đồng nghiệp của tôi."
+        },
+        {
+          "cn": "我和同事一起吃午饭。",
+          "pinyin": "Wǒ hé tóngshì yìqǐ chī wǔfàn.",
+          "vn": "Tôi ăn trưa cùng đồng nghiệp."
+        },
+        {
+          "cn": "我们同事之间关系很好。",
+          "pinyin": "Wǒmen tóngshì zhī jiān guānxì hěn hǎo.",
+          "vn": "Quan hệ giữa các đồng nghiệp của chúng tôi rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "休假",
+      "pinyin": "xiūjià",
+      "pos": "dgt.",
+      "vn": "nghỉ phép, nghỉ mát",
+      "examples": [
+        {
+          "cn": "他下周要去休假。",
+          "pinyin": "Tā xià zhōu yào qù xiūjià.",
+          "vn": "Tuần sau anh ấy sẽ đi nghỉ phép."
+        },
+        {
+          "cn": "我打算休假的时候去旅游。",
+          "pinyin": "Wǒ dǎsuàn xiūjià de shíhou qù lǚyóu.",
+          "vn": "Tôi định đi du lịch khi nghỉ phép."
+        },
+        {
+          "cn": "经理最近在休假。",
+          "pinyin": "Jīnglǐ zuìjìn zài xiūjià.",
+          "vn": "Gần đây giám đốc đang nghỉ phép."
+        }
+      ]
+    },
+    {
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "pos": "dgt.",
+      "vn": "sợ, e ngại",
+      "examples": [
+        {
+          "cn": "我有点怕黑。",
+          "pinyin": "Wǒ yǒudiǎn pà hēi.",
+          "vn": "Tôi hơi sợ bóng tối."
+        },
+        {
+          "cn": "她怕一个人在家。",
+          "pinyin": "Tā pà yí ge rén zài jiā.",
+          "vn": "Cô ấy sợ ở nhà một mình."
+        },
+        {
+          "cn": "别怕，有我在呢。",
+          "pinyin": "Bié pà, yǒu wǒ zài ne.",
+          "vn": "Đừng sợ, có tôi ở đây mà."
+        }
+      ]
+    },
+    {
+      "hanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "pos": "dt.",
+      "vn": "hộp thư điện tử, email",
+      "examples": [
+        {
+          "cn": "请把文件发到我的邮箱。",
+          "pinyin": "Qǐng bǎ wénjiàn fā dào wǒ de yóuxiāng.",
+          "vn": "Làm ơn gửi tài liệu vào hộp thư của tôi."
+        },
+        {
+          "cn": "我的邮箱里有很多邮件。",
+          "pinyin": "Wǒ de yóuxiāng li yǒu hěn duō yóujiàn.",
+          "vn": "Hộp thư của tôi có rất nhiều email."
+        },
+        {
+          "cn": "你能告诉我你的邮箱地址吗？",
+          "pinyin": "Nǐ néng gàosu wǒ nǐ de yóuxiāng dìzhǐ ma?",
+          "vn": "Bạn có thể cho tôi biết địa chỉ email của bạn không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "老张",
+      "pinyin": "Lǎo Zhāng",
+      "pos": "danh từ riêng",
+      "vn": "Lão Trương (tên người)",
+      "examples": [
+        {
+          "cn": "老张今天没来上班。",
+          "pinyin": "Lǎo Zhāng jīntiān méi lái shàngbān.",
+          "vn": "Hôm nay Lão Trương không đi làm."
+        },
+        {
+          "cn": "这是老张的办公室。",
+          "pinyin": "Zhè shì Lǎo Zhāng de bàngōngshì.",
+          "vn": "Đây là văn phòng của Lão Trương."
+        },
+        {
+          "cn": "老张，好久不见！",
+          "pinyin": "Lǎo Zhāng, hǎojiǔ bújiàn!",
+          "vn": "Lão Trương, lâu rồi không gặp!"
+        }
+      ]
+    },
+    {
+      "hanzi": "愿意",
+      "pinyin": "yuànyì",
+      "pos": "đtnn.",
+      "vn": "sẵn lòng, đồng ý",
+      "examples": [
+        {
+          "cn": "我愿意帮你的忙。",
+          "pinyin": "Wǒ yuànyì bāng nǐ de máng.",
+          "vn": "Tôi sẵn lòng giúp đỡ bạn."
+        },
+        {
+          "cn": "他不愿意参加这次活动。",
+          "pinyin": "Tā bú yuànyì cānjiā zhè cì huódòng.",
+          "vn": "Anh ấy không muốn tham gia hoạt động lần này."
+        },
+        {
+          "cn": "你愿意跟我一起去吗？",
+          "pinyin": "Nǐ yuànyì gēn wǒ yìqǐ qù ma?",
+          "vn": "Bạn có sẵn lòng đi cùng tôi không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "城市",
+      "pinyin": "chéngshì",
+      "pos": "dt.",
+      "vn": "thành phố",
+      "examples": [
+        {
+          "cn": "这是一座很美的城市。",
+          "pinyin": "Zhè shì yí zuò hěn měi de chéngshì.",
+          "vn": "Đây là một thành phố rất đẹp."
+        },
+        {
+          "cn": "我喜欢大城市的生活。",
+          "pinyin": "Wǒ xǐhuan dà chéngshì de shēnghuó.",
+          "vn": "Tôi thích cuộc sống ở thành phố lớn."
+        },
+        {
+          "cn": "他从一个小城市搬到了北京。",
+          "pinyin": "Tā cóng yí ge xiǎo chéngshì bāndàole Běijīng.",
+          "vn": "Anh ấy đã chuyển từ một thành phố nhỏ đến Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "离开",
+      "pinyin": "líkāi",
+      "pos": "dgt.",
+      "vn": "rời khỏi, rời xa",
+      "examples": [
+        {
+          "cn": "他昨天离开了这座城市。",
+          "pinyin": "Tā zuótiān líkāile zhè zuò chéngshì.",
+          "vn": "Hôm qua anh ấy đã rời khỏi thành phố này."
+        },
+        {
+          "cn": "请不要离开这里。",
+          "pinyin": "Qǐng búyào líkāi zhèlǐ.",
+          "vn": "Làm ơn đừng rời khỏi đây."
+        },
+        {
+          "cn": "她很舍不得离开家人。",
+          "pinyin": "Tā hěn shěbudé líkāi jiārén.",
+          "vn": "Cô ấy rất không nỡ rời xa người nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "pos": "dt.",
+      "vn": "cơ hội",
+      "examples": [
+        {
+          "cn": "这是一个很好的机会。",
+          "pinyin": "Zhè shì yí ge hěn hǎo de jīhuì.",
+          "vn": "Đây là một cơ hội rất tốt."
+        },
+        {
+          "cn": "我没有机会跟他说话。",
+          "pinyin": "Wǒ méiyǒu jīhuì gēn tā shuōhuà.",
+          "vn": "Tôi không có cơ hội nói chuyện với anh ấy."
+        },
+        {
+          "cn": "不要错过这次机会。",
+          "pinyin": "Búyào cuòguò zhè cì jīhuì.",
+          "vn": "Đừng bỏ lỡ cơ hội lần này."
+        }
+      ]
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "pos": "dt./dgt.",
+      "vn": "cuộc sống; sống",
+      "examples": [
+        {
+          "cn": "他的生活很简单。",
+          "pinyin": "Tā de shēnghuó hěn jiǎndān.",
+          "vn": "Cuộc sống của anh ấy rất đơn giản."
+        },
+        {
+          "cn": "我们的生活越来越好了。",
+          "pinyin": "Wǒmen de shēnghuó yuèláiyuè hǎo le.",
+          "vn": "Cuộc sống của chúng tôi ngày càng tốt hơn."
+        },
+        {
+          "cn": "她喜欢这里的生活。",
+          "pinyin": "Tā xǐhuan zhèlǐ de shēnghuó.",
+          "vn": "Cô ấy thích cuộc sống ở đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "pos": "giới.",
+      "vn": "vì, cho",
+      "examples": [
+        {
+          "cn": "他为我们准备了晚饭。",
+          "pinyin": "Tā wèi wǒmen zhǔnbèile wǎnfàn.",
+          "vn": "Anh ấy đã chuẩn bị bữa tối cho chúng tôi."
+        },
+        {
+          "cn": "大家都为她高兴。",
+          "pinyin": "Dàjiā dōu wèi tā gāoxìng.",
+          "vn": "Mọi người đều vui mừng cho cô ấy."
+        },
+        {
+          "cn": "老师为学生们操心。",
+          "pinyin": "Lǎoshī wèi xuéshengmen cāoxīn.",
+          "vn": "Thầy giáo lo lắng cho các học sinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "或",
+      "pinyin": "huò",
+      "pos": "liên.",
+      "vn": "hoặc",
+      "examples": [
+        {
+          "cn": "你可以坐车或走路去。",
+          "pinyin": "Nǐ kěyǐ zuòchē huò zǒulù qù.",
+          "vn": "Bạn có thể đi xe hoặc đi bộ đến."
+        },
+        {
+          "cn": "明天或后天都可以。",
+          "pinyin": "Míngtiān huò hòutiān dōu kěyǐ.",
+          "vn": "Mai hoặc ngày kia đều được."
+        },
+        {
+          "cn": "他喜欢喝茶或咖啡。",
+          "pinyin": "Tā xǐhuan hē chá huò kāfēi.",
+          "vn": "Anh ấy thích uống trà hoặc cà phê."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "\"还是\" và \"或者\" (So sánh cách dùng \"还是\" và \"或者\")",
+      "explanation_vn": "\"还是\" thường dùng trong câu nghi vấn, đưa ra hai hoặc nhiều lựa chọn, yêu cầu người nghe chọn một trong số đó. \"或者\" chủ yếu dùng trong câu trần thuật, không dùng trong câu nghi vấn. Công thức: 还是: A+还是+B? → dùng trong câu hỏi lựa chọn \"A hay B?\"; 或者: A+或者+B(+都可以) → dùng trong câu trần thuật \"A hoặc B\". Lưu ý: câu hỏi lựa chọn không thêm 吗, có thể dùng 是......还是...... hoặc A、B还是C; với 或者, có thể thêm 都可以/都行.",
+      "examples": [
+        {
+          "cn": "我们用会议室的电脑还是自己的笔记本电脑？",
+          "pinyin": "Wǒmen yòng huìyìshì de diànnǎo háishi zìjǐ de bǐjìběn diànnǎo?",
+          "vn": "Chúng ta dùng máy tính của phòng họp hay máy tính xách tay của riêng mình?"
+        },
+        {
+          "cn": "我们今天去、明天去还是后天去？",
+          "pinyin": "Wǒmen jīntiān qù, míngtiān qù háishi hòutiān qù?",
+          "vn": "Chúng ta đi hôm nay, ngày mai hay ngày kia?"
+        },
+        {
+          "cn": "会议室的电脑或者自己的电脑都可以。",
+          "pinyin": "Huìyìshì de diànnǎo huòzhě zìjǐ de diànnǎo dōu kěyǐ.",
+          "vn": "Máy tính của phòng họp hoặc máy tính của riêng mình đều được."
+        },
+        {
+          "cn": "你可以坐地铁或者打车去学校。",
+          "pinyin": "Nǐ kěyǐ zuò dìtiě huòzhě dǎchē qù xuéxiào.",
+          "vn": "Bạn có thể đi tàu điện ngầm hoặc gọi taxi đến trường."
+        }
+      ]
+    },
+    {
+      "title": "Cụm từ cố định \"看来\"",
+      "explanation_vn": "Cụm từ cố định \"看来\" đứng trước một kết luận, biểu thị người nói đưa ra phân tích hoặc suy đoán về tình huống hiện tại thông qua quan sát, suy nghĩ. Công thức: Tình hình/căn cứ, 看来 + phán đoán. Lưu ý: mở đầu một phán đoán rút ra từ tình hình đã thấy; vế trước thường nêu căn cứ; đặt 看来 đầu câu hoặc đầu vế phán đoán; chỉ dùng để suy đoán khi điều nói ra còn chưa chắc chắn.",
+      "examples": [
+        {
+          "cn": "看来我没办法解决这个问题。",
+          "pinyin": "Kànlái wǒ méi bànfǎ jiějué zhège wèntí.",
+          "vn": "Có vẻ như tôi không có cách nào giải quyết vấn đề này."
+        },
+        {
+          "cn": "这么晚了，看来他今天不会来了。",
+          "pinyin": "Zhème wǎn le, kànlái tā jīntiān bú huì lái le.",
+          "vn": "Muộn thế này rồi, xem ra hôm nay anh ấy sẽ không đến nữa."
+        },
+        {
+          "cn": "电梯坏了，看来咱们只能走下去了。",
+          "pinyin": "Diàntī huài le, kànlái zánmen zhǐ néng zǒu xiàqù le.",
+          "vn": "Thang máy hỏng rồi, xem ra chúng ta chỉ có thể đi bộ xuống rồi."
+        },
+        {
+          "cn": "天这么黑，看来要下雨了。",
+          "pinyin": "Tiān zhème hēi, kànlái yào xià yǔ le.",
+          "vn": "Trời tối thế này, xem ra sắp mưa rồi."
+        }
+      ]
+    },
+    {
+      "title": "Câu chữ \"把\" (3)",
+      "explanation_vn": "Câu chữ \"把\" biểu thị một hành động tác động lên người hoặc vật xác định, tạo ra một kết quả nào đó. Cấu trúc cơ bản: \"Chủ ngữ + 把 + Tân ngữ + Động từ + Bổ ngữ kết quả\". Công thức: CN + 把 + TN + ĐT + BN kết quả (+了) → nêu kết quả của hành động (xong, sạch, tốt...). Lưu ý: tân ngữ phải xác định; đặt 没 trước 把 khi phủ định việc chưa xảy ra hoặc chưa xong; việc đã xảy ra có thể có 了; bổ ngữ kết quả thường gặp 完、好、干净、清楚、懂、会、对.",
+      "examples": [
+        {
+          "cn": "我跟您一起把这些工作做完。",
+          "pinyin": "Wǒ gēn nín yìqǐ bǎ zhèxiē gōngzuò zuò wán.",
+          "vn": "Tôi sẽ cùng ông/bà làm xong những công việc này."
+        },
+        {
+          "cn": "妈妈把衣服洗干净了。",
+          "pinyin": "Māma bǎ yīfu xǐ gānjìng le.",
+          "vn": "Mẹ đã giặt sạch quần áo."
+        },
+        {
+          "cn": "他还没把笔记本电脑接好呢。",
+          "pinyin": "Tā hái méi bǎ bǐjìběn diànnǎo jiē hǎo ne.",
+          "vn": "Anh ấy vẫn chưa kết nối xong máy tính xách tay."
+        }
+      ]
+    },
+    {
+      "title": "Cấu trúc cố định \"对……来说\"",
+      "explanation_vn": "Cấu trúc cố định \"对……来说\" (đối với... mà nói) chỉ rõ đối tượng mà quan điểm, cảm nhận hoặc tình huống được nêu ra hướng tới. Công thức: 对 + người/nhóm người + 来说, nhận định. Lưu ý: nhận định này đúng với đối tượng đó: \"đối với... mà nói\"; cả cụm có thể đứng đầu câu hoặc sau chủ ngữ; giữ đủ 来说 để nêu nhận định từ lập trường của người/nhóm người đó.",
+      "examples": [
+        {
+          "cn": "对我来说，生活也很重要，我不愿意为工作或学习离开家人。",
+          "pinyin": "Duì wǒ lái shuō, shēnghuó yě hěn zhòngyào, wǒ bú yuànyì wèi gōngzuò huò xuéxí líkāi jiārén.",
+          "vn": "Đối với tôi, cuộc sống cũng rất quan trọng, tôi không muốn vì công việc hay học tập mà xa người nhà."
+        },
+        {
+          "cn": "对她来说，学习汉语很有意思。",
+          "pinyin": "Duì tā lái shuō, xuéxí Hànyǔ hěn yǒuyìsi.",
+          "vn": "Đối với cô ấy, học tiếng Trung rất thú vị."
+        },
+        {
+          "cn": "对孩子来说，玩也是一种学习。",
+          "pinyin": "Duì háizi lái shuō, wán yě shì yì zhǒng xuéxí.",
+          "vn": "Đối với trẻ con, chơi cũng là một cách học."
+        },
+        {
+          "cn": "这个问题对我来说太难了。",
+          "pinyin": "Zhège wèntí duì wǒ lái shuō tài nán le.",
+          "vn": "Vấn đề này đối với tôi quá khó."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "会议下午几点开始？",
+          "pinyin": "Huìyì xiàwǔ jǐ diǎn kāishǐ?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "今天下午经理不在，不开会了。",
+          "pinyin": "Jīntiān xiàwǔ jīnglǐ bú zài, bù kāihuì le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那什么时候开会？",
+          "pinyin": "Nà shénme shíhou kāihuì?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "后天上午十点，会议地点换到第一会议室。我正要给大家发邮件。",
+          "pinyin": "Hòutiān shàngwǔ shí diǎn, huìyì dìdiǎn huàn dào dì yī huìyìshì. Wǒ zhèng yào gěi dàjiā fā yóujiàn."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "开会的时候，我们用会议室的电脑还是自己的笔记本电脑？",
+          "pinyin": "Kāihuì de shíhou, wǒmen yòng huìyìshì de diànnǎo háishi zìjǐ de bǐjìběn diànnǎo?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "会议室的电脑或者自己的电脑都可以。",
+          "pinyin": "Huìyìshì de diànnǎo huòzhě zìjǐ de diànnǎo dōu kěyǐ."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那到时候咱们早点儿过去，你帮我把电脑接好吧。",
+          "pinyin": "Nà dào shíhou zánmen zǎo diǎnr guòqù, nǐ bāng wǒ bǎ diànnǎo jiē hǎo ba."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Mấy giờ chiều nay bắt đầu họp?\nDương Đồng Nhạc: Chiều nay giám đốc không có mặt, nên không họp nữa.\nVương Nhất Tuyết: Vậy bao giờ thì họp?\nDương Đồng Nhạc: Mười giờ sáng ngày kia, địa điểm họp đổi sang phòng họp số 1. Tôi đang định gửi email cho mọi người.\nVương Nhất Tuyết: Lúc họp, chúng ta dùng máy tính của phòng họp hay máy tính xách tay của mình?\nDương Đồng Nhạc: Dùng máy tính của phòng họp hay máy tính của mình đều được.\nVương Nhất Tuyết: Vậy lúc đó chúng ta đến sớm một chút, anh giúp tôi cài đặt máy tính nhé.",
+      "audio_dialogue": "11-1.mp3",
+      "audio_vocab": "11-2.mp3",
+      "questions": [
+        {
+          "q_cn": "今天下午为什么不开会了？",
+          "q_vn": "Tại sao chiều nay không họp nữa?",
+          "a_cn": "因为今天下午经理不在，所以不开会了。",
+          "a_vn": "Vì chiều nay giám đốc không có mặt nên không họp nữa."
+        },
+        {
+          "q_cn": "会议改到什么时候、什么地方开？",
+          "q_vn": "Cuộc họp được đổi sang lúc nào và ở đâu?",
+          "a_cn": "会议改到后天上午十点，地点换到第一会议室。",
+          "a_vn": "Cuộc họp được đổi sang mười giờ sáng ngày kia, địa điểm đổi sang phòng họp số 1."
+        },
+        {
+          "q_cn": "开会的时候可以用什么电脑？",
+          "q_vn": "Lúc họp có thể dùng máy tính nào?",
+          "a_cn": "会议室的电脑或者自己的笔记本电脑都可以。",
+          "a_vn": "Dùng máy tính của phòng họp hoặc máy tính xách tay của mình đều được."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "电脑接好了吗？",
+          "pinyin": "Diànnǎo jiē hǎo le ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "已经接好了，您开机看看有没有问题。",
+          "pinyin": "Yǐjīng jiē hǎo le, nín kāijī kànkan yǒu méiyǒu wèntí."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "现在什么都看不见。",
+          "pinyin": "Xiànzài shénme dōu kàn bu jiàn."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我检查一下哪里出问题了……您再试一下。",
+          "pinyin": "Wǒ jiǎnchá yíxià nǎlǐ chū wèntí le... nín zài shì yíxià."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "看见了，但是听不见声音。",
+          "pinyin": "Kànjiàn le, dànshì tīng bu jiàn shēngyīn."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "现在呢？",
+          "pinyin": "Xiànzài ne?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "听得见声音，但是声音有点儿小，听不清楚。",
+          "pinyin": "Tīng de jiàn shēngyīn, dànshì shēngyīn yǒudiǎnr xiǎo, tīng bu qīngchu."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "看来我没办法解决这个问题，只能找别人来帮帮忙了。",
+          "pinyin": "Kànlái wǒ méi bànfǎ jiějué zhège wèntí, zhǐ néng zhǎo biérén lái bāngbangmáng le."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Máy tính đã kết nối xong chưa?\nDương Đồng Nhạc: Kết nối xong rồi, chị mở máy xem có vấn đề gì không.\nVương Nhất Tuyết: Bây giờ không nhìn thấy gì cả.\nDương Đồng Nhạc: Để tôi kiểm tra xem chỗ nào bị lỗi... chị thử lại lần nữa xem.\nVương Nhất Tuyết: Nhìn thấy rồi, nhưng không nghe thấy âm thanh.\nDương Đồng Nhạc: Bây giờ thì sao?\nVương Nhất Tuyết: Nghe thấy âm thanh rồi, nhưng âm thanh hơi nhỏ, nghe không rõ.\nDương Đồng Nhạc: Có vẻ như tôi không có cách nào giải quyết vấn đề này, chỉ có thể tìm người khác đến giúp thôi.",
+      "audio_dialogue": "11-3.mp3",
+      "audio_vocab": "11-4.mp3",
+      "questions": [
+        {
+          "q_cn": "电脑接好以后，王一雪先遇到了什么问题？",
+          "q_vn": "Sau khi kết nối máy tính xong, Vương Nhất Tuyết gặp vấn đề gì trước tiên?",
+          "a_cn": "她开机以后什么都看不见。",
+          "a_vn": "Cô mở máy nhưng không nhìn thấy gì cả."
+        },
+        {
+          "q_cn": "检查以后，声音方面还有什么问题？",
+          "q_vn": "Sau khi kiểm tra, về âm thanh còn vấn đề gì?",
+          "a_cn": "能听见声音，但是声音有点儿小，听不清楚。",
+          "a_vn": "Nghe thấy được âm thanh nhưng âm thanh hơi nhỏ, nghe không rõ."
+        },
+        {
+          "q_cn": "杨同乐最后打算怎么办？",
+          "q_vn": "Cuối cùng Dương Đồng Nhạc định làm thế nào?",
+          "a_cn": "他说自己没办法解决，只能找别人来帮忙。",
+          "a_vn": "Anh nói mình không có cách giải quyết, chỉ có thể tìm người khác đến giúp."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "同乐，你看见老张了吗？",
+          "pinyin": "Tóng Lè, nǐ kànjiàn Lǎo Zhāng le ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "老张没来。他说家里有点儿事，所以请假了。",
+          "pinyin": "Lǎo Zhāng méi lái. Tā shuō jiālǐ yǒudiǎnr shì, suǒyǐ qǐngjià le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好几个同事都休假了，开会前这么多工作我怕干不完。",
+          "pinyin": "Hǎo jǐ gè tóngshì dōu xiūjià le, kāihuì qián zhème duō gōngzuò wǒ pà gàn bu wán."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "十二点多了，咱们先去吃饭吧。吃完饭，我跟您一起把这些工作做完。",
+          "pinyin": "Shí'èr diǎn duō le, zánmen xiān qù chīfàn ba. Chī wán fàn, wǒ gēn nín yìqǐ bǎ zhèxiē gōngzuò zuò wán."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你先去吃，我想再干一会儿。明天开会前要发到公司的邮箱里。",
+          "pinyin": "Nǐ xiān qù chī, wǒ xiǎng zài gàn yíhuìr. Míngtiān kāihuì qián yào fā dào gōngsī de yóuxiāng lǐ."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "您没看到邮件吗？经理还没回来呢，下周才能开会。",
+          "pinyin": "Nín méi kàndào yóujiàn ma? Jīnglǐ hái méi huílái ne, xiàzhōu cái néng kāihuì."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那不着急了。走，吃饭去。",
+          "pinyin": "Nà bù zháojí le. Zǒu, chīfàn qù."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Đồng Nhạc, anh có thấy Lão Trương không?\nDương Đồng Nhạc: Lão Trương không đến. Anh ấy nói nhà có chút việc nên xin nghỉ phép rồi.\nVương Nhất Tuyết: Mấy đồng nghiệp đều nghỉ phép cả, nhiều việc thế này trước khi họp tôi sợ làm không xong.\nDương Đồng Nhạc: Hơn mười hai giờ rồi, chúng ta đi ăn cơm trước đã. Ăn xong, tôi sẽ cùng chị làm nốt chỗ việc này.\nVương Nhất Tuyết: Anh đi ăn trước đi, tôi muốn làm thêm một lát nữa. Trước khi họp ngày mai phải gửi vào hộp thư của công ty.\nDương Đồng Nhạc: Chị không xem email à? Giám đốc vẫn chưa về, tuần sau mới có thể họp được.\nVương Nhất Tuyết: Vậy thì không vội nữa. Đi nào, đi ăn cơm thôi.",
+      "audio_dialogue": "11-5.mp3",
+      "audio_vocab": "11-6.mp3",
+      "questions": [
+        {
+          "q_cn": "老张为什么没来？",
+          "q_vn": "Tại sao Lão Trương không đến?",
+          "a_cn": "因为他家里有点儿事，所以请假了。",
+          "a_vn": "Vì nhà anh ấy có chút việc nên xin nghỉ phép."
+        },
+        {
+          "q_cn": "王一雪担心什么？",
+          "q_vn": "Vương Nhất Tuyết lo lắng điều gì?",
+          "a_cn": "她担心好几个同事都休假了，开会前这么多工作怕做不完。",
+          "a_vn": "Cô lo nhiều đồng nghiệp đều nghỉ phép, công việc nhiều như vậy trước khi họp sợ làm không xong."
+        },
+        {
+          "q_cn": "会议为什么不着急开了？",
+          "q_vn": "Tại sao cuộc họp không cần gấp nữa?",
+          "a_cn": "因为经理还没回来，下周才能开会。",
+          "a_vn": "Vì giám đốc vẫn chưa về, tuần sau mới có thể họp."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "前几天，上海的同事来北京了。",
+          "pinyin": "Qián jǐ tiān, Shànghǎi de tóngshì lái Běijīng le."
+        },
+        {
+          "speaker": "",
+          "cn": "一起吃饭时，他们跟我说最近有不少同事去上海工作了，问我愿意不愿意也去上海。",
+          "pinyin": "Yìqǐ chīfàn shí, tāmen gēn wǒ shuō zuìjìn yǒu bù shǎo tóngshì qù Shànghǎi gōngzuò le, wèn wǒ yuànyì bu yuànyì yě qù Shànghǎi."
+        },
+        {
+          "speaker": "",
+          "cn": "我是这样想的：现在丈夫和孩子都在北京，刘明的工作很忙，小雪和小明也还小，我去别的城市工作就要离开他们。",
+          "pinyin": "Wǒ shì zhèyàng xiǎng de: xiànzài zhàngfu hé háizi dōu zài Běijīng, Liú Míng de gōngzuò hěn máng, Xiǎoxuě hé Xiǎomíng yě hái xiǎo, wǒ qù bié de chéngshì gōngzuò jiù yào líkāi tāmen."
+        },
+        {
+          "speaker": "",
+          "cn": "虽然去上海可能会有更好的机会，但是对我来说，生活也很重要，我不愿意为工作或学习离开家人。",
+          "pinyin": "Suīrán qù Shànghǎi kěnéng huì yǒu gèng hǎo de jīhuì, dànshì duì wǒ lái shuō, shēnghuó yě hěn zhòngyào, wǒ bú yuànyì wèi gōngzuò huò xuéxí líkāi jiārén."
+        }
+      ],
+      "translation_vn": "Mấy ngày trước, đồng nghiệp ở Thượng Hải đến Bắc Kinh. Khi cùng ăn cơm, họ nói với tôi rằng gần đây có không ít đồng nghiệp đã đi Thượng Hải làm việc, và hỏi tôi có sẵn lòng cũng đến Thượng Hải hay không. Tôi đã nghĩ như thế này: hiện tại chồng và các con đều ở Bắc Kinh, công việc của Lưu Minh rất bận, Tiểu Tuyết và Tiểu Minh cũng còn nhỏ, nếu tôi đi làm việc ở thành phố khác thì sẽ phải rời xa họ. Tuy đi Thượng Hải có thể sẽ có cơ hội tốt hơn, nhưng đối với tôi mà nói, cuộc sống gia đình cũng rất quan trọng, tôi không muốn vì công việc hay học tập mà rời xa người thân.",
+      "audio_dialogue": "11-7.mp3",
+      "audio_vocab": "11-8.mp3",
+      "questions": [
+        {
+          "q_cn": "上海的同事问她什么问题？",
+          "q_vn": "Đồng nghiệp ở Thượng Hải hỏi cô vấn đề gì?",
+          "a_cn": "他们问她愿意不愿意也去上海工作。",
+          "a_vn": "Họ hỏi cô có sẵn lòng cũng đi Thượng Hải làm việc không."
+        },
+        {
+          "q_cn": "她为什么不想去上海工作？",
+          "q_vn": "Tại sao cô không muốn đi Thượng Hải làm việc?",
+          "a_cn": "因为丈夫和孩子都在北京，她不愿意为工作离开家人。",
+          "a_vn": "Vì chồng và con đều ở Bắc Kinh, cô không muốn vì công việc mà rời xa người thân."
+        },
+        {
+          "q_cn": "对她来说，什么比更好的工作机会更重要？",
+          "q_vn": "Đối với cô, điều gì quan trọng hơn cơ hội việc làm tốt hơn?",
+          "a_cn": "生活（和家人在一起）对她来说更重要。",
+          "a_vn": "Cuộc sống (được ở cùng người thân) quan trọng hơn đối với cô."
+        }
+      ]
+    }
+  ]
+}

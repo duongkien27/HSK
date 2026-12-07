@@ -1,0 +1,949 @@
+{
+  "vocab": [
+    {
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "pos": "giới.",
+      "vn": "hướng về, về phía",
+      "examples": [
+        {
+          "cn": "请一直向前走,然后右转。",
+          "pinyin": "Qǐng yìzhí xiàng qián zǒu, ránhòu yòu zhuǎn.",
+          "vn": "Xin đi thẳng về phía trước, rồi rẽ phải."
+        },
+        {
+          "cn": "我想向你请教一个问题。",
+          "pinyin": "Wǒ xiǎng xiàng nǐ qǐngjiào yí ge wèntí.",
+          "vn": "Mình muốn hỏi bạn một vấn đề."
+        },
+        {
+          "cn": "花朵都向着太阳生长。",
+          "pinyin": "Huāduǒ dōu xiàng zhe tàiyáng shēngzhǎng.",
+          "vn": "Những bông hoa đều hướng về phía mặt trời mà mọc."
+        }
+      ]
+    },
+    {
+      "hanzi": "楼梯",
+      "pinyin": "lóutī",
+      "pos": "dt.",
+      "vn": "cầu thang",
+      "examples": [
+        {
+          "cn": "电梯坏了,我们只能走楼梯。",
+          "pinyin": "Diàntī huài le, wǒmen zhǐ néng zǒu lóutī.",
+          "vn": "Thang máy hỏng rồi, chúng ta chỉ có thể đi cầu thang."
+        },
+        {
+          "cn": "小心,楼梯上有点滑。",
+          "pinyin": "Xiǎoxīn, lóutī shàng yǒudiǎn huá.",
+          "vn": "Cẩn thận, cầu thang hơi trơn đấy."
+        },
+        {
+          "cn": "他从楼梯上摔了下来。",
+          "pinyin": "Tā cóng lóutī shàng shuāi le xiàlái.",
+          "vn": "Anh ấy bị ngã từ cầu thang xuống."
+        }
+      ]
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "pos": "dgt.",
+      "vn": "sợ hãi",
+      "examples": [
+        {
+          "cn": "我从小就害怕打针。",
+          "pinyin": "Wǒ cóngxiǎo jiù hàipà dǎzhēn.",
+          "vn": "Mình từ nhỏ đã sợ tiêm."
+        },
+        {
+          "cn": "别害怕,有我在呢。",
+          "pinyin": "Bié hàipà, yǒu wǒ zài ne.",
+          "vn": "Đừng sợ, có mình ở đây mà."
+        },
+        {
+          "cn": "她一个人在家很害怕。",
+          "pinyin": "Tā yí ge rén zài jiā hěn hàipà.",
+          "vn": "Cô ấy ở nhà một mình rất sợ."
+        }
+      ]
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "pos": "dgt.",
+      "vn": "tức giận, nổi giận",
+      "examples": [
+        {
+          "cn": "你怎么了?好像很生气的样子。",
+          "pinyin": "Nǐ zěnme le? Hǎoxiàng hěn shēngqì de yàngzi.",
+          "vn": "Bạn sao thế? Trông có vẻ đang tức giận."
+        },
+        {
+          "cn": "别生气了,这不是什么大事。",
+          "pinyin": "Bié shēngqì le, zhè bú shì shénme dà shì.",
+          "vn": "Đừng giận nữa, chuyện này không lớn đâu."
+        },
+        {
+          "cn": "他一生气就不说话了。",
+          "pinyin": "Tā yì shēngqì jiù bù shuōhuà le.",
+          "vn": "Anh ấy hễ nổi giận là không nói gì nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "常见",
+      "pinyin": "chángjiàn",
+      "pos": "tt.",
+      "vn": "thường gặp, phổ biến",
+      "examples": [
+        {
+          "cn": "感冒是一种很常见的病。",
+          "pinyin": "Gǎnmào shì yì zhǒng hěn chángjiàn de bìng.",
+          "vn": "Cảm cúm là một loại bệnh rất thường gặp."
+        },
+        {
+          "cn": "这种情况在生活中很常见。",
+          "pinyin": "Zhè zhǒng qíngkuàng zài shēnghuó zhōng hěn chángjiàn.",
+          "vn": "Tình huống này rất phổ biến trong cuộc sống."
+        },
+        {
+          "cn": "这是汉语里一个常见的语法错误。",
+          "pinyin": "Zhè shì Hànyǔ lǐ yí ge chángjiàn de yǔfǎ cuòwù.",
+          "vn": "Đây là một lỗi ngữ pháp thường gặp trong tiếng Hán."
+        }
+      ]
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōngmíng",
+      "pos": "tt.",
+      "vn": "thông minh",
+      "examples": [
+        {
+          "cn": "他从小就很聪明,学什么都快。",
+          "pinyin": "Tā cóngxiǎo jiù hěn cōngmíng, xué shénme dōu kuài.",
+          "vn": "Anh ấy từ nhỏ đã rất thông minh, học gì cũng nhanh."
+        },
+        {
+          "cn": "这个办法真聪明。",
+          "pinyin": "Zhège bànfǎ zhēn cōngmíng.",
+          "vn": "Cách này thật thông minh."
+        },
+        {
+          "cn": "这只狗很聪明,能听懂主人的话。",
+          "pinyin": "Zhè zhī gǒu hěn cōngmíng, néng tīngdǒng zhǔrén de huà.",
+          "vn": "Con chó này rất thông minh, hiểu được lời của chủ."
+        }
+      ]
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "pos": "dt.",
+      "vn": "lỗi, sai lầm",
+      "examples": [
+        {
+          "cn": "这道题我做错了。",
+          "pinyin": "Zhè dào tí wǒ zuò cuò le.",
+          "vn": "Bài này mình làm sai rồi."
+        },
+        {
+          "cn": "对不起,是我的错。",
+          "pinyin": "Duìbuqǐ, shì wǒ de cuò.",
+          "vn": "Xin lỗi, là lỗi của mình."
+        },
+        {
+          "cn": "每个人都会犯错,没关系。",
+          "pinyin": "Měi ge rén dōu huì fàn cuò, méi guānxi.",
+          "vn": "Ai cũng có lúc mắc lỗi, không sao đâu."
+        }
+      ]
+    },
+    {
+      "hanzi": "认为",
+      "pinyin": "rènwéi",
+      "pos": "dgt.",
+      "vn": "cho rằng",
+      "examples": [
+        {
+          "cn": "我认为这个办法不错。",
+          "pinyin": "Wǒ rènwéi zhège bànfǎ búcuò.",
+          "vn": "Mình cho rằng cách này khá tốt."
+        },
+        {
+          "cn": "大家都认为他会同意。",
+          "pinyin": "Dàjiā dōu rènwéi tā huì tóngyì.",
+          "vn": "Mọi người đều cho rằng anh ấy sẽ đồng ý."
+        },
+        {
+          "cn": "你认为这件事该怎么办?",
+          "pinyin": "Nǐ rènwéi zhè jiàn shì gāi zěnme bàn?",
+          "vn": "Bạn cho rằng việc này nên xử lý thế nào?"
+        }
+      ]
+    },
+    {
+      "hanzi": "到处",
+      "pinyin": "dàochù",
+      "pos": "phó.",
+      "vn": "khắp nơi",
+      "examples": [
+        {
+          "cn": "春天到处都开满了花。",
+          "pinyin": "Chūntiān dàochù dōu kāimǎn le huā.",
+          "vn": "Mùa xuân khắp nơi hoa nở đầy."
+        },
+        {
+          "cn": "我到处找你,你去哪儿了?",
+          "pinyin": "Wǒ dàochù zhǎo nǐ, nǐ qù nǎr le?",
+          "vn": "Mình tìm bạn khắp nơi, bạn đi đâu vậy?"
+        },
+        {
+          "cn": "到处都是人,根本挤不进去。",
+          "pinyin": "Dàochù dōu shì rén, gēnběn jǐ bú jìnqù.",
+          "vn": "Khắp nơi đều là người, chen vào không nổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "pos": "dgt.",
+      "vn": "tiếp tục",
+      "examples": [
+        {
+          "cn": "休息一下,我们继续工作吧。",
+          "pinyin": "Xiūxi yíxià, wǒmen jìxù gōngzuò ba.",
+          "vn": "Nghỉ một chút rồi chúng ta tiếp tục làm việc nhé."
+        },
+        {
+          "cn": "他虽然很累,但还是继续坚持跑步。",
+          "pinyin": "Tā suīrán hěn lèi, dàn háishi jìxù jiānchí pǎobù.",
+          "vn": "Mặc dù rất mệt nhưng anh ấy vẫn tiếp tục kiên trì chạy bộ."
+        },
+        {
+          "cn": "下雨了,比赛还会继续吗?",
+          "pinyin": "Xiàyǔ le, bǐsài hái huì jìxù ma?",
+          "vn": "Trời mưa rồi, trận đấu còn tiếp tục không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "pos": "dgt.",
+      "vn": "đồng ý",
+      "examples": [
+        {
+          "cn": "我同意你的看法。",
+          "pinyin": "Wǒ tóngyì nǐ de kànfǎ.",
+          "vn": "Mình đồng ý với quan điểm của bạn."
+        },
+        {
+          "cn": "爸爸还没同意我去旅行。",
+          "pinyin": "Bàba hái méi tóngyì wǒ qù lǚxíng.",
+          "vn": "Bố vẫn chưa đồng ý cho mình đi du lịch."
+        },
+        {
+          "cn": "大家都同意这个计划。",
+          "pinyin": "Dàjiā dōu tóngyì zhège jìhuà.",
+          "vn": "Mọi người đều đồng ý với kế hoạch này."
+        }
+      ]
+    },
+    {
+      "hanzi": "可",
+      "pinyin": "kě",
+      "pos": "liên.",
+      "vn": "nhưng",
+      "examples": [
+        {
+          "cn": "这个办法可行,可太麻烦了。",
+          "pinyin": "Zhège bànfǎ kěxíng, kě tài máfan le.",
+          "vn": "Cách này khả thi, nhưng quá phiền phức."
+        },
+        {
+          "cn": "他很想去,可是没有时间。",
+          "pinyin": "Tā hěn xiǎng qù, kě shì méiyǒu shíjiān.",
+          "vn": "Anh ấy rất muốn đi, nhưng không có thời gian."
+        },
+        {
+          "cn": "东西不贵,可质量不太好。",
+          "pinyin": "Dōngxi bú guì, kě zhìliàng bú tài hǎo.",
+          "vn": "Đồ không đắt, nhưng chất lượng không tốt lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "屋子",
+      "pinyin": "wūzi",
+      "pos": "dt.",
+      "vn": "phòng",
+      "examples": [
+        {
+          "cn": "这间屋子又干净又暖和。",
+          "pinyin": "Zhè jiān wūzi yòu gānjìng yòu nuǎnhuo.",
+          "vn": "Căn phòng này vừa sạch sẽ vừa ấm áp."
+        },
+        {
+          "cn": "他一个人住在一间小屋子里。",
+          "pinyin": "Tā yí ge rén zhù zài yì jiān xiǎo wūzi lǐ.",
+          "vn": "Anh ấy sống một mình trong một căn phòng nhỏ."
+        },
+        {
+          "cn": "快把屋子收拾一下,客人要来了。",
+          "pinyin": "Kuài bǎ wūzi shōushi yíxià, kèrén yào lái le.",
+          "vn": "Mau dọn dẹp phòng đi, khách sắp đến rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "pos": "dgt.",
+      "vn": "có liên quan đến",
+      "examples": [
+        {
+          "cn": "这件事跟他没有关系,他不知道。",
+          "pinyin": "Zhè jiàn shì gēn tā méiyǒu guānxi, tā bù zhīdào.",
+          "vn": "Chuyện này không liên quan đến anh ấy, anh ấy không biết."
+        },
+        {
+          "cn": "这本书跟历史有关。",
+          "pinyin": "Zhè běn shū gēn lìshǐ yǒuguān.",
+          "vn": "Cuốn sách này có liên quan đến lịch sử."
+        },
+        {
+          "cn": "这次会议和公司的新计划有关。",
+          "pinyin": "Zhè cì huìyì hé gōngsī de xīn jìhuà yǒuguān.",
+          "vn": "Cuộc họp lần này có liên quan đến kế hoạch mới của công ty."
+        }
+      ]
+    },
+    {
+      "hanzi": "关机",
+      "pinyin": "guānjī",
+      "pos": "dgt.",
+      "vn": "tắt máy (điện thoại)",
+      "examples": [
+        {
+          "cn": "上课的时候请把手机关机。",
+          "pinyin": "Shàngkè de shíhou qǐng bǎ shǒujī guānjī.",
+          "vn": "Lúc học bài xin hãy tắt máy điện thoại."
+        },
+        {
+          "cn": "我的手机没电了,自动关机了。",
+          "pinyin": "Wǒ de shǒujī méi diàn le, zìdòng guānjī le.",
+          "vn": "Điện thoại của mình hết pin rồi, tự động tắt máy luôn."
+        },
+        {
+          "cn": "坐飞机的时候要把手机关机。",
+          "pinyin": "Zuò fēijī de shíhou yào bǎ shǒujī guānjī.",
+          "vn": "Khi đi máy bay phải tắt nguồn điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "前天",
+      "pinyin": "qiántiān",
+      "pos": "dt.",
+      "vn": "hôm kia",
+      "examples": [
+        {
+          "cn": "前天我去医院看了一次病。",
+          "pinyin": "Qiántiān wǒ qù yīyuàn kàn le yí cì bìng.",
+          "vn": "Hôm kia mình đi bệnh viện khám bệnh một lần."
+        },
+        {
+          "cn": "她前天才从北京回来。",
+          "pinyin": "Tā qiántiān cái cóng Běijīng huílái.",
+          "vn": "Mãi đến hôm kia cô ấy mới từ Bắc Kinh về."
+        },
+        {
+          "cn": "前天晚上下了一场大雨。",
+          "pinyin": "Qiántiān wǎnshang xià le yì chǎng dàyǔ.",
+          "vn": "Tối hôm kia có một trận mưa to."
+        }
+      ]
+    },
+    {
+      "hanzi": "留学",
+      "pinyin": "liúxué",
+      "pos": "dgt.",
+      "vn": "du học",
+      "examples": [
+        {
+          "cn": "他打算明年去美国留学。",
+          "pinyin": "Tā dǎsuàn míngnián qù Měiguó liúxué.",
+          "vn": "Anh ấy dự định sang năm sẽ đi du học ở Mỹ."
+        },
+        {
+          "cn": "我姐姐在英国留学了三年。",
+          "pinyin": "Wǒ jiějie zài Yīngguó liúxué le sān nián.",
+          "vn": "Chị gái mình đã du học ở Anh ba năm."
+        },
+        {
+          "cn": "留学生活既辛苦又有意思。",
+          "pinyin": "Liúxué shēnghuó jì xīnkǔ yòu yǒu yìsi.",
+          "vn": "Cuộc sống du học vừa vất vả vừa thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "国家",
+      "pinyin": "guójiā",
+      "pos": "dt.",
+      "vn": "quốc gia, đất nước",
+      "examples": [
+        {
+          "cn": "我去过很多国家旅行。",
+          "pinyin": "Wǒ qù guo hěn duō guójiā lǚxíng.",
+          "vn": "Mình đã từng đi du lịch ở nhiều quốc gia."
+        },
+        {
+          "cn": "每个国家都有自己的文化。",
+          "pinyin": "Měi ge guójiā dōu yǒu zìjǐ de wénhuà.",
+          "vn": "Mỗi quốc gia đều có nền văn hóa riêng."
+        },
+        {
+          "cn": "中国是一个历史悠久的国家。",
+          "pinyin": "Zhōngguó shì yí ge lìshǐ yōujiǔ de guójiā.",
+          "vn": "Trung Quốc là một quốc gia có lịch sử lâu đời."
+        }
+      ]
+    },
+    {
+      "hanzi": "比如",
+      "pinyin": "bǐrú",
+      "pos": "dgt.",
+      "vn": "ví dụ như",
+      "examples": [
+        {
+          "cn": "我喜欢运动,比如游泳、跑步。",
+          "pinyin": "Wǒ xǐhuan yùndòng, bǐrú yóuyǒng, pǎobù.",
+          "vn": "Mình thích thể thao, ví dụ như bơi lội, chạy bộ."
+        },
+        {
+          "cn": "有些问题很难解决,比如交通问题。",
+          "pinyin": "Yǒuxiē wèntí hěn nán jiějué, bǐrú jiāotōng wèntí.",
+          "vn": "Có một số vấn đề rất khó giải quyết, ví dụ như vấn đề giao thông."
+        },
+        {
+          "cn": "这里有很多水果,比如苹果、香蕉。",
+          "pinyin": "Zhèlǐ yǒu hěn duō shuǐguǒ, bǐrú píngguǒ, xiāngjiāo.",
+          "vn": "Ở đây có nhiều loại hoa quả, ví dụ như táo, chuối."
+        }
+      ]
+    },
+    {
+      "hanzi": "查",
+      "pinyin": "chá",
+      "pos": "dgt.",
+      "vn": "tra cứu",
+      "examples": [
+        {
+          "cn": "我不认识这个字,去查查字典。",
+          "pinyin": "Wǒ bú rènshi zhège zì, qù chá chá zìdiǎn.",
+          "vn": "Mình không biết chữ này, để tra từ điển xem."
+        },
+        {
+          "cn": "你可以上网查一下这个消息是不是真的。",
+          "pinyin": "Nǐ kěyǐ shàngwǎng chá yíxià zhège xiāoxi shì bu shì zhēn de.",
+          "vn": "Bạn có thể lên mạng tra xem tin này có thật không."
+        },
+        {
+          "cn": "医生让我去医院查一下身体。",
+          "pinyin": "Yīshēng ràng wǒ qù yīyuàn chá yíxià shēntǐ.",
+          "vn": "Bác sĩ bảo mình đi bệnh viện kiểm tra sức khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "有用",
+      "pinyin": "yǒuyòng",
+      "pos": "tt.",
+      "vn": "hữu ích, có ích",
+      "examples": [
+        {
+          "cn": "这本书对我学习汉语很有用。",
+          "pinyin": "Zhè běn shū duì wǒ xuéxí Hànyǔ hěn yǒuyòng.",
+          "vn": "Cuốn sách này rất hữu ích cho việc học tiếng Hán của mình."
+        },
+        {
+          "cn": "这个方法真的有用吗?",
+          "pinyin": "Zhège fāngfǎ zhēn de yǒuyòng ma?",
+          "vn": "Phương pháp này thực sự có hiệu quả không?"
+        },
+        {
+          "cn": "多学一门语言总是有用的。",
+          "pinyin": "Duō xué yì mén yǔyán zǒngshì yǒuyòng de.",
+          "vn": "Học thêm một ngôn ngữ luôn luôn hữu ích."
+        }
+      ]
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "pos": "tt.",
+      "vn": "dễ dàng",
+      "examples": [
+        {
+          "cn": "这道题很容易,我一下就做完了。",
+          "pinyin": "Zhè dào tí hěn róngyì, wǒ yíxià jiù zuò wán le.",
+          "vn": "Bài này rất dễ, mình làm xong ngay."
+        },
+        {
+          "cn": "学好一门外语不容易。",
+          "pinyin": "Xuéhǎo yì mén wàiyǔ bù róngyì.",
+          "vn": "Học giỏi một ngoại ngữ không dễ dàng."
+        },
+        {
+          "cn": "夏天食物容易坏,要放进冰箱。",
+          "pinyin": "Xiàtiān shíwù róngyì huài, yào fàng jìn bīngxiāng.",
+          "vn": "Mùa hè đồ ăn dễ hỏng, phải cho vào tủ lạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "pos": "dgt.",
+      "vn": "trả lời",
+      "examples": [
+        {
+          "cn": "请回答我的问题。",
+          "pinyin": "Qǐng huídá wǒ de wèntí.",
+          "vn": "Xin hãy trả lời câu hỏi của tôi."
+        },
+        {
+          "cn": "他想了很久才回答。",
+          "pinyin": "Tā xiǎng le hěn jiǔ cái huídá.",
+          "vn": "Anh ấy suy nghĩ rất lâu mới trả lời."
+        },
+        {
+          "cn": "这个问题我不知道怎么回答。",
+          "pinyin": "Zhège wèntí wǒ bù zhīdào zěnme huídá.",
+          "vn": "Câu hỏi này mình không biết trả lời thế nào."
+        }
+      ]
+    },
+    {
+      "hanzi": "方向",
+      "pinyin": "fāngxiàng",
+      "pos": "dt.",
+      "vn": "phương hướng",
+      "examples": [
+        {
+          "cn": "我走错方向了。",
+          "pinyin": "Wǒ zǒu cuò fāngxiàng le.",
+          "vn": "Mình đi nhầm hướng rồi."
+        },
+        {
+          "cn": "请问去火车站是哪个方向?",
+          "pinyin": "Qǐngwèn qù huǒchēzhàn shì nǎge fāngxiàng?",
+          "vn": "Xin hỏi đi đến ga tàu là hướng nào?"
+        },
+        {
+          "cn": "他对自己的未来有明确的方向。",
+          "pinyin": "Tā duì zìjǐ de wèilái yǒu míngquè de fāngxiàng.",
+          "vn": "Anh ấy có phương hướng rõ ràng cho tương lai của mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "pos": "liên.",
+      "vn": "chỉ có",
+      "examples": [
+        {
+          "cn": "只有努力学习,才能考上好大学。",
+          "pinyin": "Zhǐyǒu nǔlì xuéxí, cái néng kǎoshang hǎo dàxué.",
+          "vn": "Chỉ có nỗ lực học tập mới có thể thi đỗ trường đại học tốt."
+        },
+        {
+          "cn": "这件事只有他一个人知道。",
+          "pinyin": "Zhè jiàn shì zhǐyǒu tā yí ge rén zhīdào.",
+          "vn": "Chuyện này chỉ có một mình anh ấy biết."
+        },
+        {
+          "cn": "屋子里只有一张桌子和两把椅子。",
+          "pinyin": "Wūzi lǐ zhǐyǒu yì zhāng zhuōzi hé liǎng bǎ yǐzi.",
+          "vn": "Trong phòng chỉ có một cái bàn và hai cái ghế."
+        }
+      ]
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": "phó.",
+      "vn": "thực sự, thật sự",
+      "examples": [
+        {
+          "cn": "他是我真正的朋友。",
+          "pinyin": "Tā shì wǒ zhēnzhèng de péngyou.",
+          "vn": "Anh ấy là người bạn thực sự của mình."
+        },
+        {
+          "cn": "我现在才真正明白他的意思。",
+          "pinyin": "Wǒ xiànzài cái zhēnzhèng míngbai tā de yìsi.",
+          "vn": "Bây giờ mình mới thực sự hiểu ý của anh ấy."
+        },
+        {
+          "cn": "真正的成功需要长时间的坚持。",
+          "pinyin": "Zhēnzhèng de chénggōng xūyào cháng shíjiān de jiānchí.",
+          "vn": "Thành công thực sự cần sự kiên trì trong thời gian dài."
+        }
+      ]
+    },
+    {
+      "hanzi": "难题",
+      "pinyin": "nántí",
+      "pos": "dt.",
+      "vn": "vấn đề khó, bài toán khó",
+      "examples": [
+        {
+          "cn": "这道数学难题我想了一个晚上。",
+          "pinyin": "Zhè dào shùxué nántí wǒ xiǎng le yí ge wǎnshang.",
+          "vn": "Bài toán khó này mình đã nghĩ cả một buổi tối."
+        },
+        {
+          "cn": "环境污染是一个全球性的难题。",
+          "pinyin": "Huánjìng wūrǎn shì yí ge quánqiúxìng de nántí.",
+          "vn": "Ô nhiễm môi trường là một vấn đề khó toàn cầu."
+        },
+        {
+          "cn": "老师帮我解决了这个难题。",
+          "pinyin": "Lǎoshī bāng wǒ jiějué le zhège nántí.",
+          "vn": "Thầy giáo đã giúp mình giải quyết vấn đề khó này."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "介词\"向\" - Giới từ \"向\"",
+      "explanation_vn": "Giới từ \"向\" đi kèm theo sau là đại từ, danh từ hoặc cụm danh từ, biểu thị phương hướng hoặc đối tượng của hành động. Công thức: 向+hướng+ĐT → hướng tới; 向+người+学习/问/借... → học/hỏi/mượn từ ai. Lưu ý: 向 là giới từ chỉ (1) hướng của hành động (向前走), (2) người/đối tượng mà ta học hỏi, hỏi, mượn (向老师学习); cụm 向...... làm trạng ngữ, đứng sau chủ ngữ và trước động từ; có thể có 多/再/就 đứng trước 向.",
+      "examples": [
+        {
+          "cn": "别再向前走了。",
+          "pinyin": "Bié zài xiàng qián zǒu le.",
+          "vn": "Đừng đi về phía trước nữa."
+        },
+        {
+          "cn": "以后我要多向认真的人学习。",
+          "pinyin": "Yǐhòu wǒ yào duō xiàng rènzhēn de rén xuéxí.",
+          "vn": "Sau này tôi phải học hỏi nhiều hơn từ những người làm việc nghiêm túc."
+        },
+        {
+          "cn": "孩子一看见妈妈，就向她跑过去了。",
+          "pinyin": "Háizi yí kànjiàn māma, jiù xiàng tā pǎo guòqù le.",
+          "vn": "Đứa trẻ vừa nhìn thấy mẹ là chạy ngay về phía mẹ."
+        },
+        {
+          "cn": "我想向你借一本书。",
+          "pinyin": "Wǒ xiǎng xiàng nǐ jiè yì běn shū.",
+          "vn": "Mình muốn mượn bạn một quyển sách."
+        }
+      ]
+    },
+    {
+      "title": "反问句\"不是……吗？\" - Câu hỏi phản vấn \"不是……吗？\"",
+      "explanation_vn": "Câu hỏi phản vấn \"不是……吗？\" thường dùng để biểu đạt sự không hiểu hoặc không hài lòng của người nói, đôi khi cũng dùng để nhắc nhở hoặc xác nhận. Hình thức là phủ định nhưng ý nghĩa lại là khẳng định. Công thức: CN+不是+...+吗? → \"chẳng phải... sao?\". Lưu ý: là câu hỏi không cần trả lời: người nói đã biết/nhớ là như vậy và dùng câu này để nhắc nhở hoặc hỏi lại điều mâu thuẫn; 吗 đứng cuối câu; câu sau có thể nêu điều mâu thuẫn hoặc lời nhắc; so sánh với 是不是...... dùng để hỏi xác nhận.",
+      "examples": [
+        {
+          "cn": "你不是喜欢玩电脑吗？你可以去看看跟电脑有关系的书。",
+          "pinyin": "Nǐ bú shì xǐhuan wán diànnǎo ma? Nǐ kěyǐ qù kànkan gēn diànnǎo yǒu guānxi de shū.",
+          "vn": "Chẳng phải bạn thích chơi máy tính sao? Bạn có thể đi đọc những cuốn sách liên quan đến máy tính."
+        },
+        {
+          "cn": "你不是说今天有事吗？为什么来了？",
+          "pinyin": "Nǐ bú shì shuō jīntiān yǒushì ma? Wèishénme lái le?",
+          "vn": "Chẳng phải bạn nói hôm nay có việc sao? Sao lại đến đây?"
+        },
+        {
+          "cn": "考试不是下个月吗？你怎么今天就开始复习？",
+          "pinyin": "Kǎoshì bú shì xià ge yuè ma? Nǐ zěnme jīntiān jiù kāishǐ fùxí?",
+          "vn": "Chẳng phải thi là tháng sau sao? Sao hôm nay bạn đã bắt đầu ôn bài rồi?"
+        },
+        {
+          "cn": "你不是会开车吗？怎么不自己去？",
+          "pinyin": "Nǐ bú shì huì kāi chē ma? Zěnme bù zìjǐ qù?",
+          "vn": "Chẳng phải bạn biết lái xe sao? Sao không tự đi?"
+        }
+      ]
+    },
+    {
+      "title": "递进复句\"……，更……\" - Câu phức tăng tiến \"……，更……\"",
+      "explanation_vn": "Trong câu phức tăng tiến \"……，更……\", vế thứ hai biểu thị mức độ sâu hơn so với vế thứ nhất. Công thức: vế1, 更+vế2 → vế sau tiến thêm một bậc \"..., càng... hơn\". Lưu ý: vế sau nhấn mạnh hơn vế trước về mức độ hoặc mức quan trọng; 更 đứng trước động từ hoặc trước 没/要 ở vế sau; hai vế cùng chủ đề và thường lặp cấu trúc.",
+      "examples": [
+        {
+          "cn": "我还没想好学什么，更没想好去哪个国家。",
+          "pinyin": "Wǒ hái méi xiǎnghǎo xué shénme, gèng méi xiǎnghǎo qù nǎge guójiā.",
+          "vn": "Tôi còn chưa nghĩ kỹ sẽ học gì, càng chưa nghĩ kỹ sẽ đi nước nào."
+        },
+        {
+          "cn": "想提高中文水平要多听多看，更要多说多练。",
+          "pinyin": "Xiǎng tígāo Zhōngwén shuǐpíng yào duō tīng duō kàn, gèng yào duō shuō duō liàn.",
+          "vn": "Muốn nâng cao trình độ tiếng Trung phải nghe nhiều xem nhiều, càng phải nói nhiều luyện nhiều."
+        },
+        {
+          "cn": "来中国学习，我学会了中文，更了解了中国文化。",
+          "pinyin": "Lái Zhōngguó xuéxí, wǒ xuéhuìle Zhōngwén, gèng liǎojiěle Zhōngguó wénhuà.",
+          "vn": "Đến Trung Quốc học tập, tôi đã học được tiếng Trung, lại càng hiểu thêm về văn hóa Trung Quốc."
+        }
+      ]
+    },
+    {
+      "title": "条件复句\"只有……，才……\" - Câu phức điều kiện \"只有……，才……\"",
+      "explanation_vn": "Trong câu phức điều kiện \"只有……，才……\", vế đi sau \"只有\" là điều kiện duy nhất để đạt được kết quả; nếu không có điều kiện này thì sẽ không có kết quả nêu sau \"才\". Công thức: 只有+điều kiện duy nhất, CN+才+kết quả → \"chỉ có... mới...\". Lưu ý: 只有A，才B nghĩa là chỉ khi có A thì mới có B, không có A thì không có B; 才 đứng sau chủ ngữ vế sau và thường đi với 能/会; so sánh với 只要......就...... (bài 18) chỉ điều kiện đủ, và 如果......就...... chỉ nêu giả thiết.",
+      "examples": [
+        {
+          "cn": "只有想清楚自己真正喜欢什么，才能做出最合适的选择。",
+          "pinyin": "Zhǐyǒu xiǎng qīngchu zìjǐ zhēnzhèng xǐhuan shénme, cái néng zuòchū zuì héshì de xuǎnzé.",
+          "vn": "Chỉ khi nghĩ rõ bản thân thực sự thích gì, mới có thể đưa ra lựa chọn phù hợp nhất."
+        },
+        {
+          "cn": "只有每天锻炼身体，才会越来越健康。",
+          "pinyin": "Zhǐyǒu měitiān duànliàn shēntǐ, cái huì yuè lái yuè jiànkāng.",
+          "vn": "Chỉ khi tập thể dục mỗi ngày, thì sức khỏe mới ngày càng tốt lên."
+        },
+        {
+          "cn": "只有多听、多说、多看，你的中文水平才能提高。",
+          "pinyin": "Zhǐyǒu duō tīng, duō shuō, duō kàn, nǐ de Zhōngwén shuǐpíng cái néng tígāo.",
+          "vn": "Chỉ khi nghe nhiều, nói nhiều, xem nhiều, trình độ tiếng Trung của bạn mới có thể tiến bộ."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪",
+          "cn": "别再向前走了，李老师的办公室已经到了。",
+          "pinyin": "Bié zài xiàng qián zǒu le, Lǐ lǎoshī de bàngōngshì yǐjīng dào le."
+        },
+        {
+          "speaker": "同学",
+          "cn": "你进去吧，我在楼梯那儿等你。我害怕见李老师。",
+          "pinyin": "Nǐ jìnqù ba, wǒ zài lóutī nàr děng nǐ. Wǒ hàipà jiàn Lǐ lǎoshī."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "怎么回事？",
+          "pinyin": "Zěnme huí shì?"
+        },
+        {
+          "speaker": "同学",
+          "cn": "最近我做错了好几件事，我怕李老师生气。",
+          "pinyin": "Zuìjìn wǒ zuòcuòle hǎo jǐ jiàn shì, wǒ pà Lǐ lǎoshī shēngqì."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "你想多了，做错事情是很常见的。",
+          "pinyin": "Nǐ xiǎngduō le, zuòcuò shìqing shì hěn chángjiàn de."
+        },
+        {
+          "speaker": "同学",
+          "cn": "我把简单的事情做错了，李老师一定觉得我不认真。",
+          "pinyin": "Wǒ bǎ jiǎndān de shìqing zuòcuò le, Lǐ lǎoshī yídìng juéde wǒ bú rènzhēn."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "有的人虽然很聪明，但是会在简单的事情中出错，因为他们认为事情简单，就不会认真去做了。",
+          "pinyin": "Yǒude rén suīrán hěn cōngmíng, dànshì huì zài jiǎndān de shìqing zhōng chūcuò, yīnwèi tāmen rènwéi shìqing jiǎndān, jiù bú huì rènzhēn qù zuò le."
+        },
+        {
+          "speaker": "同学",
+          "cn": "你说的就是我，以后我要多向认真的人学习。",
+          "pinyin": "Nǐ shuō de jiù shì wǒ, yǐhòu wǒ yào duō xiàng rènzhēn de rén xuéxí."
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Đừng đi về phía trước nữa, văn phòng thầy Lý đến rồi.\nBạn học: Cậu vào đi, mình đợi cậu ở chỗ cầu thang. Mình sợ gặp thầy Lý.\nLưu Tiểu Tuyết: Chuyện gì vậy?\nBạn học: Gần đây mình đã làm sai mấy việc, mình sợ thầy Lý nổi giận.\nLưu Tiểu Tuyết: Cậu nghĩ nhiều rồi, làm sai việc là chuyện rất thường gặp mà.\nBạn học: Mình đã làm sai những việc đơn giản, thầy Lý chắc chắn sẽ nghĩ mình không nghiêm túc.\nLưu Tiểu Tuyết: Có những người tuy rất thông minh, nhưng lại hay mắc lỗi trong những việc đơn giản, vì họ cho rằng việc đơn giản nên sẽ không làm một cách nghiêm túc nữa.\nBạn học: Cậu nói đúng là mình đấy, sau này mình phải học hỏi nhiều hơn từ những người làm việc nghiêm túc.",
+      "audio_dialogue": "17-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "17-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "那个同学为什么害怕见李老师？",
+          "q_vn": "Tại sao bạn học đó sợ gặp thầy Lý?",
+          "a_cn": "因为他最近做错了好几件事，怕李老师生气。",
+          "a_vn": "Vì gần đây cậu ấy làm sai mấy việc, sợ thầy Lý nổi giận."
+        },
+        {
+          "q_cn": "刘小雪认为做错事情是什么样的事？",
+          "q_vn": "Lưu Tiểu Tuyết cho rằng làm sai việc là chuyện như thế nào?",
+          "a_cn": "她认为做错事情是很常见的事。",
+          "a_vn": "Cô ấy cho rằng làm sai việc là chuyện rất thường gặp."
+        },
+        {
+          "q_cn": "为什么有的人很聪明却会在简单的事情中出错？",
+          "q_vn": "Vì sao có người rất thông minh nhưng vẫn mắc lỗi ở những việc đơn giản?",
+          "a_cn": "因为他们认为事情简单，就不认真去做了。",
+          "a_vn": "Vì họ cho rằng việc đơn giản nên không làm một cách nghiêm túc."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "太阳从西边出来了？这几天怎么总是在图书馆看见你？",
+          "pinyin": "Tàiyáng cóng xībian chūlái le? Zhè jǐ tiān zěnme zǒngshì zài túshūguǎn kànjiàn nǐ?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "这有什么奇怪的？我是来学习的。",
+          "pinyin": "Zhè yǒu shénme qíguài de? Wǒ shì lái xuéxí de."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你怎么还来图书馆学习？同学们都在到处找工作呢。",
+          "pinyin": "Nǐ zěnme hái lái túshūguǎn xuéxí? Tóngxuémen dōu zài dàochù zhǎo gōngzuò ne."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我不想现在就工作，还想继续学习，我爸妈也同意。可我还没想好学什么，所以来图书馆看看。",
+          "pinyin": "Wǒ bù xiǎng xiànzài jiù gōngzuò, hái xiǎng jìxù xuéxí, wǒ bàmā yě tóngyì. Kě wǒ hái méi xiǎnghǎo xué shénme, suǒyǐ lái túshūguǎn kànkan."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你不是喜欢玩电脑吗？你可以去看看跟电脑有关系的书。",
+          "pinyin": "Nǐ bú shì xǐhuan wán diànnǎo ma? Nǐ kěyǐ qù kànkan gēn diànnǎo yǒu guānxi de shū."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "你说得对，我记得那个屋子里有些跟电脑有关的书，我去找找。",
+          "pinyin": "Nǐ shuō de duì, wǒ jìde nàge wūzi lǐ yǒuxiē gēn diànnǎo yǒuguān de shū, wǒ qù zhǎozhao."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Mặt trời mọc từ hướng tây rồi à? Sao mấy ngày nay lúc nào cũng thấy cậu ở thư viện vậy?\nTrần Thiên Trung: Có gì lạ đâu? Mình đến để học mà.\nBạch Gia Nguyệt: Sao cậu còn đến thư viện học nữa? Các bạn cùng lớp đều đang đi khắp nơi tìm việc làm kìa.\nTrần Thiên Trung: Mình không muốn đi làm ngay bây giờ, vẫn muốn tiếp tục học, bố mẹ mình cũng đồng ý. Nhưng mình vẫn chưa nghĩ ra nên học gì, nên đến thư viện xem thử.\nBạch Gia Nguyệt: Cậu không phải thích chơi máy tính sao? Cậu có thể đi xem những sách liên quan đến máy tính.\nTrần Thiên Trung: Cậu nói đúng đấy, mình nhớ trong căn phòng đó có một số sách liên quan đến máy tính, mình đi tìm thử xem.",
+      "audio_dialogue": "17-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "17-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月为什么觉得奇怪，总在图书馆看见陈天中？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt thấy lạ khi luôn gặp Trần Thiên Trung ở thư viện?",
+          "a_cn": "因为同学们都在到处找工作，而陈天中还在图书馆学习。",
+          "a_vn": "Vì các bạn cùng lớp đều đang đi tìm việc làm, còn Trần Thiên Trung vẫn ở thư viện học."
+        },
+        {
+          "q_cn": "陈天中为什么还没找工作？",
+          "q_vn": "Vì sao Trần Thiên Trung vẫn chưa đi tìm việc?",
+          "a_cn": "因为他不想现在就工作，还想继续学习，他爸妈也同意。",
+          "a_vn": "Vì cậu ấy không muốn đi làm ngay, vẫn muốn tiếp tục học, và bố mẹ cũng đồng ý."
+        },
+        {
+          "q_cn": "白家月建议陈天中去看什么样的书？",
+          "q_vn": "Bạch Gia Nguyệt đề nghị Trần Thiên Trung đi xem loại sách gì?",
+          "a_cn": "她建议他去看跟电脑有关系的书。",
+          "a_vn": "Cô ấy đề nghị cậu ấy đi xem những sách liên quan đến máy tính."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "天中，你的手机怎么关机了？",
+          "pinyin": "Tiānzhōng, nǐ de shǒujī zěnme guānjī le?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我的手机没电了。你找我有事吗？",
+          "pinyin": "Wǒ de shǒujī méi diàn le. Nǐ zhǎo wǒ yǒushì ma?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "前天我看见家月了，她告诉我你打算继续留学？",
+          "pinyin": "Qiántiān wǒ kànjiàn Jiāyuè le, tā gàosu wǒ nǐ dǎsuan jìxù liúxué?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "是，可是我还没想好学什么，更没想好去哪个国家。",
+          "pinyin": "Shì, kěshì wǒ hái méi xiǎnghǎo xué shénme, gèng méi xiǎnghǎo qù nǎge guójiā."
+        },
+        {
+          "speaker": "李文",
+          "cn": "你可以去中国学中文啊。比如可以去北京、上海这样的大城市，那里有很多好大学，也有很多留学生。",
+          "pinyin": "Nǐ kěyǐ qù Zhōngguó xué Zhōngwén a. Bǐrú kěyǐ qù Běijīng, Shànghǎi zhèyàng de dà chéngshì, nàlǐ yǒu hěn duō hǎo dàxué, yě yǒu hěn duō liúxuéshēng."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "好，那我上网查一查。",
+          "pinyin": "Hǎo, nà wǒ shàngwǎng chá yi chá."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我给你介绍几个有用的网站。",
+          "pinyin": "Wǒ gěi nǐ jièshào jǐ ge yǒuyòng de wǎngzhàn."
+        }
+      ],
+      "translation_vn": "Lý Văn: Thiên Trung, sao điện thoại của cậu lại tắt máy vậy?\nTrần Thiên Trung: Điện thoại mình hết pin rồi. Cậu tìm mình có việc gì à?\nLý Văn: Hôm kia mình gặp Gia Nguyệt, cô ấy nói với mình là cậu định tiếp tục đi du học?\nTrần Thiên Trung: Đúng vậy, nhưng mình vẫn chưa nghĩ ra nên học gì, càng chưa nghĩ ra nên đi nước nào nữa.\nLý Văn: Cậu có thể sang Trung Quốc học tiếng Trung mà. Ví dụ có thể đến những thành phố lớn như Bắc Kinh, Thượng Hải, ở đó có rất nhiều trường đại học tốt, cũng có rất nhiều du học sinh.\nTrần Thiên Trung: Được, vậy mình lên mạng tra thử xem.\nLý Văn: Mình giới thiệu cho cậu vài trang web hữu ích nhé.",
+      "audio_dialogue": "17-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "17-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中的手机为什么关机了？",
+          "q_vn": "Vì sao điện thoại của Trần Thiên Trung bị tắt máy?",
+          "a_cn": "因为他的手机没电了。",
+          "a_vn": "Vì điện thoại của anh ấy hết pin rồi."
+        },
+        {
+          "q_cn": "李文从家月那里听到了什么消息？",
+          "q_vn": "Lý Văn nghe được tin gì từ Gia Nguyệt?",
+          "a_cn": "他听说陈天中打算继续留学。",
+          "a_vn": "Anh ấy nghe nói Trần Thiên Trung định tiếp tục đi du học."
+        },
+        {
+          "q_cn": "李文建议陈天中去哪里留学，为什么？",
+          "q_vn": "Lý Văn đề nghị Trần Thiên Trung đi du học ở đâu, vì sao?",
+          "a_cn": "他建议陈天中去中国的北京、上海这样的大城市，因为那里有很多好大学，也有很多留学生。",
+          "a_vn": "Anh ấy đề nghị đi những thành phố lớn của Trung Quốc như Bắc Kinh, Thượng Hải, vì ở đó có nhiều trường đại học tốt và nhiều du học sinh."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "大学生活马上就要结束了，我最近经常被问到一个问题——\"你以后想做什么\"，这个问题真不容易回答。我也问了几个同学，大家选择的方向都不同。有的想继续在学校学习，有的打算出国留学，还有的决定先找工作。我认为只有想清楚自己真正喜欢什么，才能做出最合适的选择。对我来说，想清楚\"真正喜欢什么\"是个难题。",
+          "pinyin": "Dàxué shēnghuó mǎshàng jiù yào jiéshù le, wǒ zuìjìn jīngcháng bèi wèndào yí ge wèntí — \"nǐ yǐhòu xiǎng zuò shénme\", zhège wèntí zhēn bù róngyì huídá. Wǒ yě wènle jǐ ge tóngxué, dàjiā xuǎnzé de fāngxiàng dōu bù tóng. Yǒude xiǎng jìxù zài xuéxiào xuéxí, yǒude dǎsuan chūguó liúxué, hái yǒude juédìng xiān zhǎo gōngzuò. Wǒ rènwéi zhǐyǒu xiǎng qīngchu zìjǐ zhēnzhèng xǐhuan shénme, cái néng zuòchū zuì héshì de xuǎnzé. Duì wǒ lái shuō, xiǎng qīngchu \"zhēnzhèng xǐhuan shénme\" shì ge nántí."
+        }
+      ],
+      "translation_vn": "Cuộc sống đại học sắp kết thúc rồi, gần đây tôi thường xuyên bị hỏi một câu hỏi — \"Sau này bạn muốn làm gì\", câu hỏi này thật không dễ trả lời. Tôi cũng đã hỏi vài người bạn học, hướng lựa chọn của mọi người đều khác nhau. Có người muốn tiếp tục học ở trường, có người định đi du học nước ngoài, lại có người quyết định tìm việc làm trước. Tôi cho rằng chỉ khi nghĩ rõ bản thân thực sự thích gì, mới có thể đưa ra lựa chọn phù hợp nhất. Đối với tôi, việc nghĩ rõ \"thực sự thích gì\" là một bài toán khó.",
+      "audio_dialogue": "17-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "17-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "作者最近经常被问到什么问题？",
+          "q_vn": "Gần đây tác giả thường bị hỏi câu hỏi gì?",
+          "a_cn": "他经常被问到\"你以后想做什么\"这个问题。",
+          "a_vn": "Anh ấy thường bị hỏi câu \"Sau này bạn muốn làm gì\"."
+        },
+        {
+          "q_cn": "同学们对未来的选择一样吗？",
+          "q_vn": "Lựa chọn về tương lai của các bạn học có giống nhau không?",
+          "a_cn": "不一样，有的想继续学习，有的打算出国留学，还有的决定先找工作。",
+          "a_vn": "Không giống nhau, có người muốn tiếp tục học, có người định đi du học, có người quyết định tìm việc trước."
+        },
+        {
+          "q_cn": "作者认为怎样才能做出最合适的选择？",
+          "q_vn": "Tác giả cho rằng làm thế nào mới có thể đưa ra lựa chọn phù hợp nhất?",
+          "a_cn": "他认为只有想清楚自己真正喜欢什么，才能做出最合适的选择。",
+          "a_vn": "Anh ấy cho rằng chỉ khi nghĩ rõ bản thân thực sự thích gì mới có thể đưa ra lựa chọn phù hợp nhất."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "vocab": [
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "pos": "giới.",
+      "vn": "từ",
+      "examples": [
+        {
+          "cn": "我从中国来。",
+          "pinyin": "Wǒ cóng Zhōngguó lái.",
+          "vn": "Tôi đến từ Trung Quốc."
+        },
+        {
+          "cn": "从这儿到学校很近。",
+          "pinyin": "Cóng zhèr dào xuéxiào hěn jìn.",
+          "vn": "Từ đây đến trường rất gần."
+        },
+        {
+          "cn": "他从早上到晚上都在工作。",
+          "pinyin": "Tā cóng zǎoshang dào wǎnshang dōu zài gōngzuò.",
+          "vn": "Anh ấy làm việc từ sáng đến tối."
+        }
+      ]
+    },
+    {
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "pos": "giới./dgt.",
+      "vn": "hướng tới, đi đến, về phía",
+      "examples": [
+        {
+          "cn": "往前走就是医院。",
+          "pinyin": "Wǎng qián zǒu jiù shì yīyuàn.",
+          "vn": "Đi thẳng về phía trước là bệnh viện."
+        },
+        {
+          "cn": "这辆车往北京开。",
+          "pinyin": "Zhè liàng chē wǎng Běijīng kāi.",
+          "vn": "Chiếc xe này chạy về hướng Bắc Kinh."
+        },
+        {
+          "cn": "请往右边看。",
+          "pinyin": "Qǐng wǎng yòubian kàn.",
+          "vn": "Xin hãy nhìn về bên phải."
+        }
+      ]
+    },
+    {
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "pos": "dgt.",
+      "vn": "chạy",
+      "examples": [
+        {
+          "cn": "他跑得很快。",
+          "pinyin": "Tā pǎo de hěn kuài.",
+          "vn": "Anh ấy chạy rất nhanh."
+        },
+        {
+          "cn": "小狗在公园里跑。",
+          "pinyin": "Xiǎogǒu zài gōngyuán lǐ pǎo.",
+          "vn": "Con chó con chạy trong công viên."
+        },
+        {
+          "cn": "别跑,慢慢走。",
+          "pinyin": "Bié pǎo, mànmàn zǒu.",
+          "vn": "Đừng chạy, đi từ từ thôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "pos": "dgt.",
+      "vn": "đánh, chơi (thể thao)",
+      "examples": [
+        {
+          "cn": "他喜欢打篮球。",
+          "pinyin": "Tā xǐhuan dǎ lánqiú.",
+          "vn": "Anh ấy thích chơi bóng rổ."
+        },
+        {
+          "cn": "别打人!",
+          "pinyin": "Bié dǎ rén!",
+          "vn": "Đừng đánh người!"
+        },
+        {
+          "cn": "我想给你打电话。",
+          "pinyin": "Wǒ xiǎng gěi nǐ dǎ diànhuà.",
+          "vn": "Tôi muốn gọi điện cho bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "篮球",
+      "pinyin": "lánqiú",
+      "pos": "dt.",
+      "vn": "bóng rổ",
+      "examples": [
+        {
+          "cn": "我们下午打篮球,好吗?",
+          "pinyin": "Wǒmen xiàwǔ dǎ lánqiú, hǎo ma?",
+          "vn": "Chiều nay chúng ta chơi bóng rổ nhé?"
+        },
+        {
+          "cn": "他的篮球打得很好。",
+          "pinyin": "Tā de lánqiú dǎ de hěn hǎo.",
+          "vn": "Anh ấy chơi bóng rổ rất giỏi."
+        },
+        {
+          "cn": "这个篮球是新买的。",
+          "pinyin": "Zhège lánqiú shì xīn mǎi de.",
+          "vn": "Quả bóng rổ này mới mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "pos": "dt./dgt.",
+      "vn": "thể thao, môn thể thao, vận động, tập thể dục...",
+      "examples": [
+        {
+          "cn": "游泳是一种很好的运动。",
+          "pinyin": "Yóuyǒng shì yì zhǒng hěn hǎo de yùndòng.",
+          "vn": "Bơi lội là một môn thể thao rất tốt."
+        },
+        {
+          "cn": "你每天运动吗?",
+          "pinyin": "Nǐ měitiān yùndòng ma?",
+          "vn": "Bạn có vận động mỗi ngày không?"
+        },
+        {
+          "cn": "医生让我多运动。",
+          "pinyin": "Yīshēng ràng wǒ duō yùndòng.",
+          "vn": "Bác sĩ bảo tôi vận động nhiều hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "踢",
+      "pinyin": "tī",
+      "pos": "dgt.",
+      "vn": "đá",
+      "examples": [
+        {
+          "cn": "他喜欢踢足球。",
+          "pinyin": "Tā xǐhuan tī zúqiú.",
+          "vn": "Anh ấy thích đá bóng."
+        },
+        {
+          "cn": "别踢我的椅子。",
+          "pinyin": "Bié tī wǒ de yǐzi.",
+          "vn": "Đừng đá ghế của tôi."
+        },
+        {
+          "cn": "小孩儿在踢球。",
+          "pinyin": "Xiǎoháir zài tī qiú.",
+          "vn": "Đứa trẻ đang đá bóng."
+        }
+      ]
+    },
+    {
+      "hanzi": "足球",
+      "pinyin": "zúqiú",
+      "pos": "dt.",
+      "vn": "bóng đá",
+      "examples": [
+        {
+          "cn": "他是我们学校的足球明星。",
+          "pinyin": "Tā shì wǒmen xuéxiào de zúqiú míngxīng.",
+          "vn": "Anh ấy là ngôi sao bóng đá của trường chúng tôi."
+        },
+        {
+          "cn": "我们周末一起看足球比赛吧。",
+          "pinyin": "Wǒmen zhōumò yìqǐ kàn zúqiú bǐsài ba.",
+          "vn": "Cuối tuần chúng ta cùng xem trận bóng đá nhé."
+        },
+        {
+          "cn": "弟弟每天都踢足球。",
+          "pinyin": "Dìdi měitiān dōu tī zúqiú.",
+          "vn": "Em trai hàng ngày đều đá bóng."
+        }
+      ]
+    },
+    {
+      "hanzi": "球",
+      "pinyin": "qiú",
+      "pos": "dt.",
+      "vn": "quả bóng",
+      "examples": [
+        {
+          "cn": "这个球是谁的?",
+          "pinyin": "Zhège qiú shì shéi de?",
+          "vn": "Quả bóng này là của ai?"
+        },
+        {
+          "cn": "小狗把球叼回来了。",
+          "pinyin": "Xiǎogǒu bǎ qiú diāo huílái le.",
+          "vn": "Con chó con ngậm quả bóng mang về."
+        },
+        {
+          "cn": "球掉到河里了。",
+          "pinyin": "Qiú diào dào hé lǐ le.",
+          "vn": "Quả bóng rơi xuống sông rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "pos": "trợ.",
+      "vn": "dùng giữa động từ/tính từ và bổ ngữ kết quả/trình độ",
+      "examples": [
+        {
+          "cn": "他说得很好。",
+          "pinyin": "Tā shuō de hěn hǎo.",
+          "vn": "Anh ấy nói rất hay."
+        },
+        {
+          "cn": "你今天来得早。",
+          "pinyin": "Nǐ jīntiān lái de zǎo.",
+          "vn": "Hôm nay bạn đến sớm."
+        },
+        {
+          "cn": "她高兴得跳了起来。",
+          "pinyin": "Tā gāoxìng de tiào le qǐlái.",
+          "vn": "Cô ấy vui đến mức nhảy cẫng lên."
+        }
+      ]
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "pos": "dgt.",
+      "vn": "chạy bộ",
+      "examples": [
+        {
+          "cn": "我每天早上跑步。",
+          "pinyin": "Wǒ měitiān zǎoshang pǎobù.",
+          "vn": "Mỗi sáng tôi đều chạy bộ."
+        },
+        {
+          "cn": "跑步对身体很好。",
+          "pinyin": "Pǎobù duì shēntǐ hěn hǎo.",
+          "vn": "Chạy bộ rất tốt cho sức khỏe."
+        },
+        {
+          "cn": "他喜欢在公园跑步。",
+          "pinyin": "Tā xǐhuan zài gōngyuán pǎobù.",
+          "vn": "Anh ấy thích chạy bộ trong công viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "pos": "dgt.",
+      "vn": "bơi, bơi lội",
+      "examples": [
+        {
+          "cn": "夏天我们常常去游泳。",
+          "pinyin": "Xiàtiān wǒmen chángcháng qù yóuyǒng.",
+          "vn": "Mùa hè chúng tôi thường đi bơi."
+        },
+        {
+          "cn": "我不会游泳。",
+          "pinyin": "Wǒ bú huì yóuyǒng.",
+          "vn": "Tôi không biết bơi."
+        },
+        {
+          "cn": "她游泳游得很快。",
+          "pinyin": "Tā yóuyǒng yóu de hěn kuài.",
+          "vn": "Cô ấy bơi rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "游",
+      "pinyin": "yóu",
+      "pos": "dgt.",
+      "vn": "bơi, bơi lội",
+      "examples": [
+        {
+          "cn": "他游得比我快。",
+          "pinyin": "Tā yóu de bǐ wǒ kuài.",
+          "vn": "Anh ấy bơi nhanh hơn tôi."
+        },
+        {
+          "cn": "鱼在水里游来游去。",
+          "pinyin": "Yú zài shuǐ lǐ yóu lái yóu qù.",
+          "vn": "Con cá bơi qua bơi lại trong nước."
+        },
+        {
+          "cn": "我们一起游到那边去吧。",
+          "pinyin": "Wǒmen yìqǐ yóu dào nàbiān qù ba.",
+          "vn": "Chúng ta cùng bơi qua bên đó đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "pos": "dt./dgt.",
+      "vn": "sở thích, thích",
+      "examples": [
+        {
+          "cn": "你的爱好是什么?",
+          "pinyin": "Nǐ de àihào shì shénme?",
+          "vn": "Sở thích của bạn là gì?"
+        },
+        {
+          "cn": "我的爱好是看书。",
+          "pinyin": "Wǒ de àihào shì kàn shū.",
+          "vn": "Sở thích của tôi là đọc sách."
+        },
+        {
+          "cn": "他爱好运动。",
+          "pinyin": "Tā àihào yùndòng.",
+          "vn": "Anh ấy thích thể thao."
+        }
+      ]
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "pos": "dgt./dt.",
+      "vn": "bắt đầu, lúc đầu",
+      "examples": [
+        {
+          "cn": "电影几点开始?",
+          "pinyin": "Diànyǐng jǐ diǎn kāishǐ?",
+          "vn": "Mấy giờ phim bắt đầu?"
+        },
+        {
+          "cn": "我们开始上课吧。",
+          "pinyin": "Wǒmen kāishǐ shàngkè ba.",
+          "vn": "Chúng ta bắt đầu học thôi."
+        },
+        {
+          "cn": "一开始我不懂,后来就明白了。",
+          "pinyin": "Yì kāishǐ wǒ bù dǒng, hòulái jiù míngbai le.",
+          "vn": "Lúc đầu tôi không hiểu, sau đó thì hiểu rồi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "紧缩复句 \"一……就……\" (Câu ghép rút gọn \"一……就……\")",
+      "explanation_vn": "Câu ghép rút gọn \"一……就……\" biểu thị hành động thứ hai xảy ra ngay sau hành động thứ nhất; đồng thời cũng thể hiện hành động thứ nhất là điều kiện hoặc nguyên nhân, còn hành động thứ hai là kết quả. Khi chủ ngữ giống nhau, chủ ngữ được đặt trước \"一\" hoặc \"就\"; khi chủ ngữ khác nhau, hai chủ ngữ lần lượt đứng trước \"一\" và \"就\". Lưu ý về vị trí: \"一\" và \"就\" đều là phó từ nên luôn đứng sau chủ ngữ, trước động từ; nếu hai vế cùng chủ ngữ thì chủ ngữ chỉ cần nêu một lần ở đầu câu (trước \"一\" hoặc trước \"就\" đều được).",
+      "examples": [
+        {
+          "cn": "你怎么一下课就往外跑？",
+          "pinyin": "Nǐ zěnme yī xiàkè jiù wǎng wài pǎo?",
+          "vn": "Sao cậu cứ tan học là chạy ra ngoài thế?"
+        },
+        {
+          "cn": "我一到家，妈妈就打电话了。",
+          "pinyin": "Wǒ yī dào jiā, māma jiù dǎ diànhuà le.",
+          "vn": "Tôi vừa về đến nhà là mẹ gọi điện tới."
+        },
+        {
+          "cn": "一到星期六，陈天中就跟同学去打篮球。",
+          "pinyin": "Yī dào xīngqīliù, Chén Tiānzhōng jiù gēn tóngxué qù dǎ lánqiú.",
+          "vn": "Cứ đến thứ Bảy là Trần Thiên Trung đi chơi bóng rổ với bạn."
+        }
+      ]
+    },
+    {
+      "title": "状态补语 (1) (Bổ ngữ trạng thái (1))",
+      "explanation_vn": "Bổ ngữ trạng thái dùng sau động từ, để nói rõ thêm trạng thái của hành động. Cấu trúc cơ bản: động từ + 得 + cụm tính từ. Hình thức phủ định là thêm \"不\" trước tính từ. Hình thức nghi vấn có ba cách: (1) thêm \"吗\" ở cuối câu; (2) động từ + 得 + tính từ + 不 + tính từ; (3) động từ + 得 + 怎么样. Lưu ý: \"不\" (phủ định) luôn đứng sau \"得\", trước tính từ (跑得不快), không được đặt \"不\" trước \"得\". Tính từ đứng sau \"得\" thường có thêm \"很\" hoặc phó từ mức độ khác đi kèm, nhưng khi đó \"很\" không nhất thiết mang nghĩa \"rất\".",
+      "examples": [
+        {
+          "cn": "我踢得还可以。",
+          "pinyin": "Wǒ tī de hái kěyǐ.",
+          "vn": "Mình đá cũng tạm được."
+        },
+        {
+          "cn": "他们打得很高兴。",
+          "pinyin": "Tāmen dǎ de hěn gāoxìng.",
+          "vn": "Họ chơi rất vui."
+        },
+        {
+          "cn": "白家月跑得不快。",
+          "pinyin": "Bái Jiāyuè pǎo de bú kuài.",
+          "vn": "Bạch Gia Nguyệt chạy không nhanh."
+        },
+        {
+          "cn": "你跑得快吗？",
+          "pinyin": "Nǐ pǎo de kuài ma?",
+          "vn": "Bạn chạy có nhanh không?"
+        },
+        {
+          "cn": "他跑得早不早？",
+          "pinyin": "Tā pǎo de zǎo bu zǎo?",
+          "vn": "Anh ấy đến có sớm không?"
+        },
+        {
+          "cn": "他们跑得怎么样？",
+          "pinyin": "Tāmen pǎo de zěnmeyàng?",
+          "vn": "Họ chạy thế nào?"
+        }
+      ]
+    },
+    {
+      "title": "状态补语 (2) (Bổ ngữ trạng thái (2))",
+      "explanation_vn": "Trong câu có bổ ngữ trạng thái, nếu động từ là từ li hợp, cần lặp lại từ tố có tính chất động từ. Nếu động từ có tân ngữ, có thể đảo tân ngữ lên trước động từ hoặc lặp lại động từ. Mẹo nhớ khi động từ có tân ngữ: V + O + V + 得 + tính từ (说中文说得好) hoặc đưa tân ngữ lên đầu O + V + 得 + tính từ (中文说得好) — không được nói \"说中文得好\".",
+      "examples": [
+        {
+          "cn": "我游泳游得不快。",
+          "pinyin": "Wǒ yóuyǒng yóu de bú kuài.",
+          "vn": "Tôi bơi không nhanh."
+        },
+        {
+          "cn": "你篮球打得怎么样？",
+          "pinyin": "Nǐ lánqiú dǎ de zěnmeyàng?",
+          "vn": "Bạn chơi bóng rổ thế nào?"
+        },
+        {
+          "cn": "白家月写汉字写得很好看。",
+          "pinyin": "Bái Jiāyuè xiě Hànzì xiě de hěn hǎokàn.",
+          "vn": "Bạch Gia Nguyệt viết chữ Hán rất đẹp."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "安妮，你是什么时候从北京回来的？",
+          "pinyin": "Ānnī, nǐ shì shénme shíhou cóng Běijīng huílái de?"
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "昨天下午。天中，你怎么一下课就往外跑？",
+          "pinyin": "Zuótiān xiàwǔ. Tiānzhōng, nǐ zěnme yī xiàkè jiù wǎng wài pǎo?"
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "我跟同学说好了，一起去打篮球。",
+          "pinyin": "Wǒ gēn tóngxué shuōhǎo le, yìqǐ qù dǎ lánqiú."
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "我也想跟你们一起玩。",
+          "pinyin": "Wǒ yě xiǎng gēn nǐmen yìqǐ wán."
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "没问题，走吧。",
+          "pinyin": "Méi wèntí, zǒu ba."
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Annie, bạn từ Bắc Kinh về khi nào vậy?\nAnnie: Chiều hôm qua. Thiên Trung, sao vừa mới tan học là bạn chạy ra ngoài ngay vậy?\nTrần Thiên Trung: Mình đã hẹn với các bạn cùng đi chơi bóng rổ.\nAnnie: Mình cũng muốn chơi cùng các bạn.\nTrần Thiên Trung: Không vấn đề gì, đi thôi!",
+      "audio_dialogue": "7-1.mp3",
+      "audio_vocab": "7-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "安妮是什么时候从北京回来的？",
+          "q_vn": "Annie từ Bắc Kinh về khi nào?",
+          "a_cn": "昨天下午。",
+          "a_vn": "Chiều hôm qua."
+        },
+        {
+          "q_cn": "天中一下课就要去做什么？",
+          "q_vn": "Thiên Trung vừa tan học là đi làm gì?",
+          "a_cn": "他跟同学说好了，一起去打篮球。",
+          "a_vn": "Anh ấy đã hẹn với các bạn cùng đi chơi bóng rổ."
+        },
+        {
+          "q_cn": "安妮想做什么？",
+          "q_vn": "Annie muốn làm gì?",
+          "a_cn": "她也想跟他们一起玩（打篮球）。",
+          "a_vn": "Cô ấy cũng muốn chơi (bóng rổ) cùng các bạn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "天中，你是不是很喜欢打篮球？",
+          "pinyin": "Tiānzhōng, nǐ shì bu shì hěn xǐhuan dǎ lánqiú?"
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "没错。",
+          "pinyin": "Méi cuò."
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "你还喜欢什么运动？",
+          "pinyin": "Nǐ hái xǐhuan shénme yùndòng?"
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "我还喜欢踢足球，一到星期天就跟朋友们去踢球。",
+          "pinyin": "Wǒ hái xǐhuan tī zúqiú, yī dào xīngqītiān jiù gēn péngyoumen qù tī qiú."
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "你踢得怎么样？",
+          "pinyin": "Nǐ tī de zěnmeyàng?"
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "我踢得还可以。",
+          "pinyin": "Wǒ tī de hái kěyǐ."
+        }
+      ],
+      "translation_vn": "Annie: Thiên Trung, có phải bạn rất thích chơi bóng rổ không?\nTrần Thiên Trung: Đúng vậy.\nAnnie: Bạn còn thích môn thể thao nào khác?\nTrần Thiên Trung: Mình còn thích chơi bóng đá nữa, cứ đến Chủ nhật mình lại đi đá bóng cùng bạn bè.\nAnnie: Bạn chơi có tốt không?\nTrần Thiên Trung: Mình chơi cũng tàm tạm.",
+      "audio_dialogue": "7-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "7-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "天中还喜欢什么运动？",
+          "q_vn": "Thiên Trung còn thích môn thể thao nào?",
+          "a_cn": "他还喜欢踢足球。",
+          "a_vn": "Anh ấy còn thích chơi bóng đá."
+        },
+        {
+          "q_cn": "天中什么时候跟朋友们去踢球？",
+          "q_vn": "Thiên Trung đi đá bóng cùng bạn bè khi nào?",
+          "a_cn": "一到星期天就跟朋友们去踢球。",
+          "a_vn": "Cứ đến Chủ nhật là đi đá bóng cùng bạn bè."
+        },
+        {
+          "q_cn": "天中足球踢得怎么样？",
+          "q_vn": "Thiên Trung chơi bóng đá thế nào?",
+          "a_cn": "他踢得还可以。",
+          "a_vn": "Anh ấy chơi cũng tàm tạm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "你篮球打得怎么样？",
+          "pinyin": "Nǐ lánqiú dǎ de zěnmeyàng?"
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "打得还可以！",
+          "pinyin": "Dǎ de hái kěyǐ!"
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "跑步呢？你跑步快不快？",
+          "pinyin": "Pǎobù ne? Nǐ pǎobù kuài bu kuài?"
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "我跑得不快，也不太喜欢跑步。",
+          "pinyin": "Wǒ pǎo de bú kuài, yě bú tài xǐhuan pǎobù."
+        },
+        {
+          "speaker": "Chén Tiānzhōng (陈天中)",
+          "cn": "那你喜欢游泳吗？",
+          "pinyin": "Nà nǐ xǐhuan yóuyǒng ma?"
+        },
+        {
+          "speaker": "Annie (安妮)",
+          "cn": "喜欢，但我游泳游得不快。",
+          "pinyin": "Xǐhuan, dàn wǒ yóuyǒng yóu de bú kuài."
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Bạn chơi bóng rổ thế nào?\nAnnie: Chơi cũng tàm tạm.\nTrần Thiên Trung: Còn chạy bộ thì sao? Bạn chạy có nhanh không?\nAnnie: Mình chạy không nhanh, mình cũng không thích chạy bộ lắm.\nTrần Thiên Trung: Vậy bạn có thích bơi không?\nAnnie: Có, nhưng mình bơi không nhanh lắm.",
+      "audio_dialogue": "7-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "7-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "安妮篮球打得怎么样？",
+          "q_vn": "Annie chơi bóng rổ thế nào?",
+          "a_cn": "打得还可以。",
+          "a_vn": "Chơi cũng tàm tạm."
+        },
+        {
+          "q_cn": "安妮喜欢跑步吗？",
+          "q_vn": "Annie có thích chạy bộ không?",
+          "a_cn": "她跑得不快，也不太喜欢跑步。",
+          "a_vn": "Cô ấy chạy không nhanh, cũng không thích chạy bộ lắm."
+        },
+        {
+          "q_cn": "安妮游泳游得怎么样？",
+          "q_vn": "Annie bơi thế nào?",
+          "a_cn": "她喜欢游泳，但游得不快。",
+          "a_vn": "Cô ấy thích bơi, nhưng bơi không nhanh lắm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我的爱好是运动。从上小学开始，我每天都跟爸爸去运动。现在我篮球打得很好，足球踢得不错，游泳游得也很快。我一有时间就去运动。",
+          "pinyin": "Wǒ de àihào shì yùndòng. Cóng shàng xiǎoxué kāishǐ, wǒ měitiān dōu gēn bàba qù yùndòng. Xiànzài wǒ lánqiú dǎ de hěn hǎo, zúqiú tī de búcuò, yóuyǒng yóu de yě hěn kuài. Wǒ yī yǒu shíjiān jiù qù yùndòng."
+        }
+      ],
+      "translation_vn": "Sở thích của tôi là thể thao. Bắt đầu từ khi học tiểu học, ngày nào tôi cũng tập thể dục cùng bố. Bây giờ tôi chơi bóng rổ rất giỏi, chơi bóng đá khá tốt, bơi cũng rất nhanh. Hễ có thời gian là tôi đi chơi thể thao.",
+      "audio_dialogue": "7-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "7-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "“我”的爱好是什么？",
+          "q_vn": "Sở thích của \"tôi\" là gì?",
+          "a_cn": "我的爱好是运动。",
+          "a_vn": "Sở thích của tôi là thể thao."
+        },
+        {
+          "q_cn": "“我”从什么时候开始每天跟爸爸去运动？",
+          "q_vn": "\"Tôi\" bắt đầu tập thể dục cùng bố mỗi ngày từ khi nào?",
+          "a_cn": "从上小学开始。",
+          "a_vn": "Bắt đầu từ khi học tiểu học."
+        },
+        {
+          "q_cn": "“我”游泳游得怎么样？",
+          "q_vn": "\"Tôi\" bơi thế nào?",
+          "a_cn": "我游泳游得很快。",
+          "a_vn": "Tôi bơi rất nhanh."
+        }
+      ]
+    }
+  ]
+}

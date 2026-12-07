@@ -1,0 +1,1119 @@
+{
+  "vocab": [
+    {
+      "hanzi": "房东",
+      "pinyin": "fángdōng",
+      "pos": "dt.",
+      "vn": "chủ nhà",
+      "examples": [
+        {
+          "cn": "我的房东人很好，经常帮我修东西。",
+          "pinyin": "Wǒ de fángdōng rén hěn hǎo, jīngcháng bāng wǒ xiū dōngxi.",
+          "vn": "Chủ nhà của tôi rất tốt bụng, thường giúp tôi sửa đồ."
+        },
+        {
+          "cn": "房东昨天通知我下个月要涨房租。",
+          "pinyin": "Fángdōng zuótiān tōngzhī wǒ xià ge yuè yào zhǎng fángzū.",
+          "vn": "Chủ nhà hôm qua báo tôi là tháng sau sẽ tăng tiền thuê."
+        },
+        {
+          "cn": "我跟房东商量了一下搬家的事。",
+          "pinyin": "Wǒ gēn fángdōng shāngliang le yíxià bānjiā de shì.",
+          "vn": "Tôi đã bàn bạc với chủ nhà về chuyện chuyển nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "出租",
+      "pinyin": "chūzū",
+      "pos": "dgt.",
+      "vn": "cho thuê",
+      "examples": [
+        {
+          "cn": "这套房子正在出租。",
+          "pinyin": "Zhè tào fángzi zhèngzài chūzū.",
+          "vn": "Căn nhà này đang được cho thuê."
+        },
+        {
+          "cn": "他把多余的房间出租给了学生。",
+          "pinyin": "Tā bǎ duōyú de fángjiān chūzū gěi le xuésheng.",
+          "vn": "Anh ấy đã cho sinh viên thuê căn phòng thừa."
+        },
+        {
+          "cn": "我们公司有出租车可以用。",
+          "pinyin": "Wǒmen gōngsī yǒu chūzūchē kěyǐ yòng.",
+          "vn": "Công ty chúng tôi có taxi để sử dụng."
+        }
+      ]
+    },
+    {
+      "hanzi": "房租",
+      "pinyin": "fángzū",
+      "pos": "dt.",
+      "vn": "tiền thuê nhà",
+      "examples": [
+        {
+          "cn": "这边的房租每个月要三千块。",
+          "pinyin": "Zhèbiān de fángzū měi ge yuè yào sānqiān kuài.",
+          "vn": "Tiền thuê nhà ở đây mỗi tháng là ba nghìn tệ."
+        },
+        {
+          "cn": "房租这个月还没交呢。",
+          "pinyin": "Fángzū zhège yuè hái méi jiāo ne.",
+          "vn": "Tiền thuê nhà tháng này vẫn chưa đóng."
+        },
+        {
+          "cn": "市中心的房租比郊区贵多了。",
+          "pinyin": "Shìzhōngxīn de fángzū bǐ jiāoqū guì duō le.",
+          "vn": "Tiền thuê nhà ở trung tâm thành phố đắt hơn ngoại ô nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "收拾",
+      "pinyin": "shōushi",
+      "pos": "dgt.",
+      "vn": "dọn dẹp, thu dọn",
+      "examples": [
+        {
+          "cn": "周末我打算好好收拾一下房间。",
+          "pinyin": "Zhōumò wǒ dǎsuàn hǎohǎo shōushi yíxià fángjiān.",
+          "vn": "Cuối tuần tôi định dọn dẹp phòng cho thật sạch sẽ."
+        },
+        {
+          "cn": "出发之前记得把行李收拾好。",
+          "pinyin": "Chūfā zhīqián jìde bǎ xíngli shōushi hǎo.",
+          "vn": "Trước khi xuất phát nhớ thu dọn hành lý cho gọn gàng."
+        },
+        {
+          "cn": "他从来不收拾自己的桌子。",
+          "pinyin": "Tā cónglái bù shōushi zìjǐ de zhuōzi.",
+          "vn": "Anh ấy chưa bao giờ dọn dẹp bàn của mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "租",
+      "pinyin": "zū",
+      "pos": "dgt.",
+      "vn": "thuê",
+      "examples": [
+        {
+          "cn": "我在北京租了一个单间。",
+          "pinyin": "Wǒ zài Běijīng zū le yí ge dānjiān.",
+          "vn": "Tôi đã thuê một phòng đơn ở Bắc Kinh."
+        },
+        {
+          "cn": "他们打算租一辆车去旅游。",
+          "pinyin": "Tāmen dǎsuàn zū yí liàng chē qù lǚyóu.",
+          "vn": "Họ định thuê một chiếc xe để đi du lịch."
+        },
+        {
+          "cn": "这里租房子方便吗？",
+          "pinyin": "Zhèlǐ zū fángzi fāngbiàn ma?",
+          "vn": "Thuê nhà ở đây có tiện không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "嗯",
+      "pinyin": "ng",
+      "pos": "ct.",
+      "vn": "ừ, vâng",
+      "examples": [
+        {
+          "cn": "嗯，我知道了。",
+          "pinyin": "Ng, wǒ zhīdào le.",
+          "vn": "Ừ, tôi biết rồi."
+        },
+        {
+          "cn": "嗯，这个主意不错。",
+          "pinyin": "Ng, zhège zhǔyi búcuò.",
+          "vn": "Ừ, ý kiến này không tệ."
+        },
+        {
+          "cn": "嗯……让我再想想。",
+          "pinyin": "Ng……ràng wǒ zài xiǎngxiang.",
+          "vn": "Ừm... để tôi nghĩ thêm chút nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "亮",
+      "pinyin": "liàng",
+      "pos": "tt./dgt.",
+      "vn": "sáng, sáng sủa",
+      "examples": [
+        {
+          "cn": "这个房间的灯特别亮。",
+          "pinyin": "Zhège fángjiān de dēng tèbié liàng.",
+          "vn": "Đèn của căn phòng này rất sáng."
+        },
+        {
+          "cn": "天刚亮他就起床了。",
+          "pinyin": "Tiān gāng liàng tā jiù qǐchuáng le.",
+          "vn": "Trời vừa sáng là anh ấy đã dậy rồi."
+        },
+        {
+          "cn": "屋子里亮着一盏小灯。",
+          "pinyin": "Wūzi lǐ liàng zhe yì zhǎn xiǎo dēng.",
+          "vn": "Trong phòng sáng một ngọn đèn nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "pos": "trợ.",
+      "vn": "(trợ từ dùng cuối câu, thường đi với \"了\" để nhấn mạnh sự khẳng định) là được, thế thôi",
+      "examples": [
+        {
+          "cn": "你喜欢就是了，别管别人怎么说。",
+          "pinyin": "Nǐ xǐhuan jiùshì le, bié guǎn biéren zěnme shuō.",
+          "vn": "Bạn thích là được, đừng quan tâm người khác nói gì."
+        },
+        {
+          "cn": "别想太多，做好自己的事就是了。",
+          "pinyin": "Bié xiǎng tài duō, zuò hǎo zìjǐ de shì jiùshì le.",
+          "vn": "Đừng nghĩ nhiều quá, làm tốt việc của mình là được."
+        },
+        {
+          "cn": "他只是说说而已，你别放在心上就是了。",
+          "pinyin": "Tā zhǐshì shuōshuo éryǐ, nǐ bié fàng zài xīnshang jiùshì le.",
+          "vn": "Anh ấy chỉ nói vậy thôi, bạn đừng để trong lòng là được rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhòng",
+      "pos": "dgt.",
+      "vn": "trồng",
+      "examples": [
+        {
+          "cn": "爷爷在院子里种了很多花。",
+          "pinyin": "Yéye zài yuànzi lǐ zhòng le hěn duō huā.",
+          "vn": "Ông nội đã trồng rất nhiều hoa trong sân."
+        },
+        {
+          "cn": "我们打算在阳台上种点蔬菜。",
+          "pinyin": "Wǒmen dǎsuàn zài yángtái shang zhòng diǎn shūcài.",
+          "vn": "Chúng tôi định trồng chút rau trên ban công."
+        },
+        {
+          "cn": "这种树很容易种活。",
+          "pinyin": "Zhè zhǒng shù hěn róngyì zhòng huó.",
+          "vn": "Loại cây này rất dễ trồng sống."
+        }
+      ]
+    },
+    {
+      "hanzi": "周围",
+      "pinyin": "zhōuwéi",
+      "pos": "dt.",
+      "vn": "xung quanh",
+      "examples": [
+        {
+          "cn": "我家周围有很多商店。",
+          "pinyin": "Wǒ jiā zhōuwéi yǒu hěn duō shāngdiàn.",
+          "vn": "Xung quanh nhà tôi có rất nhiều cửa hàng."
+        },
+        {
+          "cn": "学校周围环境很安静。",
+          "pinyin": "Xuéxiào zhōuwéi huánjìng hěn ānjìng.",
+          "vn": "Môi trường xung quanh trường rất yên tĩnh."
+        },
+        {
+          "cn": "他看了看周围，发现没有人。",
+          "pinyin": "Tā kàn le kàn zhōuwéi, fāxiàn méiyǒu rén.",
+          "vn": "Anh ấy nhìn quanh và phát hiện không có ai."
+        }
+      ]
+    },
+    {
+      "hanzi": "不过",
+      "pinyin": "búguò",
+      "pos": "liên.",
+      "vn": "nhưng, tuy nhiên",
+      "examples": [
+        {
+          "cn": "这个地方不错，不过有点儿贵。",
+          "pinyin": "Zhège dìfang búcuò, búguò yǒudiǎnr guì.",
+          "vn": "Chỗ này khá được, nhưng mà hơi đắt một chút."
+        },
+        {
+          "cn": "他很聪明，不过有时候太粗心。",
+          "pinyin": "Tā hěn cōngming, búguò yǒushíhou tài cūxīn.",
+          "vn": "Anh ấy rất thông minh, nhưng đôi khi hơi bất cẩn."
+        },
+        {
+          "cn": "我想去，不过没有时间。",
+          "pinyin": "Wǒ xiǎng qù, búguò méiyǒu shíjiān.",
+          "vn": "Tôi muốn đi, nhưng không có thời gian."
+        }
+      ]
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "pos": "dgt.",
+      "vn": "tốt nghiệp",
+      "examples": [
+        {
+          "cn": "他今年夏天就要毕业了。",
+          "pinyin": "Tā jīnnián xiàtiān jiù yào bìyè le.",
+          "vn": "Mùa hè năm nay anh ấy sắp tốt nghiệp rồi."
+        },
+        {
+          "cn": "毕业以后你有什么打算？",
+          "pinyin": "Bìyè yǐhòu nǐ yǒu shénme dǎsuàn?",
+          "vn": "Sau khi tốt nghiệp bạn có dự định gì?"
+        },
+        {
+          "cn": "我们是同一年毕业的。",
+          "pinyin": "Wǒmen shì tóng yì nián bìyè de.",
+          "vn": "Chúng tôi tốt nghiệp cùng một năm."
+        }
+      ]
+    },
+    {
+      "hanzi": "恐怕",
+      "pinyin": "kǒngpà",
+      "pos": "phó.",
+      "vn": "e rằng, sợ rằng",
+      "examples": [
+        {
+          "cn": "外面下雨了，我们恐怕去不了了。",
+          "pinyin": "Wàimiàn xiàyǔ le, wǒmen kǒngpà qù bu liǎo le.",
+          "vn": "Ngoài trời đang mưa, e là chúng ta không đi được rồi."
+        },
+        {
+          "cn": "这件事恐怕没那么简单。",
+          "pinyin": "Zhè jiàn shì kǒngpà méi nàme jiǎndān.",
+          "vn": "Việc này e rằng không đơn giản như vậy."
+        },
+        {
+          "cn": "他今天恐怕来不了了。",
+          "pinyin": "Tā jīntiān kǒngpà lái bu liǎo le.",
+          "vn": "Hôm nay e là anh ấy không đến được."
+        }
+      ]
+    },
+    {
+      "hanzi": "热闹",
+      "pinyin": "rènao",
+      "pos": "dgt./tt./dt.",
+      "vn": "náo nhiệt, nhộn nhịp; sự náo nhiệt",
+      "examples": [
+        {
+          "cn": "春节的时候街上特别热闹。",
+          "pinyin": "Chūnjié de shíhou jiē shang tèbié rènao.",
+          "vn": "Vào dịp Tết Nguyên Đán đường phố rất náo nhiệt."
+        },
+        {
+          "cn": "我喜欢热闹的地方。",
+          "pinyin": "Wǒ xǐhuan rènao de dìfang.",
+          "vn": "Tôi thích những nơi náo nhiệt."
+        },
+        {
+          "cn": "大家一起聊天，气氛很热闹。",
+          "pinyin": "Dàjiā yìqǐ liáotiān, qìfēn hěn rènao.",
+          "vn": "Mọi người cùng nhau trò chuyện, không khí rất nhộn nhịp."
+        }
+      ]
+    },
+    {
+      "hanzi": "入住",
+      "pinyin": "rùzhù",
+      "pos": "dgt.",
+      "vn": "chuyển vào ở, nhận phòng",
+      "examples": [
+        {
+          "cn": "我们下午三点才能入住酒店。",
+          "pinyin": "Wǒmen xiàwǔ sān diǎn cái néng rùzhù jiǔdiàn.",
+          "vn": "Ba giờ chiều chúng tôi mới có thể nhận phòng khách sạn."
+        },
+        {
+          "cn": "新房子已经装修好了，可以入住了。",
+          "pinyin": "Xīn fángzi yǐjīng zhuāngxiū hǎo le, kěyǐ rùzhù le.",
+          "vn": "Nhà mới đã trang trí xong rồi, có thể dọn vào ở được rồi."
+        },
+        {
+          "cn": "入住的时候需要出示身份证。",
+          "pinyin": "Rùzhù de shíhou xūyào chūshì shēnfènzhèng.",
+          "vn": "Khi nhận phòng cần xuất trình chứng minh thư."
+        }
+      ]
+    },
+    {
+      "hanzi": "日记",
+      "pinyin": "rìjì",
+      "pos": "dt.",
+      "vn": "nhật ký",
+      "examples": [
+        {
+          "cn": "她每天都写日记。",
+          "pinyin": "Tā měitiān dōu xiě rìjì.",
+          "vn": "Mỗi ngày cô ấy đều viết nhật ký."
+        },
+        {
+          "cn": "我把今天发生的事记在了日记里。",
+          "pinyin": "Wǒ bǎ jīntiān fāshēng de shì jì zài le rìjì lǐ.",
+          "vn": "Tôi đã ghi lại chuyện xảy ra hôm nay vào nhật ký."
+        },
+        {
+          "cn": "这是我中学时候写的日记。",
+          "pinyin": "Zhè shì wǒ zhōngxué shíhou xiě de rìjì.",
+          "vn": "Đây là cuốn nhật ký tôi viết hồi trung học."
+        }
+      ]
+    },
+    {
+      "hanzi": "顺利",
+      "pinyin": "shùnlì",
+      "pos": "tt.",
+      "vn": "thuận lợi, suôn sẻ",
+      "examples": [
+        {
+          "cn": "祝你考试顺利！",
+          "pinyin": "Zhù nǐ kǎoshì shùnlì!",
+          "vn": "Chúc bạn thi cử thuận lợi!"
+        },
+        {
+          "cn": "这次旅行一切都很顺利。",
+          "pinyin": "Zhè cì lǚxíng yíqiè dōu hěn shùnlì.",
+          "vn": "Chuyến du lịch lần này mọi thứ đều rất suôn sẻ."
+        },
+        {
+          "cn": "事情没有想象中那么顺利。",
+          "pinyin": "Shìqing méiyǒu xiǎngxiàng zhōng nàme shùnlì.",
+          "vn": "Mọi việc không suôn sẻ như trong tưởng tượng."
+        }
+      ]
+    },
+    {
+      "hanzi": "并",
+      "pinyin": "bìng",
+      "pos": "liên./phó.",
+      "vn": "và, hơn nữa; (nhấn mạnh phủ định) hoàn toàn (không)",
+      "examples": [
+        {
+          "cn": "他并没有想象中那么难相处。",
+          "pinyin": "Tā bìng méiyǒu xiǎngxiàng zhōng nàme nán xiāngchǔ.",
+          "vn": "Anh ấy hoàn toàn không khó gần như trong tưởng tượng."
+        },
+        {
+          "cn": "我并不是不喜欢这个工作。",
+          "pinyin": "Wǒ bìng bú shì bù xǐhuan zhège gōngzuò.",
+          "vn": "Tôi hoàn toàn không phải là không thích công việc này."
+        },
+        {
+          "cn": "会议通过了这个计划，并决定下周开始实施。",
+          "pinyin": "Huìyì tōngguò le zhège jìhuà, bìng juédìng xiàzhōu kāishǐ shíshī.",
+          "vn": "Cuộc họp đã thông qua kế hoạch này, và quyết định tuần sau bắt đầu thực hiện."
+        }
+      ]
+    },
+    {
+      "hanzi": "客厅",
+      "pinyin": "kètīng",
+      "pos": "dt.",
+      "vn": "phòng khách",
+      "examples": [
+        {
+          "cn": "客厅里放着一张大沙发。",
+          "pinyin": "Kètīng lǐ fàng zhe yì zhāng dà shāfā.",
+          "vn": "Trong phòng khách đặt một chiếc ghế sofa lớn."
+        },
+        {
+          "cn": "我们家的客厅不太大。",
+          "pinyin": "Wǒmen jiā de kètīng bú tài dà.",
+          "vn": "Phòng khách nhà chúng tôi không to lắm."
+        },
+        {
+          "cn": "晚上大家都坐在客厅看电视。",
+          "pinyin": "Wǎnshang dàjiā dōu zuò zài kètīng kàn diànshì.",
+          "vn": "Buổi tối mọi người đều ngồi ở phòng khách xem tivi."
+        }
+      ]
+    },
+    {
+      "hanzi": "台",
+      "pinyin": "tái",
+      "pos": "lượng.",
+      "vn": "(lượng từ dùng cho máy móc, thiết bị,...)",
+      "examples": [
+        {
+          "cn": "我买了一台新电脑。",
+          "pinyin": "Wǒ mǎi le yì tái xīn diànnǎo.",
+          "vn": "Tôi đã mua một chiếc máy tính mới."
+        },
+        {
+          "cn": "厨房里有一台洗碗机。",
+          "pinyin": "Chúfáng lǐ yǒu yì tái xǐwǎnjī.",
+          "vn": "Trong bếp có một chiếc máy rửa bát."
+        },
+        {
+          "cn": "这台空调用了好几年了。",
+          "pinyin": "Zhè tái kōngtiáo yòng le hǎo jǐ nián le.",
+          "vn": "Chiếc điều hòa này đã dùng được mấy năm rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "pos": "dt.",
+      "vn": "nhà bếp",
+      "examples": [
+        {
+          "cn": "妈妈在厨房做饭。",
+          "pinyin": "Māma zài chúfáng zuòfàn.",
+          "vn": "Mẹ đang nấu cơm trong bếp."
+        },
+        {
+          "cn": "这个厨房有点儿小。",
+          "pinyin": "Zhège chúfáng yǒudiǎnr xiǎo.",
+          "vn": "Nhà bếp này hơi nhỏ một chút."
+        },
+        {
+          "cn": "厨房里有很多锅碗瓢盆。",
+          "pinyin": "Chúfáng lǐ yǒu hěn duō guōwǎnpiáopén.",
+          "vn": "Trong bếp có rất nhiều nồi niêu xoong chảo."
+        }
+      ]
+    },
+    {
+      "hanzi": "平常",
+      "pinyin": "píngcháng",
+      "pos": "dt./tt.",
+      "vn": "ngày thường; bình thường",
+      "examples": [
+        {
+          "cn": "他平常不怎么说话。",
+          "pinyin": "Tā píngcháng bù zěnme shuōhuà.",
+          "vn": "Bình thường anh ấy không hay nói chuyện."
+        },
+        {
+          "cn": "我平常都坐地铁上班。",
+          "pinyin": "Wǒ píngcháng dōu zuò dìtiě shàngbān.",
+          "vn": "Bình thường tôi đi tàu điện ngầm đi làm."
+        },
+        {
+          "cn": "今天跟平常不太一样。",
+          "pinyin": "Jīntiān gēn píngcháng bú tài yíyàng.",
+          "vn": "Hôm nay không giống ngày thường lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "基本上",
+      "pinyin": "jīběnshàng",
+      "pos": "phó.",
+      "vn": "về cơ bản, về căn bản",
+      "examples": [
+        {
+          "cn": "这件事基本上已经解决了。",
+          "pinyin": "Zhè jiàn shì jīběnshàng yǐjīng jiějué le.",
+          "vn": "Việc này về cơ bản đã giải quyết xong rồi."
+        },
+        {
+          "cn": "我基本上每天都去健身房。",
+          "pinyin": "Wǒ jīběnshàng měitiān dōu qù jiànshēnfáng.",
+          "vn": "Về cơ bản mỗi ngày tôi đều đến phòng tập."
+        },
+        {
+          "cn": "他说的基本上都是事实。",
+          "pinyin": "Tā shuō de jīběnshàng dōu shì shìshí.",
+          "vn": "Những gì anh ấy nói về cơ bản đều là sự thật."
+        }
+      ]
+    },
+    {
+      "hanzi": "整个",
+      "pinyin": "zhěnggè",
+      "pos": "tt.",
+      "vn": "cả, toàn bộ",
+      "examples": [
+        {
+          "cn": "他整个下午都在睡觉。",
+          "pinyin": "Tā zhěnggè xiàwǔ dōu zài shuìjiào.",
+          "vn": "Cả buổi chiều anh ấy đều ngủ."
+        },
+        {
+          "cn": "这场雨下了整个晚上。",
+          "pinyin": "Zhè chǎng yǔ xià le zhěnggè wǎnshang.",
+          "vn": "Trận mưa này đã rơi suốt cả đêm."
+        },
+        {
+          "cn": "整个班都为他感到骄傲。",
+          "pinyin": "Zhěnggè bān dōu wèi tā gǎndào jiāo'ào.",
+          "vn": "Cả lớp đều cảm thấy tự hào về anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "毛巾",
+      "pinyin": "máojīn",
+      "pos": "dt.",
+      "vn": "khăn mặt",
+      "examples": [
+        {
+          "cn": "请把毛巾挂在那边。",
+          "pinyin": "Qǐng bǎ máojīn guà zài nàbiān.",
+          "vn": "Làm ơn treo khăn mặt ở đằng kia."
+        },
+        {
+          "cn": "这条毛巾是新买的。",
+          "pinyin": "Zhè tiáo máojīn shì xīn mǎi de.",
+          "vn": "Chiếc khăn mặt này mới mua."
+        },
+        {
+          "cn": "洗完脸用毛巾擦干。",
+          "pinyin": "Xǐ wán liǎn yòng máojīn cā gān.",
+          "vn": "Rửa mặt xong dùng khăn lau khô."
+        }
+      ]
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiànyì",
+      "pos": "dt./dgt.",
+      "vn": "đề nghị, gợi ý",
+      "examples": [
+        {
+          "cn": "我建议你早点睡觉。",
+          "pinyin": "Wǒ jiànyì nǐ zǎodiǎn shuìjiào.",
+          "vn": "Tôi đề nghị bạn đi ngủ sớm một chút."
+        },
+        {
+          "cn": "他给了我一个很好的建议。",
+          "pinyin": "Tā gěi le wǒ yí ge hěn hǎo de jiànyì.",
+          "vn": "Anh ấy đã đưa cho tôi một gợi ý rất hay."
+        },
+        {
+          "cn": "谢谢你的建议，我会考虑的。",
+          "pinyin": "Xièxie nǐ de jiànyì, wǒ huì kǎolǜ de.",
+          "vn": "Cảm ơn lời đề nghị của bạn, tôi sẽ cân nhắc."
+        }
+      ]
+    },
+    {
+      "hanzi": "查看",
+      "pinyin": "chákàn",
+      "pos": "dgt.",
+      "vn": "xem xét, kiểm tra",
+      "examples": [
+        {
+          "cn": "请查看一下你的邮箱。",
+          "pinyin": "Qǐng chákàn yíxià nǐ de yóuxiāng.",
+          "vn": "Hãy kiểm tra hộp thư của bạn một chút."
+        },
+        {
+          "cn": "我每天都会查看天气预报。",
+          "pinyin": "Wǒ měitiān dōu huì chákàn tiānqì yùbào.",
+          "vn": "Mỗi ngày tôi đều xem dự báo thời tiết."
+        },
+        {
+          "cn": "他打开手机查看了一下时间。",
+          "pinyin": "Tā dǎkāi shǒujī chákàn le yíxià shíjiān.",
+          "vn": "Anh ấy mở điện thoại xem giờ một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "信息",
+      "pinyin": "xìnxī",
+      "pos": "dt.",
+      "vn": "thông tin",
+      "examples": [
+        {
+          "cn": "你可以在网上查这个信息。",
+          "pinyin": "Nǐ kěyǐ zài wǎngshàng chá zhège xìnxī.",
+          "vn": "Bạn có thể tra thông tin này trên mạng."
+        },
+        {
+          "cn": "他给我发了一条信息。",
+          "pinyin": "Tā gěi wǒ fā le yì tiáo xìnxī.",
+          "vn": "Anh ấy đã gửi cho tôi một tin nhắn."
+        },
+        {
+          "cn": "这个消息来源的信息不太可靠。",
+          "pinyin": "Zhège xiāoxi láiyuán de xìnxī bú tài kěkào.",
+          "vn": "Thông tin từ nguồn tin này không mấy đáng tin cậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "查找",
+      "pinyin": "cházhǎo",
+      "pos": "dgt.",
+      "vn": "tìm kiếm",
+      "examples": [
+        {
+          "cn": "我在网上查找相关的资料。",
+          "pinyin": "Wǒ zài wǎngshàng cházhǎo xiāngguān de zīliào.",
+          "vn": "Tôi đang tìm kiếm tài liệu liên quan trên mạng."
+        },
+        {
+          "cn": "他花了很长时间查找原因。",
+          "pinyin": "Tā huā le hěn cháng shíjiān cházhǎo yuányīn.",
+          "vn": "Anh ấy đã mất rất nhiều thời gian tìm hiểu nguyên nhân."
+        },
+        {
+          "cn": "你可以用这个软件查找附近的餐厅。",
+          "pinyin": "Nǐ kěyǐ yòng zhège ruǎnjiàn cházhǎo fùjìn de cāntīng.",
+          "vn": "Bạn có thể dùng phần mềm này để tìm nhà hàng gần đó."
+        }
+      ]
+    },
+    {
+      "hanzi": "接着",
+      "pinyin": "jiēzhe",
+      "pos": "phó./dgt.",
+      "vn": "tiếp theo, sau đó",
+      "examples": [
+        {
+          "cn": "他说完以后，接着就离开了。",
+          "pinyin": "Tā shuō wán yǐhòu, jiēzhe jiù líkāi le.",
+          "vn": "Anh ấy nói xong là lập tức rời đi."
+        },
+        {
+          "cn": "先把菜洗好，接着切成小块。",
+          "pinyin": "Xiān bǎ cài xǐ hǎo, jiēzhe qiē chéng xiǎo kuài.",
+          "vn": "Trước tiên rửa sạch rau, tiếp theo cắt thành miếng nhỏ."
+        },
+        {
+          "cn": "他接着我的话往下讲。",
+          "pinyin": "Tā jiēzhe wǒ de huà wǎng xià jiǎng.",
+          "vn": "Anh ấy tiếp lời tôi nói tiếp."
+        }
+      ]
+    },
+    {
+      "hanzi": "同时",
+      "pinyin": "tóngshí",
+      "pos": "liên./dt.",
+      "vn": "đồng thời",
+      "examples": [
+        {
+          "cn": "他一边听音乐，同时一边做作业。",
+          "pinyin": "Tā yìbiān tīng yīnyuè, tóngshí yìbiān zuò zuòyè.",
+          "vn": "Anh ấy vừa nghe nhạc, đồng thời vừa làm bài tập."
+        },
+        {
+          "cn": "这个方法又快又好，同时也很省钱。",
+          "pinyin": "Zhège fāngfǎ yòu kuài yòu hǎo, tóngshí yě hěn shěngqián.",
+          "vn": "Phương pháp này vừa nhanh vừa tốt, đồng thời cũng rất tiết kiệm tiền."
+        },
+        {
+          "cn": "两件事几乎是同时发生的。",
+          "pinyin": "Liǎng jiàn shì jīhū shì tóngshí fāshēng de.",
+          "vn": "Hai việc này gần như xảy ra đồng thời."
+        }
+      ]
+    },
+    {
+      "hanzi": "位置",
+      "pinyin": "wèizhì",
+      "pos": "dt.",
+      "vn": "vị trí",
+      "examples": [
+        {
+          "cn": "这个房子的位置很方便。",
+          "pinyin": "Zhège fángzi de wèizhì hěn fāngbiàn.",
+          "vn": "Vị trí của căn nhà này rất tiện lợi."
+        },
+        {
+          "cn": "请把杯子放回原来的位置。",
+          "pinyin": "Qǐng bǎ bēizi fàng huí yuánlái de wèizhì.",
+          "vn": "Hãy đặt cốc về vị trí ban đầu."
+        },
+        {
+          "cn": "我找不到这家店的具体位置。",
+          "pinyin": "Wǒ zhǎo bu dào zhè jiā diàn de jùtǐ wèizhì.",
+          "vn": "Tôi không tìm được vị trí cụ thể của cửa hàng này."
+        }
+      ]
+    },
+    {
+      "hanzi": "价格",
+      "pinyin": "jiàgé",
+      "pos": "dt.",
+      "vn": "giá cả",
+      "examples": [
+        {
+          "cn": "这家店的价格挺合理的。",
+          "pinyin": "Zhè jiā diàn de jiàgé tǐng hélǐ de.",
+          "vn": "Giá cả của cửa hàng này khá hợp lý."
+        },
+        {
+          "cn": "最近水果的价格涨了不少。",
+          "pinyin": "Zuìjìn shuǐguǒ de jiàgé zhǎng le bùshǎo.",
+          "vn": "Dạo gần đây giá hoa quả đã tăng khá nhiều."
+        },
+        {
+          "cn": "你可以比较一下不同商店的价格。",
+          "pinyin": "Nǐ kěyǐ bǐjiào yíxià bùtóng shāngdiàn de jiàgé.",
+          "vn": "Bạn có thể so sánh giá cả của các cửa hàng khác nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng",
+      "pos": "tt./dt.",
+      "vn": "lý tưởng",
+      "examples": [
+        {
+          "cn": "这个结果不太理想。",
+          "pinyin": "Zhège jiéguǒ bú tài lǐxiǎng.",
+          "vn": "Kết quả này không mấy lý tưởng."
+        },
+        {
+          "cn": "这套房子的位置非常理想。",
+          "pinyin": "Zhè tào fángzi de wèizhì fēicháng lǐxiǎng.",
+          "vn": "Vị trí của căn nhà này rất lý tưởng."
+        },
+        {
+          "cn": "每个人都有自己的理想。",
+          "pinyin": "Měi ge rén dōu yǒu zìjǐ de lǐxiǎng.",
+          "vn": "Mỗi người đều có lý tưởng của riêng mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "由于",
+      "pinyin": "yóuyú",
+      "pos": "liên./giới.",
+      "vn": "do, bởi vì",
+      "examples": [
+        {
+          "cn": "由于下大雨，比赛取消了。",
+          "pinyin": "Yóuyú xià dàyǔ, bǐsài qǔxiāo le.",
+          "vn": "Do trời mưa to nên trận đấu đã bị hủy."
+        },
+        {
+          "cn": "由于身体不舒服，他请假了。",
+          "pinyin": "Yóuyú shēntǐ bù shūfu, tā qǐngjià le.",
+          "vn": "Do cảm thấy không khỏe nên anh ấy đã xin nghỉ."
+        },
+        {
+          "cn": "由于工作太忙，他很久没回家了。",
+          "pinyin": "Yóuyú gōngzuò tài máng, tā hěn jiǔ méi huíjiā le.",
+          "vn": "Do công việc quá bận nên anh ấy đã lâu không về nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "工资",
+      "pinyin": "gōngzī",
+      "pos": "dt.",
+      "vn": "tiền lương",
+      "examples": [
+        {
+          "cn": "他这个月的工资还没发。",
+          "pinyin": "Tā zhège yuè de gōngzī hái méi fā.",
+          "vn": "Lương tháng này của anh ấy vẫn chưa được phát."
+        },
+        {
+          "cn": "这份工作工资不高，但是很稳定。",
+          "pinyin": "Zhè fèn gōngzuò gōngzī bù gāo, dànshì hěn wěndìng.",
+          "vn": "Công việc này lương không cao nhưng rất ổn định."
+        },
+        {
+          "cn": "公司每个月十号发工资。",
+          "pinyin": "Gōngsī měi ge yuè shí hào fā gōngzī.",
+          "vn": "Công ty trả lương vào ngày mười hằng tháng."
+        }
+      ]
+    },
+    {
+      "hanzi": "感",
+      "pinyin": "gǎn",
+      "pos": "htố.",
+      "vn": "(hậu tố chỉ cảm giác) cảm",
+      "examples": [
+        {
+          "cn": "他对这份工作很有成就感。",
+          "pinyin": "Tā duì zhè fèn gōngzuò hěn yǒu chéngjiùgǎn.",
+          "vn": "Anh ấy có cảm giác thành tựu rất lớn với công việc này."
+        },
+        {
+          "cn": "这件事让我很有安全感。",
+          "pinyin": "Zhè jiàn shì ràng wǒ hěn yǒu ānquángǎn.",
+          "vn": "Việc này khiến tôi cảm thấy rất an toàn."
+        },
+        {
+          "cn": "住在这里让人有一种归属感。",
+          "pinyin": "Zhù zài zhèlǐ ràng rén yǒu yì zhǒng guīshǔgǎn.",
+          "vn": "Sống ở đây khiến người ta có cảm giác thuộc về."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式\"×就是了\"",
+      "explanation_vn": "Cấu trúc cố định \"×就是了\" được dùng trong khẩu ngữ, đặt ở cuối câu để biểu thị ý khẳng định. Cấu trúc: động từ/cụm động từ + 就是了 (luôn đặt ở CUỐI câu). Ba tình huống hay dùng: dặn dò (告诉我就是了 - cứ báo tôi là được), hứa hẹn (您放心就是了 - cứ yên tâm), an ủi/động viên (下次努力就是了 - lần sau cố gắng là được). Đây là cách nói khẩu ngữ, làm giọng điệu chắc chắn, nhẹ nhàng, giúp người nghe yên tâm.",
+      "examples": [
+        {
+          "cn": "如果决定租了，告诉我就是了。",
+          "pinyin": "",
+          "vn": "Nếu quyết định thuê rồi thì báo cho tôi là được."
+        },
+        {
+          "cn": "我一定能办到，您放心就是了。",
+          "pinyin": "",
+          "vn": "Tôi chắc chắn làm được, ông/bà cứ yên tâm."
+        },
+        {
+          "cn": "这次考得不好没关系，下次努力就是了。",
+          "pinyin": "",
+          "vn": "Lần này thi không tốt cũng không sao, lần sau cố gắng là được."
+        }
+      ]
+    },
+    {
+      "title": "转折复句\"……，不过……\"",
+      "explanation_vn": "Liên từ \"不过\" được dùng ở đầu vế câu thứ hai trong hai vế câu, biểu thị ý chuyển ngoặt. Cấu trúc: Vế 1, 不过 + vế 2 (ý hạn chế/ngược lại); 不过 luôn đứng đầu vế sau, trước chủ ngữ của vế đó. So với 但是, 不过 nhẹ nhàng hơn, thường chỉ dùng để bổ sung MỘT điểm hạn chế nhỏ chứ không phủ định mạnh; vế trước không bắt buộc phải có 虽然 (có thể nói 虽然..., 不过... hoặc chỉ cần vế trước bình thường).",
+      "examples": [
+        {
+          "cn": "这个小区的环境真不错，不过我听说，附近有十几家公司，很多刚毕业的学生都租住在这里。",
+          "pinyin": "",
+          "vn": "Môi trường khu dân cư này thật sự không tệ, nhưng tôi nghe nói gần đó có hơn chục công ty, rất nhiều sinh viên mới tốt nghiệp đều thuê nhà ở đây."
+        },
+        {
+          "cn": "我们在动物园看见了很多动物，不过没看见大熊猫。",
+          "pinyin": "",
+          "vn": "Chúng tôi đã nhìn thấy rất nhiều động vật ở sở thú, nhưng không nhìn thấy gấu trúc."
+        },
+        {
+          "cn": "我刚来北京时还不太习惯这里的天气，不过很快就适应了。",
+          "pinyin": "",
+          "vn": "Khi mới đến Bắc Kinh tôi vẫn chưa quen lắm với thời tiết ở đây, nhưng rất nhanh đã thích nghi được."
+        }
+      ]
+    },
+    {
+      "title": "连词/副词\"并\"",
+      "explanation_vn": "\"并\" có nhiều cách dùng. Phần này giới thiệu hai cách dùng của \"并\" là liên từ và phó từ: (1) \"并\" làm liên từ, nối các động từ song âm tiết, cụm từ hoặc vế câu song song, biểu thị quan hệ song song, mang ý nghĩa tiến thêm một bước; (2) \"并\" làm phó từ, đặt trước từ phủ định để nhấn mạnh ngữ khí phủ định, nói rõ sự thật không phải như vậy. 并 có hai cách dùng: (1) liên từ, nối hai ĐỘNG TỪ/cụm động từ song song (thường cùng chủ ngữ): 房东介绍了东西，并告诉我怎么用 — không dùng để nối hai danh từ (sai: 苹果并香蕉, đúng phải dùng 和: 苹果和香蕉); (2) phó từ, chỉ đứng trước 不/没(有) để phủ định mạnh, phản bác một suy đoán hoặc hiểu lầm trước đó: 并不是..., 并没有....",
+      "examples": [
+        {
+          "cn": "房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。",
+          "pinyin": "",
+          "vn": "Chủ nhà lại giới thiệu cho tôi một lượt về đồ đạc trong nhà, đồng thời cho tôi biết cách sử dụng những thứ đó."
+        },
+        {
+          "cn": "她考上了北京大学并申请到了奖学金。",
+          "pinyin": "",
+          "vn": "Cô ấy thi đỗ vào Đại học Bắc Kinh và xin được học bổng."
+        },
+        {
+          "cn": "我并没有答应你就租这个房子，我还要再想想。",
+          "pinyin": "",
+          "vn": "Tôi hoàn toàn chưa đồng ý thuê căn nhà này, tôi còn phải suy nghĩ thêm."
+        }
+      ]
+    },
+    {
+      "title": "连词/介词\"由于\"",
+      "explanation_vn": "\"由于\" có hai cách dùng: (1) làm liên từ, đặt ở đầu vế câu trước trong câu phức để biểu thị nguyên nhân, vế câu sau thường có các từ như \"所以\", \"因此\"; (2) làm giới từ, biểu thị nguyên nhân hoặc lý do. 由于 có hai cách dùng: liên từ (由于 + nguyên nhân, (所以/因此) + kết quả) và giới từ (由于 + danh từ/cụm danh từ, + kết quả); sắc thái trang trọng hơn 因为. Khác với 因为 (có thể đứng ở vế trước hoặc vế sau: 我没去，因为我病了), 由于 CHỈ đứng ở vế trước, không dùng để nêu nguyên nhân ở vế sau; 由于 đi được với cả 所以 và 因此, còn 因为 thường không đi kèm 因此.",
+      "examples": [
+        {
+          "cn": "在中国，由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房，都选择租房。",
+          "pinyin": "",
+          "vn": "Ở Trung Quốc, do rất nhiều bạn trẻ mới đi làm có mức lương chưa cao lắm, nên ban đầu họ cũng không mua nhà, đều chọn thuê nhà."
+        },
+        {
+          "cn": "由于一直下大雨，所以我们决定不爬山了。",
+          "pinyin": "",
+          "vn": "Do trời mưa to liên tục, nên chúng tôi quyết định không leo núi nữa."
+        },
+        {
+          "cn": "由于大家的努力，这次运动会我们班获得了第一名。",
+          "pinyin": "",
+          "vn": "Nhờ sự nỗ lực của mọi người, trong hội thao lần này lớp chúng tôi đã giành giải nhất."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "房东",
+          "cn": "请进！我给你们介绍一下，这个房子有两个房间，那个大房间出租，房租每月5500元。现在已经收拾好了，想租的话，今天就可以搬进来。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "嗯，这个房间真不小，还挺亮。小区离我们学校也不远。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "房东",
+          "cn": "是的，我们小区离地铁站也很近，生活上很方便。如果决定租了，告诉我就是了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好的，我们再去看看外边的环境。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Chủ nhà: Mời vào! Để tôi giới thiệu cho các em, căn nhà này có hai phòng, phòng lớn kia cho thuê, tiền thuê mỗi tháng 5500 tệ. Hiện tại đã dọn dẹp xong rồi, nếu muốn thuê thì hôm nay có thể dọn vào ở luôn.\nBạch Gia Nguyệt: Dạ, phòng này thật sự không nhỏ, lại khá sáng sủa. Khu này cũng không xa trường của chúng em.\nChủ nhà: Đúng vậy, khu chúng tôi cũng gần ga tàu điện ngầm, sinh hoạt rất tiện lợi. Nếu quyết định thuê thì cứ báo cho tôi là được.\nBạch Gia Nguyệt: Vâng ạ, chúng em đi xem thêm môi trường bên ngoài nữa.",
+      "audio_dialogue": "2-1.mp3",
+      "audio_vocab": "2-2.mp3",
+      "questions": [
+        {
+          "q_cn": "那个出租的大房间每月房租是多少钱？",
+          "q_vn": "Căn phòng lớn cho thuê đó có tiền thuê mỗi tháng là bao nhiêu?",
+          "a_cn": "每月房租是5500元。",
+          "a_vn": "Tiền thuê mỗi tháng là 5500 tệ."
+        },
+        {
+          "q_cn": "如果白家月他们今天决定租房，可以什么时候搬进来？",
+          "q_vn": "Nếu Bạch Gia Nguyệt và các bạn quyết định thuê nhà hôm nay, họ có thể dọn vào khi nào?",
+          "a_cn": "房子已经收拾好了，如果想租，今天就可以搬进来。",
+          "a_vn": "Căn nhà đã dọn dẹp xong, nếu muốn thuê thì hôm nay có thể dọn vào ở ngay."
+        },
+        {
+          "q_cn": "这个小区在生活方面有什么优势？",
+          "q_vn": "Khu nhà này có ưu điểm gì về mặt sinh hoạt?",
+          "a_cn": "这个小区离地铁站很近，离学校也不远，生活上很方便。",
+          "a_vn": "Khu nhà này gần ga tàu điện ngầm, cũng không xa trường học, sinh hoạt rất tiện lợi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "家月，你看，那边还有个小花园。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "嗯，这个小区到处是花，还种了不少树，周围也很安静。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "是啊！这个小区的环境真不错，不过我听说，附近有十几家公司，很多刚毕业的学生都租住在这里。周末他们可能会玩到很晚，恐怕会影响你休息。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "没关系，我还想多认识一些朋友，和他们一起玩呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "是呢，大家可以一起热闹热闹。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "这里房租合适，环境很好，而且房东也热情，所以我决定租这个房子了，明天就入住新家。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lý Văn: Gia Nguyệt, cậu xem, bên kia còn có một vườn hoa nhỏ nữa.\nBạch Gia Nguyệt: Ừ, khu này chỗ nào cũng có hoa, còn trồng khá nhiều cây, xung quanh cũng rất yên tĩnh.\nLý Văn: Đúng vậy! Môi trường khu này thật sự không tệ, nhưng mình nghe nói gần đây có hơn chục công ty, rất nhiều sinh viên mới tốt nghiệp đều thuê nhà ở đây. Cuối tuần họ có thể chơi đến khuya, e rằng sẽ ảnh hưởng đến việc nghỉ ngơi của cậu.\nBạch Gia Nguyệt: Không sao, mình còn muốn quen thêm vài người bạn, chơi cùng họ nữa.\nLý Văn: Đúng vậy, mọi người có thể cùng nhau vui vẻ náo nhiệt.\nBạch Gia Nguyệt: Ở đây tiền thuê hợp lý, môi trường tốt, hơn nữa chủ nhà cũng nhiệt tình, nên mình quyết định thuê căn nhà này rồi, ngày mai sẽ dọn vào nhà mới.",
+      "audio_dialogue": "2-3.mp3",
+      "audio_vocab": "2-4.mp3",
+      "questions": [
+        {
+          "q_cn": "李文担心附近公司的年轻租客会给白家月带来什么影响？",
+          "q_vn": "Lý Văn lo lắng những người trẻ thuê nhà làm việc ở công ty gần đó sẽ gây ảnh hưởng gì cho Bạch Gia Nguyệt?",
+          "a_cn": "她担心周末那些刚毕业的年轻人可能玩到很晚，会影响白家月休息。",
+          "a_vn": "Cô lo rằng cuối tuần những người trẻ mới tốt nghiệp đó có thể chơi đến khuya, sẽ ảnh hưởng đến việc nghỉ ngơi của Bạch Gia Nguyệt."
+        },
+        {
+          "q_cn": "白家月对这个问题是什么态度？",
+          "q_vn": "Bạch Gia Nguyệt có thái độ như thế nào đối với vấn đề này?",
+          "a_cn": "她并不担心，反而觉得没关系，还想借机多认识一些朋友，和他们一起玩。",
+          "a_vn": "Cô không lo lắng, ngược lại cảm thấy không sao, còn muốn nhân cơ hội quen thêm bạn bè và chơi cùng họ."
+        },
+        {
+          "q_cn": "白家月最后决定租这个房子，主要原因有哪些？",
+          "q_vn": "Cuối cùng Bạch Gia Nguyệt quyết định thuê căn nhà này, nguyên nhân chủ yếu là gì?",
+          "a_cn": "因为这里房租合适，环境很好，而且房东也很热情。",
+          "a_vn": "Vì ở đây tiền thuê hợp lý, môi trường tốt, hơn nữa chủ nhà cũng rất nhiệt tình."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "8月25日，晴\n昨天我顺利租到了合适的房子，今天李文帮我搬家。搬进去的时候，房东又向我介绍了一下房子里的东西，并告诉我这些东西怎么用。\n我看了一下，客厅里有椅子、沙发，还有一台大电视；厨房里有冰箱和一些做饭用的东西，不过，我平常主要在学校食堂吃，基本上不做饭。我租的房间里，除了一张床以外，还有一台空调、一张书桌和一把椅子。\n看完整个房子后，我准备再去买几条毛巾，其他东西还不需要。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Ngày 25 tháng 8, trời nắng\nHôm qua mình đã thuận lợi thuê được căn nhà ưng ý, hôm nay Lý Văn giúp mình chuyển nhà. Lúc dọn vào, chủ nhà lại giới thiệu cho mình một lượt về đồ đạc trong nhà, đồng thời cho mình biết cách sử dụng những thứ đó.\nMình xem qua một lượt, phòng khách có ghế, sofa, còn có một chiếc ti vi lớn; nhà bếp có tủ lạnh và một số đồ dùng để nấu ăn, nhưng mình thường chủ yếu ăn ở nhà ăn trường, về cơ bản không nấu ăn. Phòng mình thuê, ngoài một chiếc giường ra, còn có một chiếc điều hòa, một chiếc bàn học và một chiếc ghế.\nSau khi xem xong cả căn nhà, mình định đi mua thêm vài chiếc khăn mặt nữa, những thứ khác thì chưa cần.",
+      "audio_dialogue": "2-5.mp3",
+      "audio_vocab": "2-6.mp3",
+      "questions": [
+        {
+          "q_cn": "搬进新家的时候，房东做了什么？",
+          "q_vn": "Lúc dọn vào nhà mới, chủ nhà đã làm gì?",
+          "a_cn": "房东向她介绍了房子里的东西，并告诉她这些东西怎么用。",
+          "a_vn": "Chủ nhà giới thiệu cho cô về đồ đạc trong nhà, đồng thời cho cô biết cách sử dụng những thứ đó."
+        },
+        {
+          "q_cn": "为什么白家月说厨房里的东西她基本不用？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt nói đồ dùng trong nhà bếp cô hầu như không dùng đến?",
+          "a_cn": "因为她平常主要在学校食堂吃饭，基本上不做饭。",
+          "a_vn": "Vì cô thường chủ yếu ăn ở nhà ăn trường, cơ bản không nấu ăn."
+        },
+        {
+          "q_cn": "看完整个房子后，白家月准备去买什么？",
+          "q_vn": "Sau khi xem xong cả căn nhà, Bạch Gia Nguyệt định đi mua gì?",
+          "a_cn": "她准备再去买几条毛巾，其他东西她觉得还不需要。",
+          "a_vn": "Cô định đi mua thêm vài chiếc khăn mặt, những thứ khác cô cảm thấy chưa cần."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "在李文的帮助下，白家月租到了合适的房子。对白家月来说，这次租房并不容易。根据李文的建议，她先在租房网站和App上查看有关信息，查找合适的房子，接着又去看了看房子，同时了解房子周围的环境。她看了好几个房子，才找到一个位置、环境和价格都合适的，最后顺利租到了理想的房子。\n租房的时候，李文告诉白家月，在中国，由于很多刚工作的年轻人工资还不太高，所以他们一开始也不买房，都选择租房。工作几年后，不少人就会买房，因为大家一直觉得，有房才有家，有自己的房子会更有安全感。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Với sự giúp đỡ của Lý Văn, Bạch Gia Nguyệt đã thuê được căn nhà ưng ý. Đối với Bạch Gia Nguyệt mà nói, lần thuê nhà này không hề dễ dàng. Theo gợi ý của Lý Văn, trước tiên cô xem thông tin liên quan trên các trang web và ứng dụng cho thuê nhà, tìm kiếm căn nhà phù hợp, sau đó lại đi xem nhà, đồng thời tìm hiểu môi trường xung quanh căn nhà. Cô đã xem qua mấy căn nhà mới tìm được một căn có vị trí, môi trường và giá cả đều phù hợp, cuối cùng thuận lợi thuê được căn nhà lý tưởng.\nLúc thuê nhà, Lý Văn nói với Bạch Gia Nguyệt rằng ở Trung Quốc, do rất nhiều bạn trẻ mới đi làm có mức lương chưa cao lắm, nên ban đầu họ cũng không mua nhà, đều chọn thuê nhà. Sau khi đi làm vài năm, không ít người sẽ mua nhà, vì mọi người đều cho rằng có nhà mới có tổ ấm, có nhà riêng sẽ cảm thấy an toàn hơn.",
+      "audio_dialogue": "2-7.mp3",
+      "audio_vocab": "2-8.mp3",
+      "questions": [
+        {
+          "q_cn": "根据李文的建议，白家月是怎样一步一步找到合适房子的？",
+          "q_vn": "Theo gợi ý của Lý Văn, Bạch Gia Nguyệt đã từng bước tìm căn nhà phù hợp như thế nào?",
+          "a_cn": "她先在租房网站和App上查看信息、查找合适的房子，接着又去看房，同时了解周围的环境，最后找到了合适的。",
+          "a_vn": "Cô trước tiên xem thông tin trên trang web và ứng dụng cho thuê nhà để tìm căn nhà phù hợp, sau đó lại đi xem nhà, đồng thời tìm hiểu môi trường xung quanh, cuối cùng tìm được căn phù hợp."
+        },
+        {
+          "q_cn": "为什么说白家月这次租房并不容易？",
+          "q_vn": "Vì sao nói lần thuê nhà này của Bạch Gia Nguyệt không hề dễ dàng?",
+          "a_cn": "因为她看了好几个房子，才找到一个位置、环境和价格都合适的房子。",
+          "a_vn": "Vì cô đã xem qua mấy căn nhà mới tìm được một căn có vị trí, môi trường và giá cả đều phù hợp."
+        },
+        {
+          "q_cn": "为什么很多刚工作的年轻人一开始选择租房而不是买房？",
+          "q_vn": "Vì sao nhiều bạn trẻ mới đi làm ban đầu lại chọn thuê nhà chứ không mua nhà?",
+          "a_cn": "因为他们工资还不太高，所以一开始都选择租房，工作几年后才会考虑买房。",
+          "a_vn": "Vì mức lương của họ chưa cao lắm, nên ban đầu đều chọn thuê nhà, sau khi đi làm vài năm mới xem xét mua nhà."
+        }
+      ]
+    }
+  ]
+}

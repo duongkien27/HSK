@@ -1,0 +1,673 @@
+{
+  "vocab": [
+    {
+      "hanzi": "公交车",
+      "pinyin": "gōngjiāochē",
+      "pos": "dt.",
+      "vn": "xe buýt",
+      "examples": [
+        {
+          "cn": "我每天坐公交车上班。",
+          "pinyin": "Wǒ měitiān zuò gōngjiāochē shàngbān.",
+          "vn": "Tôi hàng ngày đi xe buýt đi làm."
+        },
+        {
+          "cn": "公交车来了,快走吧。",
+          "pinyin": "Gōngjiāochē lái le, kuài zǒu ba.",
+          "vn": "Xe buýt đến rồi, đi nhanh thôi."
+        },
+        {
+          "cn": "这儿附近有公交车站吗?",
+          "pinyin": "Zhèr fùjìn yǒu gōngjiāochē zhàn ma?",
+          "vn": "Gần đây có bến xe buýt không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "pos": "liên.",
+      "vn": "nhưng, nhưng mà",
+      "examples": [
+        {
+          "cn": "这件衣服很好看,但太贵了。",
+          "pinyin": "Zhè jiàn yīfu hěn hǎokàn, dàn tài guì le.",
+          "vn": "Cái áo này rất đẹp, nhưng đắt quá."
+        },
+        {
+          "cn": "我很想去,但是没有时间。",
+          "pinyin": "Wǒ hěn xiǎng qù, dàn shì méiyǒu shíjiān.",
+          "vn": "Tôi rất muốn đi, nhưng không có thời gian."
+        },
+        {
+          "cn": "他很累,但还在工作。",
+          "pinyin": "Tā hěn lèi, dàn hái zài gōngzuò.",
+          "vn": "Anh ấy rất mệt, nhưng vẫn đang làm việc."
+        }
+      ]
+    },
+    {
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "pos": "dt.",
+      "vn": "bến xe buýt",
+      "examples": [
+        {
+          "cn": "车站离这儿不远。",
+          "pinyin": "Chēzhàn lí zhèr bù yuǎn.",
+          "vn": "Bến xe cách đây không xa."
+        },
+        {
+          "cn": "我在车站等你。",
+          "pinyin": "Wǒ zài chēzhàn děng nǐ.",
+          "vn": "Tôi đợi bạn ở bến xe."
+        },
+        {
+          "cn": "前面就是车站。",
+          "pinyin": "Qiánmiàn jiù shì chēzhàn.",
+          "vn": "Phía trước chính là bến xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "pos": "tt.",
+      "vn": "xa",
+      "examples": [
+        {
+          "cn": "你家离学校远吗?",
+          "pinyin": "Nǐ jiā lí xuéxiào yuǎn ma?",
+          "vn": "Nhà bạn cách trường có xa không?"
+        },
+        {
+          "cn": "这儿离北京大学不远。",
+          "pinyin": "Zhèr lí Běijīng Dàxué bù yuǎn.",
+          "vn": "Chỗ này cách Đại học Bắc Kinh không xa."
+        },
+        {
+          "cn": "太远了,我们打车去吧。",
+          "pinyin": "Tài yuǎn le, wǒmen dǎchē qù ba.",
+          "vn": "Xa quá, chúng ta bắt taxi đi thôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "打车",
+      "pinyin": "dǎchē",
+      "pos": "dgt.",
+      "vn": "gọi xe, đi xe, bắt (taxi)",
+      "examples": [
+        {
+          "cn": "下雨了,我们打车去吧。",
+          "pinyin": "Xià yǔ le, wǒmen dǎchē qù ba.",
+          "vn": "Trời mưa rồi, chúng ta bắt taxi đi thôi."
+        },
+        {
+          "cn": "我在网上打车。",
+          "pinyin": "Wǒ zài wǎngshang dǎchē.",
+          "vn": "Tôi gọi taxi trên mạng."
+        },
+        {
+          "cn": "从这儿打车要多少钱?",
+          "pinyin": "Cóng zhèr dǎchē yào duōshao qián?",
+          "vn": "Từ đây bắt taxi hết bao nhiêu tiền?"
+        }
+      ]
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": "phó.",
+      "vn": "vẫn, tốt hơn là...",
+      "examples": [
+        {
+          "cn": "我们还是坐公交车去吧。",
+          "pinyin": "Wǒmen háishi zuò gōngjiāochē qù ba.",
+          "vn": "Chúng ta tốt hơn là đi xe buýt đi."
+        },
+        {
+          "cn": "他还是那么忙。",
+          "pinyin": "Tā háishi nàme máng.",
+          "vn": "Anh ấy vẫn bận như vậy."
+        },
+        {
+          "cn": "你还是早点儿休息吧。",
+          "pinyin": "Nǐ háishi zǎo diǎnr xiūxi ba.",
+          "vn": "Bạn tốt hơn là nghỉ sớm chút đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "北京大学",
+      "pinyin": "Běijīng Dàxué",
+      "pos": "danh từ riêng",
+      "vn": "Đại học Bắc Kinh",
+      "examples": [
+        {
+          "cn": "我哥哥在北京大学学习。",
+          "pinyin": "Wǒ gēge zài Běijīng Dàxué xuéxí.",
+          "vn": "Anh trai tôi học ở Đại học Bắc Kinh."
+        },
+        {
+          "cn": "北京大学很有名。",
+          "pinyin": "Běijīng Dàxué hěn yǒumíng.",
+          "vn": "Đại học Bắc Kinh rất nổi tiếng."
+        },
+        {
+          "cn": "我想考北京大学。",
+          "pinyin": "Wǒ xiǎng kǎo Běijīng Dàxué.",
+          "vn": "Tôi muốn thi vào Đại học Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "pos": "trợ.",
+      "vn": "trợ từ ngữ khí",
+      "examples": [
+        {
+          "cn": "你今天真漂亮啊!",
+          "pinyin": "Nǐ jīntiān zhēn piàoliang a!",
+          "vn": "Hôm nay bạn đẹp quá đi!"
+        },
+        {
+          "cn": "这个菜真好吃啊!",
+          "pinyin": "Zhège cài zhēn hǎochī a!",
+          "vn": "Món này ngon quá đi!"
+        },
+        {
+          "cn": "是啊,我也这么想。",
+          "pinyin": "Shì a, wǒ yě zhème xiǎng.",
+          "vn": "Đúng vậy, tôi cũng nghĩ như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "pos": "số.",
+      "vn": "vạn, mười nghìn",
+      "examples": [
+        {
+          "cn": "这辆车要十万块钱。",
+          "pinyin": "Zhè liàng chē yào shí wàn kuài qián.",
+          "vn": "Chiếc xe này giá mười vạn tệ."
+        },
+        {
+          "cn": "北京有两千多万人。",
+          "pinyin": "Běijīng yǒu liǎngqiān duō wàn rén.",
+          "vn": "Bắc Kinh có hơn hai nghìn vạn người."
+        },
+        {
+          "cn": "这本书卖了一万多本。",
+          "pinyin": "Zhè běn shū mài le yí wàn duō běn.",
+          "vn": "Quyển sách này đã bán hơn một vạn cuốn."
+        }
+      ]
+    },
+    {
+      "hanzi": "名",
+      "pinyin": "míng",
+      "pos": "lượng./dt.",
+      "vn": "(lượng từ chỉ người); thứ hạng trong cuộc thi, tên",
+      "examples": [
+        {
+          "cn": "班里有三十名学生。",
+          "pinyin": "Bān li yǒu sānshí míng xuésheng.",
+          "vn": "Trong lớp có ba mươi học sinh."
+        },
+        {
+          "cn": "他考试得了第一名。",
+          "pinyin": "Tā kǎoshì dé le dì yī míng.",
+          "vn": "Anh ấy thi được hạng nhất."
+        },
+        {
+          "cn": "我们班有两名老师。",
+          "pinyin": "Wǒmen bān yǒu liǎng míng lǎoshī.",
+          "vn": "Lớp chúng tôi có hai giáo viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "网上",
+      "pinyin": "wǎngshang",
+      "pos": "dt.",
+      "vn": "trên mạng",
+      "examples": [
+        {
+          "cn": "我喜欢在网上买东西。",
+          "pinyin": "Wǒ xǐhuan zài wǎngshang mǎi dōngxi.",
+          "vn": "Tôi thích mua đồ trên mạng."
+        },
+        {
+          "cn": "网上的消息不一定都是真的。",
+          "pinyin": "Wǎngshang de xiāoxi bù yídìng dōu shì zhēn de.",
+          "vn": "Tin tức trên mạng không chắc đều là thật."
+        },
+        {
+          "cn": "我在网上查了一下天气。",
+          "pinyin": "Wǒ zài wǎngshang chá le yíxià tiānqì.",
+          "vn": "Tôi đã tra thời tiết trên mạng."
+        }
+      ]
+    },
+    {
+      "hanzi": "外国",
+      "pinyin": "wàiguó",
+      "pos": "dt.",
+      "vn": "nước ngoài",
+      "examples": [
+        {
+          "cn": "我想去外国旅游。",
+          "pinyin": "Wǒ xiǎng qù wàiguó lǚyóu.",
+          "vn": "Tôi muốn đi du lịch nước ngoài."
+        },
+        {
+          "cn": "他是外国人。",
+          "pinyin": "Tā shì wàiguó rén.",
+          "vn": "Anh ấy là người nước ngoài."
+        },
+        {
+          "cn": "这是一本外国小说。",
+          "pinyin": "Zhè shì yì běn wàiguó xiǎoshuō.",
+          "vn": "Đây là một quyển tiểu thuyết nước ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "pos": "lượng.",
+      "vn": "gian, căn (phòng)",
+      "examples": [
+        {
+          "cn": "这间教室很大。",
+          "pinyin": "Zhè jiān jiàoshì hěn dà.",
+          "vn": "Phòng học này rất rộng."
+        },
+        {
+          "cn": "我家有三间房间。",
+          "pinyin": "Wǒ jiā yǒu sān jiān fángjiān.",
+          "vn": "Nhà tôi có ba căn phòng."
+        },
+        {
+          "cn": "那间房子是我的。",
+          "pinyin": "Nà jiān fángzi shì wǒ de.",
+          "vn": "Căn nhà đó là của tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "pos": "dt.",
+      "vn": "phòng học",
+      "examples": [
+        {
+          "cn": "学生们都在教室里上课。",
+          "pinyin": "Xuéshengmen dōu zài jiàoshì li shàngkè.",
+          "vn": "Các học sinh đều đang học trong phòng học."
+        },
+        {
+          "cn": "教室里没有人。",
+          "pinyin": "Jiàoshì li méiyǒu rén.",
+          "vn": "Trong phòng học không có ai."
+        },
+        {
+          "cn": "我们的教室在二楼。",
+          "pinyin": "Wǒmen de jiàoshì zài èr lóu.",
+          "vn": "Phòng học của chúng tôi ở tầng hai."
+        }
+      ]
+    },
+    {
+      "hanzi": "票",
+      "pinyin": "piào",
+      "pos": "dt.",
+      "vn": "vé",
+      "examples": [
+        {
+          "cn": "我买了两张电影票。",
+          "pinyin": "Wǒ mǎi le liǎng zhāng diànyǐng piào.",
+          "vn": "Tôi đã mua hai vé xem phim."
+        },
+        {
+          "cn": "火车票卖完了。",
+          "pinyin": "Huǒchē piào mài wán le.",
+          "vn": "Vé tàu bán hết rồi."
+        },
+        {
+          "cn": "这张票多少钱?",
+          "pinyin": "Zhè zhāng piào duōshao qián?",
+          "vn": "Vé này giá bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "pos": "phó.",
+      "vn": "đừng",
+      "examples": [
+        {
+          "cn": "别担心,没事的。",
+          "pinyin": "Bié dānxīn, méishì de.",
+          "vn": "Đừng lo, không sao đâu."
+        },
+        {
+          "cn": "别说话了,老师来了。",
+          "pinyin": "Bié shuōhuà le, lǎoshī lái le.",
+          "vn": "Đừng nói chuyện nữa, thầy giáo đến rồi."
+        },
+        {
+          "cn": "你别走,等一下我。",
+          "pinyin": "Nǐ bié zǒu, děng yíxià wǒ.",
+          "vn": "Bạn đừng đi, đợi tôi một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "过来",
+      "pinyin": "guòlái",
+      "pos": "dgt.",
+      "vn": "đến, đến đây",
+      "examples": [
+        {
+          "cn": "你过来一下,我有事找你。",
+          "pinyin": "Nǐ guòlái yíxià, wǒ yǒu shì zhǎo nǐ.",
+          "vn": "Bạn đến đây một chút, tôi có việc tìm bạn."
+        },
+        {
+          "cn": "他从那边走过来了。",
+          "pinyin": "Tā cóng nàbiān zǒu guòlái le.",
+          "vn": "Anh ấy từ bên đó đi đến đây."
+        },
+        {
+          "cn": "快过来帮我一下。",
+          "pinyin": "Kuài guòlái bāng wǒ yíxià.",
+          "vn": "Nhanh đến đây giúp tôi một chút."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式“还是……吧”",
+      "explanation_vn": "Cấu trúc cố định \"还是……吧\" dùng để chỉ lựa chọn thiên về một hướng nào đó, có ý \"làm vậy sẽ tốt hơn\". Lưu ý: trước \"还是……吧\" thường có một lý do được nêu ra trước (太贵了/下雨了/第一次去...), rồi mới dùng \"还是……吧\" để đưa ra lựa chọn; \"还是\" ở đây là phó từ (≈ \"thì tốt hơn/vẫn nên\"), khác với \"还是\" trong câu hỏi lựa chọn A 还是 B (\"hay là\").",
+      "examples": [
+        {
+          "cn": "我还是打车去吧。",
+          "pinyin": "Wǒ háishi dǎchē qù ba.",
+          "vn": "Chúng ta vẫn nên đi taxi thôi."
+        },
+        {
+          "cn": "那件衣服很好看，还是买那件吧。",
+          "pinyin": "Nà jiàn yīfu hěn hǎokàn, háishi mǎi nà jiàn ba.",
+          "vn": "Cái áo kia rất đẹp, mua cái kia thì hơn."
+        },
+        {
+          "cn": "你第一次去北京，还是找个人接你吧。",
+          "pinyin": "Nǐ dì-yī cì qù Běijīng, háishi zhǎo ge rén jiē nǐ ba.",
+          "vn": "Lần đầu bạn đi Bắc Kinh, tốt hơn là tìm người đón bạn."
+        }
+      ]
+    },
+    {
+      "title": "用“多”表达概数",
+      "explanation_vn": "\"多\" được đặt sau số từ hoặc số lượng từ để chỉ số lẻ (có dư). Khi con số là bội số của 10, \"多\" thường đặt sau số từ; khi con số không phải là bội số của 10, \"多\" thường đặt sau lượng từ. Lưu ý: khi trả lời câu hỏi \"几/多少\" mà không biết con số chính xác thì mới dùng \"多\"; \"多\" luôn đứng sau số (không nói 多二十个人), và chỉ dùng được khi câu đã có một con số cụ thể đứng trước.",
+      "examples": [
+        {
+          "cn": "北京大学有四万多名学生呢！",
+          "pinyin": "Běijīng Dàxué yǒu sìwàn duō míng xuésheng ne!",
+          "vn": "Đại học Bắc Kinh có hơn bốn vạn (40.000) sinh viên đấy!"
+        },
+        {
+          "cn": "教室里有二十多个学生。",
+          "pinyin": "Jiàoshì lǐ yǒu èrshí duō ge xuésheng.",
+          "vn": "Trong lớp có hơn 20 học sinh."
+        },
+        {
+          "cn": "这两个苹果五块多钱。",
+          "pinyin": "Zhè liǎng ge píngguǒ wǔ kuài duō qián.",
+          "vn": "Hai quả táo này hơn 5 đồng."
+        }
+      ]
+    },
+    {
+      "title": "动词或动词性短语、主谓短语作定语",
+      "explanation_vn": "Động từ, cụm động từ, cụm chủ vị đặt trước danh từ, biểu thị đặc trưng hoặc trạng thái của danh từ. Mẹo nhớ: đọc ngược lại cụm tiếng Việt để tìm phần đứng trước \"的\": \"cái cốc bạn tặng\" → \"bạn tặng\" + 的 + \"cái cốc\" → 朋友给我的杯子. Không được bỏ \"的\" khi định ngữ là động từ, cụm động từ hay cụm chủ vị (không nói 这是杯子朋友给我的).",
+      "examples": [
+        {
+          "cn": "他们卖的电影票也很便宜。",
+          "pinyin": "Tāmen mài de diànyǐngpiào yě hěn piányi.",
+          "vn": "Vé xem phim họ bán cũng rất rẻ."
+        },
+        {
+          "cn": "现在学中文的学生很多。",
+          "pinyin": "Xiànzài xué Zhōngwén de xuésheng hěn duō.",
+          "vn": "Bây giờ sinh viên học tiếng Trung rất đông."
+        },
+        {
+          "cn": "这是朋友给我的杯子。",
+          "pinyin": "Zhè shì péngyou gěi wǒ de bēizi.",
+          "vn": "Đây là cái cốc bạn tặng tôi."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "请问，这儿有到北京大学的公交车吗？",
+          "pinyin": "Qǐngwèn, zhèr yǒu dào Běijīng Dàxué de gōngjiāochē ma?"
+        },
+        {
+          "speaker": "服务员",
+          "cn": "有，但车站有点儿远。",
+          "pinyin": "Yǒu, dàn chēzhàn yǒudiǎn yuǎn."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "这儿好打车吗？",
+          "pinyin": "Zhèr hǎo dǎchē ma?"
+        },
+        {
+          "speaker": "服务员",
+          "cn": "好打车。",
+          "pinyin": "Hǎo dǎchē."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "谢谢。安妮，我们还是打车去吧。",
+          "pinyin": "Xièxie. Ānní, wǒmen háishi dǎchē qù ba."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "好，没问题。",
+          "pinyin": "Hǎo, méi wèntí."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Xin hỏi, ở đây có xe buýt đi đến Đại học Bắc Kinh không?\nNhân viên phục vụ: Có đấy, nhưng bến xe buýt hơi xa.\nBạch Gia Nguyệt: Ở đây gọi xe taxi có dễ không vậy?\nNhân viên phục vụ: Dễ gọi.\nBạch Gia Nguyệt: Cảm ơn! Annie, chúng ta vẫn nên gọi xe taxi đi thôi.\nAnnie: Được, không vấn đề gì cả.",
+      "audio_dialogue": "2-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "2-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "到北京大学的公交车站远不远？",
+          "q_vn": "Bến xe buýt đến Đại học Bắc Kinh có xa không?",
+          "a_cn": "车站有点儿远。",
+          "a_vn": "Bến xe buýt hơi xa."
+        },
+        {
+          "q_cn": "那儿好不好打车？",
+          "q_vn": "Ở đó có dễ gọi xe taxi không?",
+          "a_cn": "那儿好打车。",
+          "a_vn": "Ở đó dễ gọi xe taxi."
+        },
+        {
+          "q_cn": "白家月和安妮最后决定怎么去北京大学？",
+          "q_vn": "Cuối cùng Bạch Gia Nguyệt và Annie quyết định đi đến Đại học Bắc Kinh bằng cách nào?",
+          "a_cn": "她们决定打车去。",
+          "a_vn": "Họ quyết định gọi xe taxi để đi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "学校里人真多啊！",
+          "pinyin": "Xuéxiào lǐ rén zhēn duō a!"
+        },
+        {
+          "speaker": "安妮",
+          "cn": "是啊，北京大学有四万多名学生呢！",
+          "pinyin": "Shì a, Běijīng Dàxué yǒu sìwàn duō míng xuésheng ne!"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你是怎么知道的？",
+          "pinyin": "Nǐ shì zěnme zhīdào de?"
+        },
+        {
+          "speaker": "安妮",
+          "cn": "是网上说的，网上还说北京大学有三千多名外国学生。",
+          "pinyin": "Shì wǎngshàng shuō de, wǎngshàng hái shuō Běijīng Dàxué yǒu sānqiān duō míng wàiguó xuésheng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我也想来这儿学习。",
+          "pinyin": "Wǒ yě xiǎng lái zhèr xuéxí."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "那边就有一间教室，我们去看一下吧。",
+          "pinyin": "Nàbiān jiù yǒu yì jiān jiàoshì, wǒmen qù kàn yíxià ba."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Trường học đông người quá!\nAnnie: Đúng vậy, Đại học Bắc Kinh có hơn 40 000 sinh viên.\nBạch Gia Nguyệt: Làm sao bạn biết được thế?\nAnnie: Là thông tin trên mạng nói vậy, trên mạng còn cho biết Đại học Bắc Kinh có hơn 3 000 sinh viên nước ngoài.\nBạch Gia Nguyệt: Mình cũng muốn đến đây học tập.\nAnnie: Đằng kia có một phòng học, chúng ta đến xem đi.",
+      "audio_dialogue": "2-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "2-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "北京大学有多少名学生？",
+          "q_vn": "Đại học Bắc Kinh có bao nhiêu sinh viên?",
+          "a_cn": "北京大学有四万多名学生。",
+          "a_vn": "Đại học Bắc Kinh có hơn 40.000 sinh viên."
+        },
+        {
+          "q_cn": "安妮是怎么知道北京大学的学生数量的？",
+          "q_vn": "Annie biết số lượng sinh viên của Đại học Bắc Kinh từ đâu?",
+          "a_cn": "是网上说的。",
+          "a_vn": "Là do trên mạng nói vậy."
+        },
+        {
+          "q_cn": "北京大学有多少名外国学生？",
+          "q_vn": "Đại học Bắc Kinh có bao nhiêu sinh viên nước ngoài?",
+          "a_cn": "北京大学有三千多名外国学生。",
+          "a_vn": "Đại học Bắc Kinh có hơn 3.000 sinh viên nước ngoài."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "家月，你看，学校里有家电影院！",
+          "pinyin": "Jiāyuè, nǐ kàn, xuéxiào lǐ yǒu jiā diànyǐngyuàn!"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是啊，电影院还不小。",
+          "pinyin": "Shì a, diànyǐngyuàn hái bù xiǎo."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "他们卖的电影票也很便宜。",
+          "pinyin": "Tāmen mài de diànyǐngpiào yě hěn piányi."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "天啊！有的还不到二十块钱。",
+          "pinyin": "Tiān a! Yǒude hái bú dào èrshí kuài qián."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "那你想不想去看个电影？",
+          "pinyin": "Nà nǐ xiǎng bu xiǎng qù kàn ge diànyǐng?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "还是别看电影了，北京大学就很好看！",
+          "pinyin": "Háishi bié kàn diànyǐng le, Běijīng Dàxué jiù hěn hǎokàn!"
+        }
+      ],
+      "translation_vn": "Annie: Gia Nguyệt, bạn nhìn kìa, trong trường có rạp chiếu phim đấy!\nBạch Gia Nguyệt: Đúng rồi, rạp chiếu phim cũng không nhỏ.\nAnnie: Họ bán vé xem phim cũng rất rẻ nhé.\nBạch Gia Nguyệt: Trời, có loại vé còn không đến 20 đồng kia.\nAnnie: Thế bạn có muốn đi xem phim không?\nBạch Gia Nguyệt: Thôi đừng xem phim nữa, Đại học Bắc Kinh đã rất đẹp rồi.",
+      "audio_dialogue": "2-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "2-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "学校里有什么？",
+          "q_vn": "Trong trường có gì?",
+          "a_cn": "学校里有一家电影院。",
+          "a_vn": "Trong trường có một rạp chiếu phim."
+        },
+        {
+          "q_cn": "电影票贵不贵？",
+          "q_vn": "Vé xem phim có đắt không?",
+          "a_cn": "电影票很便宜，有的还不到二十块钱。",
+          "a_vn": "Vé xem phim rất rẻ, có loại còn không đến hai mươi đồng."
+        },
+        {
+          "q_cn": "白家月最后想不想去看电影？",
+          "q_vn": "Cuối cùng Bạch Gia Nguyệt có muốn đi xem phim không?",
+          "a_cn": "她不想去看电影，她觉得北京大学已经很好看了。",
+          "a_vn": "Cô ấy không muốn đi xem phim, cô thấy Đại học Bắc Kinh đã rất đẹp rồi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "北京大学很大，有四万多名学生。学校很漂亮，里边还有家电影院，电影票也不贵。我们有时间还想再过来看个电影。",
+          "pinyin": "Běijīng Dàxué hěn dà, yǒu sìwàn duō míng xuésheng. Xuéxiào hěn piàoliang, lǐbian hái yǒu jiā diànyǐngyuàn, diànyǐngpiào yě bù guì. Wǒmen yǒu shíjiān hái xiǎng zài guòlái kàn ge diànyǐng."
+        }
+      ],
+      "translation_vn": "Đại học Bắc Kinh rất lớn, có hơn 40 000 sinh viên. Trường rất đẹp, trong trường còn có rạp chiếu phim, vé xem phim cũng không đắt, chúng tôi vẫn muốn quay lại để xem phim nếu có thời gian.",
+      "audio_dialogue": "2-7.mp3",
+      "audio_vocab": "2-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "北京大学怎么样？",
+          "q_vn": "Đại học Bắc Kinh như thế nào?",
+          "a_cn": "北京大学很大，也很漂亮，有四万多名学生。",
+          "a_vn": "Đại học Bắc Kinh rất lớn và rất đẹp, có hơn 40.000 sinh viên."
+        },
+        {
+          "q_cn": "学校里边有什么，电影票贵不贵？",
+          "q_vn": "Trong trường có gì, vé xem phim có đắt không?",
+          "a_cn": "里边有一家电影院，电影票不贵。",
+          "a_vn": "Trong trường có một rạp chiếu phim, vé xem phim không đắt."
+        },
+        {
+          "q_cn": "他们以后想做什么？",
+          "q_vn": "Sau này họ muốn làm gì?",
+          "a_cn": "如果有时间，他们还想再过来看个电影。",
+          "a_vn": "Nếu có thời gian, họ muốn quay lại xem phim lần nữa."
+        }
+      ]
+    }
+  ]
+}

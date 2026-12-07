@@ -1,0 +1,1230 @@
+{
+  "vocab": [
+    {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "pos": "dgt.",
+      "vn": "đoán",
+      "examples": [
+        {
+          "cn": "你猜猜看，我手里拿的是什么？",
+          "pinyin": "Nǐ cāicai kàn, wǒ shǒu lǐ ná de shì shénme?",
+          "vn": "Bạn đoán xem, trong tay tôi đang cầm gì?"
+        },
+        {
+          "cn": "我猜明天会下雨。",
+          "pinyin": "Wǒ cāi míngtiān huì xiàyǔ.",
+          "vn": "Tôi đoán ngày mai sẽ mưa."
+        },
+        {
+          "cn": "他猜不出这个答案。",
+          "pinyin": "Tā cāi bu chū zhège dá'àn.",
+          "vn": "Anh ấy không đoán ra được câu trả lời này."
+        }
+      ]
+    },
+    {
+      "hanzi": "共享单车",
+      "pinyin": "gòngxiǎng dānchē",
+      "pos": "dt.",
+      "vn": "xe đạp chia sẻ (xe đạp công cộng)",
+      "examples": [
+        {
+          "cn": "现在很多城市都有共享单车。",
+          "pinyin": "Xiànzài hěn duō chéngshì dōu yǒu gòngxiǎng dānchē.",
+          "vn": "Hiện nay nhiều thành phố đều có xe đạp chia sẻ."
+        },
+        {
+          "cn": "骑共享单车比坐公交车方便。",
+          "pinyin": "Qí gòngxiǎng dānchē bǐ zuò gōngjiāochē fāngbiàn.",
+          "vn": "Đi xe đạp chia sẻ tiện hơn đi xe buýt."
+        },
+        {
+          "cn": "共享单车的费用很便宜。",
+          "pinyin": "Gòngxiǎng dānchē de fèiyong hěn piányi.",
+          "vn": "Phí sử dụng xe đạp chia sẻ rất rẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "出口",
+      "pinyin": "chūkǒu",
+      "pos": "dt.",
+      "vn": "cửa ra, lối ra",
+      "examples": [
+        {
+          "cn": "商场的出口在那边。",
+          "pinyin": "Shāngchǎng de chūkǒu zài nàbiān.",
+          "vn": "Lối ra của trung tâm thương mại ở đằng kia."
+        },
+        {
+          "cn": "地铁站的出口有很多个。",
+          "pinyin": "Dìtiězhàn de chūkǒu yǒu hěn duō ge.",
+          "vn": "Ga tàu điện ngầm có rất nhiều lối ra."
+        },
+        {
+          "cn": "请从这个出口离开。",
+          "pinyin": "Qǐng cóng zhège chūkǒu líkāi.",
+          "vn": "Xin hãy đi ra từ lối ra này."
+        }
+      ]
+    },
+    {
+      "hanzi": "推",
+      "pinyin": "tuī",
+      "pos": "dgt.",
+      "vn": "đẩy",
+      "examples": [
+        {
+          "cn": "他推着自行车走进了院子。",
+          "pinyin": "Tā tuīzhe zìxíngchē zǒu jìnle yuànzi.",
+          "vn": "Anh ấy đẩy xe đạp đi vào trong sân."
+        },
+        {
+          "cn": "请帮我推一下这辆车。",
+          "pinyin": "Qǐng bāng wǒ tuī yíxià zhè liàng chē.",
+          "vn": "Hãy giúp tôi đẩy chiếc xe này một chút."
+        },
+        {
+          "cn": "门太重了，我推不开。",
+          "pinyin": "Mén tài zhòng le, wǒ tuī bu kāi.",
+          "vn": "Cửa nặng quá, tôi đẩy không mở được."
+        }
+      ]
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "dgt.",
+      "vn": "hướng vào, chĩa vào",
+      "examples": [
+        {
+          "cn": "他对着镜子整理衣服。",
+          "pinyin": "Tā duìzhe jìngzi zhěnglǐ yīfu.",
+          "vn": "Anh ấy chỉnh lại quần áo trước gương."
+        },
+        {
+          "cn": "请对着镜头笑一下。",
+          "pinyin": "Qǐng duìzhe jìngtóu xiào yíxià.",
+          "vn": "Xin hãy hướng vào máy quay và cười một chút."
+        },
+        {
+          "cn": "她对着电脑说了半天话。",
+          "pinyin": "Tā duìzhe diànnǎo shuōle bàntiān huà.",
+          "vn": "Cô ấy hướng vào máy tính nói chuyện cả nửa ngày."
+        }
+      ]
+    },
+    {
+      "hanzi": "二维码",
+      "pinyin": "èrwéimǎ",
+      "pos": "dt.",
+      "vn": "mã QR",
+      "examples": [
+        {
+          "cn": "请扫一下这个二维码付款。",
+          "pinyin": "Qǐng sǎo yíxià zhège èrwéimǎ fùkuǎn.",
+          "vn": "Xin quét mã QR này để thanh toán."
+        },
+        {
+          "cn": "现在到处都能看到二维码。",
+          "pinyin": "Xiànzài dàochù dōu néng kàndào èrwéimǎ.",
+          "vn": "Hiện nay ở đâu cũng có thể thấy mã QR."
+        },
+        {
+          "cn": "我用手机扫了菜单上的二维码。",
+          "pinyin": "Wǒ yòng shǒujī sǎole càidān shàng de èrwéimǎ.",
+          "vn": "Tôi dùng điện thoại quét mã QR trên thực đơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "注册",
+      "pinyin": "zhùcè",
+      "pos": "dgt.",
+      "vn": "đăng ký",
+      "examples": [
+        {
+          "cn": "使用这个App之前要先注册。",
+          "pinyin": "Shǐyòng zhège App zhīqián yào xiān zhùcè.",
+          "vn": "Trước khi dùng ứng dụng này cần phải đăng ký trước."
+        },
+        {
+          "cn": "他用手机号码注册了一个账户。",
+          "pinyin": "Tā yòng shǒujī hàomǎ zhùcèle yí ge zhànghù.",
+          "vn": "Anh ấy dùng số điện thoại đăng ký một tài khoản."
+        },
+        {
+          "cn": "注册过程很简单，几分钟就完成了。",
+          "pinyin": "Zhùcè guòchéng hěn jiǎndān, jǐ fēnzhōng jiù wánchéng le.",
+          "vn": "Quá trình đăng ký rất đơn giản, chỉ vài phút là xong."
+        }
+      ]
+    },
+    {
+      "hanzi": "费用",
+      "pinyin": "fèiyong",
+      "pos": "dt.",
+      "vn": "chi phí, phí",
+      "examples": [
+        {
+          "cn": "这次旅行的费用不便宜。",
+          "pinyin": "Zhè cì lǜxíng de fèiyong bù piányi.",
+          "vn": "Chi phí của chuyến du lịch này không rẻ."
+        },
+        {
+          "cn": "骑车的费用比打车低多了。",
+          "pinyin": "Qíchē de fèiyong bǐ dǎchē dī duō le.",
+          "vn": "Phí đi xe đạp thấp hơn nhiều so với đi taxi."
+        },
+        {
+          "cn": "学校会报销这部分费用。",
+          "pinyin": "Xuéxiào huì bàoxiāo zhè bùfen fèiyong.",
+          "vn": "Nhà trường sẽ thanh toán lại phần chi phí này."
+        }
+      ]
+    },
+    {
+      "hanzi": "说明",
+      "pinyin": "shuōmíng",
+      "pos": "dt./dgt.",
+      "vn": "thuyết minh, giải thích",
+      "examples": [
+        {
+          "cn": "请仔细看一下使用说明。",
+          "pinyin": "Qǐng zǐxì kàn yíxià shǐyòng shuōmíng.",
+          "vn": "Xin hãy xem kỹ hướng dẫn sử dụng."
+        },
+        {
+          "cn": "老师给我们说明了这次考试的规则。",
+          "pinyin": "Lǎoshī gěi wǒmen shuōmíngle zhè cì kǎoshì de guīzé.",
+          "vn": "Thầy giáo đã giải thích cho chúng tôi quy định của kỳ thi này."
+        },
+        {
+          "cn": "这份说明写得很清楚。",
+          "pinyin": "Zhè fèn shuōmíng xiě de hěn qīngchu.",
+          "vn": "Bản thuyết minh này viết rất rõ ràng."
+        }
+      ]
+    },
+    {
+      "hanzi": "办事",
+      "pinyin": "bànshì",
+      "pos": "dgt.",
+      "vn": "giải quyết công việc, xử lý việc",
+      "examples": [
+        {
+          "cn": "我明天要去银行办事。",
+          "pinyin": "Wǒ míngtiān yào qù yínháng bànshì.",
+          "vn": "Ngày mai tôi phải đi ngân hàng giải quyết việc."
+        },
+        {
+          "cn": "他办事一向很认真。",
+          "pinyin": "Tā bànshì yíxiàng hěn rènzhēn.",
+          "vn": "Anh ấy làm việc luôn luôn rất nghiêm túc."
+        },
+        {
+          "cn": "出去办事时记得带身份证。",
+          "pinyin": "Chūqù bànshì shí jìde dài shēnfènzhèng.",
+          "vn": "Khi ra ngoài giải quyết việc nhớ mang theo chứng minh thư."
+        }
+      ]
+    },
+    {
+      "hanzi": "差点儿",
+      "pinyin": "chàdiǎnr",
+      "pos": "phó.",
+      "vn": "suýt nữa, gần như",
+      "examples": [
+        {
+          "cn": "我今天差点儿迟到。",
+          "pinyin": "Wǒ jīntiān chàdiǎnr chídào.",
+          "vn": "Hôm nay tôi suýt nữa bị muộn."
+        },
+        {
+          "cn": "他差点儿忘了带钱包。",
+          "pinyin": "Tā chàdiǎnr wàngle dài qiánbāo.",
+          "vn": "Anh ấy suýt quên mang ví tiền."
+        },
+        {
+          "cn": "这件事差点儿就成功了。",
+          "pinyin": "Zhè jiàn shì chàdiǎnr jiù chénggōng le.",
+          "vn": "Việc này suýt nữa thì thành công."
+        }
+      ]
+    },
+    {
+      "hanzi": "拍",
+      "pinyin": "pāi",
+      "pos": "dgt.",
+      "vn": "chụp, quay",
+      "examples": [
+        {
+          "cn": "我们一起拍张照片吧。",
+          "pinyin": "Wǒmen yìqǐ pāi zhāng zhàopiàn ba.",
+          "vn": "Chúng ta cùng chụp một tấm ảnh nhé."
+        },
+        {
+          "cn": "他用手机拍了一个短视频。",
+          "pinyin": "Tā yòng shǒujī pāile yí ge duǎn shìpín.",
+          "vn": "Anh ấy dùng điện thoại quay một video ngắn."
+        },
+        {
+          "cn": "这部电影是在北京拍的。",
+          "pinyin": "Zhè bù diànyǐng shì zài Běijīng pāi de.",
+          "vn": "Bộ phim này được quay ở Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "各个",
+      "pinyin": "gègè",
+      "pos": "đt./phó.",
+      "vn": "từng, mỗi",
+      "examples": [
+        {
+          "cn": "各个小组都完成了自己的任务。",
+          "pinyin": "Gègè xiǎozǔ dōu wánchéngle zìjǐ de rènwu.",
+          "vn": "Từng nhóm đều đã hoàn thành nhiệm vụ của mình."
+        },
+        {
+          "cn": "这个消息很快传到了各个城市。",
+          "pinyin": "Zhège xiāoxi hěn kuài chuándàole gège chéngshì.",
+          "vn": "Tin tức này nhanh chóng truyền tới mọi thành phố."
+        },
+        {
+          "cn": "各个学校的要求都不一样。",
+          "pinyin": "Gège xuéxiào de yāoqiú dōu bù yíyàng.",
+          "vn": "Yêu cầu của mỗi trường đều không giống nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "小组",
+      "pinyin": "xiǎozǔ",
+      "pos": "dt.",
+      "vn": "nhóm (nhỏ)",
+      "examples": [
+        {
+          "cn": "老师把我们分成了四个小组。",
+          "pinyin": "Lǎoshī bǎ wǒmen fēnchéngle sì ge xiǎozǔ.",
+          "vn": "Thầy giáo chia chúng tôi thành bốn nhóm nhỏ."
+        },
+        {
+          "cn": "我们小组讨论得很热烈。",
+          "pinyin": "Wǒmen xiǎozǔ tǎolùn de hěn rèliè.",
+          "vn": "Nhóm chúng tôi thảo luận rất sôi nổi."
+        },
+        {
+          "cn": "每个小组都要做一次报告。",
+          "pinyin": "Měi ge xiǎozǔ dōu yào zuò yí cì bàogào.",
+          "vn": "Mỗi nhóm đều phải làm một bài báo cáo."
+        }
+      ]
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "pos": "dgt.",
+      "vn": "thảo luận, bàn bạc",
+      "examples": [
+        {
+          "cn": "我们讨论了很久才决定下来。",
+          "pinyin": "Wǒmen tǎolùnle hěn jiǔ cái juédìng xiàlái.",
+          "vn": "Chúng tôi thảo luận rất lâu mới quyết định được."
+        },
+        {
+          "cn": "大家正在讨论这个问题。",
+          "pinyin": "Dàjiā zhèngzài tǎolùn zhège wèntí.",
+          "vn": "Mọi người đang thảo luận vấn đề này."
+        },
+        {
+          "cn": "老师让我们分组讨论作业。",
+          "pinyin": "Lǎoshī ràng wǒmen fēn zǔ tǎolùn zuòyè.",
+          "vn": "Thầy giáo cho chúng tôi chia nhóm thảo luận bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "演",
+      "pinyin": "yǎn",
+      "pos": "dgt.",
+      "vn": "diễn, đóng (vai)",
+      "examples": [
+        {
+          "cn": "他在这部电影里演一个医生。",
+          "pinyin": "Tā zài zhè bù diànyǐng lǐ yǎn yí ge yīshēng.",
+          "vn": "Anh ấy đóng vai một bác sĩ trong bộ phim này."
+        },
+        {
+          "cn": "这个节目是学生自己演的。",
+          "pinyin": "Zhège jiémù shì xuésheng zìjǐ yǎn de.",
+          "vn": "Tiết mục này do chính các học sinh diễn."
+        },
+        {
+          "cn": "她演得非常自然。",
+          "pinyin": "Tā yǎn de fēicháng zìrán.",
+          "vn": "Cô ấy diễn rất tự nhiên."
+        }
+      ]
+    },
+    {
+      "hanzi": "厨师",
+      "pinyin": "chúshī",
+      "pos": "dt.",
+      "vn": "đầu bếp",
+      "examples": [
+        {
+          "cn": "这家餐厅的厨师手艺很好。",
+          "pinyin": "Zhè jiā cāntīng de chúshī shǒuyì hěn hǎo.",
+          "vn": "Đầu bếp của nhà hàng này có tay nghề rất tốt."
+        },
+        {
+          "cn": "他从小就想当一名厨师。",
+          "pinyin": "Tā cóngxiǎo jiù xiǎng dāng yì míng chúshī.",
+          "vn": "Từ nhỏ anh ấy đã muốn trở thành một đầu bếp."
+        },
+        {
+          "cn": "厨师正在厨房里做饭。",
+          "pinyin": "Chúshī zhèngzài chúfáng lǐ zuòfàn.",
+          "vn": "Đầu bếp đang nấu ăn trong nhà bếp."
+        }
+      ]
+    },
+    {
+      "hanzi": "各地",
+      "pinyin": "gèdì",
+      "pos": "dt.",
+      "vn": "các nơi, mọi miền",
+      "examples": [
+        {
+          "cn": "中国各地的美食都不一样。",
+          "pinyin": "Zhōngguó gèdì de měishí dōu bù yíyàng.",
+          "vn": "Món ăn ngon ở các nơi của Trung Quốc đều khác nhau."
+        },
+        {
+          "cn": "各地的游客都来这里旅游。",
+          "pinyin": "Gèdì de yóukè dōu lái zhèlǐ lǚyóu.",
+          "vn": "Khách du lịch từ các nơi đều đến đây du lịch."
+        },
+        {
+          "cn": "这个消息很快传到了各地。",
+          "pinyin": "Zhège xiāoxi hěn kuài chuándàole gèdì.",
+          "vn": "Tin tức này nhanh chóng truyền đến các nơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "著名",
+      "pinyin": "zhùmíng",
+      "pos": "tt.",
+      "vn": "nổi tiếng",
+      "examples": [
+        {
+          "cn": "他是一位著名的作家。",
+          "pinyin": "Tā shì yí wèi zhùmíng de zuòjiā.",
+          "vn": "Anh ấy là một nhà văn nổi tiếng."
+        },
+        {
+          "cn": "这是本地最著名的小吃。",
+          "pinyin": "Zhè shì běndì zuì zhùmíng de xiǎochī.",
+          "vn": "Đây là món ăn nhẹ nổi tiếng nhất của địa phương."
+        },
+        {
+          "cn": "这座山很著名，每年都有很多游客。",
+          "pinyin": "Zhè zuò shān hěn zhùmíng, měi nián dōu yǒu hěn duō yóukè.",
+          "vn": "Ngọn núi này rất nổi tiếng, năm nào cũng có nhiều khách du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "小吃",
+      "pinyin": "xiǎochī",
+      "pos": "dt.",
+      "vn": "món ăn nhẹ, đồ ăn vặt",
+      "examples": [
+        {
+          "cn": "这条街上有很多小吃。",
+          "pinyin": "Zhè tiáo jiē shàng yǒu hěn duō xiǎochī.",
+          "vn": "Trên con phố này có rất nhiều món ăn vặt."
+        },
+        {
+          "cn": "我最喜欢吃北京的小吃。",
+          "pinyin": "Wǒ zuì xǐhuan chī Běijīng de xiǎochī.",
+          "vn": "Tôi thích nhất ăn món ăn vặt của Bắc Kinh."
+        },
+        {
+          "cn": "这家小吃店生意很好。",
+          "pinyin": "Zhè jiā xiǎochī diàn shēngyì hěn hǎo.",
+          "vn": "Quán ăn vặt này buôn bán rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "互联网",
+      "pinyin": "hùliánwǎng",
+      "pos": "dt.",
+      "vn": "internet, mạng internet",
+      "examples": [
+        {
+          "cn": "互联网让人们的生活更方便了。",
+          "pinyin": "Hùliánwǎng ràng rénmen de shēnghuó gèng fāngbiàn le.",
+          "vn": "Internet làm cho cuộc sống của con người tiện lợi hơn."
+        },
+        {
+          "cn": "这个视频被放到互联网上了。",
+          "pinyin": "Zhège shìpín bèi fàngdào hùliánwǎng shàng le.",
+          "vn": "Video này đã được đưa lên internet."
+        },
+        {
+          "cn": "现在几乎每个人都离不开互联网。",
+          "pinyin": "Xiànzài jīhū měi ge rén dōu lí bu kāi hùliánwǎng.",
+          "vn": "Hiện nay hầu như ai cũng không thể thiếu internet."
+        }
+      ]
+    },
+    {
+      "hanzi": "点赞",
+      "pinyin": "diǎnzàn",
+      "pos": "dgt.",
+      "vn": "like, bấm thích",
+      "examples": [
+        {
+          "cn": "很多人给这个视频点赞。",
+          "pinyin": "Hěn duō rén gěi zhège shìpín diǎnzàn.",
+          "vn": "Rất nhiều người đã like video này."
+        },
+        {
+          "cn": "我也给你点了一个赞。",
+          "pinyin": "Wǒ yě gěi nǐ diǎnle yí ge zàn.",
+          "vn": "Tôi cũng đã like cho bạn rồi."
+        },
+        {
+          "cn": "这条消息已经有一千人点赞了。",
+          "pinyin": "Zhè tiáo xiāoxi yǐjīng yǒu yìqiān rén diǎnzàn le.",
+          "vn": "Tin này đã có một nghìn người like."
+        }
+      ]
+    },
+    {
+      "hanzi": "AI眼镜",
+      "pinyin": "AI yǎnjìng",
+      "pos": "dt.",
+      "vn": "kính AI (kính thông minh)",
+      "examples": [
+        {
+          "cn": "他买了一个AI眼镜。",
+          "pinyin": "Tā mǎile yí ge AI yǎnjìng.",
+          "vn": "Anh ấy đã mua một cái kính AI."
+        },
+        {
+          "cn": "AI眼镜可以帮助我们翻译外语。",
+          "pinyin": "AI yǎnjìng kěyǐ bāngzhù wǒmen fānyì wàiyǔ.",
+          "vn": "Kính AI có thể giúp chúng ta dịch ngoại ngữ."
+        },
+        {
+          "cn": "戴上AI眼镜就能看到更多信息。",
+          "pinyin": "Dàishàng AI yǎnjìng jiù néng kàndào gèng duō xìnxī.",
+          "vn": "Đeo kính AI lên thì có thể nhìn thấy nhiều thông tin hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "3D打印机",
+      "pinyin": "3D dǎyìnjī",
+      "pos": "dt.",
+      "vn": "máy in 3D",
+      "examples": [
+        {
+          "cn": "学校新买了一台3D打印机。",
+          "pinyin": "Xuéxiào xīn mǎile yì tái 3D dǎyìnjī.",
+          "vn": "Trường mới mua một chiếc máy in 3D."
+        },
+        {
+          "cn": "他用3D打印机做了一个小玩具。",
+          "pinyin": "Tā yòng 3D dǎyìnjī zuòle yí ge xiǎo wánjù.",
+          "vn": "Anh ấy dùng máy in 3D làm một đồ chơi nhỏ."
+        },
+        {
+          "cn": "3D打印机可以打印出很多种材料。",
+          "pinyin": "3D dǎyìnjī kěyǐ dǎyìn chū hěn duō zhǒng cáiliào.",
+          "vn": "Máy in 3D có thể in ra nhiều loại vật liệu."
+        }
+      ]
+    },
+    {
+      "hanzi": "上门",
+      "pinyin": "shàngmén",
+      "pos": "dgt.",
+      "vn": "đến tận nhà, đến nhà (phục vụ, thăm)",
+      "examples": [
+        {
+          "cn": "服务人员会上门帮忙维修。",
+          "pinyin": "Fúwù rényuán huì shàngmén bāngmáng wéixiū.",
+          "vn": "Nhân viên dịch vụ sẽ đến tận nhà giúp sửa chữa."
+        },
+        {
+          "cn": "周末他打算去朋友家上门拜访。",
+          "pinyin": "Zhōumò tā dǎsuan qù péngyou jiā shàngmén bàifǎng.",
+          "vn": "Cuối tuần anh ấy định đến nhà bạn để thăm."
+        },
+        {
+          "cn": "现在很多服务都可以上门完成。",
+          "pinyin": "Xiànzài hěn duō fúwù dōu kěyǐ shàngmén wánchéng.",
+          "vn": "Hiện nay nhiều dịch vụ đều có thể hoàn thành tại nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "pos": "phó.",
+      "vn": "rốt cuộc, cuối cùng (dùng nhấn mạnh trong câu hỏi)",
+      "examples": [
+        {
+          "cn": "你到底想说什么？",
+          "pinyin": "Nǐ dàodǐ xiǎng shuō shénme?",
+          "vn": "Rốt cuộc bạn muốn nói gì?"
+        },
+        {
+          "cn": "这件事到底是怎么发生的？",
+          "pinyin": "Zhè jiàn shì dàodǐ shì zěnme fāshēng de?",
+          "vn": "Việc này rốt cuộc đã xảy ra như thế nào?"
+        },
+        {
+          "cn": "他到底来不来？",
+          "pinyin": "Tā dàodǐ lái bu lái?",
+          "vn": "Rốt cuộc anh ấy có đến không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "仅",
+      "pinyin": "jǐn",
+      "pos": "phó.",
+      "vn": "chỉ, mới",
+      "examples": [
+        {
+          "cn": "这件衣服仅卖五十元。",
+          "pinyin": "Zhè jiàn yīfu jǐn mài wǔshí yuán.",
+          "vn": "Chiếc áo này chỉ bán năm mươi đồng."
+        },
+        {
+          "cn": "这项工作仅用了两天就完成了。",
+          "pinyin": "Zhè xiàng gōngzuò jǐn yòngle liǎng tiān jiù wánchéng le.",
+          "vn": "Công việc này chỉ mất hai ngày là hoàn thành."
+        },
+        {
+          "cn": "全班仅有三个人没通过考试。",
+          "pinyin": "Quán bān jǐn yǒu sān ge rén méi tōngguò kǎoshì.",
+          "vn": "Cả lớp chỉ có ba người không đỗ kỳ thi."
+        }
+      ]
+    },
+    {
+      "hanzi": "多样",
+      "pinyin": "duōyàng",
+      "pos": "tt.",
+      "vn": "đa dạng, nhiều loại",
+      "examples": [
+        {
+          "cn": "这里的小吃种类很多样。",
+          "pinyin": "Zhèlǐ de xiǎochī zhǒnglèi hěn duōyàng.",
+          "vn": "Các loại món ăn vặt ở đây rất đa dạng."
+        },
+        {
+          "cn": "服务内容越来越多样了。",
+          "pinyin": "Fúwù nèiróng yuè lái yuè duōyàng le.",
+          "vn": "Nội dung dịch vụ ngày càng đa dạng."
+        },
+        {
+          "cn": "学生的兴趣非常多样。",
+          "pinyin": "Xuésheng de xìngqu fēicháng duōyàng.",
+          "vn": "Sở thích của học sinh rất đa dạng."
+        }
+      ]
+    },
+    {
+      "hanzi": "推出",
+      "pinyin": "tuīchū",
+      "pos": "dgt.",
+      "vn": "cho ra mắt, đưa ra",
+      "examples": [
+        {
+          "cn": "公司最近推出了一款新产品。",
+          "pinyin": "Gōngsī zuìjìn tuīchūle yì kuǎn xīn chǎnpǐn.",
+          "vn": "Công ty gần đây đã cho ra mắt một sản phẩm mới."
+        },
+        {
+          "cn": "这家餐厅推出了新的菜单。",
+          "pinyin": "Zhè jiā cāntīng tuīchūle xīn de càidān.",
+          "vn": "Nhà hàng này đã đưa ra thực đơn mới."
+        },
+        {
+          "cn": "学校推出了新的教学方法。",
+          "pinyin": "Xuéxiào tuīchūle xīn de jiàoxué fāngfǎ.",
+          "vn": "Nhà trường đã đưa ra phương pháp giảng dạy mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "预约",
+      "pinyin": "yùyuē",
+      "pos": "dgt.",
+      "vn": "đặt hẹn trước",
+      "examples": [
+        {
+          "cn": "看病前最好先预约。",
+          "pinyin": "Kànbìng qián zuìhǎo xiān yùyuē.",
+          "vn": "Trước khi đi khám bệnh tốt nhất nên đặt hẹn trước."
+        },
+        {
+          "cn": "我在网上预约了理发的时间。",
+          "pinyin": "Wǒ zài wǎngshàng yùyuēle lǐfà de shíjiān.",
+          "vn": "Tôi đã đặt hẹn thời gian cắt tóc trên mạng."
+        },
+        {
+          "cn": "这家餐厅周末需要提前预约。",
+          "pinyin": "Zhè jiā cāntīng zhōumò xūyào tíqián yùyuē.",
+          "vn": "Nhà hàng này vào cuối tuần cần đặt hẹn trước."
+        }
+      ]
+    },
+    {
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "pos": "dgt.",
+      "vn": "lấy",
+      "examples": [
+        {
+          "cn": "我去银行取点儿钱。",
+          "pinyin": "Wǒ qù yínháng qǔ diǎnr qián.",
+          "vn": "Tôi đi ngân hàng lấy ít tiền."
+        },
+        {
+          "cn": "请帮我去楼下取一下快递。",
+          "pinyin": "Qǐng bāng wǒ qù lóuxià qǔ yíxià kuàidì.",
+          "vn": "Hãy giúp tôi xuống dưới lấy bưu phẩm."
+        },
+        {
+          "cn": "他已经把衣服从洗衣店取回来了。",
+          "pinyin": "Tā yǐjīng bǎ yīfu cóng xǐyīdiàn qǔ huílái le.",
+          "vn": "Anh ấy đã lấy quần áo từ tiệm giặt về."
+        }
+      ]
+    },
+    {
+      "hanzi": "原因",
+      "pinyin": "yuányīn",
+      "pos": "dt.",
+      "vn": "nguyên nhân",
+      "examples": [
+        {
+          "cn": "他没来上课的原因是生病了。",
+          "pinyin": "Tā méi lái shàngkè de yuányīn shì shēngbìng le.",
+          "vn": "Nguyên nhân anh ấy không đến lớp là bị bệnh."
+        },
+        {
+          "cn": "这件事的原因还不清楚。",
+          "pinyin": "Zhè jiàn shì de yuányīn hái bù qīngchu.",
+          "vn": "Nguyên nhân của việc này vẫn chưa rõ."
+        },
+        {
+          "cn": "由于各种原因，会议推迟了。",
+          "pinyin": "Yóuyú gè zhǒng yuányīn, huìyì tuīchí le.",
+          "vn": "Do nhiều nguyên nhân khác nhau, cuộc họp bị hoãn lại."
+        }
+      ]
+    },
+    {
+      "hanzi": "然而",
+      "pinyin": "rán'ér",
+      "pos": "liên.",
+      "vn": "nhưng mà, tuy nhiên",
+      "examples": [
+        {
+          "cn": "他很想去旅游，然而没有时间。",
+          "pinyin": "Tā hěn xiǎng qù lǚyóu, rán'ér méiyǒu shíjiān.",
+          "vn": "Anh ấy rất muốn đi du lịch, nhưng không có thời gian."
+        },
+        {
+          "cn": "天气预报说今天晴天，然而却下起了雨。",
+          "pinyin": "Tiānqì yùbào shuō jīntiān qíngtiān, rán'ér què xiàqǐ le yǔ.",
+          "vn": "Dự báo thời tiết nói hôm nay nắng, nhưng lại đổ mưa."
+        },
+        {
+          "cn": "这个办法看起来简单，然而做起来并不容易。",
+          "pinyin": "Zhège bànfǎ kàn qǐlái jiǎndān, rán'ér zuò qǐlái bìng bù róngyì.",
+          "vn": "Cách này trông có vẻ đơn giản, nhưng làm thì không dễ."
+        }
+      ]
+    },
+    {
+      "hanzi": "不必",
+      "pinyin": "búbì",
+      "pos": "phó.",
+      "vn": "không cần, không nhất thiết",
+      "examples": [
+        {
+          "cn": "你不必担心这件事。",
+          "pinyin": "Nǐ búbì dānxīn zhè jiàn shì.",
+          "vn": "Bạn không cần lo lắng về việc này."
+        },
+        {
+          "cn": "这次会议不必所有人都参加。",
+          "pinyin": "Zhè cì huìyì búbì suǒyǒu rén dōu cānjiā.",
+          "vn": "Cuộc họp lần này không cần tất cả mọi người tham gia."
+        },
+        {
+          "cn": "你不必这么客气。",
+          "pinyin": "Nǐ búbì zhème kèqi.",
+          "vn": "Bạn không cần phải khách sáo như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "pos": "dt.",
+      "vn": "người thân, bà con",
+      "examples": [
+        {
+          "cn": "过年的时候我们去亲戚家拜年。",
+          "pinyin": "Guònián de shíhou wǒmen qù qīnqi jiā bàinián.",
+          "vn": "Vào dịp tết chúng tôi đi chúc tết nhà người thân."
+        },
+        {
+          "cn": "他有很多亲戚住在国外。",
+          "pinyin": "Tā yǒu hěn duō qīnqi zhù zài guówài.",
+          "vn": "Anh ấy có nhiều người thân sống ở nước ngoài."
+        },
+        {
+          "cn": "这位亲戚经常来我家做客。",
+          "pinyin": "Zhè wèi qīnqi jīngcháng lái wǒ jiā zuòkè.",
+          "vn": "Người thân này thường đến nhà tôi chơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "按",
+      "pinyin": "àn",
+      "pos": "giới./dgt.",
+      "vn": "theo, dựa theo",
+      "examples": [
+        {
+          "cn": "请按要求完成作业。",
+          "pinyin": "Qǐng àn yāoqiú wánchéng zuòyè.",
+          "vn": "Xin hãy hoàn thành bài tập theo yêu cầu."
+        },
+        {
+          "cn": "大家按顺序排队上车。",
+          "pinyin": "Dàjiā àn shùnxù páiduì shàngchē.",
+          "vn": "Mọi người xếp hàng lên xe theo thứ tự."
+        },
+        {
+          "cn": "我们按计划一步一步地进行。",
+          "pinyin": "Wǒmen àn jìhuà yí bù yí bù de jìnxíng.",
+          "vn": "Chúng tôi tiến hành từng bước theo kế hoạch."
+        }
+      ]
+    },
+    {
+      "hanzi": "提出",
+      "pinyin": "tíchū",
+      "pos": "dgt.",
+      "vn": "đề xuất, đưa ra",
+      "examples": [
+        {
+          "cn": "他在会上提出了一个新想法。",
+          "pinyin": "Tā zài huì shàng tíchūle yí ge xīn xiǎngfǎ.",
+          "vn": "Anh ấy đã đưa ra một ý tưởng mới trong cuộc họp."
+        },
+        {
+          "cn": "顾客可以随时提出自己的要求。",
+          "pinyin": "Gùkè kěyǐ suíshí tíchū zìjǐ de yāoqiú.",
+          "vn": "Khách hàng có thể đưa ra yêu cầu của mình bất cứ lúc nào."
+        },
+        {
+          "cn": "老师提出了几个问题让我们思考。",
+          "pinyin": "Lǎoshī tíchūle jǐ ge wèntí ràng wǒmen sīkǎo.",
+          "vn": "Thầy giáo đã đưa ra vài câu hỏi để chúng tôi suy nghĩ."
+        }
+      ]
+    },
+    {
+      "hanzi": "大大",
+      "pinyin": "dàdà",
+      "pos": "phó.",
+      "vn": "rất nhiều, đáng kể",
+      "examples": [
+        {
+          "cn": "新技术大大提高了工作效率。",
+          "pinyin": "Xīn jìshù dàdà tígāole gōngzuò xiàolǜ.",
+          "vn": "Công nghệ mới đã nâng cao đáng kể hiệu suất làm việc."
+        },
+        {
+          "cn": "这个方法大大减少了成本。",
+          "pinyin": "Zhège fāngfǎ dàdà jiǎnshǎole chéngběn.",
+          "vn": "Cách này đã giảm đáng kể chi phí."
+        },
+        {
+          "cn": "共享单车大大方便了人们的出行。",
+          "pinyin": "Gòngxiǎng dānchē dàdà fāngbiànle rénmen de chūxíng.",
+          "vn": "Xe đạp chia sẻ đã giúp việc đi lại của mọi người thuận tiện hơn rất nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "现有",
+      "pinyin": "xiànyǒu",
+      "pos": "tt.",
+      "vn": "sẵn có, hiện có",
+      "examples": [
+        {
+          "cn": "我们先用现有的材料做一下试验。",
+          "pinyin": "Wǒmen xiān yòng xiànyǒu de cáiliào zuò yíxià shìyàn.",
+          "vn": "Chúng ta trước hãy dùng vật liệu sẵn có để làm thử nghiệm."
+        },
+        {
+          "cn": "现有的服务人员还不够专业。",
+          "pinyin": "Xiànyǒu de fúwù rényuán hái búgòu zhuānyè.",
+          "vn": "Nhân viên dịch vụ hiện có vẫn chưa đủ chuyên nghiệp."
+        },
+        {
+          "cn": "公司打算改进现有的产品。",
+          "pinyin": "Gōngsī dǎsuan gǎijìn xiànyǒu de chǎnpǐn.",
+          "vn": "Công ty có kế hoạch cải tiến sản phẩm hiện có."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "\"数词+形容词+量词\"结构",
+      "explanation_vn": "Kết cấu \"số từ + tính từ + lượng từ\" mang ngữ điệu khoa trương, nhấn mạnh về mặt chủ quan mức độ lớn nhỏ của số lượng. Số từ thường dùng \"一\", tính từ thường là các từ đơn âm tiết như \"大, 小\", lượng từ thường là lượng từ danh từ tạm thời. Cấu trúc này thường được dùng trong văn nói. Công thức: 一/数词 + 大/小 (tính từ một âm tiết) + lượng từ + (danh từ) → cường điệu số lượng nhiều/ít mang ý chủ quan của người nói (一大碗 = một bát to, 一小段 = một đoạn ngắn). Lượng từ thường là lượng từ tạm thời (碗, 杯, 包, 盒...). Lỗi hay gặp: 他喝了一很大杯水 (sai, thừa 很) → 他喝了一大杯水 (đúng).",
+      "examples": [
+        {
+          "cn": "快到那边那个出口时又推了一小段。",
+          "pinyin": "",
+          "vn": "Khi gần đến lối ra ở phía đó thì lại phải đẩy một đoạn ngắn."
+        },
+        {
+          "cn": "今天早上我没吃饭就去上班，中午饿极了，吃了一大碗面条儿。",
+          "pinyin": "",
+          "vn": "Sáng nay tôi không ăn gì đã đi làm, đến trưa đói quá nên ăn một bát mì to."
+        },
+        {
+          "cn": "我今天又收到了妈妈寄来的快递，打开一看，除了衣服外，里边还有一大包巧克力。",
+          "pinyin": "",
+          "vn": "Hôm nay tôi lại nhận được bưu phẩm mẹ gửi, mở ra xem thì ngoài quần áo ra, bên trong còn có một túi to sô-cô-la."
+        },
+        {
+          "cn": "快到那边那个出口时又推了一小段。",
+          "pinyin": "Kuài dào nàbian nàge chūkǒu shí yòu tuīle yì xiǎo duàn.",
+          "vn": "Lúc sắp đến lối ra bên kia lại đẩy thêm một đoạn ngắn."
+        }
+      ]
+    },
+    {
+      "title": "被动句\"主语+让/叫+宾语+动词+其他成分\"",
+      "explanation_vn": "Câu bị động với cấu trúc \"chủ ngữ + 让/叫 + tân ngữ + động từ + thành phần khác\" dùng để biểu thị ý bị động. Chủ ngữ là đối tượng chịu tác động (bên bị), còn \"让\" hoặc \"叫\" dùng để dẫn ra chủ thể gây ra hành động (bên chủ động). Cấu trúc này thường dùng nhiều trong văn nói. Công thức: Người/vật chịu tác động + 让/叫 + người làm + (给) + ĐT + thành phần khác — 让/叫 cũng tạo câu bị động như 被 nhưng khẩu ngữ hơn; bắt buộc phải có người làm sau 让/叫 (khác với 被 có thể lược người làm), và động từ phải có thành phần khác đi kèm. Lỗi hay gặp: 我的自行车让偷了 (sai, thiếu người làm) → 我的自行车让人偷了 (đúng).",
+      "examples": [
+        {
+          "cn": "后来这个视频让我同学放到了互联网上。",
+          "pinyin": "",
+          "vn": "Sau đó video này đã bị bạn học của tôi đưa lên internet."
+        },
+        {
+          "cn": "门叫小明给关上了。",
+          "pinyin": "",
+          "vn": "Cửa đã bị Tiểu Minh đóng lại."
+        },
+        {
+          "cn": "不好意思，月饼都让我吃了。",
+          "pinyin": "",
+          "vn": "Xin lỗi, bánh trung thu đã bị tôi ăn hết rồi."
+        },
+        {
+          "cn": "后来这个视频让我同学放到了互联网上。",
+          "pinyin": "Hòulái zhège shìpín ràng wǒ tóngxué fàngdàole hùliánwǎng shang.",
+          "vn": "Sau đó video này được bạn cùng lớp của tôi đăng lên mạng."
+        }
+      ]
+    },
+    {
+      "title": "语气副词\"到底\"",
+      "explanation_vn": "Phó từ ngữ khí \"到底\" dùng trong câu hỏi, biểu thị ý truy hỏi, muốn tìm hiểu rõ bản chất của vấn đề. Thường được dùng trong văn nói. Công thức: CN + 到底 + câu hỏi (từ để hỏi/A不A/A还是B)?; 到底 chỉ dùng trong câu hỏi có từ để hỏi, A不A hoặc A还是B, không dùng với 吗. Vị trí: sau chủ ngữ (你到底去不去); nếu chủ ngữ là từ để hỏi thì 到底 đứng đầu câu (到底谁去?). Dùng trong văn nói, gần nghĩa 究竟 (Bài 14, trang trọng hơn).",
+      "examples": [
+        {
+          "cn": "科技到底对世界产生了怎样的影响？",
+          "pinyin": "",
+          "vn": "Rốt cuộc khoa học công nghệ đã tạo ra ảnh hưởng như thế nào đối với thế giới?"
+        },
+        {
+          "cn": "你们到底还来不来？",
+          "pinyin": "",
+          "vn": "Rốt cuộc các bạn còn đến hay không?"
+        },
+        {
+          "cn": "你到底是怎么想的？为什么不同意？",
+          "pinyin": "",
+          "vn": "Rốt cuộc bạn nghĩ như thế nào? Tại sao lại không đồng ý?"
+        },
+        {
+          "cn": "科技到底对世界产生了怎样的影响？",
+          "pinyin": "Kējì dàodǐ duì shìjiè chǎnshēngle zěnyàng de yǐngxiǎng?",
+          "vn": "Rốt cuộc công nghệ đã ảnh hưởng đến thế giới như thế nào?"
+        }
+      ]
+    },
+    {
+      "title": "转折复句\"……，然而……\"",
+      "explanation_vn": "Trong câu phức chuyển ý \"……，然而……\", từ \"然而\" được dùng ở đầu phân câu sau để biểu thị sự chuyển ý. Tình huống ở sau \"然而\" thường tạo thành sự đối lập với tình huống ở trước, hoặc không phù hợp với điều mong đợi ở trước đó. Công thức: Vế 1, 然而 + vế 2 (tương phản với vế 1/trái với dự đoán); 然而 + CN + ... (+ 却...). 然而 là liên từ đứng đầu vế 2, trước chủ ngữ; sắc thái văn viết, trang trọng hơn 但是. Không dùng chồng với 但是/可是 (然而但是 là sai), có thể kết hợp với 却/又 ở vế sau.",
+      "examples": [
+        {
+          "cn": "由于工作等原因，她需要经常出差，然而又很担心猫的安全。",
+          "pinyin": "",
+          "vn": "Do công việc và các nguyên nhân khác, cô ấy cần phải đi công tác thường xuyên, nhưng lại rất lo lắng về sự an toàn của con mèo."
+        },
+        {
+          "cn": "毕业旅行现在越来越流行，然而由于学生没什么社会和生活经验，可能会遇到各种问题。",
+          "pinyin": "",
+          "vn": "Du lịch tốt nghiệp hiện nay ngày càng phổ biến, nhưng vì học sinh chưa có nhiều kinh nghiệm xã hội và cuộc sống nên có thể gặp phải nhiều vấn đề khác nhau."
+        },
+        {
+          "cn": "春天应该是花开的季节，然而由于前一段时间下大雪，现在花都没开。",
+          "pinyin": "",
+          "vn": "Mùa xuân đáng lẽ là mùa hoa nở, nhưng vì trước đó có một thời gian tuyết rơi lớn nên hiện tại hoa vẫn chưa nở."
+        },
+        {
+          "cn": "由于工作等原因，她需要经常出差，然而又很担心猫的安全。",
+          "pinyin": "Yóuyú gōngzuò děng yuányīn, tā xūyào jīngcháng chūchāi, rán'ér yòu hěn dānxīn māo de ānquán.",
+          "vn": "Vì lý do công việc, cô ấy phải đi công tác thường xuyên, thế nhưng lại rất lo cho sự an toàn của con mèo."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "周末下午，安妮骑共享单车到白家月、陈天中所在的学校，三人在学校咖啡馆聊天儿。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "安妮，我们在这儿呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "天中、家月，你们猜我是怎么过来的？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "坐公交车吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我先坐的公交车，然后骑共享单车，快到那边那个出口时又推了一小段。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我看很多人都骑共享单车，我还没骑过呢。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我骑过，很方便的。第一次骑的时候，你打开微信，对着共享单车上的二维码扫一下，在App上完成注册就可以了，怎么使用、费用标准什么的App上都有说明。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好啊！哪天我出去办事时也试试。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Chiều cuối tuần, An Ni đi xe đạp chia sẻ đến trường của Bạch Gia Nguyệt và Trần Thiên Trung, ba người ngồi nói chuyện ở quán cà phê trong trường.\nBạch Gia Nguyệt: An Ni, chúng tôi ở đây này.\nAn Ni: Thiên Trung, Gia Nguyệt, các bạn đoán xem tôi đến đây bằng cách nào?\nBạch Gia Nguyệt: Đi xe buýt à?\nAn Ni: Tôi trước tiên đi xe buýt, sau đó đi xe đạp chia sẻ, gần đến lối ra ở đằng kia thì lại phải đẩy một đoạn ngắn.\nBạch Gia Nguyệt: Tôi thấy rất nhiều người đi xe đạp chia sẻ, tôi vẫn chưa đi bao giờ.\nTrần Thiên Trung: Tôi đã đi rồi, rất tiện lợi. Lần đầu đi, bạn mở WeChat, hướng vào mã QR trên xe đạp chia sẻ quét một cái, hoàn thành đăng ký trên App là được, cách sử dụng, mức phí thế nào đều có hướng dẫn trên App.\nBạch Gia Nguyệt: Được đó! Hôm nào tôi ra ngoài giải quyết việc cũng thử xem.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "安妮是怎么到白家月、陈天中的学校的？",
+          "q_vn": "An Ni đã đến trường của Bạch Gia Nguyệt và Trần Thiên Trung bằng cách nào?",
+          "a_cn": "她先坐公交车，然后骑共享单车，快到出口时又推了一小段。",
+          "a_vn": "Cô ấy trước tiên đi xe buýt, sau đó đi xe đạp chia sẻ, khi gần đến lối ra thì lại đẩy xe một đoạn ngắn."
+        },
+        {
+          "q_cn": "第一次使用共享单车要怎么做？",
+          "q_vn": "Lần đầu sử dụng xe đạp chia sẻ phải làm như thế nào?",
+          "a_cn": "要打开微信，对着共享单车上的二维码扫一下，在App上完成注册就可以了。",
+          "a_vn": "Phải mở WeChat, quét mã QR trên xe đạp chia sẻ, hoàn thành đăng ký trên App là được."
+        },
+        {
+          "q_cn": "白家月骑过共享单车吗？她打算怎么做？",
+          "q_vn": "Bạch Gia Nguyệt đã từng đi xe đạp chia sẻ chưa? Cô ấy định làm gì?",
+          "a_cn": "她还没骑过，她打算哪天出去办事时也试试。",
+          "a_vn": "Cô ấy vẫn chưa đi bao giờ, cô ấy định hôm nào ra ngoài giải quyết việc thì sẽ thử."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "安妮和白家月、陈天中在学校咖啡馆继续聊天儿。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "差点儿忘了，我给你们看个短视频。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "啊？你们拍的？真不错！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "对！前段时间老师留了个作业，叫各个小组拍个短视频，介绍中国美食。我们小组讨论后决定，由AI小语演厨师，做出中国各地的著名小吃。拍完后，老师说很不错。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "嗯，语言也很幽默！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "后来这个视频让我同学放到了互联网上，很多人都来点赞。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "看来大家都喜欢这个视频。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "后边我们打算拍第二个、第三个，让小语带大家到中国各地走一走、看一看。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "这样大家就能通过你们的视频了解中国了，我支持你们！",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "An Ni, Bạch Gia Nguyệt và Trần Thiên Trung tiếp tục nói chuyện ở quán cà phê trong trường.\nAn Ni: Suýt quên nữa, tôi cho các bạn xem một video ngắn.\nBạch Gia Nguyệt: Ồ? Các bạn quay đấy à? Hay thật!\nAn Ni: Đúng vậy! Trước đó thầy giáo giao một bài tập, bảo các nhóm quay một video ngắn giới thiệu món ăn Trung Quốc. Nhóm chúng tôi thảo luận rồi quyết định để AI Tiểu Ngữ đóng vai đầu bếp, làm ra các món ăn vặt nổi tiếng ở các nơi của Trung Quốc. Sau khi quay xong, thầy giáo nói rất hay.\nTrần Thiên Trung: Ừm, lời nói cũng rất hài hước nữa!\nAn Ni: Sau đó video này bị bạn học của tôi đưa lên internet, rất nhiều người vào like.\nBạch Gia Nguyệt: Xem ra mọi người đều thích video này.\nAn Ni: Sau này chúng tôi định quay cái thứ hai, thứ ba, để Tiểu Ngữ dẫn mọi người đi khắp các nơi ở Trung Quốc xem.\nTrần Thiên Trung: Như vậy mọi người có thể thông qua video của các bạn mà hiểu về Trung Quốc, tôi ủng hộ các bạn!",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "安妮他们的短视频是关于什么内容的？",
+          "q_vn": "Video ngắn của An Ni và nhóm nói về nội dung gì?",
+          "a_cn": "是关于中国美食的，由AI小语演厨师，做出中国各地的著名小吃。",
+          "a_vn": "Về món ăn Trung Quốc, do AI Tiểu Ngữ đóng vai đầu bếp, làm ra các món ăn vặt nổi tiếng ở các nơi của Trung Quốc."
+        },
+        {
+          "q_cn": "这个视频后来怎么样了？",
+          "q_vn": "Video này sau đó thế nào?",
+          "a_cn": "被安妮的同学放到了互联网上，很多人都来点赞。",
+          "a_vn": "Bị bạn học của An Ni đưa lên internet, rất nhiều người vào like."
+        },
+        {
+          "q_cn": "安妮他们以后还打算做什么？",
+          "q_vn": "Sau này An Ni và nhóm còn định làm gì?",
+          "a_cn": "他们打算拍第二个、第三个视频，让小语带大家到中国各地走一走、看一看。",
+          "a_vn": "Họ định quay video thứ hai, thứ ba, để Tiểu Ngữ dẫn mọi người đi khắp các nơi ở Trung Quốc xem."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "安妮骑共享单车到了白家月、陈天中的学校，三人从共享单车聊到AI眼镜和3D打印机，从绿色经济聊到上门经济。科技到底对世界产生了怎样的影响？他们都认为，科技确实改变了人们的生活。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "接着，安妮给大家看了她和同学们拍的短视频。安妮说，短视频是用手机拍的，他们装了一些免费的App，仅用几天就拍完了。视频里，小语做的小吃丰富多样，看起来好吃极了。短视频推出后，大家认为非常精彩，白家月和陈天中看后也特别喜欢，并且表示支持他们拍更多的视频。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "An Ni đi xe đạp chia sẻ đến trường của Bạch Gia Nguyệt và Trần Thiên Trung, ba người nói chuyện từ xe đạp chia sẻ đến kính AI và máy in 3D, từ kinh tế xanh đến kinh tế dịch vụ tận nhà. Rốt cuộc khoa học công nghệ đã tạo ra ảnh hưởng như thế nào đối với thế giới? Họ đều cho rằng, khoa học công nghệ thực sự đã thay đổi cuộc sống của con người.\nTiếp theo, An Ni cho mọi người xem video ngắn mà cô và các bạn học đã quay. An Ni nói, video ngắn được quay bằng điện thoại, họ cài một số App miễn phí, chỉ mất vài ngày là quay xong. Trong video, các món ăn vặt do Tiểu Ngữ làm phong phú đa dạng, trông có vẻ rất ngon. Sau khi video ngắn được ra mắt, mọi người đều cho là rất xuất sắc, Bạch Gia Nguyệt và Trần Thiên Trung xem xong cũng đặc biệt thích, đồng thời tỏ ý ủng hộ họ quay thêm nhiều video nữa.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "三人聊天的话题都有哪些？",
+          "q_vn": "Chủ đề nói chuyện của ba người bao gồm những gì?",
+          "a_cn": "他们从共享单车聊到AI眼镜和3D打印机，又从绿色经济聊到上门经济。",
+          "a_vn": "Họ nói chuyện từ xe đạp chia sẻ đến kính AI và máy in 3D, rồi từ kinh tế xanh đến kinh tế dịch vụ tận nhà."
+        },
+        {
+          "q_cn": "安妮他们的短视频是怎么拍出来的？",
+          "q_vn": "Video ngắn của An Ni và nhóm được quay như thế nào?",
+          "a_cn": "是用手机拍的，他们装了一些免费的App，仅用几天就拍完了。",
+          "a_vn": "Được quay bằng điện thoại, họ cài một số App miễn phí, chỉ mất vài ngày là quay xong."
+        },
+        {
+          "q_cn": "白家月和陈天中看完视频后的反应是什么？",
+          "q_vn": "Phản ứng của Bạch Gia Nguyệt và Trần Thiên Trung sau khi xem video là gì?",
+          "a_cn": "他们特别喜欢这个视频，并且表示支持安妮他们拍更多的视频。",
+          "a_vn": "Họ đặc biệt thích video này, và tỏ ý ủng hộ An Ni và nhóm quay thêm nhiều video nữa."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "随着互联网技术的发展，现在又出现了一种新的服务方式——上门经济，就是预约者通过网上预约，让服务人员在合适的时间到家里或者约好的地点服务，服务内容有上门做饭、照顾小动物、取东西等。赵女士养了一只猫，由于工作等原因，她需要经常出差，然而又很担心猫的安全。有了上门服务后，她觉得方便多了，不必再找亲戚帮忙。每次出差，在网上预约并支付费用后，服务人员就会按她提出的要求上门照顾小猫，大大减轻了她的压力，赵女士也特别满意。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "当然，上门经济也有一些问题，特别是现有服务人员有些还不够专业，需要重新学习，提高服务质量。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Cùng với sự phát triển của công nghệ internet, hiện nay lại xuất hiện một hình thức dịch vụ mới - kinh tế dịch vụ tận nhà, tức là người đặt hẹn thông qua đặt hẹn trên mạng, để nhân viên dịch vụ đến nhà hoặc đến địa điểm đã hẹn trước vào thời gian thích hợp để phục vụ, nội dung dịch vụ có nấu ăn tại nhà, chăm sóc vật nuôi nhỏ, lấy đồ v.v. Cô Triệu nuôi một con mèo, do công việc và các nguyên nhân khác, cô cần phải đi công tác thường xuyên, nhưng lại rất lo lắng về sự an toàn của con mèo. Sau khi có dịch vụ tận nhà, cô cảm thấy tiện lợi hơn nhiều, không cần phải tìm người thân giúp đỡ nữa. Mỗi lần đi công tác, sau khi đặt hẹn trên mạng và trả phí, nhân viên dịch vụ sẽ đến nhà chăm sóc mèo con theo yêu cầu cô đưa ra, giảm nhẹ đáng kể áp lực cho cô, cô Triệu cũng rất hài lòng.\nTất nhiên, kinh tế dịch vụ tận nhà cũng có một số vấn đề, đặc biệt là một số nhân viên dịch vụ hiện có vẫn chưa đủ chuyên nghiệp, cần phải học lại, nâng cao chất lượng dịch vụ.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "什么是上门经济？",
+          "q_vn": "Kinh tế dịch vụ tận nhà là gì?",
+          "a_cn": "是预约者通过网上预约，让服务人员在合适的时间到家里或约好的地点服务的一种新服务方式。",
+          "a_vn": "Là một hình thức dịch vụ mới, trong đó người đặt hẹn thông qua đặt hẹn trên mạng, để nhân viên dịch vụ đến nhà hoặc địa điểm đã hẹn vào thời gian thích hợp để phục vụ."
+        },
+        {
+          "q_cn": "赵女士为什么需要上门服务？",
+          "q_vn": "Tại sao cô Triệu cần dịch vụ tận nhà?",
+          "a_cn": "因为她经常出差，又很担心猫的安全，有了上门服务就不必再找亲戚帮忙照顾猫了。",
+          "a_vn": "Vì cô thường xuyên đi công tác và lo lắng về sự an toàn của con mèo, có dịch vụ tận nhà thì không cần tìm người thân giúp chăm mèo nữa."
+        },
+        {
+          "q_cn": "上门经济目前存在什么问题？",
+          "q_vn": "Hiện nay kinh tế dịch vụ tận nhà đang gặp vấn đề gì?",
+          "a_cn": "现有服务人员有些还不够专业，需要重新学习，提高服务质量。",
+          "a_vn": "Một số nhân viên dịch vụ hiện có vẫn chưa đủ chuyên nghiệp, cần phải học lại để nâng cao chất lượng dịch vụ."
+        }
+      ]
+    }
+  ]
+}

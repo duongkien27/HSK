@@ -1,0 +1,900 @@
+{
+  "vocab": [
+    {
+      "hanzi": "初中",
+      "pinyin": "chūzhōng",
+      "pos": "dt.",
+      "vn": "trường trung học cơ sở (cấp 2)",
+      "examples": [
+        {
+          "cn": "我弟弟今年上初中了。",
+          "pinyin": "Wǒ dìdi jīnnián shàng chūzhōng le.",
+          "vn": "Năm nay em trai tôi học cấp 2 rồi."
+        },
+        {
+          "cn": "我们是初中同学。",
+          "pinyin": "Wǒmen shì chūzhōng tóngxué.",
+          "vn": "Chúng tôi là bạn học cấp 2."
+        },
+        {
+          "cn": "初中三年过得很快。",
+          "pinyin": "Chūzhōng sān nián guò de hěn kuài.",
+          "vn": "Ba năm cấp 2 trôi qua thật nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "pos": "đt.",
+      "vn": "chúng ta",
+      "examples": [
+        {
+          "cn": "咱们一起去吃饭吧。",
+          "pinyin": "Zánmen yìqǐ qù chīfàn ba.",
+          "vn": "Chúng ta cùng đi ăn cơm đi."
+        },
+        {
+          "cn": "咱们明天几点见面？",
+          "pinyin": "Zánmen míngtiān jǐ diǎn jiànmiàn?",
+          "vn": "Mai chúng ta gặp nhau lúc mấy giờ?"
+        },
+        {
+          "cn": "这件事咱们商量一下吧。",
+          "pinyin": "Zhè jiàn shì zánmen shāngliang yíxià ba.",
+          "vn": "Việc này chúng ta bàn bạc một chút đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "pos": "dgt.",
+      "vn": "đổi, thay",
+      "examples": [
+        {
+          "cn": "这件衣服太小了，我想换一件。",
+          "pinyin": "Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng huàn yí jiàn.",
+          "vn": "Chiếc áo này nhỏ quá, tôi muốn đổi cái khác."
+        },
+        {
+          "cn": "我们换个地方坐吧。",
+          "pinyin": "Wǒmen huàn gè dìfang zuò ba.",
+          "vn": "Chúng ta đổi chỗ ngồi đi."
+        },
+        {
+          "cn": "他换了新工作。",
+          "pinyin": "Tā huàn le xīn gōngzuò.",
+          "vn": "Anh ấy đã đổi công việc mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "pos": "dt.",
+      "vn": "nhà, căn nhà",
+      "examples": [
+        {
+          "cn": "他们刚买了一套新房子。",
+          "pinyin": "Tāmen gāng mǎi le yí tào xīn fángzi.",
+          "vn": "Họ vừa mới mua một căn nhà mới."
+        },
+        {
+          "cn": "这个房子租金很贵。",
+          "pinyin": "Zhège fángzi zūjīn hěn guì.",
+          "vn": "Căn nhà này tiền thuê rất đắt."
+        },
+        {
+          "cn": "我家的房子在市中心。",
+          "pinyin": "Wǒ jiā de fángzi zài shì zhōngxīn.",
+          "vn": "Nhà tôi ở trung tâm thành phố."
+        }
+      ]
+    },
+    {
+      "hanzi": "小区",
+      "pinyin": "xiǎoqū",
+      "pos": "dt.",
+      "vn": "khu dân cư, khu chung cư",
+      "examples": [
+        {
+          "cn": "我们小区环境很好。",
+          "pinyin": "Wǒmen xiǎoqū huánjìng hěn hǎo.",
+          "vn": "Khu dân cư chúng tôi môi trường rất tốt."
+        },
+        {
+          "cn": "这个小区有游泳池吗？",
+          "pinyin": "Zhège xiǎoqū yǒu yóuyǒngchí ma?",
+          "vn": "Khu dân cư này có bể bơi không?"
+        },
+        {
+          "cn": "他住在离公司很近的小区。",
+          "pinyin": "Tā zhù zài lí gōngsī hěn jìn de xiǎoqū.",
+          "vn": "Anh ấy sống trong khu dân cư gần công ty."
+        }
+      ]
+    },
+    {
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "pos": "dt.",
+      "vn": "môi trường, hoàn cảnh xung quanh",
+      "examples": [
+        {
+          "cn": "这里的环境非常安静。",
+          "pinyin": "Zhèlǐ de huánjìng fēicháng ānjìng.",
+          "vn": "Môi trường ở đây rất yên tĩnh."
+        },
+        {
+          "cn": "我们应该保护环境。",
+          "pinyin": "Wǒmen yīnggāi bǎohù huánjìng.",
+          "vn": "Chúng ta nên bảo vệ môi trường."
+        },
+        {
+          "cn": "工作环境对心情影响很大。",
+          "pinyin": "Gōngzuò huánjìng duì xīnqíng yǐngxiǎng hěn dà.",
+          "vn": "Môi trường làm việc ảnh hưởng rất lớn đến tâm trạng."
+        }
+      ]
+    },
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "pos": "phó.",
+      "vn": "khá, rất",
+      "examples": [
+        {
+          "cn": "这个电影挺好看的。",
+          "pinyin": "Zhège diànyǐng tǐng hǎokàn de.",
+          "vn": "Bộ phim này khá hay."
+        },
+        {
+          "cn": "今天天气挺不错的。",
+          "pinyin": "Jīntiān tiānqì tǐng búcuò de.",
+          "vn": "Hôm nay thời tiết khá đẹp."
+        },
+        {
+          "cn": "他做的菜挺好吃的。",
+          "pinyin": "Tā zuò de cài tǐng hǎochī de.",
+          "vn": "Món ăn anh ấy nấu khá ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "pos": "dt.",
+      "vn": "điều hòa, máy lạnh",
+      "examples": [
+        {
+          "cn": "房间里有空调吗？",
+          "pinyin": "Fángjiān lǐ yǒu kōngtiáo ma?",
+          "vn": "Trong phòng có điều hòa không?"
+        },
+        {
+          "cn": "天太热了，开一下空调吧。",
+          "pinyin": "Tiān tài rè le, kāi yíxià kōngtiáo ba.",
+          "vn": "Trời nóng quá, bật điều hòa lên đi."
+        },
+        {
+          "cn": "睡觉前记得关空调。",
+          "pinyin": "Shuìjiào qián jìde guān kōngtiáo.",
+          "vn": "Trước khi ngủ nhớ tắt điều hòa."
+        }
+      ]
+    },
+    {
+      "hanzi": "洗衣机",
+      "pinyin": "xǐyījī",
+      "pos": "dt.",
+      "vn": "máy giặt",
+      "examples": [
+        {
+          "cn": "这些衣服可以用洗衣机洗。",
+          "pinyin": "Zhèxiē yīfu kěyǐ yòng xǐyījī xǐ.",
+          "vn": "Mấy bộ quần áo này có thể dùng máy giặt để giặt."
+        },
+        {
+          "cn": "我家的洗衣机坏了。",
+          "pinyin": "Wǒ jiā de xǐyījī huài le.",
+          "vn": "Máy giặt nhà tôi bị hỏng rồi."
+        },
+        {
+          "cn": "新房子里已经装了洗衣机。",
+          "pinyin": "Xīn fángzi lǐ yǐjīng zhuāng le xǐyījī.",
+          "vn": "Nhà mới đã lắp sẵn máy giặt rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "pos": "lượng.",
+      "vn": "tầng",
+      "examples": [
+        {
+          "cn": "我家住在五层。",
+          "pinyin": "Wǒ jiā zhù zài wǔ céng.",
+          "vn": "Nhà tôi ở tầng năm."
+        },
+        {
+          "cn": "这栋楼一共有十层。",
+          "pinyin": "Zhè dòng lóu yígòng yǒu shí céng.",
+          "vn": "Tòa nhà này tổng cộng có mười tầng."
+        },
+        {
+          "cn": "电梯坏了，我们只能爬楼梯上三层。",
+          "pinyin": "Diàntī huài le, wǒmen zhǐ néng pá lóutī shàng sān céng.",
+          "vn": "Thang máy hỏng rồi, chúng ta chỉ có thể leo cầu thang lên tầng ba."
+        }
+      ]
+    },
+    {
+      "hanzi": "花园",
+      "pinyin": "huāyuán",
+      "pos": "dt.",
+      "vn": "vườn hoa",
+      "examples": [
+        {
+          "cn": "他们家有一个很大的花园。",
+          "pinyin": "Tāmen jiā yǒu yí gè hěn dà de huāyuán.",
+          "vn": "Nhà họ có một khu vườn hoa rất lớn."
+        },
+        {
+          "cn": "周末我喜欢在花园里散步。",
+          "pinyin": "Zhōumò wǒ xǐhuan zài huāyuán lǐ sànbù.",
+          "vn": "Cuối tuần tôi thích đi dạo trong vườn hoa."
+        },
+        {
+          "cn": "小区中间有一个小花园。",
+          "pinyin": "Xiǎoqū zhōngjiān yǒu yí gè xiǎo huāyuán.",
+          "vn": "Ở giữa khu dân cư có một vườn hoa nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "pos": "dt.",
+      "vn": "đèn",
+      "examples": [
+        {
+          "cn": "睡觉前请把灯关了。",
+          "pinyin": "Shuìjiào qián qǐng bǎ dēng guān le.",
+          "vn": "Trước khi ngủ làm ơn tắt đèn."
+        },
+        {
+          "cn": "房间里的灯有点暗。",
+          "pinyin": "Fángjiān lǐ de dēng yǒudiǎn àn.",
+          "vn": "Đèn trong phòng hơi tối."
+        },
+        {
+          "cn": "这盏灯是什么时候坏的？",
+          "pinyin": "Zhè zhǎn dēng shì shénme shíhou huài de?",
+          "vn": "Cái đèn này hỏng từ bao giờ vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "pos": "dgt.",
+      "vn": "tắt, đóng",
+      "examples": [
+        {
+          "cn": "出门的时候记得关灯。",
+          "pinyin": "Chūmén de shíhou jìde guān dēng.",
+          "vn": "Lúc ra ngoài nhớ tắt đèn."
+        },
+        {
+          "cn": "请把门关上。",
+          "pinyin": "Qǐng bǎ mén guān shàng.",
+          "vn": "Làm ơn đóng cửa lại."
+        },
+        {
+          "cn": "空调太冷了，关一下吧。",
+          "pinyin": "Kōngtiáo tài lěng le, guān yíxià ba.",
+          "vn": "Điều hòa lạnh quá, tắt đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "pos": "dt.",
+      "vn": "tủ lạnh",
+      "examples": [
+        {
+          "cn": "把水果放进冰箱里吧。",
+          "pinyin": "Bǎ shuǐguǒ fàng jìn bīngxiāng lǐ ba.",
+          "vn": "Để hoa quả vào tủ lạnh đi."
+        },
+        {
+          "cn": "冰箱里没有什么吃的了。",
+          "pinyin": "Bīngxiāng lǐ méiyǒu shénme chī de le.",
+          "vn": "Trong tủ lạnh không còn gì để ăn cả."
+        },
+        {
+          "cn": "这个冰箱是新买的。",
+          "pinyin": "Zhège bīngxiāng shì xīn mǎi de.",
+          "vn": "Cái tủ lạnh này mới mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "pos": "dt.",
+      "vn": "nhà vệ sinh",
+      "examples": [
+        {
+          "cn": "请问卫生间在哪儿？",
+          "pinyin": "Qǐngwèn wèishēngjiān zài nǎr?",
+          "vn": "Xin hỏi nhà vệ sinh ở đâu ạ?"
+        },
+        {
+          "cn": "这个房子有两个卫生间。",
+          "pinyin": "Zhège fángzi yǒu liǎng gè wèishēngjiān.",
+          "vn": "Căn nhà này có hai nhà vệ sinh."
+        },
+        {
+          "cn": "卫生间需要打扫一下了。",
+          "pinyin": "Wèishēngjiān xūyào dǎsǎo yíxià le.",
+          "vn": "Nhà vệ sinh cần dọn dẹp một chút rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "pos": "dgt.",
+      "vn": "dọn dẹp, quét dọn",
+      "examples": [
+        {
+          "cn": "周末我要打扫房间。",
+          "pinyin": "Zhōumò wǒ yào dǎsǎo fángjiān.",
+          "vn": "Cuối tuần tôi phải dọn dẹp phòng."
+        },
+        {
+          "cn": "房间还没打扫干净。",
+          "pinyin": "Fángjiān hái méi dǎsǎo gānjìng.",
+          "vn": "Phòng vẫn chưa dọn sạch."
+        },
+        {
+          "cn": "我们一起打扫一下卫生吧。",
+          "pinyin": "Wǒmen yìqǐ dǎsǎo yíxià wèishēng ba.",
+          "vn": "Chúng ta cùng dọn dẹp vệ sinh một chút đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "pos": "dgt.",
+      "vn": "chuyển nhà, dọn nhà",
+      "examples": [
+        {
+          "cn": "我们下个月要搬家了。",
+          "pinyin": "Wǒmen xià gè yuè yào bānjiā le.",
+          "vn": "Tháng sau chúng tôi sẽ chuyển nhà."
+        },
+        {
+          "cn": "搬家真是太累了。",
+          "pinyin": "Bānjiā zhēnshi tài lèi le.",
+          "vn": "Chuyển nhà thật là mệt quá."
+        },
+        {
+          "cn": "他帮朋友搬家搬了一整天。",
+          "pinyin": "Tā bāng péngyou bānjiā bān le yì zhěngtiān.",
+          "vn": "Anh ấy giúp bạn chuyển nhà cả một ngày trời."
+        }
+      ]
+    },
+    {
+      "hanzi": "办",
+      "pinyin": "bàn",
+      "pos": "dgt.",
+      "vn": "làm, xử lý (thủ tục)",
+      "examples": [
+        {
+          "cn": "我要去银行办一张卡。",
+          "pinyin": "Wǒ yào qù yínháng bàn yì zhāng kǎ.",
+          "vn": "Tôi phải đi ngân hàng làm một cái thẻ."
+        },
+        {
+          "cn": "这件事怎么办比较好？",
+          "pinyin": "Zhè jiàn shì zěnme bàn bǐjiào hǎo?",
+          "vn": "Việc này xử lý thế nào thì tốt hơn?"
+        },
+        {
+          "cn": "办护照需要什么材料？",
+          "pinyin": "Bàn hùzhào xūyào shénme cáiliào?",
+          "vn": "Làm hộ chiếu cần những giấy tờ gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "pos": "dt.",
+      "vn": "thẻ tín dụng",
+      "examples": [
+        {
+          "cn": "我可以用信用卡付款吗？",
+          "pinyin": "Wǒ kěyǐ yòng xìnyòngkǎ fùkuǎn ma?",
+          "vn": "Tôi có thể dùng thẻ tín dụng để thanh toán không?"
+        },
+        {
+          "cn": "他办了一张新的信用卡。",
+          "pinyin": "Tā bàn le yì zhāng xīn de xìnyòngkǎ.",
+          "vn": "Anh ấy đã làm một cái thẻ tín dụng mới."
+        },
+        {
+          "cn": "用信用卡买东西要按时还钱。",
+          "pinyin": "Yòng xìnyòngkǎ mǎi dōngxi yào ànshí huánqián.",
+          "vn": "Dùng thẻ tín dụng mua đồ thì phải trả tiền đúng hạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "huán",
+      "pos": "dgt.",
+      "vn": "trả (nợ, tiền)",
+      "examples": [
+        {
+          "cn": "我下个月就能还你钱了。",
+          "pinyin": "Wǒ xià gè yuè jiù néng huán nǐ qián le.",
+          "vn": "Tháng sau tôi có thể trả tiền cho bạn rồi."
+        },
+        {
+          "cn": "他借的钱还没还。",
+          "pinyin": "Tā jiè de qián hái méi huán.",
+          "vn": "Tiền anh ấy vay vẫn chưa trả."
+        },
+        {
+          "cn": "信用卡要按时还款。",
+          "pinyin": "Xìnyòngkǎ yào ànshí huánkuǎn.",
+          "vn": "Thẻ tín dụng phải trả nợ đúng hạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "pos": "dgt.",
+      "vn": "nghe nói",
+      "examples": [
+        {
+          "cn": "听说这家餐厅的菜很好吃。",
+          "pinyin": "Tīngshuō zhè jiā cāntīng de cài hěn hǎochī.",
+          "vn": "Nghe nói món ăn của nhà hàng này rất ngon."
+        },
+        {
+          "cn": "我听说他要搬家了。",
+          "pinyin": "Wǒ tīngshuō tā yào bānjiā le.",
+          "vn": "Tôi nghe nói anh ấy sắp chuyển nhà."
+        },
+        {
+          "cn": "听说明天会下雪。",
+          "pinyin": "Tīngshuō míngtiān huì xiàxuě.",
+          "vn": "Nghe nói mai sẽ có tuyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "pos": "dt.",
+      "vn": "ngân hàng",
+      "examples": [
+        {
+          "cn": "我要去银行取点钱。",
+          "pinyin": "Wǒ yào qù yínháng qǔ diǎn qián.",
+          "vn": "Tôi phải đi ngân hàng rút ít tiền."
+        },
+        {
+          "cn": "银行几点下班？",
+          "pinyin": "Yínháng jǐ diǎn xiàbān?",
+          "vn": "Mấy giờ ngân hàng đóng cửa?"
+        },
+        {
+          "cn": "他在银行工作了五年。",
+          "pinyin": "Tā zài yínháng gōngzuò le wǔ nián.",
+          "vn": "Anh ấy đã làm việc ở ngân hàng năm năm."
+        }
+      ]
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "pos": "phó.",
+      "vn": "mới (lúc đó mới...)",
+      "examples": [
+        {
+          "cn": "我等了半天他才来。",
+          "pinyin": "Wǒ děng le bàntiān tā cái lái.",
+          "vn": "Tôi đợi rất lâu anh ấy mới đến."
+        },
+        {
+          "cn": "都十点了，他才起床。",
+          "pinyin": "Dōu shí diǎn le, tā cái qǐchuáng.",
+          "vn": "Đã mười giờ rồi, anh ấy mới dậy."
+        },
+        {
+          "cn": "这件事我今天才知道。",
+          "pinyin": "Zhè jiàn shì wǒ jīntiān cái zhīdào.",
+          "vn": "Việc này hôm nay tôi mới biết."
+        }
+      ]
+    },
+    {
+      "hanzi": "纸",
+      "pinyin": "zhǐ",
+      "pos": "dt.",
+      "vn": "giấy",
+      "examples": [
+        {
+          "cn": "请给我一张纸。",
+          "pinyin": "Qǐng gěi wǒ yì zhāng zhǐ.",
+          "vn": "Làm ơn cho tôi một tờ giấy."
+        },
+        {
+          "cn": "这是用纸做的花。",
+          "pinyin": "Zhè shì yòng zhǐ zuò de huā.",
+          "vn": "Đây là hoa làm bằng giấy."
+        },
+        {
+          "cn": "桌子上有一些纸和笔。",
+          "pinyin": "Zhuōzi shàng yǒu yìxiē zhǐ hé bǐ.",
+          "vn": "Trên bàn có một ít giấy và bút."
+        }
+      ]
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "pos": "dgt.",
+      "vn": "chuyển, dọn, khiêng",
+      "examples": [
+        {
+          "cn": "帮我把这个箱子搬到楼上。",
+          "pinyin": "Bāng wǒ bǎ zhège xiāngzi bān dào lóushàng.",
+          "vn": "Giúp tôi khiêng cái hộp này lên lầu."
+        },
+        {
+          "cn": "他一个人把冰箱搬进了房间。",
+          "pinyin": "Tā yí gè rén bǎ bīngxiāng bān jìn le fángjiān.",
+          "vn": "Anh ấy một mình khiêng tủ lạnh vào phòng."
+        },
+        {
+          "cn": "我们下周要搬到新房子。",
+          "pinyin": "Wǒmen xià zhōu yào bān dào xīn fángzi.",
+          "vn": "Tuần sau chúng tôi sẽ chuyển đến nhà mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "pos": "dgt.",
+      "vn": "cần, nhu cầu",
+      "examples": [
+        {
+          "cn": "你需要我帮忙吗？",
+          "pinyin": "Nǐ xūyào wǒ bāngmáng ma?",
+          "vn": "Bạn có cần tôi giúp không?"
+        },
+        {
+          "cn": "办护照需要身份证。",
+          "pinyin": "Bàn hùzhào xūyào shēnfènzhèng.",
+          "vn": "Làm hộ chiếu cần chứng minh thư."
+        },
+        {
+          "cn": "这个工作需要很多时间。",
+          "pinyin": "Zhège gōngzuò xūyào hěn duō shíjiān.",
+          "vn": "Công việc này cần rất nhiều thời gian."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "程度副词\"挺\" (tǐng) - Phó từ chỉ mức độ \"挺\"",
+      "explanation_vn": "Phó từ chỉ mức độ \"挺\" dùng trước tính từ hoặc động từ tâm lý, biểu thị mức độ khá cao, thường dùng trong khẩu ngữ. Cấu trúc cơ bản: 挺 + tính từ/động từ tâm lý + 的. Công thức: CN + 挺 + TT/ĐT tâm lý + 的. Lưu ý: 的 giúp câu nghe tự nhiên, có thể lược khi nói nhanh; không thêm 很/非常 sau 挺 hoặc đặt 挺 trước danh từ.",
+      "examples": [
+        {
+          "cn": "这个小区环境挺好的。",
+          "pinyin": "Zhège xiǎoqū huánjìng tǐng hǎo de.",
+          "vn": "Môi trường khu dân cư này khá tốt."
+        },
+        {
+          "cn": "这家饭馆的菜挺好吃的。",
+          "pinyin": "Zhè jiā fànguǎn de cài tǐng hǎochī de.",
+          "vn": "Món ăn của quán này khá ngon."
+        },
+        {
+          "cn": "买这个吧，我挺喜欢这个颜色的。",
+          "pinyin": "Mǎi zhège ba, wǒ tǐng xǐhuan zhège yánsè de.",
+          "vn": "Mua cái này đi, tôi khá thích màu này."
+        }
+      ]
+    },
+    {
+      "title": "程度补语（1）\"坏了\" (huài le) - Bổ ngữ chỉ mức độ (1)",
+      "explanation_vn": "Bổ ngữ chỉ mức độ \"坏了\" đặt sau tính từ, biểu thị mức độ cực cao, mang giọng điệu phóng đại, thường dùng trong tình huống mang nghĩa tiêu cực. Công thức: CN + TT + 坏了. Lưu ý: 坏了 nối trực tiếp sau tính từ chỉ cảm giác/trạng thái, thường là khó chịu; không thêm 得、很、太; ở cách dùng này, 坏了 chỉ mức độ, không còn nghĩa \"hỏng\".",
+      "examples": [
+        {
+          "cn": "我这几天忙坏了。",
+          "pinyin": "Wǒ zhè jǐ tiān máng huài le.",
+          "vn": "Mấy ngày nay tôi bận chết đi được."
+        },
+        {
+          "cn": "我渴坏了，哪里能买水？",
+          "pinyin": "Wǒ kě huài le, nǎlǐ néng mǎi shuǐ?",
+          "vn": "Tôi khát quá rồi, ở đâu có thể mua nước?"
+        },
+        {
+          "cn": "这几天非常忙，大家都累坏了。",
+          "pinyin": "Zhè jǐ tiān fēicháng máng, dàjiā dōu lèi huài le.",
+          "vn": "Mấy ngày nay rất bận, mọi người đều mệt rã rời."
+        }
+      ]
+    },
+    {
+      "title": "\"就\"和\"才\" (jiù/cái) - So sánh \"就\" và \"才\"",
+      "explanation_vn": "Phó từ \"就\" và \"才\" dùng trước động từ làm trạng ngữ. \"就\" biểu thị người nói cho rằng động tác xảy ra sớm, diễn ra nhanh và thuận lợi; \"才\" biểu thị người nói cho rằng động tác xảy ra muộn, diễn ra chậm và không thuận lợi. Công thức: CN+就+ĐT → việc xảy ra sớm, nhanh, thuận lợi; CN+才+ĐT → việc xảy ra muộn, chậm, không thuận lợi. Lưu ý: cùng một mốc thời gian/số lượng, 就 cho thấy người nói thấy sớm/nhanh/dễ, 才 cho thấy muộn/chậm/khó — đây là cách nhìn của người nói, không chỉ là con số; mốc thời gian/số lượng đứng trước 就/才; khi kể việc đã xảy ra, câu với 就 thường có 了 cuối câu, câu với 才 thường lược 了.",
+      "examples": [
+        {
+          "cn": "中国银行很近，走路几分钟就能到。",
+          "pinyin": "Zhōngguó Yínháng hěn jìn, zǒulù jǐ fēnzhōng jiù néng dào.",
+          "vn": "Ngân hàng Trung Quốc rất gần, đi bộ vài phút là tới."
+        },
+        {
+          "cn": "我下午要去医院，很晚才能回来。",
+          "pinyin": "Wǒ xiàwǔ yào qù yīyuàn, hěn wǎn cái néng huílái.",
+          "vn": "Chiều tôi phải đi bệnh viện, rất muộn mới về được."
+        },
+        {
+          "cn": "我早上五点就起床了。",
+          "pinyin": "Wǒ zǎoshang wǔ diǎn jiù qǐchuáng le.",
+          "vn": "Sáng tôi dậy từ năm giờ."
+        },
+        {
+          "cn": "坐火车去北京，五个小时才能到。",
+          "pinyin": "Zuò huǒchē qù Běijīng, wǔ gè xiǎoshí cái néng dào.",
+          "vn": "Đi tàu hỏa đến Bắc Kinh phải mất năm giờ mới tới."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "小雪的初中离家有点儿远，咱们换一个近点儿的房子吧。",
+          "pinyin": "Xiǎoxuě de chūzhōng lí jiā yǒudiǎnr yuǎn, zánmen huàn yí gè jìn diǎnr de fángzi ba."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好啊，我上网看看。你觉得这个小区怎么样？",
+          "pinyin": "Hǎo a, wǒ shàngwǎng kànkan. Nǐ juéde zhège xiǎoqū zěnmeyàng?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "环境挺好的，离地铁站还不远。",
+          "pinyin": "Huánjìng tǐng hǎo de, lí dìtiězhàn hái bù yuǎn."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "房子里面也不错，空调和洗衣机都是新的。",
+          "pinyin": "Fángzi lǐmiàn yě búcuò, kōngtiáo hé xǐyījī dōu shì xīn de."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "是不错，但是我不喜欢住一层。",
+          "pinyin": "Shì búcuò, dànshì wǒ bù xǐhuan zhù yì céng."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "这个一层带一个小花园，我觉得咱们可以去看看。",
+          "pinyin": "Zhège yì céng dài yí gè xiǎo huāyuán, wǒ juéde zánmen kěyǐ qù kànkan."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Trường cấp 2 của Tiểu Tuyết cách nhà hơi xa, chúng ta đổi một căn nhà gần hơn một chút đi.\nLưu Minh: Được đấy, để anh lên mạng xem thử. Em thấy khu dân cư này thế nào?\nVương Nhất Tuyết: Môi trường khá tốt, cách ga tàu điện ngầm cũng không xa.\nLưu Minh: Bên trong nhà cũng không tệ, điều hòa và máy giặt đều là đồ mới.\nVương Nhất Tuyết: Đúng là không tệ, nhưng em không thích ở tầng một.\nLưu Minh: Tầng một này có kèm một khu vườn nhỏ, anh thấy chúng ta có thể đi xem thử.",
+      "audio_dialogue": "3-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "3-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "小雪的初中离家怎么样？",
+          "q_vn": "Trường cấp 2 của Tiểu Tuyết cách nhà thế nào?",
+          "a_cn": "离家有点儿远。",
+          "a_vn": "Cách nhà hơi xa."
+        },
+        {
+          "q_cn": "这个小区的环境怎么样？",
+          "q_vn": "Môi trường của khu dân cư này thế nào?",
+          "a_cn": "环境挺好的，离地铁站还不远。",
+          "a_vn": "Môi trường khá tốt, cách ga tàu điện ngầm cũng không xa."
+        },
+        {
+          "q_cn": "王一雪为什么不太喜欢这个房子？",
+          "q_vn": "Vì sao Vương Nhất Tuyết không thích lắm căn nhà này?",
+          "a_cn": "因为她不喜欢住一层。",
+          "a_vn": "Vì cô không thích ở tầng một."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "我今天早上来的时候，灯还开着。",
+          "pinyin": "Wǒ jīntiān zǎoshang lái de shíhou, dēng hái kāizhe."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我这几天忙坏了，可能走的时候忘关了。",
+          "pinyin": "Wǒ zhè jǐ tiān máng huài le, kěnéng zǒu de shíhou wàng guān le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "冰箱不能用，这些吃的东西放在哪儿？",
+          "pinyin": "Bīngxiāng bù néng yòng, zhèxiē chī de dōngxi fàng zài nǎr?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "不可能吧？冰箱是新买的，我来看看。",
+          "pinyin": "Bù kěnéng ba? Bīngxiāng shì xīn mǎi de, wǒ lái kànkan."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "洗衣机也坏了吗？",
+          "pinyin": "Xǐyījī yě huài le ma?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "没坏，但是卫生间没打扫好，还不能洗衣服。",
+          "pinyin": "Méi huài, dànshì wèishēngjiān méi dǎsǎo hǎo, hái bù néng xǐ yīfu."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "星期天我们真的能搬家吗？",
+          "pinyin": "Xīngqītiān wǒmen zhēn de néng bānjiā ma?"
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Sáng nay lúc em đến, đèn vẫn còn bật.\nLưu Minh: Mấy hôm nay anh bận muốn chết, có thể lúc đi quên tắt rồi.\nVương Nhất Tuyết: Tủ lạnh không dùng được, mấy thứ đồ ăn này để ở đâu đây?\nLưu Minh: Không thể nào? Tủ lạnh mới mua mà, để anh xem thử.\nVương Nhất Tuyết: Máy giặt cũng hỏng rồi à?\nLưu Minh: Không hỏng, nhưng nhà vệ sinh chưa dọn xong, vẫn chưa giặt quần áo được.\nVương Nhất Tuyết: Chủ nhật chúng ta có thật sự chuyển nhà được không?",
+      "audio_dialogue": "3-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "3-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪早上来的时候发现了什么？",
+          "q_vn": "Sáng nay khi đến, Vương Nhất Tuyết phát hiện điều gì?",
+          "a_cn": "她发现灯还开着。",
+          "a_vn": "Cô phát hiện đèn vẫn còn bật."
+        },
+        {
+          "q_cn": "冰箱坏了吗？",
+          "q_vn": "Tủ lạnh có bị hỏng không?",
+          "a_cn": "冰箱不能用，可能是坏了（刘明说冰箱是新买的，要去看看）。",
+          "a_vn": "Tủ lạnh không dùng được, có thể hỏng (Lưu Minh nói tủ lạnh mới mua, sẽ đi xem thử)."
+        },
+        {
+          "q_cn": "为什么还不能洗衣服？",
+          "q_vn": "Vì sao vẫn chưa thể giặt quần áo?",
+          "a_cn": "因为卫生间没打扫好。",
+          "a_vn": "Vì nhà vệ sinh chưa dọn dẹp xong."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "这个月花了不少钱。",
+          "pinyin": "Zhège yuè huā le bù shǎo qián."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是的，我们买了很多搬家时要用的东西。",
+          "pinyin": "Shì de, wǒmen mǎi le hěn duō bānjiā shí yào yòng de dōngxi."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "咱们办张信用卡吧，花的钱可以慢慢还。听说中国银行的服务不错，办了信用卡买东西还能便宜。",
+          "pinyin": "Zánmen bàn zhāng xìnyòngkǎ ba, huā de qián kěyǐ mànmàn huán. Tīngshuō Zhōngguó Yínháng de fúwù búcuò, bàn le xìnyòngkǎ mǎi dōngxi hái néng piányi."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好啊！中国银行很近，走路几分钟就能到。咱们什么时候去？",
+          "pinyin": "Hǎo a! Zhōngguó Yínháng hěn jìn, zǒulù jǐ fēnzhōng jiù néng dào. Zánmen shénme shíhou qù?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "今天下午？",
+          "pinyin": "Jīntiān xiàwǔ?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我下午要去医院，很晚才能回来。",
+          "pinyin": "Wǒ xiàwǔ yào qù yīyuàn, hěn wǎn cái néng huílái."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那我下午自己去吧。",
+          "pinyin": "Nà wǒ xiàwǔ zìjǐ qù ba."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Tháng này tiêu không ít tiền nhỉ.\nLưu Minh: Đúng vậy, chúng ta đã mua rất nhiều đồ cần dùng khi chuyển nhà.\nVương Nhất Tuyết: Chúng ta làm một thẻ tín dụng đi, tiền tiêu có thể trả dần dần. Nghe nói dịch vụ của Ngân hàng Trung Quốc khá tốt, làm thẻ tín dụng rồi mua đồ còn được rẻ hơn.\nLưu Minh: Được đấy! Ngân hàng Trung Quốc rất gần, đi bộ vài phút là đến. Chúng ta đi khi nào?\nVương Nhất Tuyết: Chiều nay nhé?\nLưu Minh: Chiều nay anh phải đi bệnh viện, rất muộn mới về được.\nVương Nhất Tuyết: Vậy chiều nay em tự đi vậy.",
+      "audio_dialogue": "3-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "3-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "这个月他们为什么花了不少钱？",
+          "q_vn": "Vì sao tháng này họ tiêu không ít tiền?",
+          "a_cn": "因为他们买了很多搬家时要用的东西。",
+          "a_vn": "Vì họ mua nhiều đồ cần dùng khi chuyển nhà."
+        },
+        {
+          "q_cn": "办中国银行的信用卡有什么好处？",
+          "q_vn": "Làm thẻ tín dụng của Ngân hàng Trung Quốc có lợi gì?",
+          "a_cn": "服务不错，而且买东西还能便宜。",
+          "a_vn": "Dịch vụ tốt, và mua đồ còn được rẻ hơn."
+        },
+        {
+          "q_cn": "下午谁去银行办信用卡？",
+          "q_vn": "Chiều nay ai đi ngân hàng làm thẻ tín dụng?",
+          "a_cn": "王一雪自己下午去。",
+          "a_vn": "Vương Nhất Tuyết tự mình đi vào chiều nay."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "我觉得这个星期就能搬家。我明天去买一些纸箱，很快就能准备好。搬家那天，我想请几位朋友来帮忙，最多一天就能搬完。",
+          "pinyin": "Wǒ juéde zhège xīngqī jiù néng bānjiā. Wǒ míngtiān qù mǎi yìxiē zhǐxiāng, hěn kuài jiù néng zhǔnbèi hǎo. Bānjiā nà tiān, wǒ xiǎng qǐng jǐ wèi péngyou lái bāngmáng, zuìduō yì tiān jiù néng bān wán."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我觉得下个月才能搬家。这周开始准备，下周去打扫新家，这么多事情最少需要两个星期才能做完。搬家那天，我们应该找一家搬家公司。",
+          "pinyin": "Wǒ juéde xià gè yuè cái néng bānjiā. Zhè zhōu kāishǐ zhǔnbèi, xiàzhōu qù dǎsǎo xīnjiā, zhème duō shìqing zuìshǎo xūyào liǎng gè xīngqī cái néng zuò wán. Bānjiā nà tiān, wǒmen yīnggāi zhǎo yì jiā bānjiā gōngsī."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Anh thấy tuần này là có thể chuyển nhà được rồi. Ngày mai anh đi mua mấy cái thùng giấy, rất nhanh là chuẩn bị xong thôi. Hôm chuyển nhà, anh muốn mời vài người bạn đến giúp, nhiều nhất một ngày là chuyển xong.\nVương Nhất Tuyết: Em thấy tháng sau mới chuyển nhà được. Tuần này bắt đầu chuẩn bị, tuần sau đi dọn dẹp nhà mới, nhiều việc như vậy ít nhất cần hai tuần mới làm xong. Hôm chuyển nhà, chúng ta nên tìm một công ty chuyển nhà.",
+      "audio_dialogue": "3-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "3-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明觉得什么时候能搬家？",
+          "q_vn": "Lưu Minh nghĩ khi nào có thể chuyển nhà?",
+          "a_cn": "他觉得这个星期就能搬家。",
+          "a_vn": "Anh nghĩ tuần này là có thể chuyển nhà được rồi."
+        },
+        {
+          "q_cn": "王一雪觉得准备搬家最少需要多长时间？",
+          "q_vn": "Vương Nhất Tuyết nghĩ chuẩn bị chuyển nhà cần ít nhất bao lâu?",
+          "a_cn": "最少需要两个星期。",
+          "a_vn": "Ít nhất cần hai tuần."
+        },
+        {
+          "q_cn": "搬家那天他们打算怎么做？",
+          "q_vn": "Hôm chuyển nhà họ định làm thế nào?",
+          "a_cn": "刘明想请朋友帮忙，王一雪觉得应该找一家搬家公司。",
+          "a_vn": "Lưu Minh muốn mời bạn bè đến giúp, Vương Nhất Tuyết nghĩ nên tìm một công ty chuyển nhà."
+        }
+      ]
+    }
+  ]
+}

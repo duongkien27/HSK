@@ -1,0 +1,938 @@
+{
+  "vocab": [
+    {
+      "hanzi": "假期",
+      "pinyin": "jiàqī",
+      "pos": "dt.",
+      "vn": "kỳ nghỉ",
+      "examples": [
+        {
+          "cn": "暑假假期你打算去哪儿玩?",
+          "pinyin": "shǔjià jiàqī nǐ dǎsuàn qù nǎr wán?",
+          "vn": "Kỳ nghỉ hè bạn định đi đâu chơi?"
+        },
+        {
+          "cn": "假期太短了,我还没玩够呢。",
+          "pinyin": "jiàqī tài duǎn le, wǒ hái méi wán gòu ne.",
+          "vn": "Kỳ nghỉ ngắn quá, mình chơi chưa đã."
+        },
+        {
+          "cn": "每年假期我都会回老家看爷爷奶奶。",
+          "pinyin": "měi nián jiàqī wǒ dōu huì huí lǎojiā kàn yéye nǎinai.",
+          "vn": "Năm nào vào kỳ nghỉ tôi cũng về quê thăm ông bà."
+        }
+      ]
+    },
+    {
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "pos": "dt.",
+      "vn": "biển",
+      "examples": [
+        {
+          "cn": "我们明天去海边玩吧。",
+          "pinyin": "wǒmen míngtiān qù hǎibiān wán ba.",
+          "vn": "Mai chúng ta đi biển chơi nhé."
+        },
+        {
+          "cn": "这里的海水特别蓝。",
+          "pinyin": "zhèlǐ de hǎishuǐ tèbié lán.",
+          "vn": "Nước biển ở đây xanh lắm."
+        },
+        {
+          "cn": "我从小就喜欢看大海。",
+          "pinyin": "wǒ cóngxiǎo jiù xǐhuan kàn dàhǎi.",
+          "vn": "Từ nhỏ tôi đã thích ngắm biển."
+        }
+      ]
+    },
+    {
+      "hanzi": "草原",
+      "pinyin": "cǎoyuán",
+      "pos": "dt.",
+      "vn": "thảo nguyên",
+      "examples": [
+        {
+          "cn": "草原上有很多马和羊。",
+          "pinyin": "cǎoyuán shàng yǒu hěn duō mǎ hé yáng.",
+          "vn": "Trên thảo nguyên có rất nhiều ngựa và cừu."
+        },
+        {
+          "cn": "我一直想去内蒙古的草原看看。",
+          "pinyin": "wǒ yìzhí xiǎng qù Nèiménggǔ de cǎoyuán kànkan.",
+          "vn": "Tôi vẫn luôn muốn đi thảo nguyên Nội Mông xem thử."
+        },
+        {
+          "cn": "草原的风景真美,一望无边。",
+          "pinyin": "cǎoyuán de fēngjǐng zhēn měi, yíwàng wúbiān.",
+          "vn": "Phong cảnh thảo nguyên thật đẹp, bát ngát không bờ bến."
+        }
+      ]
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔyi",
+      "pos": "dt.",
+      "vn": "ý kiến, chủ ý",
+      "examples": [
+        {
+          "cn": "这个主意不错,我们试试吧。",
+          "pinyin": "zhège zhǔyi búcuò, wǒmen shìshi ba.",
+          "vn": "Ý kiến này không tồi, chúng ta thử xem."
+        },
+        {
+          "cn": "你有什么好主意吗?",
+          "pinyin": "nǐ yǒu shénme hǎo zhǔyi ma?",
+          "vn": "Bạn có ý kiến gì hay không?"
+        },
+        {
+          "cn": "他总是拿不定主意。",
+          "pinyin": "tā zǒngshì ná bu dìng zhǔyi.",
+          "vn": "Anh ấy lúc nào cũng không quyết định được."
+        }
+      ]
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "pos": "dgt.",
+      "vn": "cưỡi",
+      "examples": [
+        {
+          "cn": "我每天骑自行车上班。",
+          "pinyin": "wǒ měitiān qí zìxíngchē shàngbān.",
+          "vn": "Mỗi ngày tôi đạp xe đi làm."
+        },
+        {
+          "cn": "你会骑马吗?",
+          "pinyin": "nǐ huì qí mǎ ma?",
+          "vn": "Bạn biết cưỡi ngựa không?"
+        },
+        {
+          "cn": "他骑摩托车骑得特别快。",
+          "pinyin": "tā qí mótuōchē qí de tèbié kuài.",
+          "vn": "Anh ấy lái xe máy rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "pos": "dt.",
+      "vn": "ngựa",
+      "examples": [
+        {
+          "cn": "小时候我没骑过马。",
+          "pinyin": "xiǎoshíhou wǒ méi qí guo mǎ.",
+          "vn": "Lúc nhỏ tôi chưa từng cưỡi ngựa."
+        },
+        {
+          "cn": "草原上的马跑得真快。",
+          "pinyin": "cǎoyuán shàng de mǎ pǎo de zhēn kuài.",
+          "vn": "Những con ngựa trên thảo nguyên chạy nhanh thật."
+        },
+        {
+          "cn": "这匹马是他最喜欢的。",
+          "pinyin": "zhè pǐ mǎ shì tā zuì xǐhuan de.",
+          "vn": "Con ngựa này là con anh ấy thích nhất."
+        }
+      ]
+    },
+    {
+      "hanzi": "羊",
+      "pinyin": "yáng",
+      "pos": "dt.",
+      "vn": "cừu, dê",
+      "examples": [
+        {
+          "cn": "草原上有一群羊在吃草。",
+          "pinyin": "cǎoyuán shàng yǒu yì qún yáng zài chī cǎo.",
+          "vn": "Trên thảo nguyên có một đàn cừu đang ăn cỏ."
+        },
+        {
+          "cn": "我们家乡的人喜欢养羊。",
+          "pinyin": "wǒmen jiāxiāng de rén xǐhuan yǎng yáng.",
+          "vn": "Người ở quê tôi thích nuôi cừu."
+        },
+        {
+          "cn": "这道菜是用羊肉做的。",
+          "pinyin": "zhè dào cài shì yòng yángròu zuò de.",
+          "vn": "Món này được làm từ thịt cừu."
+        }
+      ]
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "pos": "dt.",
+      "vn": "mặt trăng",
+      "examples": [
+        {
+          "cn": "今天晚上的月亮真圆真亮。",
+          "pinyin": "jīntiān wǎnshang de yuèliang zhēn yuán zhēn liàng.",
+          "vn": "Trăng tối nay thật tròn thật sáng."
+        },
+        {
+          "cn": "我喜欢坐在阳台上看月亮。",
+          "pinyin": "wǒ xǐhuan zuò zài yángtái shàng kàn yuèliang.",
+          "vn": "Tôi thích ngồi trên ban công ngắm trăng."
+        },
+        {
+          "cn": "中秋节那天,大家一起赏月亮。",
+          "pinyin": "Zhōngqiūjié nà tiān, dàjiā yìqǐ shǎng yuèliang.",
+          "vn": "Vào ngày Trung thu, mọi người cùng nhau ngắm trăng."
+        }
+      ]
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "pos": "phó.",
+      "vn": "nhất định",
+      "examples": [
+        {
+          "cn": "明天你一定要来参加我的生日会。",
+          "pinyin": "míngtiān nǐ yídìng yào lái cānjiā wǒ de shēngrìhuì.",
+          "vn": "Mai bạn nhất định phải đến dự sinh nhật của tôi."
+        },
+        {
+          "cn": "这件事一定能成功。",
+          "pinyin": "zhè jiàn shì yídìng néng chénggōng.",
+          "vn": "Việc này nhất định sẽ thành công."
+        },
+        {
+          "cn": "他说的话不一定是真的。",
+          "pinyin": "tā shuō de huà bù yídìng shì zhēn de.",
+          "vn": "Lời anh ấy nói chưa chắc đã là thật."
+        }
+      ]
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "pos": "lượng.",
+      "vn": "khắc (15 phút)",
+      "examples": [
+        {
+          "cn": "现在是三点一刻。",
+          "pinyin": "xiànzài shì sān diǎn yí kè.",
+          "vn": "Bây giờ là ba giờ mười lăm."
+        },
+        {
+          "cn": "再等一刻钟就到了。",
+          "pinyin": "zài děng yí kè zhōng jiù dào le.",
+          "vn": "Đợi thêm mười lăm phút nữa là đến."
+        },
+        {
+          "cn": "会议差一刻七点开始。",
+          "pinyin": "huìyì chà yí kè qī diǎn kāishǐ.",
+          "vn": "Cuộc họp bắt đầu lúc bảy giờ kém mười lăm."
+        }
+      ]
+    },
+    {
+      "hanzi": "起飞",
+      "pinyin": "qǐfēi",
+      "pos": "dgt.",
+      "vn": "cất cánh",
+      "examples": [
+        {
+          "cn": "飞机马上就要起飞了。",
+          "pinyin": "fēijī mǎshàng jiù yào qǐfēi le.",
+          "vn": "Máy bay sắp cất cánh rồi."
+        },
+        {
+          "cn": "起飞前请关闭手机。",
+          "pinyin": "qǐfēi qián qǐng guānbì shǒujī.",
+          "vn": "Trước khi cất cánh xin hãy tắt điện thoại."
+        },
+        {
+          "cn": "因为大雨,航班起飞晚点了。",
+          "pinyin": "yīnwèi dàyǔ, hángbān qǐfēi wǎndiǎn le.",
+          "vn": "Vì mưa to, chuyến bay cất cánh trễ giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "宾馆",
+      "pinyin": "bīnguǎn",
+      "pos": "dt.",
+      "vn": "khách sạn",
+      "examples": [
+        {
+          "cn": "我们在这家宾馆住了三天。",
+          "pinyin": "wǒmen zài zhè jiā bīnguǎn zhù le sān tiān.",
+          "vn": "Chúng tôi đã ở khách sạn này ba ngày."
+        },
+        {
+          "cn": "这个宾馆离机场很近。",
+          "pinyin": "zhège bīnguǎn lí jīchǎng hěn jìn.",
+          "vn": "Khách sạn này gần sân bay."
+        },
+        {
+          "cn": "你帮我订一间宾馆的房间吧。",
+          "pinyin": "nǐ bāng wǒ dìng yì jiān bīnguǎn de fángjiān ba.",
+          "vn": "Bạn giúp tôi đặt một phòng khách sạn nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "pos": "tt./phó.",
+      "vn": "đặc biệt",
+      "examples": [
+        {
+          "cn": "今天的天气特别好。",
+          "pinyin": "jīntiān de tiānqì tèbié hǎo.",
+          "vn": "Thời tiết hôm nay đặc biệt đẹp."
+        },
+        {
+          "cn": "我特别喜欢吃辣的。",
+          "pinyin": "wǒ tèbié xǐhuan chī là de.",
+          "vn": "Tôi đặc biệt thích ăn cay."
+        },
+        {
+          "cn": "这个地方很特别,跟别的不一样。",
+          "pinyin": "zhège dìfang hěn tèbié, gēn biéde bù yíyàng.",
+          "vn": "Nơi này rất đặc biệt, khác với những nơi khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "别的",
+      "pinyin": "biéde",
+      "pos": "đt.",
+      "vn": "cái khác",
+      "examples": [
+        {
+          "cn": "这件衣服卖完了,你看看别的吧。",
+          "pinyin": "zhè jiàn yīfu mài wán le, nǐ kànkan biéde ba.",
+          "vn": "Chiếc áo này bán hết rồi, bạn xem cái khác đi."
+        },
+        {
+          "cn": "除了这个问题,你还有别的问题吗?",
+          "pinyin": "chúle zhège wèntí, nǐ hái yǒu biéde wèntí ma?",
+          "vn": "Ngoài vấn đề này ra, bạn còn câu hỏi nào khác không?"
+        },
+        {
+          "cn": "我不想听别的,我只想听你的意见。",
+          "pinyin": "wǒ bù xiǎng tīng biéde, wǒ zhǐ xiǎng tīng nǐ de yìjiàn.",
+          "vn": "Tôi không muốn nghe cái khác, tôi chỉ muốn nghe ý kiến của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "pos": "tt.",
+      "vn": "giống nhau",
+      "examples": [
+        {
+          "cn": "我们俩的想法一样。",
+          "pinyin": "wǒmen liǎ de xiǎngfǎ yíyàng.",
+          "vn": "Suy nghĩ của hai chúng tôi giống nhau."
+        },
+        {
+          "cn": "这两件衣服的颜色不一样。",
+          "pinyin": "zhè liǎng jiàn yīfu de yánsè bù yíyàng.",
+          "vn": "Màu của hai chiếc áo này không giống nhau."
+        },
+        {
+          "cn": "他跟他哥哥长得一样高。",
+          "pinyin": "tā gēn tā gēge zhǎng de yíyàng gāo.",
+          "vn": "Anh ấy cao bằng anh trai mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "牛",
+      "pinyin": "niú",
+      "pos": "dt.",
+      "vn": "bò",
+      "examples": [
+        {
+          "cn": "农村里有很多牛和羊。",
+          "pinyin": "nóngcūn lǐ yǒu hěn duō niú hé yáng.",
+          "vn": "Ở nông thôn có rất nhiều bò và cừu."
+        },
+        {
+          "cn": "我喜欢喝牛奶。",
+          "pinyin": "wǒ xǐhuan hē niúnǎi.",
+          "vn": "Tôi thích uống sữa bò."
+        },
+        {
+          "cn": "这头牛特别大。",
+          "pinyin": "zhè tóu niú tèbié dà.",
+          "vn": "Con bò này to lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "相机",
+      "pinyin": "xiàngjī",
+      "pos": "dt.",
+      "vn": "máy ảnh",
+      "examples": [
+        {
+          "cn": "出去玩别忘了带相机。",
+          "pinyin": "chūqù wán bié wàng le dài xiàngjī.",
+          "vn": "Đi chơi đừng quên mang theo máy ảnh."
+        },
+        {
+          "cn": "这台相机是我生日的时候爸爸送我的。",
+          "pinyin": "zhè tái xiàngjī shì wǒ shēngrì de shíhou bàba sòng wǒ de.",
+          "vn": "Máy ảnh này là bố tặng tôi vào sinh nhật."
+        },
+        {
+          "cn": "我的相机没电了,先充一下电。",
+          "pinyin": "wǒ de xiàngjī méi diàn le, xiān chōng yíxià diàn.",
+          "vn": "Máy ảnh của tôi hết pin rồi, sạc một chút đã."
+        }
+      ]
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "pos": "dgt.",
+      "vn": "hoan nghênh, chào đón",
+      "examples": [
+        {
+          "cn": "欢迎来到我家!",
+          "pinyin": "huānyíng lái dào wǒ jiā!",
+          "vn": "Hoan nghênh đến nhà tôi!"
+        },
+        {
+          "cn": "我们热烈欢迎新同学的到来。",
+          "pinyin": "wǒmen rèliè huānyíng xīn tóngxué de dàolái.",
+          "vn": "Chúng tôi nhiệt liệt chào đón bạn học mới."
+        },
+        {
+          "cn": "欢迎下次再来。",
+          "pinyin": "huānyíng xiàcì zài lái.",
+          "vn": "Hoan nghênh lần sau lại đến."
+        }
+      ]
+    },
+    {
+      "hanzi": "司机",
+      "pinyin": "sījī",
+      "pos": "dt.",
+      "vn": "tài xế",
+      "examples": [
+        {
+          "cn": "出租车司机很热情地跟我聊天。",
+          "pinyin": "chūzūchē sījī hěn rèqíng de gēn wǒ liáotiān.",
+          "vn": "Tài xế taxi rất nhiệt tình trò chuyện với tôi."
+        },
+        {
+          "cn": "他的梦想是当一名公交车司机。",
+          "pinyin": "tā de mèngxiǎng shì dāng yì míng gōngjiāochē sījī.",
+          "vn": "Ước mơ của anh ấy là trở thành tài xế xe buýt."
+        },
+        {
+          "cn": "司机,麻烦您到前面停一下车。",
+          "pinyin": "sījī, máfan nín dào qiánmiàn tíng yíxià chē.",
+          "vn": "Bác tài, phiền bác dừng xe ở phía trước giúp em."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚点",
+      "pinyin": "wǎndiǎn",
+      "pos": "dgt.",
+      "vn": "trễ giờ (tàu xe)",
+      "examples": [
+        {
+          "cn": "我坐的那趟火车晚点了两个小时。",
+          "pinyin": "wǒ zuò de nà tàng huǒchē wǎndiǎn le liǎng ge xiǎoshí.",
+          "vn": "Chuyến tàu tôi đi đã trễ giờ hai tiếng."
+        },
+        {
+          "cn": "飞机因为天气不好晚点了。",
+          "pinyin": "fēijī yīnwèi tiānqì bù hǎo wǎndiǎn le.",
+          "vn": "Máy bay trễ giờ vì thời tiết xấu."
+        },
+        {
+          "cn": "请问,这班车会不会晚点?",
+          "pinyin": "qǐngwèn, zhè bān chē huì bu huì wǎndiǎn?",
+          "vn": "Xin hỏi, chuyến xe này có bị trễ giờ không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "pos": "tt.",
+      "vn": "lâu",
+      "examples": [
+        {
+          "cn": "好久不见,你最近怎么样?",
+          "pinyin": "hǎo jiǔ bú jiàn, nǐ zuìjìn zěnmeyàng?",
+          "vn": "Lâu rồi không gặp, dạo này bạn thế nào?"
+        },
+        {
+          "cn": "我等了很久他才来。",
+          "pinyin": "wǒ děng le hěn jiǔ tā cái lái.",
+          "vn": "Tôi đợi rất lâu anh ấy mới đến."
+        },
+        {
+          "cn": "这个工作我做了没多久就辞职了。",
+          "pinyin": "zhège gōngzuò wǒ zuò le méi duō jiǔ jiù cízhí le.",
+          "vn": "Công việc này tôi làm chưa bao lâu đã nghỉ."
+        }
+      ]
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "pos": "giới.",
+      "vn": "ngoài, trừ",
+      "examples": [
+        {
+          "cn": "除了小李,大家都到了。",
+          "pinyin": "chúle Xiǎo Lǐ, dàjiā dōu dào le.",
+          "vn": "Ngoài Tiểu Lý ra, mọi người đều đã đến."
+        },
+        {
+          "cn": "除了下雨,我们什么时候都可以去。",
+          "pinyin": "chúle xiàyǔ, wǒmen shénme shíhou dōu kěyǐ qù.",
+          "vn": "Trừ khi trời mưa, lúc nào chúng ta cũng có thể đi."
+        },
+        {
+          "cn": "除了咖啡,我还喜欢喝茶。",
+          "pinyin": "chúle kāfēi, wǒ hái xǐhuan hē chá.",
+          "vn": "Ngoài cà phê ra, tôi còn thích uống trà."
+        }
+      ]
+    },
+    {
+      "hanzi": "以外",
+      "pinyin": "yǐwài",
+      "pos": "dt.",
+      "vn": "ngoài ra",
+      "examples": [
+        {
+          "cn": "除了这件事以外,别的我都不知道。",
+          "pinyin": "chúle zhè jiàn shì yǐwài, biéde wǒ dōu bù zhīdào.",
+          "vn": "Ngoài chuyện này ra, những chuyện khác tôi đều không biết."
+        },
+        {
+          "cn": "这个班除了他以外,都是女生。",
+          "pinyin": "zhège bān chúle tā yǐwài, dōu shì nǚshēng.",
+          "vn": "Lớp này ngoài anh ấy ra, đều là con gái."
+        },
+        {
+          "cn": "周末以外,我每天都要上班。",
+          "pinyin": "zhōumò yǐwài, wǒ měitiān dōu yào shàngbān.",
+          "vn": "Ngoài cuối tuần ra, mỗi ngày tôi đều phải đi làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "pos": "phó.",
+      "vn": "trước",
+      "examples": [
+        {
+          "cn": "你先走,我随后就到。",
+          "pinyin": "nǐ xiān zǒu, wǒ suíhòu jiù dào.",
+          "vn": "Bạn đi trước đi, tôi đến ngay sau."
+        },
+        {
+          "cn": "我们先吃饭再去看电影吧。",
+          "pinyin": "wǒmen xiān chīfàn zài qù kàn diànyǐng ba.",
+          "vn": "Chúng ta ăn cơm trước rồi hãy đi xem phim."
+        },
+        {
+          "cn": "先把作业写完,然后再玩手机。",
+          "pinyin": "xiān bǎ zuòyè xiě wán, ránhòu zài wán shǒujī.",
+          "vn": "Làm xong bài tập trước đã rồi mới chơi điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "pos": "phó.",
+      "vn": "luôn, mãi",
+      "examples": [
+        {
+          "cn": "我一直想去中国旅游。",
+          "pinyin": "wǒ yìzhí xiǎng qù Zhōngguó lǚyóu.",
+          "vn": "Tôi vẫn luôn muốn đi Trung Quốc du lịch."
+        },
+        {
+          "cn": "他一直在等你的电话。",
+          "pinyin": "tā yìzhí zài děng nǐ de diànhuà.",
+          "vn": "Anh ấy vẫn đang đợi điện thoại của bạn."
+        },
+        {
+          "cn": "你一直往前走就能看到宾馆了。",
+          "pinyin": "nǐ yìzhí wǎng qián zǒu jiù néng kàndào bīnguǎn le.",
+          "vn": "Bạn cứ đi thẳng về phía trước là thấy khách sạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "pos": "tt.",
+      "vn": "sạch sẽ",
+      "examples": [
+        {
+          "cn": "你的房间打扫得真干净。",
+          "pinyin": "nǐ de fángjiān dǎsǎo de zhēn gānjìng.",
+          "vn": "Phòng của bạn dọn dẹp thật sạch sẽ."
+        },
+        {
+          "cn": "吃饭前要把手洗干净。",
+          "pinyin": "chīfàn qián yào bǎ shǒu xǐ gānjìng.",
+          "vn": "Trước khi ăn cơm phải rửa tay cho sạch."
+        },
+        {
+          "cn": "这家宾馆又干净又安静。",
+          "pinyin": "zhè jiā bīnguǎn yòu gānjìng yòu ānjìng.",
+          "vn": "Khách sạn này vừa sạch sẽ vừa yên tĩnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "pos": "dgt.",
+      "vn": "hài lòng",
+      "examples": [
+        {
+          "cn": "我对这次的结果很满意。",
+          "pinyin": "wǒ duì zhè cì de jiéguǒ hěn mǎnyì.",
+          "vn": "Tôi rất hài lòng với kết quả lần này."
+        },
+        {
+          "cn": "老板对他的工作不太满意。",
+          "pinyin": "lǎobǎn duì tā de gōngzuò bú tài mǎnyì.",
+          "vn": "Sếp không hài lòng lắm với công việc của anh ấy."
+        },
+        {
+          "cn": "顾客对我们的服务非常满意。",
+          "pinyin": "gùkè duì wǒmen de fúwù fēicháng mǎnyì.",
+          "vn": "Khách hàng rất hài lòng với dịch vụ của chúng tôi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式\"一……也/都+不/没……\" - Cụm cố định \"一……也/都+不/没……\"",
+      "explanation_vn": "Cụm cố định \"一……也/都+不/没……\" biểu thị ý phủ định hoàn toàn. Đôi khi \"一+lượng từ\" phía trước có thể thay bằng \"一点儿\". Khi vị ngữ là tính từ, thường dùng mẫu \"一点儿也/都+不/没+tính từ\" để biểu thị phủ định hoàn toàn. Công thức: CN + 一 + LT + DT + 也/都 + 不/没 + ĐT → \"không... dù chỉ một...\"; dạng rút gọn: 一点儿+也/都+不/没+ĐT; vị ngữ là tính từ: 一点儿+也/都+不/没+TT. Lưu ý: bắt buộc có 不/没; dùng 没 với việc đã xảy ra hoặc với 有, dùng 不 với ý muốn, thói quen và tính từ; 一点儿 cũng dùng với danh từ không đếm được.",
+      "examples": [
+        {
+          "cn": "她一件衣服都不想买。",
+          "pinyin": "Tā yí jiàn yīfu dōu bù xiǎng mǎi.",
+          "vn": "Cô ấy không muốn mua bất cứ bộ quần áo nào cả."
+        },
+        {
+          "cn": "我一个中国电影也没看过。",
+          "pinyin": "Wǒ yí ge Zhōngguó diànyǐng yě méi kànguò.",
+          "vn": "Tôi chưa từng xem một bộ phim Trung Quốc nào."
+        },
+        {
+          "cn": "我一点儿东西也不想吃。",
+          "pinyin": "Wǒ yìdiǎnr dōngxi yě bù xiǎng chī.",
+          "vn": "Tôi không muốn ăn bất cứ thứ gì cả."
+        },
+        {
+          "cn": "他对打球一点儿兴趣都没有。",
+          "pinyin": "Tā duì dǎqiú yìdiǎnr xìngqù dōu méiyǒu.",
+          "vn": "Anh ấy không có chút hứng thú nào với việc chơi bóng."
+        },
+        {
+          "cn": "草原一点儿也不冷。",
+          "pinyin": "Cǎoyuán yìdiǎnr yě bù lěng.",
+          "vn": "Thảo nguyên không lạnh một chút nào."
+        },
+        {
+          "cn": "他们一点儿也没着急。",
+          "pinyin": "Tāmen yìdiǎnr yě méi zháojí.",
+          "vn": "Họ không hề vội vàng một chút nào."
+        }
+      ]
+    },
+    {
+      "title": "比较句（9） - Câu so sánh (9)",
+      "explanation_vn": "Câu so sánh \"A跟B一样\" biểu thị A và B sau khi so sánh có kết quả giống nhau. Phía sau \"一样\" có thể dùng tính từ để chỉ rõ phương diện so sánh, cấu trúc cơ bản: A跟B一样+tính từ. Dạng phủ định thì thêm \"不\" trước \"一样\". Công thức: A + 跟 + B + 一样(+TT) → A giống B/bằng B; phủ định: A+跟+B+不一样. Lưu ý: thêm tính từ sau 一样 để chỉ rõ mức độ bằng nhau; có thể lược danh từ đã rõ, như 我的手机 → 我的; dùng 比 để so sánh hơn kém.",
+      "examples": [
+        {
+          "cn": "这家宾馆跟别的都不一样。",
+          "pinyin": "Zhè jiā bīnguǎn gēn biéde dōu bù yíyàng.",
+          "vn": "Khách sạn này khác hẳn những khách sạn khác."
+        },
+        {
+          "cn": "他买的新手机跟我的一样。",
+          "pinyin": "Tā mǎi de xīn shǒujī gēn wǒ de yíyàng.",
+          "vn": "Điện thoại mới anh ấy mua giống với điện thoại của tôi."
+        },
+        {
+          "cn": "这个房间跟那个房间一样大。",
+          "pinyin": "Zhège fángjiān gēn nàge fángjiān yíyàng dà.",
+          "vn": "Phòng này to bằng phòng đó."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"除了……（以外），……都/还/也……\" - Cụm cố định \"除了……（以外），……都/还/也……\"",
+      "explanation_vn": "\"除了……（以外），……都……\" biểu thị trong một phạm vi nào đó, loại trừ một bộ phận, các phần còn lại đều ở cùng một tình huống; \"以外\" có thể lược bỏ. \"除了……（以外），……还/也……\" biểu thị loại trừ một bộ phận, đồng thời bổ sung thêm cái khác. Chủ ngữ của câu đặt ở đầu câu, hoặc đặt trước \"还/也\". Công thức: loại trừ: 除了+A+(以外),...+都+... → \"trừ A ra, còn lại đều...\"; bổ sung: 除了+A+(以外),...+还/也+... → \"ngoài A ra, còn...nữa\". Lưu ý: có thể lược 以外; ở dạng loại trừ, phần còn lại thường có 别的/其他/大家; ở dạng bổ sung, dùng 还/也 trước động từ; hỏi thêm có thể dùng 除了......以外，还有......吗？",
+      "examples": [
+        {
+          "cn": "除了我以外，大家都在玩手机。",
+          "pinyin": "Chúle wǒ yǐwài, dàjiā dōu zài wán shǒujī.",
+          "vn": "Ngoài tôi ra, mọi người đều đang chơi điện thoại."
+        },
+        {
+          "cn": "除了这个汉字，别的汉字我都会写。",
+          "pinyin": "Chúle zhège Hànzì, biéde Hànzì wǒ dōu huì xiě.",
+          "vn": "Ngoài chữ Hán này, những chữ Hán khác tôi đều viết được."
+        },
+        {
+          "cn": "除了这个行李箱以外，还有别的东西吗？",
+          "pinyin": "Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
+          "vn": "Ngoài chiếc vali này ra, còn có thứ gì khác không?"
+        },
+        {
+          "cn": "除了唱歌以外，他也喜欢跳舞。",
+          "pinyin": "Chúle chànggē yǐwài, tā yě xǐhuan tiàowǔ.",
+          "vn": "Ngoài hát, anh ấy còn thích nhảy múa."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "这个假期咱们去哪儿玩玩吧。",
+          "pinyin": "Zhège jiàqī zánmen qù nǎr wánwan ba."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "好啊，你想去哪儿，咱们就去哪儿。",
+          "pinyin": "Hǎo a, nǐ xiǎng qù nǎr, zánmen jiù qù nǎr."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "你喜欢海，找个海边住几天，怎么样？",
+          "pinyin": "Nǐ xǐhuan hǎi, zhǎo ge hǎibiān zhù jǐ tiān, zěnmeyàng?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "现在去海边有点儿冷。",
+          "pinyin": "Xiànzài qù hǎibiān yǒudiǎnr lěng."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "那去草原吧？草原一点儿也不冷。",
+          "pinyin": "Nà qù cǎoyuán ba? Cǎoyuán yìdiǎnr yě bù lěng."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "这个主意好！我好久没骑马了。",
+          "pinyin": "Zhège zhǔyi hǎo! Wǒ hǎojiǔ méi qí mǎ le."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "对，在草原上骑马、吃羊肉、看月亮，一定很有意思。",
+          "pinyin": "Duì, zài cǎoyuán shàng qí mǎ, chī yángròu, kàn yuèliang, yídìng hěn yǒuyìsi."
+        }
+      ],
+      "translation_vn": "Dương Đồng Nhạc: Kỳ nghỉ này chúng ta đi đâu chơi đi.\nVương Nhất Phi: Được đấy, cậu muốn đi đâu, chúng ta đi đó.\nDương Đồng Nhạc: Cậu thích biển, tìm một vùng biển ở vài ngày, thế nào?\nVương Nhất Phi: Bây giờ đi biển hơi lạnh.\nDương Đồng Nhạc: Vậy đi thảo nguyên nhé? Thảo nguyên chẳng lạnh chút nào.\nVương Nhất Phi: Ý này hay đấy! Mình lâu rồi không cưỡi ngựa.\nDương Đồng Nhạc: Đúng vậy, ở thảo nguyên cưỡi ngựa, ăn thịt cừu, ngắm trăng, chắc chắn rất thú vị.",
+      "audio_dialogue": "4-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "4-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "王一飞为什么不想去海边？",
+          "q_vn": "Vì sao Vương Nhất Phi không muốn đi biển?",
+          "a_cn": "因为现在去海边有点儿冷。",
+          "a_vn": "Vì bây giờ đi biển hơi lạnh."
+        },
+        {
+          "q_cn": "他们最后决定去哪儿？",
+          "q_vn": "Cuối cùng họ quyết định đi đâu?",
+          "a_cn": "他们决定去草原。",
+          "a_vn": "Họ quyết định đi thảo nguyên."
+        },
+        {
+          "q_cn": "在草原上他们可以做什么？",
+          "q_vn": "Ở thảo nguyên họ có thể làm gì?",
+          "a_cn": "可以骑马、吃羊肉、看月亮。",
+          "a_vn": "Có thể cưỡi ngựa, ăn thịt cừu, ngắm trăng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "出去玩的机票买好了吗？",
+          "pinyin": "Chūqù wán de jīpiào mǎihǎo le ma?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "买好了。星期六上午十点一刻起飞。",
+          "pinyin": "Mǎihǎo le. Xīngqīliù shàngwǔ shí diǎn yí kè qǐfēi."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "宾馆也选好了吗？",
+          "pinyin": "Bīnguǎn yě xuǎnhǎo le ma?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "是的，这家宾馆很特别，跟别的都不一样，一出门就能看见牛和羊！",
+          "pinyin": "Shì de, zhè jiā bīnguǎn hěn tèbié, gēn biéde dōu bù yíyàng, yì chūmén jiù néng kànjiàn niú hé yáng!"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "太好了！你看看要带什么东西？",
+          "pinyin": "Tài hǎo le! Nǐ kànkan yào dài shénme dōngxi?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "我们不用带太多东西，别忘了拿上新买的相机。",
+          "pinyin": "Wǒmen búyòng dài tài duō dōngxi, bié wàng le ná shàng xīn mǎi de xiàngjī."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "一定不会忘带的。我现在就去准备行李。",
+          "pinyin": "Yídìng bú huì wàng dài de. Wǒ xiànzài jiù qù zhǔnbèi xíngli."
+        }
+      ],
+      "translation_vn": "Dương Đồng Nhạc: Vé máy bay đi chơi mua xong chưa?\nVương Nhất Phi: Mua xong rồi. Sáng thứ Bảy mười giờ mười lăm cất cánh.\nDương Đồng Nhạc: Khách sạn cũng chọn xong rồi chứ?\nVương Nhất Phi: Rồi, khách sạn này rất đặc biệt, khác hẳn những nơi khác, vừa ra cửa là thấy bò với cừu!\nDương Đồng Nhạc: Tuyệt quá! Cậu xem cần mang gì không?\nVương Nhất Phi: Chúng ta không cần mang quá nhiều đồ, đừng quên mang theo máy ảnh mới mua.\nDương Đồng Nhạc: Chắc chắn sẽ không quên mang đâu. Mình đi chuẩn bị hành lý ngay đây.",
+      "audio_dialogue": "4-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "4-4.mp3",
+      "questions": [
+        {
+          "q_cn": "飞机是星期几、几点起飞？",
+          "q_vn": "Máy bay cất cánh vào thứ mấy, mấy giờ?",
+          "a_cn": "星期六上午十点一刻起飞。",
+          "a_vn": "Sáng thứ Bảy mười giờ mười lăm cất cánh."
+        },
+        {
+          "q_cn": "这家宾馆有什么特别的地方？",
+          "q_vn": "Khách sạn này có điểm gì đặc biệt?",
+          "a_cn": "一出门就能看见牛和羊。",
+          "a_vn": "Vừa ra cửa là thấy bò và cừu."
+        },
+        {
+          "q_cn": "王一飞提醒不要忘记带什么东西？",
+          "q_vn": "Vương Nhất Phi nhắc đừng quên mang theo gì?",
+          "a_cn": "别忘了拿上新买的相机。",
+          "a_vn": "Đừng quên mang theo máy ảnh mới mua."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "小李",
+          "cn": "欢迎你们！我是你们的司机，我姓李，叫我小李就可以。",
+          "pinyin": "Huānyíng nǐmen! Wǒ shì nǐmen de sījī, wǒ xìng Lǐ, jiào wǒ Xiǎo Lǐ jiù kěyǐ."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "您好！不好意思，飞机晚点了，让您久等了。",
+          "pinyin": "Nín hǎo! Bù hǎoyìsi, fēijī wǎndiǎn le, ràng nín jiǔ děng le."
+        },
+        {
+          "speaker": "小李",
+          "cn": "没关系。除了这个行李箱以外，还有别的东西吗？",
+          "pinyin": "Méi guānxi. Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "还有一个包，我自己拿就可以。",
+          "pinyin": "Hái yǒu yí ge bāo, wǒ zìjǐ ná jiù kěyǐ."
+        },
+        {
+          "speaker": "小李",
+          "cn": "车在一层，请跟我来。",
+          "pinyin": "Chē zài yī céng, qǐng gēn wǒ lái."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我们住的宾馆离机场远吗？",
+          "pinyin": "Wǒmen zhù de bīnguǎn lí jīchǎng yuǎn ma?"
+        },
+        {
+          "speaker": "小李",
+          "cn": "不远，三十分钟就能到。两位到了可以先休息休息，晚饭的时候我叫你们。",
+          "pinyin": "Bù yuǎn, sānshí fēnzhōng jiù néng dào. Liǎng wèi dào le kěyǐ xiān xiūxi xiūxi, wǎnfàn de shíhou wǒ jiào nǐmen."
+        }
+      ],
+      "translation_vn": "Tiểu Lý: Chào mừng hai vị! Tôi là tài xế của hai vị, tôi họ Lý, gọi tôi là Tiểu Lý là được.\nDương Đồng Nhạc: Chào anh! Xin lỗi, máy bay trễ giờ, để anh chờ lâu rồi.\nTiểu Lý: Không sao. Ngoài chiếc vali này ra, còn đồ gì khác không?\nDương Đồng Nhạc: Còn một cái túi nữa, tôi tự cầm được.\nTiểu Lý: Xe đỗ ở tầng một, mời đi theo tôi.\nDương Đồng Nhạc: Khách sạn chúng tôi ở có xa sân bay không?\nTiểu Lý: Không xa, ba mươi phút là tới. Hai vị đến nơi có thể nghỉ ngơi một chút, đến giờ ăn tối tôi sẽ gọi hai vị.",
+      "audio_dialogue": "4-5.mp3",
+      "audio_vocab": "4-6.mp3",
+      "questions": [
+        {
+          "q_cn": "司机姓什么？",
+          "q_vn": "Người lái xe họ gì?",
+          "a_cn": "他姓李，叫小李。",
+          "a_vn": "Anh ấy họ Lý, gọi là Tiểu Lý."
+        },
+        {
+          "q_cn": "为什么让司机久等了？",
+          "q_vn": "Vì sao để tài xế phải chờ lâu?",
+          "a_cn": "因为飞机晚点了。",
+          "a_vn": "Vì máy bay bị trễ giờ."
+        },
+        {
+          "q_cn": "宾馆离机场远吗？",
+          "q_vn": "Khách sạn có xa sân bay không?",
+          "a_cn": "不远，三十分钟就能到。",
+          "a_vn": "Không xa, ba mươi phút là tới."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "今天是我们旅游的第一天。我们很早就起床去机场了，没想到飞机晚点了。我们到的时候，天已经黑了，但是司机小李一直在机场等我们，一点儿也没着急。他特别热情，路上给我们介绍了很多东西，还准备了水果。宾馆的房间跟我想的一样漂亮，又大又干净，我非常满意。",
+          "pinyin": "Jīntiān shì wǒmen lǚyóu de dì-yī tiān. Wǒmen hěn zǎo jiù qǐchuáng qù jīchǎng le, méi xiǎngdào fēijī wǎndiǎn le. Wǒmen dào de shíhou, tiān yǐjīng hēi le, dànshì sījī Xiǎo Lǐ yìzhí zài jīchǎng děng wǒmen, yìdiǎnr yě méi zháojí. Tā tèbié rèqíng, lùshang gěi wǒmen jièshào le hěn duō dōngxi, hái zhǔnbèi le shuǐguǒ. Bīnguǎn de fángjiān gēn wǒ xiǎng de yíyàng piàoliang, yòu dà yòu gānjìng, wǒ fēicháng mǎnyì."
+        }
+      ],
+      "translation_vn": "Hôm nay là ngày đầu tiên của chuyến du lịch chúng tôi. Chúng tôi dậy rất sớm để ra sân bay, không ngờ máy bay bị trễ giờ. Khi chúng tôi đến nơi, trời đã tối rồi, nhưng tài xế Tiểu Lý vẫn luôn chờ chúng tôi ở sân bay, không hề sốt ruột chút nào. Anh ấy rất nhiệt tình, trên đường giới thiệu cho chúng tôi rất nhiều thứ, còn chuẩn bị sẵn hoa quả. Phòng khách sạn đẹp đúng như tôi tưởng tượng, vừa rộng vừa sạch sẽ, tôi rất hài lòng.",
+      "audio_dialogue": "4-7.mp3",
+      "audio_vocab": "4-8.mp3",
+      "questions": [
+        {
+          "q_cn": "他们到达的时候天怎么样？",
+          "q_vn": "Khi họ đến nơi trời như thế nào?",
+          "a_cn": "天已经黑了。",
+          "a_vn": "Trời đã tối rồi."
+        },
+        {
+          "q_cn": "司机小李是怎么样的人？",
+          "q_vn": "Tài xế Tiểu Lý là người thế nào?",
+          "a_cn": "他特别热情，一直在机场等他们，一点儿也没着急，还给他们介绍了很多东西、准备了水果。",
+          "a_vn": "Anh ấy rất nhiệt tình, luôn chờ họ ở sân bay, không hề sốt ruột, còn giới thiệu nhiều thứ và chuẩn bị hoa quả."
+        },
+        {
+          "q_cn": "作者对宾馆的房间满意吗？",
+          "q_vn": "Tác giả có hài lòng với phòng khách sạn không?",
+          "a_cn": "非常满意，房间又大又干净，跟她想的一样漂亮。",
+          "a_vn": "Rất hài lòng, phòng vừa rộng vừa sạch sẽ, đẹp đúng như cô tưởng tượng."
+        }
+      ]
+    }
+  ]
+}

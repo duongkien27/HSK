@@ -1,0 +1,1175 @@
+{
+  "vocab": [
+    {
+      "hanzi": "啊",
+      "pinyin": "ā",
+      "pos": "ct.",
+      "vn": "a, ôi (thán từ)",
+      "examples": [
+        {
+          "cn": "啊，下雨了！",
+          "pinyin": "a ， xià yǔ le ！",
+          "vn": "A, trời mưa rồi!"
+        },
+        {
+          "cn": "这个蛋糕真好吃啊！",
+          "pinyin": "zhè ge dàn gāo zhēn hǎo chī a ！",
+          "vn": "Cái bánh này ngon thật đấy!"
+        },
+        {
+          "cn": "啊，我忘带钥匙了。",
+          "pinyin": "a ， wǒ wàng dài yào shi le 。",
+          "vn": "Ôi, tôi quên mang chìa khóa rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "pos": "dgt.",
+      "vn": "dừng; đỗ (xe)",
+      "examples": [
+        {
+          "cn": "车停在路边了。",
+          "pinyin": "chē tíng zài lù biān le 。",
+          "vn": "Xe đã đỗ bên đường rồi."
+        },
+        {
+          "cn": "雨一会儿就停了。",
+          "pinyin": "yǔ yī huì er jiù tíng le 。",
+          "vn": "Lát nữa mưa sẽ tạnh thôi."
+        },
+        {
+          "cn": "请把车停在那边。",
+          "pinyin": "qǐng bǎ chē tíng zài nà biān 。",
+          "vn": "Làm ơn đỗ xe ở đằng kia."
+        }
+      ]
+    },
+    {
+      "hanzi": "交",
+      "pinyin": "jiāo",
+      "pos": "dgt.",
+      "vn": "nộp, giao",
+      "examples": [
+        {
+          "cn": "作业明天要交。",
+          "pinyin": "zuò yè míng tiān yào jiāo 。",
+          "vn": "Mai phải nộp bài tập."
+        },
+        {
+          "cn": "他把钱交给了老板。",
+          "pinyin": "tā bǎ qián jiāo gěi le lǎo bǎn 。",
+          "vn": "Anh ấy đã giao tiền cho ông chủ."
+        },
+        {
+          "cn": "这个月的房租还没交。",
+          "pinyin": "zhè ge yuè de fáng zū hái méi jiāo 。",
+          "vn": "Tiền thuê nhà tháng này chưa nộp."
+        }
+      ]
+    },
+    {
+      "hanzi": "费",
+      "pinyin": "fèi",
+      "pos": "dt./dgt.",
+      "vn": "phí, chi phí; tốn kém",
+      "examples": [
+        {
+          "cn": "这个月的电费有点多。",
+          "pinyin": "zhè ge yuè de diàn fèi yǒu diǎn duō 。",
+          "vn": "Tiền điện tháng này hơi nhiều."
+        },
+        {
+          "cn": "做这件事太费时间了。",
+          "pinyin": "zuò zhè jiàn shì tài fèi shí jiān le 。",
+          "vn": "Làm việc này tốn thời gian quá."
+        },
+        {
+          "cn": "停车费一个小时十块钱。",
+          "pinyin": "tíng chē fèi yí gè xiǎo shí shí kuài qián 。",
+          "vn": "Phí đỗ xe là mười tệ một giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "信号",
+      "pinyin": "xìnhào",
+      "pos": "dt.",
+      "vn": "tín hiệu, sóng",
+      "examples": [
+        {
+          "cn": "这里山区信号不好。",
+          "pinyin": "zhè lǐ shān qū xìn hào bù hǎo 。",
+          "vn": "Ở vùng núi này sóng điện thoại không tốt."
+        },
+        {
+          "cn": "手机一点信号都没有。",
+          "pinyin": "shǒu jī yì diǎn xìn hào dōu méi yǒu 。",
+          "vn": "Điện thoại chẳng có chút tín hiệu nào."
+        },
+        {
+          "cn": "他给我打了个信号，让我过去。",
+          "pinyin": "tā gěi wǒ dǎ le gè xìn hào ， ràng wǒ guò qù 。",
+          "vn": "Anh ấy ra hiệu cho tôi để tôi qua đó."
+        }
+      ]
+    },
+    {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "pos": "dgt.",
+      "vn": "cảm ơn",
+      "examples": [
+        {
+          "cn": "非常感谢你的帮助。",
+          "pinyin": "fēi cháng gǎn xiè nǐ de bāng zhù 。",
+          "vn": "Rất cảm ơn sự giúp đỡ của bạn."
+        },
+        {
+          "cn": "我要感谢所有支持我的人。",
+          "pinyin": "wǒ yào gǎn xiè suǒ yǒu zhī chí wǒ de rén 。",
+          "vn": "Tôi muốn cảm ơn tất cả những người ủng hộ mình."
+        },
+        {
+          "cn": "他特意来感谢老师。",
+          "pinyin": "tā tè yì lái gǎn xiè lǎo shī 。",
+          "vn": "Anh ấy đặc biệt đến cảm ơn thầy giáo."
+        }
+      ]
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "pos": "dgt.",
+      "vn": "liên hệ",
+      "examples": [
+        {
+          "cn": "有事可以随时联系我。",
+          "pinyin": "yǒu shì kě yǐ suí shí lián xì wǒ 。",
+          "vn": "Có việc gì cứ liên hệ tôi bất cứ lúc nào."
+        },
+        {
+          "cn": "我们好久没联系了。",
+          "pinyin": "wǒ men hǎo jiǔ méi lián xì le 。",
+          "vn": "Chúng tôi đã lâu không liên lạc rồi."
+        },
+        {
+          "cn": "请留下你的联系方式。",
+          "pinyin": "qǐng liú xià nǐ de lián xì fāng shì 。",
+          "vn": "Xin để lại cách liên hệ của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "pos": "dt.",
+      "vn": "phương thức, cách thức",
+      "examples": [
+        {
+          "cn": "每个人的学习方式不一样。",
+          "pinyin": "měi gè rén de xué xí fāng shì bù yí yàng 。",
+          "vn": "Cách học của mỗi người mỗi khác."
+        },
+        {
+          "cn": "这种沟通方式不太好。",
+          "pinyin": "zhè zhǒng gōu tōng fāng shì bù tài hǎo 。",
+          "vn": "Phương thức giao tiếp này không ổn lắm."
+        },
+        {
+          "cn": "请选择你方便的联系方式。",
+          "pinyin": "qǐng xuǎn zé nǐ fāng biàn de lián xì fāng shì 。",
+          "vn": "Hãy chọn cách liên hệ thuận tiện cho bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "客气",
+      "pinyin": "kèqi",
+      "pos": "dgt./tt.",
+      "vn": "khách sáo; lịch sự",
+      "examples": [
+        {
+          "cn": "别客气，像在自己家一样。",
+          "pinyin": "bié kè qì ， xiàng zài zì jǐ jiā yī yàng 。",
+          "vn": "Đừng khách sáo, cứ như ở nhà mình vậy."
+        },
+        {
+          "cn": "他对谁都很客气。",
+          "pinyin": "tā duì shéi dōu hěn kè qì 。",
+          "vn": "Anh ấy rất lịch sự với mọi người."
+        },
+        {
+          "cn": "你太客气了，不用送礼物的。",
+          "pinyin": "nǐ tài kè qì le ， bù yòng sòng lǐ wù de 。",
+          "vn": "Bạn khách sáo quá, không cần tặng quà đâu."
+        }
+      ]
+    },
+    {
+      "hanzi": "剩",
+      "pinyin": "shèng",
+      "pos": "dgt.",
+      "vn": "còn thừa, còn lại",
+      "examples": [
+        {
+          "cn": "饭还剩不少，别浪费。",
+          "pinyin": "fàn hái shèng bù shǎo ， bié làng fèi 。",
+          "vn": "Cơm vẫn còn thừa khá nhiều, đừng lãng phí."
+        },
+        {
+          "cn": "时间不多了，只剩十分钟了。",
+          "pinyin": "shí jiān bù duō le ， zhǐ shèng shí fēn zhōng le 。",
+          "vn": "Thời gian không còn nhiều, chỉ còn mười phút nữa thôi."
+        },
+        {
+          "cn": "钱都花完了，什么都没剩下。",
+          "pinyin": "qián dōu huā wán le ， shén me dōu méi shèng xià 。",
+          "vn": "Tiền tiêu hết sạch, chẳng còn lại gì cả."
+        }
+      ]
+    },
+    {
+      "hanzi": "提",
+      "pinyin": "tí",
+      "pos": "dgt.",
+      "vn": "xách",
+      "examples": [
+        {
+          "cn": "他提着一个大箱子上楼。",
+          "pinyin": "tā tí zhe yí gè dà xiāng zi shàng lóu 。",
+          "vn": "Anh ấy xách một chiếc va li to lên lầu."
+        },
+        {
+          "cn": "我帮你提东西吧。",
+          "pinyin": "wǒ bāng nǐ tí dōng xī ba 。",
+          "vn": "Tôi xách đồ giúp bạn nhé."
+        },
+        {
+          "cn": "她手里提着几袋水果。",
+          "pinyin": "tā shǒu lǐ tí zhe jǐ dài shuǐ guǒ 。",
+          "vn": "Cô ấy tay xách mấy túi hoa quả."
+        }
+      ]
+    },
+    {
+      "hanzi": "袋子",
+      "pinyin": "dàizi",
+      "pos": "dt.",
+      "vn": "túi",
+      "examples": [
+        {
+          "cn": "买菜的袋子放在厨房。",
+          "pinyin": "mǎi cài de dài zi fàng zài chú fáng 。",
+          "vn": "Túi đựng rau để trong bếp."
+        },
+        {
+          "cn": "这个袋子装不下这么多东西。",
+          "pinyin": "zhè ge dài zi zhuāng bù xià zhè me duō dōng xī 。",
+          "vn": "Cái túi này không đựng được nhiều đồ như vậy."
+        },
+        {
+          "cn": "请给我一个塑料袋子。",
+          "pinyin": "qǐng gěi wǒ yí gè sù liào dài zi 。",
+          "vn": "Cho tôi xin một cái túi ni lông."
+        }
+      ]
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "pos": "tt./dt.",
+      "vn": "nặng; trọng lượng",
+      "examples": [
+        {
+          "cn": "这个箱子真重，得两个人才能抬。",
+          "pinyin": "zhè ge xiāng zi zhēn zhòng ， dé liǎng gè rén cái néng tái 。",
+          "vn": "Cái thùng này nặng thật, phải hai người mới khiêng nổi."
+        },
+        {
+          "cn": "他说话的语气很重。",
+          "pinyin": "tā shuō huà de yǔ qì hěn zhòng 。",
+          "vn": "Giọng nói của anh ấy rất nặng nề."
+        },
+        {
+          "cn": "这次任务很重，大家都要加把劲。",
+          "pinyin": "zhè cì rèn wù hěn zhòng ， dà jiā dōu yào jiā bǎ jìn 。",
+          "vn": "Nhiệm vụ lần này rất nặng, mọi người phải cố gắng lên."
+        }
+      ]
+    },
+    {
+      "hanzi": "算",
+      "pinyin": "suàn",
+      "pos": "dgt.",
+      "vn": "coi như, tính là",
+      "examples": [
+        {
+          "cn": "这顿饭就算我请客吧。",
+          "pinyin": "zhè dùn fàn jiù suàn wǒ qǐng kè ba 。",
+          "vn": "Bữa này coi như tôi mời vậy."
+        },
+        {
+          "cn": "这件事就算了，别再提了。",
+          "pinyin": "zhè jiàn shì jiù suàn le ， bié zài tí le 。",
+          "vn": "Chuyện này thôi bỏ qua, đừng nhắc lại nữa."
+        },
+        {
+          "cn": "他这次表现还算不错。",
+          "pinyin": "tā zhè cì biǎo xiàn hái suàn bú cuò 。",
+          "vn": "Lần này anh ấy thể hiện cũng coi như không tệ."
+        }
+      ]
+    },
+    {
+      "hanzi": "再说",
+      "pinyin": "zàishuō",
+      "pos": "liên.",
+      "vn": "hơn nữa, vả lại",
+      "examples": [
+        {
+          "cn": "今天太晚了，再说我也很累，改天再去吧。",
+          "pinyin": "jīn tiān tài wǎn le ， zài shuō wǒ yě hěn lèi ， gǎi tiān zài qù ba 。",
+          "vn": "Hôm nay muộn quá rồi, hơn nữa tôi cũng mệt, hôm khác hẵng đi."
+        },
+        {
+          "cn": "这件衣服有点贵，再说颜色也不太适合我。",
+          "pinyin": "zhè jiàn yī fú yǒu diǎn guì ， zài shuō yán sè yě bù tài shì hé wǒ 。",
+          "vn": "Cái áo này hơi đắt, vả lại màu cũng không hợp với tôi lắm."
+        },
+        {
+          "cn": "他身体不太好，再说年纪也大了，别让他干重活。",
+          "pinyin": "tā shēn tǐ bù tài hǎo ， zài shuō nián jì yě dà le ， bié ràng tā gàn zhòng huó 。",
+          "vn": "Sức khỏe anh ấy không tốt, vả lại tuổi cũng lớn rồi, đừng để anh ấy làm việc nặng."
+        }
+      ]
+    },
+    {
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "pos": "dt.",
+      "vn": "giữa, trong khoảng",
+      "examples": [
+        {
+          "cn": "他们俩之间有点误会。",
+          "pinyin": "tā men liǎ zhī jiān yǒu diǎn wù huì 。",
+          "vn": "Giữa hai người họ có chút hiểu lầm."
+        },
+        {
+          "cn": "这件事发生在上个月之间。",
+          "pinyin": "zhè jiàn shì fā shēng zài shàng gè yuè zhī jiān 。",
+          "vn": "Chuyện này xảy ra trong khoảng tháng trước."
+        },
+        {
+          "cn": "公司和员工之间要互相信任。",
+          "pinyin": "gōng sī hé yuán gōng zhī jiān yào hù xiāng xìn rèn 。",
+          "vn": "Công ty và nhân viên phải tin tưởng lẫn nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "pos": "phó.",
+      "vn": "lẫn nhau, qua lại",
+      "examples": [
+        {
+          "cn": "我们应该互相帮助。",
+          "pinyin": "wǒ men yīng gāi hù xiāng bāng zhù 。",
+          "vn": "Chúng ta nên giúp đỡ lẫn nhau."
+        },
+        {
+          "cn": "夫妻之间要互相理解。",
+          "pinyin": "fū qī zhī jiān yào hù xiāng lǐ jiě 。",
+          "vn": "Vợ chồng phải hiểu nhau."
+        },
+        {
+          "cn": "大家互相认识一下吧。",
+          "pinyin": "dà jiā hù xiāng rèn shí yī xià ba 。",
+          "vn": "Mọi người làm quen với nhau một chút nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "辛苦",
+      "pinyin": "xīnkǔ",
+      "pos": "dgt./tt.",
+      "vn": "vất vả, cực nhọc",
+      "examples": [
+        {
+          "cn": "这段时间你辛苦了。",
+          "pinyin": "zhè duàn shí jiān nǐ xīn kǔ le 。",
+          "vn": "Dạo này bạn vất vả rồi."
+        },
+        {
+          "cn": "父母为了孩子真的很辛苦。",
+          "pinyin": "fù mǔ wèi le hái zi zhēn de hěn xīn kǔ 。",
+          "vn": "Cha mẹ vì con cái thật sự rất cực nhọc."
+        },
+        {
+          "cn": "辛苦大家加班完成这个项目。",
+          "pinyin": "xīn kǔ dà jiā jiā bān wán chéng zhè ge xiàng mù 。",
+          "vn": "Mọi người vất vả tăng ca để hoàn thành dự án này."
+        }
+      ]
+    },
+    {
+      "hanzi": "出行",
+      "pinyin": "chūxíng",
+      "pos": "dgt.",
+      "vn": "đi lại, ra ngoài đi đường",
+      "examples": [
+        {
+          "cn": "节假日出行的人特别多。",
+          "pinyin": "jié jià rì chū xíng de rén tè bié duō 。",
+          "vn": "Ngày lễ số người đi lại đặc biệt đông."
+        },
+        {
+          "cn": "骑电动车出行又方便又环保。",
+          "pinyin": "qí diàn dòng chē chū xíng yòu fāng biàn yòu huán bǎo 。",
+          "vn": "Đi lại bằng xe điện vừa tiện vừa thân thiện môi trường."
+        },
+        {
+          "cn": "下雪天出行要小心路滑。",
+          "pinyin": "xià xuě tiān chū xíng yào xiǎo xīn lù huá 。",
+          "vn": "Ngày tuyết rơi đi đường phải cẩn thận trơn trượt."
+        }
+      ]
+    },
+    {
+      "hanzi": "距离",
+      "pinyin": "jùlí",
+      "pos": "dt./dgt.",
+      "vn": "khoảng cách; cách xa",
+      "examples": [
+        {
+          "cn": "这里离公司的距离不远。",
+          "pinyin": "zhè lǐ lí gōng sī de jù lí bù yuǎn 。",
+          "vn": "Khoảng cách từ đây đến công ty không xa."
+        },
+        {
+          "cn": "我们之间的距离越来越远了。",
+          "pinyin": "wǒ men zhī jiān de jù lí yuè lái yuè yuǎn le 。",
+          "vn": "Khoảng cách giữa chúng tôi ngày càng xa hơn."
+        },
+        {
+          "cn": "跑步可以锻炼身体，距离不用太长。",
+          "pinyin": "pǎo bù kě yǐ duàn liàn shēn tǐ ， jù lí bù yòng tài zhǎng 。",
+          "vn": "Chạy bộ có thể rèn luyện sức khỏe, khoảng cách không cần quá dài."
+        }
+      ]
+    },
+    {
+      "hanzi": "往往",
+      "pinyin": "wǎngwǎng",
+      "pos": "phó.",
+      "vn": "thường thường",
+      "examples": [
+        {
+          "cn": "成功的人往往更努力。",
+          "pinyin": "chéng gōng de rén wǎng wǎng gèng nǔ lì 。",
+          "vn": "Người thành công thường nỗ lực hơn."
+        },
+        {
+          "cn": "他往往加班到很晚。",
+          "pinyin": "tā wǎng wǎng jiā bān dào hěn wǎn 。",
+          "vn": "Anh ấy thường tăng ca đến rất khuya."
+        },
+        {
+          "cn": "事情往往没有想象中那么简单。",
+          "pinyin": "shì qíng wǎng wǎng méi yǒu xiǎng xiàng zhōng nà me jiǎn dān 。",
+          "vn": "Sự việc thường không đơn giản như người ta tưởng."
+        }
+      ]
+    },
+    {
+      "hanzi": "既",
+      "pinyin": "jì",
+      "pos": "phó.",
+      "vn": "vừa... (vừa...)",
+      "examples": [
+        {
+          "cn": "这个方法既简单又有效。",
+          "pinyin": "zhè ge fāng fǎ jì jiǎn dān yòu yǒu xiào 。",
+          "vn": "Cách này vừa đơn giản vừa hiệu quả."
+        },
+        {
+          "cn": "他既聪明又勤奋。",
+          "pinyin": "tā jì cōng míng yòu qín fèn 。",
+          "vn": "Anh ấy vừa thông minh vừa chăm chỉ."
+        },
+        {
+          "cn": "这个房子既便宜又宽敞。",
+          "pinyin": "zhè ge fáng zi jì pián yi yòu kuān chǎng 。",
+          "vn": "Căn nhà này vừa rẻ vừa rộng rãi."
+        }
+      ]
+    },
+    {
+      "hanzi": "电动车",
+      "pinyin": "diàndòngchē",
+      "pos": "dt.",
+      "vn": "xe điện",
+      "examples": [
+        {
+          "cn": "他每天骑电动车上班。",
+          "pinyin": "tā měi tiān qí diàn dòng chē shàng bān 。",
+          "vn": "Anh ấy mỗi ngày đi xe điện đi làm."
+        },
+        {
+          "cn": "电动车比摩托车环保。",
+          "pinyin": "diàn dòng chē bǐ mó tuō chē huán bǎo 。",
+          "vn": "Xe điện thân thiện môi trường hơn xe máy."
+        },
+        {
+          "cn": "电动车没电了，得找地方充电。",
+          "pinyin": "diàn dòng chē méi diàn le ， dé zhǎo dì fāng chōng diàn 。",
+          "vn": "Xe điện hết điện rồi, phải tìm chỗ sạc."
+        }
+      ]
+    },
+    {
+      "hanzi": "速度",
+      "pinyin": "sùdù",
+      "pos": "dt.",
+      "vn": "tốc độ",
+      "examples": [
+        {
+          "cn": "这辆车的速度真快。",
+          "pinyin": "zhè liàng chē de sù dù zhēn kuài 。",
+          "vn": "Tốc độ của chiếc xe này nhanh thật."
+        },
+        {
+          "cn": "他说话的速度有点快。",
+          "pinyin": "tā shuō huà de sù dù yǒu diǎn kuài 。",
+          "vn": "Tốc độ nói chuyện của anh ấy hơi nhanh."
+        },
+        {
+          "cn": "这里的网络速度太慢了，看视频总卡。",
+          "pinyin": "zhè lǐ de wǎng luò sù dù tài màn le ， kàn shì pín zǒng kǎ 。",
+          "vn": "Tốc độ mạng ở đây chậm quá, xem video cứ bị giật."
+        }
+      ]
+    },
+    {
+      "hanzi": "充电",
+      "pinyin": "chōngdiàn",
+      "pos": "dgt.",
+      "vn": "sạc điện",
+      "examples": [
+        {
+          "cn": "手机没电了，我去充电。",
+          "pinyin": "shǒu jī méi diàn le ， wǒ qù chōng diàn 。",
+          "vn": "Điện thoại hết pin rồi, tôi đi sạc đây."
+        },
+        {
+          "cn": "电动车晚上一般在家充电。",
+          "pinyin": "diàn dòng chē wǎn shàng yì bān zài jiā chōng diàn 。",
+          "vn": "Xe điện thường sạc ở nhà vào buổi tối."
+        },
+        {
+          "cn": "这个充电器坏了。",
+          "pinyin": "zhè ge chōng diàn qì huài le 。",
+          "vn": "Cái sạc này hỏng rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "流行",
+      "pinyin": "liúxíng",
+      "pos": "dgt.",
+      "vn": "phổ biến, thịnh hành",
+      "examples": [
+        {
+          "cn": "这种发型现在很流行。",
+          "pinyin": "zhè zhǒng fà xíng xiàn zài hěn liú xíng 。",
+          "vn": "Kiểu tóc này bây giờ rất thịnh hành."
+        },
+        {
+          "cn": "短视频在年轻人中很流行。",
+          "pinyin": "duǎn shì pín zài nián qīng rén zhōng hěn liú xíng 。",
+          "vn": "Video ngắn rất phổ biến trong giới trẻ."
+        },
+        {
+          "cn": "这首歌去年特别流行。",
+          "pinyin": "zhè shǒu gē qù nián tè bié liú xíng 。",
+          "vn": "Bài hát này năm ngoái rất thịnh hành."
+        }
+      ]
+    },
+    {
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "pos": "dgt.",
+      "vn": "tiết kiệm",
+      "examples": [
+        {
+          "cn": "坐地铁能省不少钱。",
+          "pinyin": "zuò dì tiě néng shěng bù shǎo qián 。",
+          "vn": "Đi tàu điện ngầm tiết kiệm được khá nhiều tiền."
+        },
+        {
+          "cn": "他平时很省，很少乱花钱。",
+          "pinyin": "tā píng shí hěn shěng ， hěn shǎo luàn huā qián 。",
+          "vn": "Anh ấy bình thường rất tiết kiệm, ít khi tiêu xài lung tung."
+        },
+        {
+          "cn": "这样做能省不少时间。",
+          "pinyin": "zhè yàng zuò néng shěng bù shǎo shí jiān 。",
+          "vn": "Làm vậy có thể tiết kiệm được nhiều thời gian."
+        }
+      ]
+    },
+    {
+      "hanzi": "力气",
+      "pinyin": "lìqi",
+      "pos": "dt.",
+      "vn": "sức lực",
+      "examples": [
+        {
+          "cn": "搬这个箱子真费力气。",
+          "pinyin": "bān zhè ge xiāng zi zhēn fèi lì qì 。",
+          "vn": "Khiêng cái thùng này thật tốn sức."
+        },
+        {
+          "cn": "他力气很大，一个人就能抬起来。",
+          "pinyin": "tā lì qì hěn dà ， yí gè rén jiù néng tái qǐ lái 。",
+          "vn": "Anh ấy khỏe lắm, một mình cũng khiêng nổi."
+        },
+        {
+          "cn": "我今天没什么力气，想休息一下。",
+          "pinyin": "wǒ jīn tiān méi shén me lì qì ， xiǎng xiū xī yī xià 。",
+          "vn": "Hôm nay tôi không còn sức, muốn nghỉ ngơi một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "乘客",
+      "pinyin": "chéngkè",
+      "pos": "dt.",
+      "vn": "hành khách",
+      "examples": [
+        {
+          "cn": "请乘客系好安全带。",
+          "pinyin": "qǐng chéng kè jì hǎo ān quán dài 。",
+          "vn": "Mời hành khách thắt dây an toàn."
+        },
+        {
+          "cn": "这趟车上的乘客不多。",
+          "pinyin": "zhè tàng chē shàng de chéng kè bù duō 。",
+          "vn": "Chuyến xe này không có nhiều hành khách."
+        },
+        {
+          "cn": "司机提醒乘客注意脚下。",
+          "pinyin": "sī jī tí xǐng chéng kè zhù yì jiǎo xià 。",
+          "vn": "Tài xế nhắc hành khách chú ý dưới chân."
+        }
+      ]
+    },
+    {
+      "hanzi": "购买",
+      "pinyin": "gòumǎi",
+      "pos": "dgt.",
+      "vn": "mua",
+      "examples": [
+        {
+          "cn": "他打算购买一套新房子。",
+          "pinyin": "tā dǎ suàn gòu mǎi yī tào xīn fáng zi 。",
+          "vn": "Anh ấy định mua một căn nhà mới."
+        },
+        {
+          "cn": "这些材料需要去市场购买。",
+          "pinyin": "zhè xiē cái liào xū yào qù shì chǎng gòu mǎi 。",
+          "vn": "Những nguyên liệu này cần ra chợ mua."
+        },
+        {
+          "cn": "购买前请仔细看看说明书。",
+          "pinyin": "gòu mǎi qián qǐng zǐ xì kàn kàn shuō míng shū 。",
+          "vn": "Trước khi mua hãy đọc kỹ hướng dẫn sử dụng."
+        }
+      ]
+    },
+    {
+      "hanzi": "食物",
+      "pinyin": "shíwù",
+      "pos": "dt.",
+      "vn": "thức ăn",
+      "examples": [
+        {
+          "cn": "冰箱里有不少食物。",
+          "pinyin": "bīng xiāng lǐ yǒu bù shǎo shí wù 。",
+          "vn": "Trong tủ lạnh có khá nhiều thức ăn."
+        },
+        {
+          "cn": "这种食物对身体不太好。",
+          "pinyin": "zhè zhǒng shí wù duì shēn tǐ bù tài hǎo 。",
+          "vn": "Loại thức ăn này không tốt cho sức khỏe lắm."
+        },
+        {
+          "cn": "旅行时要带一些食物。",
+          "pinyin": "lǚ xíng shí yào dài yī xiē shí wù 。",
+          "vn": "Khi đi du lịch nên mang theo ít thức ăn."
+        }
+      ]
+    },
+    {
+      "hanzi": "免费",
+      "pinyin": "miǎnfèi",
+      "pos": "dgt.",
+      "vn": "miễn phí",
+      "examples": [
+        {
+          "cn": "这个活动是免费参加的。",
+          "pinyin": "zhè ge huó dòng shì miǎn fèi cān jiā de 。",
+          "vn": "Hoạt động này được tham gia miễn phí."
+        },
+        {
+          "cn": "第一次体验免费。",
+          "pinyin": "dì yī cì tǐ yàn miǎn fèi 。",
+          "vn": "Lần trải nghiệm đầu tiên miễn phí."
+        },
+        {
+          "cn": "这里停车不免费。",
+          "pinyin": "zhè lǐ tíng chē bù miǎn fèi 。",
+          "vn": "Đỗ xe ở đây không miễn phí đâu."
+        }
+      ]
+    },
+    {
+      "hanzi": "早餐",
+      "pinyin": "zǎocān",
+      "pos": "dt.",
+      "vn": "bữa sáng",
+      "examples": [
+        {
+          "cn": "我每天都吃早餐。",
+          "pinyin": "wǒ měi tiān dōu chī zǎo cān 。",
+          "vn": "Ngày nào tôi cũng ăn sáng."
+        },
+        {
+          "cn": "酒店提供免费早餐。",
+          "pinyin": "jiǔ diàn tí gōng miǎn fèi zǎo cān 。",
+          "vn": "Khách sạn cung cấp bữa sáng miễn phí."
+        },
+        {
+          "cn": "他从来不吃早餐，习惯不好。",
+          "pinyin": "tā cóng lái bù chī zǎo cān ， xí guàn bù hǎo 。",
+          "vn": "Anh ấy chẳng bao giờ ăn sáng, thói quen không tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "来得及",
+      "pinyin": "láidejí",
+      "pos": "dgt.",
+      "vn": "kịp, còn kịp",
+      "examples": [
+        {
+          "cn": "现在出发还来得及。",
+          "pinyin": "xiàn zài chū fā hái lái de jí 。",
+          "vn": "Bây giờ xuất phát vẫn còn kịp."
+        },
+        {
+          "cn": "别着急，时间来得及。",
+          "pinyin": "bié zháo jí ， shí jiān lái de jí 。",
+          "vn": "Đừng vội, thời gian vẫn còn kịp."
+        },
+        {
+          "cn": "只要快点，还来得及赶上火车。",
+          "pinyin": "zhǐ yào kuài diǎn ， hái lái de jí gǎn shàng huǒ chē 。",
+          "vn": "Chỉ cần nhanh lên một chút, vẫn kịp bắt chuyến tàu."
+        }
+      ]
+    },
+    {
+      "hanzi": "鲜花",
+      "pinyin": "xiānhuā",
+      "pos": "dt.",
+      "vn": "hoa tươi",
+      "examples": [
+        {
+          "cn": "他送了我一束鲜花。",
+          "pinyin": "tā sòng le wǒ yī shù xiān huā 。",
+          "vn": "Anh ấy tặng tôi một bó hoa tươi."
+        },
+        {
+          "cn": "婚礼现场摆满了鲜花。",
+          "pinyin": "hūn lǐ xiàn chǎng bǎi mǎn le xiān huā 。",
+          "vn": "Lễ cưới ngập tràn hoa tươi."
+        },
+        {
+          "cn": "这些鲜花是今天早上刚送到的。",
+          "pinyin": "zhè xiē xiān huā shì jīn tiān zǎo shàng gāng sòng dào de 。",
+          "vn": "Chỗ hoa tươi này sáng nay vừa mới được giao đến."
+        }
+      ]
+    },
+    {
+      "hanzi": "顺便",
+      "pinyin": "shùnbiàn",
+      "pos": "phó.",
+      "vn": "tiện thể, nhân tiện",
+      "examples": [
+        {
+          "cn": "你去超市的时候顺便帮我买瓶水。",
+          "pinyin": "nǐ qù chāo shì de shí hòu shùn biàn bāng wǒ mǎi píng shuǐ 。",
+          "vn": "Khi bạn đi siêu thị thì tiện thể mua giúp tôi chai nước."
+        },
+        {
+          "cn": "我去机场顺便去看看朋友。",
+          "pinyin": "wǒ qù jī chǎng shùn biàn qù kàn kàn péng yǒu 。",
+          "vn": "Tôi đi sân bay tiện thể ghé thăm bạn."
+        },
+        {
+          "cn": "顺便问一下，你今天有空吗？",
+          "pinyin": "shùn biàn wèn yī xià ， nǐ jīn tiān yǒu kòng ma ？",
+          "vn": "Tiện thể hỏi luôn, hôm nay bạn có rảnh không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "pos": "dt.",
+      "vn": "tâm trạng",
+      "examples": [
+        {
+          "cn": "今天心情不太好。",
+          "pinyin": "jīn tiān xīn qíng bù tài hǎo 。",
+          "vn": "Hôm nay tâm trạng không được tốt lắm."
+        },
+        {
+          "cn": "听了这首歌，我的心情好多了。",
+          "pinyin": "tīng le zhè shǒu gē ， wǒ de xīn qíng hǎo duō le 。",
+          "vn": "Nghe bài hát này xong tâm trạng tôi khá hơn nhiều."
+        },
+        {
+          "cn": "他似乎心情不错，一直在笑。",
+          "pinyin": "tā sì hū xīn qíng bù cuò ， yì zhí zài xiào 。",
+          "vn": "Anh ấy có vẻ tâm trạng tốt, cứ cười suốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "更加",
+      "pinyin": "gèngjiā",
+      "pos": "phó.",
+      "vn": "càng, càng thêm",
+      "examples": [
+        {
+          "cn": "经过这件事，他变得更加成熟了。",
+          "pinyin": "jīng guò zhè jiàn shì ， tā biàn dé gèng jiā chéng shú le 。",
+          "vn": "Qua chuyện này, anh ấy trở nên chín chắn hơn."
+        },
+        {
+          "cn": "有了你的帮助，事情更加顺利了。",
+          "pinyin": "yǒu le nǐ de bāng zhù ， shì qíng gèng jiā shùn lì le 。",
+          "vn": "Có sự giúp đỡ của bạn, mọi việc càng thêm thuận lợi."
+        },
+        {
+          "cn": "天气更加冷了，多穿点衣服。",
+          "pinyin": "tiān qì gèng jiā lěng le ， duō chuān diǎn yī fú 。",
+          "vn": "Trời càng lạnh hơn rồi, mặc thêm quần áo vào."
+        }
+      ]
+    },
+    {
+      "hanzi": "愉快",
+      "pinyin": "yúkuài",
+      "pos": "tt.",
+      "vn": "vui vẻ",
+      "examples": [
+        {
+          "cn": "祝你周末愉快！",
+          "pinyin": "zhù nǐ zhōu mò yú kuài ！",
+          "vn": "Chúc bạn cuối tuần vui vẻ!"
+        },
+        {
+          "cn": "我们合作得很愉快。",
+          "pinyin": "wǒ men hé zuò dé hěn yú kuài 。",
+          "vn": "Chúng tôi hợp tác rất vui vẻ."
+        },
+        {
+          "cn": "这次旅行很愉快。",
+          "pinyin": "zhè cì lǚ xíng hěn yú kuài 。",
+          "vn": "Chuyến đi lần này rất vui vẻ."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "可能补语\"动词+得/不+了\"",
+      "explanation_vn": "\"得了\" và \"不了\" được đặt sau động từ hoặc chen vào giữa từ ly hợp, tạo thành bổ ngữ khả năng, biểu thị động tác hay kết quả có thể hoàn thành hoặc thực hiện được hay không. Cấu trúc: khẳng định ĐT + 得了 (làm được) / phủ định ĐT + 不了 (không làm được); với từ ly hợp thì chen 得了/不了 vào giữa, ví dụ 上网 → 上不了网, 上得了网. Câu hỏi: V+得了+吗? hoặc V+得了+V+不了?. Lưu ý chữ 了 trong 得了/不了 đọc là \"liǎo\" chứ không đọc \"le\", và 得了/不了 thường biểu thị khả năng do ĐIỀU KIỆN KHÁCH QUAN quyết định (có mạng hay không, có đủ thời gian hay không...) chứ không phải năng lực chủ quan.",
+      "examples": [
+        {
+          "cn": "手机没有信号，上不了网，买不了地铁票了。",
+          "pinyin": "",
+          "vn": "Điện thoại không có sóng, không vào mạng được, nên không mua được vé tàu điện ngầm."
+        },
+        {
+          "cn": "她刚才给我发信息，说她今天来不了了。",
+          "pinyin": "",
+          "vn": "Lúc nãy cô ấy nhắn tin cho tôi, nói hôm nay cô ấy không đến được."
+        },
+        {
+          "cn": "明天的足球比赛，你们班男生参加得了吗？",
+          "pinyin": "",
+          "vn": "Trận bóng đá ngày mai, các bạn nam lớp bạn tham gia được không?"
+        }
+      ]
+    },
+    {
+      "title": "连词\"再说\"",
+      "explanation_vn": "Liên từ \"再说\" dùng để nêu ra một lý do hoặc tình huống, sau đó bổ sung thêm một lý do hoặc tình huống khác. Cấu trúc: lý do 1, 再说 + lý do 2 (bổ sung thêm, vế này hay có 也/还); 再说 luôn đứng ở ĐẦU vế bổ sung, trước chủ ngữ của vế đó. Hai lý do đưa ra phải cùng hướng tới một kết luận (ví dụ cùng lý do để không nên đi: 今天太晚了，别去了，再说外面还在下雨 — 再说 đứng trước chủ ngữ 外面, không đặt giữa chủ ngữ và vị ngữ).",
+      "examples": [
+        {
+          "cn": "我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+          "pinyin": "",
+          "vn": "Tôi xách mấy thứ này coi như tập thể dục rồi, hơn nữa hàng xóm với nhau thì phải giúp đỡ lẫn nhau chứ."
+        },
+        {
+          "cn": "今天太晚了，别去超市了，再说外面还在下雨呢。",
+          "pinyin": "",
+          "vn": "Hôm nay muộn quá rồi, đừng đi siêu thị nữa, với lại bên ngoài vẫn đang mưa đấy."
+        },
+        {
+          "cn": "你就跟我们一起参加活动吧。你今天正好有时间，再说人多也更热闹。",
+          "pinyin": "",
+          "vn": "Bạn cứ tham gia hoạt động cùng chúng tôi đi. Hôm nay bạn đúng lúc rảnh, hơn nữa đông người thì càng náo nhiệt."
+        }
+      ]
+    },
+    {
+      "title": "并列复句\"既……，又/也……\"",
+      "explanation_vn": "\"既……，又/也……\" dùng để liên kết tính từ, động từ hoặc cụm từ, biểu thị việc đồng thời có mấy tính chất hoặc tồn tại mấy tình huống cùng lúc. Cấu trúc: CN + 既 + tính chất/việc 1, 又/也 + tính chất/việc 2 (既, 又, 也 đều là PHÓ TỪ nên luôn đứng SAU chủ ngữ, không đứng đầu câu trước chủ ngữ); có thể thêm vế thứ ba: ..., 还 + .... Lưu ý hai vế phải CÙNG CHIỀU ý nghĩa (cùng là ưu điểm như 好吃 + 便宜, hoặc cùng là nhược điểm), không được ghép một ưu điểm với một nhược điểm trong cùng một cặp 既...又....",
+      "examples": [
+        {
+          "cn": "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+          "pinyin": "",
+          "vn": "Cô ấy thấy như vậy vừa tiện lợi, vừa có thể rèn luyện sức khỏe, lại còn bảo vệ được môi trường."
+        },
+        {
+          "cn": "这家饭馆的菜既好吃，又便宜。",
+          "pinyin": "",
+          "vn": "Món ăn ở nhà hàng này vừa ngon, vừa rẻ."
+        },
+        {
+          "cn": "我很喜欢这门课程，既能提高中文水平，也能学到历史知识。",
+          "pinyin": "",
+          "vn": "Tôi rất thích môn học này, vừa có thể nâng cao trình độ tiếng Trung, vừa có thể học được kiến thức lịch sử."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"来得及/来不及\"",
+      "explanation_vn": "\"来得及\" biểu thị vẫn còn thời gian, có thể lo liệu hoặc kịp làm; \"来不及\" biểu thị vì thời gian gấp gáp nên không thể lo liệu hoặc không kịp làm. Cấu trúc: 来得及 + động từ (còn kịp làm gì) / 来不及 + động từ (không kịp làm gì); việc đã xảy ra rồi mà không kịp thì dùng 没来得及 + V (không nói 没来不及); câu hỏi: ...来得及吗?. 来得及/来不及 luôn đứng một mình hoặc ngay trước động từ, đọc là láidejí/láibují, nhấn mạnh yếu tố THỜI GIAN GẤP RÚT chứ không phải khả năng.",
+      "examples": [
+        {
+          "cn": "没来得及吃早饭的人在这里就能买到热包子和牛奶等。",
+          "pinyin": "",
+          "vn": "Những người chưa kịp ăn sáng có thể mua bánh bao nóng và sữa, v.v. ở đây."
+        },
+        {
+          "cn": "你现在才告诉我，我来不及通知大家了。",
+          "pinyin": "",
+          "vn": "Bây giờ bạn mới nói cho tôi biết, tôi không kịp thông báo cho mọi người nữa rồi."
+        },
+        {
+          "cn": "中午12点的飞机，咱们9点出发来得及吗？",
+          "pinyin": "",
+          "vn": "Chuyến bay 12 giờ trưa, chúng ta xuất phát lúc 9 giờ có kịp không?"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "啊，我的手机停机了！怎么办啊？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "路人",
+          "cn": "你好，你看上去很着急，需要帮忙吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我忘了交电话费，手机停机了。我没带现金，手机没有信号，上不了网，买不了地铁票了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "路人",
+          "cn": "你要去哪儿？我帮你买张票。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "太感谢你了，我要去北京大学站。对了，能不能告诉我你的联系方式？我想把钱还给你。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "路人",
+          "cn": "别客气，很高兴能帮到你。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: A, điện thoại của mình bị khóa máy rồi! Phải làm sao đây?\nNgười qua đường: Chào bạn, trông bạn có vẻ rất gấp, cần giúp đỡ không?\nTrần Thiên Trung: Mình quên đóng tiền điện thoại nên bị khóa máy rồi. Mình không mang tiền mặt, điện thoại lại không có sóng, không vào mạng được, không mua được vé tàu điện ngầm nữa.\nNgười qua đường: Bạn định đi đâu? Để mình mua vé giúp bạn.\nTrần Thiên Trung: Cảm ơn bạn nhiều lắm, mình muốn đến ga Đại học Bắc Kinh. Mà này, bạn có thể cho mình biết cách liên lạc với bạn không? Mình muốn trả lại tiền cho bạn.\nNgười qua đường: Đừng khách sáo, rất vui vì đã giúp được bạn.",
+      "audio_dialogue": "4-1.mp3",
+      "audio_vocab": "4-2.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中遇到了什么麻烦？",
+          "q_vn": "Trần Thiên Trung gặp phải rắc rối gì?",
+          "a_cn": "他忘了交电话费，手机停机了，没带现金，手机没有信号，买不了地铁票。",
+          "a_vn": "Anh ấy quên đóng tiền điện thoại nên bị khóa máy, không mang tiền mặt, điện thoại không có sóng, không mua được vé tàu điện ngầm."
+        },
+        {
+          "q_cn": "路人帮陈天中做了什么？",
+          "q_vn": "Người qua đường đã giúp Trần Thiên Trung làm gì?",
+          "a_cn": "路人帮他买了一张去北京大学站的地铁票。",
+          "a_vn": "Người qua đường đã mua giúp anh ấy một tấm vé tàu điện ngầm đến ga Đại học Bắc Kinh."
+        },
+        {
+          "q_cn": "陈天中为什么想知道路人的联系方式？",
+          "q_vn": "Vì sao Trần Thiên Trung muốn biết cách liên lạc của người qua đường?",
+          "a_cn": "他想把钱还给那个人。",
+          "a_vn": "Anh ấy muốn trả lại tiền cho người đó."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "阿姨，您怎么站在这儿不上楼？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "邻居",
+          "cn": "我开车去超市买了不少东西，刚拿过来了一些。我先休息一会儿，再去车里拿剩下的。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我正好要上楼，我帮您提上去吧。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "邻居",
+          "cn": "不用不用，这几个袋子太重了，我自己拿吧。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "没事，我提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "邻居",
+          "cn": "谢谢家月！那就辛苦你了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Cô ơi, sao cô đứng đây mà không lên nhà vậy ạ?\nHàng xóm: Cô lái xe đi siêu thị mua kha khá đồ, vừa mang một ít lên đây. Cô nghỉ một chút rồi quay lại xe lấy nốt phần còn lại.\nBạch Gia Nguyệt: Cháu đúng lúc cũng định lên nhà, để cháu xách giúp cô lên nhé.\nHàng xóm: Không cần đâu, mấy túi này nặng lắm, để cô tự xách thôi.\nBạch Gia Nguyệt: Không sao đâu cô, cháu xách mấy thứ này coi như tập thể dục rồi, với lại hàng xóm với nhau thì phải giúp đỡ lẫn nhau chứ ạ.\nHàng xóm: Cảm ơn Gia Nguyệt nhé! Vậy thì vất vả cho cháu rồi.",
+      "audio_dialogue": "4-3.mp3",
+      "audio_vocab": "4-4.mp3",
+      "questions": [
+        {
+          "q_cn": "阿姨为什么站在楼下不上楼？",
+          "q_vn": "Vì sao người hàng xóm đứng dưới nhà mà không lên nhà?",
+          "a_cn": "因为她开车去超市买了不少东西，拿过来一些后想先休息一会儿，再去车里拿剩下的。",
+          "a_vn": "Vì cô ấy lái xe đi siêu thị mua kha khá đồ, mang một ít lên rồi muốn nghỉ một chút trước khi quay lại xe lấy phần còn lại."
+        },
+        {
+          "q_cn": "白家月提出要帮阿姨做什么？",
+          "q_vn": "Bạch Gia Nguyệt đề nghị giúp cô hàng xóm làm gì?",
+          "a_cn": "她提出帮阿姨把东西提上楼去。",
+          "a_vn": "Cô ấy đề nghị xách đồ giúp cô hàng xóm lên nhà."
+        },
+        {
+          "q_cn": "白家月为什么愿意帮阿姨提东西？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt sẵn lòng xách đồ giúp cô hàng xóm?",
+          "a_cn": "她觉得提东西算锻炼身体，而且邻居之间就是要互相帮助。",
+          "a_vn": "Cô ấy cho rằng xách đồ coi như tập thể dục, hơn nữa hàng xóm với nhau phải giúp đỡ lẫn nhau."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "在城市里，人们出行的方式越来越多。短距离出行时，骑自行车往往是人们常见的选择。白家月就很喜欢骑车去学校，她觉得这样既方便，又能锻炼身体，还能保护环境。除了骑自行车，人们还会选择骑电动车。电动车速度快，价格不高，充电也很方便，所以越来越流行。陈天中平时也骑自行车，不过为了省力气，他最近打算买一辆电动车。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trong thành phố, cách thức đi lại của mọi người ngày càng đa dạng. Khi di chuyển quãng đường ngắn, đi xe đạp thường là lựa chọn phổ biến của mọi người. Bạch Gia Nguyệt rất thích đạp xe đến trường, cô ấy cảm thấy như vậy vừa tiện lợi, vừa có thể rèn luyện sức khỏe, lại vừa bảo vệ môi trường. Ngoài đi xe đạp ra, mọi người còn có thể chọn đi xe điện. Xe điện có tốc độ nhanh, giá cả không cao, sạc điện cũng rất tiện, nên ngày càng phổ biến. Trần Thiên Trung bình thường cũng đi xe đạp, nhưng để tiết kiệm sức lực, gần đây anh ấy định mua một chiếc xe điện.",
+      "audio_dialogue": "4-5.mp3",
+      "audio_vocab": "4-6.mp3",
+      "questions": [
+        {
+          "q_cn": "白家月为什么喜欢骑自行车去学校？",
+          "q_vn": "Vì sao Bạch Gia Nguyệt thích đạp xe đến trường?",
+          "a_cn": "她觉得这样既方便，又能锻炼身体，还能保护环境。",
+          "a_vn": "Cô ấy cảm thấy như vậy vừa tiện lợi, vừa có thể rèn luyện sức khỏe, lại vừa bảo vệ môi trường."
+        },
+        {
+          "q_cn": "电动车为什么越来越流行？",
+          "q_vn": "Vì sao xe điện ngày càng phổ biến?",
+          "a_cn": "因为电动车速度快，价格不高，充电也很方便。",
+          "a_vn": "Vì xe điện có tốc độ nhanh, giá cả không cao, sạc điện cũng rất tiện."
+        },
+        {
+          "q_cn": "陈天中最近打算买什么？为什么？",
+          "q_vn": "Gần đây Trần Thiên Trung định mua gì? Vì sao?",
+          "a_cn": "他打算买一辆电动车，为了省力气。",
+          "a_vn": "Anh ấy định mua một chiếc xe điện, để tiết kiệm sức lực."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "在中国，乘客可以在不少地铁站里直接扫码购买食物和饮料，有的地铁站还提供免费借雨伞、发雨衣等服务。有些地铁站附近公司比较多，工作日站里还有早餐车，没来得及吃早饭的人在这里就能买到热包子和牛奶等，省了不少时间。有的地铁站里甚至还有鲜花店，乘客下班时可以顺便买花送给家人。这些小小的服务，不仅方便了人们的出行，也让大家的心情变得更加愉快。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Ở Trung Quốc, hành khách có thể quét mã trực tiếp để mua đồ ăn và thức uống ngay tại nhiều ga tàu điện ngầm, có ga còn cung cấp dịch vụ cho mượn ô miễn phí, phát áo mưa, v.v. Một số ga tàu điện ngầm gần nơi có nhiều công ty, vào ngày làm việc trong ga còn có xe bán đồ ăn sáng, những người không kịp ăn sáng có thể mua bánh bao nóng và sữa, v.v. ở đây, tiết kiệm được không ít thời gian. Có ga tàu điện ngầm thậm chí còn có cả cửa hàng hoa tươi, hành khách khi tan làm có thể tiện thể mua hoa tặng người thân. Những dịch vụ nhỏ bé này, không những giúp việc đi lại của mọi người thuận tiện hơn, mà còn khiến tâm trạng của mọi người trở nên vui vẻ hơn.",
+      "audio_dialogue": "4-7.mp3",
+      "audio_vocab": "4-8.mp3",
+      "questions": [
+        {
+          "q_cn": "乘客在地铁站里可以直接做什么？",
+          "q_vn": "Hành khách có thể trực tiếp làm gì trong ga tàu điện ngầm?",
+          "a_cn": "乘客可以在不少地铁站里直接扫码购买食物和饮料。",
+          "a_vn": "Hành khách có thể quét mã trực tiếp để mua đồ ăn và thức uống ngay tại nhiều ga tàu điện ngầm."
+        },
+        {
+          "q_cn": "工作日站里的早餐车能解决什么问题？",
+          "q_vn": "Xe bán đồ ăn sáng trong ga vào ngày làm việc có thể giải quyết vấn đề gì?",
+          "a_cn": "没来得及吃早饭的人可以在这里买到热包子和牛奶等，省了不少时间。",
+          "a_vn": "Những người không kịp ăn sáng có thể mua bánh bao nóng và sữa ở đây, tiết kiệm được không ít thời gian."
+        },
+        {
+          "q_cn": "这些地铁站的小服务带来了什么好处？",
+          "q_vn": "Những dịch vụ nhỏ của ga tàu điện ngầm này mang lại lợi ích gì?",
+          "a_cn": "这些小小的服务不仅方便了人们的出行，也让大家的心情变得更加愉快。",
+          "a_vn": "Những dịch vụ nhỏ bé này không những giúp việc đi lại của mọi người thuận tiện hơn, mà còn khiến tâm trạng của mọi người trở nên vui vẻ hơn."
+        }
+      ]
+    }
+  ]
+}

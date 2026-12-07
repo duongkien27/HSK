@@ -1,0 +1,966 @@
+{
+  "vocab": [
+    {
+      "hanzi": "校园",
+      "pinyin": "xiàoyuán",
+      "pos": "dt.",
+      "vn": "khuôn viên trường",
+      "examples": [
+        {
+          "cn": "我们学校的校园很漂亮。",
+          "pinyin": "Wǒmen xuéxiào de xiàoyuán hěn piàoliang.",
+          "vn": "Khuôn viên trường chúng tôi rất đẹp."
+        },
+        {
+          "cn": "周末很多人在校园里散步。",
+          "pinyin": "Zhōumò hěn duō rén zài xiàoyuán lǐ sànbù.",
+          "vn": "Cuối tuần nhiều người đi dạo trong khuôn viên trường."
+        },
+        {
+          "cn": "校园里有很多树和花。",
+          "pinyin": "Xiàoyuán lǐ yǒu hěn duō shù hé huā.",
+          "vn": "Trong khuôn viên trường có nhiều cây và hoa."
+        }
+      ]
+    },
+    {
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "pos": "dt.",
+      "vn": "thẻ",
+      "examples": [
+        {
+          "cn": "我忘了带公交卡。",
+          "pinyin": "Wǒ wàngle dài gōngjiāo kǎ.",
+          "vn": "Tôi quên mang thẻ xe buýt."
+        },
+        {
+          "cn": "你可以用学生卡进体育馆。",
+          "pinyin": "Nǐ kěyǐ yòng xuésheng kǎ jìn tǐyùguǎn.",
+          "vn": "Bạn có thể dùng thẻ sinh viên để vào nhà thi đấu."
+        },
+        {
+          "cn": "这张银行卡是我新办的。",
+          "pinyin": "Zhè zhāng yínháng kǎ shì wǒ xīn bàn de.",
+          "vn": "Thẻ ngân hàng này là tôi mới làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "球场",
+      "pinyin": "qiúchǎng",
+      "pos": "dt.",
+      "vn": "sân bóng",
+      "examples": [
+        {
+          "cn": "他每天下午在球场打篮球。",
+          "pinyin": "Tā měitiān xiàwǔ zài qiúchǎng dǎ lánqiú.",
+          "vn": "Mỗi chiều anh ấy chơi bóng rổ ở sân bóng."
+        },
+        {
+          "cn": "学校新建了一个足球场。",
+          "pinyin": "Xuéxiào xīn jiànle yí ge zúqiúchǎng.",
+          "vn": "Trường mới xây một sân bóng đá."
+        },
+        {
+          "cn": "周末球场上有很多人在踢球。",
+          "pinyin": "Zhōumò qiúchǎng shang yǒu hěn duō rén zài tīqiú.",
+          "vn": "Cuối tuần trên sân bóng có nhiều người đang đá bóng."
+        }
+      ]
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "pos": "giới.",
+      "vn": "để, vì",
+      "examples": [
+        {
+          "cn": "为了身体健康,他每天锻炼。",
+          "pinyin": "Wèile shēntǐ jiànkāng, tā měitiān duànliàn.",
+          "vn": "Vì sức khỏe, anh ấy luyện tập mỗi ngày."
+        },
+        {
+          "cn": "为了参加比赛,他练习了很久。",
+          "pinyin": "Wèile cānjiā bǐsài, tā liànxíle hěn jiǔ.",
+          "vn": "Để tham gia cuộc thi, anh ấy đã luyện tập rất lâu."
+        },
+        {
+          "cn": "她为了孩子放弃了工作。",
+          "pinyin": "Tā wèile háizi fàngqìle gōngzuò.",
+          "vn": "Vì con, cô ấy đã từ bỏ công việc."
+        }
+      ]
+    },
+    {
+      "hanzi": "运动会",
+      "pinyin": "yùndònghuì",
+      "pos": "dt.",
+      "vn": "hội thao, đại hội thể thao",
+      "examples": [
+        {
+          "cn": "下周学校要举行运动会。",
+          "pinyin": "Xià zhōu xuéxiào yào jǔxíng yùndònghuì.",
+          "vn": "Tuần sau trường sẽ tổ chức hội thao."
+        },
+        {
+          "cn": "我参加了学校的运动会。",
+          "pinyin": "Wǒ cānjiāle xuéxiào de yùndònghuì.",
+          "vn": "Tôi đã tham gia hội thao của trường."
+        },
+        {
+          "cn": "运动会上他得了第一名。",
+          "pinyin": "Yùndònghuì shang tā déle dì yī míng.",
+          "vn": "Trong hội thao anh ấy đã đạt giải nhất."
+        }
+      ]
+    },
+    {
+      "hanzi": "男生",
+      "pinyin": "nánshēng",
+      "pos": "dt.",
+      "vn": "nam sinh",
+      "examples": [
+        {
+          "cn": "我们班男生比女生多。",
+          "pinyin": "Wǒmen bān nánshēng bǐ nǚshēng duō.",
+          "vn": "Lớp chúng tôi nam sinh nhiều hơn nữ sinh."
+        },
+        {
+          "cn": "那个男生篮球打得很好。",
+          "pinyin": "Nàge nánshēng lánqiú dǎ de hěn hǎo.",
+          "vn": "Nam sinh đó chơi bóng rổ rất giỏi."
+        },
+        {
+          "cn": "男生们正在球场上练习。",
+          "pinyin": "Nánshēngmen zhèngzài qiúchǎng shang liànxí.",
+          "vn": "Các nam sinh đang luyện tập trên sân bóng."
+        }
+      ]
+    },
+    {
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "pos": "dgt.",
+      "vn": "luyện tập",
+      "examples": [
+        {
+          "cn": "他每天都练书法。",
+          "pinyin": "Tā měitiān dōu liàn shūfǎ.",
+          "vn": "Anh ấy ngày nào cũng luyện thư pháp."
+        },
+        {
+          "cn": "为了比赛,她每天练网球。",
+          "pinyin": "Wèile bǐsài, tā měitiān liàn wǎngqiú.",
+          "vn": "Để thi đấu, mỗi ngày cô ấy luyện quần vợt."
+        },
+        {
+          "cn": "多练几次就会了。",
+          "pinyin": "Duō liàn jǐ cì jiù huì le.",
+          "vn": "Luyện tập nhiều lần sẽ biết thôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "pos": "dgt.",
+      "vn": "tham gia",
+      "examples": [
+        {
+          "cn": "我想参加这次比赛。",
+          "pinyin": "Wǒ xiǎng cānjiā zhè cì bǐsài.",
+          "vn": "Tôi muốn tham gia cuộc thi lần này."
+        },
+        {
+          "cn": "他参加了学校的篮球队。",
+          "pinyin": "Tā cānjiāle xuéxiào de lánqiúduì.",
+          "vn": "Anh ấy đã tham gia đội bóng rổ của trường."
+        },
+        {
+          "cn": "你会参加明天的运动会吗?",
+          "pinyin": "Nǐ huì cānjiā míngtiān de yùndònghuì ma?",
+          "vn": "Bạn có tham gia hội thao ngày mai không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "pos": "dt.",
+      "vn": "quần vợt, tennis",
+      "examples": [
+        {
+          "cn": "他周末常常打网球。",
+          "pinyin": "Tā zhōumò chángcháng dǎ wǎngqiú.",
+          "vn": "Cuối tuần anh ấy thường chơi quần vợt."
+        },
+        {
+          "cn": "我想学打网球。",
+          "pinyin": "Wǒ xiǎng xué dǎ wǎngqiú.",
+          "vn": "Tôi muốn học chơi quần vợt."
+        },
+        {
+          "cn": "这个网球场今天没人用。",
+          "pinyin": "Zhège wǎngqiúchǎng jīntiān méi rén yòng.",
+          "vn": "Sân quần vợt này hôm nay không ai dùng."
+        }
+      ]
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "pos": "dt./dgt.",
+      "vn": "cuộc thi đấu; thi đấu",
+      "examples": [
+        {
+          "cn": "明天有一场足球比赛。",
+          "pinyin": "Míngtiān yǒu yì chǎng zúqiú bǐsài.",
+          "vn": "Ngày mai có một trận đấu bóng đá."
+        },
+        {
+          "cn": "我们队赢了这场比赛。",
+          "pinyin": "Wǒmen duì yíngle zhè chǎng bǐsài.",
+          "vn": "Đội chúng tôi đã thắng trận đấu này."
+        },
+        {
+          "cn": "他正在为比赛做准备。",
+          "pinyin": "Tā zhèngzài wèi bǐsài zuò zhǔnbèi.",
+          "vn": "Anh ấy đang chuẩn bị cho cuộc thi."
+        }
+      ]
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "pos": "dgt./dt.",
+      "vn": "luyện tập; bài tập",
+      "examples": [
+        {
+          "cn": "我每天练习半小时汉字。",
+          "pinyin": "Wǒ měitiān liànxí bàn xiǎoshí hànzì.",
+          "vn": "Mỗi ngày tôi luyện tập chữ Hán nửa tiếng."
+        },
+        {
+          "cn": "老师给我们布置了练习。",
+          "pinyin": "Lǎoshī gěi wǒmen bùzhìle liànxí.",
+          "vn": "Thầy giáo giao bài tập cho chúng tôi."
+        },
+        {
+          "cn": "多做练习对学习很有帮助。",
+          "pinyin": "Duō zuò liànxí duì xuéxí hěn yǒu bāngzhù.",
+          "vn": "Làm nhiều bài tập rất có ích cho việc học."
+        }
+      ]
+    },
+    {
+      "hanzi": "好多",
+      "pinyin": "hǎoduō",
+      "pos": "số.",
+      "vn": "rất nhiều",
+      "examples": [
+        {
+          "cn": "操场上有好多人在跑步。",
+          "pinyin": "Cāochǎng shang yǒu hǎoduō rén zài pǎobù.",
+          "vn": "Trên sân vận động có rất nhiều người đang chạy bộ."
+        },
+        {
+          "cn": "我好多年没见他了。",
+          "pinyin": "Wǒ hǎoduō nián méi jiàn tā le.",
+          "vn": "Tôi nhiều năm rồi không gặp anh ấy."
+        },
+        {
+          "cn": "这件事我问了好多人。",
+          "pinyin": "Zhè jiàn shì wǒ wènle hǎoduō rén.",
+          "vn": "Việc này tôi đã hỏi rất nhiều người."
+        }
+      ]
+    },
+    {
+      "hanzi": "几乎",
+      "pinyin": "jīhū",
+      "pos": "phó.",
+      "vn": "hầu như, gần như",
+      "examples": [
+        {
+          "cn": "他几乎每天都来体育馆。",
+          "pinyin": "Tā jīhū měitiān dōu lái tǐyùguǎn.",
+          "vn": "Anh ấy gần như ngày nào cũng đến nhà thi đấu."
+        },
+        {
+          "cn": "这道题几乎没人做对。",
+          "pinyin": "Zhè dào tí jīhū méi rén zuòduì.",
+          "vn": "Câu hỏi này gần như không ai làm đúng."
+        },
+        {
+          "cn": "我几乎忘了今天是他的生日。",
+          "pinyin": "Wǒ jīhū wàngle jīntiān shì tā de shēngrì.",
+          "vn": "Tôi suýt quên hôm nay là sinh nhật của anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "只是",
+      "pinyin": "zhǐshì",
+      "pos": "phó.",
+      "vn": "chỉ là, chỉ",
+      "examples": [
+        {
+          "cn": "我只是随便问问。",
+          "pinyin": "Wǒ zhǐshì suíbiàn wènwen.",
+          "vn": "Tôi chỉ là hỏi thử thôi."
+        },
+        {
+          "cn": "他只是有点儿紧张,没别的问题。",
+          "pinyin": "Tā zhǐshì yǒudiǎnr jǐnzhāng, méi bié de wèntí.",
+          "vn": "Anh ấy chỉ là hơi căng thẳng thôi, không có vấn đề gì khác."
+        },
+        {
+          "cn": "这只是第一次比赛,别太担心。",
+          "pinyin": "Zhè zhǐshì dì yī cì bǐsài, bié tài dānxīn.",
+          "vn": "Đây chỉ là lần thi đấu đầu tiên thôi, đừng quá lo lắng."
+        }
+      ]
+    },
+    {
+      "hanzi": "啤酒",
+      "pinyin": "píjiǔ",
+      "pos": "dt.",
+      "vn": "bia",
+      "examples": [
+        {
+          "cn": "他下班后喜欢喝一杯啤酒。",
+          "pinyin": "Tā xiàbān hòu xǐhuan hē yì bēi píjiǔ.",
+          "vn": "Sau khi tan làm anh ấy thích uống một cốc bia."
+        },
+        {
+          "cn": "这家店的啤酒很有名。",
+          "pinyin": "Zhè jiā diàn de píjiǔ hěn yǒumíng.",
+          "vn": "Bia của quán này rất nổi tiếng."
+        },
+        {
+          "cn": "我们比赛赢了,一起喝啤酒庆祝吧。",
+          "pinyin": "Wǒmen bǐsài yíngle, yìqǐ hē píjiǔ qìngzhù ba.",
+          "vn": "Chúng ta đã thắng trận rồi, cùng uống bia ăn mừng nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": "lượng.",
+      "vn": "lần, việc (dùng cho sự việc)",
+      "examples": [
+        {
+          "cn": "这件事我已经说了好几回了。",
+          "pinyin": "Zhè jiàn shì wǒ yǐjīng shuōle hǎo jǐ huí le.",
+          "vn": "Việc này tôi đã nói mấy lần rồi."
+        },
+        {
+          "cn": "我去过那儿一回。",
+          "pinyin": "Wǒ qùguo nàr yì huí.",
+          "vn": "Tôi đã đến đó một lần."
+        },
+        {
+          "cn": "这回比赛我们一定要赢。",
+          "pinyin": "Zhè huí bǐsài wǒmen yídìng yào yíng.",
+          "vn": "Lần thi đấu này chúng ta nhất định phải thắng."
+        }
+      ]
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": "tt.",
+      "vn": "căng thẳng, hồi hộp",
+      "examples": [
+        {
+          "cn": "比赛前他特别紧张。",
+          "pinyin": "Bǐsài qián tā tèbié jǐnzhāng.",
+          "vn": "Trước trận đấu anh ấy rất căng thẳng."
+        },
+        {
+          "cn": "别紧张,你一定可以的。",
+          "pinyin": "Bié jǐnzhāng, nǐ yídìng kěyǐ de.",
+          "vn": "Đừng căng thẳng, bạn chắc chắn làm được."
+        },
+        {
+          "cn": "最近工作太紧张了,我需要休息。",
+          "pinyin": "Zuìjìn gōngzuò tài jǐnzhāng le, wǒ xūyào xiūxi.",
+          "vn": "Dạo này công việc quá căng thẳng, tôi cần nghỉ ngơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "pos": "tt.",
+      "vn": "chủ yếu",
+      "examples": [
+        {
+          "cn": "这次比赛主要是为了锻炼身体。",
+          "pinyin": "Zhè cì bǐsài zhǔyào shì wèile duànliàn shēntǐ.",
+          "vn": "Cuộc thi lần này chủ yếu là để rèn luyện sức khỏe."
+        },
+        {
+          "cn": "他的主要工作是教学生打网球。",
+          "pinyin": "Tā de zhǔyào gōngzuò shì jiāo xuésheng dǎ wǎngqiú.",
+          "vn": "Công việc chủ yếu của anh ấy là dạy học sinh chơi quần vợt."
+        },
+        {
+          "cn": "失败的主要原因是练习太少。",
+          "pinyin": "Shībài de zhǔyào yuányīn shì liànxí tài shǎo.",
+          "vn": "Nguyên nhân chủ yếu của thất bại là luyện tập quá ít."
+        }
+      ]
+    },
+    {
+      "hanzi": "受到",
+      "pinyin": "shòudào",
+      "pos": "dgt.",
+      "vn": "chịu, bị (tác động)",
+      "examples": [
+        {
+          "cn": "他的表演受到了大家的欢迎。",
+          "pinyin": "Tā de biǎoyǎn shòudàole dàjiā de huānyíng.",
+          "vn": "Màn biểu diễn của anh ấy được mọi người yêu thích."
+        },
+        {
+          "cn": "他在比赛中受到了很大的影响。",
+          "pinyin": "Tā zài bǐsài zhōng shòudàole hěn dà de yǐngxiǎng.",
+          "vn": "Anh ấy đã chịu ảnh hưởng rất lớn trong trận đấu."
+        },
+        {
+          "cn": "这位运动员受到了很多人的关心。",
+          "pinyin": "Zhè wèi yùndòngyuán shòudàole hěn duō rén de guānxīn.",
+          "vn": "Vận động viên này nhận được sự quan tâm của rất nhiều người."
+        }
+      ]
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "pos": "dt./dgt.",
+      "vn": "ảnh hưởng",
+      "examples": [
+        {
+          "cn": "天气对比赛的影响很大。",
+          "pinyin": "Tiānqì duì bǐsài de yǐngxiǎng hěn dà.",
+          "vn": "Thời tiết ảnh hưởng rất lớn đến trận đấu."
+        },
+        {
+          "cn": "别让这件事影响你的心情。",
+          "pinyin": "Bié ràng zhè jiàn shì yǐngxiǎng nǐ de xīnqíng.",
+          "vn": "Đừng để việc này ảnh hưởng tới tâm trạng của bạn."
+        },
+        {
+          "cn": "他从小受到父亲的影响,喜欢体育。",
+          "pinyin": "Tā cóngxiǎo shòudào fùqīn de yǐngxiǎng, xǐhuan tǐyù.",
+          "vn": "Anh ấy từ nhỏ chịu ảnh hưởng của bố nên thích thể thao."
+        }
+      ]
+    },
+    {
+      "hanzi": "得分",
+      "pinyin": "défēn",
+      "pos": "dgt./dt.",
+      "vn": "ghi điểm; điểm số",
+      "examples": [
+        {
+          "cn": "他在比赛中得分最多。",
+          "pinyin": "Tā zài bǐsài zhōng défēn zuì duō.",
+          "vn": "Anh ấy ghi điểm nhiều nhất trong trận đấu."
+        },
+        {
+          "cn": "最后一分钟他得分了。",
+          "pinyin": "Zuìhòu yì fēnzhōng tā défēn le.",
+          "vn": "Ở phút cuối cùng anh ấy đã ghi điểm."
+        },
+        {
+          "cn": "这场比赛的得分很接近。",
+          "pinyin": "Zhè chǎng bǐsài de défēn hěn jiējìn.",
+          "vn": "Điểm số của trận đấu này rất sít sao."
+        }
+      ]
+    },
+    {
+      "hanzi": "体育",
+      "pinyin": "tǐyù",
+      "pos": "dt.",
+      "vn": "thể thao",
+      "examples": [
+        {
+          "cn": "他从小就很喜欢体育。",
+          "pinyin": "Tā cóngxiǎo jiù hěn xǐhuan tǐyù.",
+          "vn": "Anh ấy từ nhỏ đã rất thích thể thao."
+        },
+        {
+          "cn": "今天下午有体育课。",
+          "pinyin": "Jīntiān xiàwǔ yǒu tǐyù kè.",
+          "vn": "Chiều nay có tiết thể dục."
+        },
+        {
+          "cn": "多参加体育活动对身体好。",
+          "pinyin": "Duō cānjiā tǐyù huódòng duì shēntǐ hǎo.",
+          "vn": "Tham gia nhiều hoạt động thể thao tốt cho sức khỏe."
+        }
+      ]
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "pos": "dt.",
+      "vn": "thế giới",
+      "examples": [
+        {
+          "cn": "他是世界有名的运动员。",
+          "pinyin": "Tā shì shìjiè yǒumíng de yùndòngyuán.",
+          "vn": "Anh ấy là vận động viên nổi tiếng thế giới."
+        },
+        {
+          "cn": "这是世界上最大的体育馆。",
+          "pinyin": "Zhè shì shìjiè shàng zuì dà de tǐyùguǎn.",
+          "vn": "Đây là nhà thi đấu lớn nhất thế giới."
+        },
+        {
+          "cn": "他想去世界各地旅游。",
+          "pinyin": "Tā xiǎng qù shìjiè gèdì lǚyóu.",
+          "vn": "Anh ấy muốn đi du lịch khắp nơi trên thế giới."
+        }
+      ]
+    },
+    {
+      "hanzi": "运动员",
+      "pinyin": "yùndòngyuán",
+      "pos": "dt.",
+      "vn": "vận động viên",
+      "examples": [
+        {
+          "cn": "他是一名专业运动员。",
+          "pinyin": "Tā shì yì míng zhuānyè yùndòngyuán.",
+          "vn": "Anh ấy là một vận động viên chuyên nghiệp."
+        },
+        {
+          "cn": "这位运动员拿了金牌。",
+          "pinyin": "Zhè wèi yùndòngyuán nále jīnpái.",
+          "vn": "Vận động viên này đã giành huy chương vàng."
+        },
+        {
+          "cn": "运动员们每天都要刻苦训练。",
+          "pinyin": "Yùndòngyuánmen měitiān dōu yào kèkǔ xùnliàn.",
+          "vn": "Các vận động viên ngày nào cũng phải khổ luyện."
+        }
+      ]
+    },
+    {
+      "hanzi": "得到",
+      "pinyin": "dédào",
+      "pos": "dgt.",
+      "vn": "nhận được, đạt được",
+      "examples": [
+        {
+          "cn": "他得到了老师的表扬。",
+          "pinyin": "Tā dédàole lǎoshī de biǎoyáng.",
+          "vn": "Anh ấy được thầy giáo khen ngợi."
+        },
+        {
+          "cn": "这个消息得到了大家的关注。",
+          "pinyin": "Zhège xiāoxi dédàole dàjiā de guānzhù.",
+          "vn": "Tin này đã nhận được sự quan tâm của mọi người."
+        },
+        {
+          "cn": "经过努力,他终于得到了想要的成绩。",
+          "pinyin": "Jīngguò nǔlì, tā zhōngyú dédàole xiǎngyào de chéngjì.",
+          "vn": "Qua nỗ lực, cuối cùng anh ấy đã đạt được thành tích mong muốn."
+        }
+      ]
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "pos": "dt.",
+      "vn": "thành tích, kết quả",
+      "examples": [
+        {
+          "cn": "他这次考试的成绩很好。",
+          "pinyin": "Tā zhè cì kǎoshì de chéngjì hěn hǎo.",
+          "vn": "Kết quả thi lần này của anh ấy rất tốt."
+        },
+        {
+          "cn": "这位运动员取得了很好的成绩。",
+          "pinyin": "Zhè wèi yùndòngyuán qǔdéle hěn hǎo de chéngjì.",
+          "vn": "Vận động viên này đã đạt được thành tích rất tốt."
+        },
+        {
+          "cn": "努力练习才能提高成绩。",
+          "pinyin": "Nǔlì liànxí cái néng tígāo chéngjì.",
+          "vn": "Chăm chỉ luyện tập mới có thể nâng cao thành tích."
+        }
+      ]
+    },
+    {
+      "hanzi": "奥运会",
+      "pinyin": "Àoyùnhuì",
+      "pos": "danh từ riêng",
+      "vn": "Thế vận hội Olympic",
+      "examples": [
+        {
+          "cn": "奥运会每四年举行一次。",
+          "pinyin": "Àoyùnhuì měi sì nián jǔxíng yí cì.",
+          "vn": "Thế vận hội Olympic được tổ chức bốn năm một lần."
+        },
+        {
+          "cn": "他梦想有一天能参加奥运会。",
+          "pinyin": "Tā mèngxiǎng yǒu yì tiān néng cānjiā Àoyùnhuì.",
+          "vn": "Anh ấy mơ ước một ngày nào đó có thể tham gia Olympic."
+        },
+        {
+          "cn": "这位运动员在奥运会上得了金牌。",
+          "pinyin": "Zhè wèi yùndòngyuán zài Àoyùnhuì shang déle jīnpái.",
+          "vn": "Vận động viên này đã giành huy chương vàng tại Olympic."
+        }
+      ]
+    },
+    {
+      "hanzi": "刘长春",
+      "pinyin": "Liú Chángchūn",
+      "pos": "danh từ riêng",
+      "vn": "Lưu Trường Xuân (tên người)",
+      "examples": [
+        {
+          "cn": "刘长春是中国第一位参加奥运会的运动员。",
+          "pinyin": "Liú Chángchūn shì Zhōngguó dì yī wèi cānjiā Àoyùnhuì de yùndòngyuán.",
+          "vn": "Lưu Trường Xuân là vận động viên đầu tiên của Trung Quốc tham gia Olympic."
+        },
+        {
+          "cn": "很多人都知道刘长春的故事。",
+          "pinyin": "Hěn duō rén dōu zhīdào Liú Chángchūn de gùshi.",
+          "vn": "Nhiều người đều biết câu chuyện về Lưu Trường Xuân."
+        },
+        {
+          "cn": "老师在课上给我们讲了刘长春的事迹。",
+          "pinyin": "Lǎoshī zài kè shang gěi wǒmen jiǎngle Liú Chángchūn de shìjì.",
+          "vn": "Thầy giáo trong giờ học đã kể cho chúng tôi nghe về sự tích của Lưu Trường Xuân."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "目的复句 \"为了……，……\" (Câu phức mục đích)",
+      "explanation_vn": "Trong câu phức mục đích \"为了……，……\", mệnh đề đứng sau \"为了\" nêu rõ mục đích, còn mệnh đề còn lại nêu hành động được thực hiện để đạt được mục đích đó. Công thức: 为了 + mục đích, CN + việc làm để đạt mục đích. Lưu ý: 为了 thường đứng đầu câu hoặc đứng sau chủ ngữ; vế mục đích không dùng 了/过; 因为 dùng để nêu nguyên nhân, khác với 为了 nêu mục đích.",
+      "examples": [
+        {
+          "cn": "听说为了准备运动会，你们几个男生每天都练球。",
+          "pinyin": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ gè nánshēng měitiān dōu liàn qiú.",
+          "vn": "Nghe nói để chuẩn bị cho hội thao, mấy bạn nam các em ngày nào cũng tập bóng."
+        },
+        {
+          "cn": "为了考上大学，她每天努力学习。",
+          "pinyin": "Wèile kǎoshàng dàxué, tā měitiān nǔlì xuéxí.",
+          "vn": "Để đỗ đại học, cô ấy ngày nào cũng học tập chăm chỉ."
+        },
+        {
+          "cn": "为了早点儿到家，我打算坐飞机回去。",
+          "pinyin": "Wèile zǎodiǎnr dào jiā, wǒ dǎsuàn zuò fēijī huíqù.",
+          "vn": "Để về nhà sớm hơn, tôi định đi máy bay về."
+        }
+      ]
+    },
+    {
+      "title": "可能补语 (Bổ ngữ khả năng)",
+      "explanation_vn": "Chèn \"得\" hoặc \"不\" vào giữa động từ và bổ ngữ kết quả hoặc bổ ngữ xu hướng để tạo thành bổ ngữ khả năng, biểu thị điều kiện có cho phép thực hiện được kết quả hoặc xu hướng đó hay không. Dạng khẳng định là \"Động từ + 得 + Bổ ngữ\", dạng phủ định là \"Động từ + 不 + Bổ ngữ\", dạng nghi vấn là \"Động từ + 得 + Bổ ngữ + Động từ + 不 + Bổ ngữ\" hoặc \"Động từ + 得 + Bổ ngữ + 吗\". Công thức: khẳng định: ĐT+得+BN kết quả/xu hướng; phủ định: ĐT+不+BN; hỏi: ĐT+得+BN+ĐT+不+BN?/ĐT+得+BN+吗？ Lưu ý: chèn 得 hoặc 不 vào giữa động từ và bổ ngữ kết quả/xu hướng để nói điều kiện có cho phép đạt được kết quả đó hay không; 不 trong bổ ngữ khả năng đọc thanh nhẹ; tân ngữ có thể đứng sau bổ ngữ hoặc đưa lên đầu câu; 看懂了 chỉ kết quả đã đạt được, còn 看得懂 chỉ khả năng hiểu.",
+      "examples": [
+        {
+          "cn": "打不好没关系。",
+          "pinyin": "Dǎ bù hǎo méi guānxi.",
+          "vn": "Chơi không giỏi cũng không sao."
+        },
+        {
+          "cn": "这本书你看得懂看不懂？",
+          "pinyin": "Zhè běn shū nǐ kàn de dǒng kàn bù dǒng?",
+          "vn": "Cuốn sách này bạn có hiểu không?"
+        },
+        {
+          "cn": "你只有一个星期的时间，学得会游泳吗？",
+          "pinyin": "Nǐ zhǐyǒu yí gè xīngqī de shíjiān, xué de huì yóuyǒng ma?",
+          "vn": "Bạn chỉ có một tuần, học bơi có kịp không?"
+        },
+        {
+          "cn": "字太小了，我看不清楚。",
+          "pinyin": "Zì tài xiǎo le, wǒ kàn bu qīngchu.",
+          "vn": "Chữ nhỏ quá, mình nhìn không rõ."
+        }
+      ]
+    },
+    {
+      "title": "固定格式 \"越A越B\" (Cấu trúc cố định \"越A越B\")",
+      "explanation_vn": "Trong câu theo cấu trúc cố định \"越A越B\", A và B đều có thể là cụm động từ hoặc cụm tính từ, hoặc một bên là cụm động từ còn bên kia là cụm tính từ, biểu thị B thay đổi theo sự thay đổi của A. Công thức: CN + 越 + A + 越 + B → \"càng... càng...\". Lưu ý: nếu khác chủ ngữ, đặt chủ ngữ về sau trước 越 thứ hai; không thêm 很/非常/更 sau 越; xem 越来越 ở bài 6 để đối chiếu (越来越 chỉ thay đổi theo thời gian, còn 越A越B chỉ B thay đổi theo A).",
+      "examples": [
+        {
+          "cn": "今天的足球比赛我越看越着急。",
+          "pinyin": "Jīntiān de zúqiú bǐsài wǒ yuè kàn yuè zháojí.",
+          "vn": "Trận bóng đá hôm nay tôi càng xem càng sốt ruột."
+        },
+        {
+          "cn": "妈妈越说，他越不高兴。",
+          "pinyin": "Māma yuè shuō, tā yuè bù gāoxìng.",
+          "vn": "Mẹ càng nói, anh ấy càng không vui."
+        },
+        {
+          "cn": "我想认识中国朋友，越多越好。",
+          "pinyin": "Wǒ xiǎng rènshi Zhōngguó péngyou, yuè duō yuè hǎo.",
+          "vn": "Tôi muốn quen bạn Trung Quốc, càng nhiều càng tốt."
+        },
+        {
+          "cn": "汉语越学越有意思。",
+          "pinyin": "Hànyǔ yuè xué yuè yǒu yìsi.",
+          "vn": "Tiếng Trung càng học càng thú vị."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "家月，对不起，我昨天忘了还你校园卡了。",
+          "pinyin": "Jiāyuè, duìbuqǐ, wǒ zuótiān wàngle huán nǐ xiàoyuánkǎ le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "没关系。你怎么这么快就过来了？",
+          "pinyin": "Méi guānxi. Nǐ zěnme zhème kuài jiù guòlái le?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "我正在球场打球呢，接了你的电话就跑过来了。",
+          "pinyin": "Wǒ zhèngzài qiúchǎng dǎqiú ne, jiēle nǐ de diànhuà jiù pǎo guòlái le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "听说为了准备运动会，你们几个男生每天都练球。",
+          "pinyin": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ gè nánshēng měitiān dōu liàn qiú."
+        },
+        {
+          "speaker": "李文",
+          "cn": "是啊！你打算参加运动会吗？",
+          "pinyin": "Shì a! Nǐ dǎsuàn cānjiā yùndònghuì ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我想参加网球比赛，最近一直在练习。",
+          "pinyin": "Wǒ xiǎng cānjiā wǎngqiú bǐsài, zuìjìn yìzhí zài liànxí."
+        },
+        {
+          "speaker": "李文",
+          "cn": "好，到时候我去看你的比赛。",
+          "pinyin": "Hǎo, dào shíhou wǒ qù kàn nǐ de bǐsài."
+        }
+      ],
+      "translation_vn": "Lý Văn: Gia Nguyệt, xin lỗi, hôm qua mình quên trả thẻ khuôn viên trường cho bạn rồi.\nBạch Gia Nguyệt: Không sao. Sao bạn đến nhanh vậy?\nLý Văn: Mình đang đánh bóng ở sân thì nhận được điện thoại của bạn nên chạy ngay tới.\nBạch Gia Nguyệt: Nghe nói để chuẩn bị cho hội thao, mấy bạn nam các cậu ngày nào cũng luyện bóng.\nLý Văn: Đúng vậy! Bạn định tham gia hội thao à?\nBạch Gia Nguyệt: Mình muốn tham gia thi đấu quần vợt, gần đây vẫn đang luyện tập.\nLý Văn: Được, đến lúc đó mình sẽ đi xem trận đấu của bạn.",
+      "audio_dialogue": "9-1.mp3",
+      "audio_vocab": "9-2.mp3",
+      "questions": [
+        {
+          "q_cn": "李文为什么跑过来找家月？",
+          "q_vn": "Vì sao Lý Văn chạy đến gặp Gia Nguyệt?",
+          "a_cn": "因为他昨天忘了还家月校园卡，接到电话后就从球场跑过来了。",
+          "a_vn": "Vì hôm qua anh quên trả thẻ khuôn viên trường cho Gia Nguyệt, nhận được điện thoại liền chạy từ sân bóng tới."
+        },
+        {
+          "q_cn": "男生们每天练球是为了什么？",
+          "q_vn": "Các bạn nam luyện bóng mỗi ngày để làm gì?",
+          "a_cn": "是为了准备运动会。",
+          "a_vn": "Là để chuẩn bị cho hội thao."
+        },
+        {
+          "q_cn": "家月打算参加什么比赛？",
+          "q_vn": "Gia Nguyệt định tham gia môn thi đấu gì?",
+          "a_cn": "她想参加网球比赛，最近一直在练习。",
+          "a_vn": "Cô muốn tham gia thi đấu quần vợt, gần đây vẫn đang luyện tập."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "家月，你跟我们一起打羽毛球吧？",
+          "pinyin": "Jiāyuè, nǐ gēn wǒmen yìqǐ dǎ yǔmáoqiú ba?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我好多年没打羽毛球了，几乎忘了怎么打了。",
+          "pinyin": "Wǒ hǎoduō nián méi dǎ yǔmáoqiú le, jīhū wàngle zěnme dǎ le."
+        },
+        {
+          "speaker": "李文",
+          "cn": "不是比赛，打不好没关系。",
+          "pinyin": "Bú shì bǐsài, dǎ bù hǎo méi guānxi."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "这么多同学一起打，如果总是接不住球，就太不好意思了。",
+          "pinyin": "Zhème duō tóngxué yìqǐ dǎ, rúguǒ zǒngshì jiē bú zhù qiú, jiù tài bù hǎoyìsi le."
+        },
+        {
+          "speaker": "李文",
+          "cn": "你想得太多了！大家打球只是为了锻炼身体。",
+          "pinyin": "Nǐ xiǎng de tài duō le! Dàjiā dǎqiú zhǐshì wèile duànliàn shēntǐ."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我先自己练练吧，下周再跟你们一起打。",
+          "pinyin": "Wǒ xiān zìjǐ liàn liàn ba, xiàzhōu zài gēn nǐmen yìqǐ dǎ."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我在教天中打羽毛球，你可以过来跟我们一起练。",
+          "pinyin": "Wǒ zài jiāo Tiānzhōng dǎ yǔmáoqiú, nǐ kěyǐ guòlái gēn wǒmen yìqǐ liàn."
+        }
+      ],
+      "translation_vn": "Lý Văn: Gia Nguyệt, bạn chơi cầu lông cùng bọn mình nhé?\nBạch Gia Nguyệt: Mình đã nhiều năm không chơi cầu lông rồi, gần như quên mất cách chơi rồi.\nLý Văn: Không phải thi đấu đâu, chơi không giỏi cũng không sao.\nBạch Gia Nguyệt: Nhiều bạn cùng chơi với nhau như vậy, nếu mình cứ đỡ không được bóng thì ngại lắm.\nLý Văn: Bạn nghĩ nhiều quá rồi! Mọi người chơi bóng chỉ là để rèn luyện sức khỏe thôi.\nBạch Gia Nguyệt: Mình tự luyện tập một mình trước đã, tuần sau sẽ chơi cùng các bạn.\nLý Văn: Mình đang dạy Thiên Trung chơi cầu lông, bạn có thể qua luyện tập cùng chúng mình.",
+      "audio_dialogue": "9-3.mp3",
+      "audio_vocab": "9-4.mp3",
+      "questions": [
+        {
+          "q_cn": "家月为什么不想马上跟大家一起打羽毛球？",
+          "q_vn": "Vì sao Gia Nguyệt không muốn chơi cầu lông ngay cùng mọi người?",
+          "a_cn": "因为她好多年没打羽毛球了，怕总是接不住球，不好意思。",
+          "a_vn": "Vì cô đã nhiều năm không chơi cầu lông, sợ cứ đỡ không được bóng sẽ ngại."
+        },
+        {
+          "q_cn": "李文说大家打球的目的是什么？",
+          "q_vn": "Lý Văn nói mục đích mọi người chơi bóng là gì?",
+          "a_cn": "大家打球只是为了锻炼身体，不是比赛。",
+          "a_vn": "Mọi người chơi bóng chỉ là để rèn luyện sức khỏe, không phải thi đấu."
+        },
+        {
+          "q_cn": "家月打算先做什么，再跟大家一起打？",
+          "q_vn": "Gia Nguyệt định làm gì trước, rồi mới chơi cùng mọi người?",
+          "a_cn": "她打算先自己练练，下周再跟大家一起打。",
+          "a_vn": "Cô định tự luyện tập một mình trước, tuần sau mới chơi cùng mọi người."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "足球比赛已经开始了，快过来看吧！",
+          "pinyin": "Zúqiú bǐsài yǐjīng kāishǐ le, kuài guòlái kàn ba!"
+        },
+        {
+          "speaker": "李文",
+          "cn": "你们先看，冰箱里有啤酒和饮料，我去拿一下。",
+          "pinyin": "Nǐmen xiān kàn, bīngxiāng li yǒu píjiǔ hé yǐnliào, wǒ qù ná yíxià."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "今天怎么回事？总是踢不进去！",
+          "pinyin": "Jīntiān zěnme huí shì? Zǒngshì tī bú jìnqù!"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "几个老球员生病了，新球员第一次参加这么重要的比赛，太紧张了。",
+          "pinyin": "Jǐ gè lǎo qiúyuán shēngbìng le, xīn qiúyuán dì-yī cì cānjiā zhème zhòngyào de bǐsài, tài jǐnzhāng le."
+        },
+        {
+          "speaker": "李文",
+          "cn": "是啊，主要的球员没参加比赛，所以大家也都受到影响了。",
+          "pinyin": "Shì a, zhǔyào de qiúyuán méi cānjiā bǐsài, suǒyǐ dàjiā yě dōu shòudào yǐngxiǎng le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "越看越着急。我不看了，你们告诉我得分吧。",
+          "pinyin": "Yuè kàn yuè zháojí. Wǒ bú kàn le, nǐmen gàosù wǒ défēn ba."
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Trận bóng đá đã bắt đầu rồi, mau lại xem đi!\nLý Văn: Các bạn xem trước đi, trong tủ lạnh có bia và nước giải khát, mình đi lấy một chút.\nBạch Gia Nguyệt: Hôm nay là chuyện gì vậy? Cứ sút mãi không vào!\nTrần Thiên Trung: Mấy cầu thủ kỳ cựu bị ốm rồi, cầu thủ mới lần đầu tham gia trận đấu quan trọng thế này nên căng thẳng quá.\nLý Văn: Đúng vậy, cầu thủ chủ lực không tham gia thi đấu, nên mọi người cũng đều bị ảnh hưởng.\nBạch Gia Nguyệt: Càng xem càng sốt ruột. Mình không xem nữa, các bạn cứ báo điểm số cho mình nhé.",
+      "audio_dialogue": "9-5.mp3",
+      "audio_vocab": "9-6.mp3",
+      "questions": [
+        {
+          "q_cn": "今天足球比赛踢得怎么样？",
+          "q_vn": "Trận bóng đá hôm nay đá như thế nào?",
+          "a_cn": "踢得不好，总是踢不进去。",
+          "a_vn": "Đá không tốt, cứ sút mãi mà không vào."
+        },
+        {
+          "q_cn": "为什么今天的比赛受到了影响？",
+          "q_vn": "Vì sao trận đấu hôm nay bị ảnh hưởng?",
+          "a_cn": "因为几个老球员生病了，新球员第一次参加重要比赛太紧张，主要球员没参加比赛。",
+          "a_vn": "Vì mấy cầu thủ kỳ cựu bị ốm, cầu thủ mới lần đầu tham gia trận đấu quan trọng nên quá căng thẳng, cầu thủ chủ lực không tham gia thi đấu."
+        },
+        {
+          "q_cn": "家月最后决定怎么做？",
+          "q_vn": "Cuối cùng Gia Nguyệt quyết định làm gì?",
+          "a_cn": "她不看了，让大家告诉她得分。",
+          "a_vn": "Cô không xem nữa, bảo mọi người báo điểm số cho cô."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我喜欢看体育比赛，最爱看的就是奥运会。",
+          "pinyin": "Wǒ xǐhuan kàn tǐyù bǐsài, zuì ài kàn de jiùshì Àoyùnhuì."
+        },
+        {
+          "speaker": "",
+          "cn": "奥运会是世界上影响最大的体育比赛。",
+          "pinyin": "Àoyùnhuì shì shìjiè shang yǐngxiǎng zuì dà de tǐyù bǐsài."
+        },
+        {
+          "speaker": "",
+          "cn": "从1896年到2024年，每次奥运会都有非常多的运动员参加。",
+          "pinyin": "Cóng yī bā jiǔ liù nián dào èr líng èr sì nián, měi cì Àoyùnhuì dōu yǒu fēicháng duō de yùndòngyuán cānjiā."
+        },
+        {
+          "speaker": "",
+          "cn": "第一位参加奥运会的中国运动员是刘长春，他1932年参加了100米和200米短跑比赛。",
+          "pinyin": "Dì-yī wèi cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán shì Liú Chángchūn, tā yī jiǔ sān èr nián cānjiāle yìbǎi mǐ hé èrbǎi mǐ duǎnpǎo bǐsài."
+        },
+        {
+          "speaker": "",
+          "cn": "虽然他没有得到好成绩，但是他让世界认识了中国。",
+          "pinyin": "Suīrán tā méiyǒu dédào hǎo chéngjì, dànshì tā ràng shìjiè rènshile Zhōngguó."
+        }
+      ],
+      "translation_vn": "Tôi thích xem các cuộc thi đấu thể thao, thích xem nhất là Thế vận hội Olympic. Olympic là cuộc thi đấu thể thao có ảnh hưởng lớn nhất trên thế giới. Từ năm 1896 đến năm 2024, mỗi kỳ Olympic đều có rất nhiều vận động viên tham gia. Vận động viên Trung Quốc đầu tiên tham gia Olympic là Lưu Trường Xuân, năm 1932 ông đã tham gia các nội dung chạy nước rút 100 mét và 200 mét. Tuy ông không đạt được thành tích tốt, nhưng ông đã giúp thế giới biết đến Trung Quốc.",
+      "audio_dialogue": "9-7.mp3",
+      "audio_vocab": "9-8.mp3",
+      "questions": [
+        {
+          "q_cn": "作者最爱看的体育比赛是什么？",
+          "q_vn": "Cuộc thi đấu thể thao mà tác giả thích xem nhất là gì?",
+          "a_cn": "是奥运会。",
+          "a_vn": "Là Thế vận hội Olympic."
+        },
+        {
+          "q_cn": "第一位参加奥运会的中国运动员是谁？他参加了什么比赛？",
+          "q_vn": "Vận động viên Trung Quốc đầu tiên tham gia Olympic là ai? Ông tham gia nội dung thi đấu nào?",
+          "a_cn": "是刘长春，他1932年参加了100米和200米短跑比赛。",
+          "a_vn": "Là Lưu Trường Xuân, năm 1932 ông tham gia nội dung chạy nước rút 100 mét và 200 mét."
+        },
+        {
+          "q_cn": "刘长春虽然没有得到好成绩，但是他做了什么？",
+          "q_vn": "Tuy Lưu Trường Xuân không đạt thành tích tốt, nhưng ông đã làm được điều gì?",
+          "a_cn": "他让世界认识了中国。",
+          "a_vn": "Ông đã giúp thế giới biết đến Trung Quốc."
+        }
+      ]
+    }
+  ]
+}

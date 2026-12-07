@@ -1,0 +1,928 @@
+{
+  "vocab": [
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "pos": "dgt.",
+      "vn": "nghĩ rằng, cho rằng (nhưng thực tế không phải vậy)",
+      "examples": [
+        {
+          "cn": "我以为你不来了。",
+          "pinyin": "Wǒ yǐwéi nǐ bù lái le.",
+          "vn": "Tôi cứ tưởng bạn không đến nữa."
+        },
+        {
+          "cn": "我以为今天是星期五，原来是星期四。",
+          "pinyin": "Wǒ yǐwéi jīntiān shì xīngqīwǔ, yuánlái shì xīngqīsì.",
+          "vn": "Tôi tưởng hôm nay là thứ Sáu, hóa ra là thứ Năm."
+        },
+        {
+          "cn": "他以为我生气了，其实我没有。",
+          "pinyin": "Tā yǐwéi wǒ shēngqì le, qíshí wǒ méiyǒu.",
+          "vn": "Anh ấy tưởng tôi giận, thực ra thì không."
+        }
+      ]
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "pos": "dgt.",
+      "vn": "giống",
+      "examples": [
+        {
+          "cn": "你长得很像你妈妈。",
+          "pinyin": "Nǐ zhǎng de hěn xiàng nǐ māma.",
+          "vn": "Bạn trông rất giống mẹ bạn."
+        },
+        {
+          "cn": "这朵云像一只小狗。",
+          "pinyin": "Zhè duǒ yún xiàng yì zhī xiǎo gǒu.",
+          "vn": "Đám mây này giống như một chú chó con."
+        },
+        {
+          "cn": "他说话的样子像老师。",
+          "pinyin": "Tā shuōhuà de yàngzi xiàng lǎoshī.",
+          "vn": "Cách anh ấy nói chuyện giống như giáo viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "zhǎng",
+      "pos": "dgt.",
+      "vn": "lớn lên, phát triển",
+      "examples": [
+        {
+          "cn": "孩子长得真快。",
+          "pinyin": "Háizi zhǎng de zhēn kuài.",
+          "vn": "Trẻ con lớn thật nhanh."
+        },
+        {
+          "cn": "他在北京长大。",
+          "pinyin": "Tā zài Běijīng zhǎngdà.",
+          "vn": "Anh ấy lớn lên ở Bắc Kinh."
+        },
+        {
+          "cn": "这棵树长得很高了。",
+          "pinyin": "Zhè kē shù zhǎng de hěn gāo le.",
+          "vn": "Cái cây này đã lớn rất cao rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "身高",
+      "pinyin": "shēngāo",
+      "pos": "dt.",
+      "vn": "chiều cao",
+      "examples": [
+        {
+          "cn": "你的身高是多少？",
+          "pinyin": "Nǐ de shēngāo shì duōshao?",
+          "vn": "Chiều cao của bạn là bao nhiêu?"
+        },
+        {
+          "cn": "他身高一米八，是我们班最高的。",
+          "pinyin": "Tā shēngāo yì mǐ bā, shì wǒmen bān zuì gāo de.",
+          "vn": "Anh ấy cao 1m8, là người cao nhất lớp chúng tôi."
+        },
+        {
+          "cn": "这个工作对身高有要求。",
+          "pinyin": "Zhège gōngzuò duì shēngāo yǒu yāoqiú.",
+          "vn": "Công việc này có yêu cầu về chiều cao."
+        }
+      ]
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "pos": "lượng.",
+      "vn": "mét",
+      "examples": [
+        {
+          "cn": "这条路有一百米长。",
+          "pinyin": "Zhè tiáo lù yǒu yì bǎi mǐ cháng.",
+          "vn": "Con đường này dài một trăm mét."
+        },
+        {
+          "cn": "他跑一百米只用了十二秒。",
+          "pinyin": "Tā pǎo yìbǎi mǐ zhǐ yòng le shí'èr miǎo.",
+          "vn": "Anh ấy chạy một trăm mét chỉ mất mười hai giây."
+        },
+        {
+          "cn": "我家离学校大概五百米。",
+          "pinyin": "Wǒ jiā lí xuéxiào dàgài wǔ bǎi mǐ.",
+          "vn": "Nhà tôi cách trường khoảng năm trăm mét."
+        }
+      ]
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "pos": "tt.",
+      "vn": "gầy",
+      "examples": [
+        {
+          "cn": "你最近怎么瘦了这么多？",
+          "pinyin": "Nǐ zuìjìn zěnme shòu le zhème duō?",
+          "vn": "Sao dạo này bạn gầy đi nhiều vậy?"
+        },
+        {
+          "cn": "她一直想减肥，想变瘦一点。",
+          "pinyin": "Tā yìzhí xiǎng jiǎnféi, xiǎng biàn shòu yìdiǎn.",
+          "vn": "Cô ấy luôn muốn giảm cân, muốn gầy hơn một chút."
+        },
+        {
+          "cn": "这件衣服太瘦了，我穿不下。",
+          "pinyin": "Zhè jiàn yīfu tài shòu le, wǒ chuān bu xià.",
+          "vn": "Chiếc áo này quá chật, tôi mặc không vừa."
+        }
+      ]
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "dgt.",
+      "vn": "đón",
+      "examples": [
+        {
+          "cn": "我去机场接你。",
+          "pinyin": "Wǒ qù jīchǎng jiē nǐ.",
+          "vn": "Tôi đi ra sân bay đón bạn."
+        },
+        {
+          "cn": "你今天几点能来接我？",
+          "pinyin": "Nǐ jīntiān jǐ diǎn néng lái jiē wǒ?",
+          "vn": "Hôm nay mấy giờ bạn có thể đến đón tôi?"
+        },
+        {
+          "cn": "他每天下班去幼儿园接孩子。",
+          "pinyin": "Tā měitiān xiàbān qù yòu'éryuán jiē háizi.",
+          "vn": "Ngày nào anh ấy cũng tan làm đi đón con ở nhà trẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "行李",
+      "pinyin": "xíngli",
+      "pos": "dt.",
+      "vn": "hành lý",
+      "examples": [
+        {
+          "cn": "你的行李太多了，我来帮你拿。",
+          "pinyin": "Nǐ de xíngli tài duō le, wǒ lái bāng nǐ ná.",
+          "vn": "Hành lý của bạn nhiều quá, để tôi giúp bạn xách."
+        },
+        {
+          "cn": "我们先去办理行李托运吧。",
+          "pinyin": "Wǒmen xiān qù bànlǐ xíngli tuōyùn ba.",
+          "vn": "Chúng ta đi làm thủ tục ký gửi hành lý trước đi."
+        },
+        {
+          "cn": "机场的行李还没出来。",
+          "pinyin": "Jīchǎng de xíngli hái méi chūlái.",
+          "vn": "Hành lý ở sân bay vẫn chưa ra."
+        }
+      ]
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "pos": "dgt.",
+      "vn": "mất, làm mất",
+      "examples": [
+        {
+          "cn": "我把手机丢了。",
+          "pinyin": "Wǒ bǎ shǒujī diū le.",
+          "vn": "Tôi làm mất điện thoại rồi."
+        },
+        {
+          "cn": "别把护照弄丢了。",
+          "pinyin": "Bié bǎ hùzhào nòng diū le.",
+          "vn": "Đừng làm mất hộ chiếu đấy."
+        },
+        {
+          "cn": "他总是丢三落四的。",
+          "pinyin": "Tā zǒngshì diū sān là sì de.",
+          "vn": "Anh ấy lúc nào cũng hay đãng trí làm mất đồ."
+        }
+      ]
+    },
+    {
+      "hanzi": "箱子",
+      "pinyin": "xiāngzi",
+      "pos": "dt.",
+      "vn": "va li, hộp",
+      "examples": [
+        {
+          "cn": "这个箱子太重了，我提不动。",
+          "pinyin": "Zhège xiāngzi tài zhòng le, wǒ tí bu dòng.",
+          "vn": "Cái va li này nặng quá, tôi xách không nổi."
+        },
+        {
+          "cn": "东西都放在箱子里了。",
+          "pinyin": "Dōngxi dōu fàng zài xiāngzi lǐ le.",
+          "vn": "Đồ đạc đều đã để trong hộp rồi."
+        },
+        {
+          "cn": "我买了一个新箱子去旅行。",
+          "pinyin": "Wǒ mǎi le yí gè xīn xiāngzi qù lǚxíng.",
+          "vn": "Tôi đã mua một cái va li mới để đi du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "pos": "dt.",
+      "vn": "số (điện thoại, mã số)",
+      "examples": [
+        {
+          "cn": "你能告诉我你的电话号码吗？",
+          "pinyin": "Nǐ néng gàosu wǒ nǐ de diànhuà hàomǎ ma?",
+          "vn": "Bạn có thể cho tôi biết số điện thoại của bạn không?"
+        },
+        {
+          "cn": "我忘了房间号码。",
+          "pinyin": "Wǒ wàng le fángjiān hàomǎ.",
+          "vn": "Tôi quên mất số phòng rồi."
+        },
+        {
+          "cn": "这个号码是空号。",
+          "pinyin": "Zhège hàomǎ shì kōnghào.",
+          "vn": "Số này không tồn tại."
+        }
+      ]
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "phó.",
+      "vn": "hình như, dường như",
+      "examples": [
+        {
+          "cn": "外面好像在下雨。",
+          "pinyin": "Wàimiàn hǎoxiàng zài xiàyǔ.",
+          "vn": "Hình như bên ngoài đang mưa."
+        },
+        {
+          "cn": "他好像不太高兴。",
+          "pinyin": "Tā hǎoxiàng bú tài gāoxìng.",
+          "vn": "Anh ấy có vẻ không vui lắm."
+        },
+        {
+          "cn": "我好像在哪儿见过你。",
+          "pinyin": "Wǒ hǎoxiàng zài nǎr jiàn guo nǐ.",
+          "vn": "Hình như tôi đã gặp bạn ở đâu đó rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "pos": "tt.",
+      "vn": "quan trọng",
+      "examples": [
+        {
+          "cn": "这件事对我来说很重要。",
+          "pinyin": "Zhè jiàn shì duì wǒ lái shuō hěn zhòngyào.",
+          "vn": "Việc này rất quan trọng đối với tôi."
+        },
+        {
+          "cn": "健康比什么都重要。",
+          "pinyin": "Jiànkāng bǐ shénme dōu zhòngyào.",
+          "vn": "Sức khỏe quan trọng hơn mọi thứ."
+        },
+        {
+          "cn": "明天有一个重要的会议。",
+          "pinyin": "Míngtiān yǒu yí gè zhòngyào de huìyì.",
+          "vn": "Ngày mai có một cuộc họp quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "pos": "tt.",
+      "vn": "lo lắng, sốt ruột",
+      "examples": [
+        {
+          "cn": "别着急，慢慢说。",
+          "pinyin": "Bié zháojí, mànmàn shuō.",
+          "vn": "Đừng lo, từ từ nói."
+        },
+        {
+          "cn": "他还没到，我有点着急。",
+          "pinyin": "Tā hái méi dào, wǒ yǒudiǎn zháojí.",
+          "vn": "Anh ấy vẫn chưa đến, tôi hơi sốt ruột."
+        },
+        {
+          "cn": "你这么着急去哪儿？",
+          "pinyin": "Nǐ zhème zháojí qù nǎr?",
+          "vn": "Bạn vội vàng đi đâu vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "pos": "dt.",
+      "vn": "hộ chiếu",
+      "examples": [
+        {
+          "cn": "出国旅行一定要带护照。",
+          "pinyin": "Chūguó lǚxíng yídìng yào dài hùzhào.",
+          "vn": "Đi du lịch nước ngoài nhất định phải mang hộ chiếu."
+        },
+        {
+          "cn": "我的护照快过期了。",
+          "pinyin": "Wǒ de hùzhào kuài guòqī le.",
+          "vn": "Hộ chiếu của tôi sắp hết hạn rồi."
+        },
+        {
+          "cn": "请出示一下您的护照。",
+          "pinyin": "Qǐng chūshì yíxià nín de hùzhào.",
+          "vn": "Xin vui lòng xuất trình hộ chiếu của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "服务台",
+      "pinyin": "fúwùtái",
+      "pos": "dt.",
+      "vn": "quầy phục vụ, quầy lễ tân",
+      "examples": [
+        {
+          "cn": "有问题可以去服务台问一下。",
+          "pinyin": "Yǒu wèntí kěyǐ qù fúwùtái wèn yíxià.",
+          "vn": "Có vấn đề gì có thể ra quầy lễ tân hỏi thử."
+        },
+        {
+          "cn": "服务台在一楼大厅。",
+          "pinyin": "Fúwùtái zài yī lóu dàtīng.",
+          "vn": "Quầy lễ tân ở sảnh tầng một."
+        },
+        {
+          "cn": "我在服务台丢了东西，去问问看。",
+          "pinyin": "Wǒ zài fúwùtái diū le dōngxi, qù wènwen kàn.",
+          "vn": "Tôi để quên đồ ở quầy lễ tân, để tôi ra hỏi thử."
+        }
+      ]
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "pos": "đtnn.",
+      "vn": "nên, phải",
+      "examples": [
+        {
+          "cn": "你应该多休息休息。",
+          "pinyin": "Nǐ yīnggāi duō xiūxi xiūxi.",
+          "vn": "Bạn nên nghỉ ngơi nhiều hơn."
+        },
+        {
+          "cn": "我们应该准时到。",
+          "pinyin": "Wǒmen yīnggāi zhǔnshí dào.",
+          "vn": "Chúng ta nên đến đúng giờ."
+        },
+        {
+          "cn": "这件事应该不难。",
+          "pinyin": "Zhè jiàn shì yīnggāi bù nán.",
+          "vn": "Việc này chắc là không khó."
+        }
+      ]
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": "dgt.",
+      "vn": "đứng",
+      "examples": [
+        {
+          "cn": "请大家站起来。",
+          "pinyin": "Qǐng dàjiā zhàn qǐlai.",
+          "vn": "Mời mọi người đứng dậy."
+        },
+        {
+          "cn": "他一直站在门口等我。",
+          "pinyin": "Tā yìzhí zhàn zài ménkǒu děng wǒ.",
+          "vn": "Anh ấy cứ đứng ở cửa đợi tôi."
+        },
+        {
+          "cn": "车上人太多，我只能站着。",
+          "pinyin": "Chē shàng rén tài duō, wǒ zhǐ néng zhàn zhe.",
+          "vn": "Trên xe đông người quá, tôi chỉ có thể đứng."
+        }
+      ]
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "pos": "dt.",
+      "vn": "ở giữa",
+      "examples": [
+        {
+          "cn": "把花放在桌子中间。",
+          "pinyin": "Bǎ huā fàng zài zhuōzi zhōngjiān.",
+          "vn": "Đặt hoa ở giữa bàn."
+        },
+        {
+          "cn": "他站在我们中间。",
+          "pinyin": "Tā zhàn zài wǒmen zhōngjiān.",
+          "vn": "Anh ấy đứng ở giữa chúng tôi."
+        },
+        {
+          "cn": "休息中间我们聊了一会儿天。",
+          "pinyin": "Xiūxi zhōngjiān wǒmen liáo le yíhuìr tiān.",
+          "vn": "Trong lúc nghỉ giữa giờ, chúng tôi đã trò chuyện một lát."
+        }
+      ]
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "pos": "tt.",
+      "vn": "ngắn",
+      "examples": [
+        {
+          "cn": "她剪了一个很短的头发。",
+          "pinyin": "Tā jiǎn le yí gè hěn duǎn de tóufa.",
+          "vn": "Cô ấy cắt một kiểu tóc rất ngắn."
+        },
+        {
+          "cn": "这篇文章太短了。",
+          "pinyin": "Zhè piān wénzhāng tài duǎn le.",
+          "vn": "Bài văn này ngắn quá."
+        },
+        {
+          "cn": "我们见面的时间很短。",
+          "pinyin": "Wǒmen jiànmiàn de shíjiān hěn duǎn.",
+          "vn": "Thời gian chúng tôi gặp nhau rất ngắn."
+        }
+      ]
+    },
+    {
+      "hanzi": "头发",
+      "pinyin": "tóufa",
+      "pos": "dt.",
+      "vn": "tóc",
+      "examples": [
+        {
+          "cn": "你的头发真漂亮。",
+          "pinyin": "Nǐ de tóufa zhēn piàoliang.",
+          "vn": "Tóc của bạn thật đẹp."
+        },
+        {
+          "cn": "他每天早上都要洗头发。",
+          "pinyin": "Tā měitiān zǎoshang dōu yào xǐ tóufa.",
+          "vn": "Sáng nào anh ấy cũng gội đầu."
+        },
+        {
+          "cn": "我想去染一下头发。",
+          "pinyin": "Wǒ xiǎng qù rǎn yíxià tóufa.",
+          "vn": "Tôi muốn đi nhuộm tóc."
+        }
+      ]
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "pos": "tt.",
+      "vn": "trẻ, trẻ tuổi",
+      "examples": [
+        {
+          "cn": "你看起来比实际年龄年轻。",
+          "pinyin": "Nǐ kàn qǐlai bǐ shíjì niánlíng niánqīng.",
+          "vn": "Trông bạn trẻ hơn so với tuổi thật."
+        },
+        {
+          "cn": "他还很年轻，才二十岁。",
+          "pinyin": "Tā hái hěn niánqīng, cái èrshí suì.",
+          "vn": "Anh ấy còn rất trẻ, mới hai mươi tuổi."
+        },
+        {
+          "cn": "年轻的时候应该多出去看看。",
+          "pinyin": "Niánqīng de shíhou yīnggāi duō chūqu kànkan.",
+          "vn": "Lúc còn trẻ nên đi ra ngoài nhiều để xem thế giới."
+        }
+      ]
+    },
+    {
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "pos": "dgt.",
+      "vn": "phát hiện",
+      "examples": [
+        {
+          "cn": "我发现他今天不太一样。",
+          "pinyin": "Wǒ fāxiàn tā jīntiān bú tài yíyàng.",
+          "vn": "Tôi phát hiện hôm nay anh ấy có vẻ khác thường."
+        },
+        {
+          "cn": "科学家发现了一种新的药。",
+          "pinyin": "Kēxuéjiā fāxiàn le yì zhǒng xīn de yào.",
+          "vn": "Các nhà khoa học đã phát hiện ra một loại thuốc mới."
+        },
+        {
+          "cn": "我一回家就发现钥匙不见了。",
+          "pinyin": "Wǒ yì huí jiā jiù fāxiàn yàoshi bújiàn le.",
+          "vn": "Vừa về đến nhà tôi liền phát hiện chìa khóa biến mất."
+        }
+      ]
+    },
+    {
+      "hanzi": "不见",
+      "pinyin": "bújiàn",
+      "pos": "dgt.",
+      "vn": "biến mất, không thấy đâu",
+      "examples": [
+        {
+          "cn": "我的钥匙怎么不见了？",
+          "pinyin": "Wǒ de yàoshi zěnme bújiàn le?",
+          "vn": "Sao chìa khóa của tôi lại biến mất rồi?"
+        },
+        {
+          "cn": "他突然不见了，我们到处找他。",
+          "pinyin": "Tā tūrán bújiàn le, wǒmen dàochù zhǎo tā.",
+          "vn": "Anh ấy đột nhiên biến mất, chúng tôi tìm khắp nơi."
+        },
+        {
+          "cn": "桌子上的钱不见了。",
+          "pinyin": "Zhuōzi shàng de qián bújiàn le.",
+          "vn": "Tiền để trên bàn biến mất rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "pos": "dgt.",
+      "vn": "mang theo, mang",
+      "examples": [
+        {
+          "cn": "出门别忘了带伞。",
+          "pinyin": "Chūmén bié wàng le dài sǎn.",
+          "vn": "Ra ngoài đừng quên mang ô."
+        },
+        {
+          "cn": "我可以带朋友一起来吗？",
+          "pinyin": "Wǒ kěyǐ dài péngyou yìqǐ lái ma?",
+          "vn": "Tôi có thể dẫn bạn bè đi cùng không?"
+        },
+        {
+          "cn": "他带了很多礼物给我们。",
+          "pinyin": "Tā dài le hěn duō lǐwù gěi wǒmen.",
+          "vn": "Anh ấy mang rất nhiều quà tặng cho chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "pos": "dgt.",
+      "vn": "giúp đỡ",
+      "examples": [
+        {
+          "cn": "谢谢你的帮助。",
+          "pinyin": "Xièxie nǐ de bāngzhù.",
+          "vn": "Cảm ơn sự giúp đỡ của bạn."
+        },
+        {
+          "cn": "我们应该互相帮助。",
+          "pinyin": "Wǒmen yīnggāi hùxiāng bāngzhù.",
+          "vn": "Chúng ta nên giúp đỡ lẫn nhau."
+        },
+        {
+          "cn": "他经常帮助别人。",
+          "pinyin": "Tā jīngcháng bāngzhù biérén.",
+          "vn": "Anh ấy thường xuyên giúp đỡ người khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "pos": "dt.",
+      "vn": "ảnh, hình chụp",
+      "examples": [
+        {
+          "cn": "这张照片拍得真好看。",
+          "pinyin": "Zhè zhāng zhàopiàn pāi de zhēn hǎokàn.",
+          "vn": "Tấm ảnh này chụp thật đẹp."
+        },
+        {
+          "cn": "给我看看你的旅行照片吧。",
+          "pinyin": "Gěi wǒ kànkan nǐ de lǚxíng zhàopiàn ba.",
+          "vn": "Cho tôi xem thử ảnh du lịch của bạn đi."
+        },
+        {
+          "cn": "我把照片发到了朋友圈。",
+          "pinyin": "Wǒ bǎ zhàopiàn fā dào le péngyouquān.",
+          "vn": "Tôi đã đăng ảnh lên vòng bạn bè."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定短语\"看上去/看起来\" - Cụm cố định \"看上去/看起来\"",
+      "explanation_vn": "Cụm từ cố định \"看上去\" và \"看起来\" được dùng để miêu tả vẻ ngoài hoặc trạng thái của một người hoặc một vật. Công thức: CN + 看上去/看起来 + cụm tính từ/像... → \"nhìn bề ngoài thì..., trông có vẻ...\". Lưu ý: hai cách dùng thay nhau được; chỉ là ấn tượng bên ngoài, chưa chắc đúng với thực tế; không dùng \"有点儿\" cùng \"很\".",
+      "examples": [
+        {
+          "cn": "他们看上去有点儿像。",
+          "pinyin": "Tāmen kàn shàngqù yǒudiǎnr xiàng.",
+          "vn": "Trông họ có vẻ hơi giống nhau."
+        },
+        {
+          "cn": "这些菜看起来都很好吃。",
+          "pinyin": "Zhèxiē cài kàn qǐlái dōu hěn hǎochī.",
+          "vn": "Những món ăn này trông đều rất ngon."
+        },
+        {
+          "cn": "那个新来的老师看上去很年轻。",
+          "pinyin": "Nàge xīn lái de lǎoshī kàn shàngqù hěn niánqīng.",
+          "vn": "Giáo viên mới đến đó trông rất trẻ."
+        }
+      ]
+    },
+    {
+      "title": "疑问代词的非疑问用法（1） - Cách dùng phi nghi vấn của đại từ nghi vấn (1)",
+      "explanation_vn": "Các đại từ nghi vấn như \"哪儿\", \"什么\", \"谁\", \"哪\" khi dùng trong câu trần thuật (không phải câu hỏi) biểu thị địa điểm, sự vật hoặc người không xác định hoặc không cần chỉ rõ cụ thể. Công thức: 哪儿/什么/谁/哪 (+ lượng từ) dùng trong câu kể/câu đề nghị. Lưu ý: thường đi với 好像、点儿、有; dùng 哪儿/哪里 cho nơi chốn không xác định, 哪天 cho ngày không xác định.",
+      "examples": [
+        {
+          "cn": "我好像在哪儿看到过这个箱子。",
+          "pinyin": "Wǒ hǎoxiàng zài nǎr kàndào guo zhège xiāngzi.",
+          "vn": "Tôi hình như đã thấy cái hộp này ở đâu rồi."
+        },
+        {
+          "cn": "你吃点儿什么再走吧。",
+          "pinyin": "Nǐ chī diǎnr shénme zài zǒu ba.",
+          "vn": "Bạn ăn chút gì rồi đi hãy."
+        },
+        {
+          "cn": "我们哪天一起去踢足球吧。",
+          "pinyin": "Wǒmen nǎ tiān yìqǐ qù tī zúqiú ba.",
+          "vn": "Hôm nào chúng ta cùng đi đá bóng đi."
+        }
+      ]
+    },
+    {
+      "title": "多项定语 - Định ngữ nhiều lớp (Multiple Attributives)",
+      "explanation_vn": "Trung tâm ngữ danh từ có thể đồng thời có nhiều định ngữ đứng trước. Các định ngữ này thường được sắp xếp theo thứ tự: thời gian/nơi chốn → động tác/trạng thái → đặc điểm. Cụm số lượng hoặc cụm chỉ định-lượng có vị trí tương đối linh hoạt, có thể đặt trước hoặc sau định ngữ biểu thị động tác hoặc trạng thái. Công thức: Thời gian/nơi chốn → hành động/trạng thái → đặc điểm + 的 + danh từ trung tâm. Lưu ý: mọi định ngữ đứng trước danh từ đều cần 的; định ngữ chỉ hành động thường có 的 trước cụm số lượng hoặc danh từ, cụm số lượng/chỉ thị đứng linh hoạt trước hoặc sau định ngữ hành động.",
+      "examples": [
+        {
+          "cn": "李文是那个穿着黑衣服的短头发的年轻人吗？",
+          "pinyin": "Lǐ Wén shì nàge chuānzhe hēi yīfu de duǎn tóufa de niánqīng rén ma?",
+          "vn": "Lý Văn là người thanh niên tóc ngắn mặc áo đen đó phải không?"
+        },
+        {
+          "cn": "昨天和家月一起看电影的两个人是我的朋友。",
+          "pinyin": "Zuótiān hé Jiāyuè yìqǐ kàn diànyǐng de liǎng ge rén shì wǒ de péngyou.",
+          "vn": "Hai người hôm qua cùng Gia Nguyệt đi xem phim là bạn của tôi."
+        },
+        {
+          "cn": "我那件新买的白色的衣服在哪儿？",
+          "pinyin": "Wǒ nà jiàn xīn mǎi de báisè de yīfu zài nǎr?",
+          "vn": "Cái áo màu trắng tôi mới mua đâu rồi?"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "这是杨同乐吗？他怎么跟白家月在一起？",
+          "pinyin": "Zhè shì Yáng Tónglè ma? Tā zěnme gēn Bái Jiāyuè zài yìqǐ?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "他不是杨同乐，他叫李文，是白家月的好朋友。",
+          "pinyin": "Tā bú shì Yáng Tónglè, tā jiào Lǐ Wén, shì Bái Jiāyuè de hǎo péngyou."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我还以为是同乐呢，他们看上去有点儿像。",
+          "pinyin": "Wǒ hái yǐwéi shì Tónglè ne, tāmen kàn shàngqù yǒudiǎnr xiàng."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "是长得有点儿像，但是他比同乐高，身高有一米八。",
+          "pinyin": "Shì zhǎng de yǒudiǎnr xiàng, dànshì tā bǐ Tónglè gāo, shēngāo yǒu yì mǐ bā."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "看起来也比同乐瘦一点儿。",
+          "pinyin": "Kàn qǐlái yě bǐ Tónglè shòu yìdiǎnr."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "下个星期家月和李文要来北京，我去机场接他们。",
+          "pinyin": "Xià ge xīngqī Jiāyuè hé Lǐ Wén yào lái Běijīng, wǒ qù jīchǎng jiē tāmen."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "他们哪天到北京？我跟你一起去机场接他们吧。",
+          "pinyin": "Tāmen nǎ tiān dào Běijīng? Wǒ gēn nǐ yìqǐ qù jīchǎng jiē tāmen ba."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Đây là Dương Đồng Nhạc à? Sao anh ấy lại ở cùng Bạch Gia Nguyệt vậy?\nVương Nhất Tuyết: Anh ấy không phải Dương Đồng Nhạc, anh ấy tên Lý Văn, là bạn thân của Bạch Gia Nguyệt.\nLưu Minh: Em còn tưởng là Đồng Nhạc chứ, nhìn họ hơi giống nhau.\nVương Nhất Tuyết: Đúng là trông hơi giống, nhưng anh ấy cao hơn Đồng Nhạc, cao một mét tám.\nLưu Minh: Nhìn cũng gầy hơn Đồng Nhạc một chút.\nVương Nhất Tuyết: Tuần sau Gia Nguyệt và Lý Văn sẽ đến Bắc Kinh, em sẽ ra sân bay đón họ.\nLưu Minh: Hôm nào họ đến Bắc Kinh? Anh cùng em ra sân bay đón họ nhé.",
+      "audio_dialogue": "1-1.mp3",
+      "audio_vocab": "1-2.mp3",
+      "questions": [
+        {
+          "q_cn": "那个跟白家月在一起的人是谁？",
+          "q_vn": "Người ở cùng Bạch Gia Nguyệt là ai?",
+          "a_cn": "他不是杨同乐，他叫李文，是白家月的好朋友。",
+          "a_vn": "Anh ấy không phải Dương Đồng Nhạc, anh ấy tên Lý Văn, là bạn thân của Bạch Gia Nguyệt."
+        },
+        {
+          "q_cn": "李文和杨同乐比，有什么不一样？",
+          "q_vn": "So với Dương Đồng Nhạc, Lý Văn có gì khác?",
+          "a_cn": "他比同乐高，身高有一米八，看起来也比同乐瘦一点儿。",
+          "a_vn": "Anh ấy cao hơn Đồng Nhạc, cao một mét tám, nhìn cũng gầy hơn Đồng Nhạc một chút."
+        },
+        {
+          "q_cn": "一雪要跟谁一起去机场接家月和李文？",
+          "q_vn": "Nhất Tuyết sẽ cùng ai ra sân bay đón Gia Nguyệt và Lý Văn?",
+          "a_cn": "刘明要跟一雪一起去机场接他们。",
+          "a_vn": "Lưu Minh sẽ cùng Nhất Tuyết ra sân bay đón họ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "我的行李怎么还没出来？是不是丢了？",
+          "pinyin": "Wǒ de xíngli zěnme hái méi chūlái? Shì bú shì diū le?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "你的行李箱是什么样的？",
+          "pinyin": "Nǐ de xínglixiāng shì shénme yàng de?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "是一个黑色的箱子，上面写着我的名字和电话号码。",
+          "pinyin": "Shì yí ge hēisè de xiāngzi, shàngmiàn xiězhe wǒ de míngzi hé diànhuà hàomǎ."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我好像在哪儿看到过这个箱子，是不是有人拿错了？",
+          "pinyin": "Wǒ hǎoxiàng zài nǎr kàndào guo zhège xiāngzi, shì bú shì yǒurén ná cuò le?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我们快找谁问一下吧，箱子里有不少重要的东西。",
+          "pinyin": "Wǒmen kuài zhǎo shéi wèn yíxià ba, xiāngzi li yǒu bùshǎo zhòngyào de dōngxi."
+        },
+        {
+          "speaker": "李文",
+          "cn": "别着急，我们拿着护照和机票，去服务台问问吧。",
+          "pinyin": "Bié zháojí, wǒmen názhe hùzhào hé jīpiào, qù fúwùtái wènwen ba."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Sao hành lý của mình vẫn chưa ra vậy? Có bị mất không nhỉ?\nLý Văn: Va li của cậu trông như thế nào?\nBạch Gia Nguyệt: Là một chiếc va li màu đen, trên đó có ghi tên và số điện thoại của mình.\nLý Văn: Hình như mình đã thấy chiếc va li này ở đâu đó rồi, hay là có ai lấy nhầm?\nBạch Gia Nguyệt: Chúng ta mau tìm ai đó hỏi thử đi, trong va li có không ít đồ quan trọng.\nLý Văn: Đừng lo lắng, chúng ta cầm theo hộ chiếu và vé máy bay, đến quầy phục vụ hỏi thử xem.",
+      "audio_dialogue": "1-3.mp3",
+      "audio_vocab": "1-4.mp3",
+      "questions": [
+        {
+          "q_cn": "家月的行李箱是什么样的？",
+          "q_vn": "Va li của Gia Nguyệt trông như thế nào?",
+          "a_cn": "是一个黑色的箱子，上面写着她的名字和电话号码。",
+          "a_vn": "Là một chiếc va li màu đen, trên đó có ghi tên và số điện thoại của cô ấy."
+        },
+        {
+          "q_cn": "家月为什么着急找行李箱？",
+          "q_vn": "Vì sao Gia Nguyệt vội vàng tìm va li?",
+          "a_cn": "因为箱子里有不少重要的东西。",
+          "a_vn": "Vì trong va li có không ít đồ quan trọng."
+        },
+        {
+          "q_cn": "李文让家月拿着什么去服务台问？",
+          "q_vn": "Lý Văn bảo Gia Nguyệt cầm theo gì đến quầy phục vụ hỏi?",
+          "a_cn": "拿着护照和机票去服务台问问。",
+          "a_vn": "Cầm theo hộ chiếu và vé máy bay đến quầy phục vụ hỏi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "飞机早就到了，你看见白家月他们了吗？",
+          "pinyin": "Fēijī zǎo jiù dào le, nǐ kànjiàn Bái Jiāyuè tāmen le ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "没有，他们应该快出来了。",
+          "pinyin": "Méiyǒu, tāmen yīnggāi kuài chūlái le."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我们站到中间去吧，这样他们好找一些。",
+          "pinyin": "Wǒmen zhàn dào zhōngjiān qù ba, zhèyàng tāmen hǎo zhǎo yìxiē."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你看那个高个子的人是李文吗？",
+          "pinyin": "Nǐ kàn nàge gāo gèzi de rén shì Lǐ Wén ma?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "你说的是哪个？那个穿着黑衣服的短头发的年轻人？",
+          "pinyin": "Nǐ shuō de shì nǎge? Nàge chuānzhe hēi yīfu de duǎn tóufa de niánqīng rén?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对，那个人就是李文！你看，家月在他后面呢。",
+          "pinyin": "Duì, nàge rén jiù shì Lǐ Wén! Nǐ kàn, Jiāyuè zài tā hòumiàn ne."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Máy bay hạ cánh lâu rồi, em có thấy Bạch Gia Nguyệt họ chưa?\nVương Nhất Tuyết: Chưa, chắc họ sắp ra rồi.\nLưu Minh: Chúng ta đứng vào giữa đi, như vậy họ dễ tìm thấy hơn.\nVương Nhất Tuyết: Anh xem người cao cao kia có phải Lý Văn không?\nLưu Minh: Em nói người nào? Cái anh chàng trẻ tuổi tóc ngắn mặc áo đen đó à?\nVương Nhất Tuyết: Đúng rồi, người đó chính là Lý Văn! Anh xem kìa, Gia Nguyệt ở phía sau anh ấy đấy.",
+      "audio_dialogue": "1-5.mp3",
+      "audio_vocab": "1-6.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明和一雪为什么站到中间去？",
+          "q_vn": "Vì sao Lưu Minh và Nhất Tuyết đứng vào giữa?",
+          "a_cn": "这样他们（家月和李文）好找一些。",
+          "a_vn": "Như vậy họ (Gia Nguyệt và Lý Văn) dễ tìm thấy hơn."
+        },
+        {
+          "q_cn": "李文长什么样子？",
+          "q_vn": "Lý Văn trông như thế nào?",
+          "a_cn": "他是一个穿着黑衣服的短头发的年轻人，个子比较高。",
+          "a_vn": "Anh ấy là một người trẻ tuổi tóc ngắn mặc áo đen, dáng người khá cao."
+        },
+        {
+          "q_cn": "家月在哪儿？",
+          "q_vn": "Gia Nguyệt ở đâu?",
+          "a_cn": "家月在李文后面。",
+          "a_vn": "Gia Nguyệt ở phía sau Lý Văn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "昨天我到北京了。",
+          "pinyin": "Zuótiān wǒ dào Běijīng le."
+        },
+        {
+          "speaker": "",
+          "cn": "虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。",
+          "pinyin": "Suīrán lùshang huāle shí jǐ ge xiǎoshí, dànshì gēn Jiāyuè zuò zài yìqǐ, wǒ juéde shíjiān guò de hěn kuài."
+        },
+        {
+          "speaker": "",
+          "cn": "到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。",
+          "pinyin": "Dào jīchǎng de shíhou, Jiāyuè fāxiàn xínglixiāng bújiàn le, wǒ dài tā qù fúwùtái, bāngzhù tā zhǎodàole xínglixiāng."
+        },
+        {
+          "speaker": "",
+          "cn": "走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。",
+          "pinyin": "Zǒuchū jīchǎng de shíhou, yǐjīng bā diǎn duō le, wǒmen yì chūlái jiù kànjiànle Wáng lǎoshī de jiějie, tā kàn qǐlái bǐ zhàopiàn shàng niánqīng."
+        },
+        {
+          "speaker": "",
+          "cn": "晚上，一雪姐带我们去吃了一家很好吃的中国菜。",
+          "pinyin": "Wǎnshang, Yīxuě jiě dài wǒmen qù chīle yì jiā hěn hǎochī de Zhōngguó cài."
+        }
+      ],
+      "translation_vn": "Hôm qua mình đã đến Bắc Kinh. Tuy trên đường đi mất hơn mười mấy tiếng đồng hồ, nhưng vì ngồi cùng Gia Nguyệt nên mình cảm thấy thời gian trôi qua rất nhanh. Khi đến sân bay, Gia Nguyệt phát hiện va li bị mất, mình đưa cô ấy đến quầy phục vụ, giúp cô ấy tìm lại được va li. Khi ra khỏi sân bay, đã hơn tám giờ rồi, vừa ra ngoài chúng mình đã nhìn thấy chị gái của thầy Vương, chị ấy trông trẻ hơn trong ảnh. Buổi tối, chị Nhất Tuyết đưa chúng mình đi ăn một quán món Trung rất ngon.",
+      "audio_dialogue": "1-7.mp3",
+      "audio_vocab": "1-8.mp3",
+      "questions": [
+        {
+          "q_cn": "为什么路上花了十几个小时，作者还是觉得时间过得很快？",
+          "q_vn": "Vì sao trên đường đi mất hơn mười mấy giờ nhưng tác giả vẫn thấy thời gian trôi nhanh?",
+          "a_cn": "因为跟家月坐在一起，觉得时间过得很快。",
+          "a_vn": "Vì ngồi cùng Gia Nguyệt nên cảm thấy thời gian trôi qua rất nhanh."
+        },
+        {
+          "q_cn": "到机场的时候，家月发现了什么问题？",
+          "q_vn": "Khi đến sân bay, Gia Nguyệt phát hiện vấn đề gì?",
+          "a_cn": "她发现行李箱不见了。",
+          "a_vn": "Cô ấy phát hiện va li bị mất."
+        },
+        {
+          "q_cn": "一雪姐晚上带他们去做了什么？",
+          "q_vn": "Buổi tối chị Nhất Tuyết đưa họ đi làm gì?",
+          "a_cn": "一雪姐带他们去吃了一家很好吃的中国菜。",
+          "a_vn": "Chị Nhất Tuyết đưa họ đi ăn một quán món Trung rất ngon."
+        }
+      ]
+    }
+  ]
+}

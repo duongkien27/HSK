@@ -1,0 +1,971 @@
+{
+  "vocab": [
+    {
+      "hanzi": "请客",
+      "pinyin": "qǐngkè",
+      "pos": "dgt.",
+      "vn": "mời khách, đãi khách",
+      "examples": [
+        {
+          "cn": "今天我请客,大家想吃什么就点什么。",
+          "pinyin": "Jīntiān wǒ qǐngkè, dàjiā xiǎng chī shénme jiù diǎn shénme.",
+          "vn": "Hôm nay tôi mời khách, mọi người muốn ăn gì cứ gọi món đó."
+        },
+        {
+          "cn": "他找到工作了,说要请客庆祝一下。",
+          "pinyin": "Tā zhǎodào gōngzuò le, shuō yào qǐngkè qìngzhù yíxià.",
+          "vn": "Anh ấy tìm được việc rồi, nói là sẽ mời khách để ăn mừng."
+        },
+        {
+          "cn": "下次我请客,你们随便吃。",
+          "pinyin": "Xiàcì wǒ qǐngkè, nǐmen suíbiàn chī.",
+          "vn": "Lần sau tôi mời khách, mọi người cứ ăn thoải mái."
+        }
+      ]
+    },
+    {
+      "hanzi": "南方",
+      "pinyin": "nánfāng",
+      "pos": "dt.",
+      "vn": "miền Nam",
+      "examples": [
+        {
+          "cn": "我老家在南方,冬天不怎么冷。",
+          "pinyin": "Wǒ lǎojiā zài nánfāng, dōngtiān bù zěnme lěng.",
+          "vn": "Quê tôi ở miền Nam, mùa đông không lạnh lắm."
+        },
+        {
+          "cn": "南方人喜欢吃米饭,北方人喜欢吃面食。",
+          "pinyin": "Nánfāng rén xǐhuan chī mǐfàn, běifāng rén xǐhuan chī miànshí.",
+          "vn": "Người miền Nam thích ăn cơm, người miền Bắc thích ăn các món bột mì."
+        },
+        {
+          "cn": "她大学毕业后去南方工作了。",
+          "pinyin": "Tā dàxué bìyè hòu qù nánfāng gōngzuò le.",
+          "vn": "Sau khi tốt nghiệp đại học, cô ấy đã đi làm ở miền Nam."
+        }
+      ]
+    },
+    {
+      "hanzi": "北方",
+      "pinyin": "běifāng",
+      "pos": "dt.",
+      "vn": "miền Bắc",
+      "examples": [
+        {
+          "cn": "北方的冬天特别冷,还经常下雪。",
+          "pinyin": "Běifāng de dōngtiān tèbié lěng, hái jīngcháng xiàxuě.",
+          "vn": "Mùa đông ở miền Bắc rất lạnh, lại còn hay có tuyết rơi."
+        },
+        {
+          "cn": "他是北方人,说话带点儿口音。",
+          "pinyin": "Tā shì běifāng rén, shuōhuà dài diǎnr kǒuyīn.",
+          "vn": "Anh ấy là người miền Bắc, nói chuyện có chút âm điệu."
+        },
+        {
+          "cn": "我打算暑假去北方旅游。",
+          "pinyin": "Wǒ dǎsuan shǔjià qù běifāng lǚyóu.",
+          "vn": "Tôi dự định nghỉ hè sẽ đi du lịch miền Bắc."
+        }
+      ]
+    },
+    {
+      "hanzi": "做法",
+      "pinyin": "zuòfǎ",
+      "pos": "dt.",
+      "vn": "cách làm, cách chế biến",
+      "examples": [
+        {
+          "cn": "这道菜的做法其实很简单。",
+          "pinyin": "Zhè dào cài de zuòfǎ qíshí hěn jiǎndān.",
+          "vn": "Cách làm món ăn này thực ra rất đơn giản."
+        },
+        {
+          "cn": "你能教我一下饺子的做法吗?",
+          "pinyin": "Nǐ néng jiāo wǒ yíxià jiǎozi de zuòfǎ ma?",
+          "vn": "Bạn có thể chỉ cho tôi cách làm sủi cảo không?"
+        },
+        {
+          "cn": "每个地方做法不一样,味道也不同。",
+          "pinyin": "Měi gè dìfang zuòfǎ bù yíyàng, wèidao yě bùtóng.",
+          "vn": "Mỗi nơi có cách làm khác nhau, hương vị cũng khác nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "不同",
+      "pinyin": "bùtóng",
+      "pos": "tt.",
+      "vn": "khác nhau, không giống",
+      "examples": [
+        {
+          "cn": "我们俩的想法不同,所以经常吵架。",
+          "pinyin": "Wǒmen liǎ de xiǎngfǎ bùtóng, suǒyǐ jīngcháng chǎojià.",
+          "vn": "Suy nghĩ của hai chúng tôi khác nhau nên hay cãi nhau."
+        },
+        {
+          "cn": "这两种颜色看起来不同,其实很像。",
+          "pinyin": "Zhè liǎng zhǒng yánsè kàn qǐlái bùtóng, qíshí hěn xiàng.",
+          "vn": "Hai màu này nhìn có vẻ khác nhau nhưng thực ra rất giống."
+        },
+        {
+          "cn": "不同国家的文化真的差别很大。",
+          "pinyin": "Bùtóng guójiā de wénhuà zhēnde chābié hěn dà.",
+          "vn": "Văn hóa của các nước khác nhau thực sự có sự khác biệt rất lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "pos": "dgt.",
+      "vn": "thêm",
+      "examples": [
+        {
+          "cn": "咖啡有点儿苦,再加点儿糖吧。",
+          "pinyin": "Kāfēi yǒudiǎnr kǔ, zài jiā diǎnr táng ba.",
+          "vn": "Cà phê hơi đắng, cho thêm chút đường nhé."
+        },
+        {
+          "cn": "老师在我的作文后面加了几句话。",
+          "pinyin": "Lǎoshī zài wǒ de zuòwén hòumiàn jiāle jǐ jù huà.",
+          "vn": "Cô giáo thêm vào mấy câu ở cuối bài văn của tôi."
+        },
+        {
+          "cn": "三加五等于八。",
+          "pinyin": "Sān jiā wǔ děngyú bā.",
+          "vn": "Ba cộng năm bằng tám."
+        }
+      ]
+    },
+    {
+      "hanzi": "的话",
+      "pinyin": "dehuà",
+      "pos": "trợ.",
+      "vn": "nếu... thì (dùng cuối mệnh đề giả thiết)",
+      "examples": [
+        {
+          "cn": "有空的话,我们一起去看电影吧。",
+          "pinyin": "Yǒu kòng dehuà, wǒmen yìqǐ qù kàn diànyǐng ba.",
+          "vn": "Nếu rảnh thì chúng ta cùng đi xem phim nhé."
+        },
+        {
+          "cn": "明天下雨的话,比赛就要取消了。",
+          "pinyin": "Míngtiān xiàyǔ dehuà, bǐsài jiù yào qǔxiāo le.",
+          "vn": "Nếu ngày mai mưa thì trận đấu sẽ bị hủy."
+        },
+        {
+          "cn": "你不喜欢的话,就不用勉强自己。",
+          "pinyin": "Nǐ bù xǐhuan dehuà, jiù búyòng miǎnqiǎng zìjǐ.",
+          "vn": "Nếu bạn không thích thì không cần phải gượng ép bản thân."
+        }
+      ]
+    },
+    {
+      "hanzi": "做客",
+      "pinyin": "zuòkè",
+      "pos": "dgt.",
+      "vn": "làm khách, đến thăm nhà",
+      "examples": [
+        {
+          "cn": "周末我要去朋友家做客。",
+          "pinyin": "Zhōumò wǒ yào qù péngyou jiā zuòkè.",
+          "vn": "Cuối tuần tôi sẽ đến nhà bạn chơi."
+        },
+        {
+          "cn": "第一次去老师家做客,我有点儿紧张。",
+          "pinyin": "Dìyī cì qù lǎoshī jiā zuòkè, wǒ yǒudiǎnr jǐnzhāng.",
+          "vn": "Lần đầu đến nhà thầy giáo chơi, tôi hơi lo lắng."
+        },
+        {
+          "cn": "欢迎你来我家做客。",
+          "pinyin": "Huānyíng nǐ lái wǒ jiā zuòkè.",
+          "vn": "Hoan nghênh bạn đến nhà tôi chơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "pos": "dt.",
+      "vn": "hàng xóm",
+      "examples": [
+        {
+          "cn": "我们的邻居是一对老夫妻,人很好。",
+          "pinyin": "Wǒmen de línjū shì yí duì lǎo fūqī, rén hěn hǎo.",
+          "vn": "Hàng xóm của chúng tôi là một cặp vợ chồng già, rất tốt bụng."
+        },
+        {
+          "cn": "搬家以后,我还不太认识新邻居。",
+          "pinyin": "Bānjiā yǐhòu, wǒ hái bú tài rènshi xīn línjū.",
+          "vn": "Sau khi chuyển nhà, tôi vẫn chưa quen lắm với hàng xóm mới."
+        },
+        {
+          "cn": "邻居家的小狗总是叫个不停。",
+          "pinyin": "Línjū jiā de xiǎo gǒu zǒngshì jiào gè bùtíng.",
+          "vn": "Con chó nhà hàng xóm cứ sủa suốt không ngừng."
+        }
+      ]
+    },
+    {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "pos": "dgt.",
+      "vn": "yên tâm",
+      "examples": [
+        {
+          "cn": "放心吧,这件事我会处理好的。",
+          "pinyin": "Fàngxīn ba, zhè jiàn shì wǒ huì chǔlǐ hǎo de.",
+          "vn": "Yên tâm đi, việc này tôi sẽ xử lý tốt."
+        },
+        {
+          "cn": "孩子一个人出门,妈妈总是不放心。",
+          "pinyin": "Háizi yí gè rén chūmén, māma zǒngshì bú fàngxīn.",
+          "vn": "Con đi ra ngoài một mình, mẹ lúc nào cũng không yên tâm."
+        },
+        {
+          "cn": "看到他平安到家,我才放心了。",
+          "pinyin": "Kàndào tā píng'ān dào jiā, wǒ cái fàngxīn le.",
+          "vn": "Thấy anh ấy về nhà an toàn, tôi mới yên tâm."
+        }
+      ]
+    },
+    {
+      "hanzi": "酒",
+      "pinyin": "jiǔ",
+      "pos": "dt.",
+      "vn": "rượu",
+      "examples": [
+        {
+          "cn": "他不太会喝酒,一杯就脸红。",
+          "pinyin": "Tā bú tài huì hē jiǔ, yì bēi jiù liǎn hóng.",
+          "vn": "Anh ấy không uống rượu giỏi lắm, mới một ly đã đỏ mặt."
+        },
+        {
+          "cn": "开车不能喝酒,这是最基本的规定。",
+          "pinyin": "Kāichē bù néng hē jiǔ, zhè shì zuì jīběn de guīdìng.",
+          "vn": "Lái xe không được uống rượu, đây là quy định cơ bản nhất."
+        },
+        {
+          "cn": "过年的时候,家里常常会准备一些酒。",
+          "pinyin": "Guònián de shíhou, jiā lǐ chángcháng huì zhǔnbèi yìxiē jiǔ.",
+          "vn": "Dịp Tết, nhà thường chuẩn bị sẵn một ít rượu."
+        }
+      ]
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "pos": "dgt.",
+      "vn": "đặt, để",
+      "examples": [
+        {
+          "cn": "你把书放在桌子上吧。",
+          "pinyin": "Nǐ bǎ shū fàng zài zhuōzi shàng ba.",
+          "vn": "Bạn để quyển sách lên bàn nhé."
+        },
+        {
+          "cn": "咖啡里不用放糖,我喜欢喝苦的。",
+          "pinyin": "Kāfēi lǐ búyòng fàng táng, wǒ xǐhuan hē kǔ de.",
+          "vn": "Không cần cho đường vào cà phê, tôi thích uống vị đắng."
+        },
+        {
+          "cn": "钥匙我放在门口的柜子里了。",
+          "pinyin": "Yàoshi wǒ fàng zài ménkǒu de guìzi lǐ le.",
+          "vn": "Tôi đã để chìa khóa trong tủ ở cửa ra vào."
+        }
+      ]
+    },
+    {
+      "hanzi": "客人",
+      "pinyin": "kèrén",
+      "pos": "dt.",
+      "vn": "khách",
+      "examples": [
+        {
+          "cn": "家里来客人了,快把房间收拾一下。",
+          "pinyin": "Jiā lǐ lái kèrén le, kuài bǎ fángjiān shōushi yíxià.",
+          "vn": "Nhà có khách đến rồi, mau dọn phòng đi."
+        },
+        {
+          "cn": "这家饭店的客人总是很多。",
+          "pinyin": "Zhè jiā fàndiàn de kèrén zǒngshì hěn duō.",
+          "vn": "Nhà hàng này lúc nào khách cũng rất đông."
+        },
+        {
+          "cn": "服务员热情地接待了每一位客人。",
+          "pinyin": "Fúwùyuán rèqíng de jiēdàile měi yí wèi kèrén.",
+          "vn": "Nhân viên phục vụ đã niềm nở tiếp đón từng vị khách."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚会",
+      "pinyin": "wǎnhuì",
+      "pos": "dt.",
+      "vn": "buổi dạ hội, tiệc tối",
+      "examples": [
+        {
+          "cn": "学校今晚有一个新年晚会。",
+          "pinyin": "Xuéxiào jīnwǎn yǒu yí gè xīnnián wǎnhuì.",
+          "vn": "Tối nay trường có một buổi dạ hội mừng năm mới."
+        },
+        {
+          "cn": "我们打算在晚会上表演一个节目。",
+          "pinyin": "Wǒmen dǎsuan zài wǎnhuì shàng biǎoyǎn yí gè jiémù.",
+          "vn": "Chúng tôi dự định sẽ biểu diễn một tiết mục trong buổi dạ hội."
+        },
+        {
+          "cn": "晚会结束后,大家都舍不得离开。",
+          "pinyin": "Wǎnhuì jiéshù hòu, dàjiā dōu shěbude líkāi.",
+          "vn": "Sau khi buổi dạ hội kết thúc, mọi người đều không nỡ rời đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "pos": "dt.",
+      "vn": "quà tặng",
+      "examples": [
+        {
+          "cn": "这是我给你准备的生日礼物。",
+          "pinyin": "Zhè shì wǒ gěi nǐ zhǔnbèi de shēngrì lǐwù.",
+          "vn": "Đây là món quà sinh nhật tôi chuẩn bị cho bạn."
+        },
+        {
+          "cn": "我还没想好送她什么礼物。",
+          "pinyin": "Wǒ hái méi xiǎnghǎo sòng tā shénme lǐwù.",
+          "vn": "Tôi vẫn chưa nghĩ ra nên tặng cô ấy quà gì."
+        },
+        {
+          "cn": "他收到礼物以后特别开心。",
+          "pinyin": "Tā shōudào lǐwù yǐhòu tèbié kāixīn.",
+          "vn": "Sau khi nhận được quà, anh ấy vui lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "画家",
+      "pinyin": "huàjiā",
+      "pos": "dt.",
+      "vn": "họa sĩ",
+      "examples": [
+        {
+          "cn": "他从小的理想就是当一名画家。",
+          "pinyin": "Tā cóngxiǎo de lǐxiǎng jiù shì dāng yì míng huàjiā.",
+          "vn": "Ước mơ từ nhỏ của anh ấy là trở thành một họa sĩ."
+        },
+        {
+          "cn": "这位画家的作品在展览馆里展出。",
+          "pinyin": "Zhè wèi huàjiā de zuòpǐn zài zhǎnlǎnguǎn lǐ zhǎnchū.",
+          "vn": "Tác phẩm của họa sĩ này đang được trưng bày trong nhà triển lãm."
+        },
+        {
+          "cn": "她是一位很有名的画家。",
+          "pinyin": "Tā shì yí wèi hěn yǒumíng de huàjiā.",
+          "vn": "Cô ấy là một họa sĩ rất nổi tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "pos": "dt.",
+      "vn": "cái đĩa",
+      "examples": [
+        {
+          "cn": "妈妈把菜装进盘子里端上了桌。",
+          "pinyin": "Māma bǎ cài zhuāng jìn pánzi lǐ duān shàngle zhuō.",
+          "vn": "Mẹ xới thức ăn vào đĩa rồi bưng lên bàn."
+        },
+        {
+          "cn": "小心点儿,别把盘子打碎了。",
+          "pinyin": "Xiǎoxīn diǎnr, bié bǎ pánzi dǎsuì le.",
+          "vn": "Cẩn thận chút, đừng làm vỡ cái đĩa."
+        },
+        {
+          "cn": "桌子上摆着好几个盘子。",
+          "pinyin": "Zhuōzi shàng bǎizhe hǎojǐ gè pánzi.",
+          "vn": "Trên bàn bày mấy cái đĩa."
+        }
+      ]
+    },
+    {
+      "hanzi": "一边",
+      "pinyin": "yìbiān",
+      "pos": "phó.",
+      "vn": "vừa... vừa (đồng thời)",
+      "examples": [
+        {
+          "cn": "他一边吃饭一边看手机。",
+          "pinyin": "Tā yìbiān chīfàn yìbiān kàn shǒujī.",
+          "vn": "Anh ấy vừa ăn cơm vừa xem điện thoại."
+        },
+        {
+          "cn": "我们一边走一边聊天儿。",
+          "pinyin": "Wǒmen yìbiān zǒu yìbiān liáotiānr.",
+          "vn": "Chúng tôi vừa đi vừa trò chuyện."
+        },
+        {
+          "cn": "她一边听音乐一边做作业。",
+          "pinyin": "Tā yìbiān tīng yīnyuè yìbiān zuò zuòyè.",
+          "vn": "Cô ấy vừa nghe nhạc vừa làm bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "聊天儿",
+      "pinyin": "liáotiānr",
+      "pos": "dgt.",
+      "vn": "trò chuyện, tán gẫu",
+      "examples": [
+        {
+          "cn": "我和朋友经常在网上聊天儿。",
+          "pinyin": "Wǒ hé péngyou jīngcháng zài wǎngshàng liáotiānr.",
+          "vn": "Tôi và bạn thường hay trò chuyện qua mạng."
+        },
+        {
+          "cn": "晚饭后,爷爷喜欢和邻居聊天儿。",
+          "pinyin": "Wǎnfàn hòu, yéye xǐhuan hé línjū liáotiānr.",
+          "vn": "Sau bữa tối, ông nội thích trò chuyện cùng hàng xóm."
+        },
+        {
+          "cn": "我们聊天儿聊得太投入,忘了时间。",
+          "pinyin": "Wǒmen liáotiānr liáo de tài tóurù, wàngle shíjiān.",
+          "vn": "Chúng tôi nói chuyện mải mê quá quên cả giờ giấc."
+        }
+      ]
+    },
+    {
+      "hanzi": "来自",
+      "pinyin": "láizì",
+      "pos": "dgt.",
+      "vn": "đến từ",
+      "examples": [
+        {
+          "cn": "这些留学生来自世界各地。",
+          "pinyin": "Zhèxiē liúxuéshēng láizì shìjiè gèdì.",
+          "vn": "Những du học sinh này đến từ khắp nơi trên thế giới."
+        },
+        {
+          "cn": "她来自一个小城市,现在在北京工作。",
+          "pinyin": "Tā láizì yí gè xiǎo chéngshì, xiànzài zài Běijīng gōngzuò.",
+          "vn": "Cô ấy đến từ một thành phố nhỏ, giờ đang làm việc ở Bắc Kinh."
+        },
+        {
+          "cn": "他的成功来自不断的努力。",
+          "pinyin": "Tā de chénggōng láizì búduàn de nǔlì.",
+          "vn": "Thành công của anh ấy đến từ sự nỗ lực không ngừng."
+        }
+      ]
+    },
+    {
+      "hanzi": "夫妻",
+      "pinyin": "fūqī",
+      "pos": "dt.",
+      "vn": "vợ chồng",
+      "examples": [
+        {
+          "cn": "他们是一对结婚多年的夫妻。",
+          "pinyin": "Tāmen shì yí duì jiéhūn duōnián de fūqī.",
+          "vn": "Họ là một cặp vợ chồng đã kết hôn nhiều năm."
+        },
+        {
+          "cn": "这对夫妻经常一起出去旅游。",
+          "pinyin": "Zhè duì fūqī jīngcháng yìqǐ chūqù lǚyóu.",
+          "vn": "Cặp vợ chồng này thường hay cùng nhau đi du lịch."
+        },
+        {
+          "cn": "夫妻之间最重要的是互相理解。",
+          "pinyin": "Fūqī zhījiān zuì zhòngyào de shì hùxiāng lǐjiě.",
+          "vn": "Điều quan trọng nhất giữa vợ chồng là hiểu nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "直到",
+      "pinyin": "zhídào",
+      "pos": "dgt.",
+      "vn": "cho đến khi",
+      "examples": [
+        {
+          "cn": "他一直工作,直到晚上十点才回家。",
+          "pinyin": "Tā yìzhí gōngzuò, zhídào wǎnshang shí diǎn cái huíjiā.",
+          "vn": "Anh ấy làm việc liên tục, mãi đến mười giờ tối mới về nhà."
+        },
+        {
+          "cn": "我等她,直到她出现为止。",
+          "pinyin": "Wǒ děng tā, zhídào tā chūxiàn wéizhǐ.",
+          "vn": "Tôi chờ cô ấy cho đến khi cô ấy xuất hiện."
+        },
+        {
+          "cn": "他一直没放弃,直到最后成功了。",
+          "pinyin": "Tā yìzhí méi fàngqì, zhídào zuìhòu chénggōng le.",
+          "vn": "Anh ấy chưa bao giờ từ bỏ, cho đến cuối cùng đã thành công."
+        }
+      ]
+    },
+    {
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "pos": "dt.",
+      "vn": "bản đồ",
+      "examples": [
+        {
+          "cn": "我用手机地图找到了那家饭店。",
+          "pinyin": "Wǒ yòng shǒujī dìtú zhǎodàole nà jiā fàndiàn.",
+          "vn": "Tôi dùng bản đồ điện thoại tìm được nhà hàng đó."
+        },
+        {
+          "cn": "墙上挂着一张中国地图。",
+          "pinyin": "Qiáng shàng guàzhe yì zhāng Zhōngguó dìtú.",
+          "vn": "Trên tường treo một tấm bản đồ Trung Quốc."
+        },
+        {
+          "cn": "不认识路的话,可以看看地图。",
+          "pinyin": "Bú rènshi lù dehuà, kěyǐ kànkan dìtú.",
+          "vn": "Nếu không biết đường thì có thể xem bản đồ."
+        }
+      ]
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "dt.",
+      "vn": "chấm, điểm",
+      "examples": [
+        {
+          "cn": "黑板上有一个红色的点。",
+          "pinyin": "Hēibǎn shàng yǒu yí gè hóngsè de diǎn.",
+          "vn": "Trên bảng đen có một dấu chấm màu đỏ."
+        },
+        {
+          "cn": "她在地图上画了一个点,表示我们的位置。",
+          "pinyin": "Tā zài dìtú shàng huàle yí gè diǎn, biǎoshì wǒmen de wèizhi.",
+          "vn": "Cô ấy vẽ một chấm trên bản đồ để biểu thị vị trí của chúng ta."
+        },
+        {
+          "cn": "这件衣服上有很多小白点。",
+          "pinyin": "Zhè jiàn yīfu shàng yǒu hěn duō xiǎo bái diǎn.",
+          "vn": "Chiếc áo này có rất nhiều chấm trắng nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "感到",
+      "pinyin": "gǎndào",
+      "pos": "dgt.",
+      "vn": "cảm thấy",
+      "examples": [
+        {
+          "cn": "听到这个消息,我感到非常意外。",
+          "pinyin": "Tīngdào zhège xiāoxi, wǒ gǎndào fēicháng yìwài.",
+          "vn": "Nghe tin này, tôi cảm thấy rất bất ngờ."
+        },
+        {
+          "cn": "第一次来中国,他感到有点儿不习惯。",
+          "pinyin": "Dìyī cì lái Zhōngguó, tā gǎndào yǒudiǎnr bù xíguàn.",
+          "vn": "Lần đầu đến Trung Quốc, anh ấy cảm thấy hơi chưa quen."
+        },
+        {
+          "cn": "能帮到你,我感到很高兴。",
+          "pinyin": "Néng bāngdào nǐ, wǒ gǎndào hěn gāoxìng.",
+          "vn": "Giúp được bạn, tôi cảm thấy rất vui."
+        }
+      ]
+    },
+    {
+      "hanzi": "东方",
+      "pinyin": "dōngfāng",
+      "pos": "dt.",
+      "vn": "phương Đông",
+      "examples": [
+        {
+          "cn": "太阳从东方升起。",
+          "pinyin": "Tàiyáng cóng dōngfāng shēngqǐ.",
+          "vn": "Mặt trời mọc ở phương Đông."
+        },
+        {
+          "cn": "东方文化和西方文化有很多不同。",
+          "pinyin": "Dōngfāng wénhuà hé xīfāng wénhuà yǒu hěn duō bùtóng.",
+          "vn": "Văn hóa phương Đông và văn hóa phương Tây có nhiều điểm khác nhau."
+        },
+        {
+          "cn": "他对东方的历史很感兴趣。",
+          "pinyin": "Tā duì dōngfāng de lìshǐ hěn gǎn xìngqù.",
+          "vn": "Anh ấy rất hứng thú với lịch sử phương Đông."
+        }
+      ]
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "pos": "dt.",
+      "vn": "văn hóa",
+      "examples": [
+        {
+          "cn": "我对中国文化很感兴趣。",
+          "pinyin": "Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+          "vn": "Tôi rất hứng thú với văn hóa Trung Quốc."
+        },
+        {
+          "cn": "不同国家的文化各有特点。",
+          "pinyin": "Bùtóng guójiā de wénhuà gè yǒu tèdiǎn.",
+          "vn": "Văn hóa của các nước khác nhau đều có nét đặc trưng riêng."
+        },
+        {
+          "cn": "学一门语言也是在了解一种文化。",
+          "pinyin": "Xué yì mén yǔyán yě shì zài liǎojiě yì zhǒng wénhuà.",
+          "vn": "Học một ngôn ngữ cũng là đang tìm hiểu một nền văn hóa."
+        }
+      ]
+    },
+    {
+      "hanzi": "英国",
+      "pinyin": "Yīngguó",
+      "pos": "danh từ riêng",
+      "vn": "nước Anh",
+      "examples": [
+        {
+          "cn": "她去英国留学了三年。",
+          "pinyin": "Tā qù Yīngguó liúxué le sān nián.",
+          "vn": "Cô ấy đã đi du học ở Anh ba năm."
+        },
+        {
+          "cn": "英国的天气经常下雨。",
+          "pinyin": "Yīngguó de tiānqì jīngcháng xiàyǔ.",
+          "vn": "Thời tiết ở Anh thường hay mưa."
+        },
+        {
+          "cn": "他来自英国,中文说得很好。",
+          "pinyin": "Tā láizì Yīngguó, Zhōngwén shuō de hěn hǎo.",
+          "vn": "Anh ấy đến từ nước Anh, nói tiếng Trung rất giỏi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "假设复句\"……的话，就……\" - Câu phức giả thiết \"……的话，就……\"",
+      "explanation_vn": "Trong câu phức giả thiết \"……的话，就……\", mệnh đề trước nêu ra tình huống giả định, mệnh đề sau nêu kết quả hoặc kết luận được rút ra; cấu trúc này chủ yếu dùng trong khẩu ngữ. Công thức: giả thiết+的话, CN+就+kết quả; có thể thêm 如果/要是 ở đầu vế giả thiết. Lưu ý: 的话 đứng cuối vế điều kiện, thường gặp trong văn nói; hai vế có thể khác chủ ngữ; vế kết quả thường có 就.",
+      "examples": [
+        {
+          "cn": "你们有时间的话，就来我家做客。",
+          "pinyin": "Nǐmen yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè.",
+          "vn": "Nếu các bạn có thời gian, thì đến nhà tôi làm khách."
+        },
+        {
+          "cn": "你觉得满意的话，咱们就买。",
+          "pinyin": "Nǐ juéde mǎnyì dehuà, zánmen jiù mǎi.",
+          "vn": "Nếu bạn thấy hài lòng, thì chúng ta mua."
+        },
+        {
+          "cn": "明天天气好的话，我就去爬山。",
+          "pinyin": "Míngtiān tiānqì hǎo dehuà, wǒ jiù qù pá shān.",
+          "vn": "Nếu ngày mai thời tiết tốt, tôi sẽ đi leo núi."
+        }
+      ]
+    },
+    {
+      "title": "\"把\"字句（4） - Câu chữ \"把\" (4)",
+      "explanation_vn": "Trong câu chữ \"把\", sau động từ sử dụng bổ ngữ xu hướng hoặc bổ ngữ trạng thái, biểu thị động tác làm cho người hoặc sự vật xác định có sự thay đổi về vị trí hoặc trạng thái. Cấu trúc cơ bản: Chủ ngữ + 把 + Tân ngữ + Động từ + Bổ ngữ xu hướng/trạng thái. Công thức: CN+把+TN+ĐT+BN xu hướng; CN+把+TN+ĐT+得+BN trạng thái. Lưu ý: 把+tân ngữ+V+bổ ngữ xu hướng (进去, 出来...) nói hướng di chuyển; 把+tân ngữ+V得+tính từ nói mức độ/cách làm (thường để nhận xét); sau 把 là tân ngữ xác định; đặt 不/没 và động từ năng nguyện trước 把.",
+      "examples": [
+        {
+          "cn": "你把声音开得太大了。",
+          "pinyin": "Nǐ bǎ shēngyīn kāi de tài dà le.",
+          "vn": "Bạn mở âm lượng to quá rồi."
+        },
+        {
+          "cn": "他把球踢进去了吗？",
+          "pinyin": "Tā bǎ qiú tī jìnqù le ma?",
+          "vn": "Anh ấy đã đá bóng vào chưa?"
+        },
+        {
+          "cn": "你把字写得太小了，我看不清楚。",
+          "pinyin": "Nǐ bǎ zì xiě de tài xiǎo le, wǒ kàn bù qīngchǔ.",
+          "vn": "Bạn viết chữ nhỏ quá, tôi không nhìn rõ."
+        }
+      ]
+    },
+    {
+      "title": "并列复句\"一边……，一边……\" - Câu phức song song \"一边……，一边……\"",
+      "explanation_vn": "Câu phức song song \"一边……，一边……\" biểu thị hai hành động diễn ra đồng thời, có thể rút gọn thành \"边……边……\". Công thức: CN+一边+ĐT1,一边+ĐT2 → \"vừa V1 vừa V2\"; rút gọn: CN+边+ĐT1+边+ĐT2. Lưu ý: cùng một người làm hai việc đồng thời, có thể rút gọn thành 边......边......; dùng đủ hai 一边 hoặc hai 边 để nối hai hành động; so sánh: 又......又...... nối hai đặc điểm, 先......然后...... dùng cho hai hành động lần lượt.",
+      "examples": [
+        {
+          "cn": "咱们一边吃蛋糕，一边聊天儿吧。",
+          "pinyin": "Zánmen yìbiān chī dàngāo, yìbiān liáotiānr ba.",
+          "vn": "Chúng ta vừa ăn bánh ga-tô vừa trò chuyện nhé."
+        },
+        {
+          "cn": "我喜欢一边跑步，一边听音乐。",
+          "pinyin": "Wǒ xǐhuan yìbiān pǎobù, yìbiān tīng yīnyuè.",
+          "vn": "Tôi thích vừa chạy bộ vừa nghe nhạc."
+        },
+        {
+          "cn": "你不应该边开车边打电话。",
+          "pinyin": "Nǐ bù yīnggāi biān kāichē biān dǎ diànhuà.",
+          "vn": "Bạn không nên vừa lái xe vừa gọi điện thoại."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "今天我请客，你们想吃什么就点什么！",
+          "pinyin": "Jīntiān wǒ qǐngkè, nǐmen xiǎng chī shénme jiù diǎn shénme!"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那我就不客气了。听说这家饭馆的鱼做得很特别？",
+          "pinyin": "Nà wǒ jiù bú kèqi le. Tīngshuō zhè jiā fànguǎn de yú zuò de hěn tèbié?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "对，南方菜跟你们北方菜的做法不同。除了鱼，你们还想吃什么？",
+          "pinyin": "Duì, nánfāng cài gēn nǐmen běifāng cài de zuòfǎ bùtóng. Chúle yú, nǐmen hái xiǎng chī shénme?"
+        },
+        {
+          "speaker": "同事",
+          "cn": "我不常吃南方菜，还是你决定吧。",
+          "pinyin": "Wǒ bù cháng chī nánfāng cài, háishi nǐ juédìng ba."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "好，那再加一个鸡肉，一个……",
+          "pinyin": "Hǎo, nà zài jiā yí gè jīròu, yí gè……"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "咱们就三个人，别点那么多。",
+          "pinyin": "Zánmen jiù sān gè rén, bié diǎn nàme duō."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "好，那先来这几个菜。",
+          "pinyin": "Hǎo, nà xiān lái zhè jǐ gè cài."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对了，下周我儿子过生日，你们有时间的话，就来我家做客，我给你们做北京菜。",
+          "pinyin": "Duìle, xiàzhōu wǒ érzi guò shēngrì, nǐmen yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè, wǒ gěi nǐmen zuò Běijīng cài."
+        }
+      ],
+      "translation_vn": "Dương Đồng Nhạc: Hôm nay tôi mời khách, các bạn muốn ăn gì thì cứ gọi!\nVương Nhất Tuyết: Vậy thì tôi không khách sáo nữa. Nghe nói món cá ở nhà hàng này làm rất đặc biệt?\nDương Đồng Nhạc: Đúng vậy, món ăn miền Nam có cách chế biến khác với món ăn miền Bắc của các bạn. Ngoài cá ra, các bạn còn muốn ăn gì nữa?\nĐồng nghiệp: Tôi không thường ăn món miền Nam, cứ để anh quyết định đi.\nDương Đồng Nhạc: Được, vậy gọi thêm một món thịt gà, một...\nVương Nhất Tuyết: Chúng ta chỉ có ba người thôi, đừng gọi nhiều quá.\nDương Đồng Nhạc: Được, vậy trước tiên cứ mang mấy món này lên.\nVương Nhất Tuyết: Đúng rồi, tuần sau con trai tôi sinh nhật, nếu các bạn có thời gian thì đến nhà tôi chơi, tôi sẽ làm món Bắc Kinh cho các bạn.",
+      "audio_dialogue": "13-1.mp3",
+      "audio_vocab": "13-2.mp3",
+      "questions": [
+        {
+          "q_cn": "这家饭馆的鱼做得怎么样？",
+          "q_vn": "Món cá ở nhà hàng này được làm như thế nào?",
+          "a_cn": "这家饭馆的鱼做得很特别。",
+          "a_vn": "Món cá ở nhà hàng này làm rất đặc biệt."
+        },
+        {
+          "q_cn": "除了鱼，他们还点了什么菜？",
+          "q_vn": "Ngoài cá ra, họ còn gọi thêm món gì?",
+          "a_cn": "他们还加了一个鸡肉。",
+          "a_vn": "Họ gọi thêm một món thịt gà."
+        },
+        {
+          "q_cn": "下周谁过生日？",
+          "q_vn": "Tuần sau là sinh nhật của ai?",
+          "a_cn": "下周是王一雪的儿子过生日。",
+          "a_vn": "Tuần sau là sinh nhật con trai của Vương Nhất Tuyết."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "第一次请新邻居来做客，总是担心有什么没准备好。",
+          "pinyin": "Dì yī cì qǐng xīn línjū lái zuòkè, zǒngshì dānxīn yǒu shénme méi zhǔnbèi hǎo."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "放心吧，我帮你看了，都已经准备好了。",
+          "pinyin": "Fàngxīn ba, wǒ bāng nǐ kàn le, dōu yǐjīng zhǔnbèi hǎo le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我记得刚才已经把饮料拿出来了，怎么不见了？",
+          "pinyin": "Wǒ jìde gāngcái yǐjīng bǎ yǐnliào ná chūlái le, zěnme bú jiàn le?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我把饮料和酒都放进冰箱里了，客人来了再拿出来。",
+          "pinyin": "Wǒ bǎ yǐnliào hé jiǔ dōu fàng jìn bīngxiāng lǐ le, kèrén lái le zài ná chūlái."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "音乐的声音合适吗？",
+          "pinyin": "Yīnyuè de shēngyīn héshì ma?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "你把声音开得太大了，我去关小一点儿。",
+          "pinyin": "Nǐ bǎ shēngyīn kāi de tài dà le, wǒ qù guān xiǎo yìdiǎnr."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好，那我们就等客人来吧。",
+          "pinyin": "Hǎo, nà wǒmen jiù děng kèrén lái ba."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Lần đầu tiên mời hàng xóm mới đến chơi, cứ lo lắng không biết có chuẩn bị thiếu gì không.\nLưu Minh: Yên tâm đi, anh đã kiểm tra giúp em rồi, mọi thứ đều đã chuẩn bị xong cả rồi.\nVương Nhất Tuyết: Em nhớ là vừa nãy đã lấy đồ uống ra rồi, sao giờ không thấy nữa?\nLưu Minh: Anh đã cất đồ uống và rượu vào tủ lạnh rồi, đợi khách đến thì lấy ra sau.\nVương Nhất Tuyết: Âm lượng nhạc như vậy có phù hợp không?\nLưu Minh: Em mở to quá rồi, để anh đi vặn nhỏ lại một chút.\nVương Nhất Tuyết: Được rồi, vậy chúng ta cứ đợi khách đến thôi.",
+      "audio_dialogue": "13-3.mp3",
+      "audio_vocab": "13-4.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明把饮料和酒放到哪里了？",
+          "q_vn": "Lưu Minh đã cất đồ uống và rượu vào đâu?",
+          "a_cn": "刘明把饮料和酒都放进冰箱里了。",
+          "a_vn": "Lưu Minh đã cất đồ uống và rượu vào trong tủ lạnh."
+        },
+        {
+          "q_cn": "王一雪觉得音乐的声音怎么样？",
+          "q_vn": "Vương Nhất Tuyết cảm thấy âm lượng nhạc như thế nào?",
+          "a_cn": "刘明说声音开得太大了，要去关小一点儿。",
+          "a_vn": "Lưu Minh nói âm lượng mở to quá, cần vặn nhỏ lại một chút."
+        },
+        {
+          "q_cn": "这是王一雪第几次请新邻居来做客？",
+          "q_vn": "Đây là lần thứ mấy Vương Nhất Tuyết mời hàng xóm mới đến chơi?",
+          "a_cn": "这是第一次请新邻居来做客。",
+          "a_vn": "Đây là lần đầu tiên mời hàng xóm mới đến chơi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "谢谢你们来参加我儿子的生日晚会，希望大家今晚玩得开心。",
+          "pinyin": "Xièxie nǐmen lái cānjiā wǒ érzi de shēngrì wǎnhuì, xīwàng dàjiā jīnwǎn wán de kāixīn."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "小明，生日快乐！我准备了一个小礼物，希望你喜欢！",
+          "pinyin": "Xiǎomíng, shēngrì kuàilè! Wǒ zhǔnbèi le yí gè xiǎo lǐwù, xīwàng nǐ xǐhuan!"
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "谢谢您，我可以打开吗？",
+          "pinyin": "Xièxie nín, wǒ kěyǐ dǎkāi ma?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "当然可以，你妈妈说你跟姐姐一样，都喜欢画画，对吗？",
+          "pinyin": "Dāngrán kěyǐ, nǐ māma shuō nǐ gēn jiějie yíyàng, dōu xǐhuan huàhuà, duì ma?"
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "对，我想做一名画家。啊！画板和画笔，这正是我需要的。我太喜欢了。",
+          "pinyin": "Duì, wǒ xiǎng zuò yì míng huàjiā. À! Huàbǎn hé huàbǐ, zhè zhèng shì wǒ xūyào de. Wǒ tài xǐhuan le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我去把盘子拿过来，咱们一边吃蛋糕，一边聊天儿吧。",
+          "pinyin": "Wǒ qù bǎ pánzi ná guòlái, zánmen yìbiān chī dàngāo, yìbiān liáotiānr ba."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Cảm ơn mọi người đã đến dự tiệc sinh nhật của con trai tôi, mong mọi người tối nay chơi vui vẻ.\nDương Đồng Nhạc: Tiểu Minh, chúc mừng sinh nhật! Chú đã chuẩn bị một món quà nhỏ, mong cháu thích nhé!\nLưu Tiểu Minh: Cháu cảm ơn chú, cháu mở ra được không ạ?\nDương Đồng Nhạc: Đương nhiên được, mẹ cháu nói cháu giống chị gái, đều thích vẽ tranh, đúng không?\nLưu Tiểu Minh: Đúng ạ, cháu muốn trở thành một họa sĩ. A! Bảng vẽ và bút vẽ, đây đúng là thứ cháu cần. Cháu thích quá.\nVương Nhất Tuyết: Mẹ đi lấy đĩa đây, chúng ta vừa ăn bánh vừa trò chuyện nhé.",
+      "audio_dialogue": "13-5.mp3",
+      "audio_vocab": "13-6.mp3",
+      "questions": [
+        {
+          "q_cn": "杨同乐给小明准备了什么礼物？",
+          "q_vn": "Dương Đồng Nhạc đã chuẩn bị quà gì cho Tiểu Minh?",
+          "a_cn": "杨同乐给小明准备了画板和画笔。",
+          "a_vn": "Dương Đồng Nhạc đã chuẩn bị bảng vẽ và bút vẽ cho Tiểu Minh."
+        },
+        {
+          "q_cn": "小明以后想做什么？",
+          "q_vn": "Sau này Tiểu Minh muốn làm gì?",
+          "a_cn": "小明想做一名画家。",
+          "a_vn": "Tiểu Minh muốn trở thành một họa sĩ."
+        },
+        {
+          "q_cn": "小明和谁一样喜欢画画？",
+          "q_vn": "Tiểu Minh giống ai cũng thích vẽ tranh?",
+          "a_cn": "小明跟姐姐一样喜欢画画。",
+          "a_vn": "Tiểu Minh giống chị gái, đều thích vẽ tranh."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我的新邻居是来自英国的夫妻。",
+          "pinyin": "Wǒ de xīn línjū shì láizì Yīngguó de fūqī."
+        },
+        {
+          "speaker": "",
+          "cn": "上周我去他们家做客了。",
+          "pinyin": "Shàng zhōu wǒ qù tāmen jiā zuòkè le."
+        },
+        {
+          "speaker": "",
+          "cn": "他们做了很多好吃的，还准备了英国的红茶。",
+          "pinyin": "Tāmen zuò le hěn duō hǎochī de, hái zhǔnbèi le Yīngguó de hóngchá."
+        },
+        {
+          "speaker": "",
+          "cn": "那天我跟他们一边喝红茶，一边聊天儿，直到十二点多才回家。",
+          "pinyin": "Nà tiān wǒ gēn tāmen yìbiān hē hóngchá, yìbiān liáotiānr, zhídào shí'èr diǎn duō cái huí jiā."
+        },
+        {
+          "speaker": "",
+          "cn": "他们年轻的时候喜欢旅游，他家有一张世界地图，上面每一个红点都是他们去过的地方。",
+          "pinyin": "Tāmen niánqīng de shíhou xǐhuan lǚyóu, tā jiā yǒu yì zhāng shìjiè dìtú, shàngmiàn měi yí gè hóngdiǎn dōu shì tāmen qù guò de dìfāng."
+        },
+        {
+          "speaker": "",
+          "cn": "后来，他们感到东方的文化很特别，就开始学习中文。",
+          "pinyin": "Hòulái, tāmen gǎndào dōngfāng de wénhuà hěn tèbié, jiù kāishǐ xuéxí Zhōngwén."
+        },
+        {
+          "speaker": "",
+          "cn": "今天是小明的生日，我请他们到我家玩，来看看中国人的家，也尝尝中国菜。",
+          "pinyin": "Jīntiān shì Xiǎomíng de shēngrì, wǒ qǐng tāmen dào wǒ jiā wán, lái kànkan Zhōngguórén de jiā, yě chángchang Zhōngguó cài."
+        }
+      ],
+      "translation_vn": "Hàng xóm mới của tôi là một cặp vợ chồng đến từ nước Anh. Tuần trước tôi đã đến nhà họ chơi. Họ đã làm rất nhiều món ngon, còn chuẩn bị cả trà đen của Anh. Hôm đó tôi vừa uống trà đen với họ vừa trò chuyện, mãi đến hơn mười hai giờ mới về nhà. Lúc còn trẻ họ rất thích đi du lịch, nhà họ có một tấm bản đồ thế giới, trên đó mỗi một chấm đỏ đều là nơi họ đã từng đến. Sau này, họ cảm thấy văn hóa phương Đông rất đặc biệt, nên bắt đầu học tiếng Trung. Hôm nay là sinh nhật của Tiểu Minh, tôi mời họ đến nhà tôi chơi, để xem nhà của người Trung Quốc như thế nào, và cũng để nếm thử món ăn Trung Quốc.",
+      "audio_dialogue": "13-7.mp3",
+      "audio_vocab": "13-8.mp3",
+      "questions": [
+        {
+          "q_cn": "新邻居是从哪个国家来的？",
+          "q_vn": "Hàng xóm mới đến từ nước nào?",
+          "a_cn": "新邻居是来自英国的夫妻。",
+          "a_vn": "Hàng xóm mới là một cặp vợ chồng đến từ nước Anh."
+        },
+        {
+          "q_cn": "那天在邻居家他们一边喝什么一边聊天儿？",
+          "q_vn": "Hôm đó ở nhà hàng xóm họ vừa uống gì vừa trò chuyện?",
+          "a_cn": "他们一边喝红茶一边聊天儿。",
+          "a_vn": "Họ vừa uống trà đen vừa trò chuyện."
+        },
+        {
+          "q_cn": "邻居家的世界地图上的红点是什么意思？",
+          "q_vn": "Những chấm đỏ trên bản đồ thế giới ở nhà hàng xóm có ý nghĩa gì?",
+          "a_cn": "每一个红点都是他们去过的地方。",
+          "a_vn": "Mỗi một chấm đỏ đều là nơi họ đã từng đến."
+        }
+      ]
+    }
+  ]
+}

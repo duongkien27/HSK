@@ -1,0 +1,1267 @@
+{
+  "vocab": [
+    {
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "pos": "dt.",
+      "vn": "chàng trai, anh chàng",
+      "examples": [
+        {
+          "cn": "这个小伙子真能干。",
+          "pinyin": "Zhège xiǎohuǒzi zhēn nénggàn.",
+          "vn": "Chàng trai này thật giỏi giang."
+        },
+        {
+          "cn": "那个小伙子长得很帅。",
+          "pinyin": "Nàge xiǎohuǒzi zhǎng de hěn shuài.",
+          "vn": "Chàng trai đó trông rất đẹp trai."
+        },
+        {
+          "cn": "小伙子，你这是要去哪儿啊？",
+          "pinyin": "Xiǎohuǒzi, nǐ zhè shì yào qù nǎr a?",
+          "vn": "Này chàng trai, cậu định đi đâu vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "气温",
+      "pinyin": "qìwēn",
+      "pos": "dt.",
+      "vn": "nhiệt độ không khí",
+      "examples": [
+        {
+          "cn": "今天气温下降了很多。",
+          "pinyin": "Jīntiān qìwēn xiàjiàngle hěn duō.",
+          "vn": "Hôm nay nhiệt độ không khí giảm xuống rất nhiều."
+        },
+        {
+          "cn": "这几天气温一直很高。",
+          "pinyin": "Zhè jǐ tiān qìwēn yìzhí hěn gāo.",
+          "vn": "Mấy ngày nay nhiệt độ không khí luôn cao."
+        },
+        {
+          "cn": "气温变化大，注意保暖。",
+          "pinyin": "Qìwēn biànhuà dà, zhùyì bǎonuǎn.",
+          "vn": "Nhiệt độ thay đổi lớn, chú ý giữ ấm."
+        }
+      ]
+    },
+    {
+      "hanzi": "零下",
+      "pinyin": "líng xià",
+      "pos": "",
+      "vn": "dưới 0 độ, âm độ",
+      "examples": [
+        {
+          "cn": "哈尔滨冬天经常是零下二十多度。",
+          "pinyin": "Hā'ěrbīn dōngtiān jīngcháng shì líng xià èrshí duō dù.",
+          "vn": "Mùa đông Cáp Nhĩ Tân thường âm hơn hai mươi độ."
+        },
+        {
+          "cn": "今天气温零下五度，特别冷。",
+          "pinyin": "Jīntiān qìwēn líng xià wǔ dù, tèbié lěng.",
+          "vn": "Hôm nay nhiệt độ âm năm độ, lạnh vô cùng."
+        },
+        {
+          "cn": "零下的天气里，河水都结冰了。",
+          "pinyin": "Líng xià de tiānqì lǐ, héshuǐ dōu jiébīng le.",
+          "vn": "Trong thời tiết dưới 0 độ, nước sông đã đóng băng."
+        }
+      ]
+    },
+    {
+      "hanzi": "度",
+      "pinyin": "dù",
+      "pos": "lượng.",
+      "vn": "độ",
+      "examples": [
+        {
+          "cn": "今天最高温度三十五度。",
+          "pinyin": "Jīntiān zuì gāo wēndù sānshíwǔ dù.",
+          "vn": "Nhiệt độ cao nhất hôm nay là ba mươi lăm độ."
+        },
+        {
+          "cn": "水烧到一百度就会沸腾。",
+          "pinyin": "Shuǐ shāo dào yìbǎi dù jiù huì fèiténg.",
+          "vn": "Nước đun đến một trăm độ sẽ sôi."
+        },
+        {
+          "cn": "这个角度大概是九十度。",
+          "pinyin": "Zhège jiǎodù dàgài shì jiǔshí dù.",
+          "vn": "Góc này khoảng chín mươi độ."
+        }
+      ]
+    },
+    {
+      "hanzi": "冻",
+      "pinyin": "dòng",
+      "pos": "dgt.",
+      "vn": "lạnh cóng, đóng băng",
+      "examples": [
+        {
+          "cn": "外面太冷了，我的手都冻僵了。",
+          "pinyin": "Wàimiàn tài lěng le, wǒ de shǒu dōu dòngjiāng le.",
+          "vn": "Bên ngoài lạnh quá, tay tôi lạnh cóng cứng cả lại."
+        },
+        {
+          "cn": "把肉放进冰箱冻一下。",
+          "pinyin": "Bǎ ròu fàng jìn bīngxiāng dòng yíxià.",
+          "vn": "Cho thịt vào tủ lạnh đông một chút."
+        },
+        {
+          "cn": "河面都冻住了。",
+          "pinyin": "Hémiàn dōu dòngzhù le.",
+          "vn": "Mặt sông đều đã đóng băng."
+        }
+      ]
+    },
+    {
+      "hanzi": "后悔",
+      "pinyin": "hòuhuǐ",
+      "pos": "dgt.",
+      "vn": "hối hận",
+      "examples": [
+        {
+          "cn": "我很后悔当初没有好好学习。",
+          "pinyin": "Wǒ hěn hòuhuǐ dāngchū méiyǒu hǎohāo xuéxí.",
+          "vn": "Tôi rất hối hận vì ngày trước đã không học hành đàng hoàng."
+        },
+        {
+          "cn": "你要是现在放弃，以后会后悔的。",
+          "pinyin": "Nǐ yàoshi xiànzài fàngqì, yǐhòu huì hòuhuǐ de.",
+          "vn": "Nếu bây giờ bạn bỏ cuộc, sau này sẽ hối hận đấy."
+        },
+        {
+          "cn": "他后悔没有听父母的话。",
+          "pinyin": "Tā hòuhuǐ méiyǒu tīng fùmǔ de huà.",
+          "vn": "Anh ấy hối hận vì không nghe lời bố mẹ."
+        }
+      ]
+    },
+    {
+      "hanzi": "就是",
+      "pinyin": "jiùshì",
+      "pos": "phó.",
+      "vn": "đúng vậy, chính là",
+      "examples": [
+        {
+          "cn": "对，我就是这个意思。",
+          "pinyin": "Duì, wǒ jiùshì zhège yìsi.",
+          "vn": "Đúng vậy, ý tôi chính là như vậy."
+        },
+        {
+          "cn": "他就是我们常说的那个人。",
+          "pinyin": "Tā jiùshì wǒmen cháng shuō de nàge rén.",
+          "vn": "Anh ta chính là người mà chúng ta hay nhắc tới."
+        },
+        {
+          "cn": "就是因为下雨，比赛才取消了。",
+          "pinyin": "Jiùshì yīnwèi xiàyǔ, bǐsài cái qǔxiāo le.",
+          "vn": "Chính vì trời mưa nên trận đấu mới bị hủy."
+        }
+      ]
+    },
+    {
+      "hanzi": "温度",
+      "pinyin": "wēndù",
+      "pos": "dt.",
+      "vn": "nhiệt độ",
+      "examples": [
+        {
+          "cn": "今天的温度有点低。",
+          "pinyin": "Jīntiān de wēndù yǒudiǎn dī.",
+          "vn": "Nhiệt độ hôm nay hơi thấp."
+        },
+        {
+          "cn": "请调一下空调的温度。",
+          "pinyin": "Qǐng tiáo yíxià kōngtiáo de wēndù.",
+          "vn": "Làm ơn chỉnh lại nhiệt độ điều hòa."
+        },
+        {
+          "cn": "这里的温度全年都很稳定。",
+          "pinyin": "Zhèlǐ de wēndù quánnián dōu hěn wěndìng.",
+          "vn": "Nhiệt độ ở đây ổn định quanh năm."
+        }
+      ]
+    },
+    {
+      "hanzi": "差别",
+      "pinyin": "chābié",
+      "pos": "dt.",
+      "vn": "sự khác biệt",
+      "examples": [
+        {
+          "cn": "南方和北方的气候差别很大。",
+          "pinyin": "Nánfāng hé běifāng de qìhòu chābié hěn dà.",
+          "vn": "Khí hậu miền Nam và miền Bắc khác nhau rất nhiều."
+        },
+        {
+          "cn": "这两种产品质量差别不大。",
+          "pinyin": "Zhè liǎng zhǒng chǎnpǐn zhìliàng chābié bú dà.",
+          "vn": "Chất lượng của hai sản phẩm này không khác nhau nhiều."
+        },
+        {
+          "cn": "他们俩的想法差别很大。",
+          "pinyin": "Tāmen liǎ de xiǎngfǎ chābié hěn dà.",
+          "vn": "Suy nghĩ của hai người họ khác nhau rất nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "厚",
+      "pinyin": "hòu",
+      "pos": "tt.",
+      "vn": "dày",
+      "examples": [
+        {
+          "cn": "这本书很厚，我还没看完。",
+          "pinyin": "Zhè běn shū hěn hòu, wǒ hái méi kànwán.",
+          "vn": "Cuốn sách này rất dày, tôi vẫn chưa đọc xong."
+        },
+        {
+          "cn": "冬天要穿厚一点的衣服。",
+          "pinyin": "Dōngtiān yào chuān hòu yìdiǎn de yīfu.",
+          "vn": "Mùa đông phải mặc quần áo dày hơn một chút."
+        },
+        {
+          "cn": "这件大衣挺厚的，很保暖。",
+          "pinyin": "Zhè jiàn dàyī tǐng hòu de, hěn bǎonuǎn.",
+          "vn": "Chiếc áo khoác này khá dày, rất giữ ấm."
+        }
+      ]
+    },
+    {
+      "hanzi": "广州",
+      "pinyin": "Guǎngzhōu",
+      "pos": "danh từ riêng",
+      "vn": "Quảng Châu",
+      "examples": [
+        {
+          "cn": "我下个月要去广州出差。",
+          "pinyin": "Wǒ xià ge yuè yào qù Guǎngzhōu chūchāi.",
+          "vn": "Tháng sau tôi phải đi công tác Quảng Châu."
+        },
+        {
+          "cn": "广州的夏天特别热。",
+          "pinyin": "Guǎngzhōu de xiàtiān tèbié rè.",
+          "vn": "Mùa hè ở Quảng Châu đặc biệt nóng."
+        },
+        {
+          "cn": "她是广州人。",
+          "pinyin": "Tā shì Guǎngzhōu rén.",
+          "vn": "Cô ấy là người Quảng Châu."
+        }
+      ]
+    },
+    {
+      "hanzi": "哈尔滨",
+      "pinyin": "Hā'ěrbīn",
+      "pos": "danh từ riêng",
+      "vn": "Cáp Nhĩ Tân",
+      "examples": [
+        {
+          "cn": "哈尔滨的冰雕很有名。",
+          "pinyin": "Hā'ěrbīn de bīngdiāo hěn yǒumíng.",
+          "vn": "Tượng băng ở Cáp Nhĩ Tân rất nổi tiếng."
+        },
+        {
+          "cn": "哈尔滨冬天非常冷。",
+          "pinyin": "Hā'ěrbīn dōngtiān fēicháng lěng.",
+          "vn": "Mùa đông ở Cáp Nhĩ Tân rất lạnh."
+        },
+        {
+          "cn": "他是哈尔滨人，特别能喝酒。",
+          "pinyin": "Tā shì Hā'ěrbīn rén, tèbié néng hē jiǔ.",
+          "vn": "Anh ấy là người Cáp Nhĩ Tân, uống rượu rất giỏi."
+        }
+      ]
+    },
+    {
+      "hanzi": "寒假",
+      "pinyin": "hánjià",
+      "pos": "dt.",
+      "vn": "kỳ nghỉ đông",
+      "examples": [
+        {
+          "cn": "寒假我打算回老家过年。",
+          "pinyin": "Hánjià wǒ dǎsuàn huí lǎojiā guònián.",
+          "vn": "Kỳ nghỉ đông tôi định về quê ăn Tết."
+        },
+        {
+          "cn": "孩子们寒假都在家写作业。",
+          "pinyin": "Háizimen hánjià dōu zài jiā xiě zuòyè.",
+          "vn": "Bọn trẻ nghỉ đông đều ở nhà làm bài tập."
+        },
+        {
+          "cn": "寒假期间学校不上课。",
+          "pinyin": "Hánjià qījiān xuéxiào bú shàngkè.",
+          "vn": "Trong kỳ nghỉ đông trường không học."
+        }
+      ]
+    },
+    {
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "pos": "tt./dgt.",
+      "vn": "ấm áp; trở nên ấm áp",
+      "examples": [
+        {
+          "cn": "今天天气很暖和。",
+          "pinyin": "Jīntiān tiānqì hěn nuǎnhuo.",
+          "vn": "Hôm nay thời tiết rất ấm áp."
+        },
+        {
+          "cn": "多穿点衣服，暖和一些。",
+          "pinyin": "Duō chuān diǎn yīfu, nuǎnhuo yìxiē.",
+          "vn": "Mặc thêm quần áo để ấm hơn một chút."
+        },
+        {
+          "cn": "屋里开了暖气，特别暖和。",
+          "pinyin": "Wū lǐ kāile nuǎnqì, tèbié nuǎnhuo.",
+          "vn": "Trong phòng bật lò sưởi nên rất ấm áp."
+        }
+      ]
+    },
+    {
+      "hanzi": "低于",
+      "pinyin": "dīyú",
+      "pos": "dgt.",
+      "vn": "thấp hơn",
+      "examples": [
+        {
+          "cn": "今天的气温低于零度。",
+          "pinyin": "Jīntiān de qìwēn dīyú líng dù.",
+          "vn": "Nhiệt độ hôm nay thấp hơn 0 độ."
+        },
+        {
+          "cn": "这个月的销售额低于预期。",
+          "pinyin": "Zhège yuè de xiāoshòu'é dīyú yùqī.",
+          "vn": "Doanh số tháng này thấp hơn dự kiến."
+        },
+        {
+          "cn": "他的分数低于及格线。",
+          "pinyin": "Tā de fēnshù dīyú jígéxiàn.",
+          "vn": "Điểm số của anh ấy thấp hơn điểm đạt."
+        }
+      ]
+    },
+    {
+      "hanzi": "摄氏度",
+      "pinyin": "shèshìdù",
+      "pos": "lượng.",
+      "vn": "độ C",
+      "examples": [
+        {
+          "cn": "今天气温是三十摄氏度。",
+          "pinyin": "Jīntiān qìwēn shì sānshí shèshìdù.",
+          "vn": "Nhiệt độ hôm nay là ba mươi độ C."
+        },
+        {
+          "cn": "水的沸点是一百摄氏度。",
+          "pinyin": "Shuǐ de fèidiǎn shì yìbǎi shèshìdù.",
+          "vn": "Điểm sôi của nước là một trăm độ C."
+        },
+        {
+          "cn": "这里冬天气温能到零下十摄氏度。",
+          "pinyin": "Zhèlǐ dōngtiān qìwēn néng dào líng xià shí shèshìdù.",
+          "vn": "Mùa đông ở đây nhiệt độ có thể xuống âm mười độ C."
+        }
+      ]
+    },
+    {
+      "hanzi": "受不了",
+      "pinyin": "shòubuliǎo",
+      "pos": "dgt.",
+      "vn": "không chịu nổi",
+      "examples": [
+        {
+          "cn": "这里的天气太热了，我真受不了。",
+          "pinyin": "Zhèlǐ de tiānqì tài rè le, wǒ zhēn shòubuliǎo.",
+          "vn": "Thời tiết ở đây nóng quá, tôi thực sự không chịu nổi."
+        },
+        {
+          "cn": "他说话太啰嗦，我都受不了了。",
+          "pinyin": "Tā shuōhuà tài luōsuo, wǒ dōu shòubuliǎo le.",
+          "vn": "Anh ấy nói chuyện dài dòng quá, tôi không chịu nổi nữa."
+        },
+        {
+          "cn": "这种噪音让人受不了。",
+          "pinyin": "Zhè zhǒng zàoyīn ràng rén shòubuliǎo.",
+          "vn": "Tiếng ồn kiểu này khiến người ta không chịu nổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "举办",
+      "pinyin": "jǔbàn",
+      "pos": "dgt.",
+      "vn": "tổ chức",
+      "examples": [
+        {
+          "cn": "学校下周要举办一场运动会。",
+          "pinyin": "Xuéxiào xià zhōu yào jǔbàn yì chǎng yùndònghuì.",
+          "vn": "Tuần sau trường sẽ tổ chức một hội thao."
+        },
+        {
+          "cn": "这次晚会是由学生会举办的。",
+          "pinyin": "Zhè cì wǎnhuì shì yóu xuéshēnghuì jǔbàn de.",
+          "vn": "Buổi tối văn nghệ lần này do hội sinh viên tổ chức."
+        },
+        {
+          "cn": "北京举办过奥运会。",
+          "pinyin": "Běijīng jǔbànguò Àoyùnhuì.",
+          "vn": "Bắc Kinh từng tổ chức Thế vận hội."
+        }
+      ]
+    },
+    {
+      "hanzi": "各种",
+      "pinyin": "gèzhǒng",
+      "pos": "đt.",
+      "vn": "các loại, mọi loại",
+      "examples": [
+        {
+          "cn": "市场上有各种各样的水果。",
+          "pinyin": "Shìchǎng shàng yǒu gè zhǒng gè yàng de shuǐguǒ.",
+          "vn": "Ở chợ có đủ các loại trái cây."
+        },
+        {
+          "cn": "他经历过各种困难。",
+          "pinyin": "Tā jīnglìguò gèzhǒng kùnnan.",
+          "vn": "Anh ấy đã trải qua đủ các loại khó khăn."
+        },
+        {
+          "cn": "这里提供各种服务。",
+          "pinyin": "Zhèlǐ tígōng gèzhǒng fúwù.",
+          "vn": "Ở đây cung cấp đủ các loại dịch vụ."
+        }
+      ]
+    },
+    {
+      "hanzi": "植物",
+      "pinyin": "zhíwù",
+      "pos": "dt.",
+      "vn": "thực vật",
+      "examples": [
+        {
+          "cn": "她家阳台上种了很多植物。",
+          "pinyin": "Tā jiā yángtái shàng zhòngle hěn duō zhíwù.",
+          "vn": "Trên ban công nhà cô ấy trồng rất nhiều cây."
+        },
+        {
+          "cn": "这种植物只能在热带生长。",
+          "pinyin": "Zhè zhǒng zhíwù zhǐnéng zài rèdài shēngzhǎng.",
+          "vn": "Loại thực vật này chỉ sinh trưởng được ở vùng nhiệt đới."
+        },
+        {
+          "cn": "他很喜欢研究植物。",
+          "pinyin": "Tā hěn xǐhuan yánjiū zhíwù.",
+          "vn": "Anh ấy rất thích nghiên cứu thực vật."
+        }
+      ]
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "pos": "lượng.",
+      "vn": "ki-lô-mét",
+      "examples": [
+        {
+          "cn": "这里离市中心大概十公里。",
+          "pinyin": "Zhèlǐ lí shìzhōngxīn dàgài shí gōnglǐ.",
+          "vn": "Chỗ này cách trung tâm thành phố khoảng mười ki-lô-mét."
+        },
+        {
+          "cn": "他每天跑五公里。",
+          "pinyin": "Tā měitiān pǎo wǔ gōnglǐ.",
+          "vn": "Anh ấy chạy bộ năm ki-lô-mét mỗi ngày."
+        },
+        {
+          "cn": "这条路全长一百多公里。",
+          "pinyin": "Zhè tiáo lù quáncháng yìbǎi duō gōnglǐ.",
+          "vn": "Con đường này dài tổng cộng hơn một trăm ki-lô-mét."
+        }
+      ]
+    },
+    {
+      "hanzi": "气候",
+      "pinyin": "qìhòu",
+      "pos": "dt.",
+      "vn": "khí hậu",
+      "examples": [
+        {
+          "cn": "这里的气候四季分明。",
+          "pinyin": "Zhèlǐ de qìhòu sìjì fēnmíng.",
+          "vn": "Khí hậu ở đây bốn mùa rõ rệt."
+        },
+        {
+          "cn": "南方气候比较潮湿。",
+          "pinyin": "Nánfāng qìhòu bǐjiào cháoshī.",
+          "vn": "Khí hậu miền Nam khá ẩm ướt."
+        },
+        {
+          "cn": "气候变化对农业影响很大。",
+          "pinyin": "Qìhòu biànhuà duì nóngyè yǐngxiǎng hěn dà.",
+          "vn": "Biến đổi khí hậu ảnh hưởng rất lớn đến nông nghiệp."
+        }
+      ]
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "pos": "liên.",
+      "vn": "mà, nhưng, và",
+      "examples": [
+        {
+          "cn": "他不是不努力，而是方法不对。",
+          "pinyin": "Tā búshì bù nǔlì, érshì fāngfǎ bú duì.",
+          "vn": "Anh ấy không phải không cố gắng, mà là phương pháp sai."
+        },
+        {
+          "cn": "这件事说起来容易，而做起来很难。",
+          "pinyin": "Zhè jiàn shì shuō qǐlái róngyì, ér zuò qǐlái hěn nán.",
+          "vn": "Việc này nói thì dễ, nhưng làm thì rất khó."
+        },
+        {
+          "cn": "她既聪明而又勤奋。",
+          "pinyin": "Tā jì cōngming ér yòu qínfèn.",
+          "vn": "Cô ấy vừa thông minh lại vừa chăm chỉ."
+        }
+      ]
+    },
+    {
+      "hanzi": "此外",
+      "pinyin": "cǐwài",
+      "pos": "liên.",
+      "vn": "ngoài ra",
+      "examples": [
+        {
+          "cn": "此外，我们还需要准备一些材料。",
+          "pinyin": "Cǐwài, wǒmen hái xūyào zhǔnbèi yìxiē cáiliào.",
+          "vn": "Ngoài ra, chúng ta còn cần chuẩn bị thêm một số tài liệu."
+        },
+        {
+          "cn": "他会说英语，此外还会说法语。",
+          "pinyin": "Tā huì shuō Yīngyǔ, cǐwài hái huì shuō Fǎyǔ.",
+          "vn": "Anh ấy biết nói tiếng Anh, ngoài ra còn biết nói tiếng Pháp."
+        },
+        {
+          "cn": "此外，这个计划还有一些细节需要讨论。",
+          "pinyin": "Cǐwài, zhège jìhuà hái yǒu yìxiē xìjié xūyào tǎolùn.",
+          "vn": "Ngoài ra, kế hoạch này còn có một số chi tiết cần bàn bạc."
+        }
+      ]
+    },
+    {
+      "hanzi": "方言",
+      "pinyin": "fāngyán",
+      "pos": "dt.",
+      "vn": "phương ngữ, tiếng địa phương",
+      "examples": [
+        {
+          "cn": "中国各地的方言差别很大。",
+          "pinyin": "Zhōngguó gèdì de fāngyán chābié hěn dà.",
+          "vn": "Tiếng địa phương ở các vùng của Trung Quốc khác nhau rất nhiều."
+        },
+        {
+          "cn": "我听不懂他说的方言。",
+          "pinyin": "Wǒ tīngbudǒng tā shuō de fāngyán.",
+          "vn": "Tôi không nghe hiểu tiếng địa phương anh ấy nói."
+        },
+        {
+          "cn": "她能说好几种方言。",
+          "pinyin": "Tā néng shuō hǎo jǐ zhǒng fāngyán.",
+          "vn": "Cô ấy biết nói mấy loại phương ngữ."
+        }
+      ]
+    },
+    {
+      "hanzi": "普通话",
+      "pinyin": "pǔtōnghuà",
+      "pos": "dt.",
+      "vn": "tiếng phổ thông (Trung Quốc)",
+      "examples": [
+        {
+          "cn": "他的普通话说得很标准。",
+          "pinyin": "Tā de pǔtōnghuà shuō de hěn biāozhǔn.",
+          "vn": "Anh ấy nói tiếng phổ thông rất chuẩn."
+        },
+        {
+          "cn": "在学校老师都用普通话教学。",
+          "pinyin": "Zài xuéxiào lǎoshī dōu yòng pǔtōnghuà jiàoxué.",
+          "vn": "Ở trường thầy cô đều dùng tiếng phổ thông để giảng dạy."
+        },
+        {
+          "cn": "我正在学习普通话。",
+          "pinyin": "Wǒ zhèngzài xuéxí pǔtōnghuà.",
+          "vn": "Tôi đang học tiếng phổ thông."
+        }
+      ]
+    },
+    {
+      "hanzi": "较",
+      "pinyin": "jiào",
+      "pos": "phó.",
+      "vn": "tương đối, khá",
+      "examples": [
+        {
+          "cn": "这个方法较为简单。",
+          "pinyin": "Zhège fāngfǎ jiàowéi jiǎndān.",
+          "vn": "Phương pháp này tương đối đơn giản."
+        },
+        {
+          "cn": "今年的收入较去年有所增长。",
+          "pinyin": "Jīnnián de shōurù jiào qùnián yǒusuǒ zēngzhǎng.",
+          "vn": "Thu nhập năm nay tăng hơn so với năm ngoái."
+        },
+        {
+          "cn": "他的态度较以前好多了。",
+          "pinyin": "Tā de tàidu jiào yǐqián hǎo duō le.",
+          "vn": "Thái độ của anh ấy khá hơn trước nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "使用",
+      "pinyin": "shǐyòng",
+      "pos": "dgt.",
+      "vn": "sử dụng",
+      "examples": [
+        {
+          "cn": "请按照说明书正确使用这个产品。",
+          "pinyin": "Qǐng ànzhào shuōmíngshū zhèngquè shǐyòng zhège chǎnpǐn.",
+          "vn": "Xin hãy sử dụng sản phẩm này đúng cách theo hướng dẫn."
+        },
+        {
+          "cn": "这个软件使用起来很方便。",
+          "pinyin": "Zhège ruǎnjiàn shǐyòng qǐlái hěn fāngbiàn.",
+          "vn": "Phần mềm này sử dụng rất tiện lợi."
+        },
+        {
+          "cn": "他经常使用这台电脑工作。",
+          "pinyin": "Tā jīngcháng shǐyòng zhè tái diànnǎo gōngzuò.",
+          "vn": "Anh ấy thường xuyên dùng chiếc máy tính này để làm việc."
+        }
+      ]
+    },
+    {
+      "hanzi": "引起",
+      "pinyin": "yǐnqǐ",
+      "pos": "dgt.",
+      "vn": "gây ra",
+      "examples": [
+        {
+          "cn": "这件事引起了大家的注意。",
+          "pinyin": "Zhè jiàn shì yǐnqǐle dàjiā de zhùyì.",
+          "vn": "Việc này đã thu hút sự chú ý của mọi người."
+        },
+        {
+          "cn": "他的发言引起了争论。",
+          "pinyin": "Tā de fāyán yǐnqǐle zhēnglùn.",
+          "vn": "Bài phát biểu của anh ấy đã gây ra tranh luận."
+        },
+        {
+          "cn": "吸烟容易引起肺部疾病。",
+          "pinyin": "Xīyān róngyì yǐnqǐ fèibù jíbìng.",
+          "vn": "Hút thuốc dễ gây ra bệnh về phổi."
+        }
+      ]
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "pos": "dt./dgt.",
+      "vn": "hiểu lầm",
+      "examples": [
+        {
+          "cn": "这只是个误会，我们解释清楚就好了。",
+          "pinyin": "Zhè zhǐshì ge wùhuì, wǒmen jiěshì qīngchu jiù hǎole.",
+          "vn": "Đây chỉ là hiểu lầm thôi, chúng ta giải thích rõ là được."
+        },
+        {
+          "cn": "他误会了我的意思。",
+          "pinyin": "Tā wùhuìle wǒ de yìsi.",
+          "vn": "Anh ấy đã hiểu lầm ý của tôi."
+        },
+        {
+          "cn": "别误会，我不是那个意思。",
+          "pinyin": "Bié wùhuì, wǒ búshì nàge yìsi.",
+          "vn": "Đừng hiểu lầm, tôi không có ý đó."
+        }
+      ]
+    },
+    {
+      "hanzi": "亲爱",
+      "pinyin": "qīn'ài",
+      "pos": "tt.",
+      "vn": "thân mến",
+      "examples": [
+        {
+          "cn": "亲爱的朋友们，大家好。",
+          "pinyin": "Qīn'ài de péngyoumen, dàjiā hǎo.",
+          "vn": "Các bạn thân mến, xin chào mọi người."
+        },
+        {
+          "cn": "亲爱的，我回来了。",
+          "pinyin": "Qīn'ài de, wǒ huílái le.",
+          "vn": "Em yêu, anh về rồi."
+        },
+        {
+          "cn": "亲爱的妈妈，我很想你。",
+          "pinyin": "Qīn'ài de māma, wǒ hěn xiǎng nǐ.",
+          "vn": "Mẹ thân yêu, con rất nhớ mẹ."
+        }
+      ]
+    },
+    {
+      "hanzi": "再次",
+      "pinyin": "zàicì",
+      "pos": "phó.",
+      "vn": "một lần nữa",
+      "examples": [
+        {
+          "cn": "我再次提醒大家注意安全。",
+          "pinyin": "Wǒ zàicì tíxǐng dàjiā zhùyì ānquán.",
+          "vn": "Tôi một lần nữa nhắc nhở mọi người chú ý an toàn."
+        },
+        {
+          "cn": "他们再次见面已经是十年后了。",
+          "pinyin": "Tāmen zàicì jiànmiàn yǐjīng shì shí nián hòu le.",
+          "vn": "Họ gặp lại nhau một lần nữa đã là mười năm sau."
+        },
+        {
+          "cn": "请再次确认一下信息是否正确。",
+          "pinyin": "Qǐng zàicì quèrèn yíxià xìnxī shìfǒu zhèngquè.",
+          "vn": "Xin hãy xác nhận lại một lần nữa xem thông tin có chính xác không."
+        }
+      ]
+    },
+    {
+      "hanzi": "开展",
+      "pinyin": "kāizhǎn",
+      "pos": "dgt.",
+      "vn": "triển khai",
+      "examples": [
+        {
+          "cn": "学校将开展一系列环保活动。",
+          "pinyin": "Xuéxiào jiāng kāizhǎn yíxìliè huánbǎo huódòng.",
+          "vn": "Nhà trường sẽ triển khai một loạt hoạt động bảo vệ môi trường."
+        },
+        {
+          "cn": "公司决定在海外开展业务。",
+          "pinyin": "Gōngsī juédìng zài hǎiwài kāizhǎn yèwù.",
+          "vn": "Công ty quyết định triển khai kinh doanh ở nước ngoài."
+        },
+        {
+          "cn": "这项工作正在顺利开展。",
+          "pinyin": "Zhè xiàng gōngzuò zhèngzài shùnlì kāizhǎn.",
+          "vn": "Công việc này đang được triển khai thuận lợi."
+        }
+      ]
+    },
+    {
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "pos": "tt.",
+      "vn": "xanh, thân thiện với môi trường",
+      "examples": [
+        {
+          "cn": "现在很多人提倡绿色出行。",
+          "pinyin": "Xiànzài hěn duō rén tíchàng lǜsè chūxíng.",
+          "vn": "Hiện nay nhiều người đề xướng di chuyển xanh, thân thiện môi trường."
+        },
+        {
+          "cn": "她喜欢穿绿色的衣服。",
+          "pinyin": "Tā xǐhuan chuān lǜsè de yīfu.",
+          "vn": "Cô ấy thích mặc quần áo màu xanh."
+        },
+        {
+          "cn": "这是一款绿色环保产品。",
+          "pinyin": "Zhè shì yì kuǎn lǜsè huánbǎo chǎnpǐn.",
+          "vn": "Đây là một sản phẩm xanh, thân thiện với môi trường."
+        }
+      ]
+    },
+    {
+      "hanzi": "环保",
+      "pinyin": "huánbǎo",
+      "pos": "dt./tt.",
+      "vn": "bảo vệ môi trường",
+      "examples": [
+        {
+          "cn": "我们应该提高环保意识。",
+          "pinyin": "Wǒmen yīnggāi tígāo huánbǎo yìshí.",
+          "vn": "Chúng ta nên nâng cao ý thức bảo vệ môi trường."
+        },
+        {
+          "cn": "这种材料很环保。",
+          "pinyin": "Zhè zhǒng cáiliào hěn huánbǎo.",
+          "vn": "Loại vật liệu này rất thân thiện với môi trường."
+        },
+        {
+          "cn": "政府大力推广环保政策。",
+          "pinyin": "Zhèngfǔ dàlì tuīguǎng huánbǎo zhèngcè.",
+          "vn": "Chính phủ ra sức thúc đẩy chính sách bảo vệ môi trường."
+        }
+      ]
+    },
+    {
+      "hanzi": "拒绝",
+      "pinyin": "jùjué",
+      "pos": "dgt.",
+      "vn": "từ chối",
+      "examples": [
+        {
+          "cn": "他拒绝了我的请求。",
+          "pinyin": "Tā jùjuéle wǒ de qǐngqiú.",
+          "vn": "Anh ấy đã từ chối yêu cầu của tôi."
+        },
+        {
+          "cn": "她很委婉地拒绝了那份工作。",
+          "pinyin": "Tā hěn wěiwǎn de jùjuéle nà fèn gōngzuò.",
+          "vn": "Cô ấy đã khéo léo từ chối công việc đó."
+        },
+        {
+          "cn": "面对诱惑，他果断地拒绝了。",
+          "pinyin": "Miànduì yòuhuò, tā guǒduàn de jùjuéle.",
+          "vn": "Đối mặt với cám dỗ, anh ấy đã dứt khoát từ chối."
+        }
+      ]
+    },
+    {
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "pos": "dgt.",
+      "vn": "lãng phí",
+      "examples": [
+        {
+          "cn": "别浪费粮食。",
+          "pinyin": "Bié làngfèi liángshi.",
+          "vn": "Đừng lãng phí lương thực."
+        },
+        {
+          "cn": "这样做太浪费时间了。",
+          "pinyin": "Zhèyàng zuò tài làngfèi shíjiān le.",
+          "vn": "Làm như vậy quá lãng phí thời gian."
+        },
+        {
+          "cn": "他从不浪费一分钱。",
+          "pinyin": "Tā cóngbù làngfèi yì fēn qián.",
+          "vn": "Anh ấy không bao giờ lãng phí dù một đồng."
+        }
+      ]
+    },
+    {
+      "hanzi": "节约",
+      "pinyin": "jiéyuē",
+      "pos": "dgt.",
+      "vn": "tiết kiệm",
+      "examples": [
+        {
+          "cn": "我们应该节约用水。",
+          "pinyin": "Wǒmen yīnggāi jiéyuē yòngshuǐ.",
+          "vn": "Chúng ta nên tiết kiệm nước."
+        },
+        {
+          "cn": "她生活很节约，不乱花钱。",
+          "pinyin": "Tā shēnghuó hěn jiéyuē, bú luàn huāqián.",
+          "vn": "Cô ấy sống rất tiết kiệm, không tiêu tiền bừa bãi."
+        },
+        {
+          "cn": "节约能源，从我做起。",
+          "pinyin": "Jiéyuē néngyuán, cóng wǒ zuòqǐ.",
+          "vn": "Tiết kiệm năng lượng, bắt đầu từ chính tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "资源",
+      "pinyin": "zīyuán",
+      "pos": "dt.",
+      "vn": "tài nguyên",
+      "examples": [
+        {
+          "cn": "水是非常宝贵的资源。",
+          "pinyin": "Shuǐ shì fēicháng bǎoguì de zīyuán.",
+          "vn": "Nước là nguồn tài nguyên vô cùng quý giá."
+        },
+        {
+          "cn": "这个地区自然资源丰富。",
+          "pinyin": "Zhège dìqū zìrán zīyuán fēngfù.",
+          "vn": "Khu vực này tài nguyên thiên nhiên phong phú."
+        },
+        {
+          "cn": "我们要合理利用资源。",
+          "pinyin": "Wǒmen yào hélǐ lìyòng zīyuán.",
+          "vn": "Chúng ta phải sử dụng tài nguyên một cách hợp lý."
+        }
+      ]
+    },
+    {
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "pos": "tt.",
+      "vn": "hết sạch",
+      "examples": [
+        {
+          "cn": "他把身上的钱都花光了。",
+          "pinyin": "Tā bǎ shēnshang de qián dōu huāguāng le.",
+          "vn": "Anh ấy tiêu hết sạch tiền trong người."
+        },
+        {
+          "cn": "这瓶水我一口气喝光了。",
+          "pinyin": "Zhè píng shuǐ wǒ yìkǒuqì hēguāng le.",
+          "vn": "Chai nước này tôi uống hết sạch một hơi."
+        },
+        {
+          "cn": "饭都被孩子们吃光了。",
+          "pinyin": "Fàn dōu bèi háizimen chīguāng le.",
+          "vn": "Cơm đã bị bọn trẻ ăn hết sạch."
+        }
+      ]
+    },
+    {
+      "hanzi": "垃圾",
+      "pinyin": "lājī",
+      "pos": "dt.",
+      "vn": "rác",
+      "examples": [
+        {
+          "cn": "请把垃圾扔进垃圾桶。",
+          "pinyin": "Qǐng bǎ lājī rēng jìn lājītǒng.",
+          "vn": "Xin hãy vứt rác vào thùng rác."
+        },
+        {
+          "cn": "这里到处都是垃圾。",
+          "pinyin": "Zhèlǐ dàochù dōu shì lājī.",
+          "vn": "Nơi này khắp nơi đều là rác."
+        },
+        {
+          "cn": "我们应该学会垃圾分类。",
+          "pinyin": "Wǒmen yīnggāi xuéhuì lājī fēnlèi.",
+          "vn": "Chúng ta nên học cách phân loại rác."
+        }
+      ]
+    },
+    {
+      "hanzi": "分类",
+      "pinyin": "fēnlèi",
+      "pos": "dgt.",
+      "vn": "phân loại",
+      "examples": [
+        {
+          "cn": "垃圾要分类处理。",
+          "pinyin": "Lājī yào fēnlèi chǔlǐ.",
+          "vn": "Rác phải được xử lý theo phân loại."
+        },
+        {
+          "cn": "这些文件需要按类别分类。",
+          "pinyin": "Zhèxiē wénjiàn xūyào àn lèibié fēnlèi.",
+          "vn": "Những tài liệu này cần được phân loại theo hạng mục."
+        },
+        {
+          "cn": "图书馆的书都按主题分类摆放。",
+          "pinyin": "Túshūguǎn de shū dōu àn zhǔtí fēnlèi bǎifàng.",
+          "vn": "Sách trong thư viện đều được phân loại và sắp xếp theo chủ đề."
+        }
+      ]
+    },
+    {
+      "hanzi": "日常",
+      "pinyin": "rìcháng",
+      "pos": "tt.",
+      "vn": "thường ngày, hàng ngày",
+      "examples": [
+        {
+          "cn": "这些都是我们日常生活中常用的东西。",
+          "pinyin": "Zhèxiē dōu shì wǒmen rìcháng shēnghuó zhōng chángyòng de dōngxi.",
+          "vn": "Đây đều là những thứ thường dùng trong cuộc sống hàng ngày của chúng ta."
+        },
+        {
+          "cn": "他把日常开支记得很清楚。",
+          "pinyin": "Tā bǎ rìcháng kāizhī jì de hěn qīngchu.",
+          "vn": "Anh ấy ghi chép chi tiêu hàng ngày rất rõ ràng."
+        },
+        {
+          "cn": "保持日常锻炼对身体很好。",
+          "pinyin": "Bǎochí rìcháng duànliàn duì shēntǐ hěn hǎo.",
+          "vn": "Duy trì tập luyện hàng ngày rất tốt cho sức khỏe."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式\"说什么/怎么（着）也得×\"",
+      "explanation_vn": "Cấu trúc cố định \"说什么/怎么（着）也得×\" biểu thị sự cần thiết hoặc quyết tâm bắt buộc phải làm gì đó, thường dùng trong khẩu ngữ. Cấu trúc: CN + 说什么/怎么(着) + 也得 + ĐT (dù thế nào cũng phải...); mở rộng có dạng phủ định quyết không làm: 说什么也不 + V. 得 ở đây là động từ năng nguyện đọc là \"děi\" (= phải), không đọc \"de/dé\". Biểu thị quyết tâm/sự bắt buộc rất mạnh, mang sắc thái khẩu ngữ.",
+      "examples": [
+        {
+          "cn": "更重要的是，说什么也得穿上厚一点儿的衣服。",
+          "pinyin": "",
+          "vn": "Quan trọng hơn là, dù thế nào cũng phải mặc quần áo dày một chút."
+        },
+        {
+          "cn": "假期还有两天就结束了，我明天说什么也得把作业做完了。",
+          "pinyin": "",
+          "vn": "Kỳ nghỉ còn hai ngày nữa là kết thúc, ngày mai dù thế nào tôi cũng phải làm xong bài tập."
+        },
+        {
+          "cn": "我很后悔上次没参加这个活动，这次怎么着也得去。",
+          "pinyin": "",
+          "vn": "Tôi rất hối hận vì lần trước không tham gia hoạt động này, lần này dù thế nào cũng phải đi."
+        }
+      ]
+    },
+    {
+      "title": "固定短语\"有的是\"",
+      "explanation_vn": "Cụm từ cố định \"有的是\" thường dùng trong khẩu ngữ, biểu thị có rất nhiều, nhấn mạnh số lượng dồi dào. Cấu trúc: CN + 有的是 + danh từ (có thừa, có rất nhiều ...); hoặc danh từ + CN + 有的是 (đưa danh từ lên trước để nhấn mạnh). Đọc liền thành một cụm 有的是 (yǒudeshì), giọng khẳng định mạnh, tự tin, hàm ý \"không thiếu đâu, đừng lo\"; không thêm 很/很多 phía trước vì 有的是 đã mang nghĩa \"rất nhiều\" rồi.",
+      "examples": [
+        {
+          "cn": "没问题，受得了，我有的是厚衣服。",
+          "pinyin": "",
+          "vn": "Không vấn đề gì, chịu được, tôi có thừa quần áo dày."
+        },
+        {
+          "cn": "过年时，家里有的是好吃的、好喝的，孩子们特别开心。",
+          "pinyin": "",
+          "vn": "Dịp Tết, trong nhà có đầy đồ ăn ngon, đồ uống ngon, bọn trẻ đặc biệt vui."
+        },
+        {
+          "cn": "这个市场特别大，有的是水果和菜，你想买什么菜都能买到。",
+          "pinyin": "",
+          "vn": "Khu chợ này rất lớn, có đủ loại hoa quả và rau, bạn muốn mua rau gì cũng mua được."
+        }
+      ]
+    },
+    {
+      "title": "连词\"而\"",
+      "explanation_vn": "Liên từ \"而\" nối động từ, tính từ hoặc cụm từ, vế câu, có nhiều nghĩa khác nhau, ở đây giới thiệu ba cách dùng: (1) biểu thị sự chuyển ý, \"而\" nối hai thành phần có ý nghĩa trái ngược nhau; (2) biểu thị sự tiếp nối về mặt ý nghĩa; (3) biểu thị quan hệ nhân quả trước sau về mặt sự lý. 而 trong bài này có 3 cách dùng: (1) chuyển ý/đối lập — nối hai vế có ý trái ngược nhau trên cùng một khía cạnh (≈ còn, trong khi đó); (2) nối tiếp hai tính từ/vế cùng chiều (vd: 紧张而兴奋 = căng thẳng mà hào hứng); (3) nối nguyên nhân-kết quả: 因为/由于 + nguyên nhân + 而 + kết quả. 而 là liên từ mang sắc thái văn viết, trang trọng.",
+      "examples": [
+        {
+          "cn": "广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。",
+          "pinyin": "",
+          "vn": "Quảng Châu hầu như không có mùa đông, còn mùa đông ở Cáp Nhĩ Tân thường bắt đầu từ tháng Mười, đến tận tháng Ba tháng Tư năm sau mới kết thúc."
+        },
+        {
+          "cn": "在这个紧张而兴奋的日子里，我们都走出教室，为运动员们加油。",
+          "pinyin": "",
+          "vn": "Trong những ngày căng thẳng mà phấn khích này, chúng tôi đều ra khỏi lớp học để cổ vũ cho các vận động viên."
+        },
+        {
+          "cn": "冬天，这个城市因为天气暖和而吸引了很多游客。",
+          "pinyin": "",
+          "vn": "Vào mùa đông, thành phố này vì thời tiết ấm áp nên thu hút rất nhiều du khách."
+        }
+      ]
+    },
+    {
+      "title": "频率副词\"再次\"",
+      "explanation_vn": "Phó từ tần suất \"再次\" đứng trước động từ, biểu thị lần thứ hai, thêm một lần nữa. Cấu trúc: CN + 再次 + ĐT (再次 luôn đứng trước động từ, hay dùng với động từ trang trọng: 再次感谢, 再次表示, 再次开展). 再次 = lần thứ hai, thêm một lần nữa, dùng được cho cả việc ĐÃ xảy ra (再次开展了) và việc SẮP xảy ra (计划再次...); so với 又 (thiên về việc đã lặp lại) và 再 (thiên về việc sắp lặp lại), 再次 mang sắc thái trang trọng hơn cả hai, đã bao hàm nghĩa \"một lần nữa\" nên không cần thêm \"一次\" phía sau.",
+      "examples": [
+        {
+          "cn": "今年的\"世界环境日\"，我们再次开展\"绿色生活\"活动。",
+          "pinyin": "",
+          "vn": "Nhân \"Ngày Môi trường Thế giới\" năm nay, chúng ta lại tiếp tục triển khai hoạt động \"Sống xanh\"."
+        },
+        {
+          "cn": "我去年冬天去过一次哈尔滨，很喜欢那里的雪；今年冬天，我计划再次去哈尔滨看雪。",
+          "pinyin": "",
+          "vn": "Mùa đông năm ngoái tôi từng đến Cáp Nhĩ Tân một lần, rất thích tuyết ở đó; mùa đông năm nay, tôi dự định đi Cáp Nhĩ Tân ngắm tuyết một lần nữa."
+        },
+        {
+          "cn": "再次感谢您的支持与关心！",
+          "pinyin": "",
+          "vn": "Một lần nữa xin cảm ơn sự ủng hộ và quan tâm của quý vị!"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "你看，这个小伙子从广州去哈尔滨出差，没想到哈尔滨的气温降到了零下二十几度，把他冻坏了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "他一定后悔自己穿少了吧？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是啊，这就叫南方不懂北方的冷。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "就是呢，冬天北方和南方的温度差别还是很大的。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "所以冬天来北方，尤其是东北，一定要提前查好目的地的天气，看看下不下雪，气温怎么样。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对。更重要的是，说什么也得穿上厚一点儿的衣服。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lưu Minh: Em xem này, anh chàng này từ Quảng Châu đi công tác đến Cáp Nhĩ Tân, không ngờ nhiệt độ ở Cáp Nhĩ Tân hạ xuống âm hai mươi mấy độ, khiến anh ta lạnh cóng luôn.\nVương Nhất Tuyết: Chắc anh ta hối hận vì mặc ít đồ quá nhỉ?\nLưu Minh: Đúng vậy, đây gọi là người miền Nam không hiểu được cái lạnh của miền Bắc.\nVương Nhất Tuyết: Đúng thế, mùa đông sự chênh lệch nhiệt độ giữa miền Bắc và miền Nam vẫn rất lớn.\nLưu Minh: Vì vậy mùa đông đến miền Bắc, đặc biệt là vùng Đông Bắc, nhất định phải tra trước thời tiết nơi đến, xem có tuyết không, nhiệt độ thế nào.\nVương Nhất Tuyết: Đúng vậy. Quan trọng hơn là, dù thế nào cũng phải mặc quần áo dày một chút.",
+      "audio_dialogue": "10-1.mp3",
+      "audio_vocab": "10-2.mp3",
+      "questions": [
+        {
+          "q_cn": "那个小伙子去哈尔滨出差遇到了什么情况？",
+          "q_vn": "Anh chàng đi công tác đến Cáp Nhĩ Tân đã gặp phải tình huống gì？",
+          "a_cn": "哈尔滨的气温降到了零下二十几度，把他冻坏了。",
+          "a_vn": "Nhiệt độ ở Cáp Nhĩ Tân hạ xuống âm hai mươi mấy độ, khiến anh ta lạnh cóng."
+        },
+        {
+          "q_cn": "“南方不懂北方的冷”是什么意思？",
+          "q_vn": "\"Người miền Nam không hiểu cái lạnh miền Bắc\" có nghĩa là gì？",
+          "a_cn": "意思是冬天北方和南方的温度差别很大，南方人很难理解北方有多冷。",
+          "a_vn": "Nghĩa là mùa đông sự chênh lệch nhiệt độ giữa miền Bắc và miền Nam rất lớn, người miền Nam khó hiểu được cái lạnh của miền Bắc."
+        },
+        {
+          "q_cn": "冬天去北方旅行前应该做好哪些准备？",
+          "q_vn": "Trước khi đi du lịch miền Bắc vào mùa đông nên chuẩn bị gì？",
+          "a_cn": "应该提前查好目的地的天气，看看下不下雪，气温怎么样，而且一定要穿厚一点儿的衣服。",
+          "a_vn": "Nên tra trước thời tiết nơi đến, xem có tuyết không, nhiệt độ thế nào, và nhất định phải mặc quần áo dày hơn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "寒假你们打算做什么呢？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我们刚刚还说呢，家月春节时要去广州，我计划去哈尔滨。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "那时候广州暖和，但哈尔滨特别冷，气温一般都低于零下十摄氏度甚至零下二十摄氏度，这么低的温度你受不了吧？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "没问题，受得了，我有的是厚衣服。我去哈尔滨主要是想看雪，听说春节时那里会举办很多活动。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我想在广州过年，那里冬天比较暖和。而且我喜欢看花，听说广州的鲜花市场很有名，里面有各种植物。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "真不错！听你们这么一说，我也想外出旅游了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Kỳ nghỉ đông các bạn định làm gì vậy?\nTrần Thiên Trung: Bọn mình vừa mới nói đấy, Gia Nguyệt Tết sẽ đi Quảng Châu, mình thì định đi Cáp Nhĩ Tân.\nVương Nhất Phi: Lúc đó Quảng Châu ấm áp, nhưng Cáp Nhĩ Tân lại rất lạnh, nhiệt độ thường thấp hơn âm mười độ C thậm chí âm hai mươi độ C, nhiệt độ thấp như vậy cậu chịu được không?\nTrần Thiên Trung: Không vấn đề gì, chịu được, mình có thừa quần áo dày mà. Mình đi Cáp Nhĩ Tân chủ yếu là muốn xem tuyết, nghe nói Tết ở đó sẽ tổ chức rất nhiều hoạt động.\nBạch Gia Nguyệt: Mình muốn đón Tết ở Quảng Châu, mùa đông ở đó khá ấm áp. Hơn nữa mình thích ngắm hoa, nghe nói chợ hoa tươi ở Quảng Châu rất nổi tiếng, trong đó có đủ loại thực vật.\nVương Nhất Phi: Hay thật đấy! Nghe các bạn nói vậy, mình cũng muốn đi du lịch rồi.",
+      "audio_dialogue": "10-3.mp3",
+      "audio_vocab": "10-4.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中寒假打算去哪里？他的目的是什么？",
+          "q_vn": "Trần Thiên Trung định đi đâu vào kỳ nghỉ đông？Mục đích của anh ấy là gì？",
+          "a_cn": "他打算去哈尔滨，主要是想看雪，因为听说春节时那里会举办很多活动。",
+          "a_vn": "Anh định đi Cáp Nhĩ Tân, chủ yếu là muốn xem tuyết, vì nghe nói Tết ở đó sẽ tổ chức nhiều hoạt động."
+        },
+        {
+          "q_cn": "家月为什么想在广州过年？",
+          "q_vn": "Vì sao Gia Nguyệt muốn đón Tết ở Quảng Châu？",
+          "a_cn": "因为广州冬天比较暖和，而且她喜欢看花，广州的鲜花市场很有名。",
+          "a_vn": "Vì mùa đông ở Quảng Châu khá ấm áp, và cô thích ngắm hoa, chợ hoa tươi ở Quảng Châu rất nổi tiếng."
+        },
+        {
+          "q_cn": "哈尔滨冬天的气温大概是多少？",
+          "q_vn": "Nhiệt độ mùa đông ở Cáp Nhĩ Tân khoảng bao nhiêu？",
+          "a_cn": "气温一般都低于零下十摄氏度甚至零下二十摄氏度。",
+          "a_vn": "Nhiệt độ thường thấp hơn âm mười độ C, thậm chí âm hai mươi độ C."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "广州和哈尔滨，一个在南方，一个在北方，两个城市之间的距离有三千多公里，气候也大不相同。广州基本上没有冬天，而哈尔滨的冬天一般会从十月开始，到第二年的三四月才结束。广州四季开满鲜花，所以又叫\"花城\"；哈尔滨冬天冰雪多，所以也叫\"冰城\"。此外，两地的方言也不一样。哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。如果广州人和哈尔滨人都只使用自己的方言，那么交流就很困难，甚至还可能引起误会。其实，中国很多地方都有自己的方言，所以，为了顺利交流，中国人从小都要学习普通话。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Quảng Châu và Cáp Nhĩ Tân, một ở miền Nam, một ở miền Bắc, khoảng cách giữa hai thành phố hơn ba nghìn ki-lô-mét, khí hậu cũng rất khác nhau. Quảng Châu hầu như không có mùa đông, còn mùa đông ở Cáp Nhĩ Tân thường bắt đầu từ tháng Mười, đến tận tháng Ba tháng Tư năm sau mới kết thúc. Quảng Châu bốn mùa hoa nở rộ, nên còn được gọi là \"thành phố hoa\"; mùa đông ở Cáp Nhĩ Tân nhiều băng tuyết, nên cũng được gọi là \"thành phố băng\". Ngoài ra, phương ngữ của hai nơi cũng không giống nhau. Phương ngữ Cáp Nhĩ Tân nghe khá giống tiếng phổ thông, còn phương ngữ Quảng Châu lại khác biệt khá lớn so với tiếng phổ thông. Nếu người Quảng Châu và người Cáp Nhĩ Tân đều chỉ dùng phương ngữ của mình, thì việc giao tiếp sẽ rất khó khăn, thậm chí còn có thể gây hiểu lầm. Thực ra, rất nhiều nơi ở Trung Quốc đều có phương ngữ riêng, vì vậy, để giao tiếp thuận lợi, người Trung Quốc từ nhỏ đều phải học tiếng phổ thông.",
+      "audio_dialogue": "10-5.mp3",
+      "audio_vocab": "10-6.mp3",
+      "questions": [
+        {
+          "q_cn": "广州和哈尔滨为什么分别被称为“花城”和“冰城”？",
+          "q_vn": "Vì sao Quảng Châu và Cáp Nhĩ Tân được gọi là \"thành phố hoa\" và \"thành phố băng\"？",
+          "a_cn": "因为广州四季开满鲜花，所以叫“花城”；哈尔滨冬天冰雪多，所以叫“冰城”。",
+          "a_vn": "Vì Quảng Châu bốn mùa hoa nở rộ nên gọi là \"thành phố hoa\"; Cáp Nhĩ Tân mùa đông nhiều băng tuyết nên gọi là \"thành phố băng\"."
+        },
+        {
+          "q_cn": "哈尔滨方言和广州方言跟普通话比较起来有什么不同？",
+          "q_vn": "So với tiếng phổ thông, phương ngữ Cáp Nhĩ Tân và phương ngữ Quảng Châu khác nhau như thế nào？",
+          "a_cn": "哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。",
+          "a_vn": "Phương ngữ Cáp Nhĩ Tân nghe khá giống tiếng phổ thông, còn phương ngữ Quảng Châu khác biệt khá lớn so với tiếng phổ thông."
+        },
+        {
+          "q_cn": "中国人为什么从小都要学习普通话？",
+          "q_vn": "Vì sao người Trung Quốc từ nhỏ đều phải học tiếng phổ thông？",
+          "a_cn": "因为中国很多地方都有自己的方言，如果只用方言交流会很困难甚至引起误会，为了顺利交流就要学普通话。",
+          "a_vn": "Vì nhiều nơi ở Trung Quốc có phương ngữ riêng, nếu chỉ dùng phương ngữ giao tiếp sẽ rất khó khăn thậm chí gây hiểu lầm, để giao tiếp thuận lợi cần học tiếng phổ thông."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "亲爱的同学们：今年的\"世界环境日\"，我们再次开展\"绿色生活\"活动，希望同学们做到：一、绿色出行。绿色一小步，环保一大步。根据距离选择绿色交通方式。距离短时可以走路或者骑自行车，距离长时多乘坐公交车或者地铁。二、拒绝浪费。节约资源，坚持一水多用、人走灯关、餐餐都\"光盘\"。三、垃圾分类。积极参加校园、小区环保活动，学习垃圾分类知识，从小事做起，做好垃圾分类。保护环境是每一个人的责任。同学们，让我们共同努力，让绿色生活成为我们的日常习惯！校学生会 2026年6月5日",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Các bạn học sinh thân mến: Nhân \"Ngày Môi trường Thế giới\" năm nay, chúng ta lại tiếp tục triển khai hoạt động \"Sống xanh\", hy vọng các bạn làm được những điều sau: Một, Di chuyển xanh. Một bước nhỏ xanh, một bước lớn bảo vệ môi trường. Hãy chọn phương thức di chuyển xanh tùy theo khoảng cách. Khi khoảng cách gần có thể đi bộ hoặc đi xe đạp, khi khoảng cách xa nên đi xe buýt hoặc tàu điện ngầm nhiều hơn. Hai, Nói không với lãng phí. Tiết kiệm tài nguyên, kiên trì dùng nước nhiều lần, ra khỏi phòng tắt đèn, mỗi bữa ăn đều \"sạch đĩa\". Ba, Phân loại rác. Tích cực tham gia các hoạt động bảo vệ môi trường ở trường học, khu dân cư, học kiến thức phân loại rác, bắt đầu từ những việc nhỏ, làm tốt việc phân loại rác. Bảo vệ môi trường là trách nhiệm của mỗi người. Các bạn ơi, hãy cùng nhau nỗ lực, để lối sống xanh trở thành thói quen hàng ngày của chúng ta! Hội Học sinh Nhà trường, Ngày 5 tháng 6 năm 2026",
+      "audio_dialogue": "10-7.mp3",
+      "audio_vocab": "10-8.mp3",
+      "questions": [
+        {
+          "q_cn": "这次“绿色生活”活动是在什么节日时开展的？",
+          "q_vn": "Hoạt động \"Sống xanh\" lần này được triển khai vào ngày lễ nào？",
+          "a_cn": "是在今年的“世界环境日”开展的。",
+          "a_vn": "Được triển khai vào \"Ngày Môi trường Thế giới\" năm nay."
+        },
+        {
+          "q_cn": "通知中提到距离短和距离长时应该怎样选择出行方式？",
+          "q_vn": "Thông báo đề cập khi khoảng cách gần và xa nên chọn cách di chuyển như thế nào？",
+          "a_cn": "距离短时可以走路或骑自行车，距离长时多乘坐公交车或者地铁。",
+          "a_vn": "Khi khoảng cách gần có thể đi bộ hoặc đi xe đạp, khi khoảng cách xa nên đi xe buýt hoặc tàu điện ngầm nhiều hơn."
+        },
+        {
+          "q_cn": "通知中“拒绝浪费”具体要求同学们做到哪些事？",
+          "q_vn": "Phần \"Nói không với lãng phí\" trong thông báo yêu cầu học sinh cụ thể làm gì？",
+          "a_cn": "要求节约资源，坚持一水多用、人走灯关、餐餐都“光盘”。",
+          "a_vn": "Yêu cầu tiết kiệm tài nguyên, kiên trì dùng nước nhiều lần, ra khỏi phòng tắt đèn, mỗi bữa ăn đều \"sạch đĩa\"."
+        }
+      ]
+    }
+  ]
+}

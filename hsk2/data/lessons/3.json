@@ -1,0 +1,642 @@
+{
+  "vocab": [
+    {
+      "hanzi": "回来",
+      "pinyin": "huílái",
+      "pos": "dgt.",
+      "vn": "quay về, quay lại",
+      "examples": [
+        {
+          "cn": "你什么时候回来?",
+          "pinyin": "Nǐ shénme shíhou huílái?",
+          "vn": "Khi nào bạn quay về?"
+        },
+        {
+          "cn": "他已经回来了。",
+          "pinyin": "Tā yǐjīng huílái le.",
+          "vn": "Anh ấy đã quay về rồi."
+        },
+        {
+          "cn": "我明天就回来。",
+          "pinyin": "Wǒ míngtiān jiù huílái.",
+          "vn": "Ngày mai tôi sẽ quay về."
+        }
+      ]
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "pos": "đt.",
+      "vn": "như vậy",
+      "examples": [
+        {
+          "cn": "你怎么这么晚才来?",
+          "pinyin": "Nǐ zěnme zhème wǎn cái lái?",
+          "vn": "Sao bạn đến muộn như vậy?"
+        },
+        {
+          "cn": "别这么说。",
+          "pinyin": "Bié zhème shuō.",
+          "vn": "Đừng nói như vậy."
+        },
+        {
+          "cn": "这个菜这么好吃!",
+          "pinyin": "Zhège cài zhème hǎochī!",
+          "vn": "Món này ngon như vậy!"
+        }
+      ]
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "pos": "dgt.",
+      "vn": "xong",
+      "examples": [
+        {
+          "cn": "我做完作业了。",
+          "pinyin": "Wǒ zuòwán zuòyè le.",
+          "vn": "Tôi làm xong bài tập rồi."
+        },
+        {
+          "cn": "你吃完饭了吗?",
+          "pinyin": "Nǐ chīwán fàn le ma?",
+          "vn": "Bạn ăn xong cơm chưa?"
+        },
+        {
+          "cn": "电影看完了。",
+          "pinyin": "Diànyǐng kànwán le.",
+          "vn": "Phim xem xong rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "pos": "phó.",
+      "vn": "cùng, cùng nhau",
+      "examples": [
+        {
+          "cn": "我们一起去吃饭吧。",
+          "pinyin": "Wǒmen yìqǐ qù chīfàn ba.",
+          "vn": "Chúng ta cùng đi ăn cơm nhé."
+        },
+        {
+          "cn": "他们俩一起长大的。",
+          "pinyin": "Tāmen liǎ yìqǐ zhǎngdà de.",
+          "vn": "Hai người họ cùng nhau lớn lên."
+        },
+        {
+          "cn": "你跟我一起走吧。",
+          "pinyin": "Nǐ gēn wǒ yìqǐ zǒu ba.",
+          "vn": "Bạn đi cùng tôi nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "出去",
+      "pinyin": "chūqù",
+      "pos": "dgt.",
+      "vn": "đi ra, đi khỏi, đi",
+      "examples": [
+        {
+          "cn": "我想出去走走。",
+          "pinyin": "Wǒ xiǎng chūqù zǒuzou.",
+          "vn": "Tôi muốn ra ngoài đi dạo."
+        },
+        {
+          "cn": "他出去了,还没回来。",
+          "pinyin": "Tā chūqù le, hái méi huílái.",
+          "vn": "Anh ấy ra ngoài rồi, vẫn chưa về."
+        },
+        {
+          "cn": "外面下雨了,别出去了。",
+          "pinyin": "Wàimiàn xià yǔ le, bié chūqù le.",
+          "vn": "Ngoài trời mưa rồi, đừng ra ngoài nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "pos": "dgt.",
+      "vn": "rửa",
+      "examples": [
+        {
+          "cn": "吃饭以前要洗手。",
+          "pinyin": "Chīfàn yǐqián yào xǐ shǒu.",
+          "vn": "Trước khi ăn cơm phải rửa tay."
+        },
+        {
+          "cn": "我每天晚上洗澡。",
+          "pinyin": "Wǒ měitiān wǎnshang xǐzǎo.",
+          "vn": "Tôi tối nào cũng tắm."
+        },
+        {
+          "cn": "你帮我洗一下衣服吧。",
+          "pinyin": "Nǐ bāng wǒ xǐ yíxià yīfu ba.",
+          "vn": "Bạn giúp tôi giặt quần áo chút nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "pos": "đt.",
+      "vn": "tự, tự thân, bản thân",
+      "examples": [
+        {
+          "cn": "这是我自己做的菜。",
+          "pinyin": "Zhè shì wǒ zìjǐ zuò de cài.",
+          "vn": "Đây là món tôi tự nấu."
+        },
+        {
+          "cn": "孩子应该学会自己照顾自己。",
+          "pinyin": "Háizi yīnggāi xuéhuì zìjǐ zhàogu zìjǐ.",
+          "vn": "Trẻ con nên học cách tự chăm sóc bản thân."
+        },
+        {
+          "cn": "你自己去就行了。",
+          "pinyin": "Nǐ zìjǐ qù jiù xíng le.",
+          "vn": "Bạn tự đi là được rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "pos": "dgt.",
+      "vn": "cầm, nắm",
+      "examples": [
+        {
+          "cn": "请帮我拿一下这个包。",
+          "pinyin": "Qǐng bāng wǒ ná yíxià zhège bāo.",
+          "vn": "Làm ơn giúp tôi cầm cái túi này một chút."
+        },
+        {
+          "cn": "他手里拿着一本书。",
+          "pinyin": "Tā shǒu li ná zhe yì běn shū.",
+          "vn": "Anh ấy tay đang cầm một quyển sách."
+        },
+        {
+          "cn": "你去把雨伞拿过来。",
+          "pinyin": "Nǐ qù bǎ yǔsǎn ná guòlái.",
+          "vn": "Bạn đi cầm cái ô đến đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "pos": "dt.",
+      "vn": "tay",
+      "examples": [
+        {
+          "cn": "我的手很冷。",
+          "pinyin": "Wǒ de shǒu hěn lěng.",
+          "vn": "Tay tôi rất lạnh."
+        },
+        {
+          "cn": "请举手回答问题。",
+          "pinyin": "Qǐng jǔshǒu huídá wèntí.",
+          "vn": "Mời giơ tay trả lời câu hỏi."
+        },
+        {
+          "cn": "他的手很大。",
+          "pinyin": "Tā de shǒu hěn dà.",
+          "vn": "Tay anh ấy rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "pos": "tr.",
+      "vn": "vì sao, tại sao",
+      "examples": [
+        {
+          "cn": "你为什么不去上课?",
+          "pinyin": "Nǐ wèi shénme bú qù shàngkè?",
+          "vn": "Tại sao bạn không đi học?"
+        },
+        {
+          "cn": "他为什么这么高兴?",
+          "pinyin": "Tā wèi shénme zhème gāoxìng?",
+          "vn": "Tại sao anh ấy vui như vậy?"
+        },
+        {
+          "cn": "我不知道为什么。",
+          "pinyin": "Wǒ bù zhīdào wèi shénme.",
+          "vn": "Tôi không biết tại sao."
+        }
+      ]
+    },
+    {
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "pos": "tt.",
+      "vn": "không tồi, hay",
+      "examples": [
+        {
+          "cn": "这家饭馆的菜不错。",
+          "pinyin": "Zhè jiā fànguǎn de cài búcuò.",
+          "vn": "Món ăn của quán này khá ngon."
+        },
+        {
+          "cn": "你的汉语说得不错。",
+          "pinyin": "Nǐ de Hànyǔ shuō de búcuò.",
+          "vn": "Bạn nói tiếng Trung khá tốt."
+        },
+        {
+          "cn": "今天天气不错。",
+          "pinyin": "Jīntiān tiānqì búcuò.",
+          "vn": "Hôm nay thời tiết khá đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "pos": "dgt.",
+      "vn": "đưa, tiễn, tặng",
+      "examples": [
+        {
+          "cn": "我送你回家吧。",
+          "pinyin": "Wǒ sòng nǐ huí jiā ba.",
+          "vn": "Tôi đưa bạn về nhà nhé."
+        },
+        {
+          "cn": "朋友送了我一件生日礼物。",
+          "pinyin": "Péngyou sòng le wǒ yí jiàn shēngrì lǐwù.",
+          "vn": "Bạn tặng tôi một món quà sinh nhật."
+        },
+        {
+          "cn": "我去车站送他。",
+          "pinyin": "Wǒ qù chēzhàn sòng tā.",
+          "vn": "Tôi đi ra bến xe tiễn anh ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "pos": "dgt.",
+      "vn": "quay về, về",
+      "examples": [
+        {
+          "cn": "天晚了,我们回去吧。",
+          "pinyin": "Tiān wǎn le, wǒmen huíqù ba.",
+          "vn": "Trời muộn rồi, chúng ta về thôi."
+        },
+        {
+          "cn": "他已经回去了。",
+          "pinyin": "Tā yǐjīng huíqù le.",
+          "vn": "Anh ấy đã về rồi."
+        },
+        {
+          "cn": "我想回去休息一下。",
+          "pinyin": "Wǒ xiǎng huíqù xiūxi yíxià.",
+          "vn": "Tôi muốn về nghỉ ngơi một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "pos": "đt.",
+      "vn": "mỗi, hàng (ngày, năm...)",
+      "examples": [
+        {
+          "cn": "我每天六点起床。",
+          "pinyin": "Wǒ měitiān liù diǎn qǐchuáng.",
+          "vn": "Tôi mỗi ngày sáu giờ dậy."
+        },
+        {
+          "cn": "每个人都有自己的想法。",
+          "pinyin": "Měi ge rén dōu yǒu zìjǐ de xiǎngfǎ.",
+          "vn": "Mỗi người đều có suy nghĩ riêng của mình."
+        },
+        {
+          "cn": "他每年都去旅游。",
+          "pinyin": "Tā měi nián dōu qù lǚyóu.",
+          "vn": "Mỗi năm anh ấy đều đi du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "pos": "tt.",
+      "vn": "mệt",
+      "examples": [
+        {
+          "cn": "我今天很累。",
+          "pinyin": "Wǒ jīntiān hěn lèi.",
+          "vn": "Hôm nay tôi rất mệt."
+        },
+        {
+          "cn": "工作了一天,我累死了。",
+          "pinyin": "Gōngzuò le yì tiān, wǒ lèi sǐ le.",
+          "vn": "Làm việc cả ngày, tôi mệt chết đi được."
+        },
+        {
+          "cn": "你累不累?",
+          "pinyin": "Nǐ lèi bu lèi?",
+          "vn": "Bạn có mệt không?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "结果补语",
+      "explanation_vn": "Có một số động từ hoặc tính từ có thể đặt sau động từ để biểu thị kết quả của hành động. Hình thức phủ định là thêm \"没（有）\" vào trước động từ và bỏ \"了\" ở cuối câu. Hình thức nghi vấn có 3 loại: (1) thêm \"了吗\" vào cuối câu; (2) thêm \"（了）没有\" vào cuối câu; (3) động từ + 没 + động từ + bổ ngữ kết quả. Lưu ý thêm: bổ ngữ kết quả dính liền ngay sau động từ, tân ngữ phải đứng sau cả cụm \"động từ + bổ ngữ\" (nói 吃完饭, không nói 吃饭完).",
+      "examples": [
+        {
+          "cn": "菜都做好了。",
+          "pinyin": "Cài dōu zuòhǎo le.",
+          "vn": "Các món đều nấu xong rồi."
+        },
+        {
+          "cn": "我吃完饭了。",
+          "pinyin": "Wǒ chī wán fàn le.",
+          "vn": "Tôi ăn cơm xong rồi."
+        },
+        {
+          "cn": "小雪今天来晚了。",
+          "pinyin": "Xiǎoxuě jīntiān lái wǎn le.",
+          "vn": "Hôm nay Tiểu Tuyết đến muộn."
+        },
+        {
+          "cn": "我没吃完饭。",
+          "pinyin": "Wǒ méi chī wán fàn.",
+          "vn": "Tôi chưa ăn xong cơm."
+        },
+        {
+          "cn": "小雪没来晚。",
+          "pinyin": "Xiǎoxuě méi lái wǎn.",
+          "vn": "Tiểu Tuyết đã không đến muộn."
+        },
+        {
+          "cn": "你吃完饭了吗？",
+          "pinyin": "Nǐ chī wán fàn le ma?",
+          "vn": "Bạn ăn cơm xong chưa?"
+        },
+        {
+          "cn": "小雪来晚了没有？",
+          "pinyin": "Xiǎoxuě lái wǎn le méiyǒu?",
+          "vn": "Tiểu Tuyết có đến muộn không?"
+        },
+        {
+          "cn": "你学没学会？",
+          "pinyin": "Nǐ xué méi xuéhuì?",
+          "vn": "Bạn đã học được chưa?"
+        }
+      ]
+    },
+    {
+      "title": "动词重叠（1）",
+      "explanation_vn": "Động từ có tính hành động mạnh, có thể lặp đi lặp lại hoặc duy trì thì đều có thể lặp lại. Động từ lặp lại thường dùng trong văn nói, mang ngữ khí nhẹ nhàng, tự nhiên, biểu thị thời gian ngắn, số lượng ít hoặc mang sắc thái thử nghiệm. Hình thức lặp lại của động từ đơn âm tiết là \"A（一）A\"; hình thức lặp lại của động từ song âm tiết là \"ABAB\"; hình thức lặp lại của từ ly hợp là \"AAB\". Lưu ý: không lặp lại các động từ không mang tính hành động như 是, 有, 喜欢, 知道... Nếu động từ đơn âm tiết đã lặp lại (看看, 想想) thì không thêm \"一下\" nữa vì hai cách đều cùng nghĩa \"làm một chút\".",
+      "examples": [
+        {
+          "cn": "那你再想一想，你想好了，我来买票。",
+          "pinyin": "Nà nǐ zài xiǎng yi xiǎng, nǐ xiǎnghǎo le, wǒ lái mǎipiào.",
+          "vn": "Vậy bạn nghĩ thêm chút nữa, nghĩ xong thì mình mua vé."
+        },
+        {
+          "cn": "我有点儿累，现在想休息休息。",
+          "pinyin": "Wǒ yǒudiǎnr lèi, xiànzài xiǎng xiūxi xiūxi.",
+          "vn": "Mình hơi mệt, bây giờ muốn nghỉ ngơi một chút."
+        },
+        {
+          "cn": "你能过来帮帮忙吗？",
+          "pinyin": "Nǐ néng guòlái bāngbāngmáng ma?",
+          "vn": "Bạn qua giúp một tay được không?"
+        }
+      ]
+    },
+    {
+      "title": "动词重叠（2）",
+      "explanation_vn": "Khi diễn đạt tình huống đã xảy ra, hình thức lặp lại của động từ đơn âm tiết là \"A了A\"; động từ song âm tiết nói chung không dùng hình thức lặp lại, mà chỉ dùng cấu trúc \"AB了一下\"; hình thức lặp lại của từ ly hợp là \"A了AB\". Lưu ý về vị trí: với động từ đơn âm tiết, \"了\" chen vào giữa hai lần lặp (看了看); động từ song âm tiết không lặp mà dùng \"AB了一下\" (休息了一下); từ li hợp thì \"了\" chen vào giữa động từ và tân ngữ (帮了帮忙).",
+      "examples": [
+        {
+          "cn": "我看了看网上的介绍。",
+          "pinyin": "Wǒ kànle kàn wǎngshàng de jièshào.",
+          "vn": "Tôi đã xem qua phần giới thiệu trên mạng."
+        },
+        {
+          "cn": "我休息了一下，现在觉得不累了。",
+          "pinyin": "Wǒ xiūxile yíxià, xiànzài juéde bú lèi le.",
+          "vn": "Tôi nghỉ một chút rồi, bây giờ thấy không mệt nữa."
+        },
+        {
+          "cn": "他昨天来帮了帮忙。",
+          "pinyin": "Tā zuótiān lái bāngle bāngmáng.",
+          "vn": "Hôm qua anh ấy đến giúp một tay."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "今天回来这么晚啊！",
+          "pinyin": "Jīntiān huílái zhème wǎn a!"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "工作太多了，下班的时候没做完。",
+          "pinyin": "Gōngzuò tài duō le, xiàbān de shíhou méi zuòwán."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "菜都做好了，过来吃饭吧。",
+          "pinyin": "Cài dōu zuòhǎo le, guòlái chī fàn ba."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我想休息一下，喝杯水。",
+          "pinyin": "Wǒ xiǎng xiūxi yíxià, hē bēi shuǐ."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好的。",
+          "pinyin": "Hǎo de."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Hôm nay anh về muộn thế!\nLưu Minh: Anh có nhiều việc quá, đến giờ tan làm mà vẫn chưa xong.\nVương Nhất Tuyết: Cơm nấu xong rồi. Anh ra ăn cơm nhé.\nLưu Minh: Anh muốn nghỉ ngơi một lát, uống cốc nước đã.\nVương Nhất Tuyết: Vâng ạ.",
+      "audio_dialogue": "3-1.mp3",
+      "audio_vocab": "3-2.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明今天为什么回来晚了？",
+          "q_vn": "Vì sao hôm nay Lưu Minh về nhà muộn?",
+          "a_cn": "因为工作太多，下班的时候没做完。",
+          "a_vn": "Vì công việc quá nhiều, đến giờ tan làm vẫn chưa xong."
+        },
+        {
+          "q_cn": "刘明回家后想先做什么？",
+          "q_vn": "Sau khi về nhà, Lưu Minh muốn làm gì trước?",
+          "a_cn": "他想先休息一下，喝杯水。",
+          "a_vn": "Anh ấy muốn nghỉ ngơi một chút và uống cốc nước trước."
+        },
+        {
+          "q_cn": "谁做好了饭？",
+          "q_vn": "Ai đã nấu xong cơm?",
+          "a_cn": "王一雪做好了饭。",
+          "a_vn": "Vương Nhất Tuyết đã nấu xong cơm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "我们找个时间去旅游，怎么样？",
+          "pinyin": "Wǒmen zhǎo ge shíjiān qù lǚyóu, zěnmeyàng?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好啊，我也很想一起出去玩。",
+          "pinyin": "Hǎo a, wǒ yě hěn xiǎng yìqǐ chūqù wán."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "你想去哪儿？",
+          "pinyin": "Nǐ xiǎng qù nǎr?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我还没想好呢。",
+          "pinyin": "Wǒ hái méi xiǎnghǎo ne."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "那你再想一想，你想好了，我来买票。",
+          "pinyin": "Nà nǐ zài xiǎng yi xiǎng, nǐ xiǎnghǎo le, wǒ lái mǎipiào."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Chúng ta sắp xếp thời gian đi du lịch, em thấy thế nào?\nVương Nhất Tuyết: Nhất trí! Em cũng rất muốn đi chơi cùng anh.\nLưu Minh: Em muốn đi đâu?\nVương Nhất Tuyết: Em vẫn chưa nghĩ ra.\nLưu Minh: Vậy em cứ nghĩ thêm nhé. Khi nào em nghĩ xong, anh sẽ mua vé.",
+      "audio_dialogue": "3-3.mp3",
+      "audio_vocab": "3-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明想和王一雪一起做什么？",
+          "q_vn": "Lưu Minh muốn cùng Vương Nhất Tuyết làm gì?",
+          "a_cn": "他们想找个时间一起去旅游。",
+          "a_vn": "Họ muốn tìm thời gian cùng nhau đi du lịch."
+        },
+        {
+          "q_cn": "王一雪想好去哪儿旅游了吗？",
+          "q_vn": "Vương Nhất Tuyết đã nghĩ ra muốn đi du lịch ở đâu chưa?",
+          "a_cn": "她还没想好。",
+          "a_vn": "Cô ấy vẫn chưa nghĩ ra."
+        },
+        {
+          "q_cn": "王一雪想好去哪儿以后，谁去买票？",
+          "q_vn": "Sau khi Vương Nhất Tuyết nghĩ xong muốn đi đâu, ai sẽ đi mua vé?",
+          "a_cn": "刘明会去买票。",
+          "a_vn": "Lưu Minh sẽ đi mua vé."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "吃个苹果吧，我都洗好了。",
+          "pinyin": "Chī ge píngguǒ ba, wǒ dōu xǐhǎo le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好的。",
+          "pinyin": "Hǎo de."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "就在桌子上，你自己拿。",
+          "pinyin": "Jiù zài zhuōzi shang, nǐ zìjǐ ná."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我去洗洗手。对了，我们去西安旅游，怎么样？",
+          "pinyin": "Wǒ qù xǐxi shǒu. Duìle, wǒmen qù Xī'ān lǚyóu, zěnmeyàng?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "为什么想去西安？",
+          "pinyin": "Wèi shénme xiǎng qù Xī'ān?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我看了看网上的介绍，这个时候去西安很不错！",
+          "pinyin": "Wǒ kànle kàn wǎngshàng de jièshào, zhège shíhou qù Xī'ān hěn búcuò!"
+        }
+      ],
+      "translation_vn": "Lưu Minh: Ăn quả táo đi, anh đã rửa sạch rồi.\nVương Nhất Tuyết: Vâng ạ.\nLưu Minh: Táo để trên bàn, em tự đi lấy nhé.\nVương Nhất Tuyết: Em đi rửa tay đã. À đúng rồi, mình đi Tây An du lịch, anh thấy thế nào?\nLưu Minh: Vì sao em muốn đi Tây An?\nVương Nhất Tuyết: Em có xem qua giới thiệu trên mạng. Thời điểm này đi Tây An rất tuyệt!",
+      "audio_dialogue": "3-5.mp3",
+      "audio_vocab": "3-6.mp3",
+      "questions": [
+        {
+          "q_cn": "刘明让王一雪吃什么？",
+          "q_vn": "Lưu Minh bảo Vương Nhất Tuyết ăn gì?",
+          "a_cn": "他让她吃苹果，苹果已经洗好了。",
+          "a_vn": "Anh ấy bảo cô ăn táo, táo đã được rửa sạch rồi."
+        },
+        {
+          "q_cn": "他们最后决定去哪里旅游？",
+          "q_vn": "Cuối cùng họ quyết định đi du lịch ở đâu?",
+          "a_cn": "他们决定去西安旅游。",
+          "a_vn": "Họ quyết định đi du lịch Tây An."
+        },
+        {
+          "q_cn": "王一雪为什么想去西安？",
+          "q_vn": "Vì sao Vương Nhất Tuyết muốn đi Tây An?",
+          "a_cn": "因为她看了网上的介绍，觉得这个时候去西安很不错。",
+          "a_vn": "Vì cô ấy đã xem giới thiệu trên mạng và thấy thời điểm này đi Tây An rất tuyệt."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "早上，刘明开车送孩子去学校，送完孩子回家后，医院就来电话了，让他回去上班。我觉得他这个月每天都很累，真想让他休息休息。",
+          "pinyin": "Zǎoshang, Liú Míng kāichē sòng háizi qù xuéxiào, sòngwán háizi huí jiā hòu, yīyuàn jiù lái diànhuà le, ràng tā huíqù shàngbān. Wǒ juéde tā zhège yuè měitiān dōu hěn lèi, zhēn xiǎng ràng tā xiūxi xiūxi."
+        }
+      ],
+      "translation_vn": "Buổi sáng, Lưu Minh lái xe đưa con đi đến trường, sau khi đưa con xong quay về nhà thì bệnh viện gọi điện đến, yêu cầu anh ấy quay về bệnh viện làm việc. Tôi cảm thấy tháng này ngày nào Lưu Minh cũng đều rất bận, thật muốn anh ấy được nghỉ ngơi một chút.",
+      "audio_dialogue": "3-7.mp3",
+      "audio_vocab": "3-8.mp3",
+      "questions": [
+        {
+          "q_cn": "早上刘明做了什么？",
+          "q_vn": "Buổi sáng Lưu Minh đã làm gì?",
+          "a_cn": "他开车送孩子去学校。",
+          "a_vn": "Anh ấy lái xe đưa con đến trường."
+        },
+        {
+          "q_cn": "送完孩子回家后发生了什么？",
+          "q_vn": "Sau khi đưa con về nhà xảy ra chuyện gì?",
+          "a_cn": "医院来电话了，让他回去上班。",
+          "a_vn": "Bệnh viện gọi điện đến, yêu cầu anh ấy quay về làm việc."
+        },
+        {
+          "q_cn": "说话人觉得刘明这个月怎么样？",
+          "q_vn": "Người nói cảm thấy tháng này Lưu Minh thế nào?",
+          "a_cn": "她觉得他这个月每天都很累，真想让他休息休息。",
+          "a_vn": "Cô cảm thấy tháng này ngày nào anh ấy cũng rất mệt, thật muốn anh ấy được nghỉ ngơi một chút."
+        }
+      ]
+    }
+  ]
+}

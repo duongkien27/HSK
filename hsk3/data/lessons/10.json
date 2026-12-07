@@ -1,0 +1,991 @@
+{
+  "vocab": [
+    {
+      "hanzi": "数学",
+      "pinyin": "shùxué",
+      "pos": "dt.",
+      "vn": "môn Toán, toán học",
+      "examples": [
+        {
+          "cn": "我数学考试考得不太好。",
+          "pinyin": "Wǒ shùxué kǎoshì kǎo de bú tài hǎo.",
+          "vn": "Tôi thi toán không được tốt lắm."
+        },
+        {
+          "cn": "他对数学特别感兴趣。",
+          "pinyin": "Tā duì shùxué tèbié gǎn xìngqù.",
+          "vn": "Anh ấy đặc biệt hứng thú với môn toán."
+        },
+        {
+          "cn": "数学老师讲的题我都听懂了。",
+          "pinyin": "Shùxué lǎoshī jiǎng de tí wǒ dōu tīngdǒng le.",
+          "vn": "Bài giảng của thầy toán tôi đều hiểu cả."
+        }
+      ]
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "pos": "tt.",
+      "vn": "nghiêm túc, cẩn thận, chăm chú",
+      "examples": [
+        {
+          "cn": "他学习很认真。",
+          "pinyin": "Tā xuéxí hěn rènzhēn.",
+          "vn": "Anh ấy học rất nghiêm túc."
+        },
+        {
+          "cn": "你要认真听老师讲课。",
+          "pinyin": "Nǐ yào rènzhēn tīng lǎoshī jiǎngkè.",
+          "vn": "Em phải chăm chú nghe thầy giảng bài."
+        },
+        {
+          "cn": "她做事一直很认真。",
+          "pinyin": "Tā zuòshì yìzhí hěn rènzhēn.",
+          "vn": "Cô ấy làm việc luôn rất cẩn thận."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔记",
+      "pinyin": "bǐjì",
+      "pos": "dt.",
+      "vn": "ghi chú, vở ghi chép",
+      "examples": [
+        {
+          "cn": "我把笔记记在本子上了。",
+          "pinyin": "Wǒ bǎ bǐjì jì zài běnzi shang le.",
+          "vn": "Tôi đã ghi chú vào vở rồi."
+        },
+        {
+          "cn": "你能借我看看你的笔记吗？",
+          "pinyin": "Nǐ néng jiè wǒ kànkan nǐ de bǐjì ma?",
+          "vn": "Bạn có thể cho tôi xem vở ghi chép của bạn không?"
+        },
+        {
+          "cn": "上课的时候我喜欢做笔记。",
+          "pinyin": "Shàngkè de shíhou wǒ xǐhuan zuò bǐjì.",
+          "vn": "Khi học tôi thích ghi chép lại."
+        }
+      ]
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīngchu",
+      "pos": "tt./dgt.",
+      "vn": "rõ ràng; hiểu rõ",
+      "examples": [
+        {
+          "cn": "他说话说得很清楚。",
+          "pinyin": "Tā shuōhuà shuō de hěn qīngchu.",
+          "vn": "Anh ấy nói chuyện rất rõ ràng."
+        },
+        {
+          "cn": "这个问题我还不太清楚。",
+          "pinyin": "Zhège wèntí wǒ hái bú tài qīngchu.",
+          "vn": "Vấn đề này tôi vẫn chưa hiểu rõ lắm."
+        },
+        {
+          "cn": "请你讲清楚一点，好吗？",
+          "pinyin": "Qǐng nǐ jiǎng qīngchu yìdiǎn, hǎo ma?",
+          "vn": "Bạn nói rõ hơn một chút được không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "黑板",
+      "pinyin": "hēibǎn",
+      "pos": "dt.",
+      "vn": "bảng đen",
+      "examples": [
+        {
+          "cn": "老师在黑板上写了几个字。",
+          "pinyin": "Lǎoshī zài hēibǎn shang xiěle jǐ ge zì.",
+          "vn": "Thầy giáo viết mấy chữ lên bảng đen."
+        },
+        {
+          "cn": "请你看一下黑板上的内容。",
+          "pinyin": "Qǐng nǐ kàn yíxià hēibǎn shang de nèiróng.",
+          "vn": "Mời bạn xem nội dung trên bảng."
+        },
+        {
+          "cn": "黑板上的字太小了，我看不清楚。",
+          "pinyin": "Hēibǎn shang de zì tài xiǎo le, wǒ kàn bu qīngchu.",
+          "vn": "Chữ trên bảng nhỏ quá, tôi nhìn không rõ."
+        }
+      ]
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "pos": "giới.",
+      "vn": "(giới từ đưa tân ngữ lên trước động từ)",
+      "examples": [
+        {
+          "cn": "请把门关上。",
+          "pinyin": "Qǐng bǎ mén guānshang.",
+          "vn": "Làm ơn đóng cửa lại."
+        },
+        {
+          "cn": "我把作业做完了。",
+          "pinyin": "Wǒ bǎ zuòyè zuòwán le.",
+          "vn": "Tôi đã làm xong bài tập rồi."
+        },
+        {
+          "cn": "你把这本书放在桌子上吧。",
+          "pinyin": "Nǐ bǎ zhè běn shū fàng zài zhuōzi shang ba.",
+          "vn": "Bạn để quyển sách này lên bàn đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "pos": "dt.",
+      "vn": "bài tập",
+      "examples": [
+        {
+          "cn": "今天的作业有点多。",
+          "pinyin": "Jīntiān de zuòyè yǒudiǎn duō.",
+          "vn": "Bài tập hôm nay hơi nhiều."
+        },
+        {
+          "cn": "你做完作业了吗？",
+          "pinyin": "Nǐ zuòwán zuòyè le ma?",
+          "vn": "Bạn làm xong bài tập chưa?"
+        },
+        {
+          "cn": "我每天晚上都要写作业。",
+          "pinyin": "Wǒ měitiān wǎnshang dōu yào xiě zuòyè.",
+          "vn": "Tối nào tôi cũng phải làm bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "pos": "lượng.",
+      "vn": "lần (chỉ một lượt hành động trọn vẹn)",
+      "examples": [
+        {
+          "cn": "这篇课文我读了三遍。",
+          "pinyin": "Zhè piān kèwén wǒ dúle sān biàn.",
+          "vn": "Bài khóa này tôi đã đọc ba lần."
+        },
+        {
+          "cn": "你再说一遍，我没听清楚。",
+          "pinyin": "Nǐ zài shuō yí biàn, wǒ méi tīng qīngchu.",
+          "vn": "Bạn nói lại một lần nữa, tôi nghe chưa rõ."
+        },
+        {
+          "cn": "这部电影我看了两遍。",
+          "pinyin": "Zhè bù diànyǐng wǒ kànle liǎng biàn.",
+          "vn": "Bộ phim này tôi đã xem hai lần."
+        }
+      ]
+    },
+    {
+      "hanzi": "提高",
+      "pinyin": "tígāo",
+      "pos": "dgt.",
+      "vn": "nâng cao, cải thiện",
+      "examples": [
+        {
+          "cn": "他最近努力提高自己的汉语水平。",
+          "pinyin": "Tā zuìjìn nǔlì tígāo zìjǐ de Hànyǔ shuǐpíng.",
+          "vn": "Gần đây anh ấy nỗ lực nâng cao trình độ tiếng Trung của mình."
+        },
+        {
+          "cn": "多练习可以提高你的口语。",
+          "pinyin": "Duō liànxí kěyǐ tígāo nǐ de kǒuyǔ.",
+          "vn": "Luyện tập nhiều có thể nâng cao khẩu ngữ của bạn."
+        },
+        {
+          "cn": "这个方法能提高学习效率。",
+          "pinyin": "Zhège fāngfǎ néng tígāo xuéxí xiàolǜ.",
+          "vn": "Phương pháp này có thể nâng cao hiệu quả học tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "pos": "dt.",
+      "vn": "lịch sử",
+      "examples": [
+        {
+          "cn": "我对中国历史很感兴趣。",
+          "pinyin": "Wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù.",
+          "vn": "Tôi rất hứng thú với lịch sử Trung Quốc."
+        },
+        {
+          "cn": "他是历史老师。",
+          "pinyin": "Tā shì lìshǐ lǎoshī.",
+          "vn": "Anh ấy là giáo viên lịch sử."
+        },
+        {
+          "cn": "这座城市有很长的历史。",
+          "pinyin": "Zhè zuò chéngshì yǒu hěn cháng de lìshǐ.",
+          "vn": "Thành phố này có lịch sử rất lâu đời."
+        }
+      ]
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "pos": "tt.",
+      "vn": "khó",
+      "examples": [
+        {
+          "cn": "这个问题太难了。",
+          "pinyin": "Zhège wèntí tài nán le.",
+          "vn": "Vấn đề này khó quá."
+        },
+        {
+          "cn": "汉语语法不太难。",
+          "pinyin": "Hànyǔ yǔfǎ bú tài nán.",
+          "vn": "Ngữ pháp tiếng Trung không khó lắm."
+        },
+        {
+          "cn": "这次考试的题很难。",
+          "pinyin": "Zhè cì kǎoshì de tí hěn nán.",
+          "vn": "Đề thi lần này khó quá."
+        }
+      ]
+    },
+    {
+      "hanzi": "要求",
+      "pinyin": "yāoqiú",
+      "pos": "dt./dgt.",
+      "vn": "yêu cầu",
+      "examples": [
+        {
+          "cn": "老师对我们的要求很严格。",
+          "pinyin": "Lǎoshī duì wǒmen de yāoqiú hěn yángé.",
+          "vn": "Thầy giáo yêu cầu chúng tôi rất nghiêm khắc."
+        },
+        {
+          "cn": "这份工作的要求很高。",
+          "pinyin": "Zhè fèn gōngzuò de yāoqiú hěn gāo.",
+          "vn": "Công việc này có yêu cầu rất cao."
+        },
+        {
+          "cn": "公司提出了新的要求。",
+          "pinyin": "Gōngsī tíchūle xīn de yāoqiú.",
+          "vn": "Công ty đã đưa ra yêu cầu mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "差",
+      "pinyin": "chà",
+      "pos": "tt./dgt.",
+      "vn": "kém; thiếu",
+      "examples": [
+        {
+          "cn": "他的成绩比以前差多了。",
+          "pinyin": "Tā de chéngjì bǐ yǐqián chà duō le.",
+          "vn": "Thành tích của anh ấy kém hơn trước nhiều."
+        },
+        {
+          "cn": "还差五分钟就上课了。",
+          "pinyin": "Hái chà wǔ fēnzhōng jiù shàngkè le.",
+          "vn": "Còn thiếu năm phút nữa là vào học."
+        },
+        {
+          "cn": "我们还差一个人。",
+          "pinyin": "Wǒmen hái chà yí ge rén.",
+          "vn": "Chúng tôi vẫn còn thiếu một người."
+        }
+      ]
+    },
+    {
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "pos": "dgt.",
+      "vn": "ôn tập",
+      "examples": [
+        {
+          "cn": "考试前我要好好复习。",
+          "pinyin": "Kǎoshì qián wǒ yào hǎohāo fùxí.",
+          "vn": "Trước khi thi tôi phải ôn tập thật kỹ."
+        },
+        {
+          "cn": "你复习完这一课了吗？",
+          "pinyin": "Nǐ fùxí wán zhè yí kè le ma?",
+          "vn": "Bạn ôn xong bài này chưa?"
+        },
+        {
+          "cn": "我们每天都要复习生词。",
+          "pinyin": "Wǒmen měitiān dōu yào fùxí shēngcí.",
+          "vn": "Hằng ngày chúng tôi đều phải ôn từ mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "外语",
+      "pinyin": "wàiyǔ",
+      "pos": "dt.",
+      "vn": "ngoại ngữ",
+      "examples": [
+        {
+          "cn": "学好一门外语不容易。",
+          "pinyin": "Xuéhǎo yì mén wàiyǔ bù róngyì.",
+          "vn": "Học giỏi một ngoại ngữ không dễ dàng."
+        },
+        {
+          "cn": "他会说三种外语。",
+          "pinyin": "Tā huì shuō sān zhǒng wàiyǔ.",
+          "vn": "Anh ấy biết nói ba thứ tiếng ngoại ngữ."
+        },
+        {
+          "cn": "我大学的专业是外语。",
+          "pinyin": "Wǒ dàxué de zhuānyè shì wàiyǔ.",
+          "vn": "Chuyên ngành đại học của tôi là ngoại ngữ."
+        }
+      ]
+    },
+    {
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "pos": "phó.",
+      "vn": "đương nhiên, tất nhiên",
+      "examples": [
+        {
+          "cn": "当然可以，没问题。",
+          "pinyin": "Dāngrán kěyǐ, méi wèntí.",
+          "vn": "Đương nhiên được, không vấn đề gì."
+        },
+        {
+          "cn": "这当然是真的。",
+          "pinyin": "Zhè dāngrán shì zhēn de.",
+          "vn": "Đương nhiên đây là sự thật."
+        },
+        {
+          "cn": "他当然会来参加聚会。",
+          "pinyin": "Tā dāngrán huì lái cānjiā jùhuì.",
+          "vn": "Anh ấy tất nhiên sẽ đến dự buổi tiệc."
+        }
+      ]
+    },
+    {
+      "hanzi": "遇到",
+      "pinyin": "yùdào",
+      "pos": "dgt.",
+      "vn": "gặp phải, gặp",
+      "examples": [
+        {
+          "cn": "我在路上遇到了老朋友。",
+          "pinyin": "Wǒ zài lùshang yùdàole lǎo péngyou.",
+          "vn": "Tôi gặp được người bạn cũ trên đường."
+        },
+        {
+          "cn": "学习汉语难免会遇到困难。",
+          "pinyin": "Xuéxí Hànyǔ nánmiǎn huì yùdào kùnnan.",
+          "vn": "Học tiếng Trung khó tránh khỏi gặp khó khăn."
+        },
+        {
+          "cn": "他最近遇到了不少麻烦。",
+          "pinyin": "Tā zuìjìn yùdàole bùshǎo máfan.",
+          "vn": "Gần đây anh ấy gặp phải không ít phiền toái."
+        }
+      ]
+    },
+    {
+      "hanzi": "办公室",
+      "pinyin": "bàngōngshì",
+      "pos": "dt.",
+      "vn": "văn phòng",
+      "examples": [
+        {
+          "cn": "经理在办公室等你。",
+          "pinyin": "Jīnglǐ zài bàngōngshì děng nǐ.",
+          "vn": "Giám đốc đang đợi bạn ở văn phòng."
+        },
+        {
+          "cn": "我把文件放在办公室了。",
+          "pinyin": "Wǒ bǎ wénjiàn fàng zài bàngōngshì le.",
+          "vn": "Tôi để tài liệu ở văn phòng rồi."
+        },
+        {
+          "cn": "他每天在办公室工作八个小时。",
+          "pinyin": "Tā měitiān zài bàngōngshì gōngzuò bā ge xiǎoshí.",
+          "vn": "Mỗi ngày anh ấy làm việc tám tiếng ở văn phòng."
+        }
+      ]
+    },
+    {
+      "hanzi": "页",
+      "pinyin": "yè",
+      "pos": "lượng.",
+      "vn": "trang",
+      "examples": [
+        {
+          "cn": "请打开书的第十页。",
+          "pinyin": "Qǐng dǎkāi shū de dì shí yè.",
+          "vn": "Mời mở sách đến trang mười."
+        },
+        {
+          "cn": "这本书一共有两百页。",
+          "pinyin": "Zhè běn shū yígòng yǒu liǎngbǎi yè.",
+          "vn": "Quyển sách này có tổng cộng hai trăm trang."
+        },
+        {
+          "cn": "我昨天看了三十页书。",
+          "pinyin": "Wǒ zuótiān kànle sānshí yè shū.",
+          "vn": "Hôm qua tôi đã đọc ba mươi trang sách."
+        }
+      ]
+    },
+    {
+      "hanzi": "对话",
+      "pinyin": "duìhuà",
+      "pos": "dgt.",
+      "vn": "hội thoại, đối thoại",
+      "examples": [
+        {
+          "cn": "我们来练习一下对话。",
+          "pinyin": "Wǒmen lái liànxí yíxià duìhuà.",
+          "vn": "Chúng ta cùng luyện tập hội thoại nhé."
+        },
+        {
+          "cn": "这段对话很有意思。",
+          "pinyin": "Zhè duàn duìhuà hěn yǒu yìsi.",
+          "vn": "Đoạn hội thoại này rất thú vị."
+        },
+        {
+          "cn": "老师让我们背这篇对话。",
+          "pinyin": "Lǎoshī ràng wǒmen bèi zhè piān duìhuà.",
+          "vn": "Thầy giáo yêu cầu chúng tôi học thuộc bài hội thoại này."
+        }
+      ]
+    },
+    {
+      "hanzi": "明白",
+      "pinyin": "míngbai",
+      "pos": "dgt./tt.",
+      "vn": "hiểu, hiểu rõ",
+      "examples": [
+        {
+          "cn": "我明白你的意思了。",
+          "pinyin": "Wǒ míngbai nǐ de yìsi le.",
+          "vn": "Tôi hiểu ý của bạn rồi."
+        },
+        {
+          "cn": "这个道理他还不明白。",
+          "pinyin": "Zhège dàolǐ tā hái bù míngbai.",
+          "vn": "Đạo lý này anh ấy vẫn chưa hiểu."
+        },
+        {
+          "cn": "你讲得很清楚，我都明白了。",
+          "pinyin": "Nǐ jiǎng de hěn qīngchu, wǒ dōu míngbai le.",
+          "vn": "Bạn giảng rất rõ ràng, tôi hiểu hết rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "pos": "dgt.",
+      "vn": "giảng, giải thích",
+      "examples": [
+        {
+          "cn": "老师正在讲语法。",
+          "pinyin": "Lǎoshī zhèngzài jiǎng yǔfǎ.",
+          "vn": "Thầy giáo đang giảng ngữ pháp."
+        },
+        {
+          "cn": "你能给我讲讲这个故事吗？",
+          "pinyin": "Nǐ néng gěi wǒ jiǎngjiang zhège gùshi ma?",
+          "vn": "Bạn có thể kể cho tôi nghe câu chuyện này không?"
+        },
+        {
+          "cn": "他讲得很清楚，大家都懂了。",
+          "pinyin": "Tā jiǎng de hěn qīngchu, dàjiā dōu dǒng le.",
+          "vn": "Anh ấy giảng rất rõ ràng, mọi người đều hiểu rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "句",
+      "pinyin": "jù",
+      "pos": "lượng.",
+      "vn": "câu (lượng từ dùng cho câu nói)",
+      "examples": [
+        {
+          "cn": "他说了一句很有意思的话。",
+          "pinyin": "Tā shuōle yí jù hěn yǒu yìsi de huà.",
+          "vn": "Anh ấy nói một câu rất thú vị."
+        },
+        {
+          "cn": "这句话是什么意思？",
+          "pinyin": "Zhè jù huà shì shénme yìsi?",
+          "vn": "Câu này có nghĩa là gì?"
+        },
+        {
+          "cn": "我只会说几句中文。",
+          "pinyin": "Wǒ zhǐ huì shuō jǐ jù Zhōngwén.",
+          "vn": "Tôi chỉ biết nói vài câu tiếng Trung."
+        }
+      ]
+    },
+    {
+      "hanzi": "句子",
+      "pinyin": "jùzi",
+      "pos": "dt.",
+      "vn": "câu",
+      "examples": [
+        {
+          "cn": "请用这个词造一个句子。",
+          "pinyin": "Qǐng yòng zhège cí zào yí ge jùzi.",
+          "vn": "Hãy dùng từ này đặt một câu."
+        },
+        {
+          "cn": "这个句子我不太明白。",
+          "pinyin": "Zhège jùzi wǒ bú tài míngbai.",
+          "vn": "Câu này tôi không hiểu lắm."
+        },
+        {
+          "cn": "他写的句子很通顺。",
+          "pinyin": "Tā xiě de jùzi hěn tōngshùn.",
+          "vn": "Câu anh ấy viết rất trôi chảy."
+        }
+      ]
+    },
+    {
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "pos": "dt.",
+      "vn": "khối lớp, cấp lớp",
+      "examples": [
+        {
+          "cn": "我弟弟上三年级。",
+          "pinyin": "Wǒ dìdi shàng sān niánjí.",
+          "vn": "Em trai tôi học lớp ba."
+        },
+        {
+          "cn": "你是几年级的学生？",
+          "pinyin": "Nǐ shì jǐ niánjí de xuésheng?",
+          "vn": "Bạn là học sinh lớp mấy?"
+        },
+        {
+          "cn": "这是高年级的课程。",
+          "pinyin": "Zhè shì gāo niánjí de kèchéng.",
+          "vn": "Đây là chương trình học của khối lớp lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "后年",
+      "pinyin": "hòunián",
+      "pos": "dt.",
+      "vn": "năm kia (năm sau năm sau)",
+      "examples": [
+        {
+          "cn": "我们打算后年结婚。",
+          "pinyin": "Wǒmen dǎsuàn hòunián jiéhūn.",
+          "vn": "Chúng tôi dự định năm kia kết hôn."
+        },
+        {
+          "cn": "后年他就大学毕业了。",
+          "pinyin": "Hòunián tā jiù dàxué bìyè le.",
+          "vn": "Năm kia anh ấy sẽ tốt nghiệp đại học."
+        },
+        {
+          "cn": "我后年想去中国留学。",
+          "pinyin": "Wǒ hòunián xiǎng qù Zhōngguó liúxué.",
+          "vn": "Năm kia tôi muốn đi du học Trung Quốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "一般",
+      "pinyin": "yìbān",
+      "pos": "tt.",
+      "vn": "bình thường, thông thường",
+      "examples": [
+        {
+          "cn": "他的汉语水平一般。",
+          "pinyin": "Tā de Hànyǔ shuǐpíng yìbān.",
+          "vn": "Trình độ tiếng Trung của anh ấy bình thường."
+        },
+        {
+          "cn": "我一般七点起床。",
+          "pinyin": "Wǒ yìbān qī diǎn qǐchuáng.",
+          "vn": "Tôi thường dậy lúc bảy giờ."
+        },
+        {
+          "cn": "这家餐厅的菜一般般。",
+          "pinyin": "Zhè jiā cāntīng de cài yìbānbān.",
+          "vn": "Món ăn của nhà hàng này bình thường thôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "pos": "tt./dgt.",
+      "vn": "nỗ lực, cố gắng",
+      "examples": [
+        {
+          "cn": "他一直很努力学习。",
+          "pinyin": "Tā yìzhí hěn nǔlì xuéxí.",
+          "vn": "Anh ấy luôn nỗ lực học tập."
+        },
+        {
+          "cn": "只要努力，就会有进步。",
+          "pinyin": "Zhǐyào nǔlì, jiù huì yǒu jìnbù.",
+          "vn": "Chỉ cần cố gắng thì sẽ có tiến bộ."
+        },
+        {
+          "cn": "大家都在努力工作。",
+          "pinyin": "Dàjiā dōu zài nǔlì gōngzuò.",
+          "vn": "Mọi người đều đang nỗ lực làm việc."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "\"把\"字句 (1) - Câu chữ \"把\" (1)",
+      "explanation_vn": "Câu chữ \"把\" biểu thị việc thực hiện một hành động tương ứng lên một người hoặc sự vật xác định, khiến nó xảy ra sự thay đổi về vị trí. Phó từ phủ định \"不/没\" và động từ năng nguyện phải đặt trước \"把\". Cấu trúc cơ bản: Chủ ngữ + (不/没/Động từ năng nguyện) + 把 + Tân ngữ + Động từ + 在/到 + Địa điểm. Công thức: CN + (不/没/năng nguyện động từ) + 把 + TN xác định + ĐT + 在/到 + nơi chốn. Lưu ý: tân ngữ sau 把 phải xác định; phủ định và động từ năng nguyện đứng trước 把; trong mẫu này, sau động từ là 在/到 + nơi chốn.",
+      "examples": [
+        {
+          "cn": "我会把这些题都记在本子上。",
+          "pinyin": "Wǒ huì bǎ zhèxiē tí dōu jì zài běnzi shang.",
+          "vn": "Tôi sẽ ghi hết những câu hỏi này vào vở."
+        },
+        {
+          "cn": "老师把作业本放到桌子上了。",
+          "pinyin": "Lǎoshī bǎ zuòyèběn fàng dào zhuōzi shang le.",
+          "vn": "Cô giáo đã để vở bài tập lên bàn."
+        },
+        {
+          "cn": "你不能把名字写在这里。",
+          "pinyin": "Nǐ bù néng bǎ míngzi xiě zài zhèlǐ.",
+          "vn": "Bạn không thể viết tên ở đây."
+        }
+      ]
+    },
+    {
+      "title": "固定格式 \"在……上/中/下\" - Cấu trúc cố định \"在……上/中/下\"",
+      "explanation_vn": "Giới từ \"在\" kết hợp với các phương vị từ \"上\" \"中\" \"下\" tạo thành cấu trúc \"在……上/中/下\", dùng để biểu thị phạm vi, thời gian, điều kiện, v.v. Cấu trúc \"在 + danh từ/cụm danh từ + 上\" biểu thị phạm vi, phương diện. Cấu trúc \"在……中\" biểu thị môi trường hoặc thời gian mà hành động xảy ra hay trạng thái tồn tại. Cấu trúc \"在 + động từ song âm tiết có định ngữ + 下\" biểu thị điều kiện. Công thức: 在+DT+上,... → về mặt/phương diện...; 在+DT/cụm ĐT+中,... → trong (bối cảnh/quá trình)...; 在+...的+帮助/影响+下,... → dưới (sự giúp đỡ, ảnh hưởng)... Lưu ý: ba khung cố định với 在 nêu phạm vi/bối cảnh/điều kiện, cả cụm làm trạng ngữ, thường đứng đầu câu rồi đến dấu phẩy; 中 nêu bối cảnh/quá trình (như 比赛中), 下 nêu điều kiện hoặc tác động.",
+      "examples": [
+        {
+          "cn": "在学习上，遇到什么问题都可以问我。",
+          "pinyin": "Zài xuéxí shang, yùdào shénme wèntí dōu kěyǐ wèn wǒ.",
+          "vn": "Về việc học, gặp vấn đề gì cũng có thể hỏi tôi."
+        },
+        {
+          "cn": "在工作上，他总是能给我很多帮助。",
+          "pinyin": "Zài gōngzuò shang, tā zǒngshì néng gěi wǒ hěn duō bāngzhù.",
+          "vn": "Về công việc, anh ấy luôn giúp tôi rất nhiều."
+        },
+        {
+          "cn": "在比赛中，他得分最高。",
+          "pinyin": "Zài bǐsài zhōng, tā défēn zuì gāo.",
+          "vn": "Trong trận đấu, anh ấy ghi điểm cao nhất."
+        },
+        {
+          "cn": "在假期中，我认识了几个新朋友。",
+          "pinyin": "Zài jiàqī zhōng, wǒ rènshi le jǐ gè xīn péngyou.",
+          "vn": "Trong kỳ nghỉ, tôi đã quen được vài bạn mới."
+        },
+        {
+          "cn": "在她的影响下，我开始喜欢拍照。",
+          "pinyin": "Zài tā de yǐngxiǎng xià, wǒ kāishǐ xǐhuan pāizhào.",
+          "vn": "Dưới sự ảnh hưởng của cô ấy, tôi bắt đầu thích chụp ảnh."
+        },
+        {
+          "cn": "在老师的帮助下，我的成绩提高很快。",
+          "pinyin": "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì tígāo hěn kuài.",
+          "vn": "Dưới sự giúp đỡ của giáo viên, thành tích của tôi tiến bộ rất nhanh."
+        }
+      ]
+    },
+    {
+      "title": "\"把\"字句 (2) - Câu chữ \"把\" (2)",
+      "explanation_vn": "Câu chữ \"把\" ở dạng này biểu thị việc thông qua hành động khiến một sự vật xác định có sự chuyển giao về mặt quan hệ (từ người này sang người khác). Cấu trúc cơ bản: Chủ ngữ + 把 + Tân ngữ 1 + Động từ + 给 + Tân ngữ 2. Công thức: CN + 把 + TN1(vật) + ĐT + 给 + TN2(người). Lưu ý: dùng 把 khi nói một vật được chuyển giao cho một người, nhấn mạnh kết quả của việc chuyển giao; đặt vật sau 把 và người nhận sau 给, 给 liền sau động từ; phủ định/năng nguyện đứng trước 把; việc đã xảy ra có thể có 了 cuối câu; động từ thường gặp 送、还、带、借、卖、发.",
+      "examples": [
+        {
+          "cn": "你明天再把书还给我。",
+          "pinyin": "Nǐ míngtiān zài bǎ shū huán gěi wǒ.",
+          "vn": "Ngày mai bạn trả sách lại cho tôi nhé."
+        },
+        {
+          "cn": "我把礼物送给她了。",
+          "pinyin": "Wǒ bǎ lǐwù sòng gěi tā le.",
+          "vn": "Tôi đã đem quà tặng cho cô ấy."
+        },
+        {
+          "cn": "请你把这本书带给老师。",
+          "pinyin": "Qǐng nǐ bǎ zhè běn shū dài gěi lǎoshī.",
+          "vn": "Xin bạn mang cuốn sách này cho giáo viên."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "同学",
+          "cn": "你的数学越来越好，能不能介绍一下学习方法？",
+          "pinyin": "Nǐ de shùxué yuè lái yuè hǎo, néng bu néng jièshào yíxià xuéxí fāngfǎ?"
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "没有什么特别的方法，认真听课，认真记笔记。",
+          "pinyin": "Méiyǒu shénme tèbié de fāngfǎ, rènzhēn tīngkè, rènzhēn jì bǐjì."
+        },
+        {
+          "speaker": "同学",
+          "cn": "我看过你的笔记，记得非常清楚。",
+          "pinyin": "Wǒ kàn guò nǐ de bǐjì, jì de fēicháng qīngchu."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "老师写在黑板上的题都很重要，所以我会把这些题都记在本子上。",
+          "pinyin": "Lǎoshī xiě zài hēibǎn shang de tí dōu hěn zhòngyào, suǒyǐ wǒ huì bǎ zhèxiē tí dōu jì zài běnzi shang."
+        },
+        {
+          "speaker": "同学",
+          "cn": "你说得对。我没有记笔记的习惯。",
+          "pinyin": "Nǐ shuō de duì. Wǒ méiyǒu jì bǐjì de xíguàn."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "笔记挺重要的，我每天写作业以前，都要看一遍。",
+          "pinyin": "Bǐjì tǐng zhòngyào de, wǒ měitiān xiě zuòyè yǐqián, dōu yào kàn yí biàn."
+        },
+        {
+          "speaker": "同学",
+          "cn": "这个方法真好！我以后也试试，希望能提高成绩。",
+          "pinyin": "Zhège fāngfǎ zhēn hǎo! Wǒ yǐhòu yě shìshi, xīwàng néng tígāo chéngjì."
+        }
+      ],
+      "translation_vn": "Bạn học: Toán của bạn ngày càng tốt lên, bạn có thể giới thiệu một chút phương pháp học tập không?\nLưu Tiểu Tuyết: Không có phương pháp gì đặc biệt cả, chỉ là nghe giảng chăm chú, ghi chép cẩn thận.\nBạn học: Mình đã xem vở ghi chép của bạn, ghi rất rõ ràng.\nLưu Tiểu Tuyết: Những bài thầy cô viết trên bảng đều rất quan trọng, nên mình ghi hết những bài đó vào vở.\nBạn học: Bạn nói đúng. Mình không có thói quen ghi chép.\nLưu Tiểu Tuyết: Vở ghi chép khá quan trọng, trước khi làm bài tập mỗi ngày mình đều xem lại một lượt.\nBạn học: Phương pháp này hay thật! Sau này mình cũng sẽ thử, hy vọng có thể nâng cao thành tích.",
+      "audio_dialogue": "10-1.mp3",
+      "audio_vocab": "10-2.mp3",
+      "questions": [
+        {
+          "q_cn": "刘小雪学习数学有什么特别的方法？",
+          "q_vn": "Lưu Tiểu Tuyết có phương pháp đặc biệt gì để học Toán?",
+          "a_cn": "没有什么特别的方法，就是认真听课，认真记笔记。",
+          "a_vn": "Không có phương pháp gì đặc biệt, chỉ là nghe giảng chăm chú, ghi chép cẩn thận."
+        },
+        {
+          "q_cn": "刘小雪把什么内容记在本子上？",
+          "q_vn": "Lưu Tiểu Tuyết ghi nội dung gì vào vở?",
+          "a_cn": "她把老师写在黑板上的重要题都记在本子上。",
+          "a_vn": "Cô ghi lại những bài quan trọng mà thầy cô viết trên bảng vào vở."
+        },
+        {
+          "q_cn": "刘小雪每天写作业以前要做什么？",
+          "q_vn": "Mỗi ngày trước khi làm bài tập, Lưu Tiểu Tuyết phải làm gì?",
+          "a_cn": "她要把笔记看一遍。",
+          "a_vn": "Cô phải xem lại vở ghi chép một lượt."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "同学",
+          "cn": "小雪，昨天的考试，你考得怎么样？",
+          "pinyin": "Xiǎoxuě, zuótiān de kǎoshì, nǐ kǎo de zěnmeyàng?"
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "我觉得历史有点儿难，你呢？",
+          "pinyin": "Wǒ juéde lìshǐ yǒudiǎnr nán, nǐ ne?"
+        },
+        {
+          "speaker": "同学",
+          "cn": "数学考试我没看清楚要求，做错了好几个题，考得挺差的。",
+          "pinyin": "Shùxué kǎoshì wǒ méi kàn qīngchu yāoqiú, zuò cuò le hǎo jǐ gè tí, kǎo de tǐng chà de."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "明天还有考试呢，别想那么多了，先复习外语吧。",
+          "pinyin": "Míngtiān hái yǒu kǎoshì ne, bié xiǎng nàme duō le, xiān fùxí wàiyǔ ba."
+        },
+        {
+          "speaker": "同学",
+          "cn": "外语作业里有几个问题，我可以问问你吗？",
+          "pinyin": "Wàiyǔ zuòyè lǐ yǒu jǐ gè wèntí, wǒ kěyǐ wènwen nǐ ma?"
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "当然可以。在学习上，遇到什么问题都可以问我。",
+          "pinyin": "Dāngrán kěyǐ. Zài xuéxí shang, yùdào shénme wèntí dōu kěyǐ wèn wǒ."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "不好意思，这几个题我也不会。咱们还是一起去办公室问问李老师吧。",
+          "pinyin": "Bù hǎoyìsi, zhè jǐ gè tí wǒ yě bú huì. Zánmen háishi yìqǐ qù bàngōngshì wènwen Lǐ lǎoshī ba."
+        }
+      ],
+      "translation_vn": "Bạn học: Tiểu Tuyết, bài thi hôm qua, bạn thi thế nào?\nLưu Tiểu Tuyết: Mình thấy môn Lịch sử hơi khó, còn bạn thì sao?\nBạn học: Bài thi Toán mình không đọc kỹ yêu cầu, làm sai mấy câu, thi khá tệ.\nLưu Tiểu Tuyết: Ngày mai còn có bài thi nữa đấy, đừng nghĩ nhiều quá, ôn ngoại ngữ trước đi.\nBạn học: Trong bài tập ngoại ngữ có mấy câu hỏi, mình có thể hỏi bạn không?\nLưu Tiểu Tuyết: Tất nhiên được rồi. Trong học tập, gặp vấn đề gì đều có thể hỏi mình.\n(……)\nLưu Tiểu Tuyết: Xin lỗi nhé, mấy câu này mình cũng không biết làm. Hay là chúng ta cùng đến văn phòng hỏi cô Lý vậy.",
+      "audio_dialogue": "10-3.mp3",
+      "audio_vocab": "10-4.mp3",
+      "questions": [
+        {
+          "q_cn": "同学数学考得怎么样？为什么？",
+          "q_vn": "Bạn học thi Toán thế nào? Vì sao?",
+          "a_cn": "考得挺差的，因为没看清楚要求，做错了好几个题。",
+          "a_vn": "Thi khá tệ, vì không đọc kỹ yêu cầu nên làm sai mấy câu."
+        },
+        {
+          "q_cn": "小雪建议同学先复习什么科目？",
+          "q_vn": "Tiểu Tuyết đề nghị bạn học nên ôn môn gì trước?",
+          "a_cn": "她建议先复习外语。",
+          "a_vn": "Cô đề nghị nên ôn ngoại ngữ trước."
+        },
+        {
+          "q_cn": "最后他们决定怎么解决外语作业的问题？",
+          "q_vn": "Cuối cùng họ quyết định giải quyết vấn đề bài tập ngoại ngữ như thế nào?",
+          "a_cn": "他们决定一起去办公室问李老师。",
+          "a_vn": "Họ quyết định cùng đến văn phòng hỏi cô Lý."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "同学",
+          "cn": "李老师，书上有几个问题，我们想问问您。",
+          "pinyin": "Lǐ lǎoshī, shū shang yǒu jǐ gè wèntí, wǒmen xiǎng wènwen nín."
+        },
+        {
+          "speaker": "李老师",
+          "cn": "好，坐下说吧，哪个题不会？",
+          "pinyin": "Hǎo, zuò xià shuō ba, nǎge tí bú huì?"
+        },
+        {
+          "speaker": "同学",
+          "cn": "书上第五页的这个对话我看不懂，小雪也不明白。",
+          "pinyin": "Shū shang dì-wǔ yè de zhège duìhuà wǒ kàn bu dǒng, Xiǎoxuě yě bù míngbai."
+        },
+        {
+          "speaker": "李老师",
+          "cn": "我课上讲过这几句话，再给你们讲一遍。",
+          "pinyin": "Wǒ kè shang jiǎng guò zhè jǐ jù huà, zài gěi nǐmen jiǎng yí biàn."
+        },
+        {
+          "speaker": "",
+          "cn": "（李老师给学生讲题。）",
+          "pinyin": "(Lǐ lǎoshī gěi xuésheng jiǎng tí.)"
+        },
+        {
+          "speaker": "同学",
+          "cn": "我终于懂了。这些句子一点儿也不难。",
+          "pinyin": "Wǒ zhōngyú dǒng le. Zhèxiē jùzi yìdiǎnr yě bù nán."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "我也明白了，谢谢您，李老师。",
+          "pinyin": "Wǒ yě míngbai le, xièxie nín, Lǐ lǎoshī."
+        },
+        {
+          "speaker": "李老师",
+          "cn": "我这本书上还有几个练习，你们回家也做一做，明天再把书还给我。",
+          "pinyin": "Wǒ zhè běn shū shang hái yǒu jǐ gè liànxí, nǐmen huí jiā yě zuò yi zuò, míngtiān zài bǎ shū huán gěi wǒ."
+        }
+      ],
+      "translation_vn": "Bạn học: Cô Lý ơi, trong sách có vài câu hỏi, chúng em muốn hỏi cô.\nCô Lý: Được, ngồi xuống nói đi, câu nào không hiểu?\nBạn học: Đoạn hội thoại ở trang 5 trong sách em không hiểu, Tiểu Tuyết cũng không hiểu.\nCô Lý: Cô đã giảng mấy câu này trên lớp rồi, cô sẽ giảng lại cho các em một lần nữa.\n(Cô Lý giảng bài cho học sinh.)\nBạn học: Cuối cùng em cũng hiểu rồi. Những câu này không khó chút nào.\nLưu Tiểu Tuyết: Em cũng hiểu rồi ạ, cảm ơn cô Lý.\nCô Lý: Quyển sách này của cô còn vài bài luyện tập nữa, các em về nhà làm thử nhé, mai lại trả sách cho cô.",
+      "audio_dialogue": "10-5.mp3",
+      "audio_vocab": "10-6.mp3",
+      "questions": [
+        {
+          "q_cn": "学生们看不懂书上第几页的对话？",
+          "q_vn": "Học sinh không hiểu đoạn hội thoại ở trang mấy trong sách?",
+          "a_cn": "是第五页的对话。",
+          "a_vn": "Là đoạn hội thoại ở trang 5."
+        },
+        {
+          "q_cn": "李老师怎么帮学生解决问题？",
+          "q_vn": "Cô Lý giúp học sinh giải quyết vấn đề như thế nào?",
+          "a_cn": "她把课上讲过的这几句话再给学生们讲了一遍。",
+          "a_vn": "Cô giảng lại một lần nữa những câu đã giảng trên lớp cho học sinh."
+        },
+        {
+          "q_cn": "李老师让学生们明天做什么？",
+          "q_vn": "Cô Lý bảo học sinh ngày mai làm gì?",
+          "a_cn": "她让学生们回家做书上的练习，明天把书还给她。",
+          "a_vn": "Cô bảo học sinh về nhà làm bài luyện tập trong sách, ngày mai trả sách lại cho cô."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "家月姐姐：",
+          "pinyin": "Jiāyuè jiějie:"
+        },
+        {
+          "speaker": "",
+          "cn": "你最近怎么样？忙不忙？",
+          "pinyin": "Nǐ zuìjìn zěnmeyàng? Máng bu máng?"
+        },
+        {
+          "speaker": "",
+          "cn": "我现在上初中二年级，学习越来越忙，后年就要考高中了。",
+          "pinyin": "Wǒ xiànzài shàng chūzhōng èr niánjí, xuéxí yuè lái yuè máng, hòunián jiù yào kǎo gāozhōng le."
+        },
+        {
+          "speaker": "",
+          "cn": "中国的学校一般是小学六年，初中三年，高中三年。",
+          "pinyin": "Zhōngguó de xuéxiào yìbān shì xiǎoxué liù nián, chūzhōng sān nián, gāozhōng sān nián."
+        },
+        {
+          "speaker": "",
+          "cn": "妈妈说想考上好大学，就得上一个好高中；为了考上好高中，初中就得有一个不错的成绩，所以我现在非常努力。",
+          "pinyin": "Māma shuō xiǎng kǎo shàng hǎo dàxué, jiù děi shàng yí gè hǎo gāozhōng; wèile kǎo shàng hǎo gāozhōng, chūzhōng jiù děi yǒu yí gè búcuò de chéngjì, suǒyǐ wǒ xiànzài fēicháng nǔlì."
+        },
+        {
+          "speaker": "",
+          "cn": "家月姐姐，你知道吗？在你的影响下，我也开始喜欢拍照了。",
+          "pinyin": "Jiāyuè jiějie, nǐ zhīdào ma? Zài nǐ de yǐngxiǎng xià, wǒ yě kāishǐ xǐhuan pāizhào le."
+        },
+        {
+          "speaker": "",
+          "cn": "下次你再来北京，我给你看看我照的照片。",
+          "pinyin": "Xiàcì nǐ zài lái Běijīng, wǒ gěi nǐ kànkan wǒ zhào de zhàopiàn."
+        }
+      ],
+      "translation_vn": "Chị Gia Nguyệt ơi: Dạo này chị thế nào? Có bận không? Em hiện đang học lớp hai trung học cơ sở, việc học ngày càng bận rộn, hai năm nữa là em phải thi vào trung học phổ thông rồi. Trường học ở Trung Quốc thường là tiểu học 6 năm, trung học cơ sở 3 năm, trung học phổ thông 3 năm. Mẹ em nói muốn thi đỗ đại học tốt thì phải học một trường trung học phổ thông tốt; để thi đỗ được trường trung học phổ thông tốt, ở bậc trung học cơ sở phải có thành tích khá mới được, vì vậy hiện giờ em đang rất nỗ lực học tập. Chị Gia Nguyệt biết không? Dưới ảnh hưởng của chị, em cũng bắt đầu thích chụp ảnh rồi đấy. Lần sau chị đến Bắc Kinh, em sẽ cho chị xem những bức ảnh em chụp nhé.",
+      "audio_dialogue": "10-7.mp3",
+      "audio_vocab": "10-8.mp3",
+      "questions": [
+        {
+          "q_cn": "写信的人现在上几年级？她后年要做什么？",
+          "q_vn": "Người viết thư hiện đang học lớp mấy? Hai năm nữa cô ấy phải làm gì?",
+          "a_cn": "她现在上初中二年级，后年就要考高中了。",
+          "a_vn": "Cô hiện học lớp hai trung học cơ sở, hai năm nữa phải thi vào trung học phổ thông."
+        },
+        {
+          "q_cn": "中国的学校一般是怎么分的？",
+          "q_vn": "Trường học ở Trung Quốc thường được chia thế nào?",
+          "a_cn": "一般是小学六年，初中三年，高中三年。",
+          "a_vn": "Thường là tiểu học 6 năm, trung học cơ sở 3 năm, trung học phổ thông 3 năm."
+        },
+        {
+          "q_cn": "在家月姐姐的影响下，写信的人开始喜欢什么？",
+          "q_vn": "Dưới ảnh hưởng của chị Gia Nguyệt, người viết thư bắt đầu thích điều gì?",
+          "a_cn": "她开始喜欢拍照了。",
+          "a_vn": "Cô bắt đầu thích chụp ảnh."
+        }
+      ]
+    }
+  ]
+}

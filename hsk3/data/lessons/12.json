@@ -1,0 +1,979 @@
+{
+  "vocab": [
+    {
+      "hanzi": "街",
+      "pinyin": "jiē",
+      "pos": "dt.",
+      "vn": "đường phố, phố",
+      "examples": [
+        {
+          "cn": "这条街很热闹。",
+          "pinyin": "Zhè tiáo jiē hěn rènao.",
+          "vn": "Con phố này rất náo nhiệt."
+        },
+        {
+          "cn": "我们在街上散步。",
+          "pinyin": "Wǒmen zài jiē shang sànbù.",
+          "vn": "Chúng tôi đi dạo trên phố."
+        },
+        {
+          "cn": "街对面有一家咖啡馆。",
+          "pinyin": "Jiē duìmiàn yǒu yì jiā kāfēiguǎn.",
+          "vn": "Bên kia phố có một quán cà phê."
+        }
+      ]
+    },
+    {
+      "hanzi": "开花",
+      "pinyin": "kāihuā",
+      "pos": "dgt.",
+      "vn": "nở hoa",
+      "examples": [
+        {
+          "cn": "春天到了，花都开花了。",
+          "pinyin": "Chūntiān dào le, huā dōu kāihuā le.",
+          "vn": "Mùa xuân đến rồi, hoa đều nở cả."
+        },
+        {
+          "cn": "这棵树开花了。",
+          "pinyin": "Zhè kē shù kāihuā le.",
+          "vn": "Cây này đã ra hoa rồi."
+        },
+        {
+          "cn": "公园里的花都开花了，很漂亮。",
+          "pinyin": "Gōngyuán li de huā dōu kāihuā le, hěn piàoliang.",
+          "vn": "Hoa trong công viên đều nở rộ, rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "pos": "dt.",
+      "vn": "công viên",
+      "examples": [
+        {
+          "cn": "我们周末去公园散步。",
+          "pinyin": "Wǒmen zhōumò qù gōngyuán sànbù.",
+          "vn": "Cuối tuần chúng tôi đi dạo trong công viên."
+        },
+        {
+          "cn": "公园里有很多人在锻炼。",
+          "pinyin": "Gōngyuán li yǒu hěn duō rén zài duànliàn.",
+          "vn": "Trong công viên có rất nhiều người đang tập thể dục."
+        },
+        {
+          "cn": "这个公园很大。",
+          "pinyin": "Zhège gōngyuán hěn dà.",
+          "vn": "Công viên này rất rộng."
+        }
+      ]
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "pos": "dt.",
+      "vn": "thuyền, tàu",
+      "examples": [
+        {
+          "cn": "我们坐船去对岸。",
+          "pinyin": "Wǒmen zuò chuán qù duì'àn.",
+          "vn": "Chúng tôi đi thuyền sang bờ bên kia."
+        },
+        {
+          "cn": "河上有很多船。",
+          "pinyin": "Hé shang yǒu hěn duō chuán.",
+          "vn": "Trên sông có rất nhiều thuyền."
+        },
+        {
+          "cn": "他喜欢坐船旅行。",
+          "pinyin": "Tā xǐhuan zuò chuán lǚxíng.",
+          "vn": "Anh ấy thích đi thuyền du lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "pos": "dt.",
+      "vn": "ngày làm việc",
+      "examples": [
+        {
+          "cn": "工作日我很忙，周末才有时间。",
+          "pinyin": "Gōngzuòrì wǒ hěn máng, zhōumò cái yǒu shíjiān.",
+          "vn": "Ngày làm việc tôi rất bận, cuối tuần mới có thời gian."
+        },
+        {
+          "cn": "这家店工作日不营业。",
+          "pinyin": "Zhè jiā diàn gōngzuòrì bù yíngyè.",
+          "vn": "Cửa hàng này không mở cửa vào ngày làm việc."
+        },
+        {
+          "cn": "工作日的早上路上车很多。",
+          "pinyin": "Gōngzuòrì de zǎoshang lùshang chē hěn duō.",
+          "vn": "Sáng ngày làm việc trên đường rất nhiều xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "pos": "dt.",
+      "vn": "nơi, địa điểm",
+      "examples": [
+        {
+          "cn": "这是一个很安静的地方。",
+          "pinyin": "Zhè shì yí ge hěn ānjìng de dìfang.",
+          "vn": "Đây là một nơi rất yên tĩnh."
+        },
+        {
+          "cn": "你知道那个地方怎么走吗？",
+          "pinyin": "Nǐ zhīdao nàge dìfang zěnme zǒu ma?",
+          "vn": "Bạn có biết đi đến nơi đó như thế nào không?"
+        },
+        {
+          "cn": "我找不到停车的地方。",
+          "pinyin": "Wǒ zhǎo bu dào tíngchē de dìfang.",
+          "vn": "Tôi không tìm được nơi đỗ xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "pos": "dt.",
+      "vn": "vừa nãy, lúc nãy",
+      "examples": [
+        {
+          "cn": "刚才有人找你。",
+          "pinyin": "Gāngcái yǒu rén zhǎo nǐ.",
+          "vn": "Vừa nãy có người tìm bạn."
+        },
+        {
+          "cn": "他刚才还在这儿呢。",
+          "pinyin": "Tā gāngcái hái zài zhèr ne.",
+          "vn": "Vừa nãy anh ấy vẫn còn ở đây mà."
+        },
+        {
+          "cn": "刚才下了一场雨。",
+          "pinyin": "Gāngcái xiàle yì chǎng yǔ.",
+          "vn": "Vừa nãy trời đổ một trận mưa."
+        }
+      ]
+    },
+    {
+      "hanzi": "刮",
+      "pinyin": "guā",
+      "pos": "dgt.",
+      "vn": "thổi (gió)",
+      "examples": [
+        {
+          "cn": "外面刮大风了。",
+          "pinyin": "Wàimiàn guā dà fēng le.",
+          "vn": "Bên ngoài gió thổi mạnh rồi."
+        },
+        {
+          "cn": "今天刮风刮得很厉害。",
+          "pinyin": "Jīntiān guāfēng guā de hěn lìhai.",
+          "vn": "Hôm nay gió thổi rất dữ dội."
+        },
+        {
+          "cn": "刮风的时候别出门。",
+          "pinyin": "Guāfēng de shíhou bié chūmén.",
+          "vn": "Lúc gió thổi thì đừng ra ngoài."
+        }
+      ]
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "pos": "dt.",
+      "vn": "gió",
+      "examples": [
+        {
+          "cn": "今天风很大。",
+          "pinyin": "Jīntiān fēng hěn dà.",
+          "vn": "Hôm nay gió rất to."
+        },
+        {
+          "cn": "外面吹着凉风。",
+          "pinyin": "Wàimiàn chuīzhe liángfēng.",
+          "vn": "Bên ngoài đang thổi gió mát."
+        },
+        {
+          "cn": "我喜欢秋天的风。",
+          "pinyin": "Wǒ xǐhuan qiūtiān de fēng.",
+          "vn": "Tôi thích gió mùa thu."
+        }
+      ]
+    },
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "pos": "dt.",
+      "vn": "tin tức, bản tin thời sự",
+      "examples": [
+        {
+          "cn": "我每天早上看新闻。",
+          "pinyin": "Wǒ měitiān zǎoshang kàn xīnwén.",
+          "vn": "Mỗi sáng tôi xem tin tức."
+        },
+        {
+          "cn": "这是今天的新闻。",
+          "pinyin": "Zhè shì jīntiān de xīnwén.",
+          "vn": "Đây là tin tức hôm nay."
+        },
+        {
+          "cn": "他喜欢听新闻了解时事。",
+          "pinyin": "Tā xǐhuan tīng xīnwén liǎojiě shíshì.",
+          "vn": "Anh ấy thích nghe tin tức để hiểu thời sự."
+        }
+      ]
+    },
+    {
+      "hanzi": "伞",
+      "pinyin": "sǎn",
+      "pos": "dt.",
+      "vn": "cái ô, cái dù",
+      "examples": [
+        {
+          "cn": "下雨了，记得带伞。",
+          "pinyin": "Xiàyǔ le, jìde dài sǎn.",
+          "vn": "Trời mưa rồi, nhớ mang ô."
+        },
+        {
+          "cn": "我忘了带伞。",
+          "pinyin": "Wǒ wàngle dài sǎn.",
+          "vn": "Tôi quên mang ô rồi."
+        },
+        {
+          "cn": "这把伞是谁的？",
+          "pinyin": "Zhè bǎ sǎn shì shéi de?",
+          "vn": "Cái ô này là của ai?"
+        }
+      ]
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "pos": "dgt.",
+      "vn": "mượn, cho mượn",
+      "examples": [
+        {
+          "cn": "我能借你的笔用一下吗？",
+          "pinyin": "Wǒ néng jiè nǐ de bǐ yòng yíxià ma?",
+          "vn": "Tôi có thể mượn bút của bạn dùng một chút không?"
+        },
+        {
+          "cn": "他向我借了一本书。",
+          "pinyin": "Tā xiàng wǒ jièle yì běn shū.",
+          "vn": "Anh ấy mượn tôi một quyển sách."
+        },
+        {
+          "cn": "我把伞借给他了。",
+          "pinyin": "Wǒ bǎ sǎn jiè gěi tā le.",
+          "vn": "Tôi đã cho anh ấy mượn cái ô."
+        }
+      ]
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "pos": "lượng.",
+      "vn": "cái (lượng từ dùng cho vật có cán cầm)",
+      "examples": [
+        {
+          "cn": "这把伞是我的。",
+          "pinyin": "Zhè bǎ sǎn shì wǒ de.",
+          "vn": "Cái ô này là của tôi."
+        },
+        {
+          "cn": "他买了一把雨伞。",
+          "pinyin": "Tā mǎile yì bǎ yǔsǎn.",
+          "vn": "Anh ấy đã mua một cái ô."
+        },
+        {
+          "cn": "桌子上有一把剪刀。",
+          "pinyin": "Zhuōzi shang yǒu yì bǎ jiǎndāo.",
+          "vn": "Trên bàn có một cái kéo."
+        }
+      ]
+    },
+    {
+      "hanzi": "雨衣",
+      "pinyin": "yǔyī",
+      "pos": "dt.",
+      "vn": "áo mưa",
+      "examples": [
+        {
+          "cn": "下雨了，快穿上雨衣。",
+          "pinyin": "Xiàyǔ le, kuài chuānshang yǔyī.",
+          "vn": "Trời mưa rồi, mau mặc áo mưa vào."
+        },
+        {
+          "cn": "他没带伞，只穿了雨衣。",
+          "pinyin": "Tā méi dài sǎn, zhǐ chuānle yǔyī.",
+          "vn": "Anh ấy không mang ô, chỉ mặc áo mưa."
+        },
+        {
+          "cn": "这件雨衣很好看。",
+          "pinyin": "Zhè jiàn yǔyī hěn hǎokàn.",
+          "vn": "Chiếc áo mưa này rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "pos": "dgt.",
+      "vn": "biến đổi, thay đổi",
+      "examples": [
+        {
+          "cn": "天气变冷了。",
+          "pinyin": "Tiānqì biàn lěng le.",
+          "vn": "Thời tiết đã trở lạnh."
+        },
+        {
+          "cn": "他的想法变了。",
+          "pinyin": "Tā de xiǎngfǎ biàn le.",
+          "vn": "Suy nghĩ của anh ấy đã thay đổi."
+        },
+        {
+          "cn": "这个城市变化很大。",
+          "pinyin": "Zhège chéngshì biànhuà hěn dà.",
+          "vn": "Thành phố này thay đổi rất nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "季节",
+      "pinyin": "jìjié",
+      "pos": "dt.",
+      "vn": "mùa, mùa trong năm",
+      "examples": [
+        {
+          "cn": "春天是我最喜欢的季节。",
+          "pinyin": "Chūntiān shì wǒ zuì xǐhuan de jìjié.",
+          "vn": "Mùa xuân là mùa tôi thích nhất."
+        },
+        {
+          "cn": "不同的季节有不同的风景。",
+          "pinyin": "Bùtóng de jìjié yǒu bùtóng de fēngjǐng.",
+          "vn": "Các mùa khác nhau có phong cảnh khác nhau."
+        },
+        {
+          "cn": "现在是换季节的时候。",
+          "pinyin": "Xiànzài shì huàn jìjié de shíhou.",
+          "vn": "Bây giờ là lúc giao mùa."
+        }
+      ]
+    },
+    {
+      "hanzi": "变化",
+      "pinyin": "biànhuà",
+      "pos": "dgt./dt.",
+      "vn": "thay đổi, biến hóa; sự thay đổi",
+      "examples": [
+        {
+          "cn": "这几年城市变化很大。",
+          "pinyin": "Zhè jǐ nián chéngshì biànhuà hěn dà.",
+          "vn": "Mấy năm nay thành phố thay đổi rất nhiều."
+        },
+        {
+          "cn": "他的态度有了变化。",
+          "pinyin": "Tā de tàidu yǒule biànhuà.",
+          "vn": "Thái độ của anh ấy đã có sự thay đổi."
+        },
+        {
+          "cn": "天气变化真快。",
+          "pinyin": "Tiānqì biànhuà zhēn kuài.",
+          "vn": "Thời tiết thay đổi thật nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "pos": "dt.",
+      "vn": "mùa đông",
+      "examples": [
+        {
+          "cn": "冬天很冷。",
+          "pinyin": "Dōngtiān hěn lěng.",
+          "vn": "Mùa đông rất lạnh."
+        },
+        {
+          "cn": "我不喜欢冬天。",
+          "pinyin": "Wǒ bù xǐhuan dōngtiān.",
+          "vn": "Tôi không thích mùa đông."
+        },
+        {
+          "cn": "冬天这里经常下雪。",
+          "pinyin": "Dōngtiān zhèlǐ jīngcháng xiàxuě.",
+          "vn": "Mùa đông ở đây thường xuyên có tuyết rơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "常常",
+      "pinyin": "chángcháng",
+      "pos": "phó.",
+      "vn": "thường, thường xuyên",
+      "examples": [
+        {
+          "cn": "我常常去那家餐厅吃饭。",
+          "pinyin": "Wǒ chángcháng qù nà jiā cāntīng chīfàn.",
+          "vn": "Tôi thường xuyên đến nhà hàng đó ăn cơm."
+        },
+        {
+          "cn": "他常常加班。",
+          "pinyin": "Tā chángcháng jiābān.",
+          "vn": "Anh ấy thường xuyên tăng ca."
+        },
+        {
+          "cn": "我们常常一起运动。",
+          "pinyin": "Wǒmen chángcháng yìqǐ yùndòng.",
+          "vn": "Chúng tôi thường xuyên tập thể dục cùng nhau."
+        }
+      ]
+    },
+    {
+      "hanzi": "关注",
+      "pinyin": "guānzhù",
+      "pos": "dgt.",
+      "vn": "quan tâm, chú ý theo dõi",
+      "examples": [
+        {
+          "cn": "我一直关注这个新闻。",
+          "pinyin": "Wǒ yìzhí guānzhù zhège xīnwén.",
+          "vn": "Tôi luôn theo dõi tin tức này."
+        },
+        {
+          "cn": "大家都很关注这件事。",
+          "pinyin": "Dàjiā dōu hěn guānzhù zhè jiàn shì.",
+          "vn": "Mọi người đều rất quan tâm đến việc này."
+        },
+        {
+          "cn": "他很关注孩子的教育。",
+          "pinyin": "Tā hěn guānzhù háizi de jiàoyù.",
+          "vn": "Anh ấy rất quan tâm đến việc giáo dục con cái."
+        }
+      ]
+    },
+    {
+      "hanzi": "四季",
+      "pinyin": "sìjì",
+      "pos": "dt.",
+      "vn": "bốn mùa",
+      "examples": [
+        {
+          "cn": "这里四季分明。",
+          "pinyin": "Zhèlǐ sìjì fēnmíng.",
+          "vn": "Ở đây bốn mùa rõ rệt."
+        },
+        {
+          "cn": "四季的风景都不一样。",
+          "pinyin": "Sìjì de fēngjǐng dōu bù yíyàng.",
+          "vn": "Phong cảnh bốn mùa đều khác nhau."
+        },
+        {
+          "cn": "我喜欢这里的四季。",
+          "pinyin": "Wǒ xǐhuan zhèlǐ de sìjì.",
+          "vn": "Tôi thích bốn mùa ở đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "春天",
+      "pinyin": "chūntiān",
+      "pos": "dt.",
+      "vn": "mùa xuân",
+      "examples": [
+        {
+          "cn": "春天来了，花都开了。",
+          "pinyin": "Chūntiān lái le, huā dōu kāi le.",
+          "vn": "Mùa xuân đến rồi, hoa đều nở cả."
+        },
+        {
+          "cn": "我喜欢春天的天气。",
+          "pinyin": "Wǒ xǐhuan chūntiān de tiānqì.",
+          "vn": "Tôi thích thời tiết mùa xuân."
+        },
+        {
+          "cn": "春天是旅游的好季节。",
+          "pinyin": "Chūntiān shì lǚyóu de hǎo jìjié.",
+          "vn": "Mùa xuân là mùa du lịch tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "pos": "dt.",
+      "vn": "mùa hè",
+      "examples": [
+        {
+          "cn": "夏天很热。",
+          "pinyin": "Xiàtiān hěn rè.",
+          "vn": "Mùa hè rất nóng."
+        },
+        {
+          "cn": "我喜欢在夏天游泳。",
+          "pinyin": "Wǒ xǐhuan zài xiàtiān yóuyǒng.",
+          "vn": "Tôi thích bơi lội vào mùa hè."
+        },
+        {
+          "cn": "夏天的晚上很凉快。",
+          "pinyin": "Xiàtiān de wǎnshang hěn liángkuai.",
+          "vn": "Buổi tối mùa hè rất mát mẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "凉快",
+      "pinyin": "liángkuai",
+      "pos": "tt.",
+      "vn": "mát mẻ, dễ chịu",
+      "examples": [
+        {
+          "cn": "这里晚上很凉快。",
+          "pinyin": "Zhèlǐ wǎnshang hěn liángkuai.",
+          "vn": "Ở đây buổi tối rất mát mẻ."
+        },
+        {
+          "cn": "秋天的天气很凉快。",
+          "pinyin": "Qiūtiān de tiānqì hěn liángkuai.",
+          "vn": "Thời tiết mùa thu rất mát mẻ."
+        },
+        {
+          "cn": "开空调后房间凉快多了。",
+          "pinyin": "Kāi kōngtiáo hòu fángjiān liángkuai duō le.",
+          "vn": "Sau khi bật điều hòa, căn phòng mát hơn nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "pos": "dt.",
+      "vn": "mùa thu",
+      "examples": [
+        {
+          "cn": "秋天的树叶很漂亮。",
+          "pinyin": "Qiūtiān de shùyè hěn piàoliang.",
+          "vn": "Lá cây mùa thu rất đẹp."
+        },
+        {
+          "cn": "我喜欢秋天的天气。",
+          "pinyin": "Wǒ xǐhuan qiūtiān de tiānqì.",
+          "vn": "Tôi thích thời tiết mùa thu."
+        },
+        {
+          "cn": "秋天到了，天气变凉了。",
+          "pinyin": "Qiūtiān dào le, tiānqì biàn liáng le.",
+          "vn": "Mùa thu đến rồi, thời tiết trở nên mát mẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "叶子",
+      "pinyin": "yèzi",
+      "pos": "dt.",
+      "vn": "lá cây",
+      "examples": [
+        {
+          "cn": "秋天的叶子都变黄了。",
+          "pinyin": "Qiūtiān de yèzi dōu biàn huáng le.",
+          "vn": "Lá cây mùa thu đều chuyển vàng."
+        },
+        {
+          "cn": "树上的叶子掉了很多。",
+          "pinyin": "Shù shang de yèzi diàole hěn duō.",
+          "vn": "Lá trên cây rụng rất nhiều."
+        },
+        {
+          "cn": "这片叶子很大。",
+          "pinyin": "Zhè piàn yèzi hěn dà.",
+          "vn": "Chiếc lá này rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "变成",
+      "pinyin": "biànchéng",
+      "pos": "dgt.",
+      "vn": "biến thành, trở thành",
+      "examples": [
+        {
+          "cn": "他的梦想变成了现实。",
+          "pinyin": "Tā de mèngxiǎng biànchéngle xiànshí.",
+          "vn": "Ước mơ của anh ấy đã trở thành hiện thực."
+        },
+        {
+          "cn": "水变成了冰。",
+          "pinyin": "Shuǐ biànchéngle bīng.",
+          "vn": "Nước đã biến thành băng."
+        },
+        {
+          "cn": "这个小镇变成了一座大城市。",
+          "pinyin": "Zhège xiǎo zhèn biànchéngle yí zuò dà chéngshì.",
+          "vn": "Thị trấn nhỏ này đã biến thành một thành phố lớn."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "选择复句\"或者……，或者……\" (Câu phức lựa chọn \"或者……，或者……\")",
+      "explanation_vn": "Câu phức lựa chọn \"或者……，或者……\" biểu thị việc chọn một trong hai hoặc nhiều khả năng có thể, thường dùng trong khẩu ngữ. Công thức: 或者+A,或者+B(,或者+C) → \"hoặc là A, hoặc là B\". Lưu ý: nêu hai hay nhiều khả năng trong câu trần thuật; mỗi lựa chọn có một chữ 或者 đứng trước, các lựa chọn thường cùng cấu trúc và ngăn bằng dấu phẩy; muốn hỏi lựa chọn thì dùng 还是.",
+      "examples": [
+        {
+          "cn": "或者明天去，或者后天去，我给你打电话。",
+          "pinyin": "Huòzhě míngtiān qù, huòzhě hòutiān qù, wǒ gěi nǐ dǎ diànhuà.",
+          "vn": "Hoặc là ngày mai đi, hoặc là ngày kia đi, tôi sẽ gọi điện cho bạn."
+        },
+        {
+          "cn": "我们或者今天去电影院看电影，或者明天在家看电影。",
+          "pinyin": "Wǒmen huòzhě jīntiān qù diànyǐngyuàn kàn diànyǐng, huòzhě míngtiān zài jiā kàn diànyǐng.",
+          "vn": "Chúng ta hoặc là hôm nay đi rạp xem phim, hoặc là ngày mai xem phim ở nhà."
+        },
+        {
+          "cn": "晚饭你自己选，或者吃中国菜，或者吃日本菜，或者吃泰国菜。",
+          "pinyin": "Wǎnfàn nǐ zìjǐ xuǎn, huòzhě chī Zhōngguó cài, huòzhě chī Rìběn cài, huòzhě chī Tàiguó cài.",
+          "vn": "Bữa tối bạn tự chọn, hoặc ăn món Trung Quốc, hoặc ăn món Nhật, hoặc ăn món Thái."
+        }
+      ]
+    },
+    {
+      "title": "趋向补语的引申用法（2）\"起来\" (Cách dùng mở rộng của bổ ngữ xu hướng \"起来\")",
+      "explanation_vn": "Bổ ngữ xu hướng \"起来\" dùng sau động từ hoặc tính từ, biểu thị động tác bắt đầu diễn ra hoặc bước vào một trạng thái mới. Nếu động từ có tân ngữ thì tân ngữ phải đặt giữa \"起\" và \"来\". Công thức: CN+ĐT/TT+起来(了) → bắt đầu hoặc chuyển sang trạng thái mới; có tân ngữ: ĐT+起+TN+来. Lưu ý: chỉ hành động bắt đầu hoặc sự chuyển sang trạng thái mới, có tân ngữ thì chen giữa 起 và 来; sau tính từ, nó chỉ sự chuyển trạng thái, tránh thêm 很; cuối câu thường có 了 khi sự thay đổi đã xảy ra.",
+      "examples": [
+        {
+          "cn": "雨已经下起来了。",
+          "pinyin": "Yǔ yǐjīng xià qǐlái le.",
+          "vn": "Trời đã bắt đầu mưa rồi."
+        },
+        {
+          "cn": "最近天气热起来了。",
+          "pinyin": "Zuìjìn tiānqì rè qǐlái le.",
+          "vn": "Gần đây thời tiết bắt đầu nóng lên."
+        },
+        {
+          "cn": "怎么突然刮起风来了？",
+          "pinyin": "Zěnme tūrán guā qǐ fēng lái le?",
+          "vn": "Sao đột nhiên gió lại thổi lên vậy?"
+        }
+      ]
+    },
+    {
+      "title": "范围副词\"就\" (Phó từ phạm vi \"就\")",
+      "explanation_vn": "Phó từ phạm vi \"就\" dùng trước động từ đi kèm số từ - lượng từ, biểu thị người nói cho rằng số lượng ít, mức độ nhẹ, thời gian ngắn. \"就\" cũng được dùng trước danh từ hoặc chủ ngữ danh từ để biểu thị trường hợp ngoại lệ. Công thức: a. CN+就+ĐT+số lượng → chỉ (ít); b. 就+ĐT/đại từ+... → chỉ riêng... (ngoại lệ). Lưu ý: với lượng ít, số lượng đứng sau động từ; khi nêu ngoại lệ, vế trước thường có 都; ở đây 就 mang nghĩa giới hạn phạm vi.",
+      "examples": [
+        {
+          "cn": "北京常常下雪，但听说今年就下了一次。",
+          "pinyin": "Běijīng chángcháng xià xuě, dàn tīngshuō jīnnián jiù xiàle yí cì.",
+          "vn": "Bắc Kinh thường xuyên có tuyết, nhưng nghe nói năm nay chỉ có một lần."
+        },
+        {
+          "cn": "他昨天就看了十分钟书。",
+          "pinyin": "Tā zuótiān jiù kànle shí fēnzhōng shū.",
+          "vn": "Hôm qua anh ấy chỉ đọc sách mười phút."
+        },
+        {
+          "cn": "我每天书包里都放着雨伞，就今天没带。",
+          "pinyin": "Wǒ měitiān shūbāo lǐ dōu fàngzhe yǔsǎn, jiù jīntiān méi dài.",
+          "vn": "Hằng ngày trong cặp tôi đều để ô, chỉ có hôm nay là không mang."
+        },
+        {
+          "cn": "你们点的菜都挺好吃的，就我点的这个菜不太好吃。",
+          "pinyin": "Nǐmen diǎn de cài dōu tǐng hǎochī de, jiù wǒ diǎn de zhège cài bú tài hǎochī.",
+          "vn": "Món các bạn gọi đều khá ngon, chỉ có món tôi gọi là không ngon lắm."
+        }
+      ]
+    },
+    {
+      "title": "趋向补语的引申用法（3）\"下来\" (Cách dùng mở rộng của bổ ngữ xu hướng \"下来\")",
+      "explanation_vn": "Bổ ngữ xu hướng \"下来\" dùng sau động từ, biểu thị việc hoàn thành một hành động tốn thời gian, công sức, cần phải vượt qua khó khăn nhất định. Công thức: khoảng thời gian+ĐT+下来, kết quả/cảm nhận; CN+ĐT+下来(了) → hoàn thành việc dài, khó. Lưu ý: đã làm xong hoặc trải qua trọn vẹn một việc kéo dài, vất vả; hay nêu khoảng thời gian ở trước và kết quả/nhận xét ở sau; so sánh: 起来 chỉ sự bắt đầu, 下去 chỉ sự kéo dài về sau, 下来 nhìn lại cả quá trình đã qua.",
+      "examples": [
+        {
+          "cn": "这一年多住下来，我还是更喜欢北京的四季。",
+          "pinyin": "Zhè yì nián duō zhù xiàlái, wǒ háishi gèng xǐhuan Běijīng de sìjì.",
+          "vn": "Sống ở đây hơn một năm, tôi vẫn thích bốn mùa ở Bắc Kinh hơn."
+        },
+        {
+          "cn": "这半年练下来，他画画的水平提高了不少。",
+          "pinyin": "Zhè bànnián liàn xiàlái, tā huàhuà de shuǐpíng tígāole bù shǎo.",
+          "vn": "Luyện tập suốt nửa năm nay, trình độ vẽ của anh ấy đã tiến bộ không ít."
+        },
+        {
+          "cn": "5000米的长跑比赛，没想到我跑下来了。",
+          "pinyin": "Wǔqiān mǐ de chángpǎo bǐsài, méi xiǎngdào wǒ pǎo xiàláile.",
+          "vn": "Cuộc thi chạy đường dài 5000 mét, không ngờ tôi đã chạy hết được."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "王老师，您看，这条街上的树都开花了。",
+          "pinyin": "Wáng lǎoshī, nín kàn, zhè tiáo jiē shàng de shù dōu kāihuā le."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "上周我去公园坐船了，公园里的花也开了。",
+          "pinyin": "Shàng zhōu wǒ qù gōngyuán zuò chuán le, gōngyuán lǐ de huā yě kāi le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "天气这么好，下午我也想去公园坐船。",
+          "pinyin": "Tiānqì zhème hǎo, xiàwǔ wǒ yě xiǎng qù gōngyuán zuò chuán."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "去吧！今天是工作日，人应该不多。",
+          "pinyin": "Qù ba! Jīntiān shì gōngzuòrì, rén yīnggāi bù duō."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "您有时间吗？我想跟您一起去。",
+          "pinyin": "Nín yǒu shíjiān ma? Wǒ xiǎng gēn nín yìqǐ qù."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "我今天下午有课，不能去太远的地方。",
+          "pinyin": "Wǒ jīntiān xiàwǔ yǒu kè, bù néng qù tài yuǎn de dìfang."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "那咱们换一天去？",
+          "pinyin": "Nà zánmen huàn yì tiān qù?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "行。或者明天去，或者后天去，我给你打电话。",
+          "pinyin": "Xíng. Huòzhě míngtiān qù, huòzhě hòutiān qù, wǒ gěi nǐ dǎ diànhuà."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Thầy Vương ơi, thầy xem, cây trên con phố này đều nở hoa rồi.\nVương Nhất Phi: Tuần trước tôi đi công viên chèo thuyền, hoa trong công viên cũng nở rồi.\nBạch Gia Nguyệt: Thời tiết đẹp thế này, chiều nay em cũng muốn đi công viên chèo thuyền.\nVương Nhất Phi: Đi đi! Hôm nay là ngày làm việc, chắc không đông người đâu.\nBạch Gia Nguyệt: Thầy có thời gian không ạ? Em muốn đi cùng thầy.\nVương Nhất Phi: Chiều nay tôi có tiết dạy, không thể đi xa được.\nBạch Gia Nguyệt: Vậy chúng ta đổi sang ngày khác đi ạ?\nVương Nhất Phi: Được. Hoặc mai đi, hoặc ngày kia đi, tôi sẽ gọi điện cho em.",
+      "audio_dialogue": "12-1.mp3",
+      "audio_vocab": "12-2.mp3",
+      "questions": [
+        {
+          "q_cn": "白加月上周去公园做了什么？",
+          "q_vn": "Tuần trước Bạch Gia Nguyệt (hay Vương老师) đi công viên làm gì?",
+          "a_cn": "王老师上周去公园坐船了。",
+          "a_vn": "Thầy Vương tuần trước đi công viên chèo thuyền."
+        },
+        {
+          "q_cn": "王老师今天下午能不能跟白加月一起去公园？为什么？",
+          "q_vn": "Chiều nay thầy Vương có thể đi công viên cùng Bạch Gia Nguyệt không? Tại sao?",
+          "a_cn": "不能，因为他今天下午有课，不能去太远的地方。",
+          "a_vn": "Không thể, vì chiều nay thầy có tiết dạy, không thể đi xa."
+        },
+        {
+          "q_cn": "他们最后决定怎么安排去公园的时间？",
+          "q_vn": "Cuối cùng họ quyết định sắp xếp thời gian đi công viên thế nào?",
+          "a_cn": "他们决定换一天去，明天或者后天，王老师会打电话告诉她。",
+          "a_vn": "Họ quyết định đổi sang ngày khác, mai hoặc ngày kia, thầy Vương sẽ gọi điện báo cho cô."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "刚才还是大晴天呢，怎么突然就刮起风来了？",
+          "pinyin": "Gāngcái hái shì dà qíngtiān ne, zěnme tūrán jiù guā qǐ fēng lái le?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "好像新闻里说今天有雨。",
+          "pinyin": "Hǎoxiàng xīnwén lǐ shuō jīntiān yǒu yǔ."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "啊？我每天书包里都放着雨伞，就今天没带。",
+          "pinyin": "Á? Wǒ měitiān shūbāo lǐ dōu fàngzhe yǔsǎn, jiù jīntiān méi dài."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "我可以借给你，我车里有一把伞和一件雨衣。",
+          "pinyin": "Wǒ kěyǐ jiè gěi nǐ, wǒ chē lǐ yǒu yì bǎ sǎn hé yí jiàn yǔyī."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "谢谢，希望下午天气能变好。",
+          "pinyin": "Xièxie, xīwàng xiàwǔ tiānqì néng biàn hǎo."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "这个季节天气变化很快。",
+          "pinyin": "Zhège jìjié tiānqì biànhuà hěn kuài."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "雨已经下起来了，咱们快点儿走吧。",
+          "pinyin": "Yǔ yǐjīng xià qǐlái le, zánmen kuài diǎnr zǒu ba."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Vừa nãy còn nắng to thế mà, sao đột nhiên lại nổi gió lên rồi?\nVương Nhất Phi: Hình như bản tin thời sự nói hôm nay có mưa.\nBạch Gia Nguyệt: Hả? Ngày nào em cũng để sẵn ô trong cặp sách, vậy mà hôm nay lại không mang.\nVương Nhất Phi: Thầy có thể cho em mượn, trong xe thầy có một cái ô và một cái áo mưa.\nBạch Gia Nguyệt: Cảm ơn thầy, em hy vọng chiều nay thời tiết sẽ tốt hơn.\nVương Nhất Phi: Mùa này thời tiết thay đổi rất nhanh.\nBạch Gia Nguyệt: Mưa đã bắt đầu rơi rồi, chúng ta đi nhanh lên thôi.",
+      "audio_dialogue": "12-3.mp3",
+      "audio_vocab": "12-4.mp3",
+      "questions": [
+        {
+          "q_cn": "天气突然发生了什么变化？",
+          "q_vn": "Thời tiết đột nhiên có thay đổi gì?",
+          "a_cn": "刚才还是大晴天，突然刮起风来了，新闻说今天有雨。",
+          "a_vn": "Vừa nãy còn nắng to, đột nhiên nổi gió lên, bản tin nói hôm nay có mưa."
+        },
+        {
+          "q_cn": "白加月今天为什么没有雨伞？",
+          "q_vn": "Tại sao hôm nay Bạch Gia Nguyệt không có ô?",
+          "a_cn": "因为她每天书包里都放着雨伞，就今天没带。",
+          "a_vn": "Vì ngày nào cô cũng để ô trong cặp sách, nhưng hôm nay lại không mang."
+        },
+        {
+          "q_cn": "王老师怎么帮助白加月解决没带伞的问题？",
+          "q_vn": "Thầy Vương giúp Bạch Gia Nguyệt giải quyết việc không mang ô thế nào?",
+          "a_cn": "他把车里的一把伞和一件雨衣借给她。",
+          "a_vn": "Thầy cho cô mượn một cái ô và một cái áo mưa trong xe của thầy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "您来这里已经一年多了，习惯了吧？",
+          "pinyin": "Nín lái zhèlǐ yǐjīng yì nián duō le, xíguàn le ba?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "别的早就习惯了，就是天气我还不太习惯。",
+          "pinyin": "Biéde zǎo jiù xíguàn le, jiùshì tiānqì wǒ hái bú tài xíguàn."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "为什么？您不喜欢这里的天气吗？",
+          "pinyin": "Wèishénme? Nín bù xǐhuan zhèlǐ de tiānqì ma?"
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "我觉得冬天太冷了。",
+          "pinyin": "Wǒ juéde dōngtiān tài lěng le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "冬天虽然冷，但是下雪的时候特别漂亮。",
+          "pinyin": "Dōngtiān suīrán lěng, dànshì xià xuě de shíhou tèbié piàoliang."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "我也喜欢雪。北京常常下雪，但听说今年就下了一次。",
+          "pinyin": "Wǒ yě xǐhuan xuě. Běijīng chángcháng xià xuě, dàn tīngshuō jīnnián jiù xiàle yí cì."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我没关注过北京的天气，但是新闻里说过，今年冬天很多地方雪下得都少了。",
+          "pinyin": "Wǒ méi guānzhùguò Běijīng de tiānqì, dànshì xīnwén lǐ shuōguò, jīnnián dōngtiān hěn duō dìfang xuě xià de dōu shǎo le."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Thầy đến đây đã hơn một năm rồi, chắc đã quen rồi nhỉ?\nVương Nhất Phi: Những thứ khác thì quen lâu rồi, chỉ có thời tiết là tôi vẫn chưa quen lắm.\nBạch Gia Nguyệt: Tại sao ạ? Thầy không thích thời tiết ở đây sao?\nVương Nhất Phi: Tôi thấy mùa đông ở đây quá lạnh.\nBạch Gia Nguyệt: Mùa đông tuy lạnh nhưng lúc có tuyết rơi thì đẹp lắm.\nVương Nhất Phi: Tôi cũng thích tuyết. Bắc Kinh thường hay có tuyết, nhưng nghe nói năm nay chỉ có tuyết một lần thôi.\nBạch Gia Nguyệt: Em chưa từng để ý đến thời tiết ở Bắc Kinh, nhưng nghe bản tin thời sự nói, mùa đông năm nay tuyết ở nhiều nơi đều rơi ít đi.",
+      "audio_dialogue": "12-5.mp3",
+      "audio_vocab": "12-6.mp3",
+      "questions": [
+        {
+          "q_cn": "王老师对这里的生活习惯吗？哪方面还不习惯？",
+          "q_vn": "Thầy Vương có quen với cuộc sống ở đây không? Phương diện nào vẫn chưa quen?",
+          "a_cn": "别的早就习惯了，就是天气他还不太习惯，他觉得冬天太冷了。",
+          "a_vn": "Những thứ khác thì quen lâu rồi, chỉ có thời tiết là vẫn chưa quen lắm, anh thấy mùa đông quá lạnh."
+        },
+        {
+          "q_cn": "王老师觉得冬天下雪的时候怎么样？",
+          "q_vn": "Thầy Vương cảm thấy lúc mùa đông có tuyết rơi thì thế nào?",
+          "a_cn": "他觉得下雪的时候特别漂亮。",
+          "a_vn": "Anh thấy lúc có tuyết rơi thì rất đẹp."
+        },
+        {
+          "q_cn": "今年冬天北京的雪有什么变化？",
+          "q_vn": "Mùa đông năm nay tuyết ở Bắc Kinh có thay đổi gì?",
+          "a_cn": "北京常常下雪，但今年只下了一次，很多地方雪下得都少了。",
+          "a_vn": "Bắc Kinh thường hay có tuyết, nhưng năm nay chỉ rơi một lần, nhiều nơi tuyết rơi ít đi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我离开北京到这里工作一年多了。",
+          "pinyin": "Wǒ líkāi Běijīng dào zhèlǐ gōngzuò yì nián duō le."
+        },
+        {
+          "speaker": "",
+          "cn": "这一年多住下来，我还是更喜欢北京的四季。",
+          "pinyin": "Zhè yì nián duō zhù xiàlái, wǒ háishi gèng xǐhuan Běijīng de sìjì."
+        },
+        {
+          "speaker": "",
+          "cn": "北京的春天最舒服，天气不冷不热。",
+          "pinyin": "Běijīng de chūntiān zuì shūfu, tiānqì bù lěng bú rè."
+        },
+        {
+          "speaker": "",
+          "cn": "夏天白天很热，但是晚上比较凉快。",
+          "pinyin": "Xiàtiān báitiān hěn rè, dànshì wǎnshang bǐjiào liángkuai."
+        },
+        {
+          "speaker": "",
+          "cn": "秋天树上的叶子都变成了红色、黄色，非常漂亮。",
+          "pinyin": "Qiūtiān shùshàng de yèzi dōu biànchéngle hóngsè, huángsè, fēicháng piàoliang."
+        },
+        {
+          "speaker": "",
+          "cn": "冬天不但冷，而且风很大，我最不喜欢冬天。",
+          "pinyin": "Dōngtiān búdàn lěng, érqiě fēng hěn dà, wǒ zuì bù xǐhuan dōngtiān."
+        },
+        {
+          "speaker": "",
+          "cn": "每个人都有自己最喜欢的季节，你最喜欢哪个季节呢？",
+          "pinyin": "Měi gè rén dōu yǒu zìjǐ zuì xǐhuan de jìjié, nǐ zuì xǐhuan nǎge jìjié ne?"
+        }
+      ],
+      "translation_vn": "Tôi đã rời Bắc Kinh đến đây làm việc được hơn một năm rồi. Sống ở đây hơn một năm, tôi vẫn thích bốn mùa của Bắc Kinh hơn. Mùa xuân ở Bắc Kinh dễ chịu nhất, thời tiết không lạnh không nóng. Mùa hè ban ngày rất nóng, nhưng buổi tối lại khá mát mẻ. Mùa thu, lá trên cây đều chuyển sang màu đỏ, màu vàng, rất đẹp. Mùa đông không chỉ lạnh mà gió còn rất to, tôi ghét mùa đông nhất. Mỗi người đều có mùa mình yêu thích nhất, bạn thích mùa nào nhất?",
+      "audio_dialogue": "12-7.mp3",
+      "audio_vocab": "12-8.mp3",
+      "questions": [
+        {
+          "q_cn": "作者更喜欢哪里的四季？",
+          "q_vn": "Tác giả thích bốn mùa ở đâu hơn?",
+          "a_cn": "作者更喜欢北京的四季。",
+          "a_vn": "Tác giả thích bốn mùa của Bắc Kinh hơn."
+        },
+        {
+          "q_cn": "北京的夏天白天和晚上有什么不同？",
+          "q_vn": "Mùa hè ở Bắc Kinh ban ngày và buổi tối khác nhau thế nào?",
+          "a_cn": "夏天白天很热，但是晚上比较凉快。",
+          "a_vn": "Mùa hè ban ngày rất nóng, nhưng buổi tối khá mát mẻ."
+        },
+        {
+          "q_cn": "作者最不喜欢哪个季节？为什么？",
+          "q_vn": "Tác giả ghét nhất mùa nào? Tại sao?",
+          "a_cn": "作者最不喜欢冬天，因为冬天不但冷，而且风很大。",
+          "a_vn": "Tác giả ghét mùa đông nhất, vì mùa đông không chỉ lạnh mà gió còn rất to."
+        }
+      ]
+    }
+  ]
+}

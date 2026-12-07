@@ -1,0 +1,877 @@
+{
+  "vocab": [
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": "dgt.",
+      "vn": "lên (xe), lên (tàu)",
+      "examples": [
+        {
+          "cn": "我们上火车吧。",
+          "pinyin": "Wǒmen shàng huǒchē ba.",
+          "vn": "Chúng ta lên tàu hỏa thôi."
+        },
+        {
+          "cn": "他上车了。",
+          "pinyin": "Tā shàng chē le.",
+          "vn": "Anh ấy lên xe rồi."
+        },
+        {
+          "cn": "请快上车。",
+          "pinyin": "Qǐng kuài shàng chē.",
+          "vn": "Xin nhanh lên xe."
+        }
+      ]
+    },
+    {
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "pos": "dt.",
+      "vn": "tàu hỏa",
+      "examples": [
+        {
+          "cn": "我坐火车去北京。",
+          "pinyin": "Wǒ zuò huǒchē qù Běijīng.",
+          "vn": "Tôi đi tàu hỏa đến Bắc Kinh."
+        },
+        {
+          "cn": "火车几点开？",
+          "pinyin": "Huǒchē jǐ diǎn kāi?",
+          "vn": "Mấy giờ tàu chạy?"
+        },
+        {
+          "cn": "这是去西安的火车。",
+          "pinyin": "Zhè shì qù Xī'ān de huǒchē.",
+          "vn": "Đây là tàu đi Tây An."
+        }
+      ]
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "pos": "dt.",
+      "vn": "buổi trưa",
+      "examples": [
+        {
+          "cn": "中午我们吃饭。",
+          "pinyin": "Zhōngwǔ wǒmen chīfàn.",
+          "vn": "Buổi trưa chúng ta ăn cơm."
+        },
+        {
+          "cn": "火车中午开。",
+          "pinyin": "Huǒchē zhōngwǔ kāi.",
+          "vn": "Tàu chạy vào buổi trưa."
+        },
+        {
+          "cn": "现在是中午。",
+          "pinyin": "Xiànzài shì zhōngwǔ.",
+          "vn": "Bây giờ là buổi trưa."
+        }
+      ]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "pos": "dgt.",
+      "vn": "khởi hành, chạy (xe)",
+      "examples": [
+        {
+          "cn": "火车几点开？",
+          "pinyin": "Huǒchē jǐ diǎn kāi?",
+          "vn": "Mấy giờ tàu chạy?"
+        },
+        {
+          "cn": "他开车去机场。",
+          "pinyin": "Tā kāi chē qù jīchǎng.",
+          "vn": "Anh ấy lái xe đến sân bay."
+        },
+        {
+          "cn": "飞机要开了。",
+          "pinyin": "Fēijī yào kāi le.",
+          "vn": "Máy bay sắp chạy rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "pos": "đt.",
+      "vn": "một số, có người",
+      "examples": [
+        {
+          "cn": "有些人喜欢茶。",
+          "pinyin": "Yǒuxiē rén xǐhuan chá.",
+          "vn": "Một số người thích trà."
+        },
+        {
+          "cn": "有些字很难。",
+          "pinyin": "Yǒuxiē zì hěn nán.",
+          "vn": "Một số chữ rất khó."
+        },
+        {
+          "cn": "有些问题我不懂。",
+          "pinyin": "Yǒuxiē wèntí wǒ bù dǒng.",
+          "vn": "Một số câu hỏi tôi không hiểu."
+        }
+      ]
+    },
+    {
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "pos": "đt.",
+      "vn": "có người, có cái",
+      "examples": [
+        {
+          "cn": "有的人上学，有的人工作。",
+          "pinyin": "Yǒude rén shàngxué, yǒude rén gōngzuò.",
+          "vn": "Có người đi học, có người đi làm."
+        },
+        {
+          "cn": "有的字我认识。",
+          "pinyin": "Yǒude zì wǒ rènshi.",
+          "vn": "Có chữ tôi biết."
+        },
+        {
+          "cn": "有的学生很忙。",
+          "pinyin": "Yǒude xuésheng hěn máng.",
+          "vn": "Có học sinh rất bận."
+        }
+      ]
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "trợ.",
+      "vn": "rồi (trợ từ hoàn thành)",
+      "examples": [
+        {
+          "cn": "我吃饭了。",
+          "pinyin": "Wǒ chīfàn le.",
+          "vn": "Tôi ăn cơm rồi."
+        },
+        {
+          "cn": "他走了。",
+          "pinyin": "Tā zǒu le.",
+          "vn": "Anh ấy đi rồi."
+        },
+        {
+          "cn": "火车开了。",
+          "pinyin": "Huǒchē kāi le.",
+          "vn": "Tàu chạy rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "pos": "dgt.",
+      "vn": "viết",
+      "examples": [
+        {
+          "cn": "我在写字。",
+          "pinyin": "Wǒ zài xiě zì.",
+          "vn": "Tôi đang viết chữ."
+        },
+        {
+          "cn": "你会写汉字吗？",
+          "pinyin": "Nǐ huì xiě Hànzì ma?",
+          "vn": "Bạn biết viết chữ Hán không?"
+        },
+        {
+          "cn": "他写了一个字。",
+          "pinyin": "Tā xiě le yí ge zì.",
+          "vn": "Anh ấy viết một chữ."
+        }
+      ]
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "pos": "phó.",
+      "vn": "đều",
+      "examples": [
+        {
+          "cn": "我们都是学生。",
+          "pinyin": "Wǒmen dōu shì xuésheng.",
+          "vn": "Chúng tôi đều là học sinh."
+        },
+        {
+          "cn": "他们都喜欢茶。",
+          "pinyin": "Tāmen dōu xǐhuan chá.",
+          "vn": "Họ đều thích trà."
+        },
+        {
+          "cn": "这些字我都认识。",
+          "pinyin": "Zhèxiē zì wǒ dōu rènshi.",
+          "vn": "Những chữ này tôi đều biết."
+        }
+      ]
+    },
+    {
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "pos": "dgt.",
+      "vn": "nghe thấy",
+      "examples": [
+        {
+          "cn": "我听见了。",
+          "pinyin": "Wǒ tīngjiàn le.",
+          "vn": "Tôi nghe thấy rồi."
+        },
+        {
+          "cn": "你听见他说话了吗？",
+          "pinyin": "Nǐ tīngjiàn tā shuōhuà le ma?",
+          "vn": "Bạn có nghe thấy anh ấy nói không?"
+        },
+        {
+          "cn": "我没听见。",
+          "pinyin": "Wǒ méi tīngjiàn.",
+          "vn": "Tôi không nghe thấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "pos": "phó.",
+      "vn": "đừng, không nên",
+      "examples": [
+        {
+          "cn": "不要说话。",
+          "pinyin": "Búyào shuōhuà.",
+          "vn": "Đừng nói chuyện."
+        },
+        {
+          "cn": "不要走。",
+          "pinyin": "Búyào zǒu.",
+          "vn": "Đừng đi."
+        },
+        {
+          "cn": "不要哭。",
+          "pinyin": "Búyào kū.",
+          "vn": "Đừng khóc."
+        }
+      ]
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "pos": "dgt.",
+      "vn": "nói chuyện",
+      "examples": [
+        {
+          "cn": "请不要说话。",
+          "pinyin": "Qǐng búyào shuōhuà.",
+          "vn": "Xin đừng nói chuyện."
+        },
+        {
+          "cn": "他在说话。",
+          "pinyin": "Tā zài shuōhuà.",
+          "vn": "Anh ấy đang nói chuyện."
+        },
+        {
+          "cn": "我们说话吧。",
+          "pinyin": "Wǒmen shuōhuà ba.",
+          "vn": "Chúng ta nói chuyện đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "pos": "dgt.",
+      "vn": "nghe",
+      "examples": [
+        {
+          "cn": "我喜欢听音乐。",
+          "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+          "vn": "Tôi thích nghe nhạc."
+        },
+        {
+          "cn": "请听我说。",
+          "pinyin": "Qǐng tīng wǒ shuō.",
+          "vn": "Xin hãy nghe tôi nói."
+        },
+        {
+          "cn": "你在听吗？",
+          "pinyin": "Nǐ zài tīng ma?",
+          "vn": "Bạn đang nghe không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "pos": "đt.",
+      "vn": "những...nào",
+      "examples": [
+        {
+          "cn": "哪些字是汉字？",
+          "pinyin": "Nǎxiē zì shì Hànzì?",
+          "vn": "Những chữ nào là chữ Hán?"
+        },
+        {
+          "cn": "你喜欢哪些茶？",
+          "pinyin": "Nǐ xǐhuan nǎxiē chá?",
+          "vn": "Bạn thích những loại trà nào?"
+        },
+        {
+          "cn": "哪些人上学？",
+          "pinyin": "Nǎxiē rén shàngxué?",
+          "vn": "Những người nào đi học?"
+        }
+      ]
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "pos": "dt.",
+      "vn": "chữ",
+      "examples": [
+        {
+          "cn": "这个字很难。",
+          "pinyin": "Zhège zì hěn nán.",
+          "vn": "Chữ này rất khó."
+        },
+        {
+          "cn": "我会写这个字。",
+          "pinyin": "Wǒ huì xiě zhège zì.",
+          "vn": "Tôi biết viết chữ này."
+        },
+        {
+          "cn": "这是什么字？",
+          "pinyin": "Zhè shì shénme zì?",
+          "vn": "Đây là chữ gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "pos": "danh từ riêng",
+      "vn": "tiếng Hán",
+      "examples": [
+        {
+          "cn": "我在学汉语。",
+          "pinyin": "Wǒ zài xué Hànyǔ.",
+          "vn": "Tôi đang học tiếng Hán."
+        },
+        {
+          "cn": "你会说汉语吗？",
+          "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+          "vn": "Bạn biết nói tiếng Hán không?"
+        },
+        {
+          "cn": "汉语很有意思。",
+          "pinyin": "Hànyǔ hěn yǒu yìsi.",
+          "vn": "Tiếng Hán rất thú vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "汉字",
+      "pinyin": "Hànzì",
+      "pos": "danh từ riêng",
+      "vn": "chữ Hán",
+      "examples": [
+        {
+          "cn": "汉字很难写。",
+          "pinyin": "Hànzì hěn nán xiě.",
+          "vn": "Chữ Hán rất khó viết."
+        },
+        {
+          "cn": "我喜欢汉字。",
+          "pinyin": "Wǒ xǐhuan Hànzì.",
+          "vn": "Tôi thích chữ Hán."
+        },
+        {
+          "cn": "他会写汉字。",
+          "pinyin": "Tā huì xiě Hànzì.",
+          "vn": "Anh ấy biết viết chữ Hán."
+        }
+      ]
+    },
+    {
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "pos": "dt.",
+      "vn": "năm sau",
+      "examples": [
+        {
+          "cn": "明年我去北京。",
+          "pinyin": "Míngnián wǒ qù Běijīng.",
+          "vn": "Năm sau tôi đi Bắc Kinh."
+        },
+        {
+          "cn": "明年他上中学。",
+          "pinyin": "Míngnián tā shàng zhōngxué.",
+          "vn": "Năm sau anh ấy học trung học."
+        },
+        {
+          "cn": "我们明年见。",
+          "pinyin": "Wǒmen míngnián jiàn.",
+          "vn": "Sang năm gặp lại nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": "dgt.",
+      "vn": "bắt đầu (một việc gì đó đúng giờ)",
+      "examples": [
+        {
+          "cn": "几点上课？",
+          "pinyin": "Jǐ diǎn shàngkè?",
+          "vn": "Mấy giờ vào học?"
+        },
+        {
+          "cn": "我们八点上班。",
+          "pinyin": "Wǒmen bā diǎn shàngbān.",
+          "vn": "Chúng tôi 8 giờ bắt đầu làm việc."
+        },
+        {
+          "cn": "他九点上课。",
+          "pinyin": "Tā jiǔ diǎn shàngkè.",
+          "vn": "Anh ấy 9 giờ vào lớp."
+        }
+      ]
+    },
+    {
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "pos": "dt.",
+      "vn": "trường trung học",
+      "examples": [
+        {
+          "cn": "我在中学学习。",
+          "pinyin": "Wǒ zài zhōngxué xuéxí.",
+          "vn": "Tôi học ở trường trung học."
+        },
+        {
+          "cn": "他是中学老师。",
+          "pinyin": "Tā shì zhōngxué lǎoshī.",
+          "vn": "Anh ấy là giáo viên trung học."
+        },
+        {
+          "cn": "这是一所中学。",
+          "pinyin": "Zhè shì yì suǒ zhōngxué.",
+          "vn": "Đây là một trường trung học."
+        }
+      ]
+    },
+    {
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "pos": "dt.",
+      "vn": "trường tiểu học",
+      "examples": [
+        {
+          "cn": "我在小学学习。",
+          "pinyin": "Wǒ zài xiǎoxué xuéxí.",
+          "vn": "Tôi học ở trường tiểu học."
+        },
+        {
+          "cn": "她是小学老师。",
+          "pinyin": "Tā shì xiǎoxué lǎoshī.",
+          "vn": "Cô ấy là giáo viên tiểu học."
+        },
+        {
+          "cn": "这所小学很大。",
+          "pinyin": "Zhè suǒ xiǎoxué hěn dà.",
+          "vn": "Trường tiểu học này rất lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "pos": "dt.",
+      "vn": "học sinh trung học",
+      "examples": [
+        {
+          "cn": "我是中学生。",
+          "pinyin": "Wǒ shì zhōngxuéshēng.",
+          "vn": "Tôi là học sinh trung học."
+        },
+        {
+          "cn": "他是一个中学生。",
+          "pinyin": "Tā shì yí ge zhōngxuéshēng.",
+          "vn": "Anh ấy là một học sinh trung học."
+        },
+        {
+          "cn": "中学生很忙。",
+          "pinyin": "Zhōngxuéshēng hěn máng.",
+          "vn": "Học sinh trung học rất bận."
+        }
+      ]
+    },
+    {
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "pos": "dt.",
+      "vn": "học sinh tiểu học",
+      "examples": [
+        {
+          "cn": "我弟弟是小学生。",
+          "pinyin": "Wǒ dìdi shì xiǎoxuéshēng.",
+          "vn": "Em trai tôi là học sinh tiểu học."
+        },
+        {
+          "cn": "小学生在上课。",
+          "pinyin": "Xiǎoxuéshēng zài shàngkè.",
+          "vn": "Học sinh tiểu học đang học."
+        },
+        {
+          "cn": "她是小学生。",
+          "pinyin": "Tā shì xiǎoxuéshēng.",
+          "vn": "Cô bé là học sinh tiểu học."
+        }
+      ]
+    },
+    {
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "pos": "dgt.",
+      "vn": "đi học",
+      "examples": [
+        {
+          "cn": "我每天上学。",
+          "pinyin": "Wǒ měitiān shàngxué.",
+          "vn": "Tôi đi học mỗi ngày."
+        },
+        {
+          "cn": "他八点上学。",
+          "pinyin": "Tā bā diǎn shàngxué.",
+          "vn": "Anh ấy 8 giờ đi học."
+        },
+        {
+          "cn": "明天我不上学。",
+          "pinyin": "Míngtiān wǒ bú shàngxué.",
+          "vn": "Ngày mai tôi không đi học."
+        }
+      ]
+    },
+    {
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "pos": "đt.",
+      "vn": "họ, bọn họ",
+      "examples": [
+        {
+          "cn": "他们是学生。",
+          "pinyin": "Tāmen shì xuésheng.",
+          "vn": "Họ là học sinh."
+        },
+        {
+          "cn": "他们在说话。",
+          "pinyin": "Tāmen zài shuōhuà.",
+          "vn": "Họ đang nói chuyện."
+        },
+        {
+          "cn": "我喜欢他们。",
+          "pinyin": "Wǒ xǐhuan tāmen.",
+          "vn": "Tôi thích họ."
+        }
+      ]
+    },
+    {
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "pos": "đt.",
+      "vn": "họ (chỉ nữ giới)",
+      "examples": [
+        {
+          "cn": "她们是老师。",
+          "pinyin": "Tāmen shì lǎoshī.",
+          "vn": "Họ (nữ) là giáo viên."
+        },
+        {
+          "cn": "她们在上课。",
+          "pinyin": "Tāmen zài shàngkè.",
+          "vn": "Các cô ấy đang học."
+        },
+        {
+          "cn": "我认识她们。",
+          "pinyin": "Wǒ rènshi tāmen.",
+          "vn": "Tôi quen các cô ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "pos": "đt.",
+      "vn": "chúng nó",
+      "examples": [
+        {
+          "cn": "它们是我的书。",
+          "pinyin": "Tāmen shì wǒ de shū.",
+          "vn": "Chúng là sách của tôi."
+        },
+        {
+          "cn": "我喜欢它们。",
+          "pinyin": "Wǒ xǐhuan tāmen.",
+          "vn": "Tôi thích chúng."
+        },
+        {
+          "cn": "它们很小。",
+          "pinyin": "Tāmen hěn xiǎo.",
+          "vn": "Chúng rất nhỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "pos": "tt.",
+      "vn": "muộn",
+      "examples": [
+        {
+          "cn": "我来晚了。",
+          "pinyin": "Wǒ lái wǎn le.",
+          "vn": "Tôi đến muộn rồi."
+        },
+        {
+          "cn": "现在很晚了。",
+          "pinyin": "Xiànzài hěn wǎn le.",
+          "vn": "Bây giờ đã muộn rồi."
+        },
+        {
+          "cn": "火车开得很晚。",
+          "pinyin": "Huǒchē kāi de hěn wǎn.",
+          "vn": "Tàu chạy rất muộn."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "动态助词“了（2）”",
+      "explanation_vn": "Trợ từ động thái \"了(2)\" đặt sau động từ, biểu thị hành động đã xảy ra hoặc đã hoàn thành. Khi phủ định, dùng \"没\" và bỏ \"了\". Phân biệt 了(1) (Bài 12, cuối câu, biểu thị sự THAY ĐỔI) với 了(2) ở đây (ngay sau động từ, biểu thị hành động đã HOÀN THÀNH). Lưu ý: 了 không đồng nghĩa với thì quá khứ — câu miêu tả trạng thái trong quá khứ không cần 了 (我昨天很忙, không nói 我昨天很忙了). Nếu tân ngữ không có số lượng đi kèm (看了电影), câu thường cần nói tiếp một vế sau cho trọn ý: 我昨天看了电影，没去超市。",
+      "examples": [
+        {
+          "cn": "我看了一个电影。",
+          "pinyin": "Wǒ kànle yí gè diànyǐng.",
+          "vn": "Tôi đã xem một bộ phim."
+        },
+        {
+          "cn": "我买了一个新电脑。",
+          "pinyin": "Wǒ mǎile yí gè xīn diànnǎo.",
+          "vn": "Tôi đã mua một chiếc máy tính mới."
+        },
+        {
+          "cn": "我昨天没去商店买东西。",
+          "pinyin": "Wǒ zuótiān méi qù shāngdiàn mǎi dōngxi.",
+          "vn": "Hôm qua tôi không đi cửa hàng mua đồ."
+        }
+      ]
+    },
+    {
+      "title": "离合词（1）",
+      "explanation_vn": "Các từ như \"上课、下课、上班、下班、说话、读书、睡觉、看病、生病\" trong quyển này thuộc một loại kết cấu động từ đặc biệt, có thể tách hoặc ghép: khi ghép lại thì là một từ, khi chèn thêm thành phần khác vào giữa thì trở thành cụm từ. Vì vậy chúng được gọi là từ ly hợp. Khi tách ra, thành phần có thể chèn vào bị hạn chế. Lưu ý: từ ly hợp đã mang sẵn tân ngữ bên trong nó rồi, nên KHÔNG được thêm tân ngữ khác phía sau nữa — muốn nói rõ nội dung thì phải chèn vào giữa: không nói 上课中文 mà phải nói 上中文课。Nếu chỉ thêm 了(1) ở cuối câu để báo thay đổi thì không cần tách từ: 爸爸下班了 (vẫn đúng, không cần tách thành 爸爸下了班).",
+      "examples": [
+        {
+          "cn": "睡觉 → 睡了觉；睡了一觉",
+          "pinyin": "Shuìjiào → Shuìle jiào; shuìle yí jiào",
+          "vn": "ngủ → đã ngủ; đã ngủ một giấc"
+        },
+        {
+          "cn": "上课 → 上了课；上中文课",
+          "pinyin": "Shàngkè → Shàngle kè; shàng Zhōngwén kè",
+          "vn": "lên lớp → đã lên lớp; học tiết tiếng Trung"
+        },
+        {
+          "cn": "说话 → 说了话；说了很多话",
+          "pinyin": "Shuōhuà → Shuōle huà; shuōle hěn duō huà",
+          "vn": "nói chuyện → đã nói chuyện; đã nói rất nhiều"
+        }
+      ]
+    },
+    {
+      "title": "范围副词“都”",
+      "explanation_vn": "Phó từ phạm vi \"都\" biểu thị toàn bộ, tổng quát; đối tượng được tổng quát đặt trước \"都\". Khi phủ định, từ phủ định đặt sau \"都\". Lưu ý: 都 luôn đứng SAU chủ ngữ, TRƯỚC động từ — khác hẳn tiếng Việt khi “tất cả” có thể đứng trước chủ ngữ (我们都, không nói 都我们). Phủ định: 都 + 不/没 = “tất cả đều không” (我们都没去); cấu trúc 不都 lại mang nghĩa khác hẳn là “không phải tất cả” (sẽ học ở trình độ cao hơn). Có thể kết hợp với 也: 也都。",
+      "examples": [
+        {
+          "cn": "我们都会写了。",
+          "pinyin": "Wǒmen dōu huì xiě le.",
+          "vn": "Chúng tôi đều biết viết rồi."
+        },
+        {
+          "cn": "我和我的朋友们都去。",
+          "pinyin": "Wǒ hé wǒ de péngyoumen dōu qù.",
+          "vn": "Tôi và các bạn tôi đều đi."
+        },
+        {
+          "cn": "同学们都没听见。",
+          "pinyin": "Tóngxuémen dōu méi tīngjiàn.",
+          "vn": "Các bạn học sinh đều không nghe thấy."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "你们上火车后看见王老师了吗？",
+          "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+          "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你呢？",
+          "pinyin": "Nǐ ne?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我看了一个电影。",
+          "pinyin": "Wǒ kànle yí gè diànyǐng."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Sau khi lên tàu các bạn có nhìn thấy cô Vương không?\nTrần Thiên Trung: Không thấy. Sau khi tàu chạy vào buổi trưa, có người đọc sách, có người ngủ.\nBạch Gia Nguyệt: Còn bạn thì sao?\nTrần Thiên Trung: Mình đã xem một bộ phim.",
+      "audio_dialogue": "14-1.mp3",
+      "audio_vocab": "14-2.mp3",
+      "questions": [
+        {
+          "q_cn": "陈天中在火车上看见王老师了吗？",
+          "q_vn": "Trần Thiên Trung có nhìn thấy cô Vương trên tàu không?",
+          "a_cn": "没看见。",
+          "a_vn": "Không thấy."
+        },
+        {
+          "q_cn": "车开后，有些人在做什么？",
+          "q_vn": "Sau khi tàu chạy, có người đang làm gì?",
+          "a_cn": "有些人在看书，有些人睡觉了。",
+          "a_vn": "Có người đọc sách, có người ngủ."
+        },
+        {
+          "q_cn": "陈天中在火车上做了什么？",
+          "q_vn": "Trần Thiên Trung đã làm gì trên tàu?",
+          "a_cn": "他看了一个电影。",
+          "a_vn": "Anh ấy đã xem một bộ phim."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "你们会说汉语了，也会写汉字了吗？",
+          "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我们都会写了。",
+          "pinyin": "Wǒmen dōu huì xiě le."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "老师，我听不见。",
+          "pinyin": "Lǎoshī, wǒ tīng bú jiàn."
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "请大家不要说话！请听老师的问题：你们都会写哪些汉字了？",
+          "pinyin": "Qǐng dàjiā búyào shuōhuà! Qǐng tīng lǎoshī de wèntí: Nǐmen dōu huì xiě nǎxiē Hànzì le?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我会写这些字了，您看！",
+          "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Các em đã biết nói tiếng Hán rồi, cũng biết viết chữ Hán rồi chứ?\nBạch Gia Nguyệt: Chúng em đều biết viết rồi ạ.\nTrần Thiên Trung: Thưa cô, em không nghe rõ ạ.\nVương Nhất Phi: Mời cả lớp đừng nói chuyện! Hãy nghe câu hỏi của cô: Các em biết viết những chữ Hán nào rồi?\nTrần Thiên Trung: Em biết viết những chữ này rồi, cô xem này!",
+      "audio_dialogue": "14-3.mp3",
+      "audio_vocab": "14-4.mp3",
+      "questions": [
+        {
+          "q_cn": "学生们都会写汉字了吗？",
+          "q_vn": "Các học sinh đều biết viết chữ Hán rồi chứ?",
+          "a_cn": "是的，他们都会写了。",
+          "a_vn": "Đúng vậy, các em đều biết viết rồi."
+        },
+        {
+          "q_cn": "陈天中为什么说他听不见？",
+          "q_vn": "Vì sao Trần Thiên Trung nói mình không nghe rõ?",
+          "a_cn": "因为大家在说话，太吵了。",
+          "a_vn": "Vì mọi người đang nói chuyện, quá ồn."
+        },
+        {
+          "q_cn": "老师问了学生们什么问题？",
+          "q_vn": "Cô giáo hỏi học sinh câu hỏi gì?",
+          "a_cn": "老师问他们都会写哪些汉字了。",
+          "a_vn": "Cô giáo hỏi các em đã biết viết những chữ Hán nào rồi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "明年女儿上中学。",
+          "pinyin": "Míngnián nǚ'ér shàng zhōngxué."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对。儿子也上小学了。",
+          "pinyin": "Duì. Érzi yě shàng xiǎoxué le."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我们家有了一个中学生。",
+          "pinyin": "Wǒmen jiā yǒule yí gè zhōngxuéshēng."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "还有了一个小学生。",
+          "pinyin": "Hái yǒule yí gè xiǎoxuéshēng."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "上学后，他们都忙了。",
+          "pinyin": "Shàngxué hòu, tāmen dōu máng le."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "是的。太晚了，睡觉吧。",
+          "pinyin": "Shì de. Tài wǎn le, shuìjiào ba."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Năm sau con gái sẽ lên trung học.\nVương Nhất Tuyết: Đúng vậy. Con trai cũng sẽ vào tiểu học rồi.\nLưu Minh: Nhà mình sắp có một học sinh trung học rồi.\nVương Nhất Tuyết: Còn có thêm một học sinh tiểu học nữa.\nLưu Minh: Sau khi đi học, cả hai đứa đều sẽ bận rộn.\nVương Nhất Tuyết: Đúng vậy. Muộn rồi, đi ngủ thôi.",
+      "audio_dialogue": "14-5.mp3",
+      "audio_vocab": "14-6.mp3",
+      "questions": [
+        {
+          "q_cn": "明年女儿去哪儿上学？",
+          "q_vn": "Năm sau con gái sẽ đi học ở đâu?",
+          "a_cn": "明年女儿上中学。",
+          "a_vn": "Năm sau con gái sẽ lên trung học."
+        },
+        {
+          "q_cn": "儿子上什么学校？",
+          "q_vn": "Con trai học trường gì?",
+          "a_cn": "儿子上小学了。",
+          "a_vn": "Con trai vào tiểu học rồi."
+        },
+        {
+          "q_cn": "上学后，孩子们怎么样？",
+          "q_vn": "Sau khi đi học, hai đứa trẻ thế nào?",
+          "a_cn": "他们都忙了。",
+          "a_vn": "Cả hai đứa đều bận rộn."
+        }
+      ]
+    }
+  ]
+}

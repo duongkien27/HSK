@@ -1,0 +1,1012 @@
+{
+  "vocab": [
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "pos": "dt.",
+      "vn": "gần đây, dạo này",
+      "examples": [
+        {
+          "cn": "最近工作很忙。",
+          "pinyin": "Zuìjìn gōngzuò hěn máng.",
+          "vn": "Dạo gần đây công việc rất bận."
+        },
+        {
+          "cn": "你最近怎么样?",
+          "pinyin": "Nǐ zuìjìn zěnmeyàng?",
+          "vn": "Dạo này bạn thế nào?"
+        },
+        {
+          "cn": "最近天气越来越冷了。",
+          "pinyin": "Zuìjìn tiānqì yuèláiyuè lěng le.",
+          "vn": "Dạo gần đây thời tiết càng ngày càng lạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "常",
+      "pinyin": "cháng",
+      "pos": "phó.",
+      "vn": "thường, hay",
+      "examples": [
+        {
+          "cn": "他常去健身房锻炼。",
+          "pinyin": "Tā cháng qù jiànshēnfáng duànliàn.",
+          "vn": "Anh ấy thường đi phòng tập thể dục để rèn luyện."
+        },
+        {
+          "cn": "我们常在一起吃饭。",
+          "pinyin": "Wǒmen cháng zài yìqǐ chīfàn.",
+          "vn": "Chúng tôi thường ăn cơm cùng nhau."
+        },
+        {
+          "cn": "她常忘记带手机。",
+          "pinyin": "Tā cháng wàngjì dài shǒujī.",
+          "vn": "Cô ấy hay quên mang điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "pos": "dt.",
+      "vn": "nhà thi đấu, phòng tập thể thao",
+      "examples": [
+        {
+          "cn": "我们学校有一个很大的体育馆。",
+          "pinyin": "Wǒmen xuéxiào yǒu yí ge hěn dà de tǐyùguǎn.",
+          "vn": "Trường chúng tôi có một nhà thi đấu rất lớn."
+        },
+        {
+          "cn": "今晚体育馆有一场篮球比赛。",
+          "pinyin": "Jīnwǎn tǐyùguǎn yǒu yì chǎng lánqiú bǐsài.",
+          "vn": "Tối nay ở nhà thi đấu có một trận bóng rổ."
+        },
+        {
+          "cn": "我们常去体育馆打羽毛球。",
+          "pinyin": "Wǒmen cháng qù tǐyùguǎn dǎ yǔmáoqiú.",
+          "vn": "Chúng tôi thường đến nhà thi đấu chơi cầu lông."
+        }
+      ]
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "pos": "dt./dgt.",
+      "vn": "thói quen; quen với",
+      "examples": [
+        {
+          "cn": "我已经习惯了早起。",
+          "pinyin": "Wǒ yǐjīng xíguàn le zǎoqǐ.",
+          "vn": "Tôi đã quen với việc dậy sớm."
+        },
+        {
+          "cn": "早睡早起是个好习惯。",
+          "pinyin": "Zǎoshuì zǎoqǐ shì ge hǎo xíguàn.",
+          "vn": "Ngủ sớm dậy sớm là một thói quen tốt."
+        },
+        {
+          "cn": "他还不太习惯这里的生活。",
+          "pinyin": "Tā hái bú tài xíguàn zhèlǐ de shēnghuó.",
+          "vn": "Anh ấy vẫn chưa quen lắm với cuộc sống ở đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "pos": "tt.",
+      "vn": "béo, mập",
+      "examples": [
+        {
+          "cn": "他最近胖了不少。",
+          "pinyin": "Tā zuìjìn pàngle bù shǎo.",
+          "vn": "Dạo gần đây anh ấy mập lên khá nhiều."
+        },
+        {
+          "cn": "吃太多会变胖。",
+          "pinyin": "Chī tài duō huì biàn pàng.",
+          "vn": "Ăn quá nhiều sẽ bị béo."
+        },
+        {
+          "cn": "我觉得自己有点儿胖,想减肥。",
+          "pinyin": "Wǒ juéde zìjǐ yǒudiǎnr pàng, xiǎng jiǎnféi.",
+          "vn": "Tôi thấy mình hơi mập, muốn giảm cân."
+        }
+      ]
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "pos": "tt.",
+      "vn": "khỏe mạnh",
+      "examples": [
+        {
+          "cn": "多运动对健康有好处。",
+          "pinyin": "Duō yùndòng duì jiànkāng yǒu hǎochù.",
+          "vn": "Vận động nhiều có lợi cho sức khỏe."
+        },
+        {
+          "cn": "身体健康最重要。",
+          "pinyin": "Shēntǐ jiànkāng zuì zhòngyào.",
+          "vn": "Sức khỏe là quan trọng nhất."
+        },
+        {
+          "cn": "他看起来很健康。",
+          "pinyin": "Tā kànqǐlái hěn jiànkāng.",
+          "vn": "Trông anh ấy rất khỏe mạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "pos": "dt.",
+      "vn": "sau đó, về sau",
+      "examples": [
+        {
+          "cn": "以后我要多运动。",
+          "pinyin": "Yǐhòu wǒ yào duō yùndòng.",
+          "vn": "Sau này tôi sẽ vận động nhiều hơn."
+        },
+        {
+          "cn": "下班以后我们去看电影吧。",
+          "pinyin": "Xiàbān yǐhòu wǒmen qù kàn diànyǐng ba.",
+          "vn": "Sau khi tan làm chúng ta đi xem phim nhé."
+        },
+        {
+          "cn": "三年以后他就毕业了。",
+          "pinyin": "Sān nián yǐhòu tā jiù bìyè le.",
+          "vn": "Ba năm sau anh ấy sẽ tốt nghiệp."
+        }
+      ]
+    },
+    {
+      "hanzi": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "pos": "dt.",
+      "vn": "cầu lông",
+      "examples": [
+        {
+          "cn": "我每周打两次羽毛球。",
+          "pinyin": "Wǒ měi zhōu dǎ liǎng cì yǔmáoqiú.",
+          "vn": "Tôi chơi cầu lông hai lần mỗi tuần."
+        },
+        {
+          "cn": "他羽毛球打得很好。",
+          "pinyin": "Tā yǔmáoqiú dǎ de hěn hǎo.",
+          "vn": "Anh ấy chơi cầu lông rất giỏi."
+        },
+        {
+          "cn": "周末我们一起打羽毛球吧。",
+          "pinyin": "Zhōumò wǒmen yìqǐ dǎ yǔmáoqiú ba.",
+          "vn": "Cuối tuần chúng ta cùng chơi cầu lông nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "pos": "dt.",
+      "vn": "tai",
+      "examples": [
+        {
+          "cn": "我的耳朵有点儿疼。",
+          "pinyin": "Wǒ de ěrduo yǒudiǎnr téng.",
+          "vn": "Tai tôi hơi đau."
+        },
+        {
+          "cn": "他耳朵不太好,你声音大一点儿。",
+          "pinyin": "Tā ěrduo bú tài hǎo, nǐ shēngyīn dà yìdiǎnr.",
+          "vn": "Tai anh ấy không tốt lắm, bạn nói to hơn một chút."
+        },
+        {
+          "cn": "小兔子的耳朵很长。",
+          "pinyin": "Xiǎo tùzi de ěrduo hěn cháng.",
+          "vn": "Tai của chú thỏ con rất dài."
+        }
+      ]
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "pos": "dgt./dt.",
+      "vn": "bị cảm; bệnh cảm cúm",
+      "examples": [
+        {
+          "cn": "我昨天感冒了,一直在咳嗽。",
+          "pinyin": "Wǒ zuótiān gǎnmào le, yìzhí zài késou.",
+          "vn": "Hôm qua tôi bị cảm, cứ ho mãi."
+        },
+        {
+          "cn": "换季的时候容易感冒。",
+          "pinyin": "Huànjì de shíhou róngyì gǎnmào.",
+          "vn": "Lúc giao mùa dễ bị cảm."
+        },
+        {
+          "cn": "多穿点儿衣服,小心感冒。",
+          "pinyin": "Duō chuān diǎnr yīfu, xiǎoxīn gǎnmào.",
+          "vn": "Mặc nhiều quần áo hơn, cẩn thận bị cảm."
+        }
+      ]
+    },
+    {
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "pos": "dgt.",
+      "vn": "sốt",
+      "examples": [
+        {
+          "cn": "孩子昨晚发烧了。",
+          "pinyin": "Háizi zuówǎn fāshāo le.",
+          "vn": "Đêm qua đứa trẻ bị sốt."
+        },
+        {
+          "cn": "我有点儿发烧,头很疼。",
+          "pinyin": "Wǒ yǒudiǎnr fāshāo, tóu hěn téng.",
+          "vn": "Tôi hơi sốt, đầu rất đau."
+        },
+        {
+          "cn": "发烧的时候要多喝水。",
+          "pinyin": "Fāshāo de shíhou yào duō hēshuǐ.",
+          "vn": "Khi bị sốt cần uống nhiều nước."
+        }
+      ]
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "pos": "tt.",
+      "vn": "thấp",
+      "examples": [
+        {
+          "cn": "今天温度比较低。",
+          "pinyin": "Jīntiān wēndù bǐjiào dī.",
+          "vn": "Nhiệt độ hôm nay khá thấp."
+        },
+        {
+          "cn": "他说话声音很低。",
+          "pinyin": "Tā shuōhuà shēngyīn hěn dī.",
+          "vn": "Anh ấy nói chuyện giọng rất thấp."
+        },
+        {
+          "cn": "这个价格比别的地方低一些。",
+          "pinyin": "Zhège jiàgé bǐ bié de dìfang dī yìxiē.",
+          "vn": "Giá này thấp hơn chỗ khác một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "关心",
+      "pinyin": "guānxīn",
+      "pos": "dgt.",
+      "vn": "quan tâm",
+      "examples": [
+        {
+          "cn": "老师很关心我们的学习。",
+          "pinyin": "Lǎoshī hěn guānxīn wǒmen de xuéxí.",
+          "vn": "Thầy giáo rất quan tâm đến việc học của chúng tôi."
+        },
+        {
+          "cn": "父母一直关心孩子的健康。",
+          "pinyin": "Fùmǔ yìzhí guānxīn háizi de jiànkāng.",
+          "vn": "Bố mẹ luôn quan tâm đến sức khỏe của con cái."
+        },
+        {
+          "cn": "谢谢你这么关心我。",
+          "pinyin": "Xièxie nǐ zhème guānxīn wǒ.",
+          "vn": "Cảm ơn bạn đã quan tâm tôi nhiều như vậy."
+        }
+      ]
+    },
+    {
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "pos": "dgt.",
+      "vn": "chú ý, để ý",
+      "examples": [
+        {
+          "cn": "过马路一定要注意安全。",
+          "pinyin": "Guò mǎlù yídìng yào zhùyì ānquán.",
+          "vn": "Qua đường nhất định phải chú ý an toàn."
+        },
+        {
+          "cn": "请大家注意这个问题。",
+          "pinyin": "Qǐng dàjiā zhùyì zhège wèntí.",
+          "vn": "Xin mọi người chú ý vấn đề này."
+        },
+        {
+          "cn": "天气冷了,要注意保暖。",
+          "pinyin": "Tiānqì lěng le, yào zhùyì bǎonuǎn.",
+          "vn": "Trời lạnh rồi, cần chú ý giữ ấm."
+        }
+      ]
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "pos": "tt.",
+      "vn": "đột ngột, bất ngờ",
+      "examples": [
+        {
+          "cn": "外面突然下起了大雨。",
+          "pinyin": "Wàimiàn tūrán xiàqǐle dàyǔ.",
+          "vn": "Bên ngoài bỗng nhiên đổ mưa to."
+        },
+        {
+          "cn": "他突然生病住院了。",
+          "pinyin": "Tā tūrán shēngbìng zhùyuàn le.",
+          "vn": "Anh ấy đột nhiên bị bệnh phải nhập viện."
+        },
+        {
+          "cn": "这件事发生得太突然了。",
+          "pinyin": "Zhè jiàn shì fāshēng de tài tūrán le.",
+          "vn": "Việc này xảy ra quá đột ngột."
+        }
+      ]
+    },
+    {
+      "hanzi": "住院",
+      "pinyin": "zhùyuàn",
+      "pos": "dgt.",
+      "vn": "nhập viện",
+      "examples": [
+        {
+          "cn": "他感冒很严重,得住院了。",
+          "pinyin": "Tā gǎnmào hěn yánzhòng, děi zhùyuàn le.",
+          "vn": "Anh ấy bị cảm rất nặng, phải nhập viện."
+        },
+        {
+          "cn": "爷爷住院一个星期了。",
+          "pinyin": "Yéye zhùyuàn yí ge xīngqī le.",
+          "vn": "Ông nội nhập viện một tuần rồi."
+        },
+        {
+          "cn": "住院期间他一直很担心家里。",
+          "pinyin": "Zhùyuàn qījiān tā yìzhí hěn dānxīn jiālǐ.",
+          "vn": "Trong thời gian nhập viện anh ấy luôn lo lắng cho gia đình."
+        }
+      ]
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "pos": "dgt.",
+      "vn": "lo lắng",
+      "examples": [
+        {
+          "cn": "别担心,一切都会好的。",
+          "pinyin": "Bié dānxīn, yíqiè dōu huì hǎo de.",
+          "vn": "Đừng lo lắng, mọi thứ sẽ ổn thôi."
+        },
+        {
+          "cn": "妈妈很担心我一个人在外地。",
+          "pinyin": "Māma hěn dānxīn wǒ yí ge rén zài wàidì.",
+          "vn": "Mẹ rất lo lắng khi tôi một mình ở xa."
+        },
+        {
+          "cn": "他没来上课,老师有点儿担心。",
+          "pinyin": "Tā méi lái shàngkè, lǎoshī yǒudiǎnr dānxīn.",
+          "vn": "Anh ấy không đến lớp, thầy giáo hơi lo lắng."
+        }
+      ]
+    },
+    {
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "pos": "dt.",
+      "vn": "chân (đùi)",
+      "examples": [
+        {
+          "cn": "我的腿有点儿疼。",
+          "pinyin": "Wǒ de tuǐ yǒudiǎnr téng.",
+          "vn": "Chân tôi hơi đau."
+        },
+        {
+          "cn": "他跑步的时候摔伤了腿。",
+          "pinyin": "Tā pǎobù de shíhou shuāishāngle tuǐ.",
+          "vn": "Anh ấy chạy bộ bị ngã làm thương chân."
+        },
+        {
+          "cn": "坐久了腿会麻。",
+          "pinyin": "Zuò jiǔ le tuǐ huì má.",
+          "vn": "Ngồi lâu chân sẽ bị tê."
+        }
+      ]
+    },
+    {
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "pos": "dt.",
+      "vn": "bệnh nhân",
+      "examples": [
+        {
+          "cn": "医院里有很多病人。",
+          "pinyin": "Yīyuàn lǐ yǒu hěn duō bìngrén.",
+          "vn": "Trong bệnh viện có rất nhiều bệnh nhân."
+        },
+        {
+          "cn": "医生正在照顾病人。",
+          "pinyin": "Yīshēng zhèngzài zhàogù bìngrén.",
+          "vn": "Bác sĩ đang chăm sóc bệnh nhân."
+        },
+        {
+          "cn": "这位病人恢复得很快。",
+          "pinyin": "Zhè wèi bìngrén huīfù de hěn kuài.",
+          "vn": "Bệnh nhân này hồi phục rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "pos": "phó./tt.",
+      "vn": "gần như, xấp xỉ",
+      "examples": [
+        {
+          "cn": "我们两个人的年龄差不多。",
+          "pinyin": "Wǒmen liǎng ge rén de niánlíng chàbuduō.",
+          "vn": "Tuổi của hai chúng tôi gần bằng nhau."
+        },
+        {
+          "cn": "现在差不多六点了。",
+          "pinyin": "Xiànzài chàbuduō liù diǎn le.",
+          "vn": "Bây giờ gần sáu giờ rồi."
+        },
+        {
+          "cn": "这件事差不多做完了。",
+          "pinyin": "Zhè jiàn shì chàbuduō zuò wán le.",
+          "vn": "Việc này gần như đã làm xong."
+        }
+      ]
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "děi",
+      "pos": "đtnn.",
+      "vn": "phải, cần",
+      "examples": [
+        {
+          "cn": "我得走了,不然要迟到了。",
+          "pinyin": "Wǒ děi zǒu le, bùrán yào chídào le.",
+          "vn": "Tôi phải đi rồi, không thì sẽ muộn mất."
+        },
+        {
+          "cn": "生病了就得去医院看看。",
+          "pinyin": "Shēngbìng le jiù děi qù yīyuàn kànkan.",
+          "vn": "Bị bệnh thì phải đi bệnh viện khám xem."
+        },
+        {
+          "cn": "你得多注意休息。",
+          "pinyin": "Nǐ děi duō zhùyì xiūxi.",
+          "vn": "Bạn phải chú ý nghỉ ngơi nhiều hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "开心",
+      "pinyin": "kāixīn",
+      "pos": "tt.",
+      "vn": "vui vẻ",
+      "examples": [
+        {
+          "cn": "今天我玩儿得很开心。",
+          "pinyin": "Jīntiān wǒ wánr de hěn kāixīn.",
+          "vn": "Hôm nay tôi chơi rất vui."
+        },
+        {
+          "cn": "看到朋友我特别开心。",
+          "pinyin": "Kàndào péngyou wǒ tèbié kāixīn.",
+          "vn": "Gặp bạn bè tôi đặc biệt vui."
+        },
+        {
+          "cn": "她笑得很开心。",
+          "pinyin": "Tā xiào de hěn kāixīn.",
+          "vn": "Cô ấy cười rất vui vẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "出院",
+      "pinyin": "chūyuàn",
+      "pos": "dgt.",
+      "vn": "xuất viện",
+      "examples": [
+        {
+          "cn": "爷爷明天就可以出院了。",
+          "pinyin": "Yéye míngtiān jiù kěyǐ chūyuàn le.",
+          "vn": "Ngày mai ông nội có thể xuất viện rồi."
+        },
+        {
+          "cn": "医生说他身体好了,可以出院。",
+          "pinyin": "Yīshēng shuō tā shēntǐ hǎo le, kěyǐ chūyuàn.",
+          "vn": "Bác sĩ nói anh ấy đã khỏe, có thể xuất viện."
+        },
+        {
+          "cn": "出院以后要在家好好休息。",
+          "pinyin": "Chūyuàn yǐhòu yào zài jiā hǎohǎo xiūxi.",
+          "vn": "Sau khi xuất viện cần nghỉ ngơi thật tốt ở nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "pos": "dgt.",
+      "vn": "kê (đơn thuốc)",
+      "examples": [
+        {
+          "cn": "医生给我开了一些药。",
+          "pinyin": "Yīshēng gěi wǒ kāile yìxiē yào.",
+          "vn": "Bác sĩ kê cho tôi một ít thuốc."
+        },
+        {
+          "cn": "你能帮我开个证明吗?",
+          "pinyin": "Nǐ néng bāng wǒ kāi ge zhèngmíng ma?",
+          "vn": "Bạn có thể giúp tôi viết một giấy chứng nhận không?"
+        },
+        {
+          "cn": "医生开的药要按时吃。",
+          "pinyin": "Yīshēng kāi de yào yào ànshí chī.",
+          "vn": "Thuốc bác sĩ kê phải uống đúng giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "pos": "lượng.",
+      "vn": "loại",
+      "examples": [
+        {
+          "cn": "这种水果我没吃过。",
+          "pinyin": "Zhè zhǒng shuǐguǒ wǒ méi chīguo.",
+          "vn": "Loại trái cây này tôi chưa ăn qua."
+        },
+        {
+          "cn": "有两种方法可以解决这个问题。",
+          "pinyin": "Yǒu liǎng zhǒng fāngfǎ kěyǐ jiějué zhège wèntí.",
+          "vn": "Có hai cách có thể giải quyết vấn đề này."
+        },
+        {
+          "cn": "我喜欢这种颜色的衣服。",
+          "pinyin": "Wǒ xǐhuan zhè zhǒng yánsè de yīfu.",
+          "vn": "Tôi thích loại quần áo màu này."
+        }
+      ]
+    },
+    {
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "pos": "dt.",
+      "vn": "phương pháp, cách",
+      "examples": [
+        {
+          "cn": "这个方法很有效。",
+          "pinyin": "Zhège fāngfǎ hěn yǒuxiào.",
+          "vn": "Phương pháp này rất hiệu quả."
+        },
+        {
+          "cn": "你能教我一个学习中文的好方法吗?",
+          "pinyin": "Nǐ néng jiāo wǒ yí ge xuéxí Zhōngwén de hǎo fāngfǎ ma?",
+          "vn": "Bạn có thể dạy tôi một cách học tiếng Trung tốt không?"
+        },
+        {
+          "cn": "我们应该换个方法试试。",
+          "pinyin": "Wǒmen yīnggāi huàn ge fāngfǎ shìshi.",
+          "vn": "Chúng ta nên đổi một cách khác để thử."
+        }
+      ]
+    },
+    {
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "pos": "đt.",
+      "vn": "khác, cái khác",
+      "examples": [
+        {
+          "cn": "除了他,其他人都来了。",
+          "pinyin": "Chúle tā, qítā rén dōu lái le.",
+          "vn": "Ngoài anh ấy ra, những người khác đều đến rồi."
+        },
+        {
+          "cn": "你还有其他问题吗?",
+          "pinyin": "Nǐ hái yǒu qítā wèntí ma?",
+          "vn": "Bạn còn vấn đề gì khác nữa không?"
+        },
+        {
+          "cn": "这件事交给其他人做吧。",
+          "pinyin": "Zhè jiàn shì jiāo gěi qítā rén zuò ba.",
+          "vn": "Việc này giao cho người khác làm đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "心里",
+      "pinyin": "xīnlǐ",
+      "pos": "dt.",
+      "vn": "trong lòng, trong tâm trí",
+      "examples": [
+        {
+          "cn": "我心里一直很担心他。",
+          "pinyin": "Wǒ xīnlǐ yìzhí hěn dānxīn tā.",
+          "vn": "Trong lòng tôi luôn lo lắng cho anh ấy."
+        },
+        {
+          "cn": "听到这个消息,他心里很难过。",
+          "pinyin": "Tīngdào zhège xiāoxi, tā xīnlǐ hěn nánguò.",
+          "vn": "Nghe tin này, trong lòng anh ấy rất buồn."
+        },
+        {
+          "cn": "我心里早就有了答案。",
+          "pinyin": "Wǒ xīnlǐ zǎo jiù yǒule dá'àn.",
+          "vn": "Trong lòng tôi đã có câu trả lời từ lâu."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "趋向补语的引申用法（1）\"下去\" - Cách dùng mở rộng của bổ ngữ xu hướng (1)",
+      "explanation_vn": "Bổ ngữ xu hướng \"下去\" đặt sau động từ hoặc tính từ, biểu thị một động tác hoặc trạng thái đã bắt đầu sẽ tiếp tục diễn ra. Công thức: ĐT/TT + 下去 → việc/trạng thái đã bắt đầu sẽ tiếp tục; 再/一直 + ĐT + 下去 → \"cứ... tiếp tục\". Lưu ý: khác với nghĩa di chuyển xuống, nghĩa này hay đi với 再/一直; dạng phủ định thường gặp 不能再......下去了; nếu dùng 了, đặt sau 下去.",
+      "examples": [
+        {
+          "cn": "我今年胖了十多斤，不能再胖下去了。",
+          "pinyin": "Wǒ jīnnián pàng le shí duō jīn, bù néng zài pàng xiàqù le.",
+          "vn": "Năm nay tôi đã béo thêm hơn mười cân, không thể béo thêm nữa."
+        },
+        {
+          "cn": "她读完了第一个问题，后面的你读下去。",
+          "pinyin": "Tā dú wán le dì yī ge wèntí, hòumiàn de nǐ dú xiàqù.",
+          "vn": "Cô ấy đọc xong câu hỏi đầu tiên rồi, phần sau bạn đọc tiếp."
+        },
+        {
+          "cn": "这几天太热了，如果再热下去就不能出门了。",
+          "pinyin": "Zhè jǐ tiān tài rè le, rúguǒ zài rè xiàqù jiù bù néng chūmén le.",
+          "vn": "Mấy ngày nay nóng quá, nếu cứ nóng tiếp thì không ra ngoài được nữa."
+        },
+        {
+          "cn": "你说下去吧，我们都想听。",
+          "pinyin": "Nǐ shuō xiàqu ba, wǒmen dōu xiǎng tīng.",
+          "vn": "Bạn cứ nói tiếp đi, bọn mình đều muốn nghe."
+        }
+      ]
+    },
+    {
+      "title": "离合词（2）- Từ ly hợp (2)",
+      "explanation_vn": "Từ ly hợp thường không thể trực tiếp mang tân ngữ. Trong câu dùng từ ly hợp, nếu có bổ ngữ thì bổ ngữ thường được đặt ở giữa hai thành phần của từ ly hợp. Công thức: Từ ly hợp 结婚 → 跟 + người + 结婚; có bổ ngữ 了/过/số lượng thì chen vào giữa hai thành phần. Lưu ý: từ ly hợp vốn gồm động từ+tân ngữ nên không nhận thêm tân ngữ trực tiếp; dùng 跟+người+结婚/见面 khi cần nói \"với ai\"; có thể lặp phần động từ như trong 游泳游得很快.",
+      "examples": [
+        {
+          "cn": "昨天游完泳以后，我的耳朵一直有点儿疼。",
+          "pinyin": "Zuótiān yóu wán yǒng yǐhòu, wǒ de ěrduo yìzhí yǒudiǎnr téng.",
+          "vn": "Hôm qua sau khi bơi xong, tai tôi cứ đau mãi."
+        },
+        {
+          "cn": "今年夏天只下了两次雨。",
+          "pinyin": "Jīnnián xiàtiān zhǐ xià le liǎng cì yǔ.",
+          "vn": "Mùa hè năm nay chỉ mưa hai lần."
+        },
+        {
+          "cn": "小张下个月跟他女朋友结婚。",
+          "pinyin": "Xiǎo Zhāng xià ge yuè gēn tā nǚpéngyou jiéhūn.",
+          "vn": "Tiểu Trương tháng sau sẽ kết hôn với bạn gái."
+        },
+        {
+          "cn": "我们昨天见了一次面。",
+          "pinyin": "Wǒmen zuótiān jiàn le yí cì miàn.",
+          "vn": "Hôm qua chúng tôi đã gặp nhau một lần."
+        }
+      ]
+    },
+    {
+      "title": "时量补语（2）- Bổ ngữ thời lượng (2)",
+      "explanation_vn": "Bổ ngữ thời lượng đặt sau động từ, biểu thị độ dài thời gian mà động tác hoặc trạng thái kéo dài. Có một số động từ không thể tiếp diễn liên tục, khi đó bổ ngữ thời lượng đứng sau động từ biểu thị khoảng thời gian đã trôi qua kể từ khi động tác kết thúc đến lúc nói. Công thức: CN + ĐT không kéo dài (来、回、毕业、结婚、开学...) + thời lượng + 了. Lưu ý: chỉ thời gian tính từ lúc sự việc xảy ra đến nay, dùng với động từ chỉ việc không kéo dài; tân ngữ chỉ nơi chốn (nếu có) đứng ngay sau động từ rồi mới đến thời lượng; thường dùng 了 cuối câu và có thể thêm 已经/差不多.",
+      "examples": [
+        {
+          "cn": "我上次来医院已经过去差不多两年了。",
+          "pinyin": "Wǒ shàng cì lái yīyuàn yǐjīng guòqù chàbuduō liǎng nián le.",
+          "vn": "Lần trước tôi đến bệnh viện đã gần hai năm rồi."
+        },
+        {
+          "cn": "她回家两个月了。",
+          "pinyin": "Tā huí jiā liǎng ge yuè le.",
+          "vn": "Cô ấy về nhà được hai tháng rồi."
+        },
+        {
+          "cn": "开学已经三个多星期了。",
+          "pinyin": "Kāixué yǐjīng sān ge duō xīngqī le.",
+          "vn": "Khai giảng đã hơn ba tuần rồi."
+        },
+        {
+          "cn": "他毕业三年了。",
+          "pinyin": "Tā bìyè sān nián le.",
+          "vn": "Anh ấy tốt nghiệp được ba năm rồi."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"……以前/以后/前/后\" - Cấu trúc cố định \"...以前/以后/前/后\"",
+      "explanation_vn": "\"Thời gian/sự kiện + 以前/前\" biểu thị thời điểm trước một thời gian hoặc sự kiện nào đó; \"thời gian/sự kiện + 以后/后\" biểu thị thời điểm sau một thời gian hoặc sự kiện nào đó. Công thức: Thời điểm/sự việc + 以前/前 → trước thời điểm/sự việc đó; thời điểm/sự việc + 以后/后 → sau thời điểm/sự việc đó. Lưu ý: 前/后 hay dùng với cụm ngắn; 以前 còn đứng riêng với nghĩa \"trước đây\"; cụm trước 以前 không dùng 了, còn trước 以后 có thể dùng.",
+      "examples": [
+        {
+          "cn": "这种药需要每天睡前吃一次。",
+          "pinyin": "Zhè zhǒng yào xūyào měitiān shuì qián chī yí cì.",
+          "vn": "Loại thuốc này cần uống một lần mỗi ngày trước khi ngủ."
+        },
+        {
+          "cn": "我们决定下班后一起去看个电影。",
+          "pinyin": "Wǒmen juédìng xiàbān hòu yìqǐ qù kàn ge diànyǐng.",
+          "vn": "Chúng tôi quyết định sau khi tan làm sẽ cùng đi xem phim."
+        },
+        {
+          "cn": "考完试以后，咱们一起去旅游吧。",
+          "pinyin": "Kǎo wán shì yǐhòu, zánmen yìqǐ qù lǚyóu ba.",
+          "vn": "Thi xong, chúng ta cùng đi du lịch nhé."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "天中，最近常看见你来体育馆。",
+          "pinyin": "Tiānzhōng, zuìjìn cháng kànjiàn nǐ lái tǐyùguǎn."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我每天下午都来跑一个小时步。",
+          "pinyin": "Wǒ měitiān xiàwǔ dōu lái pǎo yí ge xiǎoshí bù."
+        },
+        {
+          "speaker": "李文",
+          "cn": "你的运动习惯真不错。",
+          "pinyin": "Nǐ de yùndòng xíguàn zhēn búcuò."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "因为我今年胖了十多斤，不能再胖下去了，有点儿不健康。",
+          "pinyin": "Yīnwèi wǒ jīnnián pàng le shí duō jīn, bù néng zài pàng xiàqù le, yǒudiǎnr bú jiànkāng."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我下课以后常去打羽毛球，你也来玩吧。",
+          "pinyin": "Wǒ xiàkè yǐhòu cháng qù dǎ yǔmáoqiú, nǐ yě lái wán ba."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我知道，但是你们的水平太高了，我打得不怎么样。",
+          "pinyin": "Wǒ zhīdào, dànshì nǐmen de shuǐpíng tài gāo le, wǒ dǎ de bù zěnmeyàng."
+        },
+        {
+          "speaker": "李文",
+          "cn": "没关系，我可以教你。",
+          "pinyin": "Méi guānxi, wǒ kěyǐ jiāo nǐ."
+        }
+      ],
+      "translation_vn": "Lý Văn: Thiên Trung, dạo này mình thường thấy cậu đến nhà thi đấu.\nTrần Thiên Trung: Mình ngày nào buổi chiều cũng đến chạy bộ một tiếng.\nLý Văn: Thói quen vận động của cậu thật tốt đấy.\nTrần Thiên Trung: Vì năm nay mình béo lên hơn chục cân, không thể béo thêm nữa, hơi không khỏe mạnh.\nLý Văn: Sau giờ học mình thường đi đánh cầu lông, cậu cũng đến chơi nhé.\nTrần Thiên Trung: Mình biết, nhưng trình độ của các cậu cao quá, mình đánh không được tốt lắm.\nLý Văn: Không sao, mình có thể dạy cậu.",
+      "audio_dialogue": "8-1.mp3",
+      "audio_vocab": "8-2.mp3",
+      "questions": [
+        {
+          "q_cn": "天中每天下午做什么运动？",
+          "q_vn": "Thiên Trung mỗi chiều làm môn thể thao gì?",
+          "a_cn": "他每天下午都去跑一个小时步。",
+          "a_vn": "Mỗi buổi chiều anh ấy đều đi chạy bộ một giờ."
+        },
+        {
+          "q_cn": "天中为什么开始运动？",
+          "q_vn": "Vì sao Thiên Trung bắt đầu vận động?",
+          "a_cn": "因为他今年胖了十多斤，不能再胖下去了，有点儿不健康。",
+          "a_vn": "Vì năm nay anh béo lên hơn chục cân, không thể béo thêm được nữa, hơi không khỏe mạnh."
+        },
+        {
+          "q_cn": "李文邀请天中一起做什么？",
+          "q_vn": "Lý Văn mời Thiên Trung cùng làm gì?",
+          "a_cn": "李文邀请他下课以后一起去打羽毛球。",
+          "a_vn": "Lý Văn mời anh sau giờ học cùng đi đánh cầu lông."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "你怎么了？看上去有点儿不舒服。",
+          "pinyin": "Nǐ zěnme le? Kàn shàngqù yǒudiǎnr bù shūfu."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "昨天游完泳以后，耳朵一直有点儿疼。",
+          "pinyin": "Zuótiān yóu wán yǒng yǐhòu, ěrduo yìzhí yǒudiǎnr téng."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "是不是感冒了？发烧吗？",
+          "pinyin": "Shì bu shì gǎnmào le? Fāshāo ma?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "好像发低烧了。",
+          "pinyin": "Hǎoxiàng fā dīshāo le."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我送你去医院，让医生检查一下吧。",
+          "pinyin": "Wǒ sòng nǐ qù yīyuàn, ràng yīshēng jiǎnchá yíxià ba."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我先回去睡一觉，可能休息休息就好了。",
+          "pinyin": "Wǒ xiān huíqù shuì yí jiào, kěnéng xiūxi xiūxi jiù hǎo le."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "好吧，如果下午还发烧，就一定要去看医生。",
+          "pinyin": "Hǎo ba, rúguǒ xiàwǔ hái fāshāo, jiù yídìng yào qù kàn yīshēng."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "谢谢关心，我会注意的。",
+          "pinyin": "Xièxiè guānxīn, wǒ huì zhùyì de."
+        }
+      ],
+      "translation_vn": "Annie: Cậu sao vậy? Trông có vẻ hơi khó chịu.\nTrần Thiên Trung: Hôm qua bơi xong, tai mình cứ hơi đau.\nAnnie: Có phải bị cảm không? Có sốt không?\nTrần Thiên Trung: Hình như sốt nhẹ rồi.\nAnnie: Mình đưa cậu đi bệnh viện, để bác sĩ khám một chút nhé.\nTrần Thiên Trung: Mình về ngủ một giấc trước đã, có lẽ nghỉ ngơi là sẽ khỏi thôi.\nAnnie: Được rồi, nếu chiều vẫn còn sốt thì nhất định phải đi khám bác sĩ.\nTrần Thiên Trung: Cảm ơn cậu đã quan tâm, mình sẽ để ý.",
+      "audio_dialogue": "8-3.mp3",
+      "audio_vocab": "8-4.mp3",
+      "questions": [
+        {
+          "q_cn": "天中昨天游完泳以后哪里不舒服？",
+          "q_vn": "Sau khi bơi xong hôm qua, Thiên Trung thấy chỗ nào không khỏe?",
+          "a_cn": "他的耳朵一直有点儿疼，好像还发低烧了。",
+          "a_vn": "Tai anh ấy cứ hơi đau, hình như còn sốt nhẹ nữa."
+        },
+        {
+          "q_cn": "安妮提议怎么帮天中？",
+          "q_vn": "Annie đề nghị giúp Thiên Trung như thế nào?",
+          "a_cn": "安妮提议送他去医院，让医生检查一下。",
+          "a_vn": "Annie đề nghị đưa anh đi bệnh viện để bác sĩ khám một chút."
+        },
+        {
+          "q_cn": "天中打算先怎么做？",
+          "q_vn": "Thiên Trung định làm gì trước?",
+          "a_cn": "他打算先回去睡一觉，觉得休息休息可能就好了。",
+          "a_vn": "Anh định về ngủ một giấc trước, nghĩ là nghỉ ngơi có thể sẽ khỏi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "安妮",
+          "cn": "你怎么突然住院了？大家都很担心你。",
+          "pinyin": "Nǐ zěnme tūrán zhùyuàn le? Dàjiā dōu hěn dānxīn nǐ."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "我的腿疼了几个星期了，医生说需要住院做检查。",
+          "pinyin": "Wǒ de tuǐ téng le jǐ ge xīngqī le, yīshēng shuō xūyào zhùyuàn zuò jiǎnchá."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "你看起来一点儿也不像病人。",
+          "pinyin": "Nǐ kàn qǐlái yìdiǎnr yě bú xiàng bìngrén."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "是啊，我很少生病。我上次来医院已经过去差不多两年了。",
+          "pinyin": "Shì a, wǒ hěn shǎo shēngbìng. Wǒ shàng cì lái yīyuàn yǐjīng guòqù chàbuduō liǎng nián le."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "你每天跑步，有时候还去游泳，是不是运动太多了？",
+          "pinyin": "Nǐ měitiān pǎobù, yǒu shíhou hái qù yóuyǒng, shì bu shì yùndòng tài duō le?"
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "医生也这么说，但是还得做完检查才能知道。",
+          "pinyin": "Yīshēng yě zhème shuō, dànshì hái děi zuò wán jiǎnchá cái néng zhīdào."
+        },
+        {
+          "speaker": "安妮",
+          "cn": "别担心！听医生的话，好好休息，你的腿一定能好。",
+          "pinyin": "Bié dānxīn! Tīng yīshēng de huà, hǎohǎo xiūxi, nǐ de tuǐ yídìng néng hǎo."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "谢谢。有人来看我，我就开心多了。",
+          "pinyin": "Xièxie. Yǒu rén lái kàn wǒ, wǒ jiù kāixīn duō le."
+        }
+      ],
+      "translation_vn": "Annie: Sao cậu đột nhiên nhập viện vậy? Mọi người đều rất lo lắng cho cậu.\nTrần Thiên Trung: Chân mình đau mấy tuần rồi, bác sĩ nói cần nhập viện để kiểm tra.\nAnnie: Trông cậu chẳng giống bệnh nhân chút nào.\nTrần Thiên Trung: Đúng vậy, mình rất ít khi ốm. Lần trước mình đến bệnh viện đã gần hai năm rồi.\nAnnie: Ngày nào cậu cũng chạy bộ, thỉnh thoảng còn đi bơi nữa, có phải vận động quá nhiều không?\nTrần Thiên Trung: Bác sĩ cũng nói vậy, nhưng phải làm xong kiểm tra mới biết được.\nAnnie: Đừng lo! Nghe lời bác sĩ, nghỉ ngơi thật tốt, chân cậu chắc chắn sẽ khỏi.\nTrần Thiên Trung: Cảm ơn cậu. Có người đến thăm, mình thấy vui hơn nhiều.",
+      "audio_dialogue": "8-5.mp3",
+      "audio_vocab": "8-6.mp3",
+      "questions": [
+        {
+          "q_cn": "天中为什么住院？",
+          "q_vn": "Vì sao Thiên Trung nhập viện?",
+          "a_cn": "因为他的腿疼了几个星期，医生说需要住院做检查。",
+          "a_vn": "Vì chân anh đau mấy tuần rồi, bác sĩ nói cần nhập viện để kiểm tra."
+        },
+        {
+          "q_cn": "安妮觉得天中为什么腿会疼？",
+          "q_vn": "Annie nghĩ vì sao chân Thiên Trung bị đau?",
+          "a_cn": "安妮觉得可能是他每天跑步、有时还游泳，运动太多了。",
+          "a_vn": "Annie nghĩ có thể vì anh ngày nào cũng chạy bộ, thỉnh thoảng còn đi bơi, vận động quá nhiều."
+        },
+        {
+          "q_cn": "有人来看天中，他感觉怎么样？",
+          "q_vn": "Khi có người đến thăm, Thiên Trung cảm thấy thế nào?",
+          "a_cn": "有人来看他，他就开心多了。",
+          "a_vn": "Có người đến thăm, anh cảm thấy vui hơn nhiều."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "今天我出院了。",
+          "pinyin": "Jīntiān wǒ chūyuàn le."
+        },
+        {
+          "speaker": "",
+          "cn": "出院前，医生给我开了几种药，而且告诉了我吃药的方法。",
+          "pinyin": "Chūyuàn qián, yīshēng gěi wǒ kāi le jǐ zhǒng yào, érqiě gàosu le wǒ chī yào de fāngfǎ."
+        },
+        {
+          "speaker": "",
+          "cn": "有一种药需要每天睡前吃一次，其他几种每天吃三次，饭后吃。",
+          "pinyin": "Yǒu yì zhǒng yào xūyào měitiān shuì qián chī yí cì, qítā jǐ zhǒng měitiān chī sān cì, fàn hòu chī."
+        },
+        {
+          "speaker": "",
+          "cn": "除了吃药，医生还说最重要的是多休息。",
+          "pinyin": "Chúle chī yào, yīshēng hái shuō zuì zhòngyào de shì duō xiūxi."
+        },
+        {
+          "speaker": "",
+          "cn": "我都记在心里了，回家以后一定会多注意。",
+          "pinyin": "Wǒ dōu jì zài xīnlǐ le, huí jiā yǐhòu yídìng huì duō zhùyì."
+        },
+        {
+          "speaker": "",
+          "cn": "希望我的腿能快一点儿好。",
+          "pinyin": "Xīwàng wǒ de tuǐ néng kuài yìdiǎnr hǎo."
+        }
+      ],
+      "translation_vn": "Hôm nay tôi đã xuất viện. Trước khi xuất viện, bác sĩ đã kê cho tôi vài loại thuốc, và còn nói cho tôi biết cách uống thuốc. Có một loại thuốc cần uống mỗi ngày một lần trước khi ngủ, mấy loại khác thì mỗi ngày uống ba lần, uống sau bữa ăn. Ngoài việc uống thuốc, bác sĩ còn nói điều quan trọng nhất là nghỉ ngơi nhiều. Tôi đã ghi nhớ tất cả trong lòng, về nhà nhất định sẽ chú ý nhiều hơn. Hy vọng chân tôi sẽ sớm khỏi.",
+      "audio_dialogue": "8-7.mp3",
+      "audio_vocab": "8-8.mp3",
+      "questions": [
+        {
+          "q_cn": "出院前医生做了什么？",
+          "q_vn": "Trước khi xuất viện, bác sĩ đã làm gì?",
+          "a_cn": "医生给他开了几种药，并告诉了他吃药的方法。",
+          "a_vn": "Bác sĩ đã kê cho anh vài loại thuốc và nói cho anh cách uống thuốc."
+        },
+        {
+          "q_cn": "那几种药应该怎么吃？",
+          "q_vn": "Những loại thuốc đó nên uống như thế nào?",
+          "a_cn": "有一种药每天睡前吃一次，其他几种每天饭后吃三次。",
+          "a_vn": "Có một loại thuốc mỗi ngày uống một lần trước khi ngủ, mấy loại khác mỗi ngày uống ba lần sau bữa ăn."
+        },
+        {
+          "q_cn": "除了吃药，医生还说什么最重要？",
+          "q_vn": "Ngoài uống thuốc, bác sĩ còn nói điều gì quan trọng nhất?",
+          "a_cn": "医生说最重要的是多休息。",
+          "a_vn": "Bác sĩ nói điều quan trọng nhất là nghỉ ngơi nhiều."
+        }
+      ]
+    }
+  ]
+}

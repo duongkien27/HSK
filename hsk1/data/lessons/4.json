@@ -1,0 +1,752 @@
+{
+  "vocab": [
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pos": "dgt.",
+      "vn": "có",
+      "examples": [
+        {
+          "cn": "我有一个哥哥。",
+          "pinyin": "Wǒ yǒu yí gè gēge.",
+          "vn": "Tôi có một anh trai."
+        },
+        {
+          "cn": "你有手机吗？",
+          "pinyin": "Nǐ yǒu shǒujī ma?",
+          "vn": "Bạn có điện thoại không?"
+        },
+        {
+          "cn": "家里有五口人。",
+          "pinyin": "Jiā li yǒu wǔ kǒu rén.",
+          "vn": "Nhà tôi có năm người."
+        }
+      ]
+    },
+    {
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "pos": "đt.",
+      "vn": "bao nhiêu",
+      "examples": [
+        {
+          "cn": "你家有多少人？",
+          "pinyin": "Nǐ jiā yǒu duōshao rén?",
+          "vn": "Nhà bạn có bao nhiêu người?"
+        },
+        {
+          "cn": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "vn": "Cái này bao nhiêu tiền?"
+        },
+        {
+          "cn": "你有多少个孩子？",
+          "pinyin": "Nǐ yǒu duōshao gè háizi?",
+          "vn": "Bạn có bao nhiêu đứa con?"
+        }
+      ]
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "pos": "lượng.",
+      "vn": "cái (lượng từ chung)",
+      "examples": [
+        {
+          "cn": "我有一个妹妹。",
+          "pinyin": "Wǒ yǒu yí gè mèimei.",
+          "vn": "Tôi có một em gái."
+        },
+        {
+          "cn": "他买了两个包子。",
+          "pinyin": "Tā mǎile liǎng gè bāozi.",
+          "vn": "Anh ấy mua hai cái bánh bao."
+        },
+        {
+          "cn": "这个人是谁？",
+          "pinyin": "Zhège rén shì shéi?",
+          "vn": "Người này là ai?"
+        }
+      ]
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "pos": "dt.",
+      "vn": "anh trai",
+      "examples": [
+        {
+          "cn": "我哥哥今年二十岁。",
+          "pinyin": "Wǒ gēge jīnnián èrshí suì.",
+          "vn": "Anh trai tôi năm nay hai mươi tuổi."
+        },
+        {
+          "cn": "我哥哥没有女儿。",
+          "pinyin": "Wǒ gēge méiyǒu nǚ'ér.",
+          "vn": "Anh trai tôi không có con gái."
+        },
+        {
+          "cn": "这是我哥哥。",
+          "pinyin": "Zhè shì wǒ gēge.",
+          "vn": "Đây là anh trai tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "pos": "trợ.",
+      "vn": "trợ từ ngữ khí dùng ở cuối câu nghi vấn",
+      "examples": [
+        {
+          "cn": "我很好，你呢？",
+          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "vn": "Tôi khỏe, còn bạn thì sao?"
+        },
+        {
+          "cn": "我爸爸在家，你爸爸呢？",
+          "pinyin": "Wǒ bàba zài jiā, nǐ bàba ne?",
+          "vn": "Bố tôi ở nhà, còn bố bạn thì sao?"
+        },
+        {
+          "cn": "我喜欢面条儿，你呢？",
+          "pinyin": "Wǒ xǐhuan miàntiáor, nǐ ne?",
+          "vn": "Tôi thích mì, còn bạn thì sao?"
+        }
+      ]
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "pos": "dgt.",
+      "vn": "không có",
+      "examples": [
+        {
+          "cn": "我没有哥哥。",
+          "pinyin": "Wǒ méiyǒu gēge.",
+          "vn": "Tôi không có anh trai."
+        },
+        {
+          "cn": "他今天没有电话。",
+          "pinyin": "Tā jīntiān méiyǒu diànhuà.",
+          "vn": "Hôm nay anh ấy không có cuộc gọi."
+        },
+        {
+          "cn": "家里没有牛奶了。",
+          "pinyin": "Jiā li méiyǒu niúnǎi le.",
+          "vn": "Nhà không còn sữa nữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "dt.",
+      "vn": "nhà, gia đình",
+      "examples": [
+        {
+          "cn": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "vn": "Nhà tôi có bốn người."
+        },
+        {
+          "cn": "你家在哪儿？",
+          "pinyin": "Nǐ jiā zài nǎr?",
+          "vn": "Nhà bạn ở đâu?"
+        },
+        {
+          "cn": "我今天在家休息。",
+          "pinyin": "Wǒ jīntiān zài jiā xiūxi.",
+          "vn": "Hôm nay tôi nghỉ ngơi ở nhà."
+        }
+      ]
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": "đt.",
+      "vn": "mấy",
+      "examples": [
+        {
+          "cn": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "vn": "Nhà bạn có mấy người?"
+        },
+        {
+          "cn": "今天几号？",
+          "pinyin": "Jīntiān jǐ hào?",
+          "vn": "Hôm nay là ngày mấy?"
+        },
+        {
+          "cn": "你有几个孩子？",
+          "pinyin": "Nǐ yǒu jǐ gè háizi?",
+          "vn": "Bạn có mấy đứa con?"
+        }
+      ]
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "pos": "lượng.",
+      "vn": "lượng từ dùng để đếm người trong gia đình, dao, v.v.",
+      "examples": [
+        {
+          "cn": "我家有三口人。",
+          "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+          "vn": "Nhà tôi có ba người."
+        },
+        {
+          "cn": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "vn": "Nhà bạn có mấy người?"
+        },
+        {
+          "cn": "他家有五口人。",
+          "pinyin": "Tā jiā yǒu wǔ kǒu rén.",
+          "vn": "Nhà anh ấy có năm người."
+        }
+      ]
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "pos": "dt.",
+      "vn": "bố",
+      "examples": [
+        {
+          "cn": "我爸爸今年五十岁。",
+          "pinyin": "Wǒ bàba jīnnián wǔshí suì.",
+          "vn": "Bố tôi năm nay năm mươi tuổi."
+        },
+        {
+          "cn": "爸爸在做饭。",
+          "pinyin": "Bàba zài zuò fàn.",
+          "vn": "Bố đang nấu cơm."
+        },
+        {
+          "cn": "我爸爸喜欢喝牛奶。",
+          "pinyin": "Wǒ bàba xǐhuan hē niúnǎi.",
+          "vn": "Bố tôi thích uống sữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "pos": "dt.",
+      "vn": "mẹ",
+      "examples": [
+        {
+          "cn": "我妈妈在家休息。",
+          "pinyin": "Wǒ māma zài jiā xiūxi.",
+          "vn": "Mẹ tôi ở nhà nghỉ ngơi."
+        },
+        {
+          "cn": "妈妈，我回来了。",
+          "pinyin": "Māma, wǒ huílái le.",
+          "vn": "Mẹ ơi, con về rồi."
+        },
+        {
+          "cn": "我妈妈会做饺子。",
+          "pinyin": "Wǒ māma huì zuò jiǎozi.",
+          "vn": "Mẹ tôi biết làm sủi cảo."
+        }
+      ]
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "pos": "dt.",
+      "vn": "em gái",
+      "examples": [
+        {
+          "cn": "我妹妹今年十岁。",
+          "pinyin": "Wǒ mèimei jīnnián shí suì.",
+          "vn": "Em gái tôi năm nay mười tuổi."
+        },
+        {
+          "cn": "我妹妹喜欢吃米饭。",
+          "pinyin": "Wǒ mèimei xǐhuan chī mǐfàn.",
+          "vn": "Em gái tôi thích ăn cơm."
+        },
+        {
+          "cn": "这是我妹妹。",
+          "pinyin": "Zhè shì wǒ mèimei.",
+          "vn": "Đây là em gái tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": "liên.",
+      "vn": "và",
+      "examples": [
+        {
+          "cn": "我和哥哥在家。",
+          "pinyin": "Wǒ hé gēge zài jiā.",
+          "vn": "Tôi và anh trai ở nhà."
+        },
+        {
+          "cn": "爸爸和妈妈去超市。",
+          "pinyin": "Bàba hé māma qù chāoshì.",
+          "vn": "Bố và mẹ đi siêu thị."
+        },
+        {
+          "cn": "我喜欢米饭和饺子。",
+          "pinyin": "Wǒ xǐhuan mǐfàn hé jiǎozi.",
+          "vn": "Tôi thích cơm và sủi cảo."
+        }
+      ]
+    },
+    {
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "pos": "dt.",
+      "vn": "con trai",
+      "examples": [
+        {
+          "cn": "我有一个儿子。",
+          "pinyin": "Wǒ yǒu yí gè érzi.",
+          "vn": "Tôi có một con trai."
+        },
+        {
+          "cn": "他儿子今年三岁。",
+          "pinyin": "Tā érzi jīnnián sān suì.",
+          "vn": "Con trai anh ấy năm nay ba tuổi."
+        },
+        {
+          "cn": "我儿子喜欢吃面条儿。",
+          "pinyin": "Wǒ érzi xǐhuan chī miàntiáor.",
+          "vn": "Con trai tôi thích ăn mì."
+        }
+      ]
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "pos": "dt.",
+      "vn": "con, con cái",
+      "examples": [
+        {
+          "cn": "你有孩子吗？",
+          "pinyin": "Nǐ yǒu háizi ma?",
+          "vn": "Bạn có con chưa?"
+        },
+        {
+          "cn": "我有两个孩子。",
+          "pinyin": "Wǒ yǒu liǎng gè háizi.",
+          "vn": "Tôi có hai đứa con."
+        },
+        {
+          "cn": "这个孩子真好看。",
+          "pinyin": "Zhège háizi zhēn hǎokàn.",
+          "vn": "Đứa trẻ này thật dễ thương."
+        }
+      ]
+    },
+    {
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "pos": "dt.",
+      "vn": "con gái",
+      "examples": [
+        {
+          "cn": "我有一个女儿。",
+          "pinyin": "Wǒ yǒu yí gè nǚ'ér.",
+          "vn": "Tôi có một con gái."
+        },
+        {
+          "cn": "他女儿今年八岁。",
+          "pinyin": "Tā nǚ'ér jīnnián bā suì.",
+          "vn": "Con gái anh ấy năm nay tám tuổi."
+        },
+        {
+          "cn": "我女儿真好看。",
+          "pinyin": "Wǒ nǚ'ér zhēn hǎokàn.",
+          "vn": "Con gái tôi thật xinh."
+        }
+      ]
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "pos": "lượng.",
+      "vn": "tuổi",
+      "examples": [
+        {
+          "cn": "我今年二十岁。",
+          "pinyin": "Wǒ jīnnián èrshí suì.",
+          "vn": "Năm nay tôi hai mươi tuổi."
+        },
+        {
+          "cn": "你今年多大岁数？",
+          "pinyin": "Nǐ jīnnián duō dà suìshu?",
+          "vn": "Năm nay bạn bao nhiêu tuổi?"
+        },
+        {
+          "cn": "他儿子五岁了。",
+          "pinyin": "Tā érzi wǔ suì le.",
+          "vn": "Con trai anh ấy năm tuổi rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "pos": "đt.",
+      "vn": "anh ấy, nó, cậu ấy",
+      "examples": [
+        {
+          "cn": "他是我哥哥。",
+          "pinyin": "Tā shì wǒ gēge.",
+          "vn": "Anh ấy là anh trai tôi."
+        },
+        {
+          "cn": "他今年三十岁。",
+          "pinyin": "Tā jīnnián sānshí suì.",
+          "vn": "Năm nay anh ấy ba mươi tuổi."
+        },
+        {
+          "cn": "他没有手机。",
+          "pinyin": "Tā méiyǒu shǒujī.",
+          "vn": "Anh ấy không có điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "pos": "dt.",
+      "vn": "năm nay",
+      "examples": [
+        {
+          "cn": "我今年二十五岁。",
+          "pinyin": "Wǒ jīnnián èrshíwǔ suì.",
+          "vn": "Năm nay tôi hai mươi lăm tuổi."
+        },
+        {
+          "cn": "他今年去中国。",
+          "pinyin": "Tā jīnnián qù Zhōngguó.",
+          "vn": "Năm nay anh ấy đi Trung Quốc."
+        },
+        {
+          "cn": "今年我家有一个新孩子。",
+          "pinyin": "Jīnnián wǒ jiā yǒu yí gè xīn háizi.",
+          "vn": "Năm nay nhà tôi có thêm một em bé mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pos": "đt.",
+      "vn": "bao nhiêu, đến mức nào (dùng hỏi về mức độ)",
+      "examples": [
+        {
+          "cn": "你今年多大？",
+          "pinyin": "Nǐ jīnnián duō dà?",
+          "vn": "Năm nay bạn bao nhiêu tuổi?"
+        },
+        {
+          "cn": "你儿子多大了？",
+          "pinyin": "Nǐ érzi duō dà le?",
+          "vn": "Con trai bạn bao nhiêu tuổi rồi?"
+        },
+        {
+          "cn": "你爸爸多大年纪？",
+          "pinyin": "Nǐ bàba duō dà niánjì?",
+          "vn": "Bố bạn bao nhiêu tuổi rồi?"
+        }
+      ]
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pos": "tt.",
+      "vn": "(tuổi) lớn, nhiều",
+      "examples": [
+        {
+          "cn": "我哥哥比我大。",
+          "pinyin": "Wǒ gēge bǐ wǒ dà.",
+          "vn": "Anh trai tôi lớn tuổi hơn tôi."
+        },
+        {
+          "cn": "你多大了？",
+          "pinyin": "Nǐ duō dà le?",
+          "vn": "Bạn bao nhiêu tuổi rồi?"
+        },
+        {
+          "cn": "他儿子很大了。",
+          "pinyin": "Tā érzi hěn dà le.",
+          "vn": "Con trai anh ấy đã lớn rồi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "\"有\"字句（1） \"Có\" Sentence (1)",
+      "explanation_vn": "\"有\" trong bài này biểu thị sự sở hữu, hình thức phủ định là \"没/没有\". Lưu ý: phủ định của 有 luôn dùng 没/没有, không bao giờ dùng 不. Câu phủ định với 没/没有 thường bỏ số lượng phía sau (我没有姐姐, không nói tôi không có một chị gái). Hỏi số lượng: dùng 几 (số nhỏ, thường dưới 10) hoặc 多少 (số lớn): 你有几个哥哥？她有多少个学生？",
+      "examples": [
+        {
+          "cn": "她有二十个学生。",
+          "pinyin": "Tā yǒu èrshí gè xuésheng.",
+          "vn": "Cô ấy có hai mươi học sinh."
+        },
+        {
+          "cn": "她有一个姐姐。",
+          "pinyin": "Tā yǒu yí gè jiějie.",
+          "vn": "Cô ấy có một chị gái."
+        },
+        {
+          "cn": "我没/没有姐姐。",
+          "pinyin": "Wǒ méi/méiyǒu jiějie.",
+          "vn": "Tôi không có chị gái."
+        }
+      ]
+    },
+    {
+      "title": "数字的表达 Expression of Numbers",
+      "explanation_vn": "Trong tiếng Hán, số có hai cách viết: chữ số Ả Rập và chữ Hán, ví dụ \"1\" và \"一\". Với số \"2\", khi dùng làm số thứ tự (như \"第二\") thì đọc là \"二 (èr)\", còn khi đứng trước lượng từ thì đọc là \"两 (liǎng)\". Quy tắc đọc số: 11-19 = 十 + số đơn vị (十一, 十九); 20-99 = số chục + 十 + số đơn vị (二十二, 九十九); từ 100 trở lên, nếu có \"0\" ở giữa thì đọc 零 (208 = 二百零八). 10 đứng một mình không cần 一 (十), nhưng 100 và 1000 luôn phải có 一 ở trước (一百, 一千). Cẩn thận: 二百八 = 280 (bỏ một hàng), còn 208 phải đọc đủ là 二百零八.",
+      "examples": [
+        {
+          "cn": "十二",
+          "pinyin": "shí'èr",
+          "vn": "12"
+        },
+        {
+          "cn": "二十二",
+          "pinyin": "èrshí'èr",
+          "vn": "22"
+        },
+        {
+          "cn": "一百二十二",
+          "pinyin": "yìbǎi èrshí'èr",
+          "vn": "122"
+        },
+        {
+          "cn": "两个人",
+          "pinyin": "liǎng gè rén",
+          "vn": "hai người"
+        },
+        {
+          "cn": "两口人",
+          "pinyin": "liǎng kǒu rén",
+          "vn": "hai người (trong gia đình)"
+        },
+        {
+          "cn": "两本书",
+          "pinyin": "liǎng běn shū",
+          "vn": "hai quyển sách"
+        }
+      ]
+    },
+    {
+      "title": "语气助词\"呢\"（1） Modal Particle \"呢\" (1)",
+      "explanation_vn": "\"呢\" trong bài này đặt ở cuối câu, biểu thị nghi vấn, hỏi về tình huống đã được nhắc đến ở trên. Cấu trúc cơ bản: A……, B呢？ Phân biệt với 吗 (Bài 3): 吗 hỏi \"có hay không\" và chờ câu trả lời mới; còn 呢 ở đây hỏi \"còn B thì sao?\" dựa trên thông tin A vừa nói, người nghe trả lời bằng chính thông tin của họ chứ không trả lời đối/不.",
+      "examples": [
+        {
+          "cn": "我有两个哥哥，你呢？",
+          "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+          "vn": "Tôi có hai anh trai, còn bạn thì sao?"
+        },
+        {
+          "cn": "我叫白家月，你呢？",
+          "pinyin": "Wǒ jiào Bái Jiāyuè, nǐ ne?",
+          "vn": "Tôi tên là Bạch Gia Nguyệt, còn bạn?"
+        },
+        {
+          "cn": "我是中国人，你呢？",
+          "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne?",
+          "vn": "Tôi là người Trung Quốc, còn bạn?"
+        }
+      ]
+    },
+    {
+      "title": "名量词和名量结构 Nominal Measure Words and [Num+M+(N)] Structure",
+      "explanation_vn": "Khi biểu đạt số lượng, số từ trong tiếng Hán thường phải đi kèm với lượng từ. Bài này học các danh lượng từ chỉ số lượng người hoặc vật như \"口, 个\", cùng với cấu trúc [Số từ + Lượng từ + (Danh từ)] như \"四口人, 两个哥哥\". Lưu ý: 口 chỉ dùng để đếm người TRONG GIA ĐÌNH (你家有几口人？), còn đếm người/vật nói chung thì dùng 个 (二十个学生, không dùng 口). Nếu đã rõ đang nói về cái gì, có thể bỏ danh từ phía sau: 我有两个。(nghĩa là \"tôi có hai cái/người đó\").",
+      "examples": [
+        {
+          "cn": "四口",
+          "pinyin": "sì kǒu",
+          "vn": "bốn người (trong gia đình)"
+        },
+        {
+          "cn": "四口人",
+          "pinyin": "sì kǒu rén",
+          "vn": "bốn người trong gia đình"
+        },
+        {
+          "cn": "两个",
+          "pinyin": "liǎng gè",
+          "vn": "hai (cái/người)"
+        },
+        {
+          "cn": "两个学生",
+          "pinyin": "liǎng gè xuésheng",
+          "vn": "hai học sinh"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "一飞忙吗？",
+          "pinyin": "Yīfēi máng ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "她很忙。",
+          "pinyin": "Tā hěn máng."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "她有多少个学生？",
+          "pinyin": "Tā yǒu duōshao gè xuésheng?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "她有二十个学生。",
+          "pinyin": "Tā yǒu èrshí gè xuésheng."
+        }
+      ],
+      "translation_vn": "Lưu Minh: Nhất Phi có bận không?\nVương Nhất Tuyết: Chị ấy rất bận.\nLưu Minh: Chị ấy có bao nhiêu học sinh?\nVương Nhất Tuyết: Chị ấy có hai mươi học sinh.",
+      "audio_dialogue": "4-1.mp3",
+      "audio_vocab": "4-2.mp3",
+      "questions": [
+        {
+          "q_cn": "一飞忙吗？",
+          "q_vn": "Nhất Phi có bận không?",
+          "a_cn": "她很忙。",
+          "a_vn": "Chị ấy rất bận."
+        },
+        {
+          "q_cn": "一飞有多少个学生？",
+          "q_vn": "Nhất Phi có bao nhiêu học sinh?",
+          "a_cn": "她有二十个学生。",
+          "a_vn": "Chị ấy có hai mươi học sinh."
+        },
+        {
+          "q_cn": "谁有二十个学生？",
+          "q_vn": "Ai có hai mươi học sinh?",
+          "a_cn": "一飞有二十个学生。",
+          "a_vn": "Nhất Phi có hai mươi học sinh."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "我有两个哥哥，你呢？",
+          "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我没有哥哥。",
+          "pinyin": "Wǒ méiyǒu gēge."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?"
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "我家有四口人，爸爸、妈妈、妹妹和我。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Tôi có hai anh trai, còn bạn?\nDương Đồng Lạc: Tôi không có anh trai.\nVương Nhất Tuyết: Nhà bạn có mấy người?\nDương Đồng Lạc: Nhà tôi có bốn người: bố, mẹ, em gái và tôi.",
+      "audio_dialogue": "4-3.mp3",
+      "audio_vocab": "4-4.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪有几个哥哥？",
+          "q_vn": "Vương Nhất Tuyết có mấy anh trai?",
+          "a_cn": "她有两个哥哥。",
+          "a_vn": "Chị ấy có hai anh trai."
+        },
+        {
+          "q_cn": "杨同乐有哥哥吗？",
+          "q_vn": "Dương Đồng Lạc có anh trai không?",
+          "a_cn": "他没有哥哥。",
+          "a_vn": "Anh ấy không có anh trai."
+        },
+        {
+          "q_cn": "杨同乐家有几口人？",
+          "q_vn": "Nhà Dương Đồng Lạc có mấy người?",
+          "a_cn": "他家有四口人：爸爸、妈妈、妹妹和他。",
+          "a_vn": "Nhà anh ấy có bốn người: bố, mẹ, em gái và anh ấy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "杨同乐",
+          "cn": "这是您儿子吗？",
+          "pinyin": "Zhè shì nín érzi ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "是的。我有两个孩子，一个儿子，一个女儿。",
+          "pinyin": "Shì de. Wǒ yǒu liǎng gè háizi, yí gè érzi, yí gè nǚ'ér."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "您儿子几岁？",
+          "pinyin": "Nín érzi jǐ suì?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "他今年五岁。",
+          "pinyin": "Tā jīnnián wǔ suì."
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "您女儿多大？",
+          "pinyin": "Nín nǚ'ér duō dà?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "她今年十二。",
+          "pinyin": "Tā jīnnián shí'èr."
+        }
+      ],
+      "translation_vn": "Dương Đồng Lạc: Đây là con trai của chị ạ?\nVương Nhất Tuyết: Đúng vậy. Tôi có hai con, một con trai, một con gái.\nDương Đồng Lạc: Con trai chị mấy tuổi rồi?\nVương Nhất Tuyết: Cháu năm nay năm tuổi.\nDương Đồng Lạc: Con gái chị bao nhiêu tuổi rồi?\nVương Nhất Tuyết: Cháu năm nay mười hai tuổi.",
+      "audio_dialogue": "4-5.mp3",
+      "audio_vocab": "4-6.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪有几个孩子？",
+          "q_vn": "Vương Nhất Tuyết có mấy con?",
+          "a_cn": "她有两个孩子，一个儿子，一个女儿。",
+          "a_vn": "Chị ấy có hai con, một con trai, một con gái."
+        },
+        {
+          "q_cn": "她儿子今年几岁？",
+          "q_vn": "Con trai chị ấy năm nay mấy tuổi?",
+          "a_cn": "他今年五岁。",
+          "a_vn": "Năm nay cháu năm tuổi."
+        },
+        {
+          "q_cn": "她女儿今年多大？",
+          "q_vn": "Con gái chị ấy năm nay bao nhiêu tuổi?",
+          "a_cn": "她今年十二岁。",
+          "a_vn": "Năm nay cháu mười hai tuổi."
+        }
+      ]
+    }
+  ]
+}

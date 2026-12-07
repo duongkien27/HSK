@@ -1,0 +1,578 @@
+{
+  "vocab": [
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": "đgt.",
+      "vn": "đứng",
+      "examples": [
+        {
+          "cn": "请站起来。",
+          "pinyin": "Qǐng zhàn qǐlai.",
+          "vn": "Mời đứng lên."
+        },
+        {
+          "cn": "他站在门口等我。",
+          "pinyin": "Tā zhàn zài ménkǒu děng wǒ.",
+          "vn": "Anh ấy đứng ở cửa đợi tôi."
+        },
+        {
+          "cn": "别站着,坐下休息吧。",
+          "pinyin": "Bié zhànzhe, zuòxià xiūxi ba.",
+          "vn": "Đừng đứng nữa, ngồi xuống nghỉ đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "pos": "dt./đgt./lượng.",
+      "vn": "túi, gói, bao",
+      "examples": [
+        {
+          "cn": "我买了一个包。",
+          "pinyin": "Wǒ mǎile yí gè bāo.",
+          "vn": "Tôi đã mua một cái túi."
+        },
+        {
+          "cn": "妈妈在包饺子。",
+          "pinyin": "Māma zài bāo jiǎozi.",
+          "vn": "Mẹ đang gói sủi cảo."
+        },
+        {
+          "cn": "我要一包糖。",
+          "pinyin": "Wǒ yào yì bāo táng.",
+          "vn": "Tôi muốn một gói kẹo."
+        }
+      ]
+    },
+    {
+      "hanzi": "过年",
+      "pinyin": "guònián",
+      "pos": "đgt.",
+      "vn": "đón Tết, ăn Tết",
+      "examples": [
+        {
+          "cn": "我们回家过年。",
+          "pinyin": "Wǒmen huí jiā guònián.",
+          "vn": "Chúng tôi về nhà đón Tết."
+        },
+        {
+          "cn": "过年的时候很热闹。",
+          "pinyin": "Guònián de shíhou hěn rènao.",
+          "vn": "Lúc đón Tết rất nhộn nhịp."
+        },
+        {
+          "cn": "你今年在哪儿过年?",
+          "pinyin": "Nǐ jīnnián zài nǎr guònián?",
+          "vn": "Năm nay bạn đón Tết ở đâu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "没意思",
+      "pinyin": "méi yìsi",
+      "pos": "",
+      "vn": "vô vị, chán",
+      "examples": [
+        {
+          "cn": "这个电影真没意思。",
+          "pinyin": "Zhège diànyǐng zhēn méi yìsi.",
+          "vn": "Bộ phim này thật chán."
+        },
+        {
+          "cn": "一个人在家没意思。",
+          "pinyin": "Yí gè rén zài jiā méi yìsi.",
+          "vn": "Ở nhà một mình thật buồn chán."
+        },
+        {
+          "cn": "他觉得这本书没意思。",
+          "pinyin": "Tā juéde zhè běn shū méi yìsi.",
+          "vn": "Anh ấy thấy quyển sách này vô vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "pos": "lượng.",
+      "vn": "người (cách gọi lịch sự)",
+      "examples": [
+        {
+          "cn": "这位是我的老师。",
+          "pinyin": "Zhè wèi shì wǒ de lǎoshī.",
+          "vn": "Vị này là thầy giáo của tôi."
+        },
+        {
+          "cn": "请问几位?",
+          "pinyin": "Qǐngwèn jǐ wèi?",
+          "vn": "Xin hỏi mấy vị ạ?"
+        },
+        {
+          "cn": "那位先生是谁?",
+          "pinyin": "Nà wèi xiānsheng shì shéi?",
+          "vn": "Vị tiên sinh đó là ai?"
+        }
+      ]
+    },
+    {
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "pos": "dt.",
+      "vn": "phía trước",
+      "examples": [
+        {
+          "cn": "前面有一个公园。",
+          "pinyin": "Qiánmiàn yǒu yí gè gōngyuán.",
+          "vn": "Phía trước có một công viên."
+        },
+        {
+          "cn": "他走在我前面。",
+          "pinyin": "Tā zǒu zài wǒ qiánmiàn.",
+          "vn": "Anh ấy đi ở phía trước tôi."
+        },
+        {
+          "cn": "请往前面走。",
+          "pinyin": "Qǐng wǎng qiánmiàn zǒu.",
+          "vn": "Mời đi về phía trước."
+        }
+      ]
+    },
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "pos": "dt.",
+      "vn": "nhà, ngôi nhà, căn hộ",
+      "examples": [
+        {
+          "cn": "这是我们的新房子。",
+          "pinyin": "Zhè shì wǒmen de xīn fángzi.",
+          "vn": "Đây là ngôi nhà mới của chúng tôi."
+        },
+        {
+          "cn": "他们买了一套房子。",
+          "pinyin": "Tāmen mǎile yí tào fángzi.",
+          "vn": "Họ đã mua một căn nhà."
+        },
+        {
+          "cn": "这个房子很大。",
+          "pinyin": "Zhège fángzi hěn dà.",
+          "vn": "Ngôi nhà này rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "pos": "dt.",
+      "vn": "đứa trẻ, trẻ con",
+      "examples": [
+        {
+          "cn": "那个小孩儿在哭。",
+          "pinyin": "Nàge xiǎoháir zài kū.",
+          "vn": "Đứa trẻ đó đang khóc."
+        },
+        {
+          "cn": "小孩儿都喜欢吃糖。",
+          "pinyin": "Xiǎoháir dōu xǐhuan chī táng.",
+          "vn": "Trẻ con đều thích ăn kẹo."
+        },
+        {
+          "cn": "公园里有很多小孩儿在玩儿。",
+          "pinyin": "Gōngyuán lǐ yǒu hěn duō xiǎoháir zài wánr.",
+          "vn": "Trong công viên có nhiều trẻ con đang chơi."
+        }
+      ]
+    },
+    {
+      "hanzi": "女孩儿",
+      "pinyin": "nǚháir",
+      "pos": "dt.",
+      "vn": "bé gái, cô bé",
+      "examples": [
+        {
+          "cn": "那个女孩儿很漂亮。",
+          "pinyin": "Nàge nǚháir hěn piàoliang.",
+          "vn": "Cô bé đó rất xinh."
+        },
+        {
+          "cn": "这个女孩儿是我妹妹。",
+          "pinyin": "Zhège nǚháir shì wǒ mèimei.",
+          "vn": "Cô bé này là em gái tôi."
+        },
+        {
+          "cn": "女孩儿们在跳舞。",
+          "pinyin": "Nǚháirmen zài tiàowǔ.",
+          "vn": "Các cô bé đang nhảy múa."
+        }
+      ]
+    },
+    {
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "pos": "đgt.",
+      "vn": "họ",
+      "examples": [
+        {
+          "cn": "我姓王。",
+          "pinyin": "Wǒ xìng Wáng.",
+          "vn": "Tôi họ Vương."
+        },
+        {
+          "cn": "您贵姓?",
+          "pinyin": "Nín guìxìng?",
+          "vn": "Xin hỏi quý danh ngài họ gì?"
+        },
+        {
+          "cn": "他姓什么?",
+          "pinyin": "Tā xìng shénme?",
+          "vn": "Anh ấy họ gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "pos": "dt.",
+      "vn": "mắt",
+      "examples": [
+        {
+          "cn": "她的眼睛很漂亮。",
+          "pinyin": "Tā de yǎnjing hěn piàoliang.",
+          "vn": "Mắt cô ấy rất đẹp."
+        },
+        {
+          "cn": "我的眼睛有点儿疼。",
+          "pinyin": "Wǒ de yǎnjing yǒudiǎnr téng.",
+          "vn": "Mắt tôi hơi đau."
+        },
+        {
+          "cn": "闭上眼睛休息一下。",
+          "pinyin": "Bì shàng yǎnjing xiūxi yíxià.",
+          "vn": "Nhắm mắt lại nghỉ một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "pos": "đgt.",
+      "vn": "nhảy múa, khiêu vũ",
+      "examples": [
+        {
+          "cn": "她跳舞跳得很好。",
+          "pinyin": "Tā tiàowǔ tiào de hěn hǎo.",
+          "vn": "Cô ấy nhảy múa rất giỏi."
+        },
+        {
+          "cn": "我们周末去跳舞吧。",
+          "pinyin": "Wǒmen zhōumò qù tiàowǔ ba.",
+          "vn": "Cuối tuần chúng ta đi nhảy múa đi."
+        },
+        {
+          "cn": "他不会跳舞。",
+          "pinyin": "Tā bú huì tiàowǔ.",
+          "vn": "Anh ấy không biết nhảy múa."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "存现句 (2) Câu tồn hiện (2)",
+      "explanation_vn": "Trợ từ động thái \"着\" đặt sau động từ có thể tạo thành câu tồn hiện, phía trước động từ là cụm từ chỉ nơi chốn, phía sau thường là người hoặc sự vật không xác định. Cấu trúc cơ bản: Từ/cụm từ chỉ nơi chốn + động từ + 着 + người/sự vật. Phân biệt: \"楼下有一个人\" (câu 有, chỉ đơn thuần là \"có\") khác với \"楼下站着一个人\" (câu tồn hiện với 着, vừa nói có người vừa miêu tả thêm tư thế/trạng thái của người đó là \"đang đứng\").",
+      "examples": [
+        {
+          "cn": "你家楼下站着一个人。",
+          "pinyin": "Nǐ jiā lóu xià zhànzhe yí ge rén.",
+          "vn": "Dưới nhà bạn có một người đang đứng."
+        },
+        {
+          "cn": "爸爸手里拿着一杯咖啡。",
+          "pinyin": "Bàba shǒu lǐ názhe yì bēi kāfēi.",
+          "vn": "Trên tay bố đang cầm một cốc cà phê."
+        },
+        {
+          "cn": "我们教室里坐着不少学生。",
+          "pinyin": "Wǒmen jiàoshì lǐ zuòzhe bùshǎo xuésheng.",
+          "vn": "Trong phòng học của chúng tôi có khá nhiều học sinh đang ngồi."
+        }
+      ]
+    },
+    {
+      "title": "程度副词\"多\" Phó từ chỉ mức độ \"多\"",
+      "explanation_vn": "\"多\" dùng trong câu cảm thán để biểu thị mức độ rất cao. Lưu ý: \"多\" trong câu cảm thán có nghĩa gần với \"太……了\" nhưng giàu cảm xúc hơn, hay dùng để rủ rê, khen ngợi hoặc tiếc nuối; không thêm 很/非常 trước \"多\", và câu thường kết thúc bằng \"啊\".",
+      "examples": [
+        {
+          "cn": "你一个人在这儿多没意思啊！",
+          "pinyin": "Nǐ yí gè rén zài zhèr duō méi yìsi a!",
+          "vn": "Bạn ở đây một mình thì buồn biết bao!"
+        },
+        {
+          "cn": "我们一起去多好啊！",
+          "pinyin": "Wǒmen yìqǐ qù duō hǎo a!",
+          "vn": "Chúng mình cùng đi thì hay biết mấy!"
+        },
+        {
+          "cn": "多好看啊！买这件吧。",
+          "pinyin": "Duō hǎokàn a! Mǎi zhè jiàn ba.",
+          "vn": "Đẹp quá đi! Mua cái này đi."
+        }
+      ]
+    },
+    {
+      "title": "复合趋向补语 Bổ ngữ xu hướng kép",
+      "explanation_vn": "\"上\", \"下\", \"进\", \"出\", \"回\", \"过\" kết hợp với \"来/去\" và cụm từ \"起来\" đều đặt sau động từ để tạo thành bổ ngữ xu hướng kép, biểu thị phương hướng của động tác. Khi động từ mang tân ngữ, có hai trường hợp: (1) tân ngữ là danh từ chỉ địa điểm, đặt trước \"来/去\"; (2) tân ngữ là danh từ chỉ sự vật, đặt trước hoặc sau \"来/去\" đều được. Lưu ý: khi có tân ngữ chỉ nơi chốn, nơi chốn luôn chen vào giữa động từ xu hướng thứ nhất và \"来/去\" (走出教室去); tân ngữ chỉ sự vật thì đứng trước hoặc sau \"来/去\" đều được. Riêng \"起来\" không có dạng \"起去\".",
+      "examples": [
+        {
+          "cn": "她经常跑上来找我玩。",
+          "pinyin": "Tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+          "vn": "Cô bé thường chạy lên tìm tôi chơi."
+        },
+        {
+          "cn": "楼不高，我们走上去吧。",
+          "pinyin": "Lóu bù gāo, wǒmen zǒu shàngqù ba.",
+          "vn": "Nhà không cao, chúng ta đi bộ lên đi."
+        },
+        {
+          "cn": "一听到老师叫他的名字，他就站起来了。",
+          "pinyin": "Yì tīngdào lǎoshī jiào tā de míngzi, tā jiù zhàn qǐlái le.",
+          "vn": "Vừa nghe thầy gọi tên, cậu ấy đứng dậy ngay."
+        },
+        {
+          "cn": "同学们都走进教室去了。",
+          "pinyin": "Tóngxuémen dōu zǒujìn jiàoshì qù le.",
+          "vn": "Các bạn đều đi vào lớp rồi."
+        },
+        {
+          "cn": "妈妈让我买回一些菜来。",
+          "pinyin": "Māma ràng wǒ mǎihuí yìxiē cài lái.",
+          "vn": "Mẹ bảo tôi mua ít rau về."
+        },
+        {
+          "cn": "白家月从书包里拿出来一个漂亮的本子。",
+          "pinyin": "Bái Jiāyuè cóng shūbāo lǐ náchūlái yí ge piàoliang de běnzi.",
+          "vn": "Bạch Gia Nguyệt lấy từ trong cặp ra một cuốn vở đẹp."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Lý Văn",
+          "cn": "王老师，你家楼下站着一个人。",
+          "pinyin": "Wáng lǎoshī, nǐ jiā lóu xià zhànzhe yí ge rén."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "我家楼下？我看看。",
+          "pinyin": "Wǒ jiā lóu xià? Wǒ kànkan."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "那个人穿着黑色的裤子，手里还拿着一个黑色的包。",
+          "pinyin": "Nàge rén chuānzhe hēisè de kùzi, shǒu lǐ hái názhe yí ge hēisè de bāo."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "我看见那个人了，他是我男朋友。",
+          "pinyin": "Wǒ kànjiàn nàge rén le, tā shì wǒ nánpéngyou."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "那我们快过去吧。",
+          "pinyin": "Nà wǒmen kuài guòqù ba."
+        }
+      ],
+      "translation_vn": "Lý Văn: Cô Vương ơi, ở dưới tầng nhà cô có một người đang đứng kia. Vương Nhất Phi: Dưới tầng nhà cô á? Để cô xem nào. Lý Văn: Người đó mặc chiếc quần màu đen, trên tay còn đang cầm một chiếc túi màu đen nữa. Vương Nhất Phi: Cô nhìn thấy người đó rồi, anh ấy là bạn trai của cô. Lý Văn: Vậy chúng ta mau qua đó đi.",
+      "audio_dialogue": "14-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "14-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "楼下站着的那个人穿着什么颜色的裤子？",
+          "q_vn": "Người đứng dưới tầng nhà mặc quần màu gì?",
+          "a_cn": "他穿着黑色的裤子。",
+          "a_vn": "Anh ấy mặc chiếc quần màu đen."
+        },
+        {
+          "q_cn": "那个人手里拿着什么？",
+          "q_vn": "Người đó trên tay cầm cái gì?",
+          "a_cn": "他手里拿着一个黑色的包。",
+          "a_vn": "Trên tay anh ấy cầm một chiếc túi màu đen."
+        },
+        {
+          "q_cn": "楼下站着的那个人是谁？",
+          "q_vn": "Người đứng dưới tầng nhà là ai?",
+          "a_cn": "他是王老师的男朋友。",
+          "a_vn": "Anh ấy là bạn trai của cô Vương."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "同乐，真是你啊！上次打电话，你说有时间过来看我，没想到这么快就来了。",
+          "pinyin": "Tóngyuè, zhēn shì nǐ a! Shàng cì dǎ diànhuà, nǐ shuō yǒu shíjiān guòlái kàn wǒ, méi xiǎngdào zhème kuài jiù lái le."
+        },
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了。",
+          "pinyin": "Jiù yào guònián le, nǐ yí gè rén zài zhèr duō méi yìsi a, suǒyǐ wǒ jiù zǎozǎo guòlái le."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "你能来，我太高兴了！",
+          "pinyin": "Nǐ néng lái, wǒ tài gāoxìng le!"
+        },
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "一飞，你旁边这位是？",
+          "pinyin": "Yīfēi, nǐ pángbiān zhè wèi shì?"
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "同乐，这是李文，他在我们学校学医。李文，这是我男朋友杨同乐。",
+          "pinyin": "Tóngyuè, zhè shì Lǐ Wén, tā zài wǒmen xuéxiào xué yī. Lǐ Wén, zhè shì wǒ nánpéngyou Yáng Tóngyuè."
+        },
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "李文，很高兴认识你！",
+          "pinyin": "Lǐ Wén, hěn gāoxìng rènshi nǐ!"
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "认识你我也很高兴！我家就在前面那个楼，有时间来玩。",
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng! Wǒ jiā jiù zài qiánmiàn nàge lóu, yǒu shíjiān lái wán."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Đồng Lạc, đúng là anh rồi! Lần trước gọi điện, anh nói lúc nào rảnh sẽ đến thăm em, không ngờ anh lại đến nhanh thế này! Dương Đồng Lạc: Sắp đến Tết rồi, em ở đây một mình thì thật vô vị, nên anh đến sớm một chút. Vương Nhất Phi: Anh đến được em vui quá! Dương Đồng Lạc: Nhất Phi, bạn bên cạnh em là ai vậy? Vương Nhất Phi: Đồng Lạc ơi, đây là Lý Văn, em ấy học ngành y ở trường em. Lý Văn, đây là bạn trai của em, anh Dương Đồng Lạc. Dương Đồng Lạc: Chào Lý Văn, rất vui được làm quen với em! Lý Văn: Em cũng rất vui được quen biết anh! Nhà em ở ngay toà nhà phía trước kia, lúc nào rảnh anh qua chơi nhé.",
+      "audio_dialogue": "14-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "14-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "杨同乐为什么这么早就来看王一飞？",
+          "q_vn": "Vì sao Dương Đồng Lạc đến thăm Vương Nhất Phi sớm như vậy?",
+          "a_cn": "因为就要过年了，他觉得一飞一个人在那儿多没意思，所以早早过来了。",
+          "a_vn": "Vì sắp đến Tết rồi, anh thấy Nhất Phi ở đó một mình thật vô vị, nên anh đến sớm."
+        },
+        {
+          "q_cn": "李文在学校学什么？",
+          "q_vn": "Lý Văn học ngành gì ở trường?",
+          "a_cn": "李文在学校学医。",
+          "a_vn": "Lý Văn học ngành y ở trường."
+        },
+        {
+          "q_cn": "李文的家在哪儿？",
+          "q_vn": "Nhà của Lý Văn ở đâu?",
+          "a_cn": "李文家就在前面那个楼。",
+          "a_vn": "Nhà Lý Văn ở ngay toà nhà phía trước."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "一飞，你住的房子真不错，很大，离学校也不远。",
+          "pinyin": "Yīfēi, nǐ zhù de fángzi zhēn búcuò, hěn dà, lí xuéxiào yě bù yuǎn."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "是啊！我楼下还住着一家中国人，他们人很好。",
+          "pinyin": "Shì a! Wǒ lóu xià hái zhùzhe yì jiā Zhōngguórén, tāmen rén hěn hǎo."
+        },
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "这样你有事情就可以找他们帮忙。",
+          "pinyin": "Zhèyàng nǐ yǒu shìqing jiù kěyǐ zhǎo tāmen bāngmáng."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "对，我也帮他们家的小孩儿学中文。",
+          "pinyin": "Duì, wǒ yě bāng tāmen jiā de xiǎoháir xué Zhōngwén."
+        },
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "我记得你跟我说过，是个女孩儿，学得也很好。",
+          "pinyin": "Wǒ jìde nǐ gēn wǒ shuōguo, shì ge nǚháir, xué de yě hěn hǎo."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "没错，她经常跑上来我这儿玩。",
+          "pinyin": "Méi cuò, tā jīngcháng pǎo shànglái wǒ zhèr wán."
+        },
+        {
+          "speaker": "Dương Đồng Lạc",
+          "cn": "你问问他们什么时候有时间，我请他们吃个饭。",
+          "pinyin": "Nǐ wènwen tāmen shénme shíhou yǒu shíjiān, wǒ qǐng tāmen chī ge fàn."
+        }
+      ],
+      "translation_vn": "Dương Đồng Lạc: Nhất Phi, căn hộ em ở thật đẹp, rộng rãi, lại không xa trường học. Vương Nhất Phi: Vâng ạ! Dưới tầng nhà em còn có một gia đình người Trung Quốc sinh sống, họ rất tốt bụng. Dương Đồng Lạc: Như vậy thì khi em có việc gì có thể nhờ họ giúp đỡ. Vương Nhất Phi: Đúng vậy, em cũng đang giúp con họ học tiếng Trung Quốc. Dương Đồng Lạc: Anh nhớ em đã từng kể với anh rồi, là một bé gái, học cũng rất giỏi. Vương Nhất Phi: Vâng, con bé thường xuyên lên đây chơi với em. Dương Đồng Lạc: Em hỏi xem khi nào họ rảnh, anh muốn mời họ ăn một bữa cơm.",
+      "audio_dialogue": "14-5.mp3",
+      "audio_vocab": "14-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "一飞楼下住着一家什么人？",
+          "q_vn": "Dưới tầng nhà của Nhất Phi có một gia đình người như thế nào sinh sống?",
+          "a_cn": "一飞楼下住着一家中国人，他们人很好。",
+          "a_vn": "Dưới tầng nhà Nhất Phi có một gia đình người Trung Quốc sinh sống, họ rất tốt bụng."
+        },
+        {
+          "q_cn": "一飞在帮那家人做什么？",
+          "q_vn": "Nhất Phi đang giúp gia đình đó việc gì?",
+          "a_cn": "一飞在帮他们家的小孩儿学中文。",
+          "a_vn": "Nhất Phi đang giúp con của gia đình đó học tiếng Trung Quốc."
+        },
+        {
+          "q_cn": "杨同乐想请那家人做什么？",
+          "q_vn": "Dương Đồng Lạc muốn mời gia đình đó làm gì?",
+          "a_cn": "他想请他们吃个饭。",
+          "a_vn": "Anh ấy muốn mời họ ăn một bữa cơm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我男朋友姓杨，叫杨同乐。他高个子、大眼睛、唱歌唱得很好，跳舞跳得也不错。他和我姐姐一起工作，是姐姐介绍我们认识的。他告诉我，从见到我的第一天开始，他就喜欢上我了。",
+          "pinyin": "Wǒ nánpéngyou xìng Yáng, jiào Yáng Tónglè. Tā gāo gèzi, dà yǎnjing, chànggē chàng de hěn hǎo, tiàowǔ tiào de yě búcuò. Tā hé wǒ jiějie yìqǐ gōngzuò, shì jiějie jièshào wǒmen rènshi de. Tā gàosu wǒ, cóng jiàndào wǒ de dì-yī tiān kāishǐ, tā jiù xǐhuanshàng wǒ le."
+        }
+      ],
+      "translation_vn": "Bạn trai tôi họ Dương, tên là Dương Đồng Lạc. Anh ấy có dáng người cao, mắt to, hát rất hay và nhảy cũng rất đẹp. Anh ấy làm việc cùng với chị gái tôi, chị chính là người đã giới thiệu chúng tôi quen nhau. Anh ấy kể với tôi rằng, ngay từ ngày đầu tiên gặp tôi, anh ấy đã đem lòng yêu mến tôi rồi.",
+      "audio_dialogue": "14-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "14-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "“我”的男朋友姓什么？",
+          "q_vn": "Bạn trai của \"tôi\" họ gì?",
+          "a_cn": "我男朋友姓杨，叫杨同乐。",
+          "a_vn": "Bạn trai tôi họ Dương, tên là Dương Đồng Lạc."
+        },
+        {
+          "q_cn": "杨同乐和谁一起工作？",
+          "q_vn": "Dương Đồng Lạc làm việc cùng với ai?",
+          "a_cn": "他和我姐姐一起工作。",
+          "a_vn": "Anh ấy làm việc cùng với chị gái tôi."
+        },
+        {
+          "q_cn": "是谁介绍“我”和杨同乐认识的？",
+          "q_vn": "Ai đã giới thiệu \"tôi\" và Dương Đồng Lạc quen nhau?",
+          "a_cn": "是姐姐介绍我们认识的。",
+          "a_vn": "Chính là chị gái đã giới thiệu chúng tôi quen nhau."
+        }
+      ]
+    }
+  ]
+}

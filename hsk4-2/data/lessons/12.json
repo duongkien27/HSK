@@ -1,0 +1,1312 @@
+{
+  "vocab": [
+    {
+      "hanzi": "毛衣",
+      "pinyin": "máoyī",
+      "pos": "dt.",
+      "vn": "áo len",
+      "examples": [
+        {
+          "cn": "妈妈给我织了一件毛衣。",
+          "pinyin": "Māma gěi wǒ zhīle yí jiàn máoyī.",
+          "vn": "Mẹ đan cho tôi một chiếc áo len."
+        },
+        {
+          "cn": "冬天穿毛衣很暖和。",
+          "pinyin": "Dōngtiān chuān máoyī hěn nuǎnhuo.",
+          "vn": "Mùa đông mặc áo len rất ấm."
+        },
+        {
+          "cn": "这件毛衣的颜色很好看。",
+          "pinyin": "Zhè jiàn máoyī de yánsè hěn hǎokàn.",
+          "vn": "Màu của chiếc áo len này rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "样子",
+      "pinyin": "yàngzi",
+      "pos": "dt.",
+      "vn": "kiểu dáng, vẻ ngoài",
+      "examples": [
+        {
+          "cn": "这件衣服的样子很特别。",
+          "pinyin": "Zhè jiàn yīfu de yàngzi hěn tèbié.",
+          "vn": "Kiểu dáng của chiếc áo này rất đặc biệt."
+        },
+        {
+          "cn": "我喜欢这个手机的样子。",
+          "pinyin": "Wǒ xǐhuan zhège shǒujī de yàngzi.",
+          "vn": "Tôi thích kiểu dáng của chiếc điện thoại này."
+        },
+        {
+          "cn": "他长得什么样子，我都忘了。",
+          "pinyin": "Tā zhǎng de shénme yàngzi, wǒ dōu wàng le.",
+          "vn": "Anh ấy trông như thế nào, tôi đều quên rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "适合",
+      "pinyin": "shìhé",
+      "pos": "dgt.",
+      "vn": "phù hợp",
+      "examples": [
+        {
+          "cn": "这个颜色很适合你。",
+          "pinyin": "Zhège yánsè hěn shìhé nǐ.",
+          "vn": "Màu này rất hợp với bạn."
+        },
+        {
+          "cn": "老年人穿这种鞋比较适合。",
+          "pinyin": "Lǎonián rén chuān zhè zhǒng xié bǐjiào shìhé.",
+          "vn": "Người già đi loại giày này khá phù hợp."
+        },
+        {
+          "cn": "这份工作很适合她。",
+          "pinyin": "Zhè fèn gōngzuò hěn shìhé tā.",
+          "vn": "Công việc này rất hợp với cô ấy."
+        }
+      ]
+    },
+    {
+      "hanzi": "售货员",
+      "pinyin": "shòuhuòyuán",
+      "pos": "dt.",
+      "vn": "nhân viên bán hàng",
+      "examples": [
+        {
+          "cn": "售货员很热情地给我介绍商品。",
+          "pinyin": "Shòuhuòyuán hěn rèqíng de gěi wǒ jièshào shāngpǐn.",
+          "vn": "Nhân viên bán hàng nhiệt tình giới thiệu sản phẩm cho tôi."
+        },
+        {
+          "cn": "那位售货员说这件衣服质量很好。",
+          "pinyin": "Nà wèi shòuhuòyuán shuō zhè jiàn yīfu zhìliàng hěn hǎo.",
+          "vn": "Nhân viên bán hàng đó nói chiếc áo này chất lượng rất tốt."
+        },
+        {
+          "cn": "她以前是商场的售货员。",
+          "pinyin": "Tā yǐqián shì shāngchǎng de shòuhuòyuán.",
+          "vn": "Trước đây cô ấy là nhân viên bán hàng ở trung tâm thương mại."
+        }
+      ]
+    },
+    {
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "pos": "dt.",
+      "vn": "chất lượng",
+      "examples": [
+        {
+          "cn": "这家店的东西质量都很好。",
+          "pinyin": "Zhè jiā diàn de dōngxi zhìliàng dōu hěn hǎo.",
+          "vn": "Đồ ở cửa hàng này chất lượng đều rất tốt."
+        },
+        {
+          "cn": "买东西不能只看价格，还要看质量。",
+          "pinyin": "Mǎi dōngxi bùnéng zhǐ kàn jiàgé, hái yào kàn zhìliàng.",
+          "vn": "Mua đồ không thể chỉ nhìn giá, còn phải xem chất lượng."
+        },
+        {
+          "cn": "这双鞋质量不太好，穿了两次就坏了。",
+          "pinyin": "Zhè shuāng xié zhìliàng bú tài hǎo, chuānle liǎng cì jiù huàile.",
+          "vn": "Đôi giày này chất lượng không tốt lắm, mới đi hai lần đã hỏng."
+        }
+      ]
+    },
+    {
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "pos": "tt.",
+      "vn": "mạnh, hơn, vượt trội",
+      "examples": [
+        {
+          "cn": "他的身体比以前强多了。",
+          "pinyin": "Tā de shēntǐ bǐ yǐqián qiáng duōle.",
+          "vn": "Sức khỏe của anh ấy khỏe hơn trước nhiều."
+        },
+        {
+          "cn": "老妈高兴比什么都强。",
+          "pinyin": "Lǎomā gāoxìng bǐ shénme dōu qiáng.",
+          "vn": "Mẹ vui vẻ thì hơn tất cả mọi thứ."
+        },
+        {
+          "cn": "这个队的实力比那个队强。",
+          "pinyin": "Zhège duì de shílì bǐ nàge duì qiáng.",
+          "vn": "Thực lực của đội này mạnh hơn đội kia."
+        }
+      ]
+    },
+    {
+      "hanzi": "年底",
+      "pinyin": "niándǐ",
+      "pos": "dt.",
+      "vn": "cuối năm",
+      "examples": [
+        {
+          "cn": "商场年底有很多打折活动。",
+          "pinyin": "Shāngchǎng niándǐ yǒu hěn duō dǎzhé huódòng.",
+          "vn": "Cuối năm trung tâm thương mại có nhiều hoạt động giảm giá."
+        },
+        {
+          "cn": "他打算年底回老家看父母。",
+          "pinyin": "Tā dǎsuàn niándǐ huí lǎojiā kàn fùmǔ.",
+          "vn": "Anh ấy định cuối năm về quê thăm cha mẹ."
+        },
+        {
+          "cn": "公司年底要开一次大会。",
+          "pinyin": "Gōngsī niándǐ yào kāi yí cì dàhuì.",
+          "vn": "Cuối năm công ty sẽ tổ chức một cuộc họp lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "全",
+      "pinyin": "quán",
+      "pos": "tt./phó.",
+      "vn": "toàn bộ; hoàn toàn",
+      "examples": [
+        {
+          "cn": "这家店全场商品都打折。",
+          "pinyin": "Zhè jiā diàn quánchǎng shāngpǐn dōu dǎzhé.",
+          "vn": "Cửa hàng này toàn bộ sản phẩm đều giảm giá."
+        },
+        {
+          "cn": "他全忘了昨天说的话。",
+          "pinyin": "Tā quán wàngle zuótiān shuō de huà.",
+          "vn": "Anh ấy quên hết sạch những gì nói hôm qua."
+        },
+        {
+          "cn": "全家人都喜欢这个礼物。",
+          "pinyin": "Quán jiā rén dōu xǐhuan zhège lǐwù.",
+          "vn": "Cả nhà đều thích món quà này."
+        }
+      ]
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "pos": "dgt.",
+      "vn": "giảm giá, chiết khấu",
+      "examples": [
+        {
+          "cn": "这家店今天全场打七折。",
+          "pinyin": "Zhè jiā diàn jīntiān quánchǎng dǎ qī zhé.",
+          "vn": "Cửa hàng này hôm nay toàn bộ giảm giá còn 70%."
+        },
+        {
+          "cn": "周末商场经常打折。",
+          "pinyin": "Zhōumò shāngchǎng jīngcháng dǎzhé.",
+          "vn": "Cuối tuần trung tâm thương mại thường giảm giá."
+        },
+        {
+          "cn": "这件毛衣打折以后便宜了不少。",
+          "pinyin": "Zhè jiàn máoyī dǎzhé yǐhòu piányile bù shǎo.",
+          "vn": "Chiếc áo len này sau khi giảm giá rẻ hơn khá nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "值",
+      "pinyin": "zhí",
+      "pos": "tt./dgt.",
+      "vn": "đáng giá; có giá trị",
+      "examples": [
+        {
+          "cn": "这件衣服质量很好，价格也合适，挺值的。",
+          "pinyin": "Zhè jiàn yīfu zhìliàng hěn hǎo, jiàgé yě héshì, tǐng zhí de.",
+          "vn": "Chiếc áo này chất lượng tốt, giá cũng hợp lý, rất đáng mua."
+        },
+        {
+          "cn": "为了父母开心，花多少钱都值。",
+          "pinyin": "Wèile fùmǔ kāixīn, huā duōshao qián dōu zhí.",
+          "vn": "Vì để cha mẹ vui, tốn bao nhiêu tiền cũng đáng."
+        },
+        {
+          "cn": "这次旅行很值，我们看到了很多美景。",
+          "pinyin": "Zhè cì lǚxíng hěn zhí, wǒmen kàndàole hěn duō měijǐng.",
+          "vn": "Chuyến du lịch này rất đáng, chúng tôi đã thấy nhiều cảnh đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "估计",
+      "pinyin": "gūjì",
+      "pos": "dgt.",
+      "vn": "ước tính, đoán",
+      "examples": [
+        {
+          "cn": "我估计他们快回来了。",
+          "pinyin": "Wǒ gūjì tāmen kuài huílái le.",
+          "vn": "Tôi đoán họ sắp về rồi."
+        },
+        {
+          "cn": "估计今天会下雨。",
+          "pinyin": "Gūjì jīntiān huì xiàyǔ.",
+          "vn": "Ước tính hôm nay sẽ mưa."
+        },
+        {
+          "cn": "他估计明天能做完这个工作。",
+          "pinyin": "Tā gūjì míngtiān néng zuòwán zhège gōngzuò.",
+          "vn": "Anh ấy đoán ngày mai có thể hoàn thành công việc này."
+        }
+      ]
+    },
+    {
+      "hanzi": "期",
+      "pinyin": "qī",
+      "pos": "lượng.",
+      "vn": "kỳ, khóa",
+      "examples": [
+        {
+          "cn": "老年班这期活动很丰富。",
+          "pinyin": "Lǎoniánbān zhè qī huódòng hěn fēngfù.",
+          "vn": "Kỳ hoạt động này của lớp người cao tuổi rất phong phú."
+        },
+        {
+          "cn": "这是我们学习班的第三期。",
+          "pinyin": "Zhè shì wǒmen xuéxíbān de dì-sān qī.",
+          "vn": "Đây là kỳ thứ ba của lớp học chúng tôi."
+        },
+        {
+          "cn": "下一期活动什么时候开始？",
+          "pinyin": "Xià yì qī huódòng shénme shíhou kāishǐ?",
+          "vn": "Kỳ hoạt động tiếp theo khi nào bắt đầu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "听力",
+      "pinyin": "tīnglì",
+      "pos": "dt.",
+      "vn": "thính lực, khả năng nghe",
+      "examples": [
+        {
+          "cn": "爷爷最近听力不太好。",
+          "pinyin": "Yéye zuìjìn tīnglì bú tài hǎo.",
+          "vn": "Gần đây thính lực của ông không tốt lắm."
+        },
+        {
+          "cn": "这个活动是帮助老人保护听力的。",
+          "pinyin": "Zhège huódòng shì bāngzhù lǎorén bǎohù tīnglì de.",
+          "vn": "Hoạt động này là để giúp người già bảo vệ thính lực."
+        },
+        {
+          "cn": "我的听力考试考得不错。",
+          "pinyin": "Wǒ de tīnglì kǎoshì kǎo de búcuò.",
+          "vn": "Bài thi nghe của tôi làm khá tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "烦",
+      "pinyin": "fán",
+      "pos": "tt./dgt.",
+      "vn": "chán, bực; làm phiền",
+      "examples": [
+        {
+          "cn": "最近工作太多，他心里有点儿烦。",
+          "pinyin": "Zuìjìn gōngzuò tài duō, tā xīnlǐ yǒudiǎnr fán.",
+          "vn": "Gần đây công việc quá nhiều, trong lòng anh ấy khá bực."
+        },
+        {
+          "cn": "别老说这件事了，听着都烦。",
+          "pinyin": "Bié lǎo shuō zhè jiàn shì le, tīngzhe dōu fán.",
+          "vn": "Đừng cứ nhắc chuyện này nữa, nghe mà bực."
+        },
+        {
+          "cn": "这个问题一直没解决，真烦人。",
+          "pinyin": "Zhège wèntí yìzhí méi jiějué, zhēn fánrén.",
+          "vn": "Vấn đề này cứ chưa giải quyết được, thật phiền."
+        }
+      ]
+    },
+    {
+      "hanzi": "脱",
+      "pinyin": "tuō",
+      "pos": "dgt.",
+      "vn": "cởi (bỏ)",
+      "examples": [
+        {
+          "cn": "进屋要脱鞋。",
+          "pinyin": "Jìn wū yào tuō xié.",
+          "vn": "Vào nhà phải cởi giày."
+        },
+        {
+          "cn": "他脱了外套挂在门后。",
+          "pinyin": "Tā tuōle wàitào guà zài mén hòu.",
+          "vn": "Anh ấy cởi áo khoác treo sau cửa."
+        },
+        {
+          "cn": "天气热了，可以脱掉厚衣服了。",
+          "pinyin": "Tiānqì rè le, kěyǐ tuōdiào hòu yīfu le.",
+          "vn": "Trời nóng rồi, có thể cởi bỏ áo dày."
+        }
+      ]
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "pos": "dgt.",
+      "vn": "treo",
+      "examples": [
+        {
+          "cn": "把衣服挂在衣柜里。",
+          "pinyin": "Bǎ yīfu guà zài yīguì lǐ.",
+          "vn": "Treo quần áo vào tủ."
+        },
+        {
+          "cn": "墙上挂着一张照片。",
+          "pinyin": "Qiáng shàng guàzhe yì zhāng zhàopiàn.",
+          "vn": "Trên tường treo một tấm ảnh."
+        },
+        {
+          "cn": "他每次都忘了把钥匙挂好。",
+          "pinyin": "Tā měi cì dōu wàngle bǎ yàoshi guàhǎo.",
+          "vn": "Lần nào anh ấy cũng quên treo chìa khóa cho ngay ngắn."
+        }
+      ]
+    },
+    {
+      "hanzi": "脾气",
+      "pinyin": "píqi",
+      "pos": "dt.",
+      "vn": "tính khí",
+      "examples": [
+        {
+          "cn": "他的脾气很好，从不发火。",
+          "pinyin": "Tā de píqi hěn hǎo, cóng bù fāhuǒ.",
+          "vn": "Tính khí anh ấy rất tốt, không bao giờ nổi giận."
+        },
+        {
+          "cn": "小明最近脾气不太好。",
+          "pinyin": "Xiǎomíng zuìjìn píqi bú tài hǎo.",
+          "vn": "Gần đây Tiểu Minh tính khí không tốt lắm."
+        },
+        {
+          "cn": "奶奶的脾气特别好，很少生气。",
+          "pinyin": "Nǎinai de píqi tèbié hǎo, hěn shǎo shēngqì.",
+          "vn": "Tính khí của bà rất tốt, hiếm khi tức giận."
+        }
+      ]
+    },
+    {
+      "hanzi": "伤心",
+      "pinyin": "shāngxīn",
+      "pos": "tt.",
+      "vn": "đau lòng, buồn",
+      "examples": [
+        {
+          "cn": "听到这个消息，她很伤心。",
+          "pinyin": "Tīngdào zhège xiāoxi, tā hěn shāngxīn.",
+          "vn": "Nghe tin này, cô ấy rất buồn."
+        },
+        {
+          "cn": "别让奶奶伤心了。",
+          "pinyin": "Bié ràng nǎinai shāngxīn le.",
+          "vn": "Đừng làm bà buồn lòng."
+        },
+        {
+          "cn": "他因为考试没考好而伤心。",
+          "pinyin": "Tā yīnwèi kǎoshì méi kǎohǎo ér shāngxīn.",
+          "vn": "Anh ấy buồn vì thi không tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "批评",
+      "pinyin": "pīpíng",
+      "pos": "dgt.",
+      "vn": "phê bình",
+      "examples": [
+        {
+          "cn": "妈妈批评了他的坏脾气。",
+          "pinyin": "Māma pīpíngle tā de huài píqi.",
+          "vn": "Mẹ phê bình tính khí xấu của anh ấy."
+        },
+        {
+          "cn": "老师批评了迟到的学生。",
+          "pinyin": "Lǎoshī pīpíngle chídào de xuésheng.",
+          "vn": "Thầy giáo phê bình học sinh đi muộn."
+        },
+        {
+          "cn": "他接受了父母的批评。",
+          "pinyin": "Tā jiēshòule fùmǔ de pīpíng.",
+          "vn": "Anh ấy đã tiếp nhận sự phê bình của cha mẹ."
+        }
+      ]
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "pos": "dgt.",
+      "vn": "xin lỗi",
+      "examples": [
+        {
+          "cn": "他主动向奶奶道歉了。",
+          "pinyin": "Tā zhǔdòng xiàng nǎinai dàoqiàn le.",
+          "vn": "Anh ấy chủ động xin lỗi bà."
+        },
+        {
+          "cn": "做错了事就应该道歉。",
+          "pinyin": "Zuò cuò le shì jiù yīnggāi dàoqiàn.",
+          "vn": "Làm sai việc thì nên xin lỗi."
+        },
+        {
+          "cn": "她向朋友道歉后，两人又和好了。",
+          "pinyin": "Tā xiàng péngyou dàoqiàn hòu, liǎng rén yòu héhǎo le.",
+          "vn": "Sau khi cô ấy xin lỗi bạn, hai người lại làm hòa."
+        }
+      ]
+    },
+    {
+      "hanzi": "老家",
+      "pinyin": "lǎojiā",
+      "pos": "dt.",
+      "vn": "quê nhà",
+      "examples": [
+        {
+          "cn": "他的老家在上海。",
+          "pinyin": "Tā de lǎojiā zài Shànghǎi.",
+          "vn": "Quê anh ấy ở Thượng Hải."
+        },
+        {
+          "cn": "过年时他要回老家。",
+          "pinyin": "Guònián shí tā yào huí lǎojiā.",
+          "vn": "Khi ăn Tết anh ấy phải về quê."
+        },
+        {
+          "cn": "老家的味道让人怀念。",
+          "pinyin": "Lǎojiā de wèidào ràng rén huáiniàn.",
+          "vn": "Hương vị quê nhà khiến người ta hoài niệm."
+        }
+      ]
+    },
+    {
+      "hanzi": "自",
+      "pinyin": "zì",
+      "pos": "giới.",
+      "vn": "từ (khi)",
+      "examples": [
+        {
+          "cn": "他自毕业后一直在北京工作。",
+          "pinyin": "Tā zì bìyè hòu yìzhí zài Běijīng gōngzuò.",
+          "vn": "Từ khi tốt nghiệp anh ấy luôn làm việc ở Bắc Kinh."
+        },
+        {
+          "cn": "自那以后，他们再也没见过面。",
+          "pinyin": "Zì nà yǐhòu, tāmen zài yě méi jiànguò miàn.",
+          "vn": "Từ đó về sau, họ không còn gặp nhau nữa."
+        },
+        {
+          "cn": "自小，他就喜欢画画。",
+          "pinyin": "Zì xiǎo, tā jiù xǐhuan huàhuà.",
+          "vn": "Từ nhỏ, anh ấy đã thích vẽ tranh."
+        }
+      ]
+    },
+    {
+      "hanzi": "父母",
+      "pinyin": "fùmǔ",
+      "pos": "dt.",
+      "vn": "cha mẹ",
+      "examples": [
+        {
+          "cn": "父母很关心孩子的生活。",
+          "pinyin": "Fùmǔ hěn guānxīn háizi de shēnghuó.",
+          "vn": "Cha mẹ rất quan tâm đến cuộc sống của con."
+        },
+        {
+          "cn": "我每个周末都给父母打电话。",
+          "pinyin": "Wǒ měi ge zhōumò dōu gěi fùmǔ dǎ diànhuà.",
+          "vn": "Mỗi cuối tuần tôi đều gọi điện cho cha mẹ."
+        },
+        {
+          "cn": "父母希望我们过得幸福。",
+          "pinyin": "Fùmǔ xīwàng wǒmen guò de xìngfú.",
+          "vn": "Cha mẹ mong chúng ta sống hạnh phúc."
+        }
+      ]
+    },
+    {
+      "hanzi": "父子",
+      "pinyin": "fùzǐ",
+      "pos": "dt.",
+      "vn": "cha con",
+      "examples": [
+        {
+          "cn": "他们父子关系特别好。",
+          "pinyin": "Tāmen fùzǐ guānxì tèbié hǎo.",
+          "vn": "Quan hệ cha con của họ rất tốt."
+        },
+        {
+          "cn": "这对父子长得很像。",
+          "pinyin": "Zhè duì fùzǐ zhǎng de hěn xiàng.",
+          "vn": "Hai cha con này trông rất giống nhau."
+        },
+        {
+          "cn": "父子俩一起去钓鱼。",
+          "pinyin": "Fùzǐ liǎ yìqǐ qù diàoyú.",
+          "vn": "Hai cha con cùng đi câu cá."
+        }
+      ]
+    },
+    {
+      "hanzi": "母子",
+      "pinyin": "mǔzǐ",
+      "pos": "dt.",
+      "vn": "mẹ con",
+      "examples": [
+        {
+          "cn": "母子俩的感情很深。",
+          "pinyin": "Mǔzǐ liǎ de gǎnqíng hěn shēn.",
+          "vn": "Tình cảm của hai mẹ con rất sâu đậm."
+        },
+        {
+          "cn": "这对母子一直生活在一起。",
+          "pinyin": "Zhè duì mǔzǐ yìzhí shēnghuó zài yìqǐ.",
+          "vn": "Hai mẹ con này luôn sống cùng nhau."
+        },
+        {
+          "cn": "母子之间应该多沟通。",
+          "pinyin": "Mǔzǐ zhījiān yīnggāi duō gōutōng.",
+          "vn": "Giữa mẹ và con nên trao đổi nhiều hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "pos": "liên.",
+      "vn": "dù, bất luận",
+      "examples": [
+        {
+          "cn": "无论多忙，他都会给父母打电话。",
+          "pinyin": "Wúlùn duō máng, tā dōu huì gěi fùmǔ dǎ diànhuà.",
+          "vn": "Dù bận đến đâu, anh ấy cũng gọi điện cho cha mẹ."
+        },
+        {
+          "cn": "无论遇到什么困难，我们都要坚持。",
+          "pinyin": "Wúlùn yùdào shénme kùnnan, wǒmen dōu yào jiānchí.",
+          "vn": "Dù gặp khó khăn gì, chúng ta đều phải kiên trì."
+        },
+        {
+          "cn": "无论天气怎么样，他都坚持跑步。",
+          "pinyin": "Wúlùn tiānqì zěnmeyàng, tā dōu jiānchí pǎobù.",
+          "vn": "Dù thời tiết thế nào, anh ấy vẫn kiên trì chạy bộ."
+        }
+      ]
+    },
+    {
+      "hanzi": "条件",
+      "pinyin": "tiáojiàn",
+      "pos": "dt.",
+      "vn": "điều kiện",
+      "examples": [
+        {
+          "cn": "条件允许的话，我们就去旅行。",
+          "pinyin": "Tiáojiàn yǔnxǔ dehuà, wǒmen jiù qù lǚxíng.",
+          "vn": "Nếu điều kiện cho phép, chúng ta sẽ đi du lịch."
+        },
+        {
+          "cn": "这里的生活条件越来越好。",
+          "pinyin": "Zhèlǐ de shēnghuó tiáojiàn yuèláiyuè hǎo.",
+          "vn": "Điều kiện sống ở đây ngày càng tốt hơn."
+        },
+        {
+          "cn": "他找工作的条件很高。",
+          "pinyin": "Tā zhǎo gōngzuò de tiáojiàn hěn gāo.",
+          "vn": "Điều kiện tìm việc của anh ấy khá cao."
+        }
+      ]
+    },
+    {
+      "hanzi": "允许",
+      "pinyin": "yǔnxǔ",
+      "pos": "dgt.",
+      "vn": "cho phép",
+      "examples": [
+        {
+          "cn": "老师允许我们提前下课。",
+          "pinyin": "Lǎoshī yǔnxǔ wǒmen tíqián xiàkè.",
+          "vn": "Thầy giáo cho phép chúng tôi nghỉ học sớm."
+        },
+        {
+          "cn": "父母不允许他一个人出去旅行。",
+          "pinyin": "Fùmǔ bù yǔnxǔ tā yí ge rén chūqù lǚxíng.",
+          "vn": "Cha mẹ không cho phép anh ấy đi du lịch một mình."
+        },
+        {
+          "cn": "条件允许时，我会回老家看父母。",
+          "pinyin": "Tiáojiàn yǔnxǔ shí, wǒ huì huí lǎojiā kàn fùmǔ.",
+          "vn": "Khi điều kiện cho phép, tôi sẽ về quê thăm cha mẹ."
+        }
+      ]
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "pos": "phó./đt./liên.",
+      "vn": "ngoài ra; riêng; khác",
+      "examples": [
+        {
+          "cn": "他们另外找时间去看父母。",
+          "pinyin": "Tāmen lìngwài zhǎo shíjiān qù kàn fùmǔ.",
+          "vn": "Họ tìm riêng thời gian khác để đi thăm cha mẹ."
+        },
+        {
+          "cn": "这是我的意见，另外我还有个建议。",
+          "pinyin": "Zhè shì wǒ de yìjiàn, lìngwài wǒ hái yǒu ge jiànyì.",
+          "vn": "Đây là ý kiến của tôi, ngoài ra tôi còn có một kiến nghị."
+        },
+        {
+          "cn": "我买了一件毛衣，另外还买了一条裤子。",
+          "pinyin": "Wǒ mǎile yí jiàn máoyī, lìngwài hái mǎile yì tiáo kùzi.",
+          "vn": "Tôi mua một chiếc áo len, ngoài ra còn mua một cái quần."
+        }
+      ]
+    },
+    {
+      "hanzi": "卫生",
+      "pinyin": "wèishēng",
+      "pos": "dt./tt.",
+      "vn": "vệ sinh",
+      "examples": [
+        {
+          "cn": "他们帮父母打扫卫生。",
+          "pinyin": "Tāmen bāng fùmǔ dǎsǎo wèishēng.",
+          "vn": "Họ giúp cha mẹ dọn dẹp vệ sinh."
+        },
+        {
+          "cn": "这家餐厅的卫生做得很好。",
+          "pinyin": "Zhè jiā cāntīng de wèishēng zuò de hěn hǎo.",
+          "vn": "Vệ sinh của nhà hàng này làm rất tốt."
+        },
+        {
+          "cn": "要养成讲卫生的好习惯。",
+          "pinyin": "Yào yǎngchéng jiǎng wèishēng de hǎo xíguàn.",
+          "vn": "Phải hình thành thói quen giữ vệ sinh tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "母亲",
+      "pinyin": "mǔqīn",
+      "pos": "dt.",
+      "vn": "mẹ",
+      "examples": [
+        {
+          "cn": "母亲为我做了一桌好菜。",
+          "pinyin": "Mǔqīn wèi wǒ zuòle yì zhuō hǎo cài.",
+          "vn": "Mẹ đã làm cho tôi một bàn thức ăn ngon."
+        },
+        {
+          "cn": "母亲身体不太好，我们很担心。",
+          "pinyin": "Mǔqīn shēntǐ bú tài hǎo, wǒmen hěn dānxīn.",
+          "vn": "Sức khỏe của mẹ không tốt lắm, chúng tôi rất lo lắng."
+        },
+        {
+          "cn": "他很爱自己的母亲。",
+          "pinyin": "Tā hěn ài zìjǐ de mǔqīn.",
+          "vn": "Anh ấy rất yêu mẹ của mình."
+        }
+      ]
+    },
+    {
+      "hanzi": "待",
+      "pinyin": "dāi",
+      "pos": "dgt.",
+      "vn": "ở, lưu lại",
+      "examples": [
+        {
+          "cn": "父母待在他们身边，大家都很开心。",
+          "pinyin": "Fùmǔ dāi zài tāmen shēnbiān, dàjiā dōu hěn kāixīn.",
+          "vn": "Cha mẹ ở bên cạnh họ, mọi người đều rất vui."
+        },
+        {
+          "cn": "周末我喜欢在家待着。",
+          "pinyin": "Zhōumò wǒ xǐhuan zài jiā dāizhe.",
+          "vn": "Cuối tuần tôi thích ở nhà."
+        },
+        {
+          "cn": "他在上海待了三年。",
+          "pinyin": "Tā zài Shànghǎi dāile sān nián.",
+          "vn": "Anh ấy đã ở Thượng Hải ba năm."
+        }
+      ]
+    },
+    {
+      "hanzi": "将",
+      "pinyin": "jiāng",
+      "pos": "giới.",
+      "vn": "đem, lấy (giống 把)",
+      "examples": [
+        {
+          "cn": "她将父母寄来的鸡汤热了热。",
+          "pinyin": "Tā jiāng fùmǔ jì lái de jītāng rèle rè.",
+          "vn": "Cô ấy hâm nóng món canh gà mà cha mẹ gửi đến."
+        },
+        {
+          "cn": "请将这些东西放进盒子里。",
+          "pinyin": "Qǐng jiāng zhèxiē dōngxi fàng jìn hézi lǐ.",
+          "vn": "Xin hãy để những thứ này vào trong hộp."
+        },
+        {
+          "cn": "他将这个消息告诉了大家。",
+          "pinyin": "Tā jiāng zhège xiāoxi gàosu le dàjiā.",
+          "vn": "Anh ấy đã báo tin này cho mọi người."
+        }
+      ]
+    },
+    {
+      "hanzi": "闻",
+      "pinyin": "wén",
+      "pos": "dgt.",
+      "vn": "ngửi, nghe (mùi)",
+      "examples": [
+        {
+          "cn": "她闻到了熟悉的味道。",
+          "pinyin": "Tā wéndàole shúxī de wèidào.",
+          "vn": "Cô ấy đã ngửi thấy mùi vị quen thuộc."
+        },
+        {
+          "cn": "我闻到了饭菜的香味。",
+          "pinyin": "Wǒ wéndàole fàncài de xiāngwèi.",
+          "vn": "Tôi ngửi thấy mùi thơm của thức ăn."
+        },
+        {
+          "cn": "这茶闻着真香。",
+          "pinyin": "Zhè chá wénzhe zhēn xiāng.",
+          "vn": "Trà này ngửi thơm thật."
+        }
+      ]
+    },
+    {
+      "hanzi": "味道",
+      "pinyin": "wèidào",
+      "pos": "dt.",
+      "vn": "mùi vị",
+      "examples": [
+        {
+          "cn": "这个汤的味道很鲜。",
+          "pinyin": "Zhège tāng de wèidào hěn xiān.",
+          "vn": "Vị của món canh này rất ngon."
+        },
+        {
+          "cn": "老家的味道让她想起了童年。",
+          "pinyin": "Lǎojiā de wèidào ràng tā xiǎngqǐle tóngnián.",
+          "vn": "Hương vị quê nhà khiến cô nhớ lại tuổi thơ."
+        },
+        {
+          "cn": "这家店的菜味道怎么样？",
+          "pinyin": "Zhè jiā diàn de cài wèidào zěnmeyàng?",
+          "vn": "Thức ăn của quán này vị thế nào?"
+        }
+      ]
+    },
+    {
+      "hanzi": "冷静",
+      "pinyin": "lěngjìng",
+      "pos": "tt.",
+      "vn": "bình tĩnh",
+      "examples": [
+        {
+          "cn": "遇到问题要冷静思考。",
+          "pinyin": "Yùdào wèntí yào lěngjìng sīkǎo.",
+          "vn": "Gặp vấn đề phải bình tĩnh suy nghĩ."
+        },
+        {
+          "cn": "她平时很冷静，很少发脾气。",
+          "pinyin": "Tā píngshí hěn lěngjìng, hěn shǎo fā píqi.",
+          "vn": "Bình thường cô ấy rất bình tĩnh, hiếm khi nổi nóng."
+        },
+        {
+          "cn": "遇到危险，大家都要保持冷静。",
+          "pinyin": "Yùdào wēixiǎn, dàjiā dōu yào bǎochí lěngjìng.",
+          "vn": "Gặp nguy hiểm, mọi người đều phải giữ bình tĩnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "pos": "dt.",
+      "vn": "mũi",
+      "examples": [
+        {
+          "cn": "她的鼻子有点儿酸。",
+          "pinyin": "Tā de bízi yǒudiǎnr suān.",
+          "vn": "Mũi cô ấy cay cay."
+        },
+        {
+          "cn": "他感冒了，鼻子不太舒服。",
+          "pinyin": "Tā gǎnmào le, bízi bú tài shūfu.",
+          "vn": "Anh ấy bị cảm, mũi không được thoải mái."
+        },
+        {
+          "cn": "小狗的鼻子特别灵。",
+          "pinyin": "Xiǎogǒu de bízi tèbié líng.",
+          "vn": "Mũi của chó con rất nhạy."
+        }
+      ]
+    },
+    {
+      "hanzi": "父亲",
+      "pinyin": "fùqīn",
+      "pos": "dt.",
+      "vn": "bố",
+      "examples": [
+        {
+          "cn": "父亲为了让食物新鲜选择了快递。",
+          "pinyin": "Fùqīn wèile ràng shíwù xīnxiān xuǎnzéle kuàidì.",
+          "vn": "Bố đã chọn chuyển phát nhanh để giữ cho thực phẩm được tươi."
+        },
+        {
+          "cn": "父亲教会了我很多道理。",
+          "pinyin": "Fùqīn jiàohuìle wǒ hěn duō dàolǐ.",
+          "vn": "Bố đã dạy cho tôi nhiều điều."
+        },
+        {
+          "cn": "他和父亲的关系一直很好。",
+          "pinyin": "Tā hé fùqīn de guānxì yìzhí hěn hǎo.",
+          "vn": "Quan hệ của anh ấy với bố luôn rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "城",
+      "pinyin": "chéng",
+      "pos": "dt.",
+      "vn": "thành phố, thành",
+      "examples": [
+        {
+          "cn": "父亲选择了城里最快的快递。",
+          "pinyin": "Fùqīn xuǎnzéle chéng lǐ zuì kuài de kuàidì.",
+          "vn": "Bố đã chọn dịch vụ chuyển phát nhanh nhất trong thành phố."
+        },
+        {
+          "cn": "这座城很古老，有很多历史故事。",
+          "pinyin": "Zhè zuò chéng hěn gǔlǎo, yǒu hěn duō lìshǐ gùshi.",
+          "vn": "Thành phố này rất cổ xưa, có nhiều câu chuyện lịch sử."
+        },
+        {
+          "cn": "他从小城搬到了大城市生活。",
+          "pinyin": "Tā cóng xiǎo chéng bāndàole dà chéngshì shēnghuó.",
+          "vn": "Anh ấy đã dọn từ thành phố nhỏ đến sống ở thành phố lớn."
+        }
+      ]
+    },
+    {
+      "hanzi": "鲜",
+      "pinyin": "xiān",
+      "pos": "tt.",
+      "vn": "tươi, ngon",
+      "examples": [
+        {
+          "cn": "这个鸡汤很鲜。",
+          "pinyin": "Zhège jītāng hěn xiān.",
+          "vn": "Canh gà này rất ngon, tươi."
+        },
+        {
+          "cn": "新鲜的鱼做出来的汤特别鲜。",
+          "pinyin": "Xīnxiān de yú zuò chūlái de tāng tèbié xiān.",
+          "vn": "Canh nấu từ cá tươi đặc biệt ngon."
+        },
+        {
+          "cn": "妈妈做的菜总是又香又鲜。",
+          "pinyin": "Māma zuò de cài zǒngshì yòu xiāng yòu xiān.",
+          "vn": "Món ăn mẹ làm luôn vừa thơm vừa ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "暖",
+      "pinyin": "nuǎn",
+      "pos": "tt.",
+      "vn": "ấm",
+      "examples": [
+        {
+          "cn": "喝了热汤，她心里更暖了。",
+          "pinyin": "Hēle rè tāng, tā xīnlǐ gèng nuǎn le.",
+          "vn": "Uống canh nóng xong, lòng cô ấy càng ấm hơn."
+        },
+        {
+          "cn": "今天天气很暖，适合出去走走。",
+          "pinyin": "Jīntiān tiānqì hěn nuǎn, shìhé chūqù zǒuzou.",
+          "vn": "Hôm nay thời tiết ấm, thích hợp ra ngoài đi dạo."
+        },
+        {
+          "cn": "父母的关心让他心里很暖。",
+          "pinyin": "Fùmǔ de guānxīn ràng tā xīnlǐ hěn nuǎn.",
+          "vn": "Sự quan tâm của cha mẹ làm lòng anh ấy rất ấm."
+        }
+      ]
+    },
+    {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "pos": "tt.",
+      "vn": "dũng cảm",
+      "examples": [
+        {
+          "cn": "遇到困难要勇敢面对。",
+          "pinyin": "Yùdào kùnnan yào yǒnggǎn miànduì.",
+          "vn": "Gặp khó khăn phải can đảm đối mặt."
+        },
+        {
+          "cn": "她是一个很勇敢的女孩。",
+          "pinyin": "Tā shì yí ge hěn yǒnggǎn de nǔhái.",
+          "vn": "Cô ấy là một cô gái rất can đảm."
+        },
+        {
+          "cn": "父母总是鼓励孩子要勇敢。",
+          "pinyin": "Fùmǔ zǒngshì gǔlì háizi yào yǒnggǎn.",
+          "vn": "Cha mẹ luôn khuyến khích con phải can đảm."
+        }
+      ]
+    },
+    {
+      "hanzi": "商量",
+      "pinyin": "shāngliang",
+      "pos": "dgt.",
+      "vn": "bàn bạc",
+      "examples": [
+        {
+          "cn": "任何时候都可以和父母商量。",
+          "pinyin": "Rènhé shíhou dōu kěyǐ hé fùmǔ shāngliang.",
+          "vn": "Bất cứ khi nào cũng có thể bàn bạc với cha mẹ."
+        },
+        {
+          "cn": "我们商量一下周末去哪里玩。",
+          "pinyin": "Wǒmen shāngliang yíxià zhōumò qù nǎlǐ wán.",
+          "vn": "Chúng ta bàn bạc xem cuối tuần đi đâu chơi."
+        },
+        {
+          "cn": "这件事我得跟家人商量商量。",
+          "pinyin": "Zhè jiàn shì wǒ děi gēn jiārén shāngliang shāngliang.",
+          "vn": "Việc này tôi phải bàn bạc với người nhà."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定短语\"不怎么\"",
+      "explanation_vn": "Cụm từ cố định \"不怎么\" biểu thị mức độ thấp, có nghĩa là \"không quá, không lắm, không thường\". Công thức: 不怎么 + tính từ/động từ tâm lý → không...lắm (= không quá); 不怎么 + động từ hành động → ít khi, không hay (= không thường). Giọng nhẹ nhàng, khẩu ngữ. Lỗi hay gặp: 我怎么不喜欢吃米饭 (sai, nhầm với câu hỏi) → 我不怎么喜欢吃米饭 (đúng).",
+      "examples": [
+        {
+          "cn": "样子不错，就是颜色好像不怎么适合她。",
+          "pinyin": "",
+          "vn": "Kiểu dáng thì không tệ, chỉ là màu sắc có vẻ không hợp với bà lắm."
+        },
+        {
+          "cn": "他总是在图书馆看书，不怎么出去玩。",
+          "pinyin": "",
+          "vn": "Anh ấy luôn đọc sách trong thư viện, không thường ra ngoài chơi."
+        },
+        {
+          "cn": "我爱吃饺子、包子，不怎么喜欢吃米饭。",
+          "pinyin": "",
+          "vn": "Tôi thích ăn sủi cảo, bánh bao, không thích ăn cơm lắm."
+        },
+        {
+          "cn": "样子不错，就是颜色好像不怎么适合她。",
+          "pinyin": "Yàngzi búcuò, jiùshì yánsè hǎoxiàng bù zěnme shìhé tā.",
+          "vn": "Kiểu dáng không tệ, chỉ là màu sắc có vẻ không hợp với cô ấy lắm."
+        }
+      ]
+    },
+    {
+      "title": "双重否定",
+      "explanation_vn": "Phủ định hai lần biểu thị ý khẳng định, ngữ khí mạnh hơn khẳng định thông thường. Cấu trúc phủ định hai lần thường gặp có \"不是不、不能不、不得不\" v.v. Ba dạng hay gặp: 不是不 + V/A (thật ra là có, nhưng vì lý do khác nên không làm); 不能不 + ĐT (= nhất định phải, không thể không); 不得不 + ĐT (đành phải, buộc phải). Lỗi hay gặp: 由于下大雨，我们不得改变计划 (sai, thiếu 不) → 由于下大雨，我们不得不改变计划 (đúng).",
+      "examples": [
+        {
+          "cn": "他也不是不知道自己错了，我批评他以后，他马上说放学回来就向奶奶道歉。",
+          "pinyin": "",
+          "vn": "Anh ấy cũng không phải là không biết mình sai, sau khi tôi phê bình, anh ấy liền nói tan học về sẽ xin lỗi bà ngay."
+        },
+        {
+          "cn": "今天是我们毕业后第一次同学聚餐，你又是班长，不能不来啊！",
+          "pinyin": "",
+          "vn": "Hôm nay là lần đầu tiên các bạn học họp mặt ăn uống sau khi tốt nghiệp, bạn lại là lớp trưởng, không thể không đến được!"
+        },
+        {
+          "cn": "由于天气不好，飞机不能起飞，爸爸不得不改变计划，明天再去上海。",
+          "pinyin": "",
+          "vn": "Do thời tiết không tốt, máy bay không thể cất cánh, bố buộc phải thay đổi kế hoạch, ngày mai mới đi Thượng Hải."
+        },
+        {
+          "cn": "他也不是不知道自己错了，我批评他以后，他马上说放学回来就向奶奶道歉。",
+          "pinyin": "Tā yě bú shì bù zhīdào zìjǐ cuò le, wǒ pīpíng tā yǐhòu, tā mǎshàng shuō fàng xué huílái jiù xiàng nǎinai dàoqiàn.",
+          "vn": "Thằng bé cũng không phải là không biết mình sai, tôi phê bình xong nó lập tức nói tan học về sẽ xin lỗi bà."
+        }
+      ]
+    },
+    {
+      "title": "条件复句\"无论……，都/也……\"",
+      "explanation_vn": "Câu phức điều kiện \"无论……，都/也……\" biểu thị trong bất kỳ điều kiện nào, kết quả đều không thay đổi. Công thức: 无论 + điều kiện (CN) + 都/也 + kết quả không đổi; vế 无论 bắt buộc phải có từ để hỏi (什么/多少/多...), hoặc dạng A不A / A还是B. So với 不管 (đã học), 无论 trang trọng hơn. Lỗi hay gặp: 无论工作很忙，他都给父母打电话 (sai, 无论 không đi với 很) → 无论工作多忙，他都给父母打电话 (đúng, cần từ để hỏi 多).",
+      "examples": [
+        {
+          "cn": "杨同乐很关心父母，无论平时工作有多忙，他每个周末都会给父母打电话。",
+          "pinyin": "",
+          "vn": "Dương Đồng Lạc rất quan tâm đến cha mẹ, dù công việc hàng ngày có bận đến đâu, mỗi cuối tuần anh ấy đều gọi điện cho cha mẹ."
+        },
+        {
+          "cn": "只要你努力了，无论你考多少分，你在我们眼里都是最优秀的。",
+          "pinyin": "",
+          "vn": "Chỉ cần bạn đã cố gắng, dù bạn thi được bao nhiêu điểm, trong mắt chúng tôi bạn đều là người xuất sắc nhất."
+        },
+        {
+          "cn": "无论你遇到什么困难，我都会在你身边。",
+          "pinyin": "",
+          "vn": "Dù bạn gặp phải khó khăn gì, tôi đều sẽ ở bên bạn."
+        },
+        {
+          "cn": "杨同乐很关心父母，无论平时工作有多忙，他每个周末都会给父母打电话。",
+          "pinyin": "Yáng Tónglè hěn guānxīn fùmǔ, wúlùn píngshí gōngzuò yǒu duō máng, tā měi ge zhōumò dōu huì gěi fùmǔ dǎ diànhuà.",
+          "vn": "Dương Đồng Lạc rất quan tâm bố mẹ, bất luận ngày thường công việc bận đến đâu, cuối tuần nào anh ấy cũng gọi điện cho bố mẹ."
+        }
+      ]
+    },
+    {
+      "title": "固定格式\"为了……而……\"",
+      "explanation_vn": "Cấu trúc cố định \"为了……而……\" trong đó \"为了……\" biểu thị mục đích hoặc mục tiêu, \"而……\" là hành động được thực hiện để đạt được mục đích hoặc mục tiêu đó. Công thức: CN + 为了 + mục đích + 而 + hành động (为了... nêu mục đích/mục tiêu đứng trước, 而... là hành động để đạt mục đích đó, chủ ngữ đứng trước 为了). Sắc thái trang trọng, văn viết. Lỗi hay gặp: 他们而为了保护环境拒绝使用纸杯 (sai thứ tự) → 他们为了保护环境而拒绝使用纸杯 (đúng).",
+      "examples": [
+        {
+          "cn": "父母总是担心她为了节约时间而不好好吃饭。",
+          "pinyin": "",
+          "vn": "Cha mẹ luôn lo lắng cô ấy vì tiết kiệm thời gian mà không ăn uống đàng hoàng."
+        },
+        {
+          "cn": "我们都在为了生活幸福而努力工作着。",
+          "pinyin": "",
+          "vn": "Chúng ta đều đang vì cuộc sống hạnh phúc mà nỗ lực làm việc."
+        },
+        {
+          "cn": "他们为了保护环境而拒绝使用纸杯。",
+          "pinyin": "",
+          "vn": "Họ vì bảo vệ môi trường mà từ chối sử dụng cốc giấy."
+        },
+        {
+          "cn": "父母总是担心她为了节约时间而不好好吃饭。",
+          "pinyin": "Fùmǔ zǒngshì dānxīn tā wèile jiéyuē shíjiān ér bù hǎohāo chī fàn.",
+          "vn": "Bố mẹ luôn lo cô ấy vì tiết kiệm thời gian mà không ăn uống tử tế."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一飞",
+          "cn": "你觉得老妈穿这件毛衣怎么样？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "样子不错，就是颜色好像不怎么适合她。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "售货员",
+          "cn": "老年人穿这种颜色的衣服正合适，颜色不深，质量还特别好。您看那位阿姨正试着呢，是不是很好看？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "嗯，是挺不错的。同乐，我印象中，老妈也常穿这种颜色的衣服，她应该会喜欢的，买一件吧。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "杨同乐",
+          "cn": "好的，老妈高兴比什么都强。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "售货员",
+          "cn": "就是，老人开心最重要。我们店正好年底有活动，全场打七折呢，挺值的。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Anh thấy mẹ mặc chiếc áo len này thế nào?\nDương Đồng Lạc: Kiểu dáng thì không tệ, chỉ là màu sắc có vẻ không hợp với bà lắm.\nNhân viên bán hàng: Người già mặc loại màu này là vừa, màu không đậm, chất lượng cũng đặc biệt tốt. Anh xem cô kia đang thử đấy, có đẹp không?\nVương Nhất Phi: Ừ, cũng khá đẹp đấy. Đồng Lạc, theo tôi nhớ, mẹ cũng thường mặc loại màu này, chắc bà sẽ thích, mua một chiếc đi.\nDương Đồng Lạc: Được, mẹ vui là hơn tất cả.\nNhân viên bán hàng: Đúng vậy, người già vui vẻ là quan trọng nhất. Cửa hàng chúng tôi đúng lúc cuối năm có chương trình, toàn bộ giảm giá còn 70%, rất đáng mua.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "王一飞和杨同乐在商场做什么？",
+          "q_vn": "Vương Nhất Phi và Dương Đồng Lạc đang làm gì ở trung tâm thương mại？",
+          "a_cn": "他们在给父母买衣服，正在挑选一件适合老妈穿的毛衣。",
+          "a_vn": "Họ đang mua quần áo cho cha mẹ, đang chọn một chiếc áo len hợp với mẹ."
+        },
+        {
+          "q_cn": "售货员是怎么介绍这件毛衣的？",
+          "q_vn": "Nhân viên bán hàng đã giới thiệu chiếc áo len này như thế nào？",
+          "a_cn": "售货员说老年人穿这种颜色的衣服正合适，颜色不深，质量特别好，而且店里年底有活动，全场打七折。",
+          "a_vn": "Nhân viên bán hàng nói người già mặc màu này là vừa, màu không đậm, chất lượng đặc biệt tốt, hơn nữa cửa hàng cuối năm có chương trình giảm giá còn 70%."
+        },
+        {
+          "q_cn": "杨同乐对给老妈买毛衣这件事是什么态度？",
+          "q_vn": "Dương Đồng Lạc có thái độ thế nào về việc mua áo len cho mẹ？",
+          "a_cn": "他觉得老妈高兴比什么都重要，所以愿意买这件毛衣给她。",
+          "a_vn": "Anh ấy cảm thấy mẹ vui vẻ là quan trọng hơn tất cả, nên sẵn lòng mua chiếc áo len này cho bà."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明",
+          "cn": "爷爷、奶奶还没回来呢？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "没呢，估计快了。下午老年班举办一期听力保护活动，他们去参加活动了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "他们的活动还挺丰富的！",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "嗯。小明最近要考试，心里有点儿烦，昨天因为脱、挂衣服这点儿小事，就对奶奶发脾气了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "是吗？他这样做老人该伤心了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "就是啊。他也不是不知道自己错了，我批评他以后，他马上说放学回来就向奶奶道歉。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好的，我也再跟他聊聊。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "那就更好了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Lưu Minh: Ông bà vẫn chưa về sao?\nVương Nhất Tuyết: Chưa đâu, ước tính sắp rồi. Chiều nay lớp người cao tuổi tổ chức một kỳ hoạt động bảo vệ thính lực, ông bà đi tham gia hoạt động rồi.\nLưu Minh: Hoạt động của ông bà cũng khá phong phú đấy!\nVương Nhất Tuyết: Ừ. Tiểu Minh gần đây phải thi, trong lòng có chút bực bội, hôm qua vì chuyện cởi, treo áo nhỏ nhặt mà nổi nóng với bà.\nLưu Minh: Thật sao? Nó làm vậy chắc ông bà buồn lòng rồi.\nVương Nhất Tuyết: Đúng vậy đấy. Nó cũng không phải là không biết mình sai, sau khi tôi phê bình nó, nó liền nói tan học về sẽ xin lỗi bà ngay.\nLưu Minh: Được, anh cũng sẽ nói chuyện thêm với nó.\nVương Nhất Tuyết: Vậy thì càng tốt.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "爷爷奶奶下午去做什么了？",
+          "q_vn": "Chiều nay ông bà đã đi làm gì？",
+          "a_cn": "他们去参加老年班举办的一期听力保护活动了。",
+          "a_vn": "Ông bà đi tham gia một kỳ hoạt động bảo vệ thính lực do lớp người cao tuổi tổ chức."
+        },
+        {
+          "q_cn": "小明为什么对奶奶发脾气？",
+          "q_vn": "Vì sao Tiểu Minh nổi nóng với bà？",
+          "a_cn": "因为他最近要考试，心里有点儿烦，昨天因为脱、挂衣服这点儿小事就对奶奶发了脾气。",
+          "a_vn": "Vì gần đây cậu bé phải thi, trong lòng có chút bực bội, hôm qua vì chuyện cởi, treo áo nhỏ nhặt mà nổi nóng với bà."
+        },
+        {
+          "q_cn": "小明知道自己做错了以后打算怎么做？",
+          "q_vn": "Sau khi biết mình làm sai, Tiểu Minh định làm gì？",
+          "a_cn": "他打算放学回来就向奶奶道歉。",
+          "a_vn": "Cậu định tan học về sẽ xin lỗi bà ngay."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "杨同乐的老家在上海，他自毕业后一直在北京工作。虽然没和父母生活在一起，但父子、母子关系特别好。杨同乐很关心父母，无论平时工作有多忙，他每个周末都会给父母打电话。条件允许时，他会回上海看父母。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "刘明和王一雪结婚后，一直没有和父母生活在一起，他们平时会另外找时间去看父母，帮父母做做饭，打扫打扫卫生。这两年，刘明的母亲身体不太好，他们很担心，就把父母接到了自己家里照顾。父母待在他们身边，他们也终于能放心地去工作了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Quê của Dương Đồng Lạc ở Thượng Hải, từ khi tốt nghiệp anh luôn làm việc ở Bắc Kinh. Mặc dù không sống cùng cha mẹ, nhưng quan hệ cha con, mẹ con đều rất tốt. Dương Đồng Lạc rất quan tâm đến cha mẹ, dù công việc hàng ngày có bận đến đâu, mỗi cuối tuần anh đều gọi điện cho cha mẹ. Khi điều kiện cho phép, anh sẽ về Thượng Hải thăm cha mẹ.\nLưu Minh và Vương Nhất Tuyết sau khi kết hôn, vẫn không sống cùng cha mẹ, bình thường họ sẽ tìm thời gian riêng để đi thăm cha mẹ, giúp cha mẹ nấu cơm, dọn dẹp vệ sinh. Hai năm nay, sức khỏe của mẹ Lưu Minh không tốt lắm, họ rất lo lắng, nên đã đón cha mẹ về sống cùng nhà để chăm sóc. Có cha mẹ ở bên cạnh, họ cũng rốt cuộc có thể yên tâm đi làm.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "杨同乐是怎么表达对父母的关心的？",
+          "q_vn": "Dương Đồng Lạc thể hiện sự quan tâm đến cha mẹ như thế nào？",
+          "a_cn": "无论平时工作有多忙，他每个周末都会给父母打电话，条件允许时还会回上海看父母。",
+          "a_vn": "Dù công việc hàng ngày có bận đến đâu, mỗi cuối tuần anh đều gọi điện cho cha mẹ, khi điều kiện cho phép còn về Thượng Hải thăm cha mẹ."
+        },
+        {
+          "q_cn": "刘明和王一雪为什么把父母接到自己家里照顾？",
+          "q_vn": "Vì sao Lưu Minh và Vương Nhất Tuyết đón cha mẹ về nhà mình chăm sóc？",
+          "a_cn": "因为这两年刘明母亲身体不太好，他们很担心，所以把父母接到自己家里照顾。",
+          "a_vn": "Vì hai năm nay sức khỏe của mẹ Lưu Minh không tốt lắm, họ rất lo lắng, nên đã đón cha mẹ về nhà mình chăm sóc."
+        },
+        {
+          "q_cn": "父母搬去和刘明、王一雪一起住后，给他们带来了什么变化？",
+          "q_vn": "Sau khi cha mẹ dọn đến sống cùng Lưu Minh và Vương Nhất Tuyết, điều đó mang lại thay đổi gì cho họ？",
+          "a_cn": "父母待在他们身边，他们终于能放心地去工作了。",
+          "a_vn": "Có cha mẹ ở bên cạnh, họ cuối cùng có thể yên tâm đi làm."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "下班回家，林静静将父母从老家寄来的鸡汤热了热，当闻到从小就熟悉的味道时，平时冷静的她鼻子还是酸了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "林静静一个人来北京工作三年了，父母总是担心她为了节约时间而不好好吃饭，所以每个月都给她寄各种好吃的。这次母亲专门做了林静静最爱喝的鸡汤，为了让食物新鲜，父亲选择了城里最快的快递，上午寄出，下午就能收到。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "鸡汤很鲜，林静静心里更暖，她觉得父母好像就在身边。都说\"儿行千里母担忧\"，父母总对她说：\"遇到困难别害怕，要勇敢面对，任何时候都可以和父母商量。\"尽管在大城市生活压力有些大，但每当想到父母的这些话，尝到来自老家熟悉的味道，她就觉得又能笑着面对生活了。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Tan làm về nhà, Lâm Tĩnh Tĩnh hâm nóng lại món canh gà mà cha mẹ từ quê gửi đến, khi ngửi thấy mùi vị quen thuộc từ nhỏ, cô vốn luôn bình tĩnh mà mũi vẫn cay cay.\nLâm Tĩnh Tĩnh một mình đến Bắc Kinh làm việc đã ba năm, cha mẹ luôn lo lắng cô vì tiết kiệm thời gian mà không ăn uống đàng hoàng, nên mỗi tháng đều gửi cho cô các loại đồ ăn ngon. Lần này mẹ đặc biệt làm món canh gà mà Lâm Tĩnh Tĩnh thích uống nhất, để giữ cho thực phẩm được tươi, bố đã chọn dịch vụ chuyển phát nhanh nhất trong thành phố, gửi vào buổi sáng, buổi chiều đã nhận được.\nCanh gà rất ngon, lòng Lâm Tĩnh Tĩnh càng thêm ấm áp, cô cảm thấy như cha mẹ đang ở bên cạnh. Người ta vẫn nói \"con đi xa ngàn dặm mẹ lo âu\", cha mẹ luôn nói với cô: \"Gặp khó khăn đừng sợ, phải can đảm đối mặt, bất cứ khi nào cũng có thể bàn bạc với cha mẹ.\" Dù sống ở thành phố lớn áp lực có phần lớn, nhưng mỗi khi nhớ đến những lời cha mẹ nói, nếm được hương vị quen thuộc từ quê nhà, cô lại cảm thấy có thể mỉm cười đối mặt với cuộc sống.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "林静静下班回家后做了什么，她当时的心情怎么样？",
+          "q_vn": "Sau khi tan làm về nhà, Lâm Tĩnh Tĩnh đã làm gì, tâm trạng của cô lúc đó thế nào？",
+          "a_cn": "她把父母从老家寄来的鸡汤热了热，闻到熟悉的味道时，平时冷静的她鼻子还是酸了，心里很感动。",
+          "a_vn": "Cô hâm nóng lại món canh gà mà cha mẹ từ quê gửi đến, khi ngửi thấy mùi vị quen thuộc, cô vốn luôn bình tĩnh mà mũi vẫn cay cay, trong lòng rất xúc động."
+        },
+        {
+          "q_cn": "父母为什么每个月都给林静静寄好吃的？",
+          "q_vn": "Vì sao mỗi tháng cha mẹ đều gửi đồ ăn ngon cho Lâm Tĩnh Tĩnh？",
+          "a_cn": "因为父母担心她一个人在北京工作，为了节约时间而不好好吃饭，所以每个月都给她寄各种好吃的。",
+          "a_vn": "Vì cha mẹ lo lắng cô một mình làm việc ở Bắc Kinh, vì tiết kiệm thời gian mà không ăn uống đàng hoàng, nên mỗi tháng đều gửi cho cô các loại đồ ăn ngon."
+        },
+        {
+          "q_cn": "父母常对林静静说的话对她有什么影响？",
+          "q_vn": "Những lời cha mẹ thường nói với Lâm Tĩnh Tĩnh có ảnh hưởng gì đến cô？",
+          "a_cn": "父母常说遇到困难别害怕，要勇敢面对，任何时候都可以和父母商量，这些话让她在生活压力大时还能笑着面对生活。",
+          "a_vn": "Cha mẹ thường nói gặp khó khăn đừng sợ, phải can đảm đối mặt, bất cứ khi nào cũng có thể bàn bạc với cha mẹ, những lời này giúp cô dù áp lực sống lớn vẫn có thể mỉm cười đối mặt với cuộc sống."
+        }
+      ]
+    }
+  ]
+}

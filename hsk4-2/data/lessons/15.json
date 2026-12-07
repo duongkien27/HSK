@@ -1,0 +1,1169 @@
+{
+  "vocab": [
+    {
+      "hanzi": "期中",
+      "pinyin": "qīzhōng",
+      "pos": "dt.",
+      "vn": "giữa kỳ",
+      "examples": [
+        {
+          "cn": "期中考试快到了，大家都在认真复习。",
+          "pinyin": "Qīzhōng kǎoshì kuài dào le, dàjiā dōu zài rènzhēn fùxí.",
+          "vn": "Kỳ thi giữa kỳ sắp đến rồi, mọi người đều đang ôn tập chăm chỉ."
+        },
+        {
+          "cn": "这是我们这学期的期中成绩。",
+          "pinyin": "Zhè shì wǒmen zhè xuéqī de qīzhōng chéngjì.",
+          "vn": "Đây là điểm giữa kỳ của học kỳ này của chúng tôi."
+        },
+        {
+          "cn": "期中考试后，老师给我们讲了很多重点。",
+          "pinyin": "Qīzhōng kǎoshì hòu, lǎoshī gěi wǒmen jiǎng le hěn duō zhòngdiǎn.",
+          "vn": "Sau kỳ thi giữa kỳ, giáo viên đã giảng cho chúng tôi nhiều trọng điểm."
+        }
+      ]
+    },
+    {
+      "hanzi": "医药",
+      "pinyin": "yīyào",
+      "pos": "dt.",
+      "vn": "y dược, thuốc men",
+      "examples": [
+        {
+          "cn": "他在一家医药公司工作。",
+          "pinyin": "Tā zài yì jiā yīyào gōngsī gōngzuò.",
+          "vn": "Anh ấy làm việc ở một công ty y dược."
+        },
+        {
+          "cn": "这个城市有很多医药企业。",
+          "pinyin": "Zhège chéngshì yǒu hěn duō yīyào qǐyè.",
+          "vn": "Thành phố này có rất nhiều doanh nghiệp y dược."
+        },
+        {
+          "cn": "医药行业发展得很快。",
+          "pinyin": "Yīyào hángyè fāzhǎn de hěn kuài.",
+          "vn": "Ngành y dược phát triển rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "应聘",
+      "pinyin": "yìngpìn",
+      "pos": "dgt.",
+      "vn": "ứng tuyển, dự tuyển",
+      "examples": [
+        {
+          "cn": "他去一家公司应聘销售的工作。",
+          "pinyin": "Tā qù yì jiā gōngsī yìngpìn xiāoshòu de gōngzuò.",
+          "vn": "Anh ấy đến một công ty ứng tuyển vị trí bán hàng."
+        },
+        {
+          "cn": "我打算下个月去应聘实习生。",
+          "pinyin": "Wǒ dǎsuan xià ge yuè qù yìngpìn shíxíshēng.",
+          "vn": "Tôi định tháng sau đi ứng tuyển vị trí thực tập sinh."
+        },
+        {
+          "cn": "应聘前要先准备好简历。",
+          "pinyin": "Yìngpìn qián yào xiān zhǔnbèi hǎo jiǎnlì.",
+          "vn": "Trước khi ứng tuyển phải chuẩn bị sẵn sơ yếu lý lịch."
+        }
+      ]
+    },
+    {
+      "hanzi": "招聘",
+      "pinyin": "zhāopìn",
+      "pos": "dgt.",
+      "vn": "tuyển dụng",
+      "examples": [
+        {
+          "cn": "这家公司正在招聘新员工。",
+          "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn xīn yuángōng.",
+          "vn": "Công ty này đang tuyển dụng nhân viên mới."
+        },
+        {
+          "cn": "学校里贴着招聘启示。",
+          "pinyin": "Xuéxiào lǐ tiē zhe zhāopìn qǐshì.",
+          "vn": "Trong trường dán thông báo tuyển dụng."
+        },
+        {
+          "cn": "很多公司都喜欢在网上招聘。",
+          "pinyin": "Hěn duō gōngsī dōu xǐhuan zài wǎng shàng zhāopìn.",
+          "vn": "Nhiều công ty thích tuyển dụng qua mạng."
+        }
+      ]
+    },
+    {
+      "hanzi": "实习",
+      "pinyin": "shíxí",
+      "pos": "dgt.",
+      "vn": "thực tập",
+      "examples": [
+        {
+          "cn": "暑假我去一家公司实习了。",
+          "pinyin": "Shǔjià wǒ qù yì jiā gōngsī shíxí le.",
+          "vn": "Kỳ nghỉ hè tôi đã đi thực tập ở một công ty."
+        },
+        {
+          "cn": "实习能让我们积累工作经验。",
+          "pinyin": "Shíxí néng ràng wǒmen jīlěi gōngzuò jīngyàn.",
+          "vn": "Thực tập có thể giúp chúng ta tích lũy kinh nghiệm làm việc."
+        },
+        {
+          "cn": "他在医院实习了三个月。",
+          "pinyin": "Tā zài yīyuàn shíxí le sān ge yuè.",
+          "vn": "Anh ấy đã thực tập ở bệnh viện ba tháng."
+        }
+      ]
+    },
+    {
+      "hanzi": "考虑",
+      "pinyin": "kǎolǜ",
+      "pos": "dgt.",
+      "vn": "xem xét, cân nhắc",
+      "examples": [
+        {
+          "cn": "我正在考虑要不要换工作。",
+          "pinyin": "Wǒ zhèngzài kǎolǜ yào bu yào huàn gōngzuò.",
+          "vn": "Tôi đang cân nhắc có nên đổi việc hay không."
+        },
+        {
+          "cn": "这个问题需要好好考虑。",
+          "pinyin": "Zhège wèntí xūyào hǎohǎo kǎolǜ.",
+          "vn": "Vấn đề này cần phải cân nhắc kỹ."
+        },
+        {
+          "cn": "他考虑了很久才做出决定。",
+          "pinyin": "Tā kǎolǜ le hěn jiǔ cái zuò chū juédìng.",
+          "vn": "Anh ấy đã cân nhắc rất lâu mới đưa ra quyết định."
+        }
+      ]
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "pos": "dt.",
+      "vn": "cơ quan, đơn vị công tác",
+      "examples": [
+        {
+          "cn": "他在一个国家单位工作。",
+          "pinyin": "Tā zài yí ge guójiā dānwèi gōngzuò.",
+          "vn": "Anh ấy làm việc ở một cơ quan nhà nước."
+        },
+        {
+          "cn": "你们单位最近招人吗？",
+          "pinyin": "Nǐmen dānwèi zuìjìn zhāo rén ma?",
+          "vn": "Đơn vị của bạn gần đây có tuyển người không?"
+        },
+        {
+          "cn": "这家单位的福利很好。",
+          "pinyin": "Zhè jiā dānwèi de fúlì hěn hǎo.",
+          "vn": "Chế độ phúc lợi của đơn vị này rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "毕业生",
+      "pinyin": "bìyèshēng",
+      "pos": "dt.",
+      "vn": "sinh viên tốt nghiệp",
+      "examples": [
+        {
+          "cn": "今年的毕业生找工作不太容易。",
+          "pinyin": "Jīnnián de bìyèshēng zhǎo gōngzuò bú tài róngyì.",
+          "vn": "Sinh viên tốt nghiệp năm nay tìm việc không dễ lắm."
+        },
+        {
+          "cn": "很多毕业生选择继续读研究生。",
+          "pinyin": "Hěn duō bìyèshēng xuǎnzé jìxù dú yánjiūshēng.",
+          "vn": "Nhiều sinh viên tốt nghiệp chọn tiếp tục học thạc sĩ."
+        },
+        {
+          "cn": "这家公司每年都招聘毕业生。",
+          "pinyin": "Zhè jiā gōngsī měinián dōu zhāopìn bìyèshēng.",
+          "vn": "Công ty này hàng năm đều tuyển dụng sinh viên mới ra trường."
+        }
+      ]
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "pos": "dt./dgt.",
+      "vn": "kinh nghiệm, trải qua",
+      "examples": [
+        {
+          "cn": "这是我第一次面试的经历。",
+          "pinyin": "Zhè shì wǒ dì yī cì miànshì de jīnglì.",
+          "vn": "Đây là lần đầu tiên tôi có kinh nghiệm phỏng vấn."
+        },
+        {
+          "cn": "他经历了很多困难才成功。",
+          "pinyin": "Tā jīnglì le hěn duō kùnnan cái chénggōng.",
+          "vn": "Anh ấy đã trải qua nhiều khó khăn mới thành công."
+        },
+        {
+          "cn": "实习经历对找工作很有帮助。",
+          "pinyin": "Shíxí jīnglì duì zhǎo gōngzuò hěn yǒu bāngzhù.",
+          "vn": "Kinh nghiệm thực tập rất có ích cho việc tìm việc."
+        }
+      ]
+    },
+    {
+      "hanzi": "消息",
+      "pinyin": "xiāoxi",
+      "pos": "dt.",
+      "vn": "tin tức, tin nhắn",
+      "examples": [
+        {
+          "cn": "我还没收到公司的消息。",
+          "pinyin": "Wǒ hái méi shōudào gōngsī de xiāoxi.",
+          "vn": "Tôi vẫn chưa nhận được tin tức từ công ty."
+        },
+        {
+          "cn": "他告诉了我一个好消息。",
+          "pinyin": "Tā gàosù le wǒ yí ge hǎo xiāoxi.",
+          "vn": "Anh ấy báo cho tôi một tin tốt."
+        },
+        {
+          "cn": "希望明天能有好消息。",
+          "pinyin": "Xīwàng míngtiān néng yǒu hǎo xiāoxi.",
+          "vn": "Hy vọng ngày mai sẽ có tin tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "报名",
+      "pinyin": "bàomíng",
+      "pos": "dgt.",
+      "vn": "đăng ký",
+      "examples": [
+        {
+          "cn": "我已经在网上报名了。",
+          "pinyin": "Wǒ yǐjīng zài wǎng shàng bàomíng le.",
+          "vn": "Tôi đã đăng ký trên mạng rồi."
+        },
+        {
+          "cn": "报名的人很多，竞争很激烈。",
+          "pinyin": "Bàomíng de rén hěn duō, jìngzhēng hěn jīliè.",
+          "vn": "Người đăng ký rất nhiều, cạnh tranh rất gay gắt."
+        },
+        {
+          "cn": "报名截止时间是这周五。",
+          "pinyin": "Bàomíng jiézhǐ shíjiān shì zhè zhōu wǔ.",
+          "vn": "Thời gian hết hạn đăng ký là thứ Sáu tuần này."
+        }
+      ]
+    },
+    {
+      "hanzi": "填写",
+      "pinyin": "tiánxiě",
+      "pos": "dgt.",
+      "vn": "điền, viết vào",
+      "examples": [
+        {
+          "cn": "请填写这张表格。",
+          "pinyin": "Qǐng tiánxiě zhè zhāng biǎogé.",
+          "vn": "Xin hãy điền vào tờ phiếu này."
+        },
+        {
+          "cn": "我填写了个人信息后就提交了。",
+          "pinyin": "Wǒ tiánxiě le gèrén xìnxī hòu jiù tíjiāo le.",
+          "vn": "Tôi điền thông tin cá nhân xong là nộp luôn."
+        },
+        {
+          "cn": "这里需要填写你的联系方式。",
+          "pinyin": "Zhèlǐ xūyào tiánxiě nǐ de liánxì fāngshì.",
+          "vn": "Ở đây cần điền thông tin liên hệ của bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔试",
+      "pinyin": "bǐshì",
+      "pos": "dgt.",
+      "vn": "thi viết",
+      "examples": [
+        {
+          "cn": "明天上午要进行笔试。",
+          "pinyin": "Míngtiān shàngwǔ yào jìnxíng bǐshì.",
+          "vn": "Sáng mai sẽ tiến hành thi viết."
+        },
+        {
+          "cn": "笔试的内容主要是专业知识。",
+          "pinyin": "Bǐshì de nèiróng zhǔyào shì zhuānyè zhīshi.",
+          "vn": "Nội dung thi viết chủ yếu là kiến thức chuyên môn."
+        },
+        {
+          "cn": "他笔试通过了，接下来要面试。",
+          "pinyin": "Tā bǐshì tōngguò le, jiē xiàlái yào miànshì.",
+          "vn": "Anh ấy đã đỗ thi viết, tiếp theo phải phỏng vấn."
+        }
+      ]
+    },
+    {
+      "hanzi": "面试",
+      "pinyin": "miànshì",
+      "pos": "dgt.",
+      "vn": "phỏng vấn",
+      "examples": [
+        {
+          "cn": "我下周要去面试。",
+          "pinyin": "Wǒ xià zhōu yào qù miànshì.",
+          "vn": "Tuần sau tôi phải đi phỏng vấn."
+        },
+        {
+          "cn": "面试的时候要穿正式一点儿。",
+          "pinyin": "Miànshì de shíhou yào chuān zhèngshì yìdiǎnr.",
+          "vn": "Khi phỏng vấn phải ăn mặc chỉnh tề hơn một chút."
+        },
+        {
+          "cn": "他面试的表现很好。",
+          "pinyin": "Tā miànshì de biǎoxiàn hěn hǎo.",
+          "vn": "Anh ấy thể hiện rất tốt khi phỏng vấn."
+        }
+      ]
+    },
+    {
+      "hanzi": "答",
+      "pinyin": "dá",
+      "pos": "dgt.",
+      "vn": "trả lời, đáp",
+      "examples": [
+        {
+          "cn": "老师问的问题他都答对了。",
+          "pinyin": "Lǎoshī wèn de wèntí tā dōu dá duì le.",
+          "vn": "Những câu hỏi giáo viên đặt ra anh ấy đều trả lời đúng."
+        },
+        {
+          "cn": "这道题我不知道怎么答。",
+          "pinyin": "Zhè dào tí wǒ bù zhīdào zěnme dá.",
+          "vn": "Câu hỏi này tôi không biết trả lời thế nào."
+        },
+        {
+          "cn": "他答得很认真。",
+          "pinyin": "Tā dá de hěn rènzhēn.",
+          "vn": "Anh ấy trả lời rất nghiêm túc."
+        }
+      ]
+    },
+    {
+      "hanzi": "由",
+      "pinyin": "yóu",
+      "pos": "giới.",
+      "vn": "do, bởi",
+      "examples": [
+        {
+          "cn": "这件事由他来负责。",
+          "pinyin": "Zhè jiàn shì yóu tā lái fùzé.",
+          "vn": "Việc này do anh ấy phụ trách."
+        },
+        {
+          "cn": "这个项目是由我们公司完成的。",
+          "pinyin": "Zhège xiàngmù shì yóu wǒmen gōngsī wánchéng de.",
+          "vn": "Dự án này do công ty chúng tôi hoàn thành."
+        },
+        {
+          "cn": "晚会由学生会组织。",
+          "pinyin": "Wǎnhuì yóu xuéshēnghuì zǔzhī.",
+          "vn": "Dạ hội do hội sinh viên tổ chức."
+        }
+      ]
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "pos": "dt.",
+      "vn": "bộ phận, phòng ban",
+      "examples": [
+        {
+          "cn": "我在销售部门工作。",
+          "pinyin": "Wǒ zài xiāoshòu bùmén gōngzuò.",
+          "vn": "Tôi làm việc ở bộ phận bán hàng."
+        },
+        {
+          "cn": "这个部门最近很忙。",
+          "pinyin": "Zhège bùmén zuìjìn hěn máng.",
+          "vn": "Bộ phận này gần đây rất bận."
+        },
+        {
+          "cn": "他调到了另一个部门。",
+          "pinyin": "Tā diàodào le lìng yí ge bùmén.",
+          "vn": "Anh ấy đã chuyển sang một bộ phận khác."
+        }
+      ]
+    },
+    {
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "pos": "dt.",
+      "vn": "người phụ trách",
+      "examples": [
+        {
+          "cn": "他是这个项目的负责人。",
+          "pinyin": "Tā shì zhège xiàngmù de fùzérén.",
+          "vn": "Anh ấy là người phụ trách dự án này."
+        },
+        {
+          "cn": "你可以直接找部门负责人。",
+          "pinyin": "Nǐ kěyǐ zhíjiē zhǎo bùmén fùzérén.",
+          "vn": "Bạn có thể trực tiếp tìm người phụ trách bộ phận."
+        },
+        {
+          "cn": "负责人对这次活动很满意。",
+          "pinyin": "Fùzérén duì zhè cì huódòng hěn mǎnyì.",
+          "vn": "Người phụ trách rất hài lòng về hoạt động lần này."
+        }
+      ]
+    },
+    {
+      "hanzi": "不论",
+      "pinyin": "búlùn",
+      "pos": "liên.",
+      "vn": "bất kể, không kể",
+      "examples": [
+        {
+          "cn": "不论结果怎么样，我都尽力了。",
+          "pinyin": "Búlùn jiéguǒ zěnmeyàng, wǒ dōu jìnlì le.",
+          "vn": "Bất kể kết quả thế nào, tôi đều đã cố gắng hết sức."
+        },
+        {
+          "cn": "不论天气好不好，他都会去跑步。",
+          "pinyin": "Búlùn tiānqì hǎo bu hǎo, tā dōu huì qù pǎobù.",
+          "vn": "Bất kể thời tiết thế nào, anh ấy đều đi chạy bộ."
+        },
+        {
+          "cn": "不论遇到什么困难，我们都要坚持。",
+          "pinyin": "Búlùn yùdào shénme kùnnan, wǒmen dōu yào jiānchí.",
+          "vn": "Bất kể gặp khó khăn gì, chúng ta đều phải kiên trì."
+        }
+      ]
+    },
+    {
+      "hanzi": "肯定",
+      "pinyin": "kěndìng",
+      "pos": "phó./tt.",
+      "vn": "chắc chắn, khẳng định",
+      "examples": [
+        {
+          "cn": "他肯定会来参加比赛。",
+          "pinyin": "Tā kěndìng huì lái cānjiā bǐsài.",
+          "vn": "Anh ấy chắc chắn sẽ đến tham gia thi đấu."
+        },
+        {
+          "cn": "老师肯定了我们的努力。",
+          "pinyin": "Lǎoshī kěndìng le wǒmen de nǔlì.",
+          "vn": "Giáo viên đã khẳng định sự cố gắng của chúng tôi."
+        },
+        {
+          "cn": "这件事肯定对你有帮助。",
+          "pinyin": "Zhè jiàn shì kěndìng duì nǐ yǒu bāngzhù.",
+          "vn": "Việc này chắc chắn có ích cho bạn."
+        }
+      ]
+    },
+    {
+      "hanzi": "短信",
+      "pinyin": "duǎnxìn",
+      "pos": "dt.",
+      "vn": "tin nhắn (điện thoại)",
+      "examples": [
+        {
+          "cn": "他给我发了一条短信。",
+          "pinyin": "Tā gěi wǒ fā le yì tiáo duǎnxìn.",
+          "vn": "Anh ấy gửi cho tôi một tin nhắn."
+        },
+        {
+          "cn": "我看到短信后立刻回复了。",
+          "pinyin": "Wǒ kàndào duǎnxìn hòu lìkè huífù le.",
+          "vn": "Tôi nhìn thấy tin nhắn liền trả lời ngay."
+        },
+        {
+          "cn": "公司通过短信通知了面试结果。",
+          "pinyin": "Gōngsī tōngguò duǎnxìn tōngzhī le miànshì jiéguǒ.",
+          "vn": "Công ty thông báo kết quả phỏng vấn qua tin nhắn."
+        }
+      ]
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "pos": "tt./dgt.",
+      "vn": "xúc động, hào hứng",
+      "examples": [
+        {
+          "cn": "听到这个好消息，我特别激动。",
+          "pinyin": "Tīngdào zhège hǎo xiāoxi, wǒ tèbié jīdòng.",
+          "vn": "Nghe được tin tốt này, tôi vô cùng xúc động."
+        },
+        {
+          "cn": "他说话的声音很激动。",
+          "pinyin": "Tā shuōhuà de shēngyīn hěn jīdòng.",
+          "vn": "Giọng nói của anh ấy rất xúc động."
+        },
+        {
+          "cn": "比赛结果让大家都很激动。",
+          "pinyin": "Bǐsài jiéguǒ ràng dàjiā dōu hěn jīdòng.",
+          "vn": "Kết quả thi đấu khiến mọi người đều rất xúc động."
+        }
+      ]
+    },
+    {
+      "hanzi": "扔",
+      "pinyin": "rēng",
+      "pos": "dgt.",
+      "vn": "vứt, ném",
+      "examples": [
+        {
+          "cn": "别把垃圾扔在地上。",
+          "pinyin": "Bié bǎ lājī rēng zài dìshang.",
+          "vn": "Đừng vứt rác xuống đất."
+        },
+        {
+          "cn": "他把球扔给了我。",
+          "pinyin": "Tā bǎ qiú rēng gěi le wǒ.",
+          "vn": "Anh ấy ném quả bóng cho tôi."
+        },
+        {
+          "cn": "她激动得把帽子扔了起来。",
+          "pinyin": "Tā jīdòng de bǎ màozi rēng le qǐlái.",
+          "vn": "Cô ấy xúc động đến mức tung mũ lên."
+        }
+      ]
+    },
+    {
+      "hanzi": "理发",
+      "pinyin": "lǐfà",
+      "pos": "dgt.",
+      "vn": "cắt tóc",
+      "examples": [
+        {
+          "cn": "我周末要去理发。",
+          "pinyin": "Wǒ zhōumò yào qù lǐfà.",
+          "vn": "Cuối tuần tôi phải đi cắt tóc."
+        },
+        {
+          "cn": "这家理发店的师傅手艺很好。",
+          "pinyin": "Zhè jiā lǐfà diàn de shīfu shǒuyì hěn hǎo.",
+          "vn": "Thợ của tiệm cắt tóc này rất khéo tay."
+        },
+        {
+          "cn": "面试前他特意去理发了。",
+          "pinyin": "Miànshì qián tā tèyì qù lǐfà le.",
+          "vn": "Trước khi phỏng vấn anh ấy đặc biệt đi cắt tóc."
+        }
+      ]
+    },
+    {
+      "hanzi": "镜子",
+      "pinyin": "jìngzi",
+      "pos": "dt.",
+      "vn": "cái gương",
+      "examples": [
+        {
+          "cn": "她站在镜子前看了看自己。",
+          "pinyin": "Tā zhàn zài jìngzi qián kàn le kàn zìjǐ.",
+          "vn": "Cô ấy đứng trước gương nhìn mình một chút."
+        },
+        {
+          "cn": "这面镜子很大。",
+          "pinyin": "Zhè miàn jìngzi hěn dà.",
+          "vn": "Cái gương này rất lớn."
+        },
+        {
+          "cn": "他对着镜子练习自我介绍。",
+          "pinyin": "Tā duì zhe jìngzi liànxí zìwǒ jièshào.",
+          "vn": "Anh ấy đối diện với gương luyện tập tự giới thiệu."
+        }
+      ]
+    },
+    {
+      "hanzi": "自我",
+      "pinyin": "zìwǒ",
+      "pos": "đt.",
+      "vn": "tự mình, bản thân",
+      "examples": [
+        {
+          "cn": "面试时要先做自我介绍。",
+          "pinyin": "Miànshì shí yào xiān zuò zìwǒ jièshào.",
+          "vn": "Khi phỏng vấn phải tự giới thiệu bản thân trước."
+        },
+        {
+          "cn": "他很会自我调整心态。",
+          "pinyin": "Tā hěn huì zìwǒ tiáozhěng xīntài.",
+          "vn": "Anh ấy rất biết tự điều chỉnh tâm lý bản thân."
+        },
+        {
+          "cn": "我们要学会自我管理。",
+          "pinyin": "Wǒmen yào xuéhuì zìwǒ guǎnlǐ.",
+          "vn": "Chúng ta phải học cách tự quản lý bản thân."
+        }
+      ]
+    },
+    {
+      "hanzi": "能够",
+      "pinyin": "nénggòu",
+      "pos": "dgt.",
+      "vn": "có thể",
+      "examples": [
+        {
+          "cn": "我希望能够通过这次考试。",
+          "pinyin": "Wǒ xīwàng nénggòu tōngguò zhè cì kǎoshì.",
+          "vn": "Tôi hy vọng có thể vượt qua kỳ thi này."
+        },
+        {
+          "cn": "他能够熟练地使用这个软件。",
+          "pinyin": "Tā nénggòu shúliàn de shǐyòng zhège ruǎnjiàn.",
+          "vn": "Anh ấy có thể sử dụng thành thục phần mềm này."
+        },
+        {
+          "cn": "希望大家都能够顺利毕业。",
+          "pinyin": "Xīwàng dàjiā dōu nénggòu shùnlì bìyè.",
+          "vn": "Hy vọng mọi người đều có thể tốt nghiệp thuận lợi."
+        }
+      ]
+    },
+    {
+      "hanzi": "运用",
+      "pinyin": "yùnyòng",
+      "pos": "dgt.",
+      "vn": "vận dụng",
+      "examples": [
+        {
+          "cn": "他能很好地运用所学的知识。",
+          "pinyin": "Tā néng hěn hǎo de yùnyòng suǒ xué de zhīshi.",
+          "vn": "Anh ấy có thể vận dụng tốt những kiến thức đã học."
+        },
+        {
+          "cn": "这篇文章运用了很多例子。",
+          "pinyin": "Zhè piān wénzhāng yùnyòng le hěn duō lìzi.",
+          "vn": "Bài viết này vận dụng rất nhiều ví dụ."
+        },
+        {
+          "cn": "实习能让我们运用理论知识。",
+          "pinyin": "Shíxí néng ràng wǒmen yùnyòng lǐlùn zhīshi.",
+          "vn": "Thực tập có thể giúp chúng ta vận dụng kiến thức lý thuyết."
+        }
+      ]
+    },
+    {
+      "hanzi": "工厂",
+      "pinyin": "gōngchǎng",
+      "pos": "dt.",
+      "vn": "nhà máy, xí nghiệp",
+      "examples": [
+        {
+          "cn": "他在一家工厂上班。",
+          "pinyin": "Tā zài yì jiā gōngchǎng shàngbān.",
+          "vn": "Anh ấy làm việc ở một nhà máy."
+        },
+        {
+          "cn": "这个工厂生产手机零件。",
+          "pinyin": "Zhège gōngchǎng shēngchǎn shǒujī língjiàn.",
+          "vn": "Nhà máy này sản xuất linh kiện điện thoại."
+        },
+        {
+          "cn": "工厂里的工作比较辛苦。",
+          "pinyin": "Gōngchǎng lǐ de gōngzuò bǐjiào xīnkǔ.",
+          "vn": "Công việc trong nhà máy khá vất vả."
+        }
+      ]
+    },
+    {
+      "hanzi": "规定",
+      "pinyin": "guīdìng",
+      "pos": "dt./dgt.",
+      "vn": "quy định",
+      "examples": [
+        {
+          "cn": "公司有很多规定。",
+          "pinyin": "Gōngsī yǒu hěn duō guīdìng.",
+          "vn": "Công ty có rất nhiều quy định."
+        },
+        {
+          "cn": "学校规定八点上课。",
+          "pinyin": "Xuéxiào guīdìng bā diǎn shàngkè.",
+          "vn": "Nhà trường quy định tám giờ vào học."
+        },
+        {
+          "cn": "我们要遵守单位的规定。",
+          "pinyin": "Wǒmen yào zūnshǒu dānwèi de guīdìng.",
+          "vn": "Chúng ta phải tuân thủ quy định của đơn vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "课堂",
+      "pinyin": "kètáng",
+      "pos": "dt.",
+      "vn": "lớp học, giờ học",
+      "examples": [
+        {
+          "cn": "课堂上他总是认真听讲。",
+          "pinyin": "Kètáng shàng tā zǒngshì rènzhēn tīngjiǎng.",
+          "vn": "Trong giờ học anh ấy luôn nghe giảng rất chăm chú."
+        },
+        {
+          "cn": "这是一堂很有趣的课堂。",
+          "pinyin": "Zhè shì yí táng hěn yǒuqù de kètáng.",
+          "vn": "Đây là một giờ học rất thú vị."
+        },
+        {
+          "cn": "课堂上学的知识要多运用。",
+          "pinyin": "Kètáng shàng xué de zhīshi yào duō yùnyòng.",
+          "vn": "Kiến thức học trong giờ học cần vận dụng nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "完全",
+      "pinyin": "wánquán",
+      "pos": "phó./tt.",
+      "vn": "hoàn toàn",
+      "examples": [
+        {
+          "cn": "我完全同意你的看法。",
+          "pinyin": "Wǒ wánquán tóngyì nǐ de kànfǎ.",
+          "vn": "Tôi hoàn toàn đồng ý với quan điểm của bạn."
+        },
+        {
+          "cn": "这两件事完全不一样。",
+          "pinyin": "Zhè liǎng jiàn shì wánquán bù yíyàng.",
+          "vn": "Hai việc này hoàn toàn khác nhau."
+        },
+        {
+          "cn": "他完全理解了这个问题。",
+          "pinyin": "Tā wánquán lǐjiě le zhège wèntí.",
+          "vn": "Anh ấy đã hoàn toàn hiểu vấn đề này."
+        }
+      ]
+    },
+    {
+      "hanzi": "例如",
+      "pinyin": "lìrú",
+      "pos": "dgt.",
+      "vn": "ví dụ như",
+      "examples": [
+        {
+          "cn": "很多水果都很有营养，例如苹果、香蕉。",
+          "pinyin": "Hěn duō shuǐguǒ dōu hěn yǒu yíngyǎng, lìrú píngguǒ, xiāngjiāo.",
+          "vn": "Nhiều loại hoa quả rất bổ dưỡng, ví dụ như táo, chuối."
+        },
+        {
+          "cn": "这个城市有很多有名的地方，例如长城。",
+          "pinyin": "Zhège chéngshì yǒu hěn duō yǒumíng de dìfang, lìrú Chángchéng.",
+          "vn": "Thành phố này có nhiều nơi nổi tiếng, ví dụ như Trường Thành."
+        },
+        {
+          "cn": "学习方法有很多种，例如多读多写。",
+          "pinyin": "Xuéxí fāngfǎ yǒu hěn duō zhǒng, lìrú duō dú duō xiě.",
+          "vn": "Có nhiều phương pháp học tập, ví dụ như đọc nhiều viết nhiều."
+        }
+      ]
+    },
+    {
+      "hanzi": "不如",
+      "pinyin": "bùrú",
+      "pos": "dgt.",
+      "vn": "không bằng, chẳng bằng",
+      "examples": [
+        {
+          "cn": "坐地铁不如坐公交方便。",
+          "pinyin": "Zuò dìtiě bùrú zuò gōngjiāo fāngbiàn.",
+          "vn": "Đi tàu điện ngầm không tiện bằng đi xe buýt."
+        },
+        {
+          "cn": "这家餐厅的味道不如那家。",
+          "pinyin": "Zhè jiā cāntīng de wèidào bùrú nà jiā.",
+          "vn": "Vị của nhà hàng này không ngon bằng nhà hàng đó."
+        },
+        {
+          "cn": "光看书不如自己动手试一试。",
+          "pinyin": "Guāng kànshū bùrú zìjǐ dòngshǒu shì yi shì.",
+          "vn": "Chỉ đọc sách không bằng tự mình thử làm."
+        }
+      ]
+    },
+    {
+      "hanzi": "细节",
+      "pinyin": "xìjié",
+      "pos": "dt.",
+      "vn": "chi tiết",
+      "examples": [
+        {
+          "cn": "做事一定要注意细节。",
+          "pinyin": "Zuòshì yídìng yào zhùyì xìjié.",
+          "vn": "Làm việc nhất định phải chú ý chi tiết."
+        },
+        {
+          "cn": "他把每一个细节都记下来了。",
+          "pinyin": "Tā bǎ měi yí ge xìjié dōu jìxiàlái le.",
+          "vn": "Anh ấy ghi lại mọi chi tiết."
+        },
+        {
+          "cn": "这份报告的细节写得很清楚。",
+          "pinyin": "Zhè fèn bàogào de xìjié xiě de hěn qīngchu.",
+          "vn": "Chi tiết trong báo cáo này viết rất rõ ràng."
+        }
+      ]
+    },
+    {
+      "hanzi": "答案",
+      "pinyin": "dá'àn",
+      "pos": "dt.",
+      "vn": "đáp án, câu trả lời",
+      "examples": [
+        {
+          "cn": "这道题的答案是什么？",
+          "pinyin": "Zhè dào tí de dá'àn shì shénme?",
+          "vn": "Đáp án của câu hỏi này là gì?"
+        },
+        {
+          "cn": "老师还没公布答案。",
+          "pinyin": "Lǎoshī hái méi gōngbù dá'àn.",
+          "vn": "Giáo viên vẫn chưa công bố đáp án."
+        },
+        {
+          "cn": "有些问题没有标准答案。",
+          "pinyin": "Yǒuxiē wèntí méiyǒu biāozhǔn dá'àn.",
+          "vn": "Có những vấn đề không có đáp án chuẩn."
+        }
+      ]
+    },
+    {
+      "hanzi": "职业",
+      "pinyin": "zhíyè",
+      "pos": "dt.",
+      "vn": "nghề nghiệp",
+      "examples": [
+        {
+          "cn": "他对未来的职业有自己的规划。",
+          "pinyin": "Tā duì wèilái de zhíyè yǒu zìjǐ de guīhuà.",
+          "vn": "Anh ấy có kế hoạch riêng cho nghề nghiệp tương lai."
+        },
+        {
+          "cn": "医生是一个很受人尊重的职业。",
+          "pinyin": "Yīshēng shì yí ge hěn shòu rén zūnzhòng de zhíyè.",
+          "vn": "Bác sĩ là một nghề được mọi người tôn trọng."
+        },
+        {
+          "cn": "这次实习帮他明确了职业方向。",
+          "pinyin": "Zhè cì shíxí bāng tā míngquè le zhíyè fāngxiàng.",
+          "vn": "Lần thực tập này đã giúp anh ấy xác định rõ hướng nghề nghiệp."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "固定格式 \"再也不/没……\"",
+      "explanation_vn": "Cấu trúc cố định \"再也不\" biểu thị trong tương lai sẽ không xảy ra việc gì đó nữa; \"再也没\" biểu thị từ trong quá khứ đến hiện tại chưa từng xảy ra lại việc gì đó. Công thức: CN + (以后) + 再也不 + ĐT + (了) → từ nay về sau sẽ không...nữa (lời hứa, quyết tâm, hướng về tương lai); CN + (...以后/后/就) + 再也没 + ĐT + (过) + ... → từ mốc đó đến nay không...lại nữa (việc đã từng có nhưng từ một mốc trong quá khứ không lặp lại). Lỗi hay gặp: 对不起，我以后再也没迟到了 (sai) → 对不起，我以后再也不迟到了 (đúng, vì là lời hứa cho tương lai).",
+      "examples": [
+        {
+          "cn": "期中考试后就再也没见过你了。",
+          "pinyin": "",
+          "vn": "Sau kỳ thi giữa kỳ là tôi không gặp lại bạn nữa."
+        },
+        {
+          "cn": "对不起，我以后再也不迟到了。",
+          "pinyin": "",
+          "vn": "Xin lỗi, sau này tôi sẽ không bao giờ đến muộn nữa."
+        },
+        {
+          "cn": "我出国以后就再也没给他打过电话。",
+          "pinyin": "",
+          "vn": "Sau khi ra nước ngoài tôi không còn gọi điện cho anh ấy nữa."
+        },
+        {
+          "cn": "期中考试后就再也没见过你了。",
+          "pinyin": "Qīzhōng kǎoshì hòu jiù zài yě méi jiànguo nǐ le.",
+          "vn": "Từ sau kỳ thi giữa kỳ là không gặp lại cậu nữa."
+        }
+      ]
+    },
+    {
+      "title": "介词 \"由\"",
+      "explanation_vn": "Giới từ \"由\" trong bài học này dùng để đưa ra người thực hiện hành động. Công thức: Sự việc + (是) + 由 + người/đơn vị + (来) + ĐT + (的) → việc này do ai làm. 由 nhấn mạnh phân công, trách nhiệm (việc thuộc về ai làm), khác với 被 (không có nghĩa bị động). Lỗi hay gặp: 这个工作是被小王完成的 (sai, không có nghĩa bị) → 这个工作是由小王完成的 (đúng).",
+      "examples": [
+        {
+          "cn": "那天是由部门负责人来面试的，我有点儿紧张。",
+          "pinyin": "",
+          "vn": "Hôm đó là do người phụ trách bộ phận trực tiếp phỏng vấn, tôi có chút hồi hộp."
+        },
+        {
+          "cn": "这个问题究竟由谁来负责解决？",
+          "pinyin": "",
+          "vn": "Rốt cuộc vấn đề này do ai phụ trách giải quyết?"
+        },
+        {
+          "cn": "这次活动是由他们公司来安排的。",
+          "pinyin": "",
+          "vn": "Hoạt động lần này do công ty họ sắp xếp."
+        },
+        {
+          "cn": "那天是由部门负责人来面试的，我有点儿紧张。",
+          "pinyin": "Nà tiān shì yóu bùmén fùzérén lái miànshì de, wǒ yǒudiǎnr jǐnzhāng.",
+          "vn": "Hôm đó là người phụ trách bộ phận trực tiếp phỏng vấn, tôi hơi căng thẳng."
+        }
+      ]
+    },
+    {
+      "title": "\"把\"字句 \"主语+把+宾语+动词（+一/了）+动词\"",
+      "explanation_vn": "Trong câu chữ \"把\" này, động từ có thể lặp lại theo hình thức \"VV\", \"V一V\" hoặc \"V了V\", biểu thị hành động diễn ra trong thời gian ngắn, mức độ nhẹ. Công thức: CN + 把 + TN + VV/ABAB (chưa làm, đề nghị) hoặc CN + 把 + TN + V + 一 + V (động từ một âm tiết) hoặc CN + 把 + TN + V + 了 (đã làm). Câu 把 không để động từ đứng trơ trọi, lặp động từ là một cách bổ sung thành phần sau động từ hợp lệ. Động từ hai âm tiết lặp theo ABAB, không chèn 一.",
+      "examples": [
+        {
+          "cn": "他去理发店把头发理了理。",
+          "pinyin": "",
+          "vn": "Anh ấy đến tiệm cắt tóc cắt lại tóc một chút."
+        },
+        {
+          "cn": "你先把作业检查检查，然后再交给老师。",
+          "pinyin": "",
+          "vn": "Bạn kiểm tra lại bài tập một chút rồi mới nộp cho giáo viên."
+        },
+        {
+          "cn": "上课前，我把今天要学习的内容看了看。",
+          "pinyin": "",
+          "vn": "Trước khi vào học, tôi xem qua một chút nội dung cần học hôm nay."
+        },
+        {
+          "cn": "他去理发店把头发理了理。",
+          "pinyin": "Tā qù lǐfàdiàn bǎ tóufa lǐ le lǐ.",
+          "vn": "Anh ấy đến tiệm cắt tóc tỉa lại tóc một chút."
+        }
+      ]
+    },
+    {
+      "title": "比较句 \"A不如B（+形容词）\"",
+      "explanation_vn": "Câu so sánh \"A不如B（+形容词）\" biểu thị A không tốt bằng B. Nếu trong câu có tính từ thì biểu thị A kém hơn B ở một phương diện nào đó. Công thức: A + 不如 + B → A không bằng B (B tốt hơn); A + 不如 + B + tính từ → A không...bằng B (kém B về mặt đó). Tính từ sau 不如 thường là từ tích cực (好, 方便, 干净...). Không dùng 很/非常 trước tính từ trong câu so sánh này. Lỗi hay gặp: 我的中文不如他很好 (sai) → 我的中文不如他好 (đúng).",
+      "examples": [
+        {
+          "cn": "有些事情，在课本上学不如自己做一遍。",
+          "pinyin": "",
+          "vn": "Có những việc, học trên sách không bằng tự mình làm thử một lần."
+        },
+        {
+          "cn": "这家店不如那家店环境好。",
+          "pinyin": "",
+          "vn": "Môi trường của tiệm này không tốt bằng tiệm kia."
+        },
+        {
+          "cn": "我觉得坐公交不如坐地铁方便。",
+          "pinyin": "",
+          "vn": "Tôi thấy đi xe buýt không tiện bằng đi tàu điện ngầm."
+        },
+        {
+          "cn": "有些事情，在课本上学不如自己做一遍。",
+          "pinyin": "Yǒuxiē shìqing, zài kèběn shang xué bùrú zìjǐ zuò yí biàn.",
+          "vn": "Có những việc, học trong sách không bằng tự mình làm một lần."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "李文，期中考试后就再也没见过你了，你这段时间在忙什么呢？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "我最近去一家医药公司应聘了，他们正在招聘实习生。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "你这么早就考虑实习了？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "现在很多单位在招聘毕业生时，都很重视有没有实习经历，所以我想提前去锻炼一下，积累一些经验。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "那现在有结果了吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "我还在等消息，希望能有好结果。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Lý Văn, sau kỳ thi giữa kỳ là tôi không gặp lại bạn nữa, thời gian này bạn đang bận gì vậy?\nLý Văn: Gần đây tôi đã đến ứng tuyển ở một công ty y dược, họ đang tuyển thực tập sinh.\nTrần Thiên Trung: Bạn đã tính đến thực tập sớm vậy sao?\nLý Văn: Hiện nay nhiều đơn vị khi tuyển sinh viên tốt nghiệp đều rất coi trọng việc có kinh nghiệm thực tập hay không, vì vậy tôi muốn đi rèn luyện trước, tích lũy một số kinh nghiệm.\nTrần Thiên Trung: Vậy giờ đã có kết quả chưa?\nLý Văn: Tôi vẫn đang chờ tin, hy vọng sẽ có kết quả tốt.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "李文最近在忙什么？",
+          "q_vn": "Gần đây Lý Văn đang bận việc gì?",
+          "a_cn": "他最近去一家医药公司应聘实习生。",
+          "a_vn": "Gần đây anh ấy đã đến ứng tuyển vị trí thực tập sinh ở một công ty y dược."
+        },
+        {
+          "q_cn": "李文为什么这么早就考虑实习？",
+          "q_vn": "Vì sao Lý Văn đã tính đến việc thực tập từ sớm?",
+          "a_cn": "因为很多单位在招聘毕业生时很重视有没有实习经历，他想提前锻炼、积累经验。",
+          "a_vn": "Vì nhiều đơn vị khi tuyển sinh viên tốt nghiệp rất coi trọng kinh nghiệm thực tập, anh muốn rèn luyện và tích lũy kinh nghiệm trước."
+        },
+        {
+          "q_cn": "李文现在的应聘结果怎么样？",
+          "q_vn": "Kết quả ứng tuyển hiện tại của Lý Văn thế nào?",
+          "a_cn": "他还在等消息，希望能有好结果。",
+          "a_vn": "Anh ấy vẫn đang chờ tin, hy vọng sẽ có kết quả tốt."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "李文，你是怎么应聘的？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "我先在网上报名，填写个人信息，然后等公司通知我去参加笔试。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "笔试都考些什么？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "主要是一些专业知识。考完没多久，他们就让我去面试了。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "看来你笔试答得不错，那你面试得怎么样？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "那天是由部门负责人来面试的，我有点儿紧张。他让我介绍了自己的学习经历、兴趣爱好和对工作的想法。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "听起来挺正式的。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "李文",
+          "cn": "是啊，我觉得这次经历很有用。不论结果怎么样，对我以后找工作肯定有帮助。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Lý Văn, bạn đã ứng tuyển như thế nào?\nLý Văn: Tôi trước tiên đăng ký trên mạng, điền thông tin cá nhân, sau đó chờ công ty thông báo đi tham gia thi viết.\nTrần Thiên Trung: Thi viết thi những gì?\nLý Văn: Chủ yếu là một số kiến thức chuyên môn. Thi xong không lâu, họ đã cho tôi đi phỏng vấn.\nTrần Thiên Trung: Xem ra bạn thi viết làm khá tốt, vậy phỏng vấn của bạn thế nào?\nLý Văn: Hôm đó là do người phụ trách bộ phận trực tiếp phỏng vấn, tôi có chút hồi hộp. Anh ấy cho tôi giới thiệu về kinh nghiệm học tập, sở thích và suy nghĩ của mình về công việc.\nTrần Thiên Trung: Nghe có vẻ khá trang trọng.\nLý Văn: Đúng vậy, tôi thấy lần trải nghiệm này rất có ích. Bất kể kết quả thế nào, nó chắc chắn sẽ có ích cho việc tìm việc của tôi sau này.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "李文应聘的流程是怎样的？",
+          "q_vn": "Quy trình ứng tuyển của Lý Văn diễn ra như thế nào?",
+          "a_cn": "他先在网上报名、填写个人信息，然后参加笔试，笔试通过后参加面试。",
+          "a_vn": "Anh trước tiên đăng ký và điền thông tin cá nhân trên mạng, sau đó tham gia thi viết, thi viết đỗ thì tham gia phỏng vấn."
+        },
+        {
+          "q_cn": "面试时负责人让李文做了什么？",
+          "q_vn": "Khi phỏng vấn, người phụ trách đã yêu cầu Lý Văn làm gì?",
+          "a_cn": "负责人让他介绍了自己的学习经历、兴趣爱好和对工作的想法。",
+          "a_vn": "Người phụ trách yêu cầu anh giới thiệu kinh nghiệm học tập, sở thích và suy nghĩ về công việc của mình."
+        },
+        {
+          "q_cn": "李文怎么看待这次应聘经历？",
+          "q_vn": "Lý Văn nhìn nhận trải nghiệm ứng tuyển lần này như thế nào?",
+          "a_cn": "他觉得这次经历很有用，不论结果怎么样，对他以后找工作肯定有帮助。",
+          "a_vn": "Anh thấy trải nghiệm lần này rất có ích, bất kể kết quả thế nào nó cũng chắc chắn giúp được cho việc tìm việc của anh sau này."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "一天下午，李文突然收到一条短信，说他通过了面试，让他下周一到公司实习。李文看到信息后，激动得把手机扔到床上，在屋子里跳了起来。之后的几天，李文忙着做各种准备。为了给大家留个好印象，他去理发店把头发理了理，又去商店买了一身正式的衣服，还打算在镜子前把自我介绍练一练。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "在他看来，这次实习是一个新的开始。他希望不仅能够运用专业知识完成任务，还能够积累更多经验，为将来找工作打下基础。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Một buổi chiều, Lý Văn bất ngờ nhận được một tin nhắn, báo rằng anh đã qua được phỏng vấn, yêu cầu anh thứ Hai tuần sau đến công ty thực tập. Sau khi xem tin, Lý Văn xúc động đến mức vứt điện thoại lên giường, nhảy lên trong phòng. Những ngày sau đó, Lý Văn bận rộn chuẩn bị đủ thứ. Để gây ấn tượng tốt với mọi người, anh đến tiệm cắt tóc cắt lại tóc một chút, lại đến cửa hàng mua một bộ quần áo chỉnh tề, còn định đứng trước gương luyện tập phần tự giới thiệu bản thân.\nTheo anh, lần thực tập này là một khởi đầu mới. Anh hy vọng không chỉ có thể vận dụng kiến thức chuyên môn để hoàn thành nhiệm vụ, mà còn có thể tích lũy thêm nhiều kinh nghiệm, đặt nền tảng cho việc tìm việc trong tương lai.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "李文收到短信后是什么反应？",
+          "q_vn": "Sau khi nhận được tin nhắn, Lý Văn có phản ứng gì?",
+          "a_cn": "他激动得把手机扔到床上，在屋子里跳了起来。",
+          "a_vn": "Anh xúc động đến mức vứt điện thoại lên giường, nhảy lên trong phòng."
+        },
+        {
+          "q_cn": "为了给大家留个好印象，李文做了哪些准备？",
+          "q_vn": "Để gây ấn tượng tốt với mọi người, Lý Văn đã chuẩn bị những gì?",
+          "a_cn": "他去理发店把头发理了理，买了一身正式的衣服，还打算在镜子前练习自我介绍。",
+          "a_vn": "Anh đến tiệm cắt tóc cắt lại tóc, mua một bộ quần áo chỉnh tề, còn định luyện tập tự giới thiệu trước gương."
+        },
+        {
+          "q_cn": "李文对这次实习有什么期待？",
+          "q_vn": "Lý Văn có kỳ vọng gì về lần thực tập này?",
+          "a_cn": "他希望能够运用专业知识完成任务，还能积累更多经验，为将来找工作打下基础。",
+          "a_vn": "Anh hy vọng có thể vận dụng kiến thức chuyên môn hoàn thành nhiệm vụ, tích lũy thêm kinh nghiệm, đặt nền tảng cho việc tìm việc tương lai."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "在中国，很多大学生在毕业前都会去实习。实习的地方有公司、工厂，也有学校和医院。学生们通过实习，可以积累工作经验，熟悉工作内容和单位的管理规定，提前了解并适应社会。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "在实习中，学生常常会发现，课堂上学到的知识和实际工作并不完全一样。例如：有些事情，在课本上学不如自己做一遍，因为只有在做的时候，才会发现有很多细节需要注意；还有一些问题，在书上找不到答案，只能通过日常工作慢慢理解。在这样的过程中，学生能够对学到的知识有更好的认识，也更清楚自己的职业发展方向。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Ở Trung Quốc, nhiều sinh viên đại học trước khi tốt nghiệp đều sẽ đi thực tập. Nơi thực tập có thể là công ty, nhà máy, cũng có thể là trường học và bệnh viện. Thông qua thực tập, sinh viên có thể tích lũy kinh nghiệm làm việc, làm quen với nội dung công việc và quy định quản lý của đơn vị, hiểu và thích nghi với xã hội từ sớm.\nTrong quá trình thực tập, sinh viên thường phát hiện ra rằng kiến thức học trên lớp và công việc thực tế không hoàn toàn giống nhau. Ví dụ: có những việc, học trên sách không bằng tự mình làm thử một lần, vì chỉ khi làm mới phát hiện ra có rất nhiều chi tiết cần chú ý; còn có những vấn đề, tìm trong sách không thấy đáp án, chỉ có thể dần dần hiểu được qua công việc hàng ngày. Trong quá trình như vậy, sinh viên có thể có nhận thức tốt hơn về kiến thức đã học, cũng hiểu rõ hơn hướng phát triển nghề nghiệp của bản thân.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "学生通过实习可以得到哪些收获？",
+          "q_vn": "Sinh viên có thể thu được những gì qua việc thực tập?",
+          "a_cn": "可以积累工作经验，熟悉工作内容和单位的管理规定，提前了解并适应社会。",
+          "a_vn": "Có thể tích lũy kinh nghiệm làm việc, làm quen với nội dung công việc và quy định quản lý của đơn vị, hiểu và thích nghi với xã hội từ sớm."
+        },
+        {
+          "q_cn": "为什么说课堂上学到的知识和实际工作不完全一样？",
+          "q_vn": "Vì sao nói kiến thức học trên lớp và công việc thực tế không hoàn toàn giống nhau?",
+          "a_cn": "因为有些事情在课本上学不如自己做一遍，很多细节和问题只有在实际工作中才能发现和理解。",
+          "a_vn": "Vì có những việc học trên sách không bằng tự mình làm, nhiều chi tiết và vấn đề chỉ có thể phát hiện và hiểu được qua công việc thực tế."
+        },
+        {
+          "q_cn": "实习对学生的职业发展有什么意义？",
+          "q_vn": "Thực tập có ý nghĩa gì đối với sự phát triển nghề nghiệp của sinh viên?",
+          "a_cn": "实习能让学生对学到的知识有更好的认识，也更清楚自己的职业发展方向。",
+          "a_vn": "Thực tập giúp sinh viên có nhận thức tốt hơn về kiến thức đã học, cũng hiểu rõ hơn hướng phát triển nghề nghiệp của bản thân."
+        }
+      ]
+    }
+  ]
+}

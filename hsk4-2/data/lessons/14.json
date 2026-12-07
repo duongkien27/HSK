@@ -1,0 +1,1261 @@
+{
+  "vocab": [
+    {
+      "hanzi": "茶叶",
+      "pinyin": "cháyè",
+      "pos": "dt.",
+      "vn": "lá trà, trà",
+      "examples": [
+        {
+          "cn": "这里的茶叶种类很多。",
+          "pinyin": "Zhèlǐ de cháyè zhǒnglèi hěn duō.",
+          "vn": "Lá trà ở đây có nhiều loại."
+        },
+        {
+          "cn": "他送了朋友一盒茶叶。",
+          "pinyin": "Tā sòngle péngyou yì hé cháyè.",
+          "vn": "Anh ấy tặng bạn một hộp trà."
+        },
+        {
+          "cn": "这种茶叶闻起来很香。",
+          "pinyin": "Zhè zhǒng cháyè wén qǐlái hěn xiāng.",
+          "vn": "Loại trà này ngửi rất thơm."
+        }
+      ]
+    },
+    {
+      "hanzi": "究竟",
+      "pinyin": "jiūjìng",
+      "pos": "phó.",
+      "vn": "rốt cuộc",
+      "examples": [
+        {
+          "cn": "这里茶叶这么多，究竟买哪种好呢？",
+          "pinyin": "Zhèlǐ cháyè zhème duō, jiūjìng mǎi nǎ zhǒng hǎo ne?",
+          "vn": "Trà ở đây nhiều như vậy, rốt cuộc nên mua loại nào?"
+        },
+        {
+          "cn": "你究竟想不想去？",
+          "pinyin": "Nǐ jiūjìng xiǎng bu xiǎng qù?",
+          "vn": "Rốt cuộc bạn có muốn đi không?"
+        },
+        {
+          "cn": "这件事究竟是怎么发生的？",
+          "pinyin": "Zhè jiàn shì jiūjìng shì zěnme fāshēng de?",
+          "vn": "Việc này rốt cuộc đã xảy ra như thế nào?"
+        }
+      ]
+    },
+    {
+      "hanzi": "分为",
+      "pinyin": "fēnwéi",
+      "pos": "dgt.",
+      "vn": "chia thành",
+      "examples": [
+        {
+          "cn": "茶叶主要分为红茶、绿茶等。",
+          "pinyin": "Cháyè zhǔyào fēnwéi hóngchá, lǜchá děng.",
+          "vn": "Trà chủ yếu chia thành hồng trà, lục trà, v.v."
+        },
+        {
+          "cn": "这个课程分为三个部分。",
+          "pinyin": "Zhège kèchéng fēnwéi sān ge bùfen.",
+          "vn": "Khóa học này chia thành ba phần."
+        },
+        {
+          "cn": "商品可以分为很多种类。",
+          "pinyin": "Shāngpǐn kěyǐ fēnwéi hěn duō zhǒnglèi.",
+          "vn": "Hàng hóa có thể chia thành nhiều loại."
+        }
+      ]
+    },
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "pos": "tt.",
+      "vn": "xin lỗi, lấy làm tiếc",
+      "examples": [
+        {
+          "cn": "抱歉，这种绿茶暂时没有了。",
+          "pinyin": "Bàoqiàn, zhè zhǒng lǜchá zànshí méiyǒu le.",
+          "vn": "Xin lỗi, loại lục trà này tạm thời hết rồi."
+        },
+        {
+          "cn": "真抱歉，让你等了这么久。",
+          "pinyin": "Zhēn bàoqiàn, ràng nǐ děngle zhème jiǔ.",
+          "vn": "Thật xin lỗi vì để bạn đợi lâu như vậy."
+        },
+        {
+          "cn": "他为自己的迟到感到很抱歉。",
+          "pinyin": "Tā wèi zìjǐ de chídào gǎndào hěn bàoqiàn.",
+          "vn": "Anh ấy cảm thấy rất xin lỗi vì mình đến muộn."
+        }
+      ]
+    },
+    {
+      "hanzi": "暂时",
+      "pinyin": "zànshí",
+      "pos": "tt.",
+      "vn": "tạm thời",
+      "examples": [
+        {
+          "cn": "这种茶暂时没有货。",
+          "pinyin": "Zhè zhǒng chá zànshí méiyǒu huò.",
+          "vn": "Loại trà này tạm thời không có hàng."
+        },
+        {
+          "cn": "这个问题我们暂时先放一放。",
+          "pinyin": "Zhège wèntí wǒmen zànshí xiān fàng yi fàng.",
+          "vn": "Vấn đề này chúng ta tạm thời gác lại trước."
+        },
+        {
+          "cn": "他暂时还不能回答这个问题。",
+          "pinyin": "Tā zànshí hái bùnéng huídá zhège wèntí.",
+          "vn": "Anh ấy tạm thời chưa thể trả lời vấn đề này."
+        }
+      ]
+    },
+    {
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "pos": "dgt./tt.",
+      "vn": "đầy, đạt đến (mức)",
+      "examples": [
+        {
+          "cn": "今天满二两送半两。",
+          "pinyin": "Jīntiān mǎn èr liǎng sòng bàn liǎng.",
+          "vn": "Hôm nay mua đủ hai lạng tặng thêm nửa lạng."
+        },
+        {
+          "cn": "这个杯子已经满了。",
+          "pinyin": "Zhège bēizi yǐjīng mǎn le.",
+          "vn": "Cái cốc này đã đầy rồi."
+        },
+        {
+          "cn": "满一百元就可以免运费。",
+          "pinyin": "Mǎn yìbǎi yuán jiù kěyǐ miǎn yùnfèi.",
+          "vn": "Đủ một trăm đồng thì được miễn phí vận chuyển."
+        }
+      ]
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "pos": "lượng.",
+      "vn": "lạng (50g)",
+      "examples": [
+        {
+          "cn": "我想买六两这种绿茶。",
+          "pinyin": "Wǒ xiǎng mǎi liù liǎng zhè zhǒng lǜchá.",
+          "vn": "Tôi muốn mua sáu lạng loại lục trà này."
+        },
+        {
+          "cn": "这个茶一共三两。",
+          "pinyin": "Zhège chá yígòng sān liǎng.",
+          "vn": "Trà này tổng cộng ba lạng."
+        },
+        {
+          "cn": "他每次只买二两茶叶。",
+          "pinyin": "Tā měi cì zhǐ mǎi èr liǎng cháyè.",
+          "vn": "Mỗi lần anh ấy chỉ mua hai lạng trà."
+        }
+      ]
+    },
+    {
+      "hanzi": "超过",
+      "pinyin": "chāoguò",
+      "pos": "dgt.",
+      "vn": "vượt quá",
+      "examples": [
+        {
+          "cn": "超过半斤再送小礼物。",
+          "pinyin": "Chāoguò bàn jīn zài sòng xiǎo lǐwù.",
+          "vn": "Vượt quá nửa cân thì tặng thêm món quà nhỏ."
+        },
+        {
+          "cn": "这次活动参加的人数超过了一百人。",
+          "pinyin": "Zhè cì huódòng cānjiā de rénshù chāoguòle yìbǎi rén.",
+          "vn": "Số người tham gia hoạt động lần này vượt quá một trăm người."
+        },
+        {
+          "cn": "他的成绩超过了我们所有人。",
+          "pinyin": "Tā de chéngjì chāoguòle wǒmen suǒyǒu rén.",
+          "vn": "Thành tích của anh ấy vượt qua tất cả chúng tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "pos": "dt.",
+      "vn": "cái hộp",
+      "examples": [
+        {
+          "cn": "她买了一个盒子来装茶叶。",
+          "pinyin": "Tā mǎile yí ge hézi lái zhuāng cháyè.",
+          "vn": "Cô ấy mua một cái hộp để đựng trà."
+        },
+        {
+          "cn": "这个盒子里装的是月饼。",
+          "pinyin": "Zhège hézi lǐ zhuāng de shì yuèbing.",
+          "vn": "Trong hộp này đựng bánh trung thu."
+        },
+        {
+          "cn": "他把钥匙放进了盒子里。",
+          "pinyin": "Tā bǎ yàoshi fàng jìnle hézi lǐ.",
+          "vn": "Anh ấy đã để chìa khóa vào hộp."
+        }
+      ]
+    },
+    {
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "pos": "dgt.",
+      "vn": "đóng, đựng, lắp",
+      "examples": [
+        {
+          "cn": "请帮我分着装进盒子里。",
+          "pinyin": "Qǐng bāng wǒ fēnzhe zhuāng jìn hézi lǐ.",
+          "vn": "Xin hãy giúp tôi chia ra đóng vào hộp."
+        },
+        {
+          "cn": "这些书太多了，装不进这个箱子。",
+          "pinyin": "Zhèxiē shū tài duō le, zhuāng bú jìn zhège xiāngzi.",
+          "vn": "Những cuốn sách này nhiều quá, không đựng hết vào cái hộp này."
+        },
+        {
+          "cn": "他把行李都装好了。",
+          "pinyin": "Tā bǎ xíngli dōu zhuānghǎo le.",
+          "vn": "Anh ấy đã đóng gói xong hành lý."
+        }
+      ]
+    },
+    {
+      "hanzi": "各位",
+      "pinyin": "gèwèi",
+      "pos": "đt.",
+      "vn": "các vị, mọi người",
+      "examples": [
+        {
+          "cn": "各位顾客请注意。",
+          "pinyin": "Gèwèi gùkè qǐng zhùyì.",
+          "vn": "Xin các vị khách hàng chú ý."
+        },
+        {
+          "cn": "各位，欢迎来到我们商场。",
+          "pinyin": "Gèwèi, huānyíng lái dào wǒmen shāngchǎng.",
+          "vn": "Xin chào các vị, hoan nghênh đến với trung tâm thương mại của chúng tôi."
+        },
+        {
+          "cn": "感谢各位的支持。",
+          "pinyin": "Gǎnxiè gèwèi de zhīchí.",
+          "vn": "Xin cảm ơn sự ủng hộ của các vị."
+        }
+      ]
+    },
+    {
+      "hanzi": "顾客",
+      "pinyin": "gùkè",
+      "pos": "dt.",
+      "vn": "khách hàng",
+      "examples": [
+        {
+          "cn": "这家店的顾客特别多。",
+          "pinyin": "Zhè jiā diàn de gùkè tèbié duō.",
+          "vn": "Cửa hàng này có rất nhiều khách hàng."
+        },
+        {
+          "cn": "售货员对顾客很有礼貌。",
+          "pinyin": "Shòuhuòyuán duì gùkè hěn yǒu lǐmào.",
+          "vn": "Nhân viên bán hàng rất lễ phép với khách hàng."
+        },
+        {
+          "cn": "很多顾客都喜欢这个牌子。",
+          "pinyin": "Hěn duō gùkè dōu xǐhuan zhège páizi.",
+          "vn": "Rất nhiều khách hàng thích nhãn hiệu này."
+        }
+      ]
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "pos": "đt.",
+      "vn": "này, của mình (bản thân)",
+      "examples": [
+        {
+          "cn": "本商场正在举办促销活动。",
+          "pinyin": "Běn shāngchǎng zhèngzài jǔbàn cùxiāo huódòng.",
+          "vn": "Trung tâm thương mại này đang tổ chức hoạt động khuyến mại."
+        },
+        {
+          "cn": "本店今天全场打五折。",
+          "pinyin": "Běn diàn jīntiān quánchǎng dǎ wǔ zhé.",
+          "vn": "Cửa hàng này hôm nay toàn bộ giảm giá còn 50%."
+        },
+        {
+          "cn": "本公司欢迎各位前来参观。",
+          "pinyin": "Běn gōngsī huānyíng gèwèi qián lái cānguān.",
+          "vn": "Công ty này hoan nghênh mọi người đến tham quan."
+        }
+      ]
+    },
+    {
+      "hanzi": "假日",
+      "pinyin": "jiàrì",
+      "pos": "dt.",
+      "vn": "ngày nghỉ, ngày lễ",
+      "examples": [
+        {
+          "cn": "商场正举办假日促销活动。",
+          "pinyin": "Shāngchǎng zhèng jǔbàn jiàrì cùxiāo huódòng.",
+          "vn": "Trung tâm thương mại đang tổ chức hoạt động khuyến mại ngày nghỉ."
+        },
+        {
+          "cn": "假日里商场人特别多。",
+          "pinyin": "Jiàrì lǐ shāngchǎng rén tèbié duō.",
+          "vn": "Vào ngày nghỉ trung tâm thương mại rất đông người."
+        },
+        {
+          "cn": "他打算假日去旅行。",
+          "pinyin": "Tā dǎsuàn jiàrì qù lǚxíng.",
+          "vn": "Anh ấy định đi du lịch vào ngày nghỉ."
+        }
+      ]
+    },
+    {
+      "hanzi": "低价",
+      "pinyin": "dījià",
+      "pos": "dt.",
+      "vn": "giá thấp",
+      "examples": [
+        {
+          "cn": "本商场正举办运动鞋低价促销活动。",
+          "pinyin": "Běn shāngchǎng zhèng jǔbàn yùndòngxié dījià cùxiāo huódòng.",
+          "vn": "Trung tâm thương mại này đang tổ chức khuyến mại giá thấp cho giày thể thao."
+        },
+        {
+          "cn": "他喜欢买低价的东西。",
+          "pinyin": "Tā xǐhuan mǎi dījià de dōngxi.",
+          "vn": "Anh ấy thích mua những thứ giá thấp."
+        },
+        {
+          "cn": "这家店以低价吸引了很多顾客。",
+          "pinyin": "Zhè jiā diàn yǐ dījià xīyǐnle hěn duō gùkè.",
+          "vn": "Cửa hàng này thu hút nhiều khách hàng bằng giá thấp."
+        }
+      ]
+    },
+    {
+      "hanzi": "促销",
+      "pinyin": "cùxiāo",
+      "pos": "dgt.",
+      "vn": "khuyến mại, thúc đẩy bán hàng",
+      "examples": [
+        {
+          "cn": "商场正在举办促销活动。",
+          "pinyin": "Shāngchǎng zhèngzài jǔbàn cùxiāo huódòng.",
+          "vn": "Trung tâm thương mại đang tổ chức hoạt động khuyến mại."
+        },
+        {
+          "cn": "促销期间商品价格会降低。",
+          "pinyin": "Cùxiāo qījiān shāngpǐn jiàgé huì jiàngdī.",
+          "vn": "Trong thời gian khuyến mại giá hàng hóa sẽ giảm."
+        },
+        {
+          "cn": "很多顾客是为了促销活动才来的。",
+          "pinyin": "Hěn duō gùkè shì wèile cùxiāo huódòng cái lái de.",
+          "vn": "Nhiều khách hàng đến vì hoạt động khuyến mại."
+        }
+      ]
+    },
+    {
+      "hanzi": "广播",
+      "pinyin": "guǎngbō",
+      "pos": "dt./dgt.",
+      "vn": "phát thanh, loa thông báo",
+      "examples": [
+        {
+          "cn": "广播里说价格减了一半。",
+          "pinyin": "Guǎngbō lǐ shuō jiàgé jiǎnle yíbàn.",
+          "vn": "Loa phát thanh nói giá đã giảm một nửa."
+        },
+        {
+          "cn": "他每天早上听广播。",
+          "pinyin": "Tā měitiān zǎoshang tīng guǎngbō.",
+          "vn": "Mỗi sáng anh ấy nghe radio."
+        },
+        {
+          "cn": "广播员正在播报今天的活动安排。",
+          "pinyin": "Guǎngbōyuán zhèngzài bōbào jīntiān de huódòng ānpái.",
+          "vn": "Người phát thanh đang thông báo chương trình hoạt động hôm nay."
+        }
+      ]
+    },
+    {
+      "hanzi": "减",
+      "pinyin": "jiǎn",
+      "pos": "dgt.",
+      "vn": "giảm",
+      "examples": [
+        {
+          "cn": "这双鞋一双减三百块。",
+          "pinyin": "Zhè shuāng xié yì shuāng jiǎn sānbǎi kuài.",
+          "vn": "Đôi giày này mỗi đôi giảm ba trăm đồng."
+        },
+        {
+          "cn": "价格已经减了不少。",
+          "pinyin": "Jiàgé yǐjīng jiǎnle bùshǎo.",
+          "vn": "Giá đã giảm khá nhiều."
+        },
+        {
+          "cn": "老师给他减了一些作业。",
+          "pinyin": "Lǎoshī gěi tā jiǎnle yìxiē zuòyè.",
+          "vn": "Thầy giáo đã giảm cho anh ấy một ít bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "广告",
+      "pinyin": "guǎnggào",
+      "pos": "dt.",
+      "vn": "quảng cáo",
+      "examples": [
+        {
+          "cn": "不能只听广告说什么。",
+          "pinyin": "Bùnéng zhǐ tīng guǎnggào shuō shénme.",
+          "vn": "Không thể chỉ nghe quảng cáo nói gì."
+        },
+        {
+          "cn": "这个广告做得很有意思。",
+          "pinyin": "Zhège guǎnggào zuò de hěn yǒu yìsi.",
+          "vn": "Quảng cáo này làm rất thú vị."
+        },
+        {
+          "cn": "她在电视上看到了这个产品的广告。",
+          "pinyin": "Tā zài diànshì shàng kàndàole zhège chǎnpǐn de guǎnggào.",
+          "vn": "Cô ấy xem quảng cáo sản phẩm này trên tivi."
+        }
+      ]
+    },
+    {
+      "hanzi": "首先",
+      "pinyin": "shǒuxiān",
+      "pos": "phó.",
+      "vn": "trước tiên",
+      "examples": [
+        {
+          "cn": "首先看样子喜不喜欢。",
+          "pinyin": "Shǒuxiān kàn yàngzi xǐ bu xǐhuan.",
+          "vn": "Trước tiên xem kiểu dáng có thích không."
+        },
+        {
+          "cn": "首先，我们要感谢大家的支持。",
+          "pinyin": "Shǒuxiān, wǒmen yào gǎnxiè dàjiā de zhīchí.",
+          "vn": "Trước tiên, chúng tôi muốn cảm ơn sự ủng hộ của mọi người."
+        },
+        {
+          "cn": "做这件事首先要有耐心。",
+          "pinyin": "Zuò zhè jiàn shì shǒuxiān yào yǒu nàixīn.",
+          "vn": "Làm việc này trước tiên phải có sự kiên nhẫn."
+        }
+      ]
+    },
+    {
+      "hanzi": "牌子",
+      "pinyin": "páizi",
+      "pos": "dt.",
+      "vn": "nhãn hiệu, thương hiệu",
+      "examples": [
+        {
+          "cn": "这个牌子质量很好。",
+          "pinyin": "Zhège páizi zhìliàng hěn hǎo.",
+          "vn": "Nhãn hiệu này chất lượng rất tốt."
+        },
+        {
+          "cn": "我一直用这个牌子的手机。",
+          "pinyin": "Wǒ yìzhí yòng zhège páizi de shǒujī.",
+          "vn": "Tôi vẫn luôn dùng điện thoại của nhãn hiệu này."
+        },
+        {
+          "cn": "她喜欢买有名的牌子。",
+          "pinyin": "Tā xǐhuan mǎi yǒumíng de páizi.",
+          "vn": "Cô ấy thích mua những nhãn hiệu nổi tiếng."
+        }
+      ]
+    },
+    {
+      "hanzi": "降价",
+      "pinyin": "jiàngjià",
+      "pos": "dgt.",
+      "vn": "giảm giá",
+      "examples": [
+        {
+          "cn": "这双鞋今天又降价了。",
+          "pinyin": "Zhè shuāng xié jīntiān yòu jiàngjià le.",
+          "vn": "Đôi giày này hôm nay lại giảm giá nữa."
+        },
+        {
+          "cn": "商场年底经常降价促销。",
+          "pinyin": "Shāngchǎng niándǐ jīngcháng jiàngjià cùxiāo.",
+          "vn": "Cuối năm trung tâm thương mại thường giảm giá khuyến mại."
+        },
+        {
+          "cn": "这个产品降价以后卖得特别好。",
+          "pinyin": "Zhège chǎnpǐn jiàngjià yǐhòu mài de tèbié hǎo.",
+          "vn": "Sản phẩm này sau khi giảm giá bán rất tốt."
+        }
+      ]
+    },
+    {
+      "hanzi": "样式",
+      "pinyin": "yàngshì",
+      "pos": "dt.",
+      "vn": "kiểu dáng",
+      "examples": [
+        {
+          "cn": "这个鞋的样式很新。",
+          "pinyin": "Zhège xié de yàngshì hěn xīn.",
+          "vn": "Kiểu dáng của đôi giày này rất mới."
+        },
+        {
+          "cn": "她喜欢简单的样式。",
+          "pinyin": "Tā xǐhuan jiǎndān de yàngshì.",
+          "vn": "Cô ấy thích kiểu dáng đơn giản."
+        },
+        {
+          "cn": "这家店的衣服样式很多。",
+          "pinyin": "Zhè jiā diàn de yīfu yàngshì hěn duō.",
+          "vn": "Cửa hàng này có rất nhiều kiểu dáng áo."
+        }
+      ]
+    },
+    {
+      "hanzi": "价钱",
+      "pinyin": "jiàqián",
+      "pos": "dt.",
+      "vn": "giá cả",
+      "examples": [
+        {
+          "cn": "这个价钱不高。",
+          "pinyin": "Zhège jiàqián bù gāo.",
+          "vn": "Giá này không cao."
+        },
+        {
+          "cn": "我们先问问价钱吧。",
+          "pinyin": "Wǒmen xiān wènwen jiàqián ba.",
+          "vn": "Chúng ta hỏi giá trước đi."
+        },
+        {
+          "cn": "这双鞋的价钱挺合适的。",
+          "pinyin": "Zhè shuāng xié de jiàqián tǐng héshì de.",
+          "vn": "Giá của đôi giày này khá hợp lý."
+        }
+      ]
+    },
+    {
+      "hanzi": "商业",
+      "pinyin": "shāngyè",
+      "pos": "dt.",
+      "vn": "thương mại, kinh doanh",
+      "examples": [
+        {
+          "cn": "徐前在商业区开了一家小店。",
+          "pinyin": "Xú Qián zài shāngyè qū kāile yì jiā xiǎo diàn.",
+          "vn": "Từ Tiền mở một cửa hàng nhỏ ở khu thương mại."
+        },
+        {
+          "cn": "这里是城市最大的商业中心。",
+          "pinyin": "Zhèlǐ shì chéngshì zuì dà de shāngyè zhōngxīn.",
+          "vn": "Đây là trung tâm thương mại lớn nhất của thành phố."
+        },
+        {
+          "cn": "他对商业很感兴趣。",
+          "pinyin": "Tā duì shāngyè hěn gǎn xìngqù.",
+          "vn": "Anh ấy rất có hứng thú với kinh doanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "pos": "dt.",
+      "vn": "hàng hóa",
+      "examples": [
+        {
+          "cn": "这家店的商品种类不少。",
+          "pinyin": "Zhè jiā diàn de shāngpǐn zhǒnglèi bùshǎo.",
+          "vn": "Hàng hóa của cửa hàng này có không ít loại."
+        },
+        {
+          "cn": "这些商品都是新到的。",
+          "pinyin": "Zhèxiē shāngpǐn dōu shì xīn dào de.",
+          "vn": "Những hàng hóa này đều mới về."
+        },
+        {
+          "cn": "商场里的商品种类很丰富。",
+          "pinyin": "Shāngchǎng lǐ de shāngpǐn zhǒnglèi hěn fēngfù.",
+          "vn": "Hàng hóa trong trung tâm thương mại rất phong phú."
+        }
+      ]
+    },
+    {
+      "hanzi": "种类",
+      "pinyin": "zhǒnglèi",
+      "pos": "dt.",
+      "vn": "loại, chủng loại",
+      "examples": [
+        {
+          "cn": "这里的商品种类很多。",
+          "pinyin": "Zhèlǐ de shāngpǐn zhǒnglèi hěn duō.",
+          "vn": "Hàng hóa ở đây có rất nhiều loại."
+        },
+        {
+          "cn": "水果的种类越来越丰富了。",
+          "pinyin": "Shuǐguǒ de zhǒnglèi yuèláiyuè fēngfù le.",
+          "vn": "Chủng loại trái cây ngày càng phong phú hơn."
+        },
+        {
+          "cn": "这家图书馆的书种类齐全。",
+          "pinyin": "Zhè jiā túshūguǎn de shū zhǒnglèi qíquán.",
+          "vn": "Sách ở thư viện này có đủ các loại."
+        }
+      ]
+    },
+    {
+      "hanzi": "盲盒",
+      "pinyin": "mánghé",
+      "pos": "dt.",
+      "vn": "hộp mù (blind box)",
+      "examples": [
+        {
+          "cn": "最近流行的盲盒很吸引年轻人。",
+          "pinyin": "Zuìjìn liúxíng de mánghé hěn xīyǐn niánqīngrén.",
+          "vn": "Hộp mù đang thịnh hành gần đây rất thu hút các bạn trẻ."
+        },
+        {
+          "cn": "她买了一个盲盒，不知道里面是什么。",
+          "pinyin": "Tā mǎile yí ge mánghé, bù zhīdào lǐmiàn shì shénme.",
+          "vn": "Cô ấy mua một hộp mù, không biết bên trong là gì."
+        },
+        {
+          "cn": "这家店的盲盒卖得很快。",
+          "pinyin": "Zhè jiā diàn de mánghé mài de hěn kuài.",
+          "vn": "Hộp mù của cửa hàng này bán rất nhanh."
+        }
+      ]
+    },
+    {
+      "hanzi": "缺",
+      "pinyin": "quē",
+      "pos": "dgt.",
+      "vn": "thiếu",
+      "examples": [
+        {
+          "cn": "盲盒很快就卖到了缺货。",
+          "pinyin": "Mánghé hěn kuài jiù màidàole quēhuò.",
+          "vn": "Hộp mù rất nhanh đã bán đến mức thiếu hàng."
+        },
+        {
+          "cn": "我们缺一个人手。",
+          "pinyin": "Wǒmen quē yí ge rénshǒu.",
+          "vn": "Chúng tôi thiếu một người làm."
+        },
+        {
+          "cn": "这篇文章缺了一个重要的部分。",
+          "pinyin": "Zhè piān wénzhāng quēle yí ge zhòngyào de bùfen.",
+          "vn": "Bài viết này thiếu một phần quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "许多",
+      "pinyin": "xǔduō",
+      "pos": "số.",
+      "vn": "rất nhiều",
+      "examples": [
+        {
+          "cn": "许多年轻人喜欢逛这家店。",
+          "pinyin": "Xǔduō niánqīngrén xǐhuan guàng zhè jiā diàn.",
+          "vn": "Nhiều bạn trẻ thích đi dạo cửa hàng này."
+        },
+        {
+          "cn": "他去过许多国家。",
+          "pinyin": "Tā qùguò xǔduō guójiā.",
+          "vn": "Anh ấy đã đi qua nhiều quốc gia."
+        },
+        {
+          "cn": "这个问题有许多种答案。",
+          "pinyin": "Zhège wèntí yǒu xǔduō zhǒng dá'àn.",
+          "vn": "Vấn đề này có nhiều cách trả lời."
+        }
+      ]
+    },
+    {
+      "hanzi": "表示",
+      "pinyin": "biǎoshì",
+      "pos": "dgt.",
+      "vn": "biểu thị, cho biết",
+      "examples": [
+        {
+          "cn": "许多年轻人表示很喜欢这家店。",
+          "pinyin": "Xǔduō niánqīngrén biǎoshì hěn xǐhuan zhè jiā diàn.",
+          "vn": "Nhiều bạn trẻ cho biết rất thích cửa hàng này."
+        },
+        {
+          "cn": "他表示会支持这个计划。",
+          "pinyin": "Tā biǎoshì huì zhīchí zhège jìhuà.",
+          "vn": "Anh ấy cho biết sẽ ủng hộ kế hoạch này."
+        },
+        {
+          "cn": "老板对员工的努力表示感谢。",
+          "pinyin": "Lǎobǎn duì yuángōng de nǔlì biǎoshì gǎnxiè.",
+          "vn": "Ông chủ thể hiện lòng biết ơn đối với sự nỗ lực của nhân viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "加上",
+      "pinyin": "jiāshàng",
+      "pos": "liên.",
+      "vn": "hơn nữa, thêm vào đó",
+      "examples": [
+        {
+          "cn": "东西适合年轻人，加上店员态度友好。",
+          "pinyin": "Dōngxi shìhé niánqīngrén, jiāshàng diànyuán tàidu yǒuhǎo.",
+          "vn": "Đồ hợp với người trẻ, thêm vào đó nhân viên thái độ thân thiện."
+        },
+        {
+          "cn": "房租便宜，加上交通方便，很多人搬到这里住。",
+          "pinyin": "Fángzū piányi, jiāshàng jiāotōng fāngbiàn, hěn duō rén bāndào zhèlǐ zhù.",
+          "vn": "Tiền nhà rẻ, thêm vào đó giao thông thuận tiện, nhiều người dọn đến đây sống."
+        },
+        {
+          "cn": "他很努力，加上运气好，最后成功了。",
+          "pinyin": "Tā hěn nǔlì, jiāshàng yùnqi hǎo, zuìhòu chénggōng le.",
+          "vn": "Anh ấy rất nỗ lực, thêm vào đó may mắn tốt, cuối cùng thành công."
+        }
+      ]
+    },
+    {
+      "hanzi": "态度",
+      "pinyin": "tàidù",
+      "pos": "dt.",
+      "vn": "thái độ",
+      "examples": [
+        {
+          "cn": "这家店店员的态度特别好。",
+          "pinyin": "Zhè jiā diàn diànyuán de tàidù tèbié hǎo.",
+          "vn": "Thái độ của nhân viên cửa hàng này đặc biệt tốt."
+        },
+        {
+          "cn": "他对工作的态度很认真。",
+          "pinyin": "Tā duì gōngzuò de tàidù hěn rènzhēn.",
+          "vn": "Thái độ của anh ấy đối với công việc rất nghiêm túc."
+        },
+        {
+          "cn": "良好的服务态度很重要。",
+          "pinyin": "Liánghǎo de fúwù tàidù hěn zhòngyào.",
+          "vn": "Thái độ phục vụ tốt rất quan trọng."
+        }
+      ]
+    },
+    {
+      "hanzi": "友好",
+      "pinyin": "yǒuhǎo",
+      "pos": "tt.",
+      "vn": "thân thiện",
+      "examples": [
+        {
+          "cn": "店员态度友好，顾客都很满意。",
+          "pinyin": "Diànyuán tàidu yǒuhǎo, gùkè dōu hěn mǎnyì.",
+          "vn": "Nhân viên thái độ thân thiện, khách hàng đều rất hài lòng."
+        },
+        {
+          "cn": "他对每个人都很友好。",
+          "pinyin": "Tā duì měi ge rén dōu hěn yǒuhǎo.",
+          "vn": "Anh ấy đối xử thân thiện với mọi người."
+        },
+        {
+          "cn": "两国关系一直很友好。",
+          "pinyin": "Liǎng guó guānxì yìzhí hěn yǒuhǎo.",
+          "vn": "Quan hệ giữa hai nước luôn rất hữu nghị."
+        }
+      ]
+    },
+    {
+      "hanzi": "使得",
+      "pinyin": "shǐde",
+      "pos": "dgt.",
+      "vn": "làm cho, khiến cho",
+      "examples": [
+        {
+          "cn": "店员态度友好，使得生意越来越好。",
+          "pinyin": "Diànyuán tàidu yǒuhǎo, shǐde shēngyi yuèláiyuè hǎo.",
+          "vn": "Nhân viên thái độ thân thiện, làm cho việc kinh doanh ngày càng tốt."
+        },
+        {
+          "cn": "这个决定使得大家都很开心。",
+          "pinyin": "Zhège juédìng shǐde dàjiā dōu hěn kāixīn.",
+          "vn": "Quyết định này làm cho mọi người đều rất vui."
+        },
+        {
+          "cn": "天气不好使得活动取消了。",
+          "pinyin": "Tiānqì bù hǎo shǐde huódòng qǔxiāo le.",
+          "vn": "Thời tiết không tốt khiến hoạt động bị hủy."
+        }
+      ]
+    },
+    {
+      "hanzi": "者",
+      "pinyin": "zhě",
+      "pos": "trợ.",
+      "vn": "người (làm việc gì)",
+      "examples": [
+        {
+          "cn": "他是一位冷静的购物者。",
+          "pinyin": "Tā shì yí wèi lěngjìng de gòuwù zhě.",
+          "vn": "Anh ấy là một người mua hàng bình tĩnh."
+        },
+        {
+          "cn": "这篇文章的作者写得很好。",
+          "pinyin": "Zhè piān wénzhāng de zuòzhě xiě de hěn hǎo.",
+          "vn": "Tác giả của bài viết này viết rất tốt."
+        },
+        {
+          "cn": "参与者需要提前报名。",
+          "pinyin": "Cānyùzhě xūyào tíqián bàomíng.",
+          "vn": "Người tham gia cần đăng ký trước."
+        }
+      ]
+    },
+    {
+      "hanzi": "仔细",
+      "pinyin": "zǐxì",
+      "pos": "tt.",
+      "vn": "cẩn thận, kỹ càng",
+      "examples": [
+        {
+          "cn": "买东西前要仔细比较质量和价格。",
+          "pinyin": "Mǎi dōngxi qián yào zǐxì bǐjiào zhìliàng hé jiàgé.",
+          "vn": "Trước khi mua đồ phải so sánh kỹ chất lượng và giá cả."
+        },
+        {
+          "cn": "他仔细检查了每一件商品。",
+          "pinyin": "Tā zǐxì jiǎnchále měi yí jiàn shāngpǐn.",
+          "vn": "Anh ấy đã kiểm tra kỹ từng sản phẩm."
+        },
+        {
+          "cn": "请仔细阅读说明书。",
+          "pinyin": "Qǐng zǐxì yuèdú shuōmíngshū.",
+          "vn": "Xin hãy đọc kỹ hướng dẫn sử dụng."
+        }
+      ]
+    },
+    {
+      "hanzi": "对于",
+      "pinyin": "duìyú",
+      "pos": "giới.",
+      "vn": "đối với",
+      "examples": [
+        {
+          "cn": "对于想买的东西，她不光看质量，还看价格。",
+          "pinyin": "Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn zhìliàng, hái kàn jiàgé.",
+          "vn": "Đối với những thứ muốn mua, cô ấy không chỉ xem chất lượng, còn xem giá cả."
+        },
+        {
+          "cn": "对于这个问题，大家的看法不一样。",
+          "pinyin": "Duìyú zhège wèntí, dàjiā de kànfǎ bù yíyàng.",
+          "vn": "Đối với vấn đề này, mọi người có cách nhìn khác nhau."
+        },
+        {
+          "cn": "对于年轻人来说，这个工作很有挑战性。",
+          "pinyin": "Duìyú niánqīngrén láishuō, zhège gōngzuò hěn yǒu tiǎozhànxìng.",
+          "vn": "Đối với người trẻ, công việc này rất có tính thử thách."
+        }
+      ]
+    },
+    {
+      "hanzi": "不光",
+      "pinyin": "bùguāng",
+      "pos": "liên./phó.",
+      "vn": "không chỉ",
+      "examples": [
+        {
+          "cn": "她不光看质量，还看价格。",
+          "pinyin": "Tā bùguāng kàn zhìliàng, hái kàn jiàgé.",
+          "vn": "Cô ấy không chỉ xem chất lượng, còn xem giá cả."
+        },
+        {
+          "cn": "这个小店不光卖游戏机，还卖盲盒。",
+          "pinyin": "Zhège xiǎo diàn bùguāng mài yóuxìjī, hái mài mánghé.",
+          "vn": "Cửa hàng nhỏ này không chỉ bán máy chơi game, còn bán hộp mù."
+        },
+        {
+          "cn": "他不光会说汉语，还会说英语。",
+          "pinyin": "Tā bùguāng huì shuō Hànyǔ, hái huì shuō Yīngyǔ.",
+          "vn": "Anh ấy không chỉ biết nói tiếng Trung, còn biết nói tiếng Anh."
+        }
+      ]
+    },
+    {
+      "hanzi": "外套",
+      "pinyin": "wàitào",
+      "pos": "dt.",
+      "vn": "áo khoác",
+      "examples": [
+        {
+          "cn": "她买了一件新外套。",
+          "pinyin": "Tā mǎile yí jiàn xīn wàitào.",
+          "vn": "Cô ấy mua một chiếc áo khoác mới."
+        },
+        {
+          "cn": "天冷了，记得穿外套。",
+          "pinyin": "Tiān lěng le, jìde chuān wàitào.",
+          "vn": "Trời lạnh rồi, nhớ mặc áo khoác."
+        },
+        {
+          "cn": "这件外套的样式很好看。",
+          "pinyin": "Zhè jiàn wàitào de yàngshì hěn hǎokàn.",
+          "vn": "Kiểu dáng của chiếc áo khoác này rất đẹp."
+        }
+      ]
+    },
+    {
+      "hanzi": "袜子",
+      "pinyin": "wàzi",
+      "pos": "dt.",
+      "vn": "vớ, tất",
+      "examples": [
+        {
+          "cn": "她买了一双袜子。",
+          "pinyin": "Tā mǎile yì shuāng wàzi.",
+          "vn": "Cô ấy mua một đôi vớ."
+        },
+        {
+          "cn": "冬天要穿厚一点的袜子。",
+          "pinyin": "Dōngtiān yào chuān hòu yìdiǎn de wàzi.",
+          "vn": "Mùa đông phải mang vớ dày hơn."
+        },
+        {
+          "cn": "这双袜子的颜色很特别。",
+          "pinyin": "Zhè shuāng wàzi de yánsè hěn tèbié.",
+          "vn": "Màu của đôi vớ này rất đặc biệt."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "语气副词\"究竟\"",
+      "explanation_vn": "Phó từ ngữ khí \"究竟\" dùng trong câu hỏi, biểu thị sự truy hỏi đến cùng, mong muốn làm rõ sự thật. Công thức: CN + 究竟 + câu hỏi (từ để hỏi / A不A / A还是B) + (呢)?. 究竟 chỉ dùng trong câu hỏi có từ để hỏi, A不A hoặc A还是B; không dùng với 吗. Sắc thái trang trọng hơn 到底 (Bài 18). Lỗi hay gặp: 你究竟去吗 (sai, dùng với 吗) → 你究竟去不去 (đúng).",
+      "examples": [
+        {
+          "cn": "这里茶叶这么多，究竟买哪种好呢？",
+          "pinyin": "",
+          "vn": "Trà ở đây nhiều như vậy, rốt cuộc nên mua loại nào đây?"
+        },
+        {
+          "cn": "我一直没找到他，他究竟去哪里了呢？",
+          "pinyin": "",
+          "vn": "Tôi vẫn chưa tìm được anh ấy, rốt cuộc anh ấy đã đi đâu rồi?"
+        },
+        {
+          "cn": "究竟是对还是错？我现在也不清楚。",
+          "pinyin": "",
+          "vn": "Rốt cuộc là đúng hay sai? Bây giờ tôi cũng không rõ."
+        },
+        {
+          "cn": "这里茶叶这么多，究竟买哪种好呢？",
+          "pinyin": "Zhèlǐ cháyè zhème duō, jiūjìng mǎi nǎ zhǒng hǎo ne?",
+          "vn": "Ở đây nhiều loại trà thế này, rốt cuộc mua loại nào thì tốt đây?"
+        }
+      ]
+    },
+    {
+      "title": "承接复句\"首先……，然后/其次……\"",
+      "explanation_vn": "Câu phức tiếp nối \"首先……，然后/其次……\" biểu thị trình tự trước sau hoặc sự phân biệt chính phụ. Công thức: 首先 + bước 1, 然后/(再) + bước 2, (最后) + bước 3 (thứ tự thời gian); hoặc 首先 + điểm 1, 其次 + điểm 2 (thứ tự chính-phụ, liệt kê các điểm/lý do theo mức độ quan trọng). 然后 hay đi với 再: 然后再...",
+      "examples": [
+        {
+          "cn": "首先看样子喜不喜欢，然后再看质量怎么样、价格合适不合适。",
+          "pinyin": "",
+          "vn": "Trước tiên xem kiểu dáng có thích không, sau đó mới xem chất lượng thế nào, giá cả có hợp lý không."
+        },
+        {
+          "cn": "遇到问题，首先想想问题为什么出现，然后再积极想办法解决。",
+          "pinyin": "",
+          "vn": "Gặp vấn đề, trước tiên nghĩ xem vấn đề vì sao xuất hiện, sau đó mới tích cực tìm cách giải quyết."
+        },
+        {
+          "cn": "请大家首先读一遍课文，然后根据课文完成课后练习。",
+          "pinyin": "",
+          "vn": "Mời mọi người trước tiên đọc một lượt bài khóa, sau đó dựa vào bài khóa hoàn thành bài tập sau bài."
+        },
+        {
+          "cn": "首先看样子喜不喜欢，然后再看质量怎么样、价格合适不合适。",
+          "pinyin": "Shǒuxiān kàn yàngzi xǐ bu xǐhuan, ránhòu zài kàn zhìliàng zěnmeyàng, jiàgé héshì bu héshì.",
+          "vn": "Trước tiên xem kiểu dáng có thích không, sau đó mới xem chất lượng thế nào, giá có hợp lý không."
+        }
+      ]
+    },
+    {
+      "title": "连词\"加上\"",
+      "explanation_vn": "Liên từ \"加上\" tiếp nối câu trước, biểu thị sự bổ sung thêm, câu sau sẽ nêu ra kết quả. Công thức: Lý do 1, 加上 + lý do 2, (所以/使得) + kết quả — hai lý do phải cùng hướng, cộng lại dẫn đến kết quả. Lỗi hay gặp: 他很聪明，加上很懒，所以考上了好大学 (sai, hai lý do trái hướng) → 他很聪明，加上很努力，所以考上了好大学 (đúng).",
+      "examples": [
+        {
+          "cn": "小店虽然小，但东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。",
+          "pinyin": "",
+          "vn": "Cửa hàng nhỏ tuy nhỏ, nhưng đồ hợp với người trẻ, thêm vào đó nhân viên thái độ thân thiện, khiến việc kinh doanh của cửa hàng ngày càng tốt."
+        },
+        {
+          "cn": "虽然这里是郊区，但周围交通很方便，加上房租便宜，所以很多年轻人都在这里租房子。",
+          "pinyin": "",
+          "vn": "Dù đây là vùng ngoại ô, nhưng giao thông xung quanh rất thuận tiện, thêm vào đó tiền nhà rẻ, nên rất nhiều người trẻ đều thuê nhà ở đây."
+        },
+        {
+          "cn": "他很聪明，加上一直非常努力，所以最后考上了理想的大学。",
+          "pinyin": "",
+          "vn": "Anh ấy rất thông minh, thêm vào đó luôn nỗ lực không ngừng, nên cuối cùng đã thi đỗ vào trường đại học mơ ước."
+        },
+        {
+          "cn": "小店虽然小，但东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。",
+          "pinyin": "Xiǎo diàn suīrán xiǎo, dàn dōngxi shìhé niánqīngrén, jiāshàng diànyuán tàidù yǒuhǎo, shǐde xiǎo diàn de shēngyi yuè lái yuè hǎo.",
+          "vn": "Cửa hàng tuy nhỏ, nhưng đồ phù hợp với người trẻ, thêm vào đó nhân viên thái độ thân thiện, khiến việc buôn bán của cửa hàng ngày càng tốt."
+        }
+      ]
+    },
+    {
+      "title": "介词\"对于\"",
+      "explanation_vn": "Giới từ \"对于\" dùng để nêu ra đối tượng người, việc, vật cụ thể liên quan đến hành động. Công thức: 对于 + đối tượng (người/việc/vật), CN + thái độ/hành động; hoặc CN + 对于 + đối tượng + động từ. 对于 đứng đầu câu hoặc sau chủ ngữ, trước động từ; không đặt sau động từ. 对于 ≈ 对 nhưng trang trọng hơn; khi hành động hướng về người (ví dụ 对我笑) thì chỉ dùng 对, không dùng 对于.",
+      "examples": [
+        {
+          "cn": "对于想买的东西，她不光看质量，还看价格。",
+          "pinyin": "",
+          "vn": "Đối với những thứ muốn mua, cô ấy không chỉ xem chất lượng, còn xem giá cả."
+        },
+        {
+          "cn": "对于他的做法，大家都很支持。",
+          "pinyin": "",
+          "vn": "Đối với cách làm của anh ấy, mọi người đều rất ủng hộ."
+        },
+        {
+          "cn": "对于你们提的这个建议，我们一定好好研究。",
+          "pinyin": "",
+          "vn": "Đối với kiến nghị mà các bạn đưa ra, chúng tôi chắc chắn sẽ nghiên cứu kỹ."
+        },
+        {
+          "cn": "对于想买的东西，她不光看质量，还看价格。",
+          "pinyin": "Duìyú xiǎng mǎi de dōngxi, tā bùguāng kàn zhìliàng, hái kàn jiàgé.",
+          "vn": "Đối với những thứ muốn mua, cô ấy không chỉ xem chất lượng mà còn xem giá."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "售货员",
+          "cn": "您要什么茶？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我先看看。这里茶叶这么多，究竟买哪种好呢？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "售货员",
+          "cn": "茶叶主要分为红茶、绿茶等，看您喜欢喝哪种。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "我想买一些自己喝，再买些送人。这种绿茶还有吗？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "售货员",
+          "cn": "抱歉，暂时没有。如果自己喝，可以买这个绿茶，今天满二两送半两，超过半斤再送小礼物；如果是送人，可以买个盒子装进去。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "安妮",
+          "cn": "嗯。那就先买六两这种绿茶吧，再买一个盒子。请帮我分着装，盒子里装半斤，剩下的用纸包一下就行。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Nhân viên bán hàng: Chị cần loại trà nào?\nAnnie: Tôi xem trước đã. Trà ở đây nhiều như vậy, rốt cuộc nên mua loại nào đây?\nNhân viên bán hàng: Trà chủ yếu chia thành hồng trà, lục trà, v.v., tùy chị thích uống loại nào.\nAnnie: Tôi muốn mua một ít để tự uống, rồi mua thêm chút để tặng người khác. Loại lục trà này còn không?\nNhân viên bán hàng: Xin lỗi, tạm thời hết rồi. Nếu để tự uống, có thể mua loại lục trà này, hôm nay mua đủ hai lạng tặng thêm nửa lạng, vượt quá nửa cân còn tặng thêm quà nhỏ; nếu để tặng người khác, có thể mua một cái hộp để đóng vào.\nAnnie: Ừm. Vậy tôi mua trước sáu lạng loại lục trà này, rồi mua thêm một cái hộp. Xin hãy giúp tôi chia ra đóng gói, trong hộp đóng nửa cân, phần còn lại dùng giấy gói lại là được.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "安妮去茶叶店买茶叶是为了什么？",
+          "q_vn": "Annie đến tiệm trà mua trà để làm gì？",
+          "a_cn": "她想买一些自己喝，再买一些送给别人。",
+          "a_vn": "Cô muốn mua một ít để tự uống, rồi mua thêm một ít để tặng người khác."
+        },
+        {
+          "q_cn": "售货员向安妮介绍了茶叶的哪些优惠活动？",
+          "q_vn": "Nhân viên bán hàng đã giới thiệu cho Annie những ưu đãi gì của trà？",
+          "a_cn": "今天满二两送半两，超过半斤再送小礼物。",
+          "a_vn": "Hôm nay mua đủ hai lạng tặng thêm nửa lạng, vượt quá nửa cân còn tặng thêm quà nhỏ."
+        },
+        {
+          "q_cn": "安妮最后决定怎么买这些茶叶？",
+          "q_vn": "Cuối cùng Annie quyết định mua trà như thế nào？",
+          "a_cn": "她决定买六两这种绿茶，再买一个盒子，让售货员分着装，盒子里装半斤，剩下的用纸包起来。",
+          "a_vn": "Cô quyết định mua sáu lạng loại lục trà này, mua thêm một cái hộp, để nhân viên chia ra đóng gói, trong hộp đóng nửa cân, phần còn lại dùng giấy gói lại."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "广播员",
+          "cn": "各位顾客，本商场正在举办运动鞋假日低价促销活动，全场五折。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "一飞，广播里说价格减了一半呢，咱们过去看看？",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "好的。不过咱们也不能只听广告说什么，还得看质量。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "对，首先看样子喜不喜欢，然后再看质量怎么样、价格合适不合适。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "售货员",
+          "cn": "二位看看喜欢哪双？这个牌子质量很好，今天又降价，一双减300块。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "嗯，我知道这个牌子。一飞，你喜欢吗？你看，这个鞋的样式很新，价钱也不高。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一飞",
+          "cn": "你喜欢就买吧。我再看看别的。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好的。请给我拿一双37号的吧。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Người phát thanh: Xin các vị khách hàng chú ý, trung tâm thương mại này đang tổ chức hoạt động khuyến mại giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm giá còn 50%.\nVương Nhất Tuyết: Nhất Phi, loa nói giá đã giảm một nửa rồi, chúng ta qua xem thử đi?\nVương Nhất Phi: Được. Nhưng chúng ta cũng không thể chỉ nghe quảng cáo nói gì, còn phải xem chất lượng nữa.\nVương Nhất Tuyết: Đúng vậy, trước tiên xem kiểu dáng có thích không, sau đó mới xem chất lượng thế nào, giá cả có hợp lý không.\nNhân viên bán hàng: Hai anh chị xem thích đôi nào? Nhãn hiệu này chất lượng rất tốt, hôm nay lại giảm giá, mỗi đôi giảm 300 đồng.\nVương Nhất Tuyết: Ừm, em biết nhãn hiệu này. Nhất Phi, anh có thích không? Anh xem, kiểu dáng của đôi giày này rất mới, giá cũng không cao.\nVương Nhất Phi: Em thích thì mua đi. Anh xem thêm đôi khác.\nVương Nhất Tuyết: Được. Làm ơn lấy cho tôi một đôi số 37.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "商场广播里说的促销活动内容是什么？",
+          "q_vn": "Nội dung hoạt động khuyến mại trong loa phát thanh của trung tâm thương mại là gì？",
+          "a_cn": "本商场正在举办运动鞋假日低价促销活动，全场五折。",
+          "a_vn": "Trung tâm thương mại này đang tổ chức hoạt động khuyến mại giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm giá còn 50%."
+        },
+        {
+          "q_cn": "王一飞认为买东西除了听广告，还应该看什么？",
+          "q_vn": "Vương Nhất Phi cho rằng mua đồ ngoài nghe quảng cáo, còn nên xem gì？",
+          "a_cn": "他认为还得看质量，首先看样子喜不喜欢，然后再看质量怎么样、价格合适不合适。",
+          "a_vn": "Anh cho rằng còn phải xem chất lượng, trước tiên xem kiểu dáng có thích không, sau đó mới xem chất lượng thế nào, giá cả có hợp lý không."
+        },
+        {
+          "q_cn": "王一雪最后选择的是什么样的鞋？",
+          "q_vn": "Cuối cùng Vương Nhất Tuyết chọn đôi giày như thế nào？",
+          "a_cn": "她选择了售货员推荐的那个牌子的鞋，鞋的样式很新，价钱也不高，还要了一双37号的。",
+          "a_vn": "Cô chọn đôi giày của nhãn hiệu mà nhân viên bán hàng giới thiệu, kiểu dáng rất mới, giá cũng không cao, và lấy một đôi số 37."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "李文的朋友徐前在商业区开了家小店，专门卖年轻人喜欢的东西。他的店里商品种类不少，既有几十年前的老游戏机，也有最近流行的盲盒等等，很吸引年轻人。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "徐前说，自己就是年轻人，知道年轻人喜欢什么。他也常和来店里的年轻顾客聊天儿，了解他们的兴趣爱好。前段时间刚进的盲盒很快就卖到了缺货。许多年轻人表示，在徐前的店里能感受到快乐。小店虽然小，但东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。李文觉得自己的朋友真会做生意。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Bạn của Lý Văn là Từ Tiền đã mở một cửa hàng nhỏ ở khu thương mại, chuyên bán những thứ người trẻ thích. Hàng hóa trong cửa hàng của anh có không ít loại, có cả máy chơi game cũ từ mấy chục năm trước, cũng có cả hộp mù thịnh hành gần đây, rất thu hút các bạn trẻ.\nTừ Tiền nói, bản thân anh chính là người trẻ, biết người trẻ thích gì. Anh cũng thường nói chuyện với những khách hàng trẻ đến cửa hàng, để hiểu sở thích của họ. Thời gian trước lô hộp mù vừa nhập vào đã rất nhanh bán đến mức thiếu hàng. Nhiều bạn trẻ cho biết, ở cửa hàng của Từ Tiền có thể cảm nhận được niềm vui. Cửa hàng nhỏ tuy nhỏ, nhưng đồ hợp với người trẻ, thêm vào đó nhân viên thái độ thân thiện, khiến việc kinh doanh của cửa hàng ngày càng tốt. Lý Văn cảm thấy người bạn của mình thật biết cách kinh doanh.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "徐前的小店主要卖什么样的商品？",
+          "q_vn": "Cửa hàng nhỏ của Từ Tiền chủ yếu bán loại hàng hóa gì？",
+          "a_cn": "他的店里卖年轻人喜欢的东西，既有几十年前的老游戏机，也有最近流行的盲盒等等。",
+          "a_vn": "Cửa hàng của anh bán những thứ người trẻ thích, có cả máy chơi game cũ từ mấy chục năm trước, cũng có cả hộp mù thịnh hành gần đây."
+        },
+        {
+          "q_cn": "徐前是怎么了解年轻顾客的兴趣爱好的？",
+          "q_vn": "Từ Tiền tìm hiểu sở thích của khách hàng trẻ bằng cách nào？",
+          "a_cn": "他常和来店里的年轻顾客聊天儿，从中了解他们的兴趣爱好。",
+          "a_vn": "Anh thường nói chuyện với những khách hàng trẻ đến cửa hàng, qua đó hiểu sở thích của họ."
+        },
+        {
+          "q_cn": "徐前的小店生意越来越好的原因是什么？",
+          "q_vn": "Nguyên nhân khiến việc kinh doanh của cửa hàng Từ Tiền ngày càng tốt là gì？",
+          "a_cn": "因为店里的东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。",
+          "a_vn": "Vì đồ trong cửa hàng hợp với người trẻ, thêm vào đó nhân viên thái độ thân thiện, khiến việc kinh doanh của cửa hàng ngày càng tốt."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "关于购物，你是一位冷静购物者，还是不冷静购物者？一般来说，冷静购物者往往是真正需要一件东西时才买。购买时，还会从质量、价格等各方面仔细比较。不冷静购物者看见一个东西时，只要感觉喜欢就买，不管需要不需要，结果常常买完就后悔，买的东西也成了\"垃圾\"，还不环保。王一飞说，她从来不随便买东西。对于想买的东西，她不光看质量，还看价格。无论是一件外套，还是一条裤子，甚至一双袜子，都是仔细比较后才决定买不买。",
+          "pinyin": ""
+        },
+        {
+          "speaker": "",
+          "cn": "其实，不仅是买东西，人生的很多事情都一样，选择合适的才是最好的。",
+          "pinyin": ""
+        }
+      ],
+      "translation_vn": "Về việc mua sắm, bạn là một người mua hàng bình tĩnh, hay một người mua hàng không bình tĩnh? Nói chung, người mua hàng bình tĩnh thường chỉ mua khi thực sự cần một thứ gì đó. Khi mua, họ còn so sánh kỹ các mặt như chất lượng, giá cả. Người mua hàng không bình tĩnh khi nhìn thấy một thứ gì đó, chỉ cần cảm thấy thích là mua, không quan tâm có cần hay không, kết quả thường là mua xong lại hối hận, thứ mua được cũng trở thành \"rác\", lại không thân thiện với môi trường. Vương Nhất Phi nói, cô ấy chưa bao giờ mua đồ một cách tùy tiện. Đối với những thứ muốn mua, cô ấy không chỉ xem chất lượng, còn xem giá cả. Dù là một chiếc áo khoác, hay một cái quần, thậm chí một đôi vớ, đều phải so sánh kỹ rồi mới quyết định mua hay không.\nThực ra, không chỉ việc mua đồ, rất nhiều việc trong đời cũng như vậy, chọn thứ phù hợp mới là tốt nhất.",
+      "audio_dialogue": "",
+      "audio_vocab": "",
+      "questions": [
+        {
+          "q_cn": "冷静购物者和不冷静购物者在购物习惯上有什么不同？",
+          "q_vn": "Người mua hàng bình tĩnh và người mua hàng không bình tĩnh khác nhau như thế nào trong thói quen mua sắm？",
+          "a_cn": "冷静购物者往往是真正需要时才买，还会仔细比较质量、价格；不冷静购物者只要感觉喜欢就买，不管需要不需要，常常买完就后悔。",
+          "a_vn": "Người mua hàng bình tĩnh thường chỉ mua khi thực sự cần, còn so sánh kỹ chất lượng, giá cả; người mua hàng không bình tĩnh chỉ cần cảm thấy thích là mua, không quan tâm có cần hay không, thường mua xong lại hối hận."
+        },
+        {
+          "q_cn": "王一飞买东西时会考虑哪些因素？",
+          "q_vn": "Khi mua đồ Vương Nhất Phi sẽ xem xét những yếu tố gì？",
+          "a_cn": "她不光看质量，还看价格，无论是外套、裤子还是袜子，都要仔细比较后才决定买不买。",
+          "a_vn": "Cô không chỉ xem chất lượng, còn xem giá cả, dù là áo khoác, quần hay vớ, đều phải so sánh kỹ rồi mới quyết định mua hay không."
+        },
+        {
+          "q_cn": "这篇文章最后想告诉我们什么道理？",
+          "q_vn": "Cuối bài viết này muốn nói với chúng ta đạo lý gì？",
+          "a_cn": "想告诉我们不仅买东西，人生的很多事情都一样，选择合适的才是最好的。",
+          "a_vn": "Muốn nói với chúng ta rằng không chỉ việc mua đồ, rất nhiều việc trong đời cũng như vậy, chọn thứ phù hợp mới là tốt nhất."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+  "vocab": [
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "pos": "dt.",
+      "vn": "điện thoại di động",
+      "examples": [
+        {
+          "cn": "我的手机是新的。",
+          "pinyin": "Wǒ de shǒujī shì xīn de.",
+          "vn": "Điện thoại của tôi là mới."
+        },
+        {
+          "cn": "你的手机号是多少？",
+          "pinyin": "Nǐ de shǒujī hào shì duōshao?",
+          "vn": "Số điện thoại của bạn là gì?"
+        },
+        {
+          "cn": "我没有手机。",
+          "pinyin": "Wǒ méiyǒu shǒujī.",
+          "vn": "Tôi không có điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "pos": "dt.",
+      "vn": "điện thoại, cuộc gọi",
+      "examples": [
+        {
+          "cn": "我给你打电话。",
+          "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+          "vn": "Tôi sẽ gọi điện cho bạn."
+        },
+        {
+          "cn": "你的电话号码是多少？",
+          "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+          "vn": "Số điện thoại của bạn là bao nhiêu?"
+        },
+        {
+          "cn": "他在打电话。",
+          "pinyin": "Tā zài dǎ diànhuà.",
+          "vn": "Anh ấy đang gọi điện thoại."
+        }
+      ]
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "dt.",
+      "vn": "số",
+      "examples": [
+        {
+          "cn": "你的电话号是多少？",
+          "pinyin": "Nǐ de diànhuà hào shì duōshao?",
+          "vn": "Số điện thoại của bạn là bao nhiêu?"
+        },
+        {
+          "cn": "我的手机号是138开头。",
+          "pinyin": "Wǒ de shǒujī hào shì yāo sān bā kāitóu.",
+          "vn": "Số điện thoại của tôi bắt đầu bằng 138."
+        },
+        {
+          "cn": "这是我家的门牌号。",
+          "pinyin": "Zhè shì wǒ jiā de ménpái hào.",
+          "vn": "Đây là số nhà của tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "pos": "dt.",
+      "vn": "ngày mai",
+      "examples": [
+        {
+          "cn": "明天我去超市。",
+          "pinyin": "Míngtiān wǒ qù chāoshì.",
+          "vn": "Ngày mai tôi đi siêu thị."
+        },
+        {
+          "cn": "明天几号？",
+          "pinyin": "Míngtiān jǐ hào?",
+          "vn": "Ngày mai là ngày mấy?"
+        },
+        {
+          "cn": "明天我休息。",
+          "pinyin": "Míngtiān wǒ xiūxi.",
+          "vn": "Ngày mai tôi nghỉ."
+        }
+      ]
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "pos": "dgt.",
+      "vn": "đi",
+      "examples": [
+        {
+          "cn": "我去超市。",
+          "pinyin": "Wǒ qù chāoshì.",
+          "vn": "Tôi đi siêu thị."
+        },
+        {
+          "cn": "你想去哪儿？",
+          "pinyin": "Nǐ xiǎng qù nǎr?",
+          "vn": "Bạn muốn đi đâu?"
+        },
+        {
+          "cn": "我们坐出租车去。",
+          "pinyin": "Wǒmen zuò chūzūchē qù.",
+          "vn": "Chúng ta đi bằng taxi."
+        }
+      ]
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "pos": "đt.",
+      "vn": "đâu, chỗ nào",
+      "examples": [
+        {
+          "cn": "你去哪儿？",
+          "pinyin": "Nǐ qù nǎr?",
+          "vn": "Bạn đi đâu?"
+        },
+        {
+          "cn": "你家在哪儿？",
+          "pinyin": "Nǐ jiā zài nǎr?",
+          "vn": "Nhà bạn ở đâu?"
+        },
+        {
+          "cn": "超市在哪儿？",
+          "pinyin": "Chāoshì zài nǎr?",
+          "vn": "Siêu thị ở đâu?"
+        }
+      ]
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": "đtnn.",
+      "vn": "muốn",
+      "examples": [
+        {
+          "cn": "我想去超市。",
+          "pinyin": "Wǒ xiǎng qù chāoshì.",
+          "vn": "Tôi muốn đi siêu thị."
+        },
+        {
+          "cn": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "vn": "Bạn muốn ăn gì?"
+        },
+        {
+          "cn": "我想买一个新手机。",
+          "pinyin": "Wǒ xiǎng mǎi yí gè xīn shǒujī.",
+          "vn": "Tôi muốn mua một chiếc điện thoại mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "pos": "dt.",
+      "vn": "siêu thị",
+      "examples": [
+        {
+          "cn": "我去超市买东西。",
+          "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
+          "vn": "Tôi đi siêu thị mua đồ."
+        },
+        {
+          "cn": "超市在那边。",
+          "pinyin": "Chāoshì zài nàbiān.",
+          "vn": "Siêu thị ở đằng kia."
+        },
+        {
+          "cn": "妈妈在超市买牛奶。",
+          "pinyin": "Māma zài chāoshì mǎi niúnǎi.",
+          "vn": "Mẹ mua sữa ở siêu thị."
+        }
+      ]
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "pos": "dgt.",
+      "vn": "mua",
+      "examples": [
+        {
+          "cn": "我想买一些东西。",
+          "pinyin": "Wǒ xiǎng mǎi yìxiē dōngxi.",
+          "vn": "Tôi muốn mua một ít đồ."
+        },
+        {
+          "cn": "你买了什么？",
+          "pinyin": "Nǐ mǎile shénme?",
+          "vn": "Bạn đã mua gì?"
+        },
+        {
+          "cn": "我买了一个新电脑。",
+          "pinyin": "Wǒ mǎile yí gè xīn diànnǎo.",
+          "vn": "Tôi đã mua một cái máy tính mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "pos": "dt.",
+      "vn": "đồ, thứ",
+      "examples": [
+        {
+          "cn": "我去超市买东西。",
+          "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
+          "vn": "Tôi đi siêu thị mua đồ."
+        },
+        {
+          "cn": "这是什么东西？",
+          "pinyin": "Zhè shì shénme dōngxi?",
+          "vn": "Đây là cái gì?"
+        },
+        {
+          "cn": "我买了很多东西。",
+          "pinyin": "Wǒ mǎile hěn duō dōngxi.",
+          "vn": "Tôi đã mua rất nhiều đồ."
+        }
+      ]
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "pos": "lượng.",
+      "vn": "vài, một số",
+      "examples": [
+        {
+          "cn": "我买了一些东西。",
+          "pinyin": "Wǒ mǎile yìxiē dōngxi.",
+          "vn": "Tôi đã mua một ít đồ."
+        },
+        {
+          "cn": "这些菜真好吃。",
+          "pinyin": "Zhèxiē cài zhēn hǎochī.",
+          "vn": "Những món này thật ngon."
+        },
+        {
+          "cn": "那些是谁的东西？",
+          "pinyin": "Nàxiē shì shéi de dōngxi?",
+          "vn": "Những thứ đó là của ai?"
+        }
+      ]
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "pos": "dt.",
+      "vn": "sữa (bò)",
+      "examples": [
+        {
+          "cn": "我每天喝牛奶。",
+          "pinyin": "Wǒ měitiān hē niúnǎi.",
+          "vn": "Mỗi ngày tôi uống sữa."
+        },
+        {
+          "cn": "家里没有牛奶了。",
+          "pinyin": "Jiā li méiyǒu niúnǎi le.",
+          "vn": "Nhà không còn sữa nữa."
+        },
+        {
+          "cn": "妹妹喜欢喝牛奶。",
+          "pinyin": "Mèimei xǐhuan hē niúnǎi.",
+          "vn": "Em gái thích uống sữa."
+        }
+      ]
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "pos": "dgt.",
+      "vn": "ăn",
+      "examples": [
+        {
+          "cn": "我喜欢吃米饭。",
+          "pinyin": "Wǒ xǐhuan chī mǐfàn.",
+          "vn": "Tôi thích ăn cơm."
+        },
+        {
+          "cn": "你吃饭了吗？",
+          "pinyin": "Nǐ chī fàn le ma?",
+          "vn": "Bạn ăn cơm chưa?"
+        },
+        {
+          "cn": "我们吃饺子吧。",
+          "pinyin": "Wǒmen chī jiǎozi ba.",
+          "vn": "Chúng ta ăn sủi cảo nhé."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "pos": "dt.",
+      "vn": "bữa tối, cơm tối",
+      "examples": [
+        {
+          "cn": "我们吃晚饭吧。",
+          "pinyin": "Wǒmen chī wǎnfàn ba.",
+          "vn": "Chúng ta ăn cơm tối nhé."
+        },
+        {
+          "cn": "晚饭你想吃什么？",
+          "pinyin": "Wǎnfàn nǐ xiǎng chī shénme?",
+          "vn": "Bữa tối bạn muốn ăn gì?"
+        },
+        {
+          "cn": "妈妈在做晚饭。",
+          "pinyin": "Māma zài zuò wǎnfàn.",
+          "vn": "Mẹ đang nấu cơm tối."
+        }
+      ]
+    },
+    {
+      "hanzi": "那边",
+      "pinyin": "nàbiān",
+      "pos": "đt.",
+      "vn": "đằng kia, chỗ đó",
+      "examples": [
+        {
+          "cn": "超市在那边。",
+          "pinyin": "Chāoshì zài nàbiān.",
+          "vn": "Siêu thị ở đằng kia."
+        },
+        {
+          "cn": "我的手机在那边。",
+          "pinyin": "Wǒ de shǒujī zài nàbiān.",
+          "vn": "Điện thoại của tôi ở đằng kia."
+        },
+        {
+          "cn": "他在那边等你。",
+          "pinyin": "Tā zài nàbiān děng nǐ.",
+          "vn": "Anh ấy đang đợi bạn ở đằng kia."
+        }
+      ]
+    },
+    {
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "pos": "dt.",
+      "vn": "bánh bao",
+      "examples": [
+        {
+          "cn": "我喜欢吃包子。",
+          "pinyin": "Wǒ xǐhuan chī bāozi.",
+          "vn": "Tôi thích ăn bánh bao."
+        },
+        {
+          "cn": "妈妈做了很多包子。",
+          "pinyin": "Māma zuòle hěn duō bāozi.",
+          "vn": "Mẹ đã làm rất nhiều bánh bao."
+        },
+        {
+          "cn": "这个包子真好吃。",
+          "pinyin": "Zhège bāozi zhēn hǎochī.",
+          "vn": "Cái bánh bao này thật ngon."
+        }
+      ]
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "pos": "phó.",
+      "vn": "rất, vô cùng",
+      "examples": [
+        {
+          "cn": "这个菜非常好吃。",
+          "pinyin": "Zhège cài fēicháng hǎochī.",
+          "vn": "Món này rất ngon."
+        },
+        {
+          "cn": "我非常喜欢你。",
+          "pinyin": "Wǒ fēicháng xǐhuan nǐ.",
+          "vn": "Tôi rất thích bạn."
+        },
+        {
+          "cn": "今天非常冷。",
+          "pinyin": "Jīntiān fēicháng lěng.",
+          "vn": "Hôm nay rất lạnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "pos": "tt.",
+      "vn": "ngon",
+      "examples": [
+        {
+          "cn": "这个包子真好吃。",
+          "pinyin": "Zhège bāozi zhēn hǎochī.",
+          "vn": "Cái bánh bao này thật ngon."
+        },
+        {
+          "cn": "妈妈做的菜很好吃。",
+          "pinyin": "Māma zuò de cài hěn hǎochī.",
+          "vn": "Món mẹ làm rất ngon."
+        },
+        {
+          "cn": "这个面条儿好吃吗？",
+          "pinyin": "Zhège miàntiáor hǎochī ma?",
+          "vn": "Mì này có ngon không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "pos": "dt.",
+      "vn": "cơm",
+      "examples": [
+        {
+          "cn": "我喜欢吃米饭。",
+          "pinyin": "Wǒ xǐhuan chī mǐfàn.",
+          "vn": "Tôi thích ăn cơm."
+        },
+        {
+          "cn": "晚饭吃米饭吧。",
+          "pinyin": "Wǎnfàn chī mǐfàn ba.",
+          "vn": "Bữa tối ăn cơm nhé."
+        },
+        {
+          "cn": "妈妈做了米饭和菜。",
+          "pinyin": "Māma zuòle mǐfàn hé cài.",
+          "vn": "Mẹ đã nấu cơm và món ăn."
+        }
+      ]
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "pos": "đt.",
+      "vn": "như thế nào, làm sao, bằng cách nào",
+      "examples": [
+        {
+          "cn": "这个字怎么写？",
+          "pinyin": "Zhège zì zěnme xiě?",
+          "vn": "Chữ này viết như thế nào?"
+        },
+        {
+          "cn": "你怎么去超市？",
+          "pinyin": "Nǐ zěnme qù chāoshì?",
+          "vn": "Bạn đi siêu thị bằng cách nào?"
+        },
+        {
+          "cn": "你今天怎么了？",
+          "pinyin": "Nǐ jīntiān zěnme le?",
+          "vn": "Hôm nay bạn làm sao vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": "dgt.",
+      "vn": "đi (bằng phương tiện), ngồi",
+      "examples": [
+        {
+          "cn": "我坐出租车去。",
+          "pinyin": "Wǒ zuò chūzūchē qù.",
+          "vn": "Tôi đi bằng taxi."
+        },
+        {
+          "cn": "请坐。",
+          "pinyin": "Qǐng zuò.",
+          "vn": "Mời ngồi."
+        },
+        {
+          "cn": "我们坐在那边吧。",
+          "pinyin": "Wǒmen zuò zài nàbiān ba.",
+          "vn": "Chúng ta ngồi ở đằng kia đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "pos": "dt.",
+      "vn": "xe taxi",
+      "examples": [
+        {
+          "cn": "我坐出租车去上班。",
+          "pinyin": "Wǒ zuò chūzūchē qù shàngbān.",
+          "vn": "Tôi đi làm bằng taxi."
+        },
+        {
+          "cn": "我们坐出租车去超市吧。",
+          "pinyin": "Wǒmen zuò chūzūchē qù chāoshì ba.",
+          "vn": "Chúng ta đi taxi đến siêu thị nhé."
+        },
+        {
+          "cn": "那边有出租车。",
+          "pinyin": "Nàbiān yǒu chūzūchē.",
+          "vn": "Đằng kia có taxi."
+        }
+      ]
+    },
+    {
+      "hanzi": "西安饭店",
+      "pinyin": "Xī'ān Fàndiàn",
+      "pos": "danh từ riêng",
+      "vn": "Nhà hàng Tây An",
+      "examples": [
+        {
+          "cn": "我们去西安饭店吃饭吧。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chīfàn ba.",
+          "vn": "Chúng ta đến Nhà hàng Tây An ăn cơm nhé."
+        },
+        {
+          "cn": "西安饭店的饺子非常好吃。",
+          "pinyin": "Xī'ān Fàndiàn de jiǎozi fēicháng hǎochī.",
+          "vn": "Sủi cảo ở Nhà hàng Tây An rất ngon."
+        },
+        {
+          "cn": "西安饭店在那边。",
+          "pinyin": "Xī'ān Fàndiàn zài nàbiān.",
+          "vn": "Nhà hàng Tây An ở đằng kia."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "能愿动词\"想\" Modal Verb \"想\"",
+      "explanation_vn": "Động từ năng nguyện \"想\" đặt trước động từ, biểu thị mong muốn, dự định. Phân biệt theo từ đứng sau 想: 想 + động từ = muốn (làm gì), ví dụ 我想去; 想 + người = nhớ (ai), ví dụ 我想你们 (tôi nhớ các bạn). Lưu ý: phủ định \"không muốn\" phải đặt 不 trước 想 (不想), không nói 我想不去。",
+      "examples": [
+        {
+          "cn": "我想去超市。",
+          "pinyin": "Wǒ xiǎng qù chāoshì.",
+          "vn": "Tôi muốn đi siêu thị."
+        },
+        {
+          "cn": "我哥哥不想休息。",
+          "pinyin": "Wǒ gēge bù xiǎng xiūxi.",
+          "vn": "Anh trai tôi không muốn nghỉ ngơi."
+        }
+      ]
+    },
+    {
+      "title": "连动句（1） Serial Verb Sentences (1)",
+      "explanation_vn": "Vị ngữ của câu liên động do hai hoặc nhiều cụm động từ cấu thành. Câu liên động thường biểu thị hai ý nghĩa: (1) biểu thị mục đích của hành động; (2) biểu thị cách thức của hành động. Lưu ý: các cụm động từ trong câu liên động xếp theo đúng trình tự xảy ra trong thực tế (lên xe → đến nơi → làm việc). Nếu đi kèm phương tiện, tiếng Trung luôn đưa phương tiện lên TRƯỚC nơi đến: 坐出租车去超市 (không nói 去超市坐出租车). Động từ năng nguyện như 想 đặt ở đầu câu, trước cả cụm động từ thứ nhất: 我想去超市买东西。",
+      "examples": [
+        {
+          "cn": "我想去超市买东西。",
+          "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+          "vn": "Tôi muốn đi siêu thị mua đồ."
+        },
+        {
+          "cn": "我们去西安饭店吃晚饭。",
+          "pinyin": "Wǒmen qù Xī'ān Fàndiàn chī wǎnfàn.",
+          "vn": "Chúng tôi đi Nhà hàng Tây An ăn tối."
+        },
+        {
+          "cn": "我们坐出租车去西安饭店。",
+          "pinyin": "Wǒmen zuò chūzūchē qù Xī'ān Fàndiàn.",
+          "vn": "Chúng tôi đi taxi đến Nhà hàng Tây An."
+        },
+        {
+          "cn": "她坐出租车去超市。",
+          "pinyin": "Tā zuò chūzūchē qù chāoshì.",
+          "vn": "Cô ấy đi taxi đến siêu thị."
+        }
+      ]
+    },
+    {
+      "title": "疑问代词\"怎么\" Interrogative Pronoun \"怎么\"",
+      "explanation_vn": "Đại từ nghi vấn \"怎么\" đặt trước động từ, dùng để hỏi về cách thức. Lưu ý: tiếng Việt để \"thế nào/bằng gì\" ở cuối câu, nhưng tiếng Trung luôn đặt 怎么 TRƯỚC động từ (你怎么去？ không nói 你去怎么？). Khi trả lời, có thể thay 怎么 bằng cách thức cụ thể: 坐出租车去。Câu đã có 怎么 thì không thêm 吗 nữa.",
+      "examples": [
+        {
+          "cn": "我们怎么去？",
+          "pinyin": "Wǒmen zěnme qù?",
+          "vn": "Chúng ta đi bằng cách nào?"
+        },
+        {
+          "cn": "她怎么去超市？",
+          "pinyin": "Tā zěnme qù chāoshì?",
+          "vn": "Cô ấy đi siêu thị bằng cách nào?"
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "李文",
+          "cn": "家月，你的手机号是多少？",
+          "pinyin": "Jiāyuè, nǐ de shǒujīhào shì duōshao?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我的手机号是+33 601493190。",
+          "pinyin": "Wǒ de shǒujīhào shì sān sān liù líng yāo sì jiǔ sān yāo jiǔ líng."
+        },
+        {
+          "speaker": "李文",
+          "cn": "我的手机号是+86 13552721160。",
+          "pinyin": "Wǒ de shǒujīhào shì bā liù yāo sān wǔ wǔ èr qī èr yāo yāo liù líng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好的。",
+          "pinyin": "Hǎo de."
+        }
+      ],
+      "translation_vn": "Lý Văn: Gia Nguyệt, số điện thoại di động của bạn là bao nhiêu?\nBạch Gia Nguyệt: Số điện thoại di động của tôi là +33 601493190.\nLý Văn: Số điện thoại di động của tôi là +86 13552721160.\nBạch Gia Nguyệt: Được rồi.",
+      "audio_dialogue": "6-1.mp3",
+      "audio_vocab": "6-2.mp3",
+      "questions": [
+        {
+          "q_cn": "家月的手机号是多少？",
+          "q_vn": "Số điện thoại của Gia Nguyệt là gì?",
+          "a_cn": "她的手机号是+33 601493190。",
+          "a_vn": "Số điện thoại của chị ấy là +33 601493190."
+        },
+        {
+          "q_cn": "李文的手机号是多少？",
+          "q_vn": "Số điện thoại của Lý Văn là gì?",
+          "a_cn": "他的手机号是+86 13552721160。",
+          "a_vn": "Số điện thoại của anh ấy là +86 13552721160."
+        },
+        {
+          "q_cn": "谁问家月的手机号？",
+          "q_vn": "Ai hỏi số điện thoại của Gia Nguyệt?",
+          "a_cn": "李文问她的手机号。",
+          "a_vn": "Lý Văn hỏi số điện thoại của chị ấy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "陈天中",
+          "cn": "家月，明天你去哪儿？",
+          "pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我想去超市买东西。",
+          "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi."
+        },
+        {
+          "speaker": "陈天中",
+          "cn": "你去超市买什么？",
+          "pinyin": "Nǐ qù chāoshì mǎi shénme?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我想买些牛奶。",
+          "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi."
+        }
+      ],
+      "translation_vn": "Trần Thiên Trung: Gia Nguyệt, ngày mai bạn đi đâu?\nBạch Gia Nguyệt: Tôi muốn đi siêu thị mua đồ.\nTrần Thiên Trung: Bạn đi siêu thị mua gì?\nBạch Gia Nguyệt: Tôi muốn mua một ít sữa.",
+      "audio_dialogue": "6-3.mp3",
+      "audio_vocab": "6-4.mp3",
+      "questions": [
+        {
+          "q_cn": "明天家月去哪儿？",
+          "q_vn": "Ngày mai Gia Nguyệt đi đâu?",
+          "a_cn": "她想去超市。",
+          "a_vn": "Chị ấy muốn đi siêu thị."
+        },
+        {
+          "q_cn": "她去超市做什么？",
+          "q_vn": "Chị ấy đi siêu thị để làm gì?",
+          "a_cn": "她去超市买东西。",
+          "a_vn": "Chị ấy đi siêu thị mua đồ."
+        },
+        {
+          "q_cn": "她想买什么？",
+          "q_vn": "Chị ấy muốn mua gì?",
+          "a_cn": "她想买些牛奶。",
+          "a_vn": "Chị ấy muốn mua một ít sữa."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "星期天我们去哪儿吃晚饭？",
+          "pinyin": "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "我还想去西安饭店。",
+          "pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn."
+        },
+        {
+          "speaker": "刘小雪",
+          "cn": "那边的包子非常好吃，我想吃包子。",
+          "pinyin": "Nàbiān de bāozi fēicháng hǎochī, wǒ xiǎng chī bāozi."
+        },
+        {
+          "speaker": "刘小明",
+          "cn": "妈妈，我想吃米饭，不想吃包子。",
+          "pinyin": "Māma, wǒ xiǎng chī mǐfàn, bù xiǎng chī bāozi."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好的。我们怎么去？",
+          "pinyin": "Hǎo de. Wǒmen zěnme qù?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "坐出租车去。",
+          "pinyin": "Zuò chūzūchē qù."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Chủ nhật chúng ta đi đâu ăn tối?\nLưu Minh: Anh vẫn muốn đi Nhà hàng Tây An.\nLưu Tiểu Tuyết: Bánh bao ở đó rất ngon, con muốn ăn bánh bao.\nLưu Tiểu Minh: Mẹ ơi, con muốn ăn cơm, không muốn ăn bánh bao.\nVương Nhất Tuyết: Được rồi. Chúng ta đi bằng gì?\nLưu Minh: Đi taxi.",
+      "audio_dialogue": "6-5.mp3",
+      "audio_vocab": "6-6.mp3",
+      "questions": [
+        {
+          "q_cn": "星期天他们去哪儿吃晚饭？",
+          "q_vn": "Chủ nhật họ đi đâu ăn tối?",
+          "a_cn": "他们去西安饭店吃晚饭。",
+          "a_vn": "Họ đi Nhà hàng Tây An ăn tối."
+        },
+        {
+          "q_cn": "小雪想吃什么？",
+          "q_vn": "Tiểu Tuyết muốn ăn gì?",
+          "a_cn": "她想吃包子。",
+          "a_vn": "Chị ấy muốn ăn bánh bao."
+        },
+        {
+          "q_cn": "他们怎么去饭店？",
+          "q_vn": "Họ đi đến nhà hàng bằng gì?",
+          "a_cn": "他们坐出租车去。",
+          "a_vn": "Họ đi bằng taxi."
+        }
+      ]
+    }
+  ]
+}

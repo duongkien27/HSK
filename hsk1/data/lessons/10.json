@@ -1,0 +1,772 @@
+{
+  "vocab": [
+    {
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "pos": "dt.",
+      "vn": "cốc, ly",
+      "examples": [
+        {
+          "cn": "这是我的杯子。",
+          "pinyin": "Zhè shì wǒ de bēizi.",
+          "vn": "Đây là cốc của tôi."
+        },
+        {
+          "cn": "杯子里有水。",
+          "pinyin": "Bēizi lǐ yǒu shuǐ.",
+          "vn": "Trong cốc có nước."
+        },
+        {
+          "cn": "给我一个杯子。",
+          "pinyin": "Gěi wǒ yí gè bēizi.",
+          "vn": "Đưa cho tôi một cái cốc."
+        }
+      ]
+    },
+    {
+      "hanzi": "售货员",
+      "pinyin": "shòuhuòyuán",
+      "pos": "dt.",
+      "vn": "nhân viên bán hàng",
+      "examples": [
+        {
+          "cn": "她是售货员。",
+          "pinyin": "Tā shì shòuhuòyuán.",
+          "vn": "Cô ấy là nhân viên bán hàng."
+        },
+        {
+          "cn": "售货员很忙。",
+          "pinyin": "Shòuhuòyuán hěn máng.",
+          "vn": "Nhân viên bán hàng rất bận."
+        },
+        {
+          "cn": "我问售货员。",
+          "pinyin": "Wǒ wèn shòuhuòyuán.",
+          "vn": "Tôi hỏi nhân viên bán hàng."
+        }
+      ]
+    },
+    {
+      "hanzi": "这边",
+      "pinyin": "zhèbiān",
+      "pos": "đt.",
+      "vn": "bên này",
+      "examples": [
+        {
+          "cn": "这边有商店。",
+          "pinyin": "Zhèbiān yǒu shāngdiàn.",
+          "vn": "Bên này có cửa hàng."
+        },
+        {
+          "cn": "请到这边来。",
+          "pinyin": "Qǐng dào zhèbiān lái.",
+          "vn": "Mời đến bên này."
+        },
+        {
+          "cn": "我在这边。",
+          "pinyin": "Wǒ zài zhèbiān.",
+          "vn": "Tôi ở bên này."
+        }
+      ]
+    },
+    {
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "pos": "dt.",
+      "vn": "tiền",
+      "examples": [
+        {
+          "cn": "我没有钱。",
+          "pinyin": "Wǒ méiyǒu qián.",
+          "vn": "Tôi không có tiền."
+        },
+        {
+          "cn": "这是你的钱。",
+          "pinyin": "Zhè shì nǐ de qián.",
+          "vn": "Đây là tiền của bạn."
+        },
+        {
+          "cn": "多少钱？",
+          "pinyin": "Duōshao qián?",
+          "vn": "Bao nhiêu tiền?"
+        }
+      ]
+    },
+    {
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "pos": "đt.",
+      "vn": "những cái này",
+      "examples": [
+        {
+          "cn": "这些是苹果。",
+          "pinyin": "Zhèxiē shì píngguǒ.",
+          "vn": "Những cái này là táo."
+        },
+        {
+          "cn": "这些很贵。",
+          "pinyin": "Zhèxiē hěn guì.",
+          "vn": "Những cái này rất đắt."
+        },
+        {
+          "cn": "我要这些。",
+          "pinyin": "Wǒ yào zhèxiē.",
+          "vn": "Tôi muốn những cái này."
+        }
+      ]
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "pos": "lượng.",
+      "vn": "đồng, tệ (dùng khi nói về tiền)",
+      "examples": [
+        {
+          "cn": "这个三块钱。",
+          "pinyin": "Zhège sān kuài qián.",
+          "vn": "Cái này ba đồng."
+        },
+        {
+          "cn": "五块一斤。",
+          "pinyin": "Wǔ kuài yì jīn.",
+          "vn": "Năm đồng một cân."
+        },
+        {
+          "cn": "我有十块钱。",
+          "pinyin": "Wǒ yǒu shí kuài qián.",
+          "vn": "Tôi có mười đồng."
+        }
+      ]
+    },
+    {
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "pos": "đt.",
+      "vn": "những cái kia",
+      "examples": [
+        {
+          "cn": "那些是衣服。",
+          "pinyin": "Nàxiē shì yīfu.",
+          "vn": "Những cái kia là quần áo."
+        },
+        {
+          "cn": "那些很便宜。",
+          "pinyin": "Nàxiē hěn piányi.",
+          "vn": "Những cái kia rất rẻ."
+        },
+        {
+          "cn": "我不要那些。",
+          "pinyin": "Wǒ bú yào nàxiē.",
+          "vn": "Tôi không muốn những cái kia."
+        }
+      ]
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "pos": "đt.",
+      "vn": "ở đây",
+      "examples": [
+        {
+          "cn": "我在这儿。",
+          "pinyin": "Wǒ zài zhèr.",
+          "vn": "Tôi ở đây."
+        },
+        {
+          "cn": "这儿有水果。",
+          "pinyin": "Zhèr yǒu shuǐguǒ.",
+          "vn": "Ở đây có hoa quả."
+        },
+        {
+          "cn": "请坐这儿。",
+          "pinyin": "Qǐng zuò zhèr.",
+          "vn": "Mời ngồi ở đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "pos": "dt.",
+      "vn": "hoa quả, trái cây",
+      "examples": [
+        {
+          "cn": "我喜欢水果。",
+          "pinyin": "Wǒ xǐhuan shuǐguǒ.",
+          "vn": "Tôi thích hoa quả."
+        },
+        {
+          "cn": "这儿有很多水果。",
+          "pinyin": "Zhèr yǒu hěn duō shuǐguǒ.",
+          "vn": "Ở đây có nhiều hoa quả."
+        },
+        {
+          "cn": "水果很便宜。",
+          "pinyin": "Shuǐguǒ hěn piányi.",
+          "vn": "Hoa quả rất rẻ."
+        }
+      ]
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "pos": "tt.",
+      "vn": "ít",
+      "examples": [
+        {
+          "cn": "钱有点儿少。",
+          "pinyin": "Qián yǒudiǎnr shǎo.",
+          "vn": "Tiền hơi ít."
+        },
+        {
+          "cn": "这个不少。",
+          "pinyin": "Zhège bù shǎo.",
+          "vn": "Cái này không ít."
+        },
+        {
+          "cn": "我吃得很少。",
+          "pinyin": "Wǒ chī de hěn shǎo.",
+          "vn": "Tôi ăn rất ít."
+        }
+      ]
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "pos": "lượng.",
+      "vn": "cân (jin, đơn vị trọng lượng Trung Quốc)",
+      "examples": [
+        {
+          "cn": "我要一斤苹果。",
+          "pinyin": "Wǒ yào yì jīn píngguǒ.",
+          "vn": "Tôi muốn một cân táo."
+        },
+        {
+          "cn": "一斤多少钱？",
+          "pinyin": "Yì jīn duōshao qián?",
+          "vn": "Một cân bao nhiêu tiền?"
+        },
+        {
+          "cn": "这是两斤水果。",
+          "pinyin": "Zhè shì liǎng jīn shuǐguǒ.",
+          "vn": "Đây là hai cân hoa quả."
+        }
+      ]
+    },
+    {
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "pos": "dt.",
+      "vn": "táo",
+      "examples": [
+        {
+          "cn": "我爱吃苹果。",
+          "pinyin": "Wǒ ài chī píngguǒ.",
+          "vn": "Tôi thích ăn táo."
+        },
+        {
+          "cn": "这个苹果很甜。",
+          "pinyin": "Zhège píngguǒ hěn tián.",
+          "vn": "Quả táo này rất ngọt."
+        },
+        {
+          "cn": "苹果多少钱一斤？",
+          "pinyin": "Píngguǒ duōshao qián yì jīn?",
+          "vn": "Táo bao nhiêu tiền một cân?"
+        }
+      ]
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "pos": "tt.",
+      "vn": "rẻ",
+      "examples": [
+        {
+          "cn": "这个很便宜。",
+          "pinyin": "Zhège hěn piányi.",
+          "vn": "Cái này rất rẻ."
+        },
+        {
+          "cn": "水果很便宜。",
+          "pinyin": "Shuǐguǒ hěn piányi.",
+          "vn": "Hoa quả rất rẻ."
+        },
+        {
+          "cn": "便宜一点儿吧。",
+          "pinyin": "Piányi yìdiǎnr ba.",
+          "vn": "Rẻ một chút đi."
+        }
+      ]
+    },
+    {
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "pos": "dt.",
+      "vn": "cửa hàng",
+      "examples": [
+        {
+          "cn": "我去商店。",
+          "pinyin": "Wǒ qù shāngdiàn.",
+          "vn": "Tôi đi cửa hàng."
+        },
+        {
+          "cn": "商店在那儿。",
+          "pinyin": "Shāngdiàn zài nàr.",
+          "vn": "Cửa hàng ở đó."
+        },
+        {
+          "cn": "这个商店很大。",
+          "pinyin": "Zhège shāngdiàn hěn dà.",
+          "vn": "Cửa hàng này rất to."
+        }
+      ]
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "pos": "dt.",
+      "vn": "quần áo",
+      "examples": [
+        {
+          "cn": "我买衣服。",
+          "pinyin": "Wǒ mǎi yīfu.",
+          "vn": "Tôi mua quần áo."
+        },
+        {
+          "cn": "这件衣服很漂亮。",
+          "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+          "vn": "Chiếc áo này rất đẹp."
+        },
+        {
+          "cn": "衣服很贵。",
+          "pinyin": "Yīfu hěn guì.",
+          "vn": "Quần áo rất đắt."
+        }
+      ]
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "pos": "lượng.",
+      "vn": "cái, chiếc (dùng cho quần áo)",
+      "examples": [
+        {
+          "cn": "这件衣服好看。",
+          "pinyin": "Zhè jiàn yīfu hǎokàn.",
+          "vn": "Chiếc áo này đẹp."
+        },
+        {
+          "cn": "我买一件衣服。",
+          "pinyin": "Wǒ mǎi yí jiàn yīfu.",
+          "vn": "Tôi mua một chiếc áo."
+        },
+        {
+          "cn": "那件多少钱？",
+          "pinyin": "Nà jiàn duōshao qián?",
+          "vn": "Chiếc kia bao nhiêu tiền?"
+        }
+      ]
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "pos": "lượng.",
+      "vn": "tệ, nguyên (đơn vị tiền tệ)",
+      "examples": [
+        {
+          "cn": "这个十元。",
+          "pinyin": "Zhège shí yuán.",
+          "vn": "Cái này mười tệ."
+        },
+        {
+          "cn": "我有五十元。",
+          "pinyin": "Wǒ yǒu wǔshí yuán.",
+          "vn": "Tôi có năm mươi tệ."
+        },
+        {
+          "cn": "一件衣服一百元。",
+          "pinyin": "Yí jiàn yīfu yìbǎi yuán.",
+          "vn": "Một chiếc áo một trăm tệ."
+        }
+      ]
+    },
+    {
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "pos": "đt.",
+      "vn": "thế nào, như thế nào",
+      "examples": [
+        {
+          "cn": "这个怎么样？",
+          "pinyin": "Zhège zěnmeyàng?",
+          "vn": "Cái này thế nào?"
+        },
+        {
+          "cn": "你今天怎么样？",
+          "pinyin": "Nǐ jīntiān zěnmeyàng?",
+          "vn": "Hôm nay bạn thế nào?"
+        },
+        {
+          "cn": "天气怎么样？",
+          "pinyin": "Tiānqì zěnmeyàng?",
+          "vn": "Thời tiết thế nào?"
+        }
+      ]
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "pos": "tt.",
+      "vn": "đắt",
+      "examples": [
+        {
+          "cn": "这个太贵了。",
+          "pinyin": "Zhège tài guì le.",
+          "vn": "Cái này quá đắt."
+        },
+        {
+          "cn": "衣服很贵。",
+          "pinyin": "Yīfu hěn guì.",
+          "vn": "Quần áo rất đắt."
+        },
+        {
+          "cn": "商店里东西很贵。",
+          "pinyin": "Shāngdiàn lǐ dōngxi hěn guì.",
+          "vn": "Đồ trong cửa hàng rất đắt."
+        }
+      ]
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "pos": "dgt.",
+      "vn": "mặc",
+      "examples": [
+        {
+          "cn": "我穿衣服。",
+          "pinyin": "Wǒ chuān yīfu.",
+          "vn": "Tôi mặc quần áo."
+        },
+        {
+          "cn": "她穿得很漂亮。",
+          "pinyin": "Tā chuān de hěn piàoliang.",
+          "vn": "Cô ấy mặc rất đẹp."
+        },
+        {
+          "cn": "今天穿什么？",
+          "pinyin": "Jīntiān chuān shénme?",
+          "vn": "Hôm nay mặc gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "pos": "tt.",
+      "vn": "nữ, con gái",
+      "examples": [
+        {
+          "cn": "她是女的。",
+          "pinyin": "Tā shì nǚ de.",
+          "vn": "Cô ấy là nữ."
+        },
+        {
+          "cn": "这是女衣服。",
+          "pinyin": "Zhè shì nǚ yīfu.",
+          "vn": "Đây là quần áo nữ."
+        },
+        {
+          "cn": "我有一个女朋友。",
+          "pinyin": "Wǒ yǒu yí gè nǚ péngyou.",
+          "vn": "Tôi có bạn gái."
+        }
+      ]
+    },
+    {
+      "hanzi": "男",
+      "pinyin": "nán",
+      "pos": "tt.",
+      "vn": "nam, con trai",
+      "examples": [
+        {
+          "cn": "他是男的。",
+          "pinyin": "Tā shì nán de.",
+          "vn": "Anh ấy là nam."
+        },
+        {
+          "cn": "那是男衣服。",
+          "pinyin": "Nà shì nán yīfu.",
+          "vn": "Đó là quần áo nam."
+        },
+        {
+          "cn": "我弟弟是男孩。",
+          "pinyin": "Wǒ dìdi shì nánhái.",
+          "vn": "Em trai tôi là con trai."
+        }
+      ]
+    },
+    {
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "pos": "đt.",
+      "vn": "ở đó, đằng kia",
+      "examples": [
+        {
+          "cn": "他在那儿。",
+          "pinyin": "Tā zài nàr.",
+          "vn": "Anh ấy ở đó."
+        },
+        {
+          "cn": "那儿有商店。",
+          "pinyin": "Nàr yǒu shāngdiàn.",
+          "vn": "Ở đó có cửa hàng."
+        },
+        {
+          "cn": "你去那儿吗？",
+          "pinyin": "Nǐ qù nàr ma?",
+          "vn": "Bạn đi đó không?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "钱数的表达",
+      "explanation_vn": "Tiền tệ Trung Quốc gọi là Nhân dân tệ (人民币). Đơn vị tiền tệ từ lớn đến nhỏ là \"元, 角, 分\", trong khẩu ngữ lần lượt gọi là \"块, 毛, 分\". Thứ tự biểu đạt là: 元/块 → 角/毛 → 分. Lưu ý: giá niêm yết (viết) dùng 元/角/分, nhưng khi NÓI lại dùng 块/毛/分. Số \"2\" đứng TRƯỚC đơn vị tiền thì đọc 两 (两块, 两毛, 两分); số \"2\" đứng CUỐI câu (đã lược đơn vị) thì đọc 二 (三块二 = 3.2 tệ). Nếu thiếu một hàng ở giữa thì phải đọc 零: 6.02元 = 六块零两分. Hỏi giá: 多少钱？苹果多少钱一斤？",
+      "examples": [
+        {
+          "cn": "3元 / 三块",
+          "pinyin": "sān kuài",
+          "vn": "3 tệ (ba đồng)"
+        },
+        {
+          "cn": "3.2元 / 三块二",
+          "pinyin": "sān kuài èr",
+          "vn": "3,2 tệ (ba đồng hai)"
+        },
+        {
+          "cn": "6.02元 / 六块零两分",
+          "pinyin": "liù kuài líng liǎng fēn",
+          "vn": "6,02 tệ (sáu đồng lẻ hai xu)"
+        },
+        {
+          "cn": "202.2元 / 二百零二块两毛",
+          "pinyin": "èrbǎi líng èr kuài liǎng máo",
+          "vn": "202,2 tệ (hai trăm lẻ hai đồng hai hào)"
+        }
+      ]
+    },
+    {
+      "title": "形容词谓语句",
+      "explanation_vn": "Tính từ có thể trực tiếp làm vị ngữ trong câu, phía trước có thể thêm phó từ chỉ mức độ hoặc phó từ phủ định. Lưu ý: tính từ tự làm vị ngữ, KHÔNG được thêm 是 phía trước (không nói 我是很忙 hay 苹果是很便宜). Câu khẳng định thường thêm 很 phía trước tính từ, nhưng ở đây 很 chủ yếu giúp câu tròn ý chứ không nhất thiết nhấn mạnh nghĩa \"rất\". Phủ định dùng 不 + tính từ; nhẹ hơn thì dùng 不太 + tính từ (不太好吃 = không ngon lắm).",
+      "examples": [
+        {
+          "cn": "这儿的水果真不少！",
+          "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+          "vn": "Hoa quả ở đây nhiều thật đấy!"
+        },
+        {
+          "cn": "我的房间不大。",
+          "pinyin": "Wǒ de fángjiān bú dà.",
+          "vn": "Phòng của tôi không rộng."
+        },
+        {
+          "cn": "那个苹果好吃。",
+          "pinyin": "Nàge píngguǒ hǎochī.",
+          "vn": "Quả táo đó ngon."
+        }
+      ]
+    },
+    {
+      "title": "疑问代词“怎么样”",
+      "explanation_vn": "Đại từ nghi vấn \"怎么样\" dùng để hỏi ý kiến, hỏi về tình trạng, v.v. Cấu trúc cơ bản: ……怎么样? Phân biệt 怎么 (Bài 6, hỏi CÁCH LÀM, đặt trước động từ: 你怎么去？) với 怎么样 (hỏi Ý KIẾN/ĐÁNH GIÁ, đặt ở cuối câu: 这本书怎么样？). 怎么样 còn dùng để rủ rê, hỏi ý kiến: 我们明天去看电影，怎么样？(...được không?). Câu trả lời thường dùng tính từ.",
+      "examples": [
+        {
+          "cn": "这个杯子怎么样？我很喜欢，也不贵。",
+          "pinyin": "Zhège bēizi zěnmeyàng? Wǒ hěn xǐhuan, yě bú guì.",
+          "vn": "Cái cốc này thế nào? Tôi rất thích, cũng không đắt."
+        },
+        {
+          "cn": "这本书怎么样？很好看。",
+          "pinyin": "Zhè běn shū zěnmeyàng? Hěn hǎokàn.",
+          "vn": "Quyển sách này thế nào? Rất hay."
+        },
+        {
+          "cn": "这个菜怎么样？这个菜不太好吃，我不喜欢。",
+          "pinyin": "Zhège cài zěnmeyàng? Zhège cài bú tài hǎochī, wǒ bù xǐhuan.",
+          "vn": "Món này thế nào? Món này không ngon lắm, tôi không thích."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "请问，有杯子吗？",
+          "pinyin": "Qǐngwèn, yǒu bēizi ma?"
+        },
+        {
+          "speaker": "售货员",
+          "cn": "有，杯子在这边。",
+          "pinyin": "Yǒu, bēizi zài zhèbiān."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "多少钱一个？",
+          "pinyin": "Duōshao qián yí gè?"
+        },
+        {
+          "speaker": "售货员",
+          "cn": "这些五块钱一个，那些十块钱一个。",
+          "pinyin": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我买这个吧。",
+          "pinyin": "Wǒ mǎi zhège ba."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Xin hỏi, ở đây có cốc không ạ?\nNhân viên bán hàng: Có, cốc ở bên này ạ.\nVương Nhất Tuyết: Bao nhiêu tiền một cái?\nNhân viên bán hàng: Những cái này năm tệ một cái, những cái kia mười tệ một cái.\nVương Nhất Tuyết: Tôi mua cái này vậy.",
+      "audio_dialogue": "10-1.mp3",
+      "audio_vocab": "10-2.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪想买什么？",
+          "q_vn": "Vương Nhất Tuyết muốn mua gì?",
+          "a_cn": "她想买杯子。",
+          "a_vn": "Cô ấy muốn mua cốc."
+        },
+        {
+          "q_cn": "那些杯子多少钱一个？",
+          "q_vn": "Những cái cốc kia bao nhiêu tiền một cái?",
+          "a_cn": "那些十块钱一个。",
+          "a_vn": "Những cái kia mười tệ một cái."
+        },
+        {
+          "q_cn": "王一雪买了哪个杯子？",
+          "q_vn": "Vương Nhất Tuyết đã mua cái cốc nào?",
+          "a_cn": "她买了五块钱的这个。",
+          "a_vn": "Cô ấy mua cái năm tệ này."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "这儿的水果真不少！",
+          "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!"
+        },
+        {
+          "speaker": "售货员",
+          "cn": "您想买什么？",
+          "pinyin": "Nín xiǎng mǎi shénme?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我想买两斤苹果。",
+          "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ."
+        },
+        {
+          "speaker": "售货员",
+          "cn": "苹果三块五一斤。这些七块二，七块钱吧。",
+          "pinyin": "Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好的，这儿的苹果真便宜！",
+          "pinyin": "Hǎo de, zhèr de píngguǒ zhēn piányi!"
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Ở đây hoa quả nhiều thật đấy!\nNhân viên bán hàng: Chị muốn mua gì ạ?\nVương Nhất Tuyết: Tôi muốn mua hai cân táo.\nNhân viên bán hàng: Táo ba tệ năm một cân. Số này là bảy tệ hai, thôi lấy bảy tệ vậy.\nVương Nhất Tuyết: Được, táo ở đây rẻ thật đấy!",
+      "audio_dialogue": "10-3.mp3",
+      "audio_vocab": "10-4.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪想买几斤苹果？",
+          "q_vn": "Vương Nhất Tuyết muốn mua mấy cân táo?",
+          "a_cn": "她想买两斤苹果。",
+          "a_vn": "Cô ấy muốn mua hai cân táo."
+        },
+        {
+          "q_cn": "苹果多少钱一斤？",
+          "q_vn": "Táo bao nhiêu tiền một cân?",
+          "a_cn": "苹果三块五一斤。",
+          "a_vn": "Táo ba tệ năm một cân."
+        },
+        {
+          "q_cn": "王一雪最后给了多少钱？",
+          "q_vn": "Cuối cùng Vương Nhất Tuyết trả bao nhiêu tiền?",
+          "a_cn": "她给了七块钱。",
+          "a_vn": "Cô ấy trả bảy tệ."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "这家商店衣服真多！这件一百元，怎么样？",
+          "pinyin": "Zhè jiā shāngdiàn yīfu zhēn duō! Zhè jiàn yìbǎi yuán, zěnmeyàng?"
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好看，也不贵。",
+          "pinyin": "Hǎokàn, yě bú guì."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "小雪能穿，买一件吧。",
+          "pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好的。小明能穿吗？",
+          "pinyin": "Hǎo de. Xiǎomíng néng chuān ma?"
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。",
+          "pinyin": "Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr."
+        },
+        {
+          "speaker": "刘明",
+          "cn": "好的。",
+          "pinyin": "Hǎo de."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Cửa hàng này quần áo nhiều thật đấy! Cái này một trăm tệ, anh thấy thế nào?\nLưu Minh: Đẹp đấy, cũng không đắt.\nVương Nhất Tuyết: Tiểu Tuyết mặc vừa, mua một cái đi.\nLưu Minh: Được. Tiểu Minh mặc được không?\nVương Nhất Tuyết: Không được. Đây là quần áo con gái mặc, quần áo con trai ở đằng kia.\nLưu Minh: Được rồi.",
+      "audio_dialogue": "10-5.mp3",
+      "audio_vocab": "10-6.mp3",
+      "questions": [
+        {
+          "q_cn": "那件衣服多少钱？",
+          "q_vn": "Cái áo đó bao nhiêu tiền?",
+          "a_cn": "那件衣服一百元。",
+          "a_vn": "Cái áo đó một trăm tệ."
+        },
+        {
+          "q_cn": "谁能穿这件衣服？",
+          "q_vn": "Ai có thể mặc cái áo này?",
+          "a_cn": "小雪能穿。",
+          "a_vn": "Tiểu Tuyết mặc được."
+        },
+        {
+          "q_cn": "小明能穿这件衣服吗？",
+          "q_vn": "Tiểu Minh có mặc được cái áo này không?",
+          "a_cn": "不能，这是女孩子穿的衣服。",
+          "a_vn": "Không được, đây là quần áo con gái mặc."
+        }
+      ]
+    }
+  ]
+}

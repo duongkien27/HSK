@@ -1,0 +1,624 @@
+{
+  "vocab": [
+    {
+      "hanzi": "开学",
+      "pinyin": "kāixué",
+      "pos": "dgt.",
+      "vn": "khai giảng",
+      "examples": [
+        {
+          "cn": "我们九月一号开学。",
+          "pinyin": "Wǒmen jiǔyuè yī hào kāixué.",
+          "vn": "Chúng tôi khai giảng vào ngày 1 tháng 9."
+        },
+        {
+          "cn": "快开学了，你准备好了吗？",
+          "pinyin": "Kuài kāixué le, nǐ zhǔnbèi hǎo le ma?",
+          "vn": "Sắp khai giảng rồi, bạn chuẩn bị xong chưa?"
+        },
+        {
+          "cn": "开学以后我每天都很忙。",
+          "pinyin": "Kāixué yǐhòu wǒ měitiān dōu hěn máng.",
+          "vn": "Sau khi khai giảng ngày nào tôi cũng rất bận."
+        }
+      ]
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "pos": "dt.",
+      "vn": "cửa",
+      "examples": [
+        {
+          "cn": "请把门关上。",
+          "pinyin": "Qǐng bǎ mén guānshàng.",
+          "vn": "Làm ơn đóng cửa lại."
+        },
+        {
+          "cn": "门外有一个人。",
+          "pinyin": "Mén wài yǒu yí gè rén.",
+          "vn": "Bên ngoài cửa có một người."
+        },
+        {
+          "cn": "他开门进来了。",
+          "pinyin": "Tā kāi mén jìnlái le.",
+          "vn": "Anh ấy mở cửa đi vào."
+        }
+      ]
+    },
+    {
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "pos": "dt.",
+      "vn": "phía sau, đằng sau",
+      "examples": [
+        {
+          "cn": "我坐在他后面。",
+          "pinyin": "Wǒ zuò zài tā hòumiàn.",
+          "vn": "Tôi ngồi ở phía sau anh ấy."
+        },
+        {
+          "cn": "后面有一只小猫。",
+          "pinyin": "Hòumiàn yǒu yì zhī xiǎo māo.",
+          "vn": "Phía sau có một con mèo con."
+        },
+        {
+          "cn": "学校后面有一个公园。",
+          "pinyin": "Xuéxiào hòumiàn yǒu yí gè gōngyuán.",
+          "vn": "Phía sau trường học có một công viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "pos": "dt.",
+      "vn": "bút, viết",
+      "examples": [
+        {
+          "cn": "这是我的笔。",
+          "pinyin": "Zhè shì wǒ de bǐ.",
+          "vn": "Đây là bút của tôi."
+        },
+        {
+          "cn": "你能借我一支笔吗？",
+          "pinyin": "Nǐ néng jiè wǒ yì zhī bǐ ma?",
+          "vn": "Bạn có thể cho tôi mượn một cây bút không?"
+        },
+        {
+          "cn": "我忘了带笔。",
+          "pinyin": "Wǒ wàng le dài bǐ.",
+          "vn": "Tôi quên mang bút rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "pos": "dgt.",
+      "vn": "giúp, giúp đỡ",
+      "examples": [
+        {
+          "cn": "你能帮我一下吗？",
+          "pinyin": "Nǐ néng bāng wǒ yíxià ma?",
+          "vn": "Bạn có thể giúp tôi một chút không?"
+        },
+        {
+          "cn": "我帮妈妈做饭。",
+          "pinyin": "Wǒ bāng māma zuò fàn.",
+          "vn": "Tôi giúp mẹ nấu cơm."
+        },
+        {
+          "cn": "谢谢你帮我找到钥匙。",
+          "pinyin": "Xièxie nǐ bāng wǒ zhǎodào yàoshi.",
+          "vn": "Cảm ơn bạn đã giúp tôi tìm thấy chìa khóa."
+        }
+      ]
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "pos": "dgt./dt.",
+      "vn": "thi, kiểm tra, kỳ thi",
+      "examples": [
+        {
+          "cn": "明天我们有考试。",
+          "pinyin": "Míngtiān wǒmen yǒu kǎoshì.",
+          "vn": "Ngày mai chúng tôi có thi."
+        },
+        {
+          "cn": "这次考试很难。",
+          "pinyin": "Zhè cì kǎoshì hěn nán.",
+          "vn": "Kỳ thi lần này rất khó."
+        },
+        {
+          "cn": "我正在准备考试。",
+          "pinyin": "Wǒ zhèngzài zhǔnbèi kǎoshì.",
+          "vn": "Tôi đang chuẩn bị cho kỳ thi."
+        }
+      ]
+    },
+    {
+      "hanzi": "词",
+      "pinyin": "cí",
+      "pos": "dt.",
+      "vn": "từ",
+      "examples": [
+        {
+          "cn": "这个词是什么意思？",
+          "pinyin": "Zhège cí shì shénme yìsi?",
+          "vn": "Từ này nghĩa là gì?"
+        },
+        {
+          "cn": "我每天学十个新词。",
+          "pinyin": "Wǒ měitiān xué shí gè xīn cí.",
+          "vn": "Mỗi ngày tôi học mười từ mới."
+        },
+        {
+          "cn": "这个词我不认识。",
+          "pinyin": "Zhège cí wǒ bú rènshi.",
+          "vn": "Từ này tôi không biết."
+        }
+      ]
+    },
+    {
+      "hanzi": "本子",
+      "pinyin": "běnzi",
+      "pos": "dt.",
+      "vn": "vở, tập ghi chép",
+      "examples": [
+        {
+          "cn": "我的本子在桌子上。",
+          "pinyin": "Wǒ de běnzi zài zhuōzi shàng.",
+          "vn": "Vở của tôi ở trên bàn."
+        },
+        {
+          "cn": "请把本子拿出来。",
+          "pinyin": "Qǐng bǎ běnzi ná chūlái.",
+          "vn": "Hãy lấy vở ra."
+        },
+        {
+          "cn": "他买了一个新本子。",
+          "pinyin": "Tā mǎi le yí gè xīn běnzi.",
+          "vn": "Anh ấy mua một quyển vở mới."
+        }
+      ]
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "pos": "tt.",
+      "vn": "sai, nhầm",
+      "examples": [
+        {
+          "cn": "你写错了。",
+          "pinyin": "Nǐ xiě cuò le.",
+          "vn": "Bạn viết sai rồi."
+        },
+        {
+          "cn": "这个答案是错的。",
+          "pinyin": "Zhège dá'àn shì cuò de.",
+          "vn": "Câu trả lời này sai rồi."
+        },
+        {
+          "cn": "对不起，我说错了。",
+          "pinyin": "Duìbuqǐ, wǒ shuō cuò le.",
+          "vn": "Xin lỗi, tôi nói sai rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "题",
+      "pinyin": "tí",
+      "pos": "dt.",
+      "vn": "câu hỏi, bài tập, đề, tiêu đề",
+      "examples": [
+        {
+          "cn": "这道题很难。",
+          "pinyin": "Zhè dào tí hěn nán.",
+          "vn": "Bài tập này rất khó."
+        },
+        {
+          "cn": "老师出了十道题。",
+          "pinyin": "Lǎoshī chū le shí dào tí.",
+          "vn": "Giáo viên ra mười câu hỏi."
+        },
+        {
+          "cn": "我做完所有的题了。",
+          "pinyin": "Wǒ zuò wán suǒyǒu de tí le.",
+          "vn": "Tôi đã làm xong hết các bài tập."
+        }
+      ]
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": "lh.",
+      "vn": "hay là (trong câu hỏi lựa chọn)",
+      "examples": [
+        {
+          "cn": "你喝茶还是喝咖啡？",
+          "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+          "vn": "Bạn uống trà hay là cà phê?"
+        },
+        {
+          "cn": "我们今天去还是明天去？",
+          "pinyin": "Wǒmen jīntiān qù háishi míngtiān qù?",
+          "vn": "Chúng ta đi hôm nay hay là mai?"
+        },
+        {
+          "cn": "你喜欢红色还是白色？",
+          "pinyin": "Nǐ xǐhuan hóngsè háishi báisè?",
+          "vn": "Bạn thích màu đỏ hay là màu trắng?"
+        }
+      ]
+    },
+    {
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "pos": "dgt.",
+      "vn": "thi, kiểm tra",
+      "examples": [
+        {
+          "cn": "明天考汉语。",
+          "pinyin": "Míngtiān kǎo Hànyǔ.",
+          "vn": "Ngày mai thi tiếng Hán."
+        },
+        {
+          "cn": "他考得很好。",
+          "pinyin": "Tā kǎo de hěn hǎo.",
+          "vn": "Anh ấy thi rất tốt."
+        },
+        {
+          "cn": "我们这个星期考数学。",
+          "pinyin": "Wǒmen zhège xīngqī kǎo shùxué.",
+          "vn": "Tuần này chúng tôi thi Toán."
+        }
+      ]
+    },
+    {
+      "hanzi": "快要",
+      "pinyin": "kuàiyào",
+      "pos": "phó.",
+      "vn": "sắp, chuẩn bị",
+      "examples": [
+        {
+          "cn": "快要下雨了。",
+          "pinyin": "Kuàiyào xiàyǔ le.",
+          "vn": "Sắp mưa rồi."
+        },
+        {
+          "cn": "快要到家了。",
+          "pinyin": "Kuàiyào dào jiā le.",
+          "vn": "Sắp về đến nhà rồi."
+        },
+        {
+          "cn": "他快要毕业了。",
+          "pinyin": "Tā kuàiyào bìyè le.",
+          "vn": "Anh ấy sắp tốt nghiệp rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "pos": "dgt.",
+      "vn": "cười",
+      "examples": [
+        {
+          "cn": "他笑得很开心。",
+          "pinyin": "Tā xiào de hěn kāixīn.",
+          "vn": "Anh ấy cười rất vui vẻ."
+        },
+        {
+          "cn": "别笑我。",
+          "pinyin": "Bié xiào wǒ.",
+          "vn": "Đừng cười tôi."
+        },
+        {
+          "cn": "她看着照片笑了。",
+          "pinyin": "Tā kànzhe zhàopiàn xiào le.",
+          "vn": "Cô ấy nhìn tấm ảnh và cười."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "主谓谓语句 Câu có cụm chủ vị làm vị ngữ",
+      "explanation_vn": "主谓短语可以作谓语,对主语加以说明或描写,构成主谓谓语句。一般来说,主谓短语中的主语是全句主语的一部分或跟它相关。基本结构:主语+主谓短语。 Cụm chủ vị có thể làm vị ngữ để giải thích hoặc miêu tả chủ ngữ, từ đó tạo thành câu có cụm chủ vị làm vị ngữ. Thông thường, chủ ngữ trong cụm chủ vị hoặc là một phần của chủ ngữ của cả câu, hoặc có liên quan đến nó. Cấu trúc cơ bản: Chủ ngữ + cụm chủ vị. Lưu ý: chủ ngữ nhỏ (trong cụm chủ-vị làm vị ngữ) thường là một bộ phận của chủ ngữ lớn (弟弟 → 手), hoặc chủ ngữ lớn chính là đối tượng được đưa lên đầu câu (这件事他知道 = 他知道这件事).",
+      "examples": [
+        {
+          "cn": "我的书包你看见了吗?",
+          "pinyin": "",
+          "vn": "Cặp sách của mình, bạn có thấy không?"
+        },
+        {
+          "cn": "弟弟手很小。",
+          "pinyin": "",
+          "vn": "Em trai tay rất nhỏ."
+        },
+        {
+          "cn": "这件事他知道。",
+          "pinyin": "",
+          "vn": "Việc này anh ấy biết."
+        }
+      ]
+    },
+    {
+      "title": "选择问句 Câu hỏi lựa chọn",
+      "explanation_vn": "连词“还是”用在疑问句中,表示选择。基本结构:(是)A还是B。 Liên từ “还是” dùng trong câu nghi vấn, chỉ sự lựa chọn. Cấu trúc cơ bản: (是)A还是B. Lưu ý: phương án đưa ra sau \"还是\" có thể là danh từ, cụm động từ, hoặc cả một mệnh đề; khi trả lời câu hỏi lựa chọn phải chọn hẳn một phương án, không trả lời bằng \"是/不是\". Vì bản thân câu đã là câu hỏi nên không thêm \"吗\" ở cuối.",
+      "examples": [
+        {
+          "cn": "妈妈,是您准备考试还是我准备考试?",
+          "pinyin": "",
+          "vn": "Mẹ ơi, mẹ chuẩn bị thi hay là con chuẩn bị thi ạ?"
+        },
+        {
+          "cn": "你更喜欢打篮球,踢足球还是游泳?",
+          "pinyin": "",
+          "vn": "Bạn thích chơi bóng rổ, đá bóng hay bơi hơn?"
+        },
+        {
+          "cn": "我们什么时候去看电影?今天还是明天?",
+          "pinyin": "",
+          "vn": "Khi nào chúng ta đi xem phim? Hôm nay hay ngày mai?"
+        }
+      ]
+    },
+    {
+      "title": "固定格式“要/快/快要/就要……了”",
+      "explanation_vn": "固定格式“要/快/快要/就要……了”表示某事将要发生。如果句子中有时间语,一般用“就要……了”。 Cấu trúc cố định “要/快/快要/就要……了” dùng để biểu thị một việc sắp xảy ra. Nếu trong câu có thêm trạng ngữ chỉ thời gian thì hay dùng “就要……了”. Lưu ý: cuối câu luôn phải có \"了\"; nếu câu có trạng ngữ chỉ thời gian cụ thể (明天, 下星期...) thì dùng \"就要……了\", không dùng \"快/快要……了\" (vì \"快/快要\" chỉ dùng khi không có mốc thời gian rõ ràng).",
+      "examples": [
+        {
+          "cn": "饭菜快要做好了。",
+          "pinyin": "",
+          "vn": "Cơm nước sắp nấu xong rồi."
+        },
+        {
+          "cn": "火车快开了。",
+          "pinyin": "",
+          "vn": "Tàu sắp chạy rồi."
+        },
+        {
+          "cn": "我们下星期就要考试了。",
+          "pinyin": "",
+          "vn": "Tuần sau chúng tôi thi rồi."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "小明,你们明天开学,你准备好了吗?",
+          "pinyin": "Xiǎomíng, nǐmen míngtiān kāixué, nǐ zhǔnbèi hǎo le ma?"
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "明天就开学吗?爸爸,我的书包你看见了吗?",
+          "pinyin": "Míngtiān jiù kāixué ma? Bàba, wǒ de shūbāo nǐ kànjiàn le ma?"
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "书包在门后面。",
+          "pinyin": "Shūbāo zài mén hòumiàn."
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "书在哪儿呢?笔呢?",
+          "pinyin": "Shū zài nǎr ne? Bǐ ne?"
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "书在床上,笔在桌子上。",
+          "pinyin": "Shū zài chuáng shang, bǐ zài zhuōzi shang."
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "太好了!现在都准备好了。",
+          "pinyin": "Tài hǎo le! Xiànzài dōu zhǔnbèi hǎo le."
+        },
+        {
+          "speaker": "刘明 (Lưu Minh)",
+          "cn": "这次爸爸帮你,下次你自己准备,好不好?",
+          "pinyin": "Zhè cì bàba bāng nǐ, xià cì nǐ zìjǐ zhǔnbèi, hǎo bu hǎo?"
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "好!",
+          "pinyin": "Hǎo!"
+        }
+      ],
+      "translation_vn": "Lưu Minh: Tiểu Minh, ngày mai khai giảng rồi, con đã chuẩn bị xong chưa? Lưu Tiểu Minh: Ngày mai khai giảng à? Bố ơi, bố có thấy cặp sách của con không? Lưu Minh: Nó ở phía sau cửa. Lưu Tiểu Minh: Sách ở đâu ạ? Cả bút nữa? Lưu Minh: Sách ở trên giường, bút ở trên bàn. Lưu Tiểu Minh: May quá! Bây giờ đã chuẩn bị xong rồi. Lưu Minh: Lần này, bố đã giúp con. Lần sau con phải tự chuẩn bị, được không? Lưu Tiểu Minh: Vâng ạ!",
+      "audio_dialogue": "10-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "10-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "小明的书包在哪儿?",
+          "q_vn": "Cặp sách của Tiểu Minh ở đâu?",
+          "a_cn": "书包在门后面。",
+          "a_vn": "Cặp sách ở phía sau cửa."
+        },
+        {
+          "q_cn": "书和笔在哪儿?",
+          "q_vn": "Sách và bút ở đâu?",
+          "a_cn": "书在床上,笔在桌子上。",
+          "a_vn": "Sách ở trên giường, bút ở trên bàn."
+        },
+        {
+          "q_cn": "下次谁自己准备书包?",
+          "q_vn": "Lần sau ai tự chuẩn bị cặp sách?",
+          "a_cn": "下次小明自己准备。",
+          "a_vn": "Lần sau Tiểu Minh tự chuẩn bị."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "小雪,你在做什么呢?",
+          "pinyin": "Xiǎoxuě, nǐ zài zuò shénme ne?"
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "明天考试,我在看书呢。",
+          "pinyin": "Míngtiān kǎoshì, wǒ zài kàn shū ne."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "这些词要好好看看。",
+          "pinyin": "Zhèxiē cí yào hǎohāo kànkan."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "我看过了,意思也都懂了。",
+          "pinyin": "Wǒ kànguò le, yìsi yě dōu dǒng le."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "你的本子呢?本子上做错的题也要再看看。",
+          "pinyin": "Nǐ de běnzi ne? Běnzi shang zuòcuò de tí yě yào zài kànkan."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "妈妈,是您准备考试还是我准备考试呀?",
+          "pinyin": "Māma, shì nín zhǔnbèi kǎoshì háishi wǒ zhǔnbèi kǎoshì ya?"
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Tiểu Tuyết, con đang làm gì vậy? Lưu Tiểu Tuyết: Ngày mai con thi, nên con đang học bài. Vương Nhất Tuyết: Con nên xem lại những từ này thật kỹ nhé. Lưu Tiểu Tuyết: Con xem rồi, cũng đã hiểu hết nghĩa của chúng rồi. Vương Nhất Tuyết: Thế còn vở của con đâu? Những câu làm sai trong vở cũng cần xem lại. Lưu Tiểu Tuyết: Mẹ ơi, là mẹ chuẩn bị thi hay là con chuẩn bị thi vậy?",
+      "audio_dialogue": "10-3 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "10-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "小雪在做什么?",
+          "q_vn": "Tiểu Tuyết đang làm gì?",
+          "a_cn": "她明天考试,在看书。",
+          "a_vn": "Ngày mai cô ấy thi nên đang học bài."
+        },
+        {
+          "q_cn": "妈妈让小雪再看看什么?",
+          "q_vn": "Mẹ bảo Tiểu Tuyết xem lại cái gì?",
+          "a_cn": "妈妈让她再看看本子上做错的题。",
+          "a_vn": "Mẹ bảo cô ấy xem lại những câu làm sai trong vở."
+        },
+        {
+          "q_cn": "小雪问妈妈什么问题?",
+          "q_vn": "Tiểu Tuyết hỏi mẹ câu gì?",
+          "a_cn": "她问是妈妈准备考试还是她准备考试。",
+          "a_vn": "Cô ấy hỏi là mẹ chuẩn bị thi hay là cô ấy chuẩn bị thi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "妈妈,我回来了!",
+          "pinyin": "Māma, wǒ huílai le!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "我买了奶茶,就在桌子上,自己去拿吧。",
+          "pinyin": "Wǒ mǎile nǎichá, jiù zài zhuōzi shang, zìjǐ qù ná ba."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "谢谢妈妈!",
+          "pinyin": "Xièxie māma!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "今天考试考得怎么样?",
+          "pinyin": "Jīntiān kǎoshì kǎo de zěnmeyàng?"
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "我觉得比上次好。",
+          "pinyin": "Wǒ juéde bǐ shàng cì hǎo."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "真不错!饭菜快要做好了,你叫弟弟一起去洗手吧。",
+          "pinyin": "Zhēn búcuò! Fàncài kuàiyào zuòhǎo le, nǐ jiào dìdi yìqǐ qù xǐshǒu ba."
+        },
+        {
+          "speaker": "刘小明 (Lưu Tiểu Minh)",
+          "cn": "妈妈,我是第一名,姐姐还没洗完呢。",
+          "pinyin": "Māma, wǒ shì dì-yī míng, jiějie hái méi xǐwán ne."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "你洗得真快啊!",
+          "pinyin": "Nǐ xǐ de zhēn kuài a!"
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Mẹ ơi, con về rồi! Vương Nhất Tuyết: Mẹ đã mua trà sữa, để ngay trên bàn, con tự đi lấy nhé. Lưu Tiểu Tuyết: Cảm ơn mẹ! Vương Nhất Tuyết: Hôm nay con thi thế nào? Lưu Tiểu Tuyết: Con thấy tốt hơn lần trước. Vương Nhất Tuyết: Thật tuyệt! Cơm sắp nấu xong rồi, con gọi em trai cùng đi rửa tay nhé. Lưu Tiểu Minh: Mẹ ơi, con xong nhanh nhất, chị vẫn chưa rửa tay xong. Vương Nhất Tuyết: Con rửa tay nhanh thật đấy!",
+      "audio_dialogue": "10-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "10-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "妈妈买了什么放在桌子上?",
+          "q_vn": "Mẹ mua gì để trên bàn?",
+          "a_cn": "妈妈买了奶茶放在桌子上。",
+          "a_vn": "Mẹ mua trà sữa để trên bàn."
+        },
+        {
+          "q_cn": "小雪这次考试考得怎么样?",
+          "q_vn": "Lần này Tiểu Tuyết thi thế nào?",
+          "a_cn": "她觉得比上次好。",
+          "a_vn": "Cô ấy thấy tốt hơn lần trước."
+        },
+        {
+          "q_cn": "弟弟洗手洗得怎么样?",
+          "q_vn": "Em trai rửa tay thế nào?",
+          "a_cn": "弟弟是第一名,洗得很快,姐姐还没洗完。",
+          "a_vn": "Em trai xong nhanh nhất, rửa tay rất nhanh, chị vẫn chưa rửa xong."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "快要开学了,爸爸帮弟弟准备书包、本子和笔。我就要考试了,妈妈让我看书、看做错的题。我们上学,爸爸、妈妈比我们还忙。我问他们:“是我和弟弟上学还是你们上学?”我问完,他们都笑了。",
+          "pinyin": "Kuàiyào kāixué le, bàba bāng dìdi zhǔnbèi shūbāo, běnzi hé bǐ. Wǒ jiù yào kǎoshì le, māma ràng wǒ kàn shū, kàn zuòcuò de tí. Wǒmen shàngxué, bàba, māma bǐ wǒmen hái máng. Wǒ wèn tāmen: “Shì wǒ hé dìdi shàngxué háishi nǐmen shàngxué?” Wǒ wènwán, tāmen dōu xiào le."
+        }
+      ],
+      "translation_vn": "Sắp khai giảng rồi, bố giúp em trai chuẩn bị cặp sách, vở và bút. Tôi sắp thi, mẹ bảo tôi học bài và xem lại những câu làm sai. Chúng tôi đi học, nhưng bố mẹ còn bận hơn cả chúng tôi. Tôi hỏi bố mẹ rằng: “Là em trai và con đi học hay là bố mẹ đi học vậy?” Tôi hỏi xong, cả nhà đều bật cười.",
+      "audio_dialogue": "10-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "10-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "爸爸帮弟弟准备了什么?",
+          "q_vn": "Bố giúp em trai chuẩn bị gì?",
+          "a_cn": "爸爸帮弟弟准备书包、本子和笔。",
+          "a_vn": "Bố giúp em trai chuẩn bị cặp sách, vở và bút."
+        },
+        {
+          "q_cn": "妈妈让我做什么?",
+          "q_vn": "Mẹ bảo tôi làm gì?",
+          "a_cn": "妈妈让我看书、看做错的题。",
+          "a_vn": "Mẹ bảo tôi học bài và xem lại những câu làm sai."
+        },
+        {
+          "q_cn": "我问了爸爸妈妈什么问题?",
+          "q_vn": "Tôi hỏi bố mẹ câu gì?",
+          "a_cn": "我问是我和弟弟上学还是他们上学。",
+          "a_vn": "Tôi hỏi là em trai và tôi đi học hay là bố mẹ đi học."
+        }
+      ]
+    }
+  ]
+}

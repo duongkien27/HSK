@@ -1,0 +1,573 @@
+{
+  "vocab": [
+    {
+      "hanzi": "姓名",
+      "pinyin": "xìngmíng",
+      "pos": "dt.",
+      "vn": "họ tên",
+      "examples": [
+        {
+          "cn": "请写上你的姓名。",
+          "pinyin": "Qǐng xiěshàng nǐ de xìngmíng.",
+          "vn": "Xin hãy viết họ tên của bạn."
+        },
+        {
+          "cn": "这是我的姓名和电话号码。",
+          "pinyin": "Zhè shì wǒ de xìngmíng hé diànhuà hàomǎ.",
+          "vn": "Đây là họ tên và số điện thoại của tôi."
+        },
+        {
+          "cn": "表格上要填姓名。",
+          "pinyin": "Biǎogé shàng yào tián xìngmíng.",
+          "vn": "Trên biểu mẫu cần điền họ tên."
+        }
+      ]
+    },
+    {
+      "hanzi": "出国",
+      "pinyin": "chūguó",
+      "pos": "đgt.",
+      "vn": "ra nước ngoài, xuất ngoại",
+      "examples": [
+        {
+          "cn": "我明年打算出国留学。",
+          "pinyin": "Wǒ míngnián dǎsuan chūguó liúxué.",
+          "vn": "Năm sau tôi định ra nước ngoài du học."
+        },
+        {
+          "cn": "他出国已经三年了。",
+          "pinyin": "Tā chūguó yǐjīng sān nián le.",
+          "vn": "Anh ấy ra nước ngoài đã ba năm rồi."
+        },
+        {
+          "cn": "你出过国吗?",
+          "pinyin": "Nǐ chūguò guó ma?",
+          "vn": "Bạn đã từng ra nước ngoài chưa?"
+        }
+      ]
+    },
+    {
+      "hanzi": "门票",
+      "pinyin": "ménpiào",
+      "pos": "dt.",
+      "vn": "vé vào cửa",
+      "examples": [
+        {
+          "cn": "这儿的门票多少钱?",
+          "pinyin": "Zhèr de ménpiào duōshao qián?",
+          "vn": "Vé vào cửa ở đây bao nhiêu tiền?"
+        },
+        {
+          "cn": "我买了两张门票。",
+          "pinyin": "Wǒ mǎile liǎng zhāng ménpiào.",
+          "vn": "Tôi đã mua hai vé vào cửa."
+        },
+        {
+          "cn": "学生门票有优惠吗?",
+          "pinyin": "Xuésheng ménpiào yǒu yōuhuì ma?",
+          "vn": "Vé vào cửa cho học sinh có giảm giá không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "高中",
+      "pinyin": "gāozhōng",
+      "pos": "dt.",
+      "vn": "cấp ba, trung học phổ thông",
+      "examples": [
+        {
+          "cn": "我弟弟上高中了。",
+          "pinyin": "Wǒ dìdi shàng gāozhōng le.",
+          "vn": "Em trai tôi đã học cấp ba rồi."
+        },
+        {
+          "cn": "她是高中老师。",
+          "pinyin": "Tā shì gāozhōng lǎoshī.",
+          "vn": "Cô ấy là giáo viên cấp ba."
+        },
+        {
+          "cn": "高中的生活很忙。",
+          "pinyin": "Gāozhōng de shēnghuó hěn máng.",
+          "vn": "Cuộc sống cấp ba rất bận rộn."
+        }
+      ]
+    },
+    {
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "pos": "đgt.",
+      "vn": "ra ngoài, rời nhà",
+      "examples": [
+        {
+          "cn": "今天我不想出门。",
+          "pinyin": "Jīntiān wǒ bù xiǎng chūmén.",
+          "vn": "Hôm nay tôi không muốn ra ngoài."
+        },
+        {
+          "cn": "外面下雨了,别出门。",
+          "pinyin": "Wàimiàn xiàyǔ le, bié chūmén.",
+          "vn": "Bên ngoài mưa rồi, đừng ra ngoài."
+        },
+        {
+          "cn": "他每天早上七点出门。",
+          "pinyin": "Tā měitiān zǎoshang qī diǎn chūmén.",
+          "vn": "Mỗi sáng anh ấy ra khỏi nhà lúc 7 giờ."
+        }
+      ]
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "pos": "dt.",
+      "vn": "con đường",
+      "examples": [
+        {
+          "cn": "这条路很长。",
+          "pinyin": "Zhè tiáo lù hěn cháng.",
+          "vn": "Con đường này rất dài."
+        },
+        {
+          "cn": "过马路的时候要小心。",
+          "pinyin": "Guò mǎlù de shíhou yào xiǎoxīn.",
+          "vn": "Khi qua đường phải cẩn thận."
+        },
+        {
+          "cn": "我不认识去那儿的路。",
+          "pinyin": "Wǒ bú rènshi qù nàr de lù.",
+          "vn": "Tôi không biết đường đến đó."
+        }
+      ]
+    },
+    {
+      "hanzi": "颐和园",
+      "pinyin": "Yíhéyuán",
+      "pos": "danh từ riêng",
+      "vn": "Di Hoà Viên (ở Bắc Kinh)",
+      "examples": [
+        {
+          "cn": "我们周末去颐和园玩儿吧。",
+          "pinyin": "Wǒmen zhōumò qù Yíhéyuán wánr ba.",
+          "vn": "Cuối tuần chúng ta đi Di Hòa Viên chơi đi."
+        },
+        {
+          "cn": "颐和园是北京有名的公园。",
+          "pinyin": "Yíhéyuán shì Běijīng yǒumíng de gōngyuán.",
+          "vn": "Di Hòa Viên là công viên nổi tiếng ở Bắc Kinh."
+        },
+        {
+          "cn": "你去过颐和园吗?",
+          "pinyin": "Nǐ qùguò Yíhéyuán ma?",
+          "vn": "Bạn đã từng đi Di Hòa Viên chưa?"
+        }
+      ]
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "pos": "dt.",
+      "vn": "sân bay",
+      "examples": [
+        {
+          "cn": "我们去机场接他。",
+          "pinyin": "Wǒmen qù jīchǎng jiē tā.",
+          "vn": "Chúng tôi đi sân bay đón anh ấy."
+        },
+        {
+          "cn": "从这儿到机场要多长时间?",
+          "pinyin": "Cóng zhèr dào jīchǎng yào duō cháng shíjiān?",
+          "vn": "Từ đây đến sân bay mất bao lâu?"
+        },
+        {
+          "cn": "机场里人很多。",
+          "pinyin": "Jīchǎng lǐ rén hěn duō.",
+          "vn": "Trong sân bay có rất nhiều người."
+        }
+      ]
+    },
+    {
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "pos": "dt.",
+      "vn": "vé máy bay",
+      "examples": [
+        {
+          "cn": "我订了一张机票。",
+          "pinyin": "Wǒ dìngle yì zhāng jīpiào.",
+          "vn": "Tôi đã đặt một vé máy bay."
+        },
+        {
+          "cn": "机票多少钱一张?",
+          "pinyin": "Jīpiào duōshao qián yì zhāng?",
+          "vn": "Vé máy bay bao nhiêu tiền một vé?"
+        },
+        {
+          "cn": "机票已经买好了。",
+          "pinyin": "Jīpiào yǐjīng mǎihǎo le.",
+          "vn": "Vé máy bay đã mua xong rồi."
+        }
+      ]
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "pos": "đgt.",
+      "vn": "bay",
+      "examples": [
+        {
+          "cn": "鸟在天上飞。",
+          "pinyin": "Niǎo zài tiānshàng fēi.",
+          "vn": "Chim bay trên trời."
+        },
+        {
+          "cn": "飞机飞得很高。",
+          "pinyin": "Fēijī fēi de hěn gāo.",
+          "vn": "Máy bay bay rất cao."
+        },
+        {
+          "cn": "小鸟从窗户飞进来了。",
+          "pinyin": "Xiǎo niǎo cóng chuānghu fēi jìnlai le.",
+          "vn": "Con chim nhỏ bay vào từ cửa sổ."
+        }
+      ]
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": "đgt.",
+      "vn": "dường như, giống như, hình như",
+      "examples": [
+        {
+          "cn": "她好像不太高兴。",
+          "pinyin": "Tā hǎoxiàng bú tài gāoxìng.",
+          "vn": "Cô ấy có vẻ không vui lắm."
+        },
+        {
+          "cn": "外面好像下雨了。",
+          "pinyin": "Wàimiàn hǎoxiàng xiàyǔ le.",
+          "vn": "Bên ngoài hình như đang mưa."
+        },
+        {
+          "cn": "这个人好像是我的老同学。",
+          "pinyin": "Zhège rén hǎoxiàng shì wǒ de lǎo tóngxué.",
+          "vn": "Người này hình như là bạn học cũ của tôi."
+        }
+      ]
+    },
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "pos": "dt.",
+      "vn": "con chim",
+      "examples": [
+        {
+          "cn": "树上有很多鸟。",
+          "pinyin": "Shù shàng yǒu hěn duō niǎo.",
+          "vn": "Trên cây có rất nhiều chim."
+        },
+        {
+          "cn": "这只鸟会唱歌。",
+          "pinyin": "Zhè zhǐ niǎo huì chànggē.",
+          "vn": "Con chim này biết hót."
+        },
+        {
+          "cn": "小鸟飞走了。",
+          "pinyin": "Xiǎo niǎo fēi zǒu le.",
+          "vn": "Con chim nhỏ bay đi rồi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "动量补语 (1) Bổ ngữ động lượng (1)",
+      "explanation_vn": "\"Số từ + 次\" đặt sau động từ để tạo thành bổ ngữ động lượng, biểu thị số lần xảy ra của động tác. Khi tân ngữ của động từ là tên người hoặc địa danh thì có thể đặt trước hoặc sau bổ ngữ động lượng. Lưu ý phân biệt: \"再 + động từ + 一次\" dùng cho việc CHƯA làm, có ý muốn làm thêm một lần nữa (我想再去一次中国); còn \"动từ + 了/过 + 一次\" dùng cho việc ĐÃ làm rồi (去过一次北京). Tên người/địa danh có thể đứng trước hoặc sau cụm số lần.",
+      "examples": [
+        {
+          "cn": "我想去中国，虽然去过一次，但是很想再去一次。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+          "vn": "Mình muốn đi Trung Quốc, tuy đã đi một lần rồi nhưng rất muốn đi thêm lần nữa."
+        },
+        {
+          "cn": "安妮去过一次北京。",
+          "pinyin": "Ānnī qùguo yí cì Běijīng.",
+          "vn": "Annie đã từng đi Bắc Kinh một lần."
+        },
+        {
+          "cn": "李文见了杨同乐两次。",
+          "pinyin": "Lǐ Wén jiànle Yáng Tóngyuè liǎng cì.",
+          "vn": "Lý Văn đã gặp Dương Đồng Lạc hai lần."
+        }
+      ]
+    },
+    {
+      "title": "动量补语 (2) Bổ ngữ động lượng (2)",
+      "explanation_vn": "Khi động từ vừa mang bổ ngữ động lượng vừa mang tân ngữ, nếu tân ngữ là danh từ chỉ sự vật thì thường đặt sau bổ ngữ động lượng; nếu tân ngữ là đại từ thì đặt trước bổ ngữ động lượng. Phân biệt bổ ngữ thời lượng (mục 9.3, trả lời \"làm trong bao lâu\": 看了一个晚上电视) với bổ ngữ động lượng ở đây (trả lời \"làm mấy lần\": 吃一次烤鸭); khi tân ngữ là đại từ (他, 她...) thì số lần phải đứng sau đại từ (找他一次), khác với danh từ chỉ vật thì số lần đứng trước vật (吃一次烤鸭).",
+      "examples": [
+        {
+          "cn": "因为我想再吃一次烤鸭，再喝一次奶茶。",
+          "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá.",
+          "vn": "Vì mình muốn ăn vịt quay thêm một lần, uống trà sữa thêm một lần."
+        },
+        {
+          "cn": "我想找他一次。",
+          "pinyin": "Wǒ xiǎng zhǎo tā yí cì.",
+          "vn": "Tôi muốn tìm gặp anh ấy một lần."
+        },
+        {
+          "cn": "安妮来过这儿两次。",
+          "pinyin": "Ānnī láiguo zhèr liǎng cì.",
+          "vn": "Annie đã đến đây hai lần."
+        }
+      ]
+    },
+    {
+      "title": "\"有\"字句 (2) Câu chữ \"有\" (2)",
+      "explanation_vn": "\"有 + cụm từ chỉ số lượng\" biểu thị sự việc đạt đến một số lượng nhất định. Lưu ý: cấu trúc \"有 + khoảng thời gian + 没 + động từ + 了\" dùng để hỏi/nói \"đã bao lâu rồi chưa làm gì\" (我有一个月没给家里打电话了), câu luôn phải kết thúc bằng \"了\".",
+      "examples": [
+        {
+          "cn": "你有一年没回国了吧？",
+          "pinyin": "Nǐ yǒu yì nián méi huí guó le ba?",
+          "vn": "Bạn chưa về nước cũng được một năm rồi nhỉ?"
+        },
+        {
+          "cn": "你女儿今年有10岁了吗？",
+          "pinyin": "Nǐ nǚ'ér jīnnián yǒu shí suì le ma?",
+          "vn": "Con gái chị năm nay đã được 10 tuổi chưa?"
+        },
+        {
+          "cn": "我有一个月没给家里打电话了。",
+          "pinyin": "Wǒ yǒu yí ge yuè méi gěi jiā lǐ dǎ diànhuà le.",
+          "vn": "Đã một tháng rồi tôi chưa gọi điện về nhà."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "考试就要开始了，请大家写上姓名，写好后就可以做题了。",
+          "pinyin": "Kǎoshì jiù yào kāishǐ le, qǐng dàjiā xiěshàng xìngmíng, xiěhǎo hòu jiù kěyǐ zuò tí le."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "老师，我做完了。",
+          "pinyin": "Lǎoshī, wǒ zuòwán le."
+        },
+        {
+          "speaker": "Trần Thiên Trung",
+          "cn": "老师，我也做完了。",
+          "pinyin": "Lǎoshī, wǒ yě zuòwán le."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "……对了，你们考完试想做什么？",
+          "pinyin": "Duìle, nǐmen kǎowán shì xiǎng zuò shénme?"
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "我很想去中国，虽然去过一次，但是很想再去一次。",
+          "pinyin": "Wǒ hěn xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì."
+        },
+        {
+          "speaker": "Vương Nhất Phi",
+          "cn": "不错，到中国后你就可以经常说中文了。",
+          "pinyin": "Búcuò, dào Zhōngguó hòu nǐ jiù kěyǐ jīngcháng shuō Zhōngwén le."
+        }
+      ],
+      "translation_vn": "Vương Nhất Phi: Sắp bắt đầu vào giờ thi rồi, mời các em viết họ tên mình vào, viết xong là có thể làm bài. Bạch Gia Nguyệt: Thưa cô, em làm xong rồi ạ. Trần Thiên Trung: Thưa cô, em cũng làm xong rồi ạ. Vương Nhất Phi: Đúng rồi, thi xong các em muốn làm gì? Bạch Gia Nguyệt: Em rất muốn đi Trung Quốc, tuy đã từng đi một lần rồi nhưng em rất muốn đi thêm một lần nữa. Vương Nhất Phi: Tốt lắm, sau khi đến Trung Quốc em có thể thường xuyên nói tiếng Trung Quốc rồi.",
+      "audio_dialogue": "15-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "15-2 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "写姓名以后，学生们可以做什么？",
+          "q_vn": "Sau khi viết tên, học sinh có thể làm gì?",
+          "a_cn": "写好后就可以做题了。",
+          "a_vn": "Viết xong là có thể làm bài."
+        },
+        {
+          "q_cn": "家月考完试想做什么？",
+          "q_vn": "Gia Nguyệt muốn làm gì sau khi thi xong?",
+          "a_cn": "她很想去中国，想再去一次。",
+          "a_vn": "Cô ấy rất muốn đi Trung Quốc, muốn đi thêm một lần nữa."
+        },
+        {
+          "q_cn": "家月以前去过中国吗？",
+          "q_vn": "Trước đây Gia Nguyệt đã từng đi Trung Quốc chưa?",
+          "a_cn": "她去过一次。",
+          "a_vn": "Cô ấy đã từng đi một lần."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "考完试了，我现在可以出国旅游了。",
+          "pinyin": "Kǎowán shì le, wǒ xiànzài kěyǐ chūguó lǚyóu le."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "你要去哪儿？",
+          "pinyin": "Nǐ yào qù nǎr?"
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "我要再去一次北京。",
+          "pinyin": "Wǒ yào zài qù yí cì Běijīng."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "为什么还去北京？",
+          "pinyin": "Wèi shénme hái qù Běijīng?"
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……",
+          "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá, zài qù Běijīng Dàxué kàn yí cì diànyǐng……"
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "你想做的事情很多啊！",
+          "pinyin": "Nǐ xiǎng zuò de shìqing hěn duō a!"
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "是啊，你看，我还在网上买好颐和园的门票了呢。",
+          "pinyin": "Shì a, nǐ kàn, wǒ hái zài wǎngshàng mǎihǎo Yíhéyuán de ménpiào le ne."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "我的高中同学就在颐和园上班，可以让他给你好好介绍介绍。",
+          "pinyin": "Wǒ de gāozhōng tóngxué jiù zài Yíhéyuán shàngbān, kěyǐ ràng tā gěi nǐ hǎohǎo jièshào jièshào."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Thi xong rồi, bây giờ mình có thể đi du lịch nước ngoài được rồi. Lý Văn: Bạn định đi đâu? Bạch Gia Nguyệt: Mình muốn đi Bắc Kinh một lần nữa. Lý Văn: Tại sao vẫn đi Bắc Kinh? Bạch Gia Nguyệt: Vì mình muốn ăn vịt quay một lần nữa, uống trà sữa một lần nữa, đến Đại học Bắc Kinh xem phim một lần nữa. Lý Văn: Những việc bạn muốn làm nhiều thật đấy! Bạch Gia Nguyệt: Đúng vậy, bạn xem này, mình còn mua sẵn vé vào cổng Di Hoà Viên trên mạng rồi đấy nhé. Lý Văn: Bạn học thời phổ thông của mình đang làm việc ngay tại Di Hoà Viên, có thể bảo cậu ấy giới thiệu thật kĩ cho bạn.",
+      "audio_dialogue": "15-3.mp3",
+      "audio_vocab": "15-4.mp3",
+      "questions": [
+        {
+          "q_cn": "家月考完试想再去哪儿？",
+          "q_vn": "Gia Nguyệt thi xong muốn đi đâu một lần nữa?",
+          "a_cn": "她要再去一次北京。",
+          "a_vn": "Cô ấy muốn đi Bắc Kinh một lần nữa."
+        },
+        {
+          "q_cn": "家月为什么还想去北京？",
+          "q_vn": "Vì sao Gia Nguyệt vẫn muốn đi Bắc Kinh?",
+          "a_cn": "因为她想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影。",
+          "a_vn": "Vì cô ấy muốn ăn vịt quay một lần nữa, uống trà sữa một lần nữa, đến Đại học Bắc Kinh xem phim một lần nữa."
+        },
+        {
+          "q_cn": "谁可以给家月介绍颐和园？",
+          "q_vn": "Ai có thể giới thiệu Di Hoà Viên cho Gia Nguyệt?",
+          "a_cn": "李文的高中同学在颐和园上班，可以给她好好介绍介绍。",
+          "a_vn": "Bạn học thời phổ thông của Lý Văn đang làm việc ở Di Hoà Viên, có thể giới thiệu kĩ cho cô ấy."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "李文，你有一年没回国了吧？",
+          "pinyin": "Lǐ Wén, nǐ yǒu yì nián méi huí guó le ba?"
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "不到一年。我六月的时候回去了一次。",
+          "pinyin": "Bú dào yì nián. Wǒ Liùyuè de shíhou huíqù le yí cì."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "我怎么忘了？还是我送你去的机场呢。",
+          "pinyin": "Wǒ zěnme wàng le? Hái shì wǒ sòng nǐ qù de jīchǎng ne."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "是啊。",
+          "pinyin": "Shì a."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "我记得你那次的机票很便宜。",
+          "pinyin": "Wǒ jìde nǐ nà cì de jīpiào hěn piányi."
+        },
+        {
+          "speaker": "Lý Văn",
+          "cn": "没错，可能因为那个时候去北京的人不多吧。",
+          "pinyin": "Méi cuò, kěnéng yīnwèi nàge shíhou qù Běijīng de rén bù duō ba."
+        },
+        {
+          "speaker": "Bạch Gia Nguyệt",
+          "cn": "这次的机票虽然有点儿贵，但想到就要飞北京了，我还是很高兴的。",
+          "pinyin": "Zhè cì de jīpiào suīrán yǒudiǎnr guì, dàn xiǎngdào jiù yào fēi Běijīng le, wǒ hái shì hěn gāoxìng de."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Lý Văn, bạn cũng cả năm rồi chưa về nước lần nào nhỉ? Lý Văn: Chưa đến một năm đâu. Hồi tháng Sáu mình có về một lần. Bạch Gia Nguyệt: Sao mình lại quên mất nhỉ? Chính là mình tiễn bạn ra sân bay mà. Lý Văn: Đúng rồi. Bạch Gia Nguyệt: Mình nhớ lần đó vé máy bay của bạn rẻ lắm. Lý Văn: Đúng vậy, chắc do dạo đó không có nhiều người đi Bắc Kinh chăng. Bạch Gia Nguyệt: Vé máy bay lần này tuy hơi đắt một chút, nhưng cứ nghĩ đến việc sắp được bay đến Bắc Kinh là mình vẫn thấy rất háo hức.",
+      "audio_dialogue": "15-5.mp3",
+      "audio_vocab": "15-6.mp3",
+      "questions": [
+        {
+          "q_cn": "李文有多久没回国了？",
+          "q_vn": "Lý Văn bao lâu rồi chưa về nước?",
+          "a_cn": "李文不到一年没回国了，六月的时候回去过一次。",
+          "a_vn": "Lý Văn chưa đến một năm chưa về nước, hồi tháng Sáu có về một lần."
+        },
+        {
+          "q_cn": "是谁送李文去机场的？",
+          "q_vn": "Ai đã đưa Lý Văn ra sân bay?",
+          "a_cn": "是家月送他去机场的。",
+          "a_vn": "Là Gia Nguyệt đã đưa anh ấy ra sân bay."
+        },
+        {
+          "q_cn": "李文觉得这次的机票怎么样？",
+          "q_vn": "Lý Văn thấy vé máy bay lần này thế nào?",
+          "a_cn": "这次的机票虽然有点儿贵，但他还是很高兴。",
+          "a_vn": "Vé máy bay lần này tuy hơi đắt một chút, nhưng anh ấy vẫn thấy rất háo hức."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我六月的时候回过一次北京，现在有半年多没回去了，我有点儿想家。就要过年了，我要回国过年。家月这次也要去北京，我们都是星期五的飞机。家月说我们好像小鸟，一起飞到北京，再一起飞回这里。",
+          "pinyin": "Wǒ Liùyuè de shíhou huíguo yí cì Běijīng, xiànzài yǒu bàn nián duō méi huíqù le, wǒ yǒudiǎnr xiǎng jiā. Jiù yào guònián le, wǒ yào huí guó guònián. Jiāyuè zhè cì yě yào qù Běijīng, wǒmen dōu shì Xīngqīwǔ de fēijī. Jiāyuè shuō wǒmen hǎoxiàng xiǎoniǎo, yìqǐ fēidào Běijīng, zài yìqǐ fēihuí zhèlǐ."
+        }
+      ],
+      "translation_vn": "Hồi tháng Sáu tôi từng về Bắc Kinh một lần, đến nay đã hơn nửa năm chưa về rồi, tôi thấy hơi nhớ nhà. Năm mới sắp đến rồi, tôi phải về nhà đón Tết thôi. Lần này Gia Nguyệt cũng đi về Bắc Kinh, chúng tôi đều đi chuyến bay ngày thứ Sáu. Gia Nguyệt nói chúng tôi giống như đôi chim nhỏ vậy, cùng nhau bay đến Bắc Kinh rồi lại cùng nhau bay trở về đây.",
+      "audio_dialogue": "15-7.mp3",
+      "audio_vocab": "15-8.mp3",
+      "questions": [
+        {
+          "q_cn": "“我”上次是什么时候回北京的？",
+          "q_vn": "\"Tôi\" lần trước về Bắc Kinh là khi nào?",
+          "a_cn": "我六月的时候回过一次北京。",
+          "a_vn": "Tôi hồi tháng Sáu từng về Bắc Kinh một lần."
+        },
+        {
+          "q_cn": "“我”和家月是星期几的飞机？",
+          "q_vn": "\"Tôi\" và Gia Nguyệt đi chuyến bay vào ngày nào?",
+          "a_cn": "我们都是星期五的飞机。",
+          "a_vn": "Chúng tôi đều đi chuyến bay ngày thứ Sáu."
+        },
+        {
+          "q_cn": "家月说他们像什么？",
+          "q_vn": "Gia Nguyệt nói họ giống như gì?",
+          "a_cn": "家月说我们好像小鸟，一起飞到北京，再一起飞回这里。",
+          "a_vn": "Gia Nguyệt nói chúng tôi giống như đôi chim nhỏ, cùng nhau bay đến Bắc Kinh rồi lại cùng nhau bay trở về đây."
+        }
+      ]
+    }
+  ]
+}

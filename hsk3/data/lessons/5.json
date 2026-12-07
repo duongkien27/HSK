@@ -1,0 +1,944 @@
+{
+  "vocab": [
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "pos": "phó.",
+      "vn": "luôn luôn",
+      "examples": [
+        {
+          "cn": "他总是迟到。",
+          "pinyin": "tā zǒngshì chídào.",
+          "vn": "Anh ấy lúc nào cũng đến muộn."
+        },
+        {
+          "cn": "你怎么总是忘记带钥匙?",
+          "pinyin": "nǐ zěnme zǒngshì wàngjì dài yàoshi?",
+          "vn": "Sao bạn cứ hay quên mang chìa khóa vậy?"
+        },
+        {
+          "cn": "妈妈总是第一个起床做早饭。",
+          "pinyin": "māma zǒngshì dì yī ge qǐchuáng zuò zǎofàn.",
+          "vn": "Mẹ luôn là người đầu tiên dậy nấu bữa sáng."
+        }
+      ]
+    },
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "pos": "phó.",
+      "vn": "cuối cùng",
+      "examples": [
+        {
+          "cn": "我终于找到工作了!",
+          "pinyin": "wǒ zhōngyú zhǎodào gōngzuò le!",
+          "vn": "Cuối cùng tôi cũng tìm được việc làm rồi!"
+        },
+        {
+          "cn": "等了半天,车终于来了。",
+          "pinyin": "děng le bàntiān, chē zhōngyú lái le.",
+          "vn": "Đợi nửa ngày, xe cuối cùng cũng đến."
+        },
+        {
+          "cn": "经过努力,他终于考上了大学。",
+          "pinyin": "jīngguò nǔlì, tā zhōngyú kǎoshàng le dàxué.",
+          "vn": "Qua nỗ lực, cuối cùng anh ấy cũng thi đỗ đại học."
+        }
+      ]
+    },
+    {
+      "hanzi": "爬",
+      "pinyin": "pá",
+      "pos": "dgt.",
+      "vn": "leo, trèo",
+      "examples": [
+        {
+          "cn": "周末我们一起去爬山吧。",
+          "pinyin": "zhōumò wǒmen yìqǐ qù páshān ba.",
+          "vn": "Cuối tuần chúng ta cùng đi leo núi nhé."
+        },
+        {
+          "cn": "小孩子喜欢在地上爬来爬去。",
+          "pinyin": "xiǎoháizi xǐhuan zài dìshang pá lái pá qù.",
+          "vn": "Trẻ con thích bò qua bò lại trên nền nhà."
+        },
+        {
+          "cn": "我家的猫老是爬到树上去。",
+          "pinyin": "wǒ jiā de māo lǎoshi pá dào shù shàng qù.",
+          "vn": "Con mèo nhà tôi cứ hay leo lên cây."
+        }
+      ]
+    },
+    {
+      "hanzi": "山",
+      "pinyin": "shān",
+      "pos": "dt.",
+      "vn": "núi",
+      "examples": [
+        {
+          "cn": "这座山很高,爬上去要三个小时。",
+          "pinyin": "zhè zuò shān hěn gāo, pá shàngqù yào sān ge xiǎoshí.",
+          "vn": "Ngọn núi này rất cao, leo lên mất ba tiếng."
+        },
+        {
+          "cn": "我喜欢住在山里,空气很好。",
+          "pinyin": "wǒ xǐhuan zhù zài shān lǐ, kōngqì hěn hǎo.",
+          "vn": "Tôi thích sống trong núi, không khí rất trong lành."
+        },
+        {
+          "cn": "从山上往下看,风景特别美。",
+          "pinyin": "cóng shān shàng wǎng xià kàn, fēngjǐng tèbié měi.",
+          "vn": "Từ trên núi nhìn xuống, phong cảnh đẹp vô cùng."
+        }
+      ]
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "pos": "dgt.",
+      "vn": "rèn luyện, tập luyện",
+      "examples": [
+        {
+          "cn": "我每天早上都去公园锻炼身体。",
+          "pinyin": "wǒ měitiān zǎoshang dōu qù gōngyuán duànliàn shēntǐ.",
+          "vn": "Mỗi sáng tôi đều ra công viên rèn luyện sức khỏe."
+        },
+        {
+          "cn": "多锻炼对身体有好处。",
+          "pinyin": "duō duànliàn duì shēntǐ yǒu hǎochù.",
+          "vn": "Tập luyện nhiều có lợi cho sức khỏe."
+        },
+        {
+          "cn": "他每天坚持锻炼一个小时。",
+          "pinyin": "tā měitiān jiānchí duànliàn yí ge xiǎoshí.",
+          "vn": "Anh ấy kiên trì tập luyện một tiếng mỗi ngày."
+        }
+      ]
+    },
+    {
+      "hanzi": "照",
+      "pinyin": "zhào",
+      "pos": "dgt.",
+      "vn": "chụp (ảnh)",
+      "examples": [
+        {
+          "cn": "你能帮我照一张相吗?",
+          "pinyin": "nǐ néng bāng wǒ zhào yì zhāng xiàng ma?",
+          "vn": "Bạn có thể chụp giúp tôi một tấm ảnh không?"
+        },
+        {
+          "cn": "阳光照在脸上很暖和。",
+          "pinyin": "yángguāng zhào zài liǎn shàng hěn nuǎnhuo.",
+          "vn": "Ánh nắng chiếu lên mặt rất ấm áp."
+        },
+        {
+          "cn": "她每天都照镜子打扮自己。",
+          "pinyin": "tā měitiān dōu zhào jìngzi dǎbàn zìjǐ.",
+          "vn": "Cô ấy ngày nào cũng soi gương trang điểm."
+        }
+      ]
+    },
+    {
+      "hanzi": "鞋",
+      "pinyin": "xié",
+      "pos": "dt.",
+      "vn": "giày",
+      "examples": [
+        {
+          "cn": "这双鞋是我新买的。",
+          "pinyin": "zhè shuāng xié shì wǒ xīn mǎi de.",
+          "vn": "Đôi giày này là tôi mới mua."
+        },
+        {
+          "cn": "进门前请把鞋脱了。",
+          "pinyin": "jìnmén qián qǐng bǎ xié tuō le.",
+          "vn": "Trước khi vào nhà xin hãy cởi giày ra."
+        },
+        {
+          "cn": "这双鞋有点儿大,我想换一双小的。",
+          "pinyin": "zhè shuāng xié yǒudiǎnr dà, wǒ xiǎng huàn yì shuāng xiǎo de.",
+          "vn": "Đôi giày này hơi rộng, tôi muốn đổi đôi nhỏ hơn."
+        }
+      ]
+    },
+    {
+      "hanzi": "大衣",
+      "pinyin": "dàyī",
+      "pos": "dt.",
+      "vn": "áo khoác dài",
+      "examples": [
+        {
+          "cn": "天气冷了,你该穿大衣了。",
+          "pinyin": "tiānqì lěng le, nǐ gāi chuān dàyī le.",
+          "vn": "Trời lạnh rồi, bạn nên mặc áo khoác dài vào."
+        },
+        {
+          "cn": "这件大衣是我妈妈送我的生日礼物。",
+          "pinyin": "zhè jiàn dàyī shì wǒ māma sòng wǒ de shēngrì lǐwù.",
+          "vn": "Chiếc áo khoác dài này là quà sinh nhật mẹ tặng tôi."
+        },
+        {
+          "cn": "商场里的大衣太贵了,我没买。",
+          "pinyin": "shāngchǎng lǐ de dàyī tài guì le, wǒ méi mǎi.",
+          "vn": "Áo khoác dài trong trung tâm thương mại đắt quá, tôi không mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "pos": "dgt.",
+      "vn": "chụp ảnh",
+      "examples": [
+        {
+          "cn": "我们在这里拍照留念吧。",
+          "pinyin": "wǒmen zài zhèlǐ pāizhào liúniàn ba.",
+          "vn": "Chúng ta chụp ảnh lưu niệm ở đây đi."
+        },
+        {
+          "cn": "她特别喜欢旅游时拍照。",
+          "pinyin": "tā tèbié xǐhuan lǚyóu shí pāizhào.",
+          "vn": "Cô ấy rất thích chụp ảnh khi đi du lịch."
+        },
+        {
+          "cn": "你帮我们拍照好吗?",
+          "pinyin": "nǐ bāng wǒmen pāizhào hǎo ma?",
+          "vn": "Bạn chụp ảnh giúp chúng tôi được không?"
+        }
+      ]
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "pos": "dgt.",
+      "vn": "hứng thú, quan tâm",
+      "examples": [
+        {
+          "cn": "我对中国历史很感兴趣。",
+          "pinyin": "wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù.",
+          "vn": "Tôi rất hứng thú với lịch sử Trung Quốc."
+        },
+        {
+          "cn": "他对音乐一点儿都不感兴趣。",
+          "pinyin": "tā duì yīnyuè yìdiǎnr dōu bù gǎn xìngqù.",
+          "vn": "Anh ấy chẳng hứng thú gì với âm nhạc cả."
+        },
+        {
+          "cn": "你对什么运动比较感兴趣?",
+          "pinyin": "nǐ duì shénme yùndòng bǐjiào gǎn xìngqù?",
+          "vn": "Bạn hứng thú với môn thể thao nào hơn?"
+        }
+      ]
+    },
+    {
+      "hanzi": "照相",
+      "pinyin": "zhàoxiàng",
+      "pos": "dgt.",
+      "vn": "chụp ảnh",
+      "examples": [
+        {
+          "cn": "我们站在这儿照相吧。",
+          "pinyin": "wǒmen zhàn zài zhèr zhàoxiàng ba.",
+          "vn": "Chúng ta đứng ở đây chụp ảnh đi."
+        },
+        {
+          "cn": "他不喜欢照相,总是躲起来。",
+          "pinyin": "tā bù xǐhuan zhàoxiàng, zǒngshì duǒ qǐlái.",
+          "vn": "Anh ấy không thích chụp ảnh, lúc nào cũng trốn đi."
+        },
+        {
+          "cn": "来,大家一起照相!",
+          "pinyin": "lái, dàjiā yìqǐ zhàoxiàng!",
+          "vn": "Nào, mọi người cùng chụp ảnh đi!"
+        }
+      ]
+    },
+    {
+      "hanzi": "难看",
+      "pinyin": "nánkàn",
+      "pos": "tt.",
+      "vn": "xấu, khó coi",
+      "examples": [
+        {
+          "cn": "这件衣服颜色太难看了。",
+          "pinyin": "zhè jiàn yīfu yánsè tài nánkàn le.",
+          "vn": "Màu của chiếc áo này xấu quá."
+        },
+        {
+          "cn": "别担心,这张照片一点儿都不难看。",
+          "pinyin": "bié dānxīn, zhè zhāng zhàopiàn yìdiǎnr dōu bù nánkàn.",
+          "vn": "Đừng lo, tấm ảnh này không xấu chút nào."
+        },
+        {
+          "cn": "他的字写得很难看。",
+          "pinyin": "tā de zì xiě de hěn nánkàn.",
+          "vn": "Chữ anh ấy viết xấu lắm."
+        }
+      ]
+    },
+    {
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "pos": "dgt./phó.",
+      "vn": "so sánh; tương đối",
+      "examples": [
+        {
+          "cn": "这两家宾馆我们比较一下再决定。",
+          "pinyin": "zhè liǎng jiā bīnguǎn wǒmen bǐjiào yíxià zài juédìng.",
+          "vn": "Hai khách sạn này chúng ta so sánh một chút rồi hãy quyết định."
+        },
+        {
+          "cn": "今天的天气比较冷。",
+          "pinyin": "jīntiān de tiānqì bǐjiào lěng.",
+          "vn": "Thời tiết hôm nay tương đối lạnh."
+        },
+        {
+          "cn": "我比较喜欢安静的地方。",
+          "pinyin": "wǒ bǐjiào xǐhuan ānjìng de dìfang.",
+          "vn": "Tôi tương đối thích những nơi yên tĩnh."
+        }
+      ]
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "pos": "dt.",
+      "vn": "trình độ",
+      "examples": [
+        {
+          "cn": "他的汉语水平提高了很多。",
+          "pinyin": "tā de Hànyǔ shuǐpíng tígāo le hěn duō.",
+          "vn": "Trình độ tiếng Trung của anh ấy đã tiến bộ nhiều."
+        },
+        {
+          "cn": "这次考试能看出你的真实水平。",
+          "pinyin": "zhè cì kǎoshì néng kànchū nǐ de zhēnshí shuǐpíng.",
+          "vn": "Bài thi lần này có thể cho thấy trình độ thật của bạn."
+        },
+        {
+          "cn": "我的英语水平还需要提高。",
+          "pinyin": "wǒ de Yīngyǔ shuǐpíng hái xūyào tígāo.",
+          "vn": "Trình độ tiếng Anh của tôi vẫn cần được nâng cao."
+        }
+      ]
+    },
+    {
+      "hanzi": "太阳",
+      "pinyin": "tàiyáng",
+      "pos": "dt.",
+      "vn": "mặt trời",
+      "examples": [
+        {
+          "cn": "今天的太阳特别大。",
+          "pinyin": "jīntiān de tàiyáng tèbié dà.",
+          "vn": "Hôm nay nắng to lắm."
+        },
+        {
+          "cn": "太阳出来了,天气会暖和一些。",
+          "pinyin": "tàiyáng chūlái le, tiānqì huì nuǎnhuo yìxiē.",
+          "vn": "Mặt trời đã lên rồi, thời tiết sẽ ấm hơn chút."
+        },
+        {
+          "cn": "我喜欢晒太阳,觉得很舒服。",
+          "pinyin": "wǒ xǐhuan shài tàiyáng, juéde hěn shūfu.",
+          "vn": "Tôi thích phơi nắng, cảm thấy rất dễ chịu."
+        }
+      ]
+    },
+    {
+      "hanzi": "树",
+      "pinyin": "shù",
+      "pos": "dt.",
+      "vn": "cây",
+      "examples": [
+        {
+          "cn": "公园里种了很多树。",
+          "pinyin": "gōngyuán lǐ zhòng le hěn duō shù.",
+          "vn": "Trong công viên trồng rất nhiều cây."
+        },
+        {
+          "cn": "小猫爬到树上下不来了。",
+          "pinyin": "xiǎomāo pá dào shù shàng xià bu lái le.",
+          "vn": "Con mèo nhỏ leo lên cây mà không xuống được."
+        },
+        {
+          "cn": "夏天坐在树下乘凉真舒服。",
+          "pinyin": "xiàtiān zuò zài shù xià chéngliáng zhēn shūfu.",
+          "vn": "Mùa hè ngồi dưới gốc cây hóng mát thật dễ chịu."
+        }
+      ]
+    },
+    {
+      "hanzi": "干",
+      "pinyin": "gàn",
+      "pos": "dgt.",
+      "vn": "làm",
+      "examples": [
+        {
+          "cn": "你在干什么呢?",
+          "pinyin": "nǐ zài gàn shénme ne?",
+          "vn": "Bạn đang làm gì vậy?"
+        },
+        {
+          "cn": "这件事我一个人干不了。",
+          "pinyin": "zhè jiàn shì wǒ yí ge rén gàn bu liǎo.",
+          "vn": "Việc này một mình tôi không làm nổi."
+        },
+        {
+          "cn": "他每天都干活儿干到很晚。",
+          "pinyin": "tā měitiān dōu gànhuór gàn dào hěn wǎn.",
+          "vn": "Anh ấy ngày nào cũng làm việc đến tận khuya."
+        }
+      ]
+    },
+    {
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "pos": "dt.",
+      "vn": "điện",
+      "examples": [
+        {
+          "cn": "家里突然停电了。",
+          "pinyin": "jiālǐ tūrán tíngdiàn le.",
+          "vn": "Nhà đột nhiên bị mất điện."
+        },
+        {
+          "cn": "出门前记得关灯省电。",
+          "pinyin": "chūmén qián jìde guāndēng shěng diàn.",
+          "vn": "Trước khi ra khỏi nhà nhớ tắt đèn để tiết kiệm điện."
+        },
+        {
+          "cn": "我的手机没电了,快帮我充一下。",
+          "pinyin": "wǒ de shǒujī méi diàn le, kuài bāng wǒ chōng yíxià.",
+          "vn": "Điện thoại tôi hết pin rồi, mau giúp tôi sạc một chút."
+        }
+      ]
+    },
+    {
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "pos": "dgt.",
+      "vn": "nhận được",
+      "examples": [
+        {
+          "cn": "我收到你的邮件了,谢谢。",
+          "pinyin": "wǒ shōudào nǐ de yóujiàn le, xièxie.",
+          "vn": "Tôi đã nhận được thư điện tử của bạn, cảm ơn."
+        },
+        {
+          "cn": "昨天我收到了一份生日礼物。",
+          "pinyin": "zuótiān wǒ shōudào le yí fèn shēngrì lǐwù.",
+          "vn": "Hôm qua tôi đã nhận được một món quà sinh nhật."
+        },
+        {
+          "cn": "你收到我的短信了吗?",
+          "pinyin": "nǐ shōudào wǒ de duǎnxìn le ma?",
+          "vn": "Bạn nhận được tin nhắn của tôi chưa?"
+        }
+      ]
+    },
+    {
+      "hanzi": "封",
+      "pinyin": "fēng",
+      "pos": "lượng.",
+      "vn": "bức, phong (thư)",
+      "examples": [
+        {
+          "cn": "我给他写了一封信。",
+          "pinyin": "wǒ gěi tā xiě le yì fēng xìn.",
+          "vn": "Tôi đã viết cho anh ấy một bức thư."
+        },
+        {
+          "cn": "今天早上收到一封很重要的邮件。",
+          "pinyin": "jīntiān zǎoshang shōudào yì fēng hěn zhòngyào de yóujiàn.",
+          "vn": "Sáng nay tôi nhận được một bức thư điện tử rất quan trọng."
+        },
+        {
+          "cn": "他桌子上放着好几封没拆开的信。",
+          "pinyin": "tā zhuōzi shàng fàng zhe hǎo jǐ fēng méi chāikāi de xìn.",
+          "vn": "Trên bàn anh ấy để mấy bức thư chưa bóc."
+        }
+      ]
+    },
+    {
+      "hanzi": "邮件",
+      "pinyin": "yóujiàn",
+      "pos": "dt.",
+      "vn": "thư điện tử, bưu kiện",
+      "examples": [
+        {
+          "cn": "请把文件用邮件发给我。",
+          "pinyin": "qǐng bǎ wénjiàn yòng yóujiàn fā gěi wǒ.",
+          "vn": "Hãy gửi tài liệu cho tôi qua thư điện tử."
+        },
+        {
+          "cn": "我还没查今天的邮件。",
+          "pinyin": "wǒ hái méi chá jīntiān de yóujiàn.",
+          "vn": "Tôi vẫn chưa kiểm tra email hôm nay."
+        },
+        {
+          "cn": "他每天都要处理很多邮件。",
+          "pinyin": "tā měitiān dōu yào chǔlǐ hěn duō yóujiàn.",
+          "vn": "Mỗi ngày anh ấy đều phải xử lý rất nhiều email."
+        }
+      ]
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "pos": "tt.",
+      "vn": "buồn",
+      "examples": [
+        {
+          "cn": "听到这个消息,我很难过。",
+          "pinyin": "tīngdào zhège xiāoxi, wǒ hěn nánguò.",
+          "vn": "Nghe tin này, tôi rất buồn."
+        },
+        {
+          "cn": "别难过了,一切都会好起来的。",
+          "pinyin": "bié nánguò le, yíqiè dōu huì hǎo qǐlái de.",
+          "vn": "Đừng buồn nữa, mọi chuyện rồi sẽ ổn thôi."
+        },
+        {
+          "cn": "她为什么看起来这么难过?",
+          "pinyin": "tā wèishénme kàn qǐlái zhème nánguò?",
+          "vn": "Sao cô ấy trông buồn vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "哈哈",
+      "pinyin": "hāhā",
+      "pos": "ct.",
+      "vn": "haha (tiếng cười)",
+      "examples": [
+        {
+          "cn": "哈哈,这个笑话太好笑了!",
+          "pinyin": "hāhā, zhège xiàohua tài hǎoxiào le!",
+          "vn": "Haha, câu chuyện cười này buồn cười quá!"
+        },
+        {
+          "cn": "他一边说一边哈哈大笑。",
+          "pinyin": "tā yìbiān shuō yìbiān hāhā dà xiào.",
+          "vn": "Anh ấy vừa nói vừa cười haha lớn tiếng."
+        },
+        {
+          "cn": "哈哈,我也觉得你说得对。",
+          "pinyin": "hāhā, wǒ yě juéde nǐ shuō de duì.",
+          "vn": "Haha, tôi cũng thấy bạn nói đúng."
+        }
+      ]
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "pos": "dt.",
+      "vn": "âm nhạc",
+      "examples": [
+        {
+          "cn": "我喜欢听轻音乐放松一下。",
+          "pinyin": "wǒ xǐhuan tīng qīng yīnyuè fàngsōng yíxià.",
+          "vn": "Tôi thích nghe nhạc nhẹ để thư giãn một chút."
+        },
+        {
+          "cn": "她从小就对音乐很感兴趣。",
+          "pinyin": "tā cóngxiǎo jiù duì yīnyuè hěn gǎn xìngqù.",
+          "vn": "Từ nhỏ cô ấy đã rất hứng thú với âm nhạc."
+        },
+        {
+          "cn": "这首音乐真好听,是谁唱的?",
+          "pinyin": "zhè shǒu yīnyuè zhēn hǎotīng, shì shéi chàng de?",
+          "vn": "Bài nhạc này hay quá, ai hát vậy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "兴趣",
+      "pinyin": "xìngqù",
+      "pos": "dt.",
+      "vn": "hứng thú, sở thích",
+      "examples": [
+        {
+          "cn": "我对画画儿特别有兴趣。",
+          "pinyin": "wǒ duì huàhuàr tèbié yǒu xìngqù.",
+          "vn": "Tôi đặc biệt có hứng thú với vẽ tranh."
+        },
+        {
+          "cn": "他的兴趣很广泛,什么都喜欢学。",
+          "pinyin": "tā de xìngqù hěn guǎngfàn, shénme dōu xǐhuan xué.",
+          "vn": "Sở thích của anh ấy rất rộng, cái gì cũng thích học."
+        },
+        {
+          "cn": "你对什么感兴趣?",
+          "pinyin": "nǐ duì shénme gǎn xìngqù?",
+          "vn": "Bạn có hứng thú với cái gì?"
+        }
+      ]
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": "dt.",
+      "vn": "buổi (hòa nhạc...), hội",
+      "examples": [
+        {
+          "cn": "今天晚上有一场音乐会。",
+          "pinyin": "jīntiān wǎnshang yǒu yì chǎng yīnyuèhuì.",
+          "vn": "Tối nay có một buổi hòa nhạc."
+        },
+        {
+          "cn": "明天公司有一个重要的会。",
+          "pinyin": "míngtiān gōngsī yǒu yí ge zhòngyào de huì.",
+          "vn": "Mai công ty có một cuộc họp quan trọng."
+        },
+        {
+          "cn": "这场演唱会的票很难买。",
+          "pinyin": "zhè chǎng yǎnchànghuì de piào hěn nán mǎi.",
+          "vn": "Vé buổi hòa nhạc này rất khó mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "结束",
+      "pinyin": "jiéshù",
+      "pos": "dgt.",
+      "vn": "kết thúc",
+      "examples": [
+        {
+          "cn": "电影几点结束?",
+          "pinyin": "diànyǐng jǐ diǎn jiéshù?",
+          "vn": "Phim mấy giờ kết thúc?"
+        },
+        {
+          "cn": "会议终于结束了,我们可以下班了。",
+          "pinyin": "huìyì zhōngyú jiéshù le, wǒmen kěyǐ xiàbān le.",
+          "vn": "Cuộc họp cuối cùng cũng kết thúc, chúng ta có thể tan làm rồi."
+        },
+        {
+          "cn": "假期结束了,我得回去上班了。",
+          "pinyin": "jiàqī jiéshù le, wǒ děi huíqù shàngbān le.",
+          "vn": "Kỳ nghỉ kết thúc rồi, tôi phải quay lại đi làm thôi."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "程度补语（2） - Bổ ngữ trình độ (2)",
+      "explanation_vn": "Bổ ngữ trình độ \"得很\" dùng sau tính từ, biểu thị mức độ cao, thường dùng trong khẩu ngữ. Công thức: CN + TT + 得很. Lưu ý: 得很 đặt sau tính từ để chỉ mức độ rất cao, khác 很 (đứng trước tính từ); thường dùng trong khẩu ngữ, với cả tính từ tích cực và tiêu cực; dùng để khẳng định mức độ cao, tránh thêm 很/不 trước tính từ.",
+      "examples": [
+        {
+          "cn": "现在天气好得很。",
+          "pinyin": "Xiànzài tiānqì hǎo de hěn.",
+          "vn": "Bây giờ thời tiết rất đẹp."
+        },
+        {
+          "cn": "房间里面热得很。",
+          "pinyin": "Fángjiān lǐmiàn rè de hěn.",
+          "vn": "Trong phòng rất nóng."
+        },
+        {
+          "cn": "我觉得爬山累得很。",
+          "pinyin": "Wǒ juéde pá shān lèi de hěn.",
+          "vn": "Tôi thấy leo núi rất mệt."
+        }
+      ]
+    },
+    {
+      "title": "量词重叠 - Láy lượng từ",
+      "explanation_vn": "Trong tiếng Hán, rất nhiều lượng từ có thể láy lại để nhấn mạnh mỗi thành viên trong một phạm vi nào đó đều có một đặc điểm nhất định, phía sau thường dùng \"都\". Công thức: LT + LT + 都 + vị ngữ → \"mỗi một..., cái nào cũng...\". Lưu ý: chủ ngữ thường là một nhóm; không dùng 每 cùng lượng từ đã láy; các dạng lặp khác như 本本、件件、天天/年年 có thể lược 都.",
+      "examples": [
+        {
+          "cn": "这些照片张张都非常好看。（=每张照片都非常好看。）",
+          "pinyin": "Zhèxiē zhàopiàn zhāng zhāng dōu fēicháng hǎokàn. (= Měi zhāng zhàopiàn dōu fēicháng hǎokàn.)",
+          "vn": "Những tấm ảnh này tấm nào cũng rất đẹp. (= Mỗi tấm ảnh đều rất đẹp.)"
+        },
+        {
+          "cn": "这些苹果个个都很大。（=每个苹果都很大。）",
+          "pinyin": "Zhèxiē píngguǒ gè gè dōu hěn dà. (= Měi ge píngguǒ dōu hěn dà.)",
+          "vn": "Những quả táo này quả nào cũng to. (= Mỗi quả táo đều to.)"
+        },
+        {
+          "cn": "我想出去拍照，但是天天下雨。（=每天都下雨。）",
+          "pinyin": "Wǒ xiǎng chūqù pāizhào, dànshì tiān tiān xiàyǔ. (= Měi tiān dōu xiàyǔ.)",
+          "vn": "Tôi muốn ra ngoài chụp ảnh, nhưng ngày nào cũng mưa. (= Mỗi ngày đều mưa.)"
+        },
+        {
+          "cn": "这些照片张张都非常好看。",
+          "pinyin": "Zhèxiē zhàopiàn zhāngzhāng dōu fēicháng hǎokàn.",
+          "vn": "Những bức ảnh này tấm nào cũng rất đẹp."
+        }
+      ]
+    },
+    {
+      "title": "存现句（3） - Câu tồn hiện (3)",
+      "explanation_vn": "Trong tiếng Hán, để trần thuật việc người hay sự vật xuất hiện hoặc biến mất ở một nơi nào đó, có thể dùng câu tồn hiện. Cấu trúc cơ bản: từ/cụm từ chỉ nơi chốn + động từ + bổ ngữ xu hướng/bổ ngữ kết quả + (trợ từ động thái) + cụm số lượng + người/vật. Công thức: Nơi chốn + ĐT + BN xu hướng/kết quả + (了/过) + số lượng + người/vật. Lưu ý: nơi chốn đứng đầu câu; người/vật mới xuất hiện đứng cuối câu, kèm số lượng không xác định, tránh dùng 这/那 hoặc đại từ nhân xưng cho đối tượng mới; động từ mang bổ ngữ xu hướng cho biết hướng; có thể thêm 了/过; câu tồn hiện với 着 miêu tả trạng thái đang tồn tại.",
+      "examples": [
+        {
+          "cn": "后边走过去两个人。",
+          "pinyin": "Hòubian zǒu guòqù liǎng ge rén.",
+          "vn": "Phía sau có hai người đi qua."
+        },
+        {
+          "cn": "前面开过来很多车。",
+          "pinyin": "Qiánmiàn kāi guòlái hěn duō chē.",
+          "vn": "Phía trước có nhiều xe chạy tới."
+        },
+        {
+          "cn": "楼上下来了几个人。",
+          "pinyin": "Lóushàng xiàlái le jǐ ge rén.",
+          "vn": "Từ trên tầng có vài người đi xuống."
+        }
+      ]
+    },
+    {
+      "title": "紧缩复句\"……了……就……\" - Câu phức rút gọn \"……了……就……\"",
+      "explanation_vn": "Câu phức rút gọn \"……了……就……\" biểu thị hai hành động xảy ra kế tiếp ngay sau nhau. Nếu hành động thứ hai cũng đã hoàn thành thì cần thêm một \"了\" ở cuối câu. Cấu trúc cơ bản: Động từ1+了……就+Động từ2…… Công thức: ĐT1 + 了 + (tân ngữ) + 就 + ĐT2 → \"V1 xong là V2 ngay\"; nếu việc 2 cũng đã xảy ra thì thêm 了 ở cuối câu. Lưu ý: hai việc nối tiếp nhau rất nhanh; 了 thứ nhất đứng sau động từ hoặc bổ ngữ 完 và trước tân ngữ; mẫu này nhấn mạnh việc trước hoàn thành rồi mới đến việc sau, hai vế thường chung chủ ngữ.",
+      "examples": [
+        {
+          "cn": "你听完了音乐会就来我家吃饭。",
+          "pinyin": "Nǐ tīngwán le yīnyuèhuì jiù lái wǒ jiā chīfàn.",
+          "vn": "Bạn nghe xong buổi hòa nhạc thì đến nhà tôi ăn cơm."
+        },
+        {
+          "cn": "我吃了早饭就去学校了。",
+          "pinyin": "Wǒ chī le zǎofàn jiù qù xuéxiào le.",
+          "vn": "Tôi ăn sáng xong là đi học luôn."
+        },
+        {
+          "cn": "昨天我们下了课就回家了。",
+          "pinyin": "Zuótiān wǒmen xià le kè jiù huíjiā le.",
+          "vn": "Hôm qua chúng tôi tan học xong là về nhà luôn."
+        },
+        {
+          "cn": "明天他下了班就去看电影。",
+          "pinyin": "Míngtiān tā xià le bān jiù qù kàn diànyǐng.",
+          "vn": "Ngày mai tan làm là anh ấy đi xem phim."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "这个星期总是阴天，今天终于晴了。",
+          "pinyin": "Zhège xīngqī zǒngshì yīntiān, jīntiān zhōngyú qíng le."
+        },
+        {
+          "speaker": "李文",
+          "cn": "现在天气好得很！我们去爬山怎么样？",
+          "pinyin": "Xiànzài tiānqì hǎo de hěn! Wǒmen qù pá shān zěnmeyàng?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "好啊！又能锻炼身体，又能照好看的照片。",
+          "pinyin": "Hǎo a! Yòu néng duànliàn shēntǐ, yòu néng zhào hǎokàn de zhàopiàn."
+        },
+        {
+          "speaker": "李文",
+          "cn": "那我带点儿水和吃的，咱们现在就去？",
+          "pinyin": "Nà wǒ dài diǎnr shuǐ hé chī de, zánmen xiànzài jiù qù?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我回去穿上运动鞋，拿上大衣。要不要叫一雪姐一起去？",
+          "pinyin": "Wǒ huíqù chuānshàng yùndòngxié, náshàng dàyī. Yào bu yào jiào Yīxuě jiě yìqǐ qù?"
+        },
+        {
+          "speaker": "李文",
+          "cn": "好主意。给她打个电话吧。",
+          "pinyin": "Hǎo zhǔyi. Gěi tā dǎ ge diànhuà ba."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Tuần này cứ toàn trời âm u, hôm nay cuối cùng cũng nắng rồi.\nLý Văn: Thời tiết hôm nay đẹp lắm! Chúng ta đi leo núi thế nào?\nBạch Gia Nguyệt: Được đấy! Vừa rèn luyện sức khỏe, vừa chụp được ảnh đẹp.\nLý Văn: Vậy mình mang ít nước và đồ ăn, chúng ta đi luôn bây giờ nhé?\nBạch Gia Nguyệt: Mình về mặc giày thể thao, lấy áo khoác. Có nên gọi chị Nhất Tuyết đi cùng không?\nLý Văn: Ý hay đấy. Gọi điện cho chị ấy đi.",
+      "audio_dialogue": "5-1.mp3",
+      "audio_vocab": "5-2.mp3",
+      "questions": [
+        {
+          "q_cn": "今天天气怎么样？",
+          "q_vn": "Hôm nay thời tiết thế nào?",
+          "a_cn": "今天终于晴了，天气好得很。",
+          "a_vn": "Hôm nay cuối cùng cũng nắng rồi, thời tiết rất đẹp."
+        },
+        {
+          "q_cn": "他们打算去做什么？",
+          "q_vn": "Họ định đi làm gì?",
+          "a_cn": "他们打算去爬山，又能锻炼身体，又能照好看的照片。",
+          "a_vn": "Họ định đi leo núi, vừa rèn luyện sức khỏe, vừa chụp được ảnh đẹp."
+        },
+        {
+          "q_cn": "李文回去要拿什么？",
+          "q_vn": "Lý Văn về nhà lấy gì?",
+          "a_cn": "他回去穿上运动鞋，拿上大衣。",
+          "a_vn": "Anh ấy về mặc giày thể thao, lấy áo khoác."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "白家月",
+          "cn": "这些照片是谁给您照的？张张都非常好看。",
+          "pinyin": "Zhèxiē zhàopiàn shì shéi gěi nín zhào de? Zhāng zhāng dōu fēicháng hǎokàn."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "一飞。她对拍照一直很感兴趣，经常给我照相。",
+          "pinyin": "Yīfēi. Tā duì pāizhào yìzhí hěn gǎn xìngqù, jīngcháng gěi wǒ zhàoxiàng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "我喜欢您大笑的这张，看起来很漂亮。",
+          "pinyin": "Wǒ xǐhuan nín dàxiào de zhè zhāng, kànqǐlai hěn piàoliang."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我觉得这张有点儿难看，那时候我不知道她在给我照相。",
+          "pinyin": "Wǒ juéde zhè zhāng yǒudiǎnr nánkàn, nà shíhou wǒ bù zhīdào tā zài gěi wǒ zhàoxiàng."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "这样的照片才好看。我也喜欢拍照，爬山的时候我给您照几张照片吧。",
+          "pinyin": "Zhèyàng de zhàopiàn cái hǎokàn. Wǒ yě xǐhuan pāizhào, pá shān de shíhou wǒ gěi nín zhào jǐ zhāng zhàopiàn ba."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好，我可以比较一下你们两个谁的水平高。",
+          "pinyin": "Hǎo, wǒ kěyǐ bǐjiào yíxià nǐmen liǎng ge shéi de shuǐpíng gāo."
+        }
+      ],
+      "translation_vn": "Bạch Gia Nguyệt: Mấy tấm ảnh này ai chụp cho chị vậy? Tấm nào cũng đẹp cả.\nVương Nhất Tuyết: Nhất Phi đấy. Nó luôn rất hứng thú với việc chụp ảnh, thường xuyên chụp cho chị.\nBạch Gia Nguyệt: Em thích tấm chị cười lớn này, trông rất đẹp.\nVương Nhất Tuyết: Chị thấy tấm này hơi xấu, lúc đó chị không biết nó đang chụp mình.\nBạch Gia Nguyệt: Ảnh như vậy mới đẹp chứ. Em cũng thích chụp ảnh, lúc leo núi em chụp cho chị vài tấm nhé.\nVương Nhất Tuyết: Được, chị có thể so sánh xem ai trong hai đứa có trình độ cao hơn.",
+      "audio_dialogue": "5-3.mp3",
+      "audio_vocab": "5-4.mp3",
+      "questions": [
+        {
+          "q_cn": "一飞对什么很感兴趣？",
+          "q_vn": "Nhất Phi hứng thú với việc gì?",
+          "a_cn": "一飞对拍照一直很感兴趣，经常给王一雪照相。",
+          "a_vn": "Nhất Phi luôn rất hứng thú với việc chụp ảnh, thường xuyên chụp cho Vương Nhất Tuyết."
+        },
+        {
+          "q_cn": "王一雪为什么觉得大笑的那张照片有点儿难看？",
+          "q_vn": "Vì sao Vương Nhất Tuyết thấy tấm ảnh cười lớn đó có hơi xấu?",
+          "a_cn": "因为那时候她不知道一飞在给她照相。",
+          "a_vn": "Vì lúc đó chị không biết Nhất Phi đang chụp mình."
+        },
+        {
+          "q_cn": "白家月提议做什么？",
+          "q_vn": "Bạch Gia Nguyệt đề nghị làm gì?",
+          "a_cn": "她提议爬山的时候给王一雪照几张照片，跟一飞比一比水平。",
+          "a_vn": "Cô đề nghị lúc leo núi chụp cho Vương Nhất Tuyết vài tấm ảnh, để so sánh trình độ với Nhất Phi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "王一雪",
+          "cn": "家月，这里挺漂亮的，咱们在这里拍照吧。",
+          "pinyin": "Jiāyuè, zhèlǐ tǐng piàoliang de, zánmen zài zhèlǐ pāizhào ba."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "这边没有太阳，咱们去那边吧。",
+          "pinyin": "Zhè biān méiyǒu tàiyáng, zánmen qù nà biān ba."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "好。你觉得我站在这些树中间怎么样？",
+          "pinyin": "Hǎo. Nǐ juéde wǒ zhàn zài zhèxiē shù zhōngjiān zěnmeyàng?"
+        },
+        {
+          "speaker": "白家月",
+          "cn": "挺好的。等一下，后边走过去两个人。",
+          "pinyin": "Tǐng hǎo de. Děng yíxià, hòubian zǒu guòqù liǎng ge rén."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "我准备好了，你照的时候告诉我。",
+          "pinyin": "Wǒ zhǔnbèi hǎo le, nǐ zhào de shíhou gàosu wǒ."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "你不用看着我，想干什么都可以。",
+          "pinyin": "Nǐ búyòng kànzhe wǒ, xiǎng gàn shénme dōu kěyǐ."
+        },
+        {
+          "speaker": "王一雪",
+          "cn": "树上飞来了几只鸟，我就看它们吧。",
+          "pinyin": "Shù shàng fēilái le jǐ zhī niǎo, wǒ jiù kàn tāmen ba."
+        },
+        {
+          "speaker": "白家月",
+          "cn": "啊，手机没电了。",
+          "pinyin": "À, shǒujī méi diàn le."
+        }
+      ],
+      "translation_vn": "Vương Nhất Tuyết: Gia Nguyệt, chỗ này khá đẹp, chúng ta chụp ảnh ở đây đi.\nBạch Gia Nguyệt: Bên này không có nắng, chúng ta sang bên kia đi.\nVương Nhất Tuyết: Được. Em thấy chị đứng giữa mấy cây này thế nào?\nBạch Gia Nguyệt: Đẹp đấy. Đợi một chút, phía sau có hai người đi qua.\nVương Nhất Tuyết: Chị chuẩn bị xong rồi, lúc nào chụp thì nói chị nhé.\nBạch Gia Nguyệt: Chị không cần nhìn vào em, muốn làm gì cũng được.\nVương Nhất Tuyết: Trên cây có mấy con chim bay tới, chị ngắm chúng vậy.\nBạch Gia Nguyệt: A, điện thoại hết pin rồi.",
+      "audio_dialogue": "5-5.mp3",
+      "audio_vocab": "5-6.mp3",
+      "questions": [
+        {
+          "q_cn": "她们为什么要换地方拍照？",
+          "q_vn": "Vì sao họ phải đổi chỗ để chụp ảnh?",
+          "a_cn": "因为这边没有太阳，所以她们去那边拍照。",
+          "a_vn": "Vì bên này không có nắng nên họ sang bên kia chụp ảnh."
+        },
+        {
+          "q_cn": "拍照的时候白家月为什么要等一下？",
+          "q_vn": "Khi chụp ảnh vì sao Bạch Gia Nguyệt phải đợi một chút?",
+          "a_cn": "因为后边走过去两个人。",
+          "a_vn": "Vì phía sau có hai người đi qua."
+        },
+        {
+          "q_cn": "最后发生了什么事？",
+          "q_vn": "Cuối cùng xảy ra việc gì?",
+          "a_cn": "手机没电了。",
+          "a_vn": "Điện thoại hết pin rồi."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "家月，我收到了你的那封邮件，也看到了你给我照的照片，张张都很漂亮。我已经告诉了一飞，你的拍照水平比她高，她难过得很，哈哈。不知道你对中国的音乐有没有兴趣？我送你一张明天下午音乐会的门票。音乐会七点多结束，你听完了音乐会就来我家吃饭，尝尝我做的中国菜。你觉得怎么样？",
+          "pinyin": "Jiāyuè, wǒ shōudào le nǐ de nà fēng yóujiàn, yě kàndào le nǐ gěi wǒ zhào de zhàopiàn, zhāng zhāng dōu hěn piàoliang. Wǒ yǐjīng gàosu le Yīfēi, nǐ de pāizhào shuǐpíng bǐ tā gāo, tā nánguò de hěn, hāhā. Bù zhīdào nǐ duì Zhōngguó de yīnyuè yǒu méiyǒu xìngqù? Wǒ sòng nǐ yì zhāng míngtiān xiàwǔ yīnyuèhuì de ménpiào. Yīnyuèhuì qī diǎn duō jiéshù, nǐ tīngwán le yīnyuèhuì jiù lái wǒ jiā chīfàn, chángchang wǒ zuò de Zhōngguó cài. Nǐ juéde zěnmeyàng?"
+        }
+      ],
+      "translation_vn": "Gia Nguyệt ơi, chị đã nhận được bức thư điện tử đó của em rồi, cũng xem những tấm ảnh em chụp cho chị, tấm nào cũng đẹp. Chị đã nói cho Nhất Phi biết rồi, trình độ chụp ảnh của em cao hơn nó đấy, nó buồn lắm, haha. Không biết em có hứng thú với âm nhạc Trung Quốc không? Chị tặng em một vé buổi hòa nhạc chiều mai. Buổi hòa nhạc kết thúc hơn bảy giờ, em nghe xong hòa nhạc thì đến nhà chị ăn cơm, nếm thử món Trung Quốc chị nấu nhé. Em thấy thế nào?",
+      "audio_dialogue": "5-7.mp3",
+      "audio_vocab": "5-8.mp3",
+      "questions": [
+        {
+          "q_cn": "王一雪收到了白家月的什么东西？",
+          "q_vn": "Vương Nhất Tuyết nhận được gì từ Bạch Gia Nguyệt?",
+          "a_cn": "她收到了白家月的邮件和照片。",
+          "a_vn": "Chị nhận được bức thư điện tử và những tấm ảnh của Bạch Gia Nguyệt."
+        },
+        {
+          "q_cn": "一飞为什么难过？",
+          "q_vn": "Vì sao Nhất Phi buồn?",
+          "a_cn": "因为王一雪告诉她，白家月的拍照水平比她高。",
+          "a_vn": "Vì Vương Nhất Tuyết nói với cô rằng trình độ chụp ảnh của Bạch Gia Nguyệt cao hơn cô."
+        },
+        {
+          "q_cn": "王一雪送给白家月什么东西？",
+          "q_vn": "Vương Nhất Tuyết tặng Bạch Gia Nguyệt cái gì?",
+          "a_cn": "她送给白家月一张音乐会的门票。",
+          "a_vn": "Chị tặng Bạch Gia Nguyệt một vé buổi hòa nhạc."
+        }
+      ]
+    }
+  ]
+}

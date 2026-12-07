@@ -17,6 +17,7 @@ A fully localized Vietnamese study platform for the **New HSK Course 3.0** textb
 - **Daily streak tracker** — an animated flame badge that tracks consecutive days of study, shared across all levels.
 - **Per-level visual themes** — each level's color palette is drawn from its own textbook cover.
 - **Responsive, mobile-friendly UI** — works as a single-page app with hash-based routing, no build step required.
+- **Lazy-loaded lesson data** — each level only fetches a small manifest up front; a lesson's full vocabulary/grammar/texts load on demand when it's opened.
 
 ## Project Structure
 
@@ -26,8 +27,10 @@ A fully localized Vietnamese study platform for the **New HSK Course 3.0** textb
 ├── app.js                # Shared app logic (routing, flashcards, stroke practice, search, text rendering)
 ├── streak.js            # Daily streak tracker (shared across all pages)
 ├── hsk1/ … hsk4/
-│   ├── index.html        # Level-specific shell (loads data.js + app.js)
-│   ├── data.js            # Lessons: vocabulary, grammar, dialogues/passages, audio refs
+│   ├── index.html        # Level-specific shell (loads data/manifest.json + app.js)
+│   ├── data/
+│   │   ├── manifest.json  # Lesson metadata + vocab/grammar/text counts (loaded on page load)
+│   │   └── lessons/{id}.json # Full vocab/grammar/dialogues/passages for one lesson (fetched on demand)
 │   └── theme.css          # Level-specific color palette
 ├── Audio/HSK1/ … HSK4/   # Per-lesson dialogue & vocabulary audio clips
 └── assets/

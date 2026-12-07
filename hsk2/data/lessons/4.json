@@ -1,0 +1,665 @@
+{
+  "vocab": [
+    {
+      "hanzi": "过",
+      "pinyin": "guo",
+      "pos": "trợ.",
+      "vn": "đã từng",
+      "examples": [
+        {
+          "cn": "我去过中国。",
+          "pinyin": "Wǒ qùguo Zhōngguó.",
+          "vn": "Tôi đã từng đến Trung Quốc."
+        },
+        {
+          "cn": "你吃过中国菜吗？",
+          "pinyin": "Nǐ chīguo Zhōngguó cài ma?",
+          "vn": "Bạn đã từng ăn món Trung Quốc chưa?"
+        },
+        {
+          "cn": "她看过这部电影。",
+          "pinyin": "Tā kànguo zhè bù diànyǐng.",
+          "vn": "Cô ấy đã từng xem bộ phim này."
+        }
+      ]
+    },
+    {
+      "hanzi": "商场",
+      "pinyin": "shāngchǎng",
+      "pos": "dt.",
+      "vn": "trung tâm thương mại, khu mua sắm",
+      "examples": [
+        {
+          "cn": "我们周末去商场买东西吧。",
+          "pinyin": "Wǒmen zhōumò qù shāngchǎng mǎi dōngxi ba.",
+          "vn": "Cuối tuần chúng ta đi trung tâm thương mại mua đồ nhé."
+        },
+        {
+          "cn": "这个商场很大，东西也很多。",
+          "pinyin": "Zhège shāngchǎng hěn dà, dōngxi yě hěn duō.",
+          "vn": "Trung tâm thương mại này rất lớn, đồ cũng rất nhiều."
+        },
+        {
+          "cn": "商场里有很多卖衣服的地方。",
+          "pinyin": "Shāngchǎng lǐ yǒu hěn duō mài yīfu de dìfang.",
+          "vn": "Trong trung tâm thương mại có nhiều chỗ bán quần áo."
+        }
+      ]
+    },
+    {
+      "hanzi": "进去",
+      "pinyin": "jìnqù",
+      "pos": "đgt.",
+      "vn": "đi vào",
+      "examples": [
+        {
+          "cn": "门开着，我们进去吧。",
+          "pinyin": "Mén kāizhe, wǒmen jìnqù ba.",
+          "vn": "Cửa đang mở, chúng ta vào đi."
+        },
+        {
+          "cn": "他走进去看了看。",
+          "pinyin": "Tā zǒu jìnqù kànle kàn.",
+          "vn": "Anh ấy đi vào xem thử."
+        },
+        {
+          "cn": "里面太挤了，我不想进去。",
+          "pinyin": "Lǐmiàn tài jǐ le, wǒ bù xiǎng jìnqù.",
+          "vn": "Bên trong chật quá, tôi không muốn vào."
+        }
+      ]
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "pos": "lượng.",
+      "vn": "cái, chiếc (quần, váy...)",
+      "examples": [
+        {
+          "cn": "我想买一条裤子。",
+          "pinyin": "Wǒ xiǎng mǎi yì tiáo kùzi.",
+          "vn": "Tôi muốn mua một cái quần."
+        },
+        {
+          "cn": "这条裙子真漂亮。",
+          "pinyin": "Zhè tiáo qúnzi zhēn piàoliang.",
+          "vn": "Cái váy này thật đẹp."
+        },
+        {
+          "cn": "她有很多条裤子。",
+          "pinyin": "Tā yǒu hěn duō tiáo kùzi.",
+          "vn": "Cô ấy có rất nhiều cái quần."
+        }
+      ]
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "pos": "dt.",
+      "vn": "quần",
+      "examples": [
+        {
+          "cn": "这条裤子有点儿小。",
+          "pinyin": "Zhè tiáo kùzi yǒudiǎnr xiǎo.",
+          "vn": "Cái quần này hơi nhỏ."
+        },
+        {
+          "cn": "我想试试这条裤子。",
+          "pinyin": "Wǒ xiǎng shìshi zhè tiáo kùzi.",
+          "vn": "Tôi muốn thử cái quần này."
+        },
+        {
+          "cn": "他穿了一条黑色的裤子。",
+          "pinyin": "Tā chuānle yì tiáo hēisè de kùzi.",
+          "vn": "Anh ấy mặc một cái quần màu đen."
+        }
+      ]
+    },
+    {
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "pos": "dt.",
+      "vn": "màu trắng",
+      "examples": [
+        {
+          "cn": "我喜欢白色的衣服。",
+          "pinyin": "Wǒ xǐhuan báisè de yīfu.",
+          "vn": "Tôi thích quần áo màu trắng."
+        },
+        {
+          "cn": "这件衣服是白色的。",
+          "pinyin": "Zhè jiàn yīfu shì báisè de.",
+          "vn": "Cái áo này màu trắng."
+        },
+        {
+          "cn": "白色很好看，也很好搭配。",
+          "pinyin": "Báisè hěn hǎokàn, yě hěn hǎo dāpèi.",
+          "vn": "Màu trắng rất đẹp và cũng dễ phối đồ."
+        }
+      ]
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "pos": "liên.",
+      "vn": "bởi vì, vì",
+      "examples": [
+        {
+          "cn": "因为下雨，我们没去公园。",
+          "pinyin": "Yīnwèi xiàyǔ, wǒmen méi qù gōngyuán.",
+          "vn": "Vì trời mưa nên chúng tôi không đi công viên."
+        },
+        {
+          "cn": "我没来，因为我生病了。",
+          "pinyin": "Wǒ méi lái, yīnwèi wǒ shēngbìng le.",
+          "vn": "Tôi không đến, vì tôi bị ốm."
+        },
+        {
+          "cn": "因为太贵了，我没买。",
+          "pinyin": "Yīnwèi tài guì le, wǒ méi mǎi.",
+          "vn": "Vì quá đắt nên tôi đã không mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "pos": "đgt.",
+      "vn": "thử",
+      "examples": [
+        {
+          "cn": "我可以试试这条裤子吗？",
+          "pinyin": "Wǒ kěyǐ shìshi zhè tiáo kùzi ma?",
+          "vn": "Tôi có thể thử cái quần này không?"
+        },
+        {
+          "cn": "你试一下这个菜，很好吃。",
+          "pinyin": "Nǐ shì yíxià zhège cài, hěn hǎochī.",
+          "vn": "Bạn thử món này xem, rất ngon."
+        },
+        {
+          "cn": "我试了很多次都没成功。",
+          "pinyin": "Wǒ shìle hěn duō cì dōu méi chénggōng.",
+          "vn": "Tôi đã thử nhiều lần nhưng đều không thành công."
+        }
+      ]
+    },
+    {
+      "hanzi": "红色",
+      "pinyin": "hóngsè",
+      "pos": "dt.",
+      "vn": "màu đỏ",
+      "examples": [
+        {
+          "cn": "我想买一件红色的衣服。",
+          "pinyin": "Wǒ xiǎng mǎi yí jiàn hóngsè de yīfu.",
+          "vn": "Tôi muốn mua một cái áo màu đỏ."
+        },
+        {
+          "cn": "她的书包是红色的。",
+          "pinyin": "Tā de shūbāo shì hóngsè de.",
+          "vn": "Cặp sách của cô ấy màu đỏ."
+        },
+        {
+          "cn": "过年的时候大家喜欢穿红色。",
+          "pinyin": "Guònián de shíhou dàjiā xǐhuan chuān hóngsè.",
+          "vn": "Vào dịp Tết mọi người thích mặc màu đỏ."
+        }
+      ]
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "pos": "liên.",
+      "vn": "cho nên, nên",
+      "examples": [
+        {
+          "cn": "外面下雨了，所以我没出去。",
+          "pinyin": "Wàimiàn xiàyǔ le, suǒyǐ wǒ méi chūqù.",
+          "vn": "Bên ngoài trời mưa nên tôi đã không ra ngoài."
+        },
+        {
+          "cn": "他很忙，所以不能来。",
+          "pinyin": "Tā hěn máng, suǒyǐ bù néng lái.",
+          "vn": "Anh ấy rất bận nên không thể đến."
+        },
+        {
+          "cn": "这件衣服太小了，所以我没买。",
+          "pinyin": "Zhè jiàn yīfu tài xiǎo le, suǒyǐ wǒ méi mǎi.",
+          "vn": "Cái áo này quá nhỏ nên tôi đã không mua."
+        }
+      ]
+    },
+    {
+      "hanzi": "书包",
+      "pinyin": "shūbāo",
+      "pos": "dt.",
+      "vn": "cặp sách",
+      "examples": [
+        {
+          "cn": "我的书包里有很多书。",
+          "pinyin": "Wǒ de shūbāo lǐ yǒu hěn duō shū.",
+          "vn": "Trong cặp sách của tôi có nhiều sách."
+        },
+        {
+          "cn": "这个书包是新买的。",
+          "pinyin": "Zhège shūbāo shì xīn mǎi de.",
+          "vn": "Cái cặp sách này mới mua."
+        },
+        {
+          "cn": "他每天背着书包去上学。",
+          "pinyin": "Tā měitiān bēizhe shūbāo qù shàngxué.",
+          "vn": "Mỗi ngày cậu ấy đeo cặp sách đi học."
+        }
+      ]
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "pos": "đgt.",
+      "vn": "sang, đi sang",
+      "examples": [
+        {
+          "cn": "你过去帮他一下吧。",
+          "pinyin": "Nǐ guòqù bāng tā yíxià ba.",
+          "vn": "Bạn sang giúp cậu ấy một chút đi."
+        },
+        {
+          "cn": "我现在过去找你。",
+          "pinyin": "Wǒ xiànzài guòqù zhǎo nǐ.",
+          "vn": "Bây giờ tôi sang tìm bạn."
+        },
+        {
+          "cn": "他走过去跟老师说话。",
+          "pinyin": "Tā zǒu guòqù gēn lǎoshī shuōhuà.",
+          "vn": "Anh ấy đi sang nói chuyện với giáo viên."
+        }
+      ]
+    },
+    {
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "pos": "dt.",
+      "vn": "màu xanh lá cây",
+      "examples": [
+        {
+          "cn": "我喜欢绿色，因为它让人很舒服。",
+          "pinyin": "Wǒ xǐhuan lǜsè, yīnwèi tā ràng rén hěn shūfu.",
+          "vn": "Tôi thích màu xanh lá vì nó khiến người ta thấy dễ chịu."
+        },
+        {
+          "cn": "这条裙子是绿色的。",
+          "pinyin": "Zhè tiáo qúnzi shì lǜsè de.",
+          "vn": "Cái váy này màu xanh lá."
+        },
+        {
+          "cn": "公园里的树都是绿色的。",
+          "pinyin": "Gōngyuán lǐ de shù dōu shì lǜsè de.",
+          "vn": "Cây cối trong công viên đều màu xanh lá."
+        }
+      ]
+    },
+    {
+      "hanzi": "黑色",
+      "pinyin": "hēisè",
+      "pos": "dt.",
+      "vn": "màu đen",
+      "examples": [
+        {
+          "cn": "他喜欢穿黑色的衣服。",
+          "pinyin": "Tā xǐhuan chuān hēisè de yīfu.",
+          "vn": "Anh ấy thích mặc quần áo màu đen."
+        },
+        {
+          "cn": "这辆车是黑色的。",
+          "pinyin": "Zhè liàng chē shì hēisè de.",
+          "vn": "Chiếc xe này màu đen."
+        },
+        {
+          "cn": "我想买一条黑色的裤子。",
+          "pinyin": "Wǒ xiǎng mǎi yì tiáo hēisè de kùzi.",
+          "vn": "Tôi muốn mua một cái quần màu đen."
+        }
+      ]
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "pos": "phó.",
+      "vn": "càng, hơn",
+      "examples": [
+        {
+          "cn": "今天比昨天更冷。",
+          "pinyin": "Jīntiān bǐ zuótiān gèng lěng.",
+          "vn": "Hôm nay lạnh hơn hôm qua."
+        },
+        {
+          "cn": "这个比那个更好。",
+          "pinyin": "Zhège bǐ nàge gèng hǎo.",
+          "vn": "Cái này tốt hơn cái kia."
+        },
+        {
+          "cn": "她比以前更漂亮了。",
+          "pinyin": "Tā bǐ yǐqián gèng piàoliang le.",
+          "vn": "Cô ấy xinh hơn trước đây."
+        }
+      ]
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "pos": "dt.",
+      "vn": "màu sắc",
+      "examples": [
+        {
+          "cn": "你喜欢什么颜色？",
+          "pinyin": "Nǐ xǐhuan shénme yánsè?",
+          "vn": "Bạn thích màu gì?"
+        },
+        {
+          "cn": "这件衣服的颜色很好看。",
+          "pinyin": "Zhè jiàn yīfu de yánsè hěn hǎokàn.",
+          "vn": "Màu của chiếc áo này rất đẹp."
+        },
+        {
+          "cn": "这里有很多种颜色可以选。",
+          "pinyin": "Zhèlǐ yǒu hěn duō zhǒng yánsè kěyǐ xuǎn.",
+          "vn": "Ở đây có nhiều màu để lựa chọn."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "动态助词\"过\" - Trợ từ động thái \"过\"",
+      "explanation_vn": "Trợ từ động thái \"过\" đặt sau động từ, biểu thị động tác đã từng xảy ra trong quá khứ, không kéo dài đến hiện tại. Cấu trúc cơ bản: Chủ ngữ + động từ + 过 + tân ngữ. Hình thức phủ định là thêm \"没（有）\" trước động từ. Hình thức nghi vấn có 3 dạng: (1) cuối câu thêm \"吗\"; (2) cuối câu thêm \"没有\"; (3) động từ + 没 + động từ + 过. Phân biệt quan trọng: \"过\" (đã từng) khác \"了\" (đã xong, đã hoàn thành): 我去过北京 = từng đi Bắc Kinh (có thể đã về); 我去了北京 = đã đi Bắc Kinh (hành động đã diễn ra/hoàn thành). Phủ định của \"过\" dùng \"没\", không dùng \"不\", và vẫn giữ \"过\" (我没去过, không bỏ 过).",
+      "examples": [
+        {
+          "cn": "她去过中国。",
+          "pinyin": "Tā qùguo Zhōngguó.",
+          "vn": "Cô ấy đã từng đi Trung Quốc."
+        },
+        {
+          "cn": "我吃过饺子，很好吃。",
+          "pinyin": "Wǒ chīguo jiǎozi, hěn hǎochī.",
+          "vn": "Tôi từng ăn sủi cảo, rất ngon."
+        },
+        {
+          "cn": "她没去过中国。",
+          "pinyin": "Tā méi qùguo Zhōngguó.",
+          "vn": "Cô ấy chưa từng đi Trung Quốc."
+        },
+        {
+          "cn": "我们来过这家商场吗？",
+          "pinyin": "Wǒmen láiguo zhè jiā shāngchǎng ma?",
+          "vn": "Chúng ta đã từng đến trung tâm thương mại này chưa?"
+        },
+        {
+          "cn": "陈天中吃过饺子没有？",
+          "pinyin": "Chén Tiānzhōng chīguo jiǎozi méiyǒu?",
+          "vn": "Trần Thiên Trung đã từng ăn sủi cảo chưa?"
+        },
+        {
+          "cn": "你看没看过那个电影？",
+          "pinyin": "Nǐ kàn méi kànguo nàge diànyǐng?",
+          "vn": "Bạn đã xem bộ phim đó chưa?"
+        }
+      ]
+    },
+    {
+      "title": "因果复句\"因为……，所以……\" - Câu ghép nhân quả \"因为……，所以……\"",
+      "explanation_vn": "Câu ghép nguyên nhân kết quả được tạo thành bởi cấu trúc \"因为……所以……\". \"因为\" và \"所以\" có thể sử dụng thành đôi, cũng có thể chỉ dùng một trong hai từ này. Lưu ý về vị trí: \"所以\" luôn đứng ở đầu vế sau, ngay trước chủ ngữ của vế đó. Khi hỏi lý do dùng \"为什么\", khi trả lời thường dùng \"因为\".",
+      "examples": [
+        {
+          "cn": "就是因为没穿过，所以要试试啊！",
+          "pinyin": "Jiùshì yīnwèi méi chuānguo, suǒyǐ yào shìshi a!",
+          "vn": "Chính vì chưa mặc bao giờ nên mới phải thử chứ!"
+        },
+        {
+          "cn": "因为我生病了，今天没去上班。",
+          "pinyin": "Yīnwèi wǒ shēngbìng le, jīntiān méi qù shàngbān.",
+          "vn": "Vì tôi bị ốm nên hôm nay không đi làm."
+        },
+        {
+          "cn": "我没去过他家，所以让他来车站接我。",
+          "pinyin": "Wǒ méi qùguo tā jiā, suǒyǐ ràng tā lái chēzhàn jiē wǒ.",
+          "vn": "Tôi chưa đến nhà anh ấy bao giờ, nên bảo anh ấy ra đón tôi ở bến xe."
+        }
+      ]
+    },
+    {
+      "title": "\"的\"字短语 - Cụm từ chứa \"的\"",
+      "explanation_vn": "Trợ từ kết cấu \"的\" đặt sau danh từ, đại từ, động từ, tính từ... tạo thành cụm từ chứa \"的\", cụm từ này sẽ tương đương với một cụm danh từ. Lưu ý: dùng \"的\" khi người nghe đã biết rõ đang nói về vật/người gì, để tránh phải lặp lại danh từ (这个面包是爸爸买的，妈妈买的在那儿 = tránh lặp lại \"面包\"). Cụm \"...的\" có thể làm chủ ngữ, tân ngữ như một danh từ bình thường, và có thể đứng sau \"是\" (这本书是我的).",
+      "examples": [
+        {
+          "cn": "红色的、绿色的、黑色的，你想买哪个？（=红色的书包、绿色的书包、黑色的书包）",
+          "pinyin": "Hóngsè de, lǜsè de, hēisè de, nǐ xiǎng mǎi nǎge? (= Hóngsè de shūbāo, lǜsè de shūbāo, hēisè de shūbāo)",
+          "vn": "Cái màu đỏ, cái màu xanh lá, cái màu đen, bạn muốn mua cái nào?"
+        },
+        {
+          "cn": "这个面包是爸爸买的，妈妈买的在那儿。（=买的面包）",
+          "pinyin": "Zhège miànbāo shì bàba mǎi de, māma mǎi de zài nàr. (= mǎi de miànbāo)",
+          "vn": "Cái bánh mì này bố mua, cái mẹ mua ở đằng kia."
+        },
+        {
+          "cn": "这件衣服太贵了，还是那件便宜的吧。（=便宜的衣服）",
+          "pinyin": "Zhè jiàn yīfu tài guì le, háishi nà jiàn piányi de ba. (= piányi de yīfu)",
+          "vn": "Cái áo này đắt quá, thôi mua cái rẻ kia thì hơn."
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "label": "Bài khóa 1",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "妈妈，我们来过这家商场吗？",
+          "pinyin": "Māma, wǒmen láiguo zhè jiā shāngchǎng ma?"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "没来过，这是新开的。",
+          "pinyin": "Méi láiguo, zhè shì xīn kāi de."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "我们进去看看吧。",
+          "pinyin": "Wǒmen jìnqù kànkan ba."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "好啊！你想买点儿什么？",
+          "pinyin": "Hǎo a! Nǐ xiǎng mǎi diǎnr shénme?"
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "我想买条裤子。",
+          "pinyin": "Wǒ xiǎng mǎi tiáo kùzi."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "没问题。",
+          "pinyin": "Méi wèntí."
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Mẹ ơi, chúng ta đã từng đến trung tâm mua sắm này chưa?\nVương Nhất Tuyết: Chưa con ạ, đây là trung tâm mua sắm mới mở.\nLưu Tiểu Tuyết: Chúng ta đi vào xem một chút nhé.\nVương Nhất Tuyết: Được thôi. Con muốn mua chút gì không?\nLưu Tiểu Tuyết: Con muốn mua chiếc quần.\nVương Nhất Tuyết: Được nhé.",
+      "audio_dialogue": "4-1 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "4-2.mp3",
+      "questions": [
+        {
+          "q_cn": "刘小雪和妈妈以前来过这家商场吗？",
+          "q_vn": "Lưu Tiểu Tuyết và mẹ đã từng đến trung tâm mua sắm này chưa?",
+          "a_cn": "没来过，这是新开的商场。",
+          "a_vn": "Chưa từng đến, đây là trung tâm mua sắm mới mở."
+        },
+        {
+          "q_cn": "刘小雪想买什么？",
+          "q_vn": "Lưu Tiểu Tuyết muốn mua gì?",
+          "a_cn": "她想买一条裤子。",
+          "a_vn": "Cô ấy muốn mua một chiếc quần."
+        },
+        {
+          "q_cn": "妈妈同意小雪买东西吗？",
+          "q_vn": "Mẹ có đồng ý cho Tiểu Tuyết mua đồ không?",
+          "a_cn": "同意，妈妈说没问题。",
+          "a_vn": "Đồng ý, mẹ nói không có vấn đề gì."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 2",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "妈妈，我想买这条白色的裤子。",
+          "pinyin": "Māma, wǒ xiǎng mǎi zhè tiáo báisè de kùzi."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "你有很多白色的衣服，为什么还买白色的？",
+          "pinyin": "Nǐ yǒu hěn duō báisè de yīfu, wèishénme hái mǎi báisè de?"
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "因为我喜欢白色啊！",
+          "pinyin": "Yīnwèi wǒ xǐhuan báisè a!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "我觉得这条白色的不太好看，你试试那条红色的吧。",
+          "pinyin": "Wǒ juéde zhè tiáo báisè de bú tài hǎokàn, nǐ shìshi nà tiáo hóngsè de ba."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "我没穿过红色的，红色的好看吗？",
+          "pinyin": "Wǒ méi chuānguo hóngsè de, hóngsè de hǎokàn ma?"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "就是因为没穿过，所以要试试啊！",
+          "pinyin": "Jiù shì yīnwèi méi chuānguo, suǒyǐ yào shìshi a!"
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Mẹ ơi, con muốn mua chiếc quần màu trắng này.\nVương Nhất Tuyết: Con đã có rất nhiều quần áo màu trắng rồi, sao vẫn còn mua màu trắng nữa?\nLưu Tiểu Tuyết: Vì con thích màu trắng ạ.\nVương Nhất Tuyết: Mẹ thấy chiếc quần màu trắng này không đẹp lắm, con thử chiếc màu đỏ kia xem sao.\nLưu Tiểu Tuyết: Con chưa từng mặc quần màu đỏ, quần màu đỏ có đẹp không mẹ?\nVương Nhất Tuyết: Chính là vì chưa từng mặc nên cần phải thử xem.",
+      "audio_dialogue": "4-3.mp3",
+      "audio_vocab": "4-4 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "小雪想买哪种颜色的裤子？",
+          "q_vn": "Tiểu Tuyết muốn mua quần màu gì?",
+          "a_cn": "她想买白色的裤子。",
+          "a_vn": "Cô ấy muốn mua chiếc quần màu trắng."
+        },
+        {
+          "q_cn": "妈妈为什么让小雪试试红色的裤子？",
+          "q_vn": "Vì sao mẹ bảo Tiểu Tuyết thử chiếc quần màu đỏ?",
+          "a_cn": "因为妈妈觉得白色的不太好看，而且小雪没穿过红色的，所以要试试。",
+          "a_vn": "Vì mẹ thấy quần màu trắng không đẹp lắm, và vì Tiểu Tuyết chưa từng mặc màu đỏ nên cần thử xem."
+        },
+        {
+          "q_cn": "小雪为什么还想买白色的衣服？",
+          "q_vn": "Vì sao Tiểu Tuyết vẫn muốn mua đồ màu trắng?",
+          "a_cn": "因为她喜欢白色。",
+          "a_vn": "Vì cô ấy thích màu trắng."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 3",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "妈妈，我想买个新书包。",
+          "pinyin": "Māma, wǒ xiǎng mǎi gè xīn shūbāo."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "好，那边卖书包，我们过去看看吧。",
+          "pinyin": "Hǎo, nàbian mài shūbāo, wǒmen guòqù kànkan ba."
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "这么多漂亮的书包！",
+          "pinyin": "Zhème duō piàoliang de shūbāo!"
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "红色的、绿色的、黑色的，你想要哪个？",
+          "pinyin": "Hóngsè de, lǜsè de, hēisè de, nǐ xiǎng yào nǎge?"
+        },
+        {
+          "speaker": "刘小雪 (Lưu Tiểu Tuyết)",
+          "cn": "绿色的吧。",
+          "pinyin": "Lǜsè de ba."
+        },
+        {
+          "speaker": "王一雪 (Vương Nhất Tuyết)",
+          "cn": "不错，我也觉得绿色的更好看。",
+          "pinyin": "Búcuò, wǒ yě juéde lǜsè de gèng hǎokàn."
+        }
+      ],
+      "translation_vn": "Lưu Tiểu Tuyết: Mẹ ơi, con muốn mua cặp sách mới ạ.\nVương Nhất Tuyết: Được, đằng kia có bán cặp sách, chúng ta sang đó xem thử nhé.\nLưu Tiểu Tuyết: Bao nhiêu là cặp sách đẹp!\nVương Nhất Tuyết: Cái màu đỏ, cái màu xanh lá cây, cái màu đen, con muốn cái nào?\nLưu Tiểu Tuyết: Cái màu xanh lá cây ạ.\nVương Nhất Tuyết: Đẹp đấy, mẹ cũng thấy cặp sách màu xanh lá cây đẹp hơn.",
+      "audio_dialogue": "4-5 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "4-6 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "小雪想买什么新东西？",
+          "q_vn": "Tiểu Tuyết muốn mua đồ mới gì?",
+          "a_cn": "她想买个新书包。",
+          "a_vn": "Cô ấy muốn mua một cặp sách mới."
+        },
+        {
+          "q_cn": "商场里有哪几种颜色的书包？",
+          "q_vn": "Trong trung tâm mua sắm có những màu cặp sách nào?",
+          "a_cn": "有红色的、绿色的、黑色的书包。",
+          "a_vn": "Có cặp sách màu đỏ, màu xanh lá cây và màu đen."
+        },
+        {
+          "q_cn": "小雪最后选了哪个颜色的书包？",
+          "q_vn": "Cuối cùng Tiểu Tuyết chọn cặp sách màu gì?",
+          "a_cn": "她选了绿色的书包，妈妈也觉得绿色的更好看。",
+          "a_vn": "Cô ấy chọn cặp sách màu xanh lá cây, mẹ cũng thấy màu xanh lá cây đẹp hơn."
+        }
+      ]
+    },
+    {
+      "label": "Bài khóa 4",
+      "type": "passage",
+      "lines": [
+        {
+          "speaker": "",
+          "cn": "我和妈妈去了一家商场。因为是新开的，所以这几天东西很便宜。商场里的衣服颜色很多。我没穿过红色的裤子，妈妈让我试了试，我觉得我穿红色的也很好看。",
+          "pinyin": "Wǒ hé māma qùle yì jiā shāngchǎng. Yīnwèi shì xīn kāi de, suǒyǐ zhè jǐ tiān dōngxi hěn piányi. Shāngchǎng lǐ de yīfu yánsè hěn duō. Wǒ méi chuānguo hóngsè de kùzi, māma ràng wǒ shìle shì, wǒ juéde wǒ chuān hóngsè de yě hěn hǎokàn."
+        }
+      ],
+      "translation_vn": "Mình đã đi đến một trung tâm thương mại với mẹ. Vì trung tâm thương mại vừa mới khai trương, nên mấy hôm nay đồ rất rẻ. Quần áo trong trung tâm thương mại có rất nhiều màu sắc. Mình chưa từng mặc quần màu đỏ, mẹ đã bảo mình thử xem, mình nghĩ mình mặc quần màu đỏ cũng rất đẹp.",
+      "audio_dialogue": "4-7 @xitoytili_luoluodafang.mp3",
+      "audio_vocab": "4-8 @xitoytili_luoluodafang.mp3",
+      "questions": [
+        {
+          "q_cn": "\"我\"和妈妈去商场的原因是什么？",
+          "q_vn": "Vì sao \"tôi\" và mẹ đi đến trung tâm thương mại?",
+          "a_cn": "因为商场是新开的，这几天东西很便宜。",
+          "a_vn": "Vì trung tâm thương mại mới khai trương, mấy hôm nay đồ rất rẻ."
+        },
+        {
+          "q_cn": "\"我\"以前穿过红色的裤子吗？",
+          "q_vn": "\"Tôi\" đã từng mặc quần màu đỏ chưa?",
+          "a_cn": "没穿过，妈妈让我试了试。",
+          "a_vn": "Chưa từng mặc, mẹ đã bảo tôi thử."
+        },
+        {
+          "q_cn": "\"我\"试穿红色裤子后感觉怎么样？",
+          "q_vn": "Sau khi thử mặc quần màu đỏ, \"tôi\" cảm thấy thế nào?",
+          "a_cn": "我觉得自己穿红色的也很好看。",
+          "a_vn": "Tôi thấy mình mặc màu đỏ cũng rất đẹp."
+        }
+      ]
+    }
+  ]
+}
