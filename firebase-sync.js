@@ -1,7 +1,16 @@
 /* Đăng nhập Google + đồng bộ dữ liệu học (từ đã thuộc, streak) lên Firestore.
    Nếu không đăng nhập, hoặc Firebase không tải được, mọi thứ vẫn hoạt động
    bình thường qua localStorage như trước — tính năng này chỉ bổ sung, không
-   thay thế. Dùng chung cho mọi trang (trang chọn cấp độ + từng trang HSK1-4). */
+   thay thế. Dùng chung cho mọi trang (trang chọn cấp độ + từng trang HSK1-4).
+
+   Không gộp (merge) dữ liệu local với dữ liệu trên Firestore, vì mỗi trình
+   duyệt/thiết bị có thể có dữ liệu khác nhau và việc gộp sẽ cho kết quả khó
+   đoán. Quy tắc đơn giản: tài khoản chưa từng đăng nhập (chưa có document)
+   = coi như người dùng mới, dữ liệu local trên máy này bị bỏ qua, bắt đầu từ
+   rỗng; tài khoản đã có dữ liệu trên Firestore thì đọc thẳng từ đó, GHI ĐÈ
+   toàn bộ lên local (Firestore luôn là nguồn dữ liệu đúng một khi đã đăng
+   nhập). Sau đó, mọi thay đổi local (học thêm từ, streak) được đẩy lên
+   Firestore để lần đăng nhập/thiết bị sau đọc được. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
@@ -35,15 +44,8 @@ function writeLocal(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* storage unavailable */ }
 }
 
-function mergeKnownMap(a, b) {
-  if (!a && !b) return undefined;
-  return Object.assign({}, a || {}, b || {});
-}
-function mergeStreak(a, b) {
-  if (!a) return b || null;
-  if (!b) return a;
-  if (a.lastDate === b.lastDate) return { count: Math.max(a.count, b.count), lastDate: a.lastDate };
-  return a.lastDate > b.lastDate ? a : b;
+function removeLocal(key) {
+  try { localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
 }
 
 function collectLocalData() {
@@ -52,9 +54,21 @@ function collectLocalData() {
   return { known, streak: readLocal(STREAK_KEY) };
 }
 
-function applyData(data) {
-  Object.keys(data.known || {}).forEach((k) => writeLocal(k, data.known[k]));
-  if (data.streak) writeLocal(STREAK_KEY, data.streak);
+// Ghi đè toàn bộ local bằng dữ liệu cloud (không gộp): mỗi known-key không
+// có trên cloud sẽ bị xoá khỏi local, không giữ lại dữ liệu cũ trên máy này.
+function applyCloudData(cloud) {
+  const known = cloud.known || {};
+  KNOWN_KEYS.forEach((k) => {
+    if (known[k]) writeLocal(k, known[k]);
+    else removeLocal(k);
+  });
+  if (cloud.streak) writeLocal(STREAK_KEY, cloud.streak);
+  else removeLocal(STREAK_KEY);
+}
+
+function clearLocalData() {
+  KNOWN_KEYS.forEach(removeLocal);
+  removeLocal(STREAK_KEY);
 }
 
 let currentUser = null;
@@ -85,34 +99,40 @@ localStorage.setItem = function (key, value) {
   }
 };
 
-async function pullAndMergeFromCloud(uid) {
+async function syncFromCloud(uid) {
   const ref = doc(db, "users", uid);
-  let cloud = {};
+  let snap;
   try {
-    const snap = await getDoc(ref);
-    if (snap.exists()) cloud = snap.data();
+    snap = await getDoc(ref);
   } catch (e) {
     console.warn("Không tải được dữ liệu từ Firestore:", e);
     return;
   }
-  const local = collectLocalData();
-  const mergedKnown = {};
-  KNOWN_KEYS.forEach((k) => {
-    const merged = mergeKnownMap((cloud.known || {})[k], local.known[k]);
-    if (merged) mergedKnown[k] = merged;
-  });
-  const mergedStreak = mergeStreak(cloud.streak, local.streak);
-  const changed = JSON.stringify(mergedKnown) !== JSON.stringify(local.known)
-    || JSON.stringify(mergedStreak) !== JSON.stringify(local.streak);
-  applyData({ known: mergedKnown, streak: mergedStreak });
-  try {
-    await setDoc(ref, { known: mergedKnown, streak: mergedStreak, updatedAt: Date.now() }, { merge: true });
-  } catch (e) {
-    console.warn("Không ghi được dữ liệu gộp lên Firestore:", e);
+
+  const before = collectLocalData();
+  let after;
+
+  if (snap.exists()) {
+    // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local.
+    const cloud = snap.data();
+    applyCloudData(cloud);
+    after = { known: cloud.known || {}, streak: cloud.streak || null };
+  } else {
+    // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
+    // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
+    clearLocalData();
+    after = { known: {}, streak: null };
+    try {
+      await setDoc(ref, { known: {}, streak: null, updatedAt: Date.now() });
+    } catch (e) {
+      console.warn("Không khởi tạo được dữ liệu trên Firestore:", e);
+    }
   }
-  // Chỉ tải lại trang khi dữ liệu gộp thực sự khác dữ liệu đang hiển thị
-  // (vd. vừa đăng nhập trên thiết bị mới, hoặc có cập nhật từ thiết bị khác).
-  // Tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
+
+  // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đăng
+  // nhập — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
+  const changed = JSON.stringify(after.known) !== JSON.stringify(before.known)
+    || JSON.stringify(after.streak) !== JSON.stringify(before.streak);
   if (changed) window.location.reload();
 }
 
@@ -150,5 +170,5 @@ onAuthStateChanged(auth, (user) => {
   const isNewLogin = !currentUser && user;
   currentUser = user;
   renderAuthUI(user);
-  if (isNewLogin) pullAndMergeFromCloud(user.uid);
+  if (isNewLogin) syncFromCloud(user.uid);
 });
