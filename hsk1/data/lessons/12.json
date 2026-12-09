@@ -772,20 +772,20 @@
       "audio_vocab": "12-6.mp3",
       "questions": [
         {
-          "q_cn": "杨同乐觉得自己怎么样？",
-          "q_vn": "Dương Đồng Lạc thấy mình thế nào?",
+          "q_cn": "杨同乐觉得怎么样？",
+          "q_vn": "Dương Đồng Lạc thấy thế nào?",
           "a_cn": "他觉得很冷，他病了。",
           "a_vn": "Anh ấy thấy lạnh lắm, anh ấy bị ốm."
         },
         {
-          "q_cn": "医生让杨同乐今天做什么？",
-          "q_vn": "Bác sĩ bảo Dương Đồng Lạc hôm nay làm gì?",
-          "a_cn": "医生让他吃一点儿药，休息半天。",
-          "a_vn": "Bác sĩ bảo anh ấy uống một ít thuốc, nghỉ nửa ngày."
+          "q_cn": "医生说杨同乐今天要做什么？",
+          "q_vn": "Bác sĩ nói Dương Đồng Lạc hôm nay phải làm gì?",
+          "a_cn": "医生说他要吃一点儿药，休息半天。",
+          "a_vn": "Bác sĩ nói anh ấy phải uống một ít thuốc, nghỉ nửa ngày."
         },
         {
-          "q_cn": "医生让杨同乐回家后做什么？",
-          "q_vn": "Bác sĩ bảo Dương Đồng Lạc về nhà rồi làm gì?",
+          "q_cn": "医生说杨同乐回家后要做什么？",
+          "q_vn": "Bác sĩ nói Dương Đồng Lạc về nhà rồi phải làm gì?",
           "a_cn": "回家后再喝些热水。",
           "a_vn": "Về nhà rồi uống thêm ít nước ấm."
         }

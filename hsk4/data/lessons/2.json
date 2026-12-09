@@ -117,23 +117,23 @@
     },
     {
       "hanzi": "嗯",
-      "pinyin": "ng",
+      "pinyin": "en",
       "pos": "ct.",
       "vn": "ừ, vâng",
       "examples": [
         {
           "cn": "嗯，我知道了。",
-          "pinyin": "Ng, wǒ zhīdào le.",
+          "pinyin": "En, wǒ zhīdào le.",
           "vn": "Ừ, tôi biết rồi."
         },
         {
           "cn": "嗯，这个主意不错。",
-          "pinyin": "Ng, zhège zhǔyi búcuò.",
+          "pinyin": "En, zhège zhǔyi búcuò.",
           "vn": "Ừ, ý kiến này không tệ."
         },
         {
           "cn": "嗯……让我再想想。",
-          "pinyin": "Ng……ràng wǒ zài xiǎngxiang.",
+          "pinyin": "En……ràng wǒ zài xiǎngxiang.",
           "vn": "Ừm... để tôi nghĩ thêm chút nữa."
         }
       ]
@@ -981,8 +981,8 @@
           "a_vn": "Căn nhà đã dọn dẹp xong, nếu muốn thuê thì hôm nay có thể dọn vào ở ngay."
         },
         {
-          "q_cn": "这个小区在生活方面有什么优势？",
-          "q_vn": "Khu nhà này có ưu điểm gì về mặt sinh hoạt?",
+          "q_cn": "这个小区在生活方面有什么好处？",
+          "q_vn": "Khu nhà này có điểm tốt gì về mặt sinh hoạt?",
           "a_cn": "这个小区离地铁站很近，离学校也不远，生活上很方便。",
           "a_vn": "Khu nhà này gần ga tàu điện ngầm, cũng không xa trường học, sinh hoạt rất tiện lợi."
         }
@@ -1034,10 +1034,10 @@
           "a_vn": "Cô lo rằng cuối tuần những người trẻ mới tốt nghiệp đó có thể chơi đến khuya, sẽ ảnh hưởng đến việc nghỉ ngơi của Bạch Gia Nguyệt."
         },
         {
-          "q_cn": "白家月对这个问题是什么态度？",
-          "q_vn": "Bạch Gia Nguyệt có thái độ như thế nào đối với vấn đề này?",
-          "a_cn": "她并不担心，反而觉得没关系，还想借机多认识一些朋友，和他们一起玩。",
-          "a_vn": "Cô không lo lắng, ngược lại cảm thấy không sao, còn muốn nhân cơ hội quen thêm bạn bè và chơi cùng họ."
+          "q_cn": "白家月对这个问题怎么看？",
+          "q_vn": "Bạch Gia Nguyệt nhìn nhận vấn đề này như thế nào?",
+          "a_cn": "她不但不担心，还觉得没关系，还想借机多认识一些朋友，和他们一起玩。",
+          "a_vn": "Cô không những không lo lắng, mà còn cảm thấy không sao, còn muốn nhân cơ hội quen thêm bạn bè và chơi cùng họ."
         },
         {
           "q_cn": "白家月最后决定租这个房子，主要原因有哪些？",
@@ -1110,8 +1110,8 @@
         {
           "q_cn": "为什么很多刚工作的年轻人一开始选择租房而不是买房？",
           "q_vn": "Vì sao nhiều bạn trẻ mới đi làm ban đầu lại chọn thuê nhà chứ không mua nhà?",
-          "a_cn": "因为他们工资还不太高，所以一开始都选择租房，工作几年后才会考虑买房。",
-          "a_vn": "Vì mức lương của họ chưa cao lắm, nên ban đầu đều chọn thuê nhà, sau khi đi làm vài năm mới xem xét mua nhà."
+          "a_cn": "因为他们工资还不太高，所以一开始都选择租房，工作几年后才会想买房。",
+          "a_vn": "Vì mức lương của họ chưa cao lắm, nên ban đầu đều chọn thuê nhà, sau khi đi làm vài năm mới muốn mua nhà."
         }
       ]
     }

@@ -777,7 +777,7 @@
           "a_vn": "Không có phương pháp gì đặc biệt, chỉ là nghe giảng chăm chú, ghi chép cẩn thận."
         },
         {
-          "q_cn": "刘小雪把什么内容记在本子上？",
+          "q_cn": "刘小雪把什么记在本子上？",
           "q_vn": "Lưu Tiểu Tuyết ghi nội dung gì vào vở?",
           "a_cn": "她把老师写在黑板上的重要题都记在本子上。",
           "a_vn": "Cô ghi lại những bài quan trọng mà thầy cô viết trên bảng vào vở."
@@ -841,13 +841,13 @@
           "a_vn": "Thi khá tệ, vì không đọc kỹ yêu cầu nên làm sai mấy câu."
         },
         {
-          "q_cn": "小雪建议同学先复习什么科目？",
-          "q_vn": "Tiểu Tuyết đề nghị bạn học nên ôn môn gì trước?",
-          "a_cn": "她建议先复习外语。",
+          "q_cn": "小雪说先复习哪门课？",
+          "q_vn": "Tiểu Tuyết nói nên ôn môn gì trước?",
+          "a_cn": "她说先复习外语。",
           "a_vn": "Cô đề nghị nên ôn ngoại ngữ trước."
         },
         {
-          "q_cn": "最后他们决定怎么解决外语作业的问题？",
+          "q_cn": "外语作业的问题，他们最后决定怎么做？",
           "q_vn": "Cuối cùng họ quyết định giải quyết vấn đề bài tập ngoại ngữ như thế nào?",
           "a_cn": "他们决定一起去办公室问李老师。",
           "a_vn": "Họ quyết định cùng đến văn phòng hỏi cô Lý."
@@ -910,7 +910,7 @@
           "a_vn": "Là đoạn hội thoại ở trang 5."
         },
         {
-          "q_cn": "李老师怎么帮学生解决问题？",
+          "q_cn": "李老师怎么帮助学生？",
           "q_vn": "Cô Lý giúp học sinh giải quyết vấn đề như thế nào?",
           "a_cn": "她把课上讲过的这几句话再给学生们讲了一遍。",
           "a_vn": "Cô giảng lại một lần nữa những câu đã giảng trên lớp cho học sinh."

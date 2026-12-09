@@ -322,10 +322,10 @@
       "audio_vocab": "1-2.mp3",
       "questions": [
         {
-          "q_cn": "谁说“你好”？",
-          "q_vn": "Ai nói \"xin chào\"?",
-          "a_cn": "王老师和AI小语说“你好”。",
-          "a_vn": "Cô Vương và AI Tiểu Ngữ nói \"xin chào\"."
+          "q_cn": "王老师和小语都好吗？",
+          "q_vn": "Cô Vương và Tiểu Ngữ đều khỏe chứ?",
+          "a_cn": "是，王老师和小语都很好。",
+          "a_vn": "Vâng, cả hai đều rất khỏe."
         },
         {
           "q_cn": "王老师是老师吗？",
@@ -334,10 +334,10 @@
           "a_vn": "Đúng, cô Vương là giáo viên."
         },
         {
-          "q_cn": "AI小语跟谁打招呼？",
-          "q_vn": "AI Tiểu Ngữ chào ai?",
-          "a_cn": "AI小语跟王老师打招呼。",
-          "a_vn": "AI Tiểu Ngữ chào cô Vương."
+          "q_cn": "小语是王老师吗？",
+          "q_vn": "Tiểu Ngữ là cô Vương phải không?",
+          "a_cn": "不是，小语不是王老师。",
+          "a_vn": "Không phải, Tiểu Ngữ không phải là cô Vương."
         }
       ]
     },
@@ -371,22 +371,22 @@
       "audio_vocab": "1-4.mp3",
       "questions": [
         {
-          "q_cn": "王老师跟谁打招呼？",
-          "q_vn": "Cô Vương chào ai?",
-          "a_cn": "王老师跟大家打招呼。",
-          "a_vn": "Cô Vương chào mọi người (cả lớp)."
+          "q_cn": "大家都是学生吗？",
+          "q_vn": "Mọi người đều là học sinh phải không?",
+          "a_cn": "不是，王老师不是学生，白家月、安妮和陈天中都是学生。",
+          "a_vn": "Không, cô Vương không phải học sinh; Bạch Gia Nguyệt, Annie và Trần Thiên Trung đều là học sinh."
         },
         {
-          "q_cn": "谁说“老师，您好！”？",
-          "q_vn": "Ai nói \"Chào cô ạ!\"?",
-          "a_cn": "白家月、安妮和陈天中说“老师，您好！”。",
-          "a_vn": "Bạch Gia Nguyệt, Annie và Trần Thiên Trung nói \"Chào cô ạ!\"."
+          "q_cn": "白家月、安妮和陈天中都好吗？",
+          "q_vn": "Bạch Gia Nguyệt, Annie và Trần Thiên Trung đều khỏe chứ?",
+          "a_cn": "是，白家月、安妮和陈天中都很好。",
+          "a_vn": "Vâng, cả ba đều rất khỏe."
         },
         {
-          "q_cn": "小语说“你们好”吗？",
-          "q_vn": "Tiểu Ngữ có nói \"chào các bạn\" không?",
-          "a_cn": "是，小语说“你们好”。",
-          "a_vn": "Có, Tiểu Ngữ nói \"chào các bạn\"."
+          "q_cn": "小语跟白家月、安妮和陈天中都好吗？",
+          "q_vn": "Tiểu Ngữ và Bạch Gia Nguyệt, Annie, Trần Thiên Trung đều khỏe chứ?",
+          "a_cn": "是，小语跟白家月、安妮和陈天中都很好。",
+          "a_vn": "Vâng, tất cả đều khỏe."
         }
       ]
     },
@@ -420,22 +420,22 @@
       "audio_vocab": "1-6.mp3",
       "questions": [
         {
-          "q_cn": "谁说“谢谢”？",
-          "q_vn": "Ai nói \"cảm ơn\"?",
-          "a_cn": "同学们说“谢谢”。",
-          "a_vn": "Các bạn học sinh nói \"cảm ơn\"."
+          "q_cn": "白家月、安妮和陈天中：“谢谢！”，对不对？",
+          "q_vn": "Bạch Gia Nguyệt, Annie và Trần Thiên Trung: \"Cảm ơn!\", phải không?",
+          "a_cn": "对，白家月、安妮和陈天中：“谢谢！”。",
+          "a_vn": "Đúng vậy, Bạch Gia Nguyệt, Annie và Trần Thiên Trung: \"Cảm ơn!\"."
         },
         {
-          "q_cn": "小语说“不客气”吗？",
-          "q_vn": "Tiểu Ngữ có nói \"không có gì\" không?",
-          "a_cn": "是，小语说“不客气”。",
-          "a_vn": "Có, Tiểu Ngữ nói \"không có gì\"."
+          "q_cn": "小语：“不客气！”，是不是？",
+          "q_vn": "Tiểu Ngữ: \"Không có gì!\", đúng không?",
+          "a_cn": "是，小语：“不客气！”。",
+          "a_vn": "Đúng, Tiểu Ngữ: \"Không có gì!\"."
         },
         {
-          "q_cn": "王老师跟同学们说什么？",
-          "q_vn": "Cô Vương nói gì với các học sinh?",
-          "a_cn": "王老师说“同学们，再见！”。",
-          "a_vn": "Cô Vương nói \"Tạm biệt các em!\"."
+          "q_cn": "王老师：“同学们，再见！”，对不对？",
+          "q_vn": "Cô Vương: \"Các em, tạm biệt!\", phải không?",
+          "a_cn": "对，王老师：“同学们，再见！”。",
+          "a_vn": "Đúng vậy, cô Vương: \"Các em, tạm biệt!\"."
         }
       ]
     }

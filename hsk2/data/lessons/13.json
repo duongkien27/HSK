@@ -412,9 +412,9 @@
           "a_vn": "Cô Vương dạy họ môn tiếng Trung Quốc."
         },
         {
-          "q_cn": "他们打算送给王老师什么新年礼物？",
-          "q_vn": "Họ định tặng cô Vương món quà năm mới gì?",
-          "a_cn": "他们打算送给她花。",
+          "q_cn": "他们要送给王老师什么新年礼物？",
+          "q_vn": "Họ sẽ tặng cô Vương món quà năm mới gì?",
+          "a_cn": "他们要送给她花。",
           "a_vn": "Họ định tặng cô hoa."
         },
         {
@@ -476,9 +476,9 @@
           "a_vn": "Từ mới hôm nay nhiều hơn hôm qua mười từ."
         },
         {
-          "q_cn": "“洗手间”的“间”字里面应该写什么字？",
-          "q_vn": "Bên trong chữ \"间\" trong \"洗手间\" nên viết chữ gì?",
-          "a_cn": "应该写“日”，不是“口”。",
+          "q_cn": "“洗手间”的“间”字里面要写什么字？",
+          "q_vn": "Bên trong chữ \"间\" trong \"洗手间\" cần viết chữ gì?",
+          "a_cn": "要写“日”，不是“口”。",
           "a_vn": "Nên viết chữ \"日\", không phải chữ \"口\"."
         },
         {
@@ -551,9 +551,9 @@
           "a_vn": "Annie mua hai cuốn vở."
         },
         {
-          "q_cn": "家月打算送安妮什么新年礼物？",
-          "q_vn": "Gia Nguyệt định tặng Annie món quà năm mới gì?",
-          "a_cn": "家月打算送安妮咖啡杯。",
+          "q_cn": "家月要送安妮什么新年礼物？",
+          "q_vn": "Gia Nguyệt sẽ tặng Annie món quà năm mới gì?",
+          "a_cn": "家月要送安妮咖啡杯。",
           "a_vn": "Gia Nguyệt định tặng Annie cốc uống cà phê."
         }
       ]

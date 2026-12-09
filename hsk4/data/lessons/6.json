@@ -1094,8 +1094,8 @@
       "audio_vocab": "6-4.mp3",
       "questions": [
         {
-          "q_cn": "护士让李文在表上写什么内容？",
-          "q_vn": "Y tá yêu cầu Lý Văn điền những nội dung gì vào biểu mẫu?",
+          "q_cn": "护士让李文在表上写什么？",
+          "q_vn": "Y tá yêu cầu Lý Văn điền gì vào biểu mẫu?",
           "a_cn": "护士让他写上病人的姓名、性别、国籍、年龄、电话号码和家庭地址。",
           "a_vn": "Y tá yêu cầu anh điền họ tên, giới tính, quốc tịch, tuổi, số điện thoại và địa chỉ gia đình của bệnh nhân."
         },
@@ -1128,8 +1128,8 @@
       "audio_vocab": "6-6.mp3",
       "questions": [
         {
-          "q_cn": "白家月这次生病的症状是什么？",
-          "q_vn": "Triệu chứng bệnh của Bạch Gia Nguyệt lần này là gì?",
+          "q_cn": "白家月这次生病有什么不舒服的地方？",
+          "q_vn": "Lần này Bạch Gia Nguyệt cảm thấy không khỏe ở đâu?",
           "a_cn": "她头一直疼，身上一点儿力气都没有。",
           "a_vn": "Đầu cô cứ đau mãi, người không còn chút sức lực nào."
         },
@@ -1164,8 +1164,8 @@
         {
           "q_cn": "外国人第一次在中国看病可能会担心什么？",
           "q_vn": "Người nước ngoài lần đầu khám bệnh ở Trung Quốc có thể lo lắng điều gì?",
-          "a_cn": "他们可能会担心语言不通，或者觉得看病的过程和自己的国家不同。",
-          "a_vn": "Họ có thể lo lắng về bất đồng ngôn ngữ, hoặc cảm thấy quy trình khám bệnh khác với đất nước mình."
+          "a_cn": "他们可能会担心听不懂中文，或者觉得看病的过程和自己的国家不同。",
+          "a_vn": "Họ có thể lo lắng vì không nghe hiểu được tiếng Trung, hoặc cảm thấy quy trình khám bệnh khác với đất nước mình."
         },
         {
           "q_cn": "医院的国际部有什么特点？",

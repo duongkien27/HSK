@@ -749,7 +749,7 @@
         {
           "q_cn": "第一天看见这只猫的时候它是什么样子的？",
           "q_vn": "Ngày đầu tiên nhìn thấy con mèo này nó như thế nào?",
-          "a_cn": "它又脏又乱，现在变得又干净又漂亮。",
+          "a_cn": "它很脏，现在变得又干净又漂亮。",
           "a_vn": "Nó vừa bẩn vừa lộn xộn, bây giờ trở nên vừa sạch sẽ vừa xinh đẹp."
         },
         {
@@ -885,9 +885,9 @@
           "a_vn": "Nó lúc leo lên lúc nhảy xuống, có vẻ chưa ăn no nên đang tìm đồ ăn."
         },
         {
-          "q_cn": "熊猫除了睡觉以外，大部分时间在做什么？",
-          "q_vn": "Ngoài ngủ ra, phần lớn thời gian gấu trúc làm gì?",
-          "a_cn": "大部分时间都在吃东西。",
+          "q_cn": "熊猫除了睡觉以外，别的时间在做什么？",
+          "q_vn": "Ngoài ngủ ra, thời gian còn lại gấu trúc làm gì?",
+          "a_cn": "别的时间都在吃东西。",
           "a_vn": "Phần lớn thời gian dùng để ăn."
         },
         {

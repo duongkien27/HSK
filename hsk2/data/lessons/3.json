@@ -591,10 +591,10 @@
           "a_vn": "Anh ấy bảo cô ăn táo, táo đã được rửa sạch rồi."
         },
         {
-          "q_cn": "他们最后决定去哪里旅游？",
-          "q_vn": "Cuối cùng họ quyết định đi du lịch ở đâu?",
-          "a_cn": "他们决定去西安旅游。",
-          "a_vn": "Họ quyết định đi du lịch Tây An."
+          "q_cn": "他们去哪里旅游？",
+          "q_vn": "Họ đi đâu du lịch?",
+          "a_cn": "他们去西安旅游。",
+          "a_vn": "Họ đi du lịch Tây An."
         },
         {
           "q_cn": "王一雪为什么想去西安？",
@@ -625,8 +625,8 @@
           "a_vn": "Anh ấy lái xe đưa con đến trường."
         },
         {
-          "q_cn": "送完孩子回家后发生了什么？",
-          "q_vn": "Sau khi đưa con về nhà xảy ra chuyện gì?",
+          "q_cn": "送完孩子回家后，有什么事？",
+          "q_vn": "Sau khi đưa con về nhà, có việc gì?",
           "a_cn": "医院来电话了，让他回去上班。",
           "a_vn": "Bệnh viện gọi điện đến, yêu cầu anh ấy quay về làm việc."
         },

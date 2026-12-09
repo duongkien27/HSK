@@ -840,9 +840,9 @@
           "a_vn": "Vì cậu ấy không muốn đi làm ngay, vẫn muốn tiếp tục học, và bố mẹ cũng đồng ý."
         },
         {
-          "q_cn": "白家月建议陈天中去看什么样的书？",
+          "q_cn": "白家月说陈天中去看什么样的书？",
           "q_vn": "Bạch Gia Nguyệt đề nghị Trần Thiên Trung đi xem loại sách gì?",
-          "a_cn": "她建议他去看跟电脑有关系的书。",
+          "a_cn": "她说他去看跟电脑有关系的书。",
           "a_vn": "Cô ấy đề nghị cậu ấy đi xem những sách liên quan đến máy tính."
         }
       ]
@@ -898,15 +898,15 @@
           "a_vn": "Vì điện thoại của anh ấy hết pin rồi."
         },
         {
-          "q_cn": "李文从家月那里听到了什么消息？",
+          "q_cn": "李文从家月那里听到了什么事？",
           "q_vn": "Lý Văn nghe được tin gì từ Gia Nguyệt?",
           "a_cn": "他听说陈天中打算继续留学。",
           "a_vn": "Anh ấy nghe nói Trần Thiên Trung định tiếp tục đi du học."
         },
         {
-          "q_cn": "李文建议陈天中去哪里留学，为什么？",
+          "q_cn": "李文说陈天中去哪里留学，为什么？",
           "q_vn": "Lý Văn đề nghị Trần Thiên Trung đi du học ở đâu, vì sao?",
-          "a_cn": "他建议陈天中去中国的北京、上海这样的大城市，因为那里有很多好大学，也有很多留学生。",
+          "a_cn": "他说陈天中去中国的北京、上海这样的大城市，因为那里有很多好大学，也有很多留学生。",
           "a_vn": "Anh ấy đề nghị đi những thành phố lớn của Trung Quốc như Bắc Kinh, Thượng Hải, vì ở đó có nhiều trường đại học tốt và nhiều du học sinh."
         }
       ]
@@ -932,7 +932,7 @@
           "a_vn": "Anh ấy thường bị hỏi câu \"Sau này bạn muốn làm gì\"."
         },
         {
-          "q_cn": "同学们对未来的选择一样吗？",
+          "q_cn": "同学们对以后的选择一样吗？",
           "q_vn": "Lựa chọn về tương lai của các bạn học có giống nhau không?",
           "a_cn": "不一样，有的想继续学习，有的打算出国留学，还有的决定先找工作。",
           "a_vn": "Không giống nhau, có người muốn tiếp tục học, có người định đi du học, có người quyết định tìm việc trước."

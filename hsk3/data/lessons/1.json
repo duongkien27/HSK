@@ -859,8 +859,8 @@
         {
           "q_cn": "李文长什么样子？",
           "q_vn": "Lý Văn trông như thế nào?",
-          "a_cn": "他是一个穿着黑衣服的短头发的年轻人，个子比较高。",
-          "a_vn": "Anh ấy là một người trẻ tuổi tóc ngắn mặc áo đen, dáng người khá cao."
+          "a_cn": "他是一个穿着黑衣服的短头发的年轻人，个子很高。",
+          "a_vn": "Anh ấy là một người trẻ tuổi tóc ngắn mặc áo đen, dáng người rất cao."
         },
         {
           "q_cn": "家月在哪儿？",
@@ -905,8 +905,8 @@
       "audio_vocab": "1-8.mp3",
       "questions": [
         {
-          "q_cn": "为什么路上花了十几个小时，作者还是觉得时间过得很快？",
-          "q_vn": "Vì sao trên đường đi mất hơn mười mấy giờ nhưng tác giả vẫn thấy thời gian trôi nhanh?",
+          "q_cn": "为什么路上花了十几个小时，他还是觉得时间过得很快？",
+          "q_vn": "Vì sao trên đường đi mất hơn mười mấy giờ nhưng anh ấy vẫn thấy thời gian trôi nhanh?",
           "a_cn": "因为跟家月坐在一起，觉得时间过得很快。",
           "a_vn": "Vì ngồi cùng Gia Nguyệt nên cảm thấy thời gian trôi qua rất nhanh."
         },

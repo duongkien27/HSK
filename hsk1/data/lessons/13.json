@@ -557,7 +557,7 @@
       "audio_vocab": "13-2.mp3",
       "questions": [
         {
-          "q_cn": "白佳月问王老师什么问题？",
+          "q_cn": "白家月问王老师什么问题？",
           "q_vn": "Bạch Gia Nguyệt hỏi cô Vương câu hỏi gì?",
           "a_cn": "她问小店卖不卖手机。",
           "a_vn": "Cô ấy hỏi cửa hàng nhỏ có bán điện thoại di động không."
@@ -569,10 +569,10 @@
           "a_vn": "Cô ấy không biết."
         },
         {
-          "q_cn": "王老师让白佳月怎么做？",
-          "q_vn": "Cô Vương bảo Bạch Gia Nguyệt làm gì?",
-          "a_cn": "她让白佳月打电话问一下。",
-          "a_vn": "Cô bảo Bạch Gia Nguyệt gọi điện hỏi thử xem."
+          "q_cn": "王老师说白家月要怎么做？",
+          "q_vn": "Cô Vương nói Bạch Gia Nguyệt nên làm gì?",
+          "a_cn": "她说白家月要打电话问一下。",
+          "a_vn": "Cô nói Bạch Gia Nguyệt nên gọi điện hỏi thử xem."
         }
       ]
     },
@@ -618,7 +618,7 @@
           "a_vn": "Vì cô ấy vẫn chưa ăn sáng."
         },
         {
-          "q_cn": "服务员让王一雪做什么？",
+          "q_cn": "服务员请王一雪做什么？",
           "q_vn": "Phục vụ mời Vương Nhất Tuyết làm gì?",
           "a_cn": "服务员请她坐。",
           "a_vn": "Phục vụ mời cô ấy ngồi."

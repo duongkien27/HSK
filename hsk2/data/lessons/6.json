@@ -435,16 +435,16 @@
           "a_vn": "Ngày mai là sinh nhật của con gái (Tiểu Tuyết)."
         },
         {
-          "q_cn": "爸爸妈妈决定送小雪什么礼物？",
-          "q_vn": "Bố mẹ quyết định tặng Tiểu Tuyết quà gì?",
-          "a_cn": "他们决定送她画笔。",
-          "a_vn": "Họ quyết định tặng cô bút vẽ màu."
+          "q_cn": "爸爸妈妈送小雪什么礼物？",
+          "q_vn": "Bố mẹ tặng Tiểu Tuyết quà gì?",
+          "a_cn": "他们送她画笔。",
+          "a_vn": "Họ tặng cô bút vẽ màu."
         },
         {
-          "q_cn": "爸爸还打算给她买什么？",
-          "q_vn": "Bố còn định mua thêm gì cho con?",
-          "a_cn": "爸爸还打算买一个大大的生日蛋糕。",
-          "a_vn": "Bố còn định mua thêm một chiếc bánh sinh nhật to."
+          "q_cn": "爸爸还要给她买什么？",
+          "q_vn": "Bố còn sẽ mua thêm gì cho con?",
+          "a_cn": "爸爸还要买一个大大的生日蛋糕。",
+          "a_vn": "Bố còn sẽ mua thêm một chiếc bánh sinh nhật to."
         }
       ]
     },
@@ -504,14 +504,14 @@
           "a_vn": "Là bút vẽ màu."
         },
         {
-          "q_cn": "小雪打算画什么？",
-          "q_vn": "Tiểu Tuyết định vẽ gì?",
-          "a_cn": "她打算画他们的家，有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫等。",
-          "a_vn": "Cô định vẽ gia đình mình, có bố, mẹ, em trai, còn có con chó màu đen, con mèo trắng."
+          "q_cn": "小雪想画什么？",
+          "q_vn": "Tiểu Tuyết muốn vẽ gì?",
+          "a_cn": "她想画他们的家，有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫等。",
+          "a_vn": "Cô muốn vẽ gia đình mình, có bố, mẹ, em trai, còn có con chó màu đen, con mèo trắng."
         },
         {
-          "q_cn": "弟弟想让姐姐在画里画成什么样子？",
-          "q_vn": "Em trai muốn chị gái được vẽ trong tranh như thế nào?",
+          "q_cn": "弟弟想在画里给姐姐穿什么颜色的衣服？",
+          "q_vn": "Em trai muốn vẽ chị gái mặc quần áo màu gì trong tranh?",
           "a_cn": "弟弟想画一个穿白色衣服的姐姐。",
           "a_vn": "Em trai muốn vẽ một người chị mặc quần áo màu trắng."
         }
@@ -568,8 +568,8 @@
           "a_vn": "Có mì sợi dài, bánh ga tô lớn, còn có cá, thịt."
         },
         {
-          "q_cn": "吃完饭后他们打算做什么？",
-          "q_vn": "Sau khi ăn xong họ định làm gì?",
+          "q_cn": "吃完饭后他们要做什么？",
+          "q_vn": "Sau khi ăn xong họ sẽ làm gì?",
           "a_cn": "他们还要出去玩。",
           "a_vn": "Họ còn định ra ngoài chơi."
         },

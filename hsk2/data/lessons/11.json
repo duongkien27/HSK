@@ -427,9 +427,9 @@
           "a_vn": "Cô ấy bị đau đầu, không được khỏe lắm."
         },
         {
-          "q_cn": "王老师建议家月做什么?",
-          "q_vn": "Cô Vương đề nghị Gia Nguyệt làm gì?",
-          "a_cn": "王老师建议她去医院看看。",
+          "q_cn": "王老师让家月做什么?",
+          "q_vn": "Cô Vương bảo Gia Nguyệt làm gì?",
+          "a_cn": "王老师让她去医院看看。",
           "a_vn": "Cô Vương đề nghị cô ấy đi bệnh viện khám."
         },
         {
@@ -571,9 +571,9 @@
           "a_vn": "Vì khi cơ thể không khỏe thì càng phải ăn uống đầy đủ."
         },
         {
-          "q_cn": "王老师打算做什么菜?",
-          "q_vn": "Cô Vương định nấu món gì?",
-          "a_cn": "王老师打算做几个中国菜,因为家月最喜欢吃中国菜。",
+          "q_cn": "王老师要做什么菜?",
+          "q_vn": "Cô Vương sẽ nấu món gì?",
+          "a_cn": "王老师要做几个中国菜,因为家月最喜欢吃中国菜。",
           "a_vn": "Cô Vương định nấu mấy món Trung Quốc, vì Gia Nguyệt thích ăn món Trung Quốc nhất."
         }
       ]

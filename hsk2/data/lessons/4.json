@@ -549,7 +549,7 @@
       "audio_vocab": "4-4 @xitoytili_luoluodafang.mp3",
       "questions": [
         {
-          "q_cn": "小雪想买哪种颜色的裤子？",
+          "q_cn": "小雪想买什么颜色的裤子？",
           "q_vn": "Tiểu Tuyết muốn mua quần màu gì?",
           "a_cn": "她想买白色的裤子。",
           "a_vn": "Cô ấy muốn mua chiếc quần màu trắng."
@@ -614,16 +614,16 @@
           "a_vn": "Cô ấy muốn mua một cặp sách mới."
         },
         {
-          "q_cn": "商场里有哪几种颜色的书包？",
-          "q_vn": "Trong trung tâm mua sắm có những màu cặp sách nào?",
+          "q_cn": "商场里有什么颜色的书包？",
+          "q_vn": "Trong trung tâm mua sắm có cặp sách màu gì?",
           "a_cn": "有红色的、绿色的、黑色的书包。",
           "a_vn": "Có cặp sách màu đỏ, màu xanh lá cây và màu đen."
         },
         {
-          "q_cn": "小雪最后选了哪个颜色的书包？",
-          "q_vn": "Cuối cùng Tiểu Tuyết chọn cặp sách màu gì?",
-          "a_cn": "她选了绿色的书包，妈妈也觉得绿色的更好看。",
-          "a_vn": "Cô ấy chọn cặp sách màu xanh lá cây, mẹ cũng thấy màu xanh lá cây đẹp hơn."
+          "q_cn": "小雪买了哪个颜色的书包？",
+          "q_vn": "Tiểu Tuyết đã mua cặp sách màu gì?",
+          "a_cn": "她买了绿色的书包，妈妈也觉得绿色的更好看。",
+          "a_vn": "Cô ấy đã mua cặp sách màu xanh lá cây, mẹ cũng thấy màu xanh lá cây đẹp hơn."
         }
       ]
     },
@@ -642,7 +642,7 @@
       "audio_vocab": "4-8 @xitoytili_luoluodafang.mp3",
       "questions": [
         {
-          "q_cn": "\"我\"和妈妈去商场的原因是什么？",
+          "q_cn": "\"我\"和妈妈为什么去商场？",
           "q_vn": "Vì sao \"tôi\" và mẹ đi đến trung tâm thương mại?",
           "a_cn": "因为商场是新开的，这几天东西很便宜。",
           "a_vn": "Vì trung tâm thương mại mới khai trương, mấy hôm nay đồ rất rẻ."
@@ -654,8 +654,8 @@
           "a_vn": "Chưa từng mặc, mẹ đã bảo tôi thử."
         },
         {
-          "q_cn": "\"我\"试穿红色裤子后感觉怎么样？",
-          "q_vn": "Sau khi thử mặc quần màu đỏ, \"tôi\" cảm thấy thế nào?",
+          "q_cn": "\"我\"试穿红色裤子后觉得怎么样？",
+          "q_vn": "Sau khi thử mặc quần màu đỏ, \"tôi\" thấy thế nào?",
           "a_cn": "我觉得自己穿红色的也很好看。",
           "a_vn": "Tôi thấy mình mặc màu đỏ cũng rất đẹp."
         }

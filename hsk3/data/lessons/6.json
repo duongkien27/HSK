@@ -807,9 +807,9 @@
       "audio_vocab": "6-4.mp3",
       "questions": [
         {
-          "q_cn": "刘明提醒白家月注意什么？",
+          "q_cn": "刘明让白家月小心什么？",
           "q_vn": "Lưu Minh nhắc Bạch Gia Nguyệt chú ý điều gì?",
-          "a_cn": "他提醒她这条路车很多，要小心点儿。",
+          "a_cn": "他跟她说这条路车很多，要小心点儿。",
           "a_vn": "Anh nhắc cô con đường này nhiều xe, phải cẩn thận chút."
         },
         {
@@ -819,9 +819,9 @@
           "a_vn": "Vì anh vội quá nên đi nhầm đường."
         },
         {
-          "q_cn": "如果没走错路，他们会提早多长时间到？",
+          "q_cn": "如果没走错路，他们会早到多长时间？",
           "q_vn": "Nếu không đi nhầm đường, họ sẽ đến sớm bao lâu?",
-          "a_cn": "如果没走错，他们会提早二十分钟到。",
+          "a_cn": "如果没走错，他们会早到二十分钟。",
           "a_vn": "Nếu không đi nhầm, họ sẽ đến sớm hai mươi phút."
         }
       ]
@@ -876,7 +876,7 @@
       "audio_vocab": "6-6.mp3",
       "questions": [
         {
-          "q_cn": "白家月为什么向李文借东西？",
+          "q_cn": "白家月为什么跟李文要东西？",
           "q_vn": "Vì sao Bạch Gia Nguyệt mượn đồ từ Lý Văn?",
           "a_cn": "因为她的耳机没电了，需要充电宝。",
           "a_vn": "Vì tai nghe của cô hết pin, cần sạc dự phòng."
@@ -910,7 +910,7 @@
       "audio_vocab": "6-8.mp3",
       "questions": [
         {
-          "q_cn": "作者是从哪里坐高铁去上海的？",
+          "q_cn": "他是从哪里坐高铁去上海的？",
           "q_vn": "Tác giả đi tàu cao tốc từ đâu đến Thượng Hải?",
           "a_cn": "他是从北京南站坐高铁去上海的。",
           "a_vn": "Anh ấy đi tàu cao tốc từ Ga Nam Bắc Kinh đến Thượng Hải."
@@ -918,11 +918,11 @@
         {
           "q_cn": "在高铁上饿了怎么办？",
           "q_vn": "Trên tàu cao tốc đói thì làm thế nào?",
-          "a_cn": "饿了就可以点外卖，服务员会把食物送过来。",
+          "a_cn": "饿了就可以点外卖，服务员会把外卖送过来。",
           "a_vn": "Đói thì có thể đặt đồ ăn mang tới, nhân viên sẽ mang đến tận nơi."
         },
         {
-          "q_cn": "作者打算以后做什么？",
+          "q_cn": "他打算以后做什么？",
           "q_vn": "Tác giả định sau này làm gì?",
           "a_cn": "他打算爸妈来中国旅游时，带他们也坐一次高铁。",
           "a_vn": "Anh ấy định khi bố mẹ sang Trung Quốc du lịch, sẽ cho họ đi tàu cao tốc một lần."

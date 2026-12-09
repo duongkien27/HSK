@@ -1074,8 +1074,8 @@
           "a_vn": "Vì lễ hội nghệ thuật sắp đến, cô lúc quên lời, lúc quên làm động tác, nên trong lòng căng thẳng."
         },
         {
-          "q_cn": "刘小雪在话剧里演什么角色？",
-          "q_vn": "Trong vở kịch, Lưu Tiểu Tuyết đóng vai gì?",
+          "q_cn": "刘小雪在话剧里演谁？",
+          "q_vn": "Trong vở kịch, Lưu Tiểu Tuyết đóng vai ai?",
           "a_cn": "她演少年歌手的妈妈。",
           "a_vn": "Cô đóng vai người mẹ của ca sĩ thiếu niên."
         },
@@ -1225,10 +1225,10 @@
       "audio_vocab": "",
       "questions": [
         {
-          "q_cn": "马可·波罗写了一部什么作品？",
-          "q_vn": "Marco Polo đã viết tác phẩm nào?",
-          "a_cn": "他写了《马可·波罗游记》，向世界介绍了13世纪时的中国。",
-          "a_vn": "Ông viết \"Marco Polo du ký\", giới thiệu với thế giới về Trung Quốc thế kỷ 13."
+          "q_cn": "他写了一部什么样的作品？",
+          "q_vn": "Ông ấy đã viết một tác phẩm như thế nào?",
+          "a_cn": "他写了一本游记，向世界介绍了13世纪时的中国。",
+          "a_vn": "Ông viết một cuốn du ký, giới thiệu với thế giới về Trung Quốc thế kỷ 13."
         },
         {
           "q_cn": "作者来中国后发现了什么？",

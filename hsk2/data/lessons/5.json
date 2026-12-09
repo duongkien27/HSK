@@ -537,14 +537,14 @@
           "a_vn": "Họ lần đầu đi đến nhà bạn người Trung Quốc."
         },
         {
-          "q_cn": "一雪姐说她们最晚几点要到？",
-          "q_vn": "Chị Nhất Tuyết nói chậm nhất mấy giờ họ phải đến?",
+          "q_cn": "一雪姐说她们几点前要到？",
+          "q_vn": "Chị Nhất Tuyết nói họ phải đến trước mấy giờ?",
           "a_cn": "11点前到就可以。",
           "a_vn": "Đến trước 11 giờ là được."
         },
         {
-          "q_cn": "安妮在等家月的时候，她上楼了吗？",
-          "q_vn": "Khi Annie đợi Gia Nguyệt, cô ấy có lên tầng trên không?",
+          "q_cn": "安妮在等家月的时候，她上去了吗？",
+          "q_vn": "Khi Annie đợi Gia Nguyệt, cô ấy có lên trên không?",
           "a_cn": "没有，她说自己不上去了，就在下面等。",
           "a_vn": "Không, cô ấy nói mình không lên nữa, đợi ở dưới."
         }
@@ -612,9 +612,9 @@
           "a_vn": "Họ đều là học sinh của Nhất Phi."
         },
         {
-          "q_cn": "家月和安妮带了什么东西来？",
+          "q_cn": "家月和安妮拿了什么东西来？",
           "q_vn": "Gia Nguyệt và Annie mang gì đến?",
-          "a_cn": "她们带了礼物来，有送爷爷奶奶的，也有给孩子们准备的。",
+          "a_cn": "她们拿了礼物来，有送爷爷奶奶的，也有给孩子们准备的。",
           "a_vn": "Họ mang quà đến, có quà biếu ông bà và quà chuẩn bị cho các em nhỏ."
         }
       ]
@@ -676,10 +676,10 @@
           "a_vn": "Trà sữa là do ông nội mua."
         },
         {
-          "q_cn": "吃完饭后他们打算去哪儿？",
-          "q_vn": "Sau khi ăn xong họ định đi đâu?",
-          "a_cn": "他们打算一起去前边的商场看看。",
-          "a_vn": "Họ định cùng đi xem trung tâm thương mại phía trước."
+          "q_cn": "吃完饭后他们要去哪儿？",
+          "q_vn": "Sau khi ăn xong họ sẽ đi đâu?",
+          "a_cn": "他们要一起去前边的商场看看。",
+          "a_vn": "Họ sẽ cùng đi xem trung tâm thương mại phía trước."
         }
       ]
     },

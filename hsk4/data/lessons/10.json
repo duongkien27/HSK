@@ -1210,7 +1210,7 @@
       "audio_vocab": "10-6.mp3",
       "questions": [
         {
-          "q_cn": "广州和哈尔滨为什么分别被称为“花城”和“冰城”？",
+          "q_cn": "广州和哈尔滨为什么分别叫“花城”和“冰城”？",
           "q_vn": "Vì sao Quảng Châu và Cáp Nhĩ Tân được gọi là \"thành phố hoa\" và \"thành phố băng\"？",
           "a_cn": "因为广州四季开满鲜花，所以叫“花城”；哈尔滨冬天冰雪多，所以叫“冰城”。",
           "a_vn": "Vì Quảng Châu bốn mùa hoa nở rộ nên gọi là \"thành phố hoa\"; Cáp Nhĩ Tân mùa đông nhiều băng tuyết nên gọi là \"thành phố băng\"."
@@ -1256,8 +1256,8 @@
           "a_vn": "Khi khoảng cách gần có thể đi bộ hoặc đi xe đạp, khi khoảng cách xa nên đi xe buýt hoặc tàu điện ngầm nhiều hơn."
         },
         {
-          "q_cn": "通知中“拒绝浪费”具体要求同学们做到哪些事？",
-          "q_vn": "Phần \"Nói không với lãng phí\" trong thông báo yêu cầu học sinh cụ thể làm gì？",
+          "q_cn": "通知中“拒绝浪费”要求同学们做到哪些事？",
+          "q_vn": "Phần \"Nói không với lãng phí\" trong thông báo yêu cầu học sinh làm gì？",
           "a_cn": "要求节约资源，坚持一水多用、人走灯关、餐餐都“光盘”。",
           "a_vn": "Yêu cầu tiết kiệm tài nguyên, kiên trì dùng nước nhiều lần, ra khỏi phòng tắt đèn, mỗi bữa ăn đều \"sạch đĩa\"."
         }

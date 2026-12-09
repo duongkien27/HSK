@@ -832,11 +832,11 @@
         {
           "q_cn": "家月为什么不想马上跟大家一起打羽毛球？",
           "q_vn": "Vì sao Gia Nguyệt không muốn chơi cầu lông ngay cùng mọi người?",
-          "a_cn": "因为她好多年没打羽毛球了，怕总是接不住球，不好意思。",
+          "a_cn": "因为她好多年没打羽毛球了，总是接不住球，不好意思。",
           "a_vn": "Vì cô đã nhiều năm không chơi cầu lông, sợ cứ đỡ không được bóng sẽ ngại."
         },
         {
-          "q_cn": "李文说大家打球的目的是什么？",
+          "q_cn": "李文说大家打球是为了什么？",
           "q_vn": "Lý Văn nói mục đích mọi người chơi bóng là gì?",
           "a_cn": "大家打球只是为了锻炼身体，不是比赛。",
           "a_vn": "Mọi người chơi bóng chỉ là để rèn luyện sức khỏe, không phải thi đấu."
@@ -943,7 +943,7 @@
       "audio_vocab": "9-8.mp3",
       "questions": [
         {
-          "q_cn": "作者最爱看的体育比赛是什么？",
+          "q_cn": "他最爱看的体育比赛是什么？",
           "q_vn": "Cuộc thi đấu thể thao mà tác giả thích xem nhất là gì?",
           "a_cn": "是奥运会。",
           "a_vn": "Là Thế vận hội Olympic."

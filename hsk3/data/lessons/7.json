@@ -889,9 +889,9 @@
           "a_vn": "Cô mua một quả dưa hấu to và hai cân chuối."
         },
         {
-          "q_cn": "最后王一雪付了多少钱？",
+          "q_cn": "最后王一雪给了多少钱？",
           "q_vn": "Cuối cùng Vương Nhất Tuyết đã trả bao nhiêu tiền?",
-          "a_cn": "她付了五十五块。",
+          "a_cn": "她给了五十五块。",
           "a_vn": "Cô đã trả năm mươi lăm đồng."
         }
       ]
@@ -938,7 +938,7 @@
         {
           "q_cn": "为什么他们觉得电视有点儿小？",
           "q_vn": "Vì sao họ cảm thấy ti vi hơi nhỏ?",
-          "a_cn": "因为新家的房子变大了，所以电视看起来有点儿小。",
+          "a_cn": "因为新家的房子很大，所以电视看起来有点儿小。",
           "a_vn": "Vì nhà mới rộng hơn nên ti vi trông có vẻ hơi nhỏ."
         },
         {
@@ -948,7 +948,7 @@
           "a_vn": "Ti vi hiện nay không những rẻ mà dùng còn rất tiện lợi, có loại chỉ cần gọi một tiếng là bật được."
         },
         {
-          "q_cn": "最后由谁决定买哪个电视？",
+          "q_cn": "最后谁决定买哪个电视？",
           "q_vn": "Cuối cùng ai sẽ quyết định mua ti vi nào?",
           "a_cn": "晚上让一雪来决定。",
           "a_vn": "Tối nay để Nhất Tuyết quyết định."

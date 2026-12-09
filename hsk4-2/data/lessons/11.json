@@ -1093,8 +1093,8 @@
         {
           "q_cn": "在公园里，老年人都会做些什么活动？",
           "q_vn": "Ở trong công viên, người già thường làm những hoạt động gì?",
-          "a_cn": "他们有的散步，有的唱歌、跳舞，还有的打太极拳。",
-          "a_vn": "Có người đi dạo, có người hát, nhảy múa, còn có người đánh Thái Cực Quyền."
+          "a_cn": "他们有的散步，有的唱歌、跳舞，还有的打太极。",
+          "a_vn": "Có người đi dạo, có người hát, nhảy múa, còn có người tập Thái Cực."
         },
         {
           "q_cn": "李文的爷爷为什么去老年班学习？",
@@ -1105,8 +1105,8 @@
         {
           "q_cn": "白家月听了李文的话后有什么感受？",
           "q_vn": "Sau khi nghe Lý Văn nói, Bạch Gia Nguyệt cảm thấy thế nào?",
-          "a_cn": "她觉得真是活到老学到老，对老年人的生活态度感到很佩服。",
-          "a_vn": "Cô ấy cảm thấy đúng là sống đến già học đến già, rất khâm phục thái độ sống của người già."
+          "a_cn": "她觉得真是活到老学到老，很羡慕老年人的生活方式。",
+          "a_vn": "Cô ấy cảm thấy đúng là sống đến già học đến già, rất ngưỡng mộ cách sống của người già."
         }
       ]
     },
@@ -1223,8 +1223,8 @@
       "audio_vocab": "",
       "questions": [
         {
-          "q_cn": "\"学而不厌\"是什么意思？",
-          "q_vn": "\"Học mà không chán\" có nghĩa là gì?",
+          "q_cn": "\"活到老学到老\"是什么意思？",
+          "q_vn": "\"Sống đến già học đến già\" có nghĩa là gì?",
           "a_cn": "意思是人要一直坚持学习，学习是人一生的事情，要活到老学到老。",
           "a_vn": "Nghĩa là con người phải luôn kiên trì học tập, học tập là việc của cả đời người, phải sống đến già học đến già."
         },

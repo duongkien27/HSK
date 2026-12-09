@@ -390,22 +390,22 @@
       "audio_vocab": "2-2.mp3",
       "questions": [
         {
-          "q_cn": "谁问“你叫什么名字”？",
-          "q_vn": "Ai hỏi \"bạn tên là gì\"?",
+          "q_cn": "是不是王老师问“你叫什么名字”？",
+          "q_vn": "Có phải cô Vương hỏi \"bạn tên là gì\" không?",
           "a_cn": "王老师问“你叫什么名字”。",
           "a_vn": "Cô Vương hỏi \"bạn tên là gì\"."
         },
         {
-          "q_cn": "他叫什么名字？",
-          "q_vn": "Anh ấy tên là gì?",
-          "a_cn": "他叫陈天中。",
-          "a_vn": "Anh ấy tên là Trần Thiên Trung."
+          "q_cn": "同学叫什么名字？",
+          "q_vn": "Bạn học đó tên là gì?",
+          "a_cn": "同学叫陈天中。",
+          "a_vn": "Bạn học đó tên là Trần Thiên Trung."
         },
         {
-          "q_cn": "陈天中怎么回答老师？",
-          "q_vn": "Trần Thiên Trung trả lời cô giáo thế nào?",
-          "a_cn": "他说“我叫陈天中”。",
-          "a_vn": "Anh ấy nói \"tôi tên là Trần Thiên Trung\"."
+          "q_cn": "“我叫陈天中”的名字是不是陈天中？",
+          "q_vn": "Trong câu \"tôi tên là Trần Thiên Trung\", tên đó có phải là Trần Thiên Trung không?",
+          "a_cn": "是，“我叫陈天中”的名字是陈天中。",
+          "a_vn": "Đúng, tên trong câu đó là Trần Thiên Trung."
         }
       ]
     },
@@ -439,22 +439,22 @@
       "audio_vocab": "2-4.mp3",
       "questions": [
         {
-          "q_cn": "陈天中叫谁“安妮”？",
-          "q_vn": "Trần Thiên Trung gọi ai là \"Annie\"?",
-          "a_cn": "他叫白家月“安妮”。",
-          "a_vn": "Anh ấy gọi Bạch Gia Nguyệt là \"Annie\"."
+          "q_cn": "陈天中叫白家月“安妮”，对不对？",
+          "q_vn": "Trần Thiên Trung gọi Bạch Gia Nguyệt là \"Annie\", phải không?",
+          "a_cn": "对，陈天中叫白家月“安妮”。",
+          "a_vn": "Đúng vậy, Trần Thiên Trung gọi Bạch Gia Nguyệt là \"Annie\"."
         },
         {
-          "q_cn": "她是安妮吗？",
-          "q_vn": "Cô ấy có phải là Annie không?",
-          "a_cn": "不是，她是白家月。",
-          "a_vn": "Không, cô ấy là Bạch Gia Nguyệt."
+          "q_cn": "同学是安妮吗？",
+          "q_vn": "Bạn học đó có phải là Annie không?",
+          "a_cn": "不是，同学是白家月。",
+          "a_vn": "Không, bạn học đó là Bạch Gia Nguyệt."
         },
         {
-          "q_cn": "陈天中说错了名字，他说什么？",
-          "q_vn": "Trần Thiên Trung gọi sai tên, anh ấy nói gì?",
-          "a_cn": "他说“对不起”。",
-          "a_vn": "Anh ấy nói \"xin lỗi\"."
+          "q_cn": "陈天中对不起，对不对？",
+          "q_vn": "Trần Thiên Trung xin lỗi, phải không?",
+          "a_cn": "对，陈天中对不起。",
+          "a_vn": "Đúng vậy, Trần Thiên Trung xin lỗi."
         }
       ]
     },
@@ -488,22 +488,22 @@
       "audio_vocab": "2-6.mp3",
       "questions": [
         {
-          "q_cn": "李文认识谁？",
-          "q_vn": "Lý Văn quen biết ai?",
+          "q_cn": "李文是不是认识白家月？",
+          "q_vn": "Lý Văn có quen biết Bạch Gia Nguyệt không?",
           "a_cn": "李文认识白家月。",
           "a_vn": "Lý Văn quen biết Bạch Gia Nguyệt."
         },
         {
           "q_cn": "李文高兴吗？",
           "q_vn": "Lý Văn có vui không?",
-          "a_cn": "是，他很高兴认识白家月。",
+          "a_cn": "是，李文很高兴认识白家月。",
           "a_vn": "Có, anh ấy rất vui được quen biết Bạch Gia Nguyệt."
         },
         {
-          "q_cn": "白家月怎么说？",
-          "q_vn": "Bạch Gia Nguyệt nói gì?",
-          "a_cn": "她说“认识你我也很高兴”。",
-          "a_vn": "Cô ấy nói \"quen biết bạn tôi cũng rất vui\"."
+          "q_cn": "白家月：“认识你我也很高兴”，对不对？",
+          "q_vn": "Bạch Gia Nguyệt nói \"quen biết bạn tôi cũng rất vui\", phải không?",
+          "a_cn": "对，白家月：“认识你我也很高兴”。",
+          "a_vn": "Đúng vậy, Bạch Gia Nguyệt nói \"quen biết bạn tôi cũng rất vui\"."
         }
       ]
     }

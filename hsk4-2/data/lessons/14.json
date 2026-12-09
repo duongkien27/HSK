@@ -1097,8 +1097,8 @@
           "a_vn": "Cô muốn mua một ít để tự uống, rồi mua thêm một ít để tặng người khác."
         },
         {
-          "q_cn": "售货员向安妮介绍了茶叶的哪些优惠活动？",
-          "q_vn": "Nhân viên bán hàng đã giới thiệu cho Annie những ưu đãi gì của trà？",
+          "q_cn": "售货员向安妮介绍了茶叶的哪些特别活动？",
+          "q_vn": "Nhân viên bán hàng đã giới thiệu cho Annie những hoạt động đặc biệt gì của trà？",
           "a_cn": "今天满二两送半两，超过半斤再送小礼物。",
           "a_vn": "Hôm nay mua đủ hai lạng tặng thêm nửa lạng, vượt quá nửa cân còn tặng thêm quà nhỏ."
         },
@@ -1174,7 +1174,7 @@
         {
           "q_cn": "王一雪最后选择的是什么样的鞋？",
           "q_vn": "Cuối cùng Vương Nhất Tuyết chọn đôi giày như thế nào？",
-          "a_cn": "她选择了售货员推荐的那个牌子的鞋，鞋的样式很新，价钱也不高，还要了一双37号的。",
+          "a_cn": "她选择了售货员介绍的那个牌子的鞋，鞋的样式很新，价钱也不高，还要了一双37号的。",
           "a_vn": "Cô chọn đôi giày của nhãn hiệu mà nhân viên bán hàng giới thiệu, kiểu dáng rất mới, giá cũng không cao, và lấy một đôi số 37."
         }
       ]
@@ -1199,20 +1199,20 @@
       "audio_vocab": "",
       "questions": [
         {
-          "q_cn": "徐前的小店主要卖什么样的商品？",
-          "q_vn": "Cửa hàng nhỏ của Từ Tiền chủ yếu bán loại hàng hóa gì？",
+          "q_cn": "他的小店主要卖什么样的商品？",
+          "q_vn": "Cửa hàng nhỏ của anh chủ yếu bán loại hàng hóa gì？",
           "a_cn": "他的店里卖年轻人喜欢的东西，既有几十年前的老游戏机，也有最近流行的盲盒等等。",
           "a_vn": "Cửa hàng của anh bán những thứ người trẻ thích, có cả máy chơi game cũ từ mấy chục năm trước, cũng có cả hộp mù thịnh hành gần đây."
         },
         {
-          "q_cn": "徐前是怎么了解年轻顾客的兴趣爱好的？",
-          "q_vn": "Từ Tiền tìm hiểu sở thích của khách hàng trẻ bằng cách nào？",
+          "q_cn": "他是怎么了解年轻顾客的兴趣爱好的？",
+          "q_vn": "Anh tìm hiểu sở thích của khách hàng trẻ bằng cách nào？",
           "a_cn": "他常和来店里的年轻顾客聊天儿，从中了解他们的兴趣爱好。",
           "a_vn": "Anh thường nói chuyện với những khách hàng trẻ đến cửa hàng, qua đó hiểu sở thích của họ."
         },
         {
-          "q_cn": "徐前的小店生意越来越好的原因是什么？",
-          "q_vn": "Nguyên nhân khiến việc kinh doanh của cửa hàng Từ Tiền ngày càng tốt là gì？",
+          "q_cn": "他的小店生意越来越好的原因是什么？",
+          "q_vn": "Nguyên nhân khiến việc kinh doanh của cửa hàng anh ngày càng tốt là gì？",
           "a_cn": "因为店里的东西适合年轻人，加上店员态度友好，使得小店的生意越来越好。",
           "a_vn": "Vì đồ trong cửa hàng hợp với người trẻ, thêm vào đó nhân viên thái độ thân thiện, khiến việc kinh doanh của cửa hàng ngày càng tốt."
         }
@@ -1244,14 +1244,14 @@
           "a_vn": "Người mua hàng bình tĩnh thường chỉ mua khi thực sự cần, còn so sánh kỹ chất lượng, giá cả; người mua hàng không bình tĩnh chỉ cần cảm thấy thích là mua, không quan tâm có cần hay không, thường mua xong lại hối hận."
         },
         {
-          "q_cn": "王一飞买东西时会考虑哪些因素？",
-          "q_vn": "Khi mua đồ Vương Nhất Phi sẽ xem xét những yếu tố gì？",
+          "q_cn": "王一飞买东西时会想哪些问题？",
+          "q_vn": "Khi mua đồ Vương Nhất Phi sẽ nghĩ đến những điều gì？",
           "a_cn": "她不光看质量，还看价格，无论是外套、裤子还是袜子，都要仔细比较后才决定买不买。",
           "a_vn": "Cô không chỉ xem chất lượng, còn xem giá cả, dù là áo khoác, quần hay vớ, đều phải so sánh kỹ rồi mới quyết định mua hay không."
         },
         {
-          "q_cn": "这篇文章最后想告诉我们什么道理？",
-          "q_vn": "Cuối bài viết này muốn nói với chúng ta đạo lý gì？",
+          "q_cn": "这段话最后想告诉我们什么道理？",
+          "q_vn": "Cuối đoạn này muốn nói với chúng ta đạo lý gì？",
           "a_cn": "想告诉我们不仅买东西，人生的很多事情都一样，选择合适的才是最好的。",
           "a_vn": "Muốn nói với chúng ta rằng không chỉ việc mua đồ, rất nhiều việc trong đời cũng như vậy, chọn thứ phù hợp mới là tốt nhất."
         }

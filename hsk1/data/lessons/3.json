@@ -721,16 +721,16 @@
       "audio_vocab": "3-6.mp3",
       "questions": [
         {
-          "q_cn": "谁给一飞打电话？",
-          "q_vn": "Ai gọi điện cho Nhất Phi?",
-          "a_cn": "王一雪给王一飞打电话。",
-          "a_vn": "Vương Nhất Tuyết gọi điện cho Vương Nhất Phi."
+          "q_cn": "谁是一飞的姐姐？",
+          "q_vn": "Ai là chị gái của Nhất Phi?",
+          "a_cn": "王一雪是一飞的姐姐。",
+          "a_vn": "Vương Nhất Tuyết là chị gái của Nhất Phi."
         },
         {
           "q_cn": "一飞的工作忙吗？",
           "q_vn": "Công việc của Nhất Phi có bận không?",
-          "a_cn": "是，他的工作还很忙。",
-          "a_vn": "Có, công việc của anh ấy vẫn rất bận."
+          "a_cn": "是，一飞的工作还很忙。",
+          "a_vn": "Có, công việc của Nhất Phi vẫn rất bận."
         },
         {
           "q_cn": "姐姐忙吗？",

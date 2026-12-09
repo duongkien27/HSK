@@ -567,10 +567,10 @@
       "audio_vocab": "10-6 @xitoytili_luoluodafang.mp3",
       "questions": [
         {
-          "q_cn": "妈妈买了什么放在桌子上?",
-          "q_vn": "Mẹ mua gì để trên bàn?",
-          "a_cn": "妈妈买了奶茶放在桌子上。",
-          "a_vn": "Mẹ mua trà sữa để trên bàn."
+          "q_cn": "桌子上有妈妈买的什么东西?",
+          "q_vn": "Trên bàn có thứ gì mẹ mua?",
+          "a_cn": "桌子上有妈妈买的奶茶。",
+          "a_vn": "Trên bàn có trà sữa mẹ mua."
         },
         {
           "q_cn": "小雪这次考试考得怎么样?",

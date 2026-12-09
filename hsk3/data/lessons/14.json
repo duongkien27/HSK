@@ -735,19 +735,19 @@
         {
           "q_cn": "李文借的词典为什么没时间去还？",
           "q_vn": "Vì sao Lý Văn mượn từ điển nhưng không có thời gian đi trả?",
-          "a_cn": "文中没有说明具体原因，只说李文没时间去。",
+          "a_cn": "文中没有说明原因，只说李文没时间去。",
           "a_vn": "Văn bản không nói rõ lý do cụ thể, chỉ nói Lý Văn không có thời gian đi."
         },
         {
-          "q_cn": "白佳月要帮李文借的那本书叫什么名字？",
+          "q_cn": "白家月要帮李文借的那本书叫什么名字？",
           "q_vn": "Cuốn sách Bạch Gia Nguyệt giúp Lý Văn mượn tên là gì?",
           "a_cn": "那本书叫《名人的故事》。",
           "a_vn": "Cuốn sách đó tên là \"Câu chuyện về những người nổi tiếng\"."
         },
         {
-          "q_cn": "白佳月下午有几节课？",
+          "q_cn": "白家月下午有几节课？",
           "q_vn": "Chiều nay Bạch Gia Nguyệt có mấy tiết học?",
-          "a_cn": "白佳月下午只有两节课。",
+          "a_cn": "白家月下午只有两节课。",
           "a_vn": "Chiều nay Bạch Gia Nguyệt chỉ có hai tiết học."
         }
       ]
@@ -802,19 +802,19 @@
       "audio_vocab": "14-4.mp3",
       "questions": [
         {
-          "q_cn": "白佳月今天要做什么事？",
+          "q_cn": "白家月今天要做什么事？",
           "q_vn": "Hôm nay Bạch Gia Nguyệt phải làm những việc gì?",
           "a_cn": "她要先去图书馆借书，然后去游泳。",
           "a_vn": "Cô phải đi thư viện mượn sách trước, sau đó đi bơi."
         },
         {
-          "q_cn": "白佳月为什么进不去图书馆？",
+          "q_cn": "白家月为什么进不去图书馆？",
           "q_vn": "Vì sao Bạch Gia Nguyệt không vào được thư viện?",
           "a_cn": "因为她的校园卡不见了，没有卡进不去图书馆。",
           "a_vn": "Vì thẻ sinh viên của cô không thấy đâu, không có thẻ thì không vào được thư viện."
         },
         {
-          "q_cn": "白佳月为什么一定要去图书馆？",
+          "q_cn": "白家月为什么一定要去图书馆？",
           "q_vn": "Vì sao Bạch Gia Nguyệt nhất định phải đi thư viện?",
           "a_cn": "因为她还得帮李文还书。",
           "a_vn": "Vì cô còn phải giúp Lý Văn trả sách."
@@ -861,9 +861,9 @@
       "audio_vocab": "14-6.mp3",
       "questions": [
         {
-          "q_cn": "白佳月打算和谁一起表演节目？",
+          "q_cn": "白家月打算和谁一起表演节目？",
           "q_vn": "Bạch Gia Nguyệt định biểu diễn tiết mục cùng ai?",
-          "a_cn": "白佳月要和几个女生一起表演节目。",
+          "a_cn": "白家月要和几个女生一起表演节目。",
           "a_vn": "Bạch Gia Nguyệt sẽ biểu diễn tiết mục cùng vài bạn nữ."
         },
         {
@@ -875,7 +875,7 @@
         {
           "q_cn": "李文没找到人一起表演，打算怎么办？",
           "q_vn": "Lý Văn không tìm được người biểu diễn cùng, định làm thế nào?",
-          "a_cn": "白佳月建议她找不到人就一个人唱。",
+          "a_cn": "白家月说她找不到人就一个人唱。",
           "a_vn": "Bạch Gia Nguyệt gợi ý nếu không tìm được người thì cứ hát một mình."
         }
       ]

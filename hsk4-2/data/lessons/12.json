@@ -1139,7 +1139,7 @@
         {
           "q_cn": "王一飞和杨同乐在商场做什么？",
           "q_vn": "Vương Nhất Phi và Dương Đồng Lạc đang làm gì ở trung tâm thương mại？",
-          "a_cn": "他们在给父母买衣服，正在挑选一件适合老妈穿的毛衣。",
+          "a_cn": "他们在给父母买衣服，正在选一件适合老妈穿的毛衣。",
           "a_vn": "Họ đang mua quần áo cho cha mẹ, đang chọn một chiếc áo len hợp với mẹ."
         },
         {
@@ -1149,8 +1149,8 @@
           "a_vn": "Nhân viên bán hàng nói người già mặc màu này là vừa, màu không đậm, chất lượng đặc biệt tốt, hơn nữa cửa hàng cuối năm có chương trình giảm giá còn 70%."
         },
         {
-          "q_cn": "杨同乐对给老妈买毛衣这件事是什么态度？",
-          "q_vn": "Dương Đồng Lạc có thái độ thế nào về việc mua áo len cho mẹ？",
+          "q_cn": "杨同乐对给老妈买毛衣这件事是什么看法？",
+          "q_vn": "Dương Đồng Lạc nhìn nhận thế nào về việc mua áo len cho mẹ？",
           "a_cn": "他觉得老妈高兴比什么都重要，所以愿意买这件毛衣给她。",
           "a_vn": "Anh ấy cảm thấy mẹ vui vẻ là quan trọng hơn tất cả, nên sẵn lòng mua chiếc áo len này cho bà."
         }
@@ -1289,20 +1289,20 @@
       "audio_vocab": "",
       "questions": [
         {
-          "q_cn": "林静静下班回家后做了什么，她当时的心情怎么样？",
-          "q_vn": "Sau khi tan làm về nhà, Lâm Tĩnh Tĩnh đã làm gì, tâm trạng của cô lúc đó thế nào？",
+          "q_cn": "她下班回家后做了什么，她当时的心情怎么样？",
+          "q_vn": "Sau khi tan làm về nhà, cô đã làm gì, tâm trạng của cô lúc đó thế nào？",
           "a_cn": "她把父母从老家寄来的鸡汤热了热，闻到熟悉的味道时，平时冷静的她鼻子还是酸了，心里很感动。",
           "a_vn": "Cô hâm nóng lại món canh gà mà cha mẹ từ quê gửi đến, khi ngửi thấy mùi vị quen thuộc, cô vốn luôn bình tĩnh mà mũi vẫn cay cay, trong lòng rất xúc động."
         },
         {
-          "q_cn": "父母为什么每个月都给林静静寄好吃的？",
-          "q_vn": "Vì sao mỗi tháng cha mẹ đều gửi đồ ăn ngon cho Lâm Tĩnh Tĩnh？",
+          "q_cn": "父母为什么每个月都给她寄好吃的？",
+          "q_vn": "Vì sao mỗi tháng cha mẹ đều gửi đồ ăn ngon cho cô？",
           "a_cn": "因为父母担心她一个人在北京工作，为了节约时间而不好好吃饭，所以每个月都给她寄各种好吃的。",
           "a_vn": "Vì cha mẹ lo lắng cô một mình làm việc ở Bắc Kinh, vì tiết kiệm thời gian mà không ăn uống đàng hoàng, nên mỗi tháng đều gửi cho cô các loại đồ ăn ngon."
         },
         {
-          "q_cn": "父母常对林静静说的话对她有什么影响？",
-          "q_vn": "Những lời cha mẹ thường nói với Lâm Tĩnh Tĩnh có ảnh hưởng gì đến cô？",
+          "q_cn": "父母常对她说的话对她有什么影响？",
+          "q_vn": "Những lời cha mẹ thường nói với cô có ảnh hưởng gì đến cô？",
           "a_cn": "父母常说遇到困难别害怕，要勇敢面对，任何时候都可以和父母商量，这些话让她在生活压力大时还能笑着面对生活。",
           "a_vn": "Cha mẹ thường nói gặp khó khăn đừng sợ, phải can đảm đối mặt, bất cứ khi nào cũng có thể bàn bạc với cha mẹ, những lời này giúp cô dù áp lực sống lớn vẫn có thể mỉm cười đối mặt với cuộc sống."
         }

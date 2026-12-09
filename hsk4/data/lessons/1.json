@@ -1048,22 +1048,22 @@
       "audio_vocab": "1-2.mp3",
       "questions": [
         {
-          "q_cn": "白家月和陈天中到中国以后，首先要把什么材料交给老师？",
+          "q_cn": "白家月和陈天中到中国以后，先要把什么材料交给老师？",
           "q_vn": "Sau khi đến Trung Quốc, Bạch Gia Nguyệt và Trần Thiên Trung trước tiên phải đưa những tài liệu gì cho cô giáo?",
           "a_cn": "他们要把护照、签证和入学通知书交给老师。",
           "a_vn": "Họ phải đưa hộ chiếu, visa và giấy báo nhập học cho cô giáo."
         },
         {
-          "q_cn": "办好手续以后，他们是不是马上就要正式上课？",
-          "q_vn": "Sau khi làm xong thủ tục, họ có phải lập tức học chính thức ngay không?",
+          "q_cn": "办好手续以后，他们是不是马上就要上课？",
+          "q_vn": "Sau khi làm xong thủ tục, họ có phải lập tức học ngay không?",
           "a_cn": "不是，他们要先试听两周，然后再在网上选课。",
           "a_vn": "Không, họ phải dự thính hai tuần trước, sau đó mới chọn môn học trên mạng."
         },
         {
-          "q_cn": "从老师的话可以看出，她对两位留学生的态度怎么样？",
-          "q_vn": "Qua lời nói của cô giáo, có thể thấy thái độ của cô đối với hai du học sinh như thế nào?",
-          "a_cn": "可以看出老师很友好、很热心，欢迎他们，并表示以后有问题都可以来找她。",
-          "a_vn": "Có thể thấy cô giáo rất thân thiện, nhiệt tình, chào mừng họ và cho biết sau này có vấn đề gì đều có thể đến tìm cô."
+          "q_cn": "从老师的话可以看出，她对两位留学生怎么样？",
+          "q_vn": "Qua lời nói của cô giáo, có thể thấy cô đối với hai du học sinh như thế nào?",
+          "a_cn": "可以看出老师很友好、很热心，欢迎他们，还说以后有问题都可以来找她。",
+          "a_vn": "Có thể thấy cô giáo rất thân thiện, nhiệt tình, chào mừng họ, còn nói sau này có vấn đề gì đều có thể đến tìm cô."
         }
       ]
     },
@@ -1187,10 +1187,10 @@
           "a_vn": "Vì sau này cô muốn làm giáo viên tiếng Trung, nên phải chọn chuyên ngành này."
         },
         {
-          "q_cn": "从这篇文章可以看出，外国学生来中国留学的目的是什么？",
-          "q_vn": "Qua bài viết này có thể thấy mục đích của du học sinh nước ngoài khi đến Trung Quốc du học là gì?",
-          "a_cn": "一方面是为了学习语言和知识，另一方面也是为将来的工作和生活做准备。",
-          "a_vn": "Một mặt là để học ngôn ngữ và kiến thức, mặt khác cũng là để chuẩn bị cho công việc và cuộc sống sau này."
+          "q_cn": "从这段话可以看出，外国学生来中国留学的目的是什么？",
+          "q_vn": "Qua đoạn này có thể thấy mục đích của du học sinh nước ngoài khi đến Trung Quốc du học là gì?",
+          "a_cn": "一方面是为了学习汉语和知识，另一方面也是为将来的工作和生活做准备。",
+          "a_vn": "Một mặt là để học tiếng Hán và kiến thức, mặt khác cũng là để chuẩn bị cho công việc và cuộc sống sau này."
         }
       ]
     }

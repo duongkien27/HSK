@@ -510,10 +510,10 @@
           "a_vn": "Ở đó dễ gọi xe taxi."
         },
         {
-          "q_cn": "白家月和安妮最后决定怎么去北京大学？",
-          "q_vn": "Cuối cùng Bạch Gia Nguyệt và Annie quyết định đi đến Đại học Bắc Kinh bằng cách nào?",
-          "a_cn": "她们决定打车去。",
-          "a_vn": "Họ quyết định gọi xe taxi để đi."
+          "q_cn": "白家月和安妮怎么去北京大学？",
+          "q_vn": "Bạch Gia Nguyệt và Annie đi đến Đại học Bắc Kinh bằng cách nào?",
+          "a_cn": "她们打车去。",
+          "a_vn": "Họ đi bằng xe taxi."
         }
       ]
     },
@@ -563,8 +563,8 @@
           "a_vn": "Đại học Bắc Kinh có hơn 40.000 sinh viên."
         },
         {
-          "q_cn": "安妮是怎么知道北京大学的学生数量的？",
-          "q_vn": "Annie biết số lượng sinh viên của Đại học Bắc Kinh từ đâu?",
+          "q_cn": "安妮是怎么知道北京大学有多少学生的？",
+          "q_vn": "Annie biết Đại học Bắc Kinh có bao nhiêu sinh viên bằng cách nào?",
           "a_cn": "是网上说的。",
           "a_vn": "Là do trên mạng nói vậy."
         },
@@ -628,8 +628,8 @@
           "a_vn": "Vé xem phim rất rẻ, có loại còn không đến hai mươi đồng."
         },
         {
-          "q_cn": "白家月最后想不想去看电影？",
-          "q_vn": "Cuối cùng Bạch Gia Nguyệt có muốn đi xem phim không?",
+          "q_cn": "白家月想不想去看电影？",
+          "q_vn": "Bạch Gia Nguyệt có muốn đi xem phim không?",
           "a_cn": "她不想去看电影，她觉得北京大学已经很好看了。",
           "a_vn": "Cô ấy không muốn đi xem phim, cô thấy Đại học Bắc Kinh đã rất đẹp rồi."
         }

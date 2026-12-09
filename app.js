@@ -260,6 +260,15 @@ function attachVocabRowEvents(container) {
   container.querySelectorAll('[data-speak]').forEach(btn => {
     btn.addEventListener('click', () => speak(decodeURIComponent(btn.getAttribute('data-speak'))));
   });
+  container.querySelectorAll('[data-info-toggle]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const wrap = btn.closest('.info-wrap');
+      const body = wrap && wrap.querySelector('.info-body');
+      if (!body) return;
+      const nowHidden = body.classList.toggle('hide-content');
+      btn.classList.toggle('on', !nowHidden);
+    });
+  });
   container.querySelectorAll('[data-write]').forEach(btn => {
     btn.addEventListener('click', () => openStrokeModal({
       hanzi: decodeURIComponent(btn.getAttribute('data-write')),
@@ -301,12 +310,21 @@ function renderVocabAll(main) {
           <option value="">Tất cả bài</option>
           ${LESSONS.map(l => `<option value="${l.id}">Bài ${l.id}</option>`).join('')}
         </select>
+        <button class="btn btn-primary" id="createWorkbookBtn" disabled title="Chọn một bài để tạo vở tập viết">✎ Tạo vở tập viết</button>
       </div>
       <div class="vocab-card-list" id="vocabAllList"></div>
     </div>
   `;
   const search = document.getElementById('vocabAllSearch');
   const lessonSel = document.getElementById('vocabAllLesson');
+  const workbookBtn = document.getElementById('createWorkbookBtn');
+  function updateWorkbookBtn() {
+    workbookBtn.disabled = !lessonSel.value;
+  }
+  workbookBtn.addEventListener('click', () => {
+    if (!lessonSel.value) return;
+    openWritingWorkbook(parseInt(lessonSel.value, 10));
+  });
   function renderList() {
     const q = search.value.trim().toLowerCase();
     const lid = lessonSel.value;
@@ -324,8 +342,9 @@ function renderVocabAll(main) {
     attachVocabRowEvents(listEl);
   }
   search.addEventListener('input', () => { state.searchQuery = search.value; renderList(); });
-  lessonSel.addEventListener('change', renderList);
+  lessonSel.addEventListener('change', () => { renderList(); updateWorkbookBtn(); });
   renderList();
+  updateWorkbookBtn();
   if (state.searchQuery) search.focus();
 }
 
@@ -405,6 +424,11 @@ function renderVocabTab(el, lesson) {
   renderList();
 }
 
+const INFO_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="icon-info" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="7.8" r="0.9" fill="currentColor" stroke="none"/><line x1="12" y1="11" x2="12" y2="16.5"/></svg>';
+function infoToggleBtnHtml() {
+  return `<button class="info-btn" data-info-toggle title="Xem nghĩa / pinyin">${INFO_ICON_SVG}</button>`;
+}
+
 function qaSectionHtml(questions) {
   if (!questions || !questions.length) return '';
   return `
@@ -414,15 +438,17 @@ function qaSectionHtml(questions) {
         <div class="qa-item">
           <div class="qa-question">
             <span class="qa-num">${qi + 1}.</span>
-            <div class="qa-q-text">
-              <div class="qa-q-cn hanzi">${q.q_cn} <button class="vspeak vspeak-sm" data-speak="${encodeURIComponent(q.q_cn)}" title="Phát âm">${SPEAKER_ICON_SVG}</button></div>
-              <div class="qa-q-vn">${q.q_vn}</div>
+            <div class="qa-q-text info-wrap">
+              <div class="qa-q-cn hanzi">${q.q_cn} <button class="vspeak vspeak-sm" data-speak="${encodeURIComponent(q.q_cn)}" title="Phát âm">${SPEAKER_ICON_SVG}</button> ${infoToggleBtnHtml()}</div>
+              <div class="qa-q-vn info-body hide-content">${q.q_vn}</div>
             </div>
           </div>
           <button class="qa-reveal" data-qa-reveal>Xem đáp án</button>
           <div class="qa-answer hide-content">
-            <div class="qa-a-cn hanzi">${q.a_cn}</div>
-            <div class="qa-a-vn">${q.a_vn}</div>
+            <div class="qa-a-wrap info-wrap">
+              <div class="qa-a-cn hanzi">${q.a_cn} ${infoToggleBtnHtml()}</div>
+              <div class="qa-a-vn info-body hide-content">${q.a_vn}</div>
+            </div>
           </div>
         </div>
       `).join('')}
@@ -432,10 +458,12 @@ function qaSectionHtml(questions) {
 
 function exampleRowHtml(ex) {
   return `
-    <div class="example-row">
-      <div class="ex-cn hanzi">${ex.cn} <button class="vspeak vspeak-sm" data-speak="${encodeURIComponent(ex.cn)}" title="Phát âm">${SPEAKER_ICON_SVG}</button></div>
-      ${ex.pinyin ? `<div class="ex-pinyin">${ex.pinyin}</div>` : ''}
-      ${ex.vn ? `<div class="ex-vn">${ex.vn}</div>` : ''}
+    <div class="example-row info-wrap">
+      <div class="ex-cn hanzi">${ex.cn} <button class="vspeak vspeak-sm" data-speak="${encodeURIComponent(ex.cn)}" title="Phát âm">${SPEAKER_ICON_SVG}</button> ${infoToggleBtnHtml()}</div>
+      <div class="ex-info info-body hide-content">
+        ${ex.pinyin ? `<div class="ex-pinyin">${ex.pinyin}</div>` : ''}
+        ${ex.vn ? `<div class="ex-vn">${ex.vn}</div>` : ''}
+      </div>
     </div>
   `;
 }
@@ -1001,6 +1029,188 @@ function strokeQuiz() {
 
 function closeStrokeModal() {
   document.getElementById('strokeModal').classList.remove('show');
+}
+
+/* ===== Writing workbook (vở tập viết) PDF-style preview per lesson ===== */
+function isHanziChar(ch) {
+  return /[一-鿿]/.test(ch);
+}
+
+function wbStrokeSvg(strokesSubset) {
+  const paths = strokesSubset.map(d => `<path d="${d}" fill="#111" stroke="#111" stroke-width="1"/>`).join('');
+  return `<svg viewBox="0 0 1024 1024"><g transform="scale(1,-1) translate(0,-900)">${paths}</g></svg>`;
+}
+
+const WB_CONTENT_WIDTH_MM = 170;
+const WB_CELL_MM = 12;
+const WB_GAP_MM = 2;
+
+function wbMakeTzCell(text, guide) {
+  const cls = guide ? 'glyph guide' : 'glyph';
+  return `<div class="tz-cell">${text ? `<span class="${cls}">${escapeHtml(text)}</span>` : ''}</div>`;
+}
+
+function wbBuildCharSection(ch, strokeData) {
+  const data = strokeData[ch];
+  const strokeCount = data ? data.strokes.length : 0;
+  let buildHtml = '';
+  if (data) {
+    for (let i = 1; i <= strokeCount; i++) {
+      buildHtml += `<div class="stroke-box">${wbStrokeSvg(data.strokes.slice(0, i))}</div>`;
+    }
+  } else {
+    buildHtml = `<span style="font-size:12px;color:#999;">(không tìm thấy dữ liệu nét cho "${ch}")</span>`;
+  }
+
+  const totalCells = Math.max(3, Math.floor(WB_CONTENT_WIDTH_MM / WB_CELL_MM));
+  const guideCells = Math.min(2, totalCells);
+  let practiceHtml = '';
+  for (let i = 0; i < guideCells; i++) practiceHtml += wbMakeTzCell(ch, true);
+  for (let i = guideCells; i < totalCells; i++) practiceHtml += wbMakeTzCell('', false);
+
+  return `
+    <div class="char-section">
+      <div class="char-label-col">${ch}<span class="cnt">${strokeCount} nét</span></div>
+      <div class="stroke-build">${buildHtml}</div>
+    </div>
+    <div class="practice-row">${practiceHtml}</div>
+  `;
+}
+
+function wbBuildWholeWordRow(word) {
+  const chars = [...word].filter(isHanziChar);
+  const groupWidthMm = chars.length * WB_CELL_MM;
+  const repeats = Math.max(2, Math.floor((WB_CONTENT_WIDTH_MM + WB_GAP_MM) / (groupWidthMm + WB_GAP_MM)));
+  const guideRepeats = Math.min(2, repeats);
+  let html = '';
+  for (let r = 0; r < repeats; r++) {
+    const guide = r < guideRepeats;
+    let groupHtml = '';
+    for (const ch of chars) {
+      groupHtml += wbMakeTzCell(guide ? ch : '', guide);
+    }
+    html += `<div class="word-group">${groupHtml}</div>`;
+  }
+  return `<div class="practice-row">${html}</div>`;
+}
+
+function wbBuildWordBlock(v, strokeData) {
+  const chars = [...v.hanzi].filter(isHanziChar);
+  let charSections = '';
+  for (const ch of chars) {
+    charSections += wbBuildCharSection(ch, strokeData);
+  }
+  const wordRow = chars.length > 1 ? wbBuildWholeWordRow(v.hanzi) : '';
+  return `
+    <div class="word-block">
+      <div class="word-header">${escapeHtml(v.hanzi)} <span style="font-weight:400;">/${escapeHtml(v.pinyin || '')}/</span> <span class="vn">${escapeHtml(v.vn || '')}</span></div>
+      ${charSections}
+      ${wordRow}
+    </div>
+  `;
+}
+
+const WB_CSS = `
+  @page { size: A4; margin: 12mm 10mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; padding: 0; color: #222; background: #e9e9e9; }
+  .toolbar {
+    position: sticky; top: 0; z-index: 10; background: #2d3b4e; color: #fff;
+    padding: 10px 16px; display: flex; align-items: center; gap: 12px; font-size: 14px;
+  }
+  .toolbar button { background: #4a7fd1; color: #fff; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+  .toolbar button:hover { background: #3a6fc1; }
+  .book { width: 210mm; margin: 16px auto; background: #fff; box-shadow: 0 0 12px rgba(0,0,0,0.25); }
+  .lesson-page { padding: 14mm 10mm; }
+  .lesson-title {
+    text-align: center; font-size: 20px; font-weight: 700; margin-bottom: 14px;
+    color: #1d3557; border-bottom: 3px solid #1d3557; padding-bottom: 6px;
+  }
+  .word-block { border: 1px solid #888; margin-bottom: 10px; page-break-inside: avoid; }
+  .word-header { background: #1d3557; color: #fff; text-align: center; font-weight: 700; font-size: 15px; padding: 5px 4px; }
+  .word-header .vn { font-weight: 400; font-style: italic; }
+  .char-section { display: flex; border-top: 1px solid #ccc; }
+  .char-section:first-of-type { border-top: none; }
+  .char-label-col {
+    width: 70px; flex: 0 0 70px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border-right: 1px solid #ccc; font-size: 34px; font-weight: 700; font-family: "KaiTi","STKaiti", serif; padding: 4px 2px;
+  }
+  .char-label-col .cnt { font-size: 10px; font-weight: 400; color: #666; font-family: Arial, sans-serif; }
+  .stroke-build { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 2px; padding: 3px; }
+  .stroke-box { width: 30px; height: 30px; border: 1px solid #ddd; background: #fafafa; }
+  .stroke-box svg { width: 100%; height: 100%; display: block; }
+  .practice-row { display: flex; flex-wrap: wrap; border-top: 1px dashed #bbb; }
+  .tz-cell {
+    position: relative; width: 12mm; height: 12mm; border: 1px solid #999; margin: -1px 0 0 -1px;
+    overflow: hidden; flex: none; display: flex; align-items: center; justify-content: center;
+  }
+  .word-group { display: flex; margin-right: 2mm; }
+  .word-group:last-child { margin-right: 0; }
+  .tz-cell::before, .tz-cell::after { content: ""; position: absolute; }
+  .tz-cell::before { left: 50%; top: 0; bottom: 0; border-left: 1px dashed #b7c0cc; transform: translateX(-50%); }
+  .tz-cell::after { top: 50%; left: 0; right: 0; border-top: 1px dashed #b7c0cc; transform: translateY(-50%); }
+  .tz-cell .glyph { position: relative; z-index: 1; font-family: "KaiTi","STKaiti", serif; }
+  .tz-cell .glyph.guide { color: #c0392b; opacity: 0.55; font-size: 32px; }
+  @media print {
+    body { background: #fff; }
+    .toolbar { display: none; }
+    .book { box-shadow: none; margin: 0; width: auto; }
+  }
+`;
+
+function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
+  const wordsHtml = vocabList.map(v => wbBuildWordBlock(v, strokeData)).join('');
+  const title = `${levelLabel} - Bài ${lesson.id} - Vở tập viết từ mới`;
+  return `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>${escapeHtml(title)}</title>
+<style>${WB_CSS}</style>
+</head>
+<body>
+  <div class="toolbar">
+    <strong>${escapeHtml(title)}</strong>
+    <button onclick="window.print()">Tải PDF</button>
+  </div>
+  <div class="book">
+    <section class="lesson-page">
+      <div class="lesson-title">${escapeHtml(title)}</div>
+      ${wordsHtml}
+    </section>
+  </div>
+</body>
+</html>`;
+}
+
+async function openWritingWorkbook(lessonId) {
+  const win = window.open('', '_blank');
+  if (win) {
+    win.document.write('<!DOCTYPE html><title>Đang tạo vở tập viết…</title><body style="font-family:sans-serif;padding:40px;color:#555">Đang tạo vở tập viết, vui lòng chờ…</body>');
+    win.document.close();
+  }
+  await ensureLessonLoaded(lessonId);
+  const lesson = LESSONS.find(l => l.id === lessonId);
+  if (!lesson) {
+    if (win) win.document.body.textContent = 'Không tìm thấy bài học.';
+    return;
+  }
+  const vocabList = lesson.vocab || [];
+  const chars = [...new Set(vocabList.flatMap(v => [...v.hanzi].filter(isHanziChar)))];
+  const strokeData = {};
+  await Promise.all(chars.map(async ch => {
+    try {
+      strokeData[ch] = await HanziWriter.loadCharacterData(ch);
+    } catch (e) {
+      strokeData[ch] = null;
+    }
+  }));
+  const html = wbBuildPageHtml(APP_CONFIG.level, lesson, vocabList, strokeData);
+  if (win && !win.closed) {
+    win.document.open();
+    win.document.write(html);
+    win.document.close();
+  }
 }
 
 /* ===== New-word meaning popup (click a highlighted word in bài khóa) ===== */

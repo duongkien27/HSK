@@ -1025,8 +1025,8 @@
       "audio_vocab": "4-2.mp3",
       "questions": [
         {
-          "q_cn": "陈天中遇到了什么麻烦？",
-          "q_vn": "Trần Thiên Trung gặp phải rắc rối gì?",
+          "q_cn": "陈天中遇到了什么问题？",
+          "q_vn": "Trần Thiên Trung gặp phải vấn đề gì?",
           "a_cn": "他忘了交电话费，手机停机了，没带现金，手机没有信号，买不了地铁票。",
           "a_vn": "Anh ấy quên đóng tiền điện thoại nên bị khóa máy, không mang tiền mặt, điện thoại không có sóng, không mua được vé tàu điện ngầm."
         },

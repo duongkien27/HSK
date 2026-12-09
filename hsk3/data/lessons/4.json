@@ -759,9 +759,9 @@
           "a_vn": "Vì bây giờ đi biển hơi lạnh."
         },
         {
-          "q_cn": "他们最后决定去哪儿？",
-          "q_vn": "Cuối cùng họ quyết định đi đâu?",
-          "a_cn": "他们决定去草原。",
+          "q_cn": "他们最后要去哪儿？",
+          "q_vn": "Cuối cùng họ sẽ đi đâu?",
+          "a_cn": "他们要去草原。",
           "a_vn": "Họ quyết định đi thảo nguyên."
         },
         {
@@ -829,7 +829,7 @@
           "a_vn": "Vừa ra cửa là thấy bò và cừu."
         },
         {
-          "q_cn": "王一飞提醒不要忘记带什么东西？",
+          "q_cn": "王一飞让他们别忘了带什么东西？",
           "q_vn": "Vương Nhất Phi nhắc đừng quên mang theo gì?",
           "a_cn": "别忘了拿上新买的相机。",
           "a_vn": "Đừng quên mang theo máy ảnh mới mua."
@@ -915,7 +915,7 @@
       "audio_vocab": "4-8.mp3",
       "questions": [
         {
-          "q_cn": "他们到达的时候天怎么样？",
+          "q_cn": "他们到的时候天怎么样？",
           "q_vn": "Khi họ đến nơi trời như thế nào?",
           "a_cn": "天已经黑了。",
           "a_vn": "Trời đã tối rồi."
@@ -927,7 +927,7 @@
           "a_vn": "Anh ấy rất nhiệt tình, luôn chờ họ ở sân bay, không hề sốt ruột, còn giới thiệu nhiều thứ và chuẩn bị hoa quả."
         },
         {
-          "q_cn": "作者对宾馆的房间满意吗？",
+          "q_cn": "她对宾馆的房间满意吗？",
           "q_vn": "Tác giả có hài lòng với phòng khách sạn không?",
           "a_cn": "非常满意，房间又大又干净，跟她想的一样漂亮。",
           "a_vn": "Rất hài lòng, phòng vừa rộng vừa sạch sẽ, đẹp đúng như cô tưởng tượng."

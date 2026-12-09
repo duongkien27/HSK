@@ -1099,14 +1099,14 @@
         {
           "q_cn": "到站后他们打算先去哪里？为什么？",
           "q_vn": "Sau khi đến nơi họ định đi đâu trước? Vì sao?",
-          "a_cn": "他们打算先去西湖，因为夜里的西湖更美。",
-          "a_vn": "Họ định đi Tây Hồ trước, vì Tây Hồ về đêm càng đẹp hơn."
+          "a_cn": "他们打算先去那个有名的地方，因为夜里那里更美。",
+          "a_vn": "Họ định đến nơi nổi tiếng đó trước, vì nơi đó về đêm càng đẹp hơn."
         },
         {
           "q_cn": "后天他们计划做什么？",
           "q_vn": "Ngày kia họ dự định làm gì?",
-          "a_cn": "他们计划坐大巴去苏州看苏州园林。",
-          "a_vn": "Họ dự định đi xe khách đến Tô Châu xem vườn cảnh Tô Châu."
+          "a_cn": "他们计划坐大巴去看有名的园林。",
+          "a_vn": "Họ dự định đi xe khách đến xem khu vườn cảnh nổi tiếng."
         }
       ]
     },
@@ -1167,14 +1167,14 @@
         {
           "q_cn": "安妮在飞机上读什么？",
           "q_vn": "Anni đọc gì trên máy bay?",
-          "a_cn": "她在读唐诗。",
-          "a_vn": "Cô ấy đang đọc thơ Đường."
+          "a_cn": "她在读一本书。",
+          "a_vn": "Cô ấy đang đọc một cuốn sách."
         },
         {
           "q_cn": "他们这次旅行的最终目的地是哪里？",
           "q_vn": "Điểm đến cuối cùng của chuyến đi này là đâu?",
-          "a_cn": "他们的最终目的地是西双版纳，在西安转机。",
-          "a_vn": "Điểm đến cuối cùng của họ là Tây Song Bản Nạp, họ chuyển chuyến ở Tây An."
+          "a_cn": "他们的最终目的地是那个有名的地方，在西安转机。",
+          "a_vn": "Điểm đến cuối cùng của họ là một nơi nổi tiếng, họ chuyển chuyến ở Tây An."
         },
         {
           "q_cn": "安妮猜很多旅客是去做什么的？李文怎么回应？",
@@ -1226,8 +1226,8 @@
           "a_vn": "Vì vào ngày lễ nhiều người đi du lịch, không đặt sớm thì rất khó đặt được vé máy bay, khách sạn và vé tham quan."
         },
         {
-          "q_cn": "他们这次去西双版纳为什么选择转机？",
-          "q_vn": "Vì sao lần này đi Tây Song Bản Nạp họ chọn chuyển chuyến bay?",
+          "q_cn": "他们这次去那个地方为什么选择转机？",
+          "q_vn": "Vì sao lần này đi nơi đó họ chọn chuyển chuyến bay?",
           "a_cn": "因为转机比直飞便宜了百分之四十多，虽然累一点儿，但很值得。",
           "a_vn": "Vì chuyển chuyến rẻ hơn bay thẳng hơn bốn mươi phần trăm, tuy có mệt một chút nhưng rất đáng."
         }
@@ -1272,8 +1272,8 @@
         {
           "q_cn": "安妮在西安有什么特别的体验？",
           "q_vn": "Anni có trải nghiệm đặc biệt gì ở Tây An?",
-          "a_cn": "她遇到了身穿唐装的对诗人，和对诗人对诗，觉得唐诗活了。",
-          "a_vn": "Cô gặp người đối thơ mặc trang phục nhà Đường, đối thơ cùng người đó, cảm thấy thơ Đường như sống lại."
+          "a_cn": "她遇到了一个穿特别衣服的人，和他一起玩了一个很特别的游戏，觉得非常有意思。",
+          "a_vn": "Cô gặp một người mặc trang phục đặc biệt, cùng chơi một trò chơi rất đặc biệt với người đó, cảm thấy vô cùng thú vị."
         }
       ]
     }

@@ -262,6 +262,13 @@ html, body {
 .vspeak { background: none; border: none; cursor: pointer; color: var(--muted); padding: 0; display: inline-flex; align-items: center; vertical-align: middle; flex-shrink: 0; }
 .icon-speaker { width: 17px; height: 17px; display: block; }
 .vspeak-sm .icon-speaker { width: 14px; height: 14px; }
+.info-btn {
+  background: none; border: none; cursor: pointer; color: var(--muted); padding: 0;
+  display: inline-flex; align-items: center; vertical-align: middle; flex-shrink: 0; opacity: 0.7;
+}
+.info-btn:hover { opacity: 1; color: var(--orange-dark); }
+.info-btn.on { color: var(--orange-dark); opacity: 1; }
+.icon-info { width: 15px; height: 15px; display: block; }
 .icon-nav { width: 18px; height: 18px; display: block; flex-shrink: 0; }
 .vocab-row .vwrite {
   background: var(--orange-light); color: var(--orange-dark); border: none; cursor: pointer;

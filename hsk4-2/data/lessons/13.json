@@ -1144,8 +1144,8 @@
         {
           "q_cn": "刘明一家去北京野生动物园的哪个区看动物？他们看到了什么？",
           "q_vn": "Gia đình Lưu Minh đến khu nào của Vườn thú hoang dã Bắc Kinh để xem động vật? Họ đã nhìn thấy gì？",
-          "a_cn": "他们先去了猛兽区，看到了熊和东北虎等动物。",
-          "a_vn": "Họ đã đến khu thú dữ trước, nhìn thấy gấu, hổ Đông Bắc và các động vật khác."
+          "a_cn": "他们先去了有老虎和熊的那个区，看到了熊和东北虎等动物。",
+          "a_vn": "Họ đã đến khu có hổ và gấu trước, nhìn thấy gấu, hổ Đông Bắc và các động vật khác."
         },
         {
           "q_cn": "景区的车是怎么安排游客看动物的？",
@@ -1305,15 +1305,15 @@
           "a_vn": "Trước Tết người ta vừa phải dọn dẹp nhà cửa, lau chùi vệ sinh, vừa phải chuẩn bị các loại món ăn ngon."
         },
         {
-          "q_cn": "除夕晚上，一家人一般会做什么？",
-          "q_vn": "Tối trừ tịch, cả nhà thường làm gì？",
-          "a_cn": "除夕晚上，一家人一边吃年夜饭，一边看春晚，零点一到还会互相祝新年快乐。",
-          "a_vn": "Tối trừ tịch, cả nhà vừa ăn bữa cơm giao thừa vừa xem Gala mừng xuân, vừa đến giao thừa còn chúc nhau năm mới vui vẻ."
+          "q_cn": "春节晚上，一家人一般会做什么？",
+          "q_vn": "Vào buổi tối ngày Tết, cả nhà thường làm gì？",
+          "a_cn": "春节晚上，一家人一边吃年夜饭，一边看春晚，零点一到还会互相祝新年快乐。",
+          "a_vn": "Vào buổi tối ngày Tết, cả nhà vừa ăn bữa cơm đoàn viên vừa xem Gala mừng xuân, đến đúng giao thừa còn chúc nhau năm mới vui vẻ."
         },
         {
           "q_cn": "作者现在人到中年，为什么仍然很喜欢春节？",
           "q_vn": "Hiện nay tác giả đã bước vào tuổi trung niên, vì sao vẫn rất yêu thích Tết Nguyên đán？",
-          "a_cn": "因为春节承载着他童年最美好的记忆，过节时让他更想念父母和兄弟姐妹，所以他仍然最喜欢春节。",
+          "a_cn": "因为春节带着他童年最美好的记忆，过节时让他更想父母和兄弟姐妹，所以他仍然最喜欢春节。",
           "a_vn": "Vì Tết Nguyên đán mang trong mình những kỷ niệm đẹp nhất thời thơ ấu của anh, khi đến ngày lễ khiến anh càng nhớ cha mẹ và anh chị em, nên anh vẫn yêu thích Tết Nguyên đán nhất."
         }
       ]

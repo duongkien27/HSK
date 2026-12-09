@@ -762,8 +762,8 @@
           "a_vn": "Cô ấy muốn uống trà xanh, ăn sủi cảo."
         },
         {
-          "q_cn": "李文和家月现在感觉怎么样？",
-          "q_vn": "Lý Văn và Gia Nguyệt hiện giờ cảm thấy thế nào？",
+          "q_cn": "李文和家月现在怎么样？",
+          "q_vn": "Lý Văn và Gia Nguyệt hiện giờ thế nào？",
           "a_cn": "飞了这么远，他们现在又饿又渴。",
           "a_vn": "Bay xa như vậy, bây giờ họ vừa đói vừa khát."
         },
@@ -933,20 +933,20 @@
       "audio_vocab": "2-8 @xitoytili_luoluodafang.mp3",
       "questions": [
         {
-          "q_cn": "作者在国外的时候早饭一般吃什么？",
-          "q_vn": "Khi ở nước ngoài, tác giả thường ăn gì vào bữa sáng?",
+          "q_cn": "他在国外的时候早饭经常吃什么？",
+          "q_vn": "Khi ở nước ngoài, anh ấy thường ăn gì vào bữa sáng?",
           "a_cn": "早饭他吃一个面包，有时候吃一块蛋糕，再喝一杯咖啡。",
           "a_vn": "Bữa sáng anh ấy ăn một chiếc bánh mì, có lúc ăn một miếng bánh kem, rồi uống thêm một ly cà phê."
         },
         {
-          "q_cn": "快要考试的时候，作者为什么好几天只吃方便面？",
-          "q_vn": "Vào lúc gần thi, vì sao tác giả mấy ngày liền chỉ ăn mì ăn liền?",
+          "q_cn": "快要考试的时候，他为什么好几天只吃方便面？",
+          "q_vn": "Vào lúc gần thi, vì sao anh ấy mấy ngày liền chỉ ăn mì ăn liền?",
           "a_cn": "因为那时候又忙又累，没时间出去吃饭，家里又什么吃的都没有。",
           "a_vn": "Vì lúc đó vừa bận vừa mệt, không có thời gian ra ngoài ăn, trong nhà lại chẳng có gì để ăn."
         },
         {
-          "q_cn": "作者为什么觉得妈妈做的几个简单的菜也非常好吃？",
-          "q_vn": "Vì sao tác giả cảm thấy vài món đơn giản mẹ làm cũng rất ngon?",
+          "q_cn": "他为什么觉得妈妈做的几个简单的菜也非常好吃？",
+          "q_vn": "Vì sao anh ấy cảm thấy vài món đơn giản mẹ làm cũng rất ngon?",
           "a_cn": "因为什么都没有妈妈做的饭好吃。",
           "a_vn": "Vì chẳng có gì ngon bằng cơm mẹ nấu."
         }
