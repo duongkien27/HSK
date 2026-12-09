@@ -39,7 +39,7 @@
       <h1>欢迎 · Chọn cấp độ ôn tập</h1>
       <p>Ôn tập từ vựng, ngữ pháp và bài khóa theo giáo trình <b>新HSK教程</b> (HSK 3.0, bản tiếng Việt).</p>
       <button type="button" class="btn btn-ghost" id="featuresBtn" onclick="document.getElementById('featuresModal').classList.add('show')">Xem các chức năng chính</button>
-      <a class="btn btn-ghost" href="https://forms.gle/Fj5xEgjCc4JBUwaV6" target="_blank" rel="noopener">Báo lỗi / Góp ý</a>
+      <button type="button" class="btn btn-ghost" id="feedbackBtn" onclick="document.getElementById('feedbackModal').classList.add('show')">Báo lỗi / Góp ý</button>
     </div>
     <div class="level-grid">
       <a class="level-card" href="hsk1/index.html">
@@ -93,6 +93,18 @@
       <li><strong>Học từ vựng</strong> &ndash; xem Hán tự, pinyin, nghĩa tiếng Việt và luyện với flashcard lật thẻ.</li>
       <li><strong>Luyện viết chữ</strong> &ndash; tập viết theo thứ tự nét (stroke order) cho từng Hán tự.</li>
     </ul>
+  </div>
+</div>
+
+<div class="modal-overlay" id="feedbackModal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="modal feedback-modal">
+    <div class="flashcard-header">
+      <span>Báo lỗi / Góp ý</span>
+      <button type="button" class="icon-btn" onclick="document.getElementById('feedbackModal').classList.remove('show')">✕</button>
+    </div>
+    <div class="feedback-iframe-wrap">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScXpHIHSPcITQ3qIiOJQ31ERxFsAi-s9YZthizKAB-8DA4FOQ/viewform?embedded=true" loading="lazy">Đang tải…</iframe>
+    </div>
   </div>
 </div>
 

@@ -36,7 +36,7 @@
         <a href="#/home" class="nav-item" data-route="home">Trang chủ</a>
         <a href="#/vocab-all" class="nav-item" data-route="vocab-all">Tạo vở tập viết</a>
         <a href="#/flashcard" class="nav-item" data-route="flashcard">Flashcard ôn tập</a>
-        <a href="https://forms.gle/Fj5xEgjCc4JBUwaV6" class="nav-item" target="_blank" rel="noopener">Báo lỗi / Góp ý</a>
+        <a href="#" class="nav-item" id="feedbackBtn" onclick="event.preventDefault(); document.getElementById('feedbackModal').classList.add('show')">Báo lỗi / Góp ý</a>
       </div>
       <div class="sidebar-section">
         <div class="sidebar-label">10 Bài học</div>
@@ -140,5 +140,17 @@
 <script src="../streak.js"></script>
 <script src="../domain-notice.js"></script>
 <script src="../version-badge.js"></script>
+<div class="modal-overlay" id="feedbackModal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="modal feedback-modal">
+    <div class="flashcard-header">
+      <span>Báo lỗi / Góp ý</span>
+      <button type="button" class="icon-btn" onclick="document.getElementById('feedbackModal').classList.remove('show')">✕</button>
+    </div>
+    <div class="feedback-iframe-wrap">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScXpHIHSPcITQ3qIiOJQ31ERxFsAi-s9YZthizKAB-8DA4FOQ/viewform?embedded=true" loading="lazy">Đang tải…</iframe>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>
