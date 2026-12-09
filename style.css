@@ -567,14 +567,14 @@ html, body {
 .level-card .level-meta { font-size: 13px; color: var(--muted); font-weight: 600; }
 
 
-.app-version-footer {
-  position: fixed; left: 50%; bottom: 10px; transform: translate(-50%, 10px);
-  font-size: 11px; font-weight: 600; color: var(--muted); background: var(--card);
-  border: 1px solid var(--line); border-radius: 20px; padding: 4px 12px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.12); opacity: 0; pointer-events: none;
-  transition: opacity .2s, transform .2s; z-index: 15;
+.app-version-badge {
+  font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px;
+  white-space: nowrap; flex-shrink: 0;
 }
-.app-version-footer.show { opacity: 1; transform: translate(-50%, 0); }
+.topbar .app-version-badge { background: rgba(255,255,255,0.18); color: #fff; }
+.streak-row .app-version-badge {
+  background: var(--card); color: var(--muted); border: 1px solid var(--line); margin-left: 8px;
+}
 
 /* Responsive */
 @media (max-width: 860px) {
