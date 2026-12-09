@@ -584,6 +584,30 @@ html, body {
   background: var(--card); color: var(--muted); border: 1px solid var(--line); margin-left: 8px;
 }
 
+/* Đăng nhập Google (đồng bộ dữ liệu) */
+.auth-slot { display: inline-flex; align-items: center; margin-left: 8px; flex-shrink: 0; }
+.auth-login {
+  font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px; border: none; cursor: pointer;
+  white-space: nowrap;
+}
+.auth-login:hover { filter: brightness(1.1); }
+.topbar .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
+.streak-row .auth-login { background: var(--card); color: var(--muted); border: 1px solid var(--line); }
+.auth-user { display: flex; align-items: center; gap: 6px; }
+.auth-avatar { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.auth-avatar-fallback {
+  display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800;
+  background: var(--orange); color: #fff;
+}
+.topbar .auth-avatar { border: 1.5px solid rgba(255,255,255,0.7); }
+.streak-row .auth-avatar { border: 1.5px solid var(--line); }
+.auth-logout {
+  width: 20px; height: 20px; border-radius: 50%; border: none; cursor: pointer; font-size: 11px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.topbar .auth-logout { background: rgba(255,255,255,0.18); color: #fff; }
+.streak-row .auth-logout { background: var(--card); color: var(--muted); border: 1px solid var(--line); }
+
 /* Responsive */
 @media (max-width: 860px) {
   .brand-title { display: none; }
