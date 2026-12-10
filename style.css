@@ -471,9 +471,12 @@ html, body {
 .modal.feedback-modal {
   background: var(--bg); border-radius: 18px; width: 100%; max-width: 640px;
   padding: 16px; display: flex; flex-direction: column; gap: 10px;
+  max-height: 85vh; max-height: 85dvh; overflow-y: auto;
 }
+.modal.feedback-modal .flashcard-header { position: sticky; top: 0; background: var(--bg); z-index: 1; }
 .feedback-iframe-wrap {
-  width: 100%; height: min(78vh, 760px); border-radius: 12px; overflow: hidden; background: var(--card);
+  width: 100%; height: min(65vh, 640px); height: min(65dvh, 640px);
+  border-radius: 12px; overflow: hidden; background: var(--card); flex-shrink: 0;
 }
 .feedback-iframe-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
 .modal.flashcard-modal {
