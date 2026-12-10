@@ -342,7 +342,12 @@
         btn.addEventListener("click", openGoalModal);
       });
     }
-    host.insertBefore(banner, host.firstChild);
+    // Chèn ngay sau dòng topline (streak + avatar/đăng nhập) nếu có, để dòng
+    // đó luôn ở trên cùng; nếu không có (trang khác dùng lại host này — hiện
+    // tại chỉ trang chủ có) thì chèn lên đầu như trước.
+    var topline = host.querySelector(".home-hero-topline");
+    if (topline) topline.insertAdjacentElement("afterend", banner);
+    else host.insertBefore(banner, host.firstChild);
   }
 
   // hsk:auth-changed bắn ra TRƯỚC KHI đồng bộ Firestore xong (xem firebase-

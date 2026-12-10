@@ -572,7 +572,6 @@ html, body {
 
 /* Level picker (landing page) */
 .home { min-height: 100vh; background: var(--bg); }
-.home-topbar .streak-badge { margin-left: auto; }
 
 .home-hero {
   position: relative;
@@ -807,7 +806,7 @@ html, body {
   white-space: nowrap;
 }
 .auth-login:hover { filter: brightness(1.1); }
-.topbar .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
+.topbar .auth-login, .home-hero-topline .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
 .auth-user { position: relative; display: flex; align-items: center; }
 .auth-avatar-btn { background: none; border: none; cursor: pointer; padding: 0; display: flex; border-radius: 50%; }
 .auth-avatar { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
@@ -815,7 +814,15 @@ html, body {
   display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800;
   background: var(--orange); color: #fff;
 }
-.topbar .auth-avatar { border: 1.5px solid rgba(255,255,255,0.7); }
+.topbar .auth-avatar, .home-hero-topline .auth-avatar { border: 1.5px solid rgba(255,255,255,0.7); }
+
+/* Dòng streak + đăng nhập/avatar ở đầu hero trang chủ (thay cho thanh công
+   cụ trên cùng đã bỏ) */
+.home-hero-topline { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+
+/* Số phiên bản trong popup "Các chức năng chính" (trang chủ không còn thanh
+   công cụ để hiện cạnh streak badge như các trang khác nữa) */
+.features-version { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 14px; }
 
 .auth-dropdown {
   display: none; position: absolute; top: calc(100% + 8px); right: 0; z-index: 50;
