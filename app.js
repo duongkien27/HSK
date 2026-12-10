@@ -10,6 +10,7 @@ const EXAM_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-
 const HEADPHONE_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v6.5a2.5 2.5 0 0 0 2.5 2.5h1A1.5 1.5 0 0 0 9 18.5v-4A1.5 1.5 0 0 0 7.5 13H6v-2a6 6 0 0 1 12 0v2h-1.5a1.5 1.5 0 0 0-1.5 1.5v4a1.5 1.5 0 0 0 1.5 1.5h1a2.5 2.5 0 0 0 2.5-2.5V11a8 8 0 0 0-8-8Z"/></svg>';
 const CROSS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M6.4 4.98 12 10.59l5.6-5.61L19.02 6.4 13.41 12l5.61 5.6-1.42 1.42L12 13.41l-5.6 5.61-1.42-1.42L10.59 12 4.98 6.4Z"/></svg>';
 const CLOCK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><path d="M12 6.5a1 1 0 0 1 1 1V12l3.2 2.1a1 1 0 1 1-1.1 1.67L11.4 13.3A1 1 0 0 1 11 12.5V7.5a1 1 0 0 1 1-1Z"/></svg>';
+const PENCIL_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25Z"/><path d="M20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"/></svg>';
 
 // Lịch sử các lần làm bài thi thử trực tiếp — ghi đè hoàn toàn khi đồng bộ
 // (giống studyTime/examGoal trong firebase-sync.js), chỉ giữ 20 lần gần nhất.
@@ -505,7 +506,7 @@ function vocabRowHtml(v, opts = {}) {
         <div class="vvn">${v.vn}</div>
       </div>
       ${opts.showLesson ? `<div class="vlesson">Bài ${v.lessonId}</div>` : ''}
-      <button class="vwrite" data-write="${encodeURIComponent(v.hanzi)}" data-pinyin="${encodeURIComponent(v.pinyin)}" data-vn="${encodeURIComponent(v.vn || '')}" title="Thứ tự viết nét chữ">Thứ tự viết nét chữ</button>
+      <button class="vwrite" data-write="${encodeURIComponent(v.hanzi)}" data-pinyin="${encodeURIComponent(v.pinyin)}" data-vn="${encodeURIComponent(v.vn || '')}" title="Thứ tự viết nét chữ">${PENCIL_ICON_SVG}<span class="vwrite-text">Thứ tự viết nét chữ</span></button>
       <button class="icon-btn know-toggle" data-key="${v.key}" title="Đánh dấu đã thuộc" style="background:${known ? '#e1f3e4' : 'var(--line)'}; color:${known ? 'var(--green)' : 'var(--muted)'};">${known ? CHECK_ICON_SVG : STAR_ICON_SVG}</button>
     </div>
   `;
