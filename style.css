@@ -83,7 +83,11 @@ html, body {
   flex-shrink: 0; font-size: 15px; font-weight: 800; letter-spacing: .2px; opacity: 0.96;
   white-space: nowrap; text-align: center;
 }
-.topbar-right .streak-badge { padding: 7px 11px; }
+.topbar-right .streak-badge { padding: 6px 11px; background: #fff; color: var(--orange-dark); }
+/* Icon tìm kiếm: bỏ nền (khác icon-btn khác), chỉ còn icon trần trên nền
+   topbar. */
+.topbar-right #searchToggle { background: none; }
+.topbar-right #searchToggle:hover { background: rgba(255,255,255,0.15); }
 /* .auth-slot mặc định flex-shrink:0 (dùng ở chỗ khác, vd topline trang chủ) —
    riêng ở đây cho phép co lại nếu thiếu chỗ, nút bên trong tự cắt "..." thay
    vì tràn đè lên cột giữa. */
@@ -877,6 +881,14 @@ html, body {
 }
 .auth-login:hover { filter: brightness(1.1); }
 .topbar .auth-login, .home-hero-topline .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
+
+/* Mọi trang trừ trang chủ: nút đăng nhập chỉ còn icon (xem firebase-sync.js) */
+.auth-login-icon {
+  width: 36px; height: 36px; padding: 0; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.18); color: #fff;
+}
+.auth-login-icon:hover { background: rgba(255,255,255,0.3); filter: none; }
 .auth-user { position: relative; display: flex; align-items: center; }
 .auth-avatar-btn { background: none; border: none; cursor: pointer; padding: 0; display: flex; border-radius: 50%; }
 .auth-avatar { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }

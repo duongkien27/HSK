@@ -56,6 +56,8 @@ const firebaseConfig = {
   appId: "1:576776847248:web:208a6c2b97141128fcfd15",
 };
 
+const LOGIN_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>';
+
 const KNOWN_KEYS = ["hsk1_known_v1", "hsk2_known_v1", "hsk3_known_v1", "hsk4_known_v1", "hsk4b_known_v1"];
 const STREAK_KEY = "hsk_streak_v1";
 const STUDY_TIME_KEY = "hsk_study_time_v1";
@@ -593,7 +595,13 @@ function renderAuthUI(user) {
         signOut(auth);
       });
     } else {
-      slot.innerHTML = `<button type="button" class="auth-login">Đăng nhập</button>`;
+      // Trang chủ vẫn hiện nút chữ "Đăng nhập" đầy đủ (đủ chỗ, rõ ràng cho
+      // người mới); các trang khác (HSK1-4, trang cá nhân) thu gọn thành
+      // icon — nhận biết trang chủ qua .home-hero-actions (chỉ có ở đó).
+      const isHomePage = !!document.querySelector(".home-hero-actions");
+      slot.innerHTML = isHomePage
+        ? `<button type="button" class="auth-login">Đăng nhập</button>`
+        : `<button type="button" class="auth-login auth-login-icon" title="Đăng nhập" aria-label="Đăng nhập">${LOGIN_ICON_SVG}</button>`;
       slot.querySelector(".auth-login").addEventListener("click", () => {
         signInWithPopup(auth, provider).catch((e) => {
           console.warn("Đăng nhập Google thất bại:", e);
