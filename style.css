@@ -29,7 +29,7 @@ html, body {
   font-family: "PingFang SC", "Microsoft YaHei", "Heiti SC", "SimHei", "Noto Sans SC", "Segoe UI", sans-serif;
 }
 
-.app { display: flex; flex-direction: column; height: 100vh; }
+.app { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
 
 /* Topbar */
 .topbar {
