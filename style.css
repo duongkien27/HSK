@@ -231,6 +231,51 @@ html, body {
 .tab-btn.active { color: var(--orange-dark); border-bottom-color: var(--orange); }
 .lesson-nav { display: flex; justify-content: space-between; margin-top: 24px; gap: 10px; }
 
+/* Quiz tab (per-lesson new-word quiz) */
+.quiz-intro, .quiz-result {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 32px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.quiz-intro-icon, .quiz-result-icon { font-size: 40px; margin-bottom: 4px; }
+.quiz-intro h3, .quiz-result h3 { margin: 0; font-size: 18px; }
+.quiz-intro p { margin: 0 0 10px; color: var(--muted); font-size: 13.5px; max-width: 360px; }
+.quiz-intro .btn, .quiz-result .btn { margin-top: 6px; }
+.quiz-result-score { font-size: 28px; font-weight: 800; color: var(--orange-dark); }
+.quiz-result-score span { font-size: 15px; font-weight: 600; color: var(--muted); }
+
+.quiz-progress { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 14px; }
+.quiz-question {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px 20px; text-align: center; margin-bottom: 16px;
+}
+.quiz-prompt-hanzi { font-size: 34px; font-weight: 700; }
+.quiz-prompt-pinyin { font-size: 15px; color: var(--muted); margin-top: 4px; }
+.quiz-prompt-vn { font-size: 20px; font-weight: 700; }
+.quiz-prompt-label { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-top: 10px; text-transform: uppercase; letter-spacing: .3px; }
+.quiz-prompt-speak {
+  margin-top: 8px; width: 34px; height: 34px; border-radius: 50%; border: none; cursor: pointer;
+  background: var(--orange-light); color: var(--orange-dark); display: inline-flex; align-items: center; justify-content: center;
+}
+.quiz-prompt-speak:hover { background: #ffe4c2; }
+.quiz-prompt-speak .icon-speaker { width: 16px; height: 16px; }
+
+.quiz-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap: 10px; }
+.quiz-option {
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 12px;
+  padding: 14px 12px; font-size: 14.5px; font-weight: 600; color: var(--ink); cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center;
+}
+.quiz-option .hanzi { font-size: 22px; font-weight: 700; }
+.quiz-option-pinyin { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+.quiz-option:hover:not(:disabled) { border-color: var(--orange); }
+.quiz-option:disabled { cursor: default; }
+.quiz-option.correct { background: #e1f3e4; border-color: var(--green); color: var(--green); }
+.quiz-option.wrong { background: #fde3e0; border-color: var(--red); color: var(--red); }
+
+.quiz-feedback { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 16px; }
+.quiz-fb-ok { color: var(--green); font-weight: 700; }
+.quiz-fb-bad { color: var(--red); font-weight: 700; }
+
 /* Vocab table */
 .vocab-toolbar { display: flex; gap: 10px; margin-bottom: 12px; align-items: center; flex-wrap: wrap; }
 .vocab-toolbar input[type=search] {

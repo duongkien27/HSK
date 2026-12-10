@@ -381,6 +381,7 @@ function renderLesson(main, lesson, tab) {
         <button class="tab-btn" data-tab="vocab">Từ vựng (${lesson.vocab.length})</button>
         <button class="tab-btn" data-tab="grammar">Ngữ pháp (${lesson.grammar.length})</button>
         <button class="tab-btn" data-tab="texts">Bài khóa (${lesson.texts.length})</button>
+        <button class="tab-btn" data-tab="quiz">Quiz</button>
       </div>
       <div id="tabContent"></div>
 
@@ -401,6 +402,7 @@ function renderLesson(main, lesson, tab) {
   const tabContent = document.getElementById('tabContent');
   if (tab === 'grammar') renderGrammarTab(tabContent, lesson);
   else if (tab === 'texts') renderTextsTab(tabContent, lesson);
+  else if (tab === 'quiz') renderQuizTab(tabContent, lesson);
   else renderVocabTab(tabContent, lesson);
 }
 
@@ -422,6 +424,128 @@ function renderVocabTab(el, lesson) {
   }
   search.addEventListener('input', renderList);
   renderList();
+}
+
+/* ===== Quiz tab: multiple-choice quiz on this lesson's new words only.
+   Mixes two question types at random — "đoán nghĩa" (given Hán tự +
+   pinyin, pick the correct Vietnamese meaning) and "đoán từ" (given the
+   Vietnamese meaning, pick the correct Hán tự) — with 3 wrong-answer
+   options drawn from other words in the same lesson. ===== */
+function buildQuizQuestions(lesson) {
+  const pool = lesson.vocab.map((v, i) => vocabEntry(v, lesson, i));
+  const count = Math.min(10, pool.length);
+  const shuffledPool = pool.slice();
+  shuffle(shuffledPool);
+  const chosen = shuffledPool.slice(0, count);
+  return chosen.map(answer => {
+    const type = Math.random() < 0.5 ? 'meaning' : 'word';
+    const otherWords = pool.filter(p => p.key !== answer.key);
+    shuffle(otherWords);
+    const distractors = otherWords.slice(0, Math.min(3, pool.length - 1));
+    const options = [answer, ...distractors];
+    shuffle(options);
+    return { type, answer, options };
+  });
+}
+
+function renderQuizTab(el, lesson) {
+  let questions = [];
+  let qIndex = 0;
+  let score = 0;
+
+  function renderIntro() {
+    const n = Math.min(10, lesson.vocab.length);
+    el.innerHTML = `
+      <div class="quiz-intro">
+        <div class="quiz-intro-icon">📝</div>
+        <h3>Quiz từ mới · Bài ${lesson.id}</h3>
+        <p>${n} câu hỏi trắc nghiệm, xáo trộn ngẫu nhiên trong số ${lesson.vocab.length} từ vựng của bài này.</p>
+        <button type="button" class="btn btn-primary" id="quizStartBtn">Bắt đầu quiz</button>
+      </div>
+    `;
+    document.getElementById('quizStartBtn').addEventListener('click', () => {
+      questions = buildQuizQuestions(lesson);
+      qIndex = 0;
+      score = 0;
+      renderQuestion();
+    });
+  }
+
+  function renderQuestion() {
+    const q = questions[qIndex];
+    const isMeaning = q.type === 'meaning';
+    el.innerHTML = `
+      <div class="quiz-progress">Câu ${qIndex + 1}/${questions.length} · Điểm: ${score}</div>
+      <div class="quiz-question">
+        ${isMeaning ? `
+          <div class="quiz-prompt-hanzi hanzi">${q.answer.hanzi}</div>
+          <div class="quiz-prompt-pinyin">${q.answer.pinyin}</div>
+          <button type="button" class="quiz-prompt-speak" data-speak="${encodeURIComponent(q.answer.hanzi)}" title="Phát âm">${SPEAKER_ICON_SVG}</button>
+          <div class="quiz-prompt-label">Chọn nghĩa đúng</div>
+        ` : `
+          <div class="quiz-prompt-vn">${q.answer.vn}</div>
+          <div class="quiz-prompt-label">Chọn từ đúng</div>
+        `}
+      </div>
+      <div class="quiz-options">
+        ${q.options.map(o => `
+          <button type="button" class="quiz-option" data-key="${o.key}">
+            ${isMeaning ? o.vn : `<span class="hanzi">${o.hanzi}</span><span class="quiz-option-pinyin">${o.pinyin}</span>`}
+          </button>
+        `).join('')}
+      </div>
+      <div class="quiz-feedback" id="quizFeedback"></div>
+    `;
+    const speakBtn = el.querySelector('.quiz-prompt-speak');
+    if (speakBtn) speakBtn.addEventListener('click', () => speak(decodeURIComponent(speakBtn.getAttribute('data-speak'))));
+
+    let answered = false;
+    el.querySelectorAll('.quiz-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (answered) return;
+        answered = true;
+        const picked = btn.getAttribute('data-key');
+        const correct = picked === q.answer.key;
+        if (correct) score++;
+        el.querySelectorAll('.quiz-option').forEach(b => {
+          b.disabled = true;
+          const k = b.getAttribute('data-key');
+          if (k === q.answer.key) b.classList.add('correct');
+          else if (k === picked) b.classList.add('wrong');
+        });
+        const fb = document.getElementById('quizFeedback');
+        fb.innerHTML = correct
+          ? `<span class="quiz-fb-ok">✓ Chính xác!</span>`
+          : `<span class="quiz-fb-bad">✗ Chưa đúng — đáp án: ${isMeaning ? q.answer.vn : q.answer.hanzi}</span>`;
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.className = 'btn btn-primary quiz-next-btn';
+        nextBtn.textContent = qIndex + 1 < questions.length ? 'Câu tiếp theo →' : 'Xem kết quả';
+        nextBtn.addEventListener('click', () => {
+          qIndex++;
+          if (qIndex < questions.length) renderQuestion();
+          else renderResult();
+        });
+        fb.appendChild(nextBtn);
+      });
+    });
+  }
+
+  function renderResult() {
+    const pct = Math.round((score / questions.length) * 100);
+    const icon = pct >= 80 ? '🎉' : pct >= 50 ? '👍' : '💪';
+    el.innerHTML = `
+      <div class="quiz-result">
+        <div class="quiz-result-icon">${icon}</div>
+        <h3>Hoàn thành quiz!</h3>
+        <div class="quiz-result-score">${score}/${questions.length} <span>(${pct}%)</span></div>
+        <button type="button" class="btn btn-primary" id="quizRetryBtn">Làm lại</button>
+      </div>
+    `;
+    document.getElementById('quizRetryBtn').addEventListener('click', renderIntro);
+  }
+
+  renderIntro();
 }
 
 const INFO_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="icon-info" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="7.8" r="0.9" fill="currentColor" stroke="none"/><line x1="12" y1="11" x2="12" y2="16.5"/></svg>';
