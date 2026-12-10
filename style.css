@@ -604,6 +604,12 @@ html, body {
 .home-stat strong { font-size: 24px; font-weight: 800; }
 .home-stat span { font-size: 12.5px; color: rgba(255,255,255,0.85); font-weight: 600; text-transform: uppercase; letter-spacing: .4px; }
 .home-hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+/* Chưa đăng nhập: nút đăng nhập + streak chuyển xuống đây (dưới các nút hành
+   động), xếp 2 dòng, căn giữa — xem arrangeHeroLoginArea() trong study-stats.js */
+.home-hero-loggedout { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 22px; }
+.home-hero-loggedout:empty { margin-top: 0; }
+.home-hero-loggedout .auth-slot { margin-left: 0; }
 .btn-hero-primary { background: #fff; color: var(--orange-dark); }
 .btn-hero-primary:hover { background: #fff6ec; }
 .btn-hero-ghost { background: rgba(255,255,255,0.16); color: #fff; }
@@ -806,7 +812,7 @@ html, body {
   white-space: nowrap;
 }
 .auth-login:hover { filter: brightness(1.1); }
-.topbar .auth-login, .home-hero-topline .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
+.topbar .auth-login, .home-hero-topline .auth-login, .home-hero-loggedout .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
 .auth-user { position: relative; display: flex; align-items: center; }
 .auth-avatar-btn { background: none; border: none; cursor: pointer; padding: 0; display: flex; border-radius: 50%; }
 .auth-avatar { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }

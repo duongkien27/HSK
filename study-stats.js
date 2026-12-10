@@ -350,16 +350,47 @@
     else host.insertBefore(banner, host.firstChild);
   }
 
+  // Trang chủ: khi ĐÃ đăng nhập, streak + avatar nằm chung ở dòng topline trên
+  // cùng (cạnh banner mục tiêu ôn thi). Khi CHƯA đăng nhập, không có banner gì
+  // ở đó để "đi kèm" — chuyển streak + nút đăng nhập xuống dưới "Xem các chức
+  // năng chính", xếp 2 dòng, căn giữa (xem #homeHeroLoggedOut). Chỉ cần sắp
+  // xếp lại DOM thuần tuý (không phụ thuộc dữ liệu/cloud), nên chạy NGAY mỗi
+  // khi đổi trạng thái đăng nhập, không cần đợi gì thêm.
+  function arrangeHeroLoginArea() {
+    var topline = document.querySelector(".home-hero-topline");
+    var loggedOutArea = document.getElementById("homeHeroLoggedOut");
+    if (!topline || !loggedOutArea) return; // chỉ áp dụng ở trang chủ
+    var streakBadge = document.getElementById("streakBadge");
+    var authSlot = document.querySelector(".auth-slot");
+    if (window.__hskAuthUser) {
+      if (streakBadge) topline.appendChild(streakBadge);
+      if (authSlot) topline.appendChild(authSlot);
+    } else {
+      if (authSlot) loggedOutArea.appendChild(authSlot);
+      if (streakBadge) loggedOutArea.appendChild(streakBadge);
+    }
+  }
+
   // hsk:auth-changed bắn ra TRƯỚC KHI đồng bộ Firestore xong (xem firebase-
-  // sync.js) — lúc ĐĂNG NHẬP không render ngay ở đây (sẽ hiện mục tiêu ôn thi
-  // cũ/sai rồi phải sửa lại ngay sau = nhấp nháy), đợi hsk:cloud-synced thay
-  // thế. Lúc ĐĂNG XUẤT thì cập nhật ngay (ẩn banner), không có gì phải đợi.
+  // sync.js) — lúc ĐĂNG NHẬP không render banner ngay ở đây (sẽ hiện mục tiêu
+  // ôn thi cũ/sai rồi phải sửa lại ngay sau = nhấp nháy), đợi hsk:cloud-synced
+  // thay thế. Lúc ĐĂNG XUẤT thì cập nhật banner ngay (ẩn đi), không có gì
+  // phải đợi. Riêng việc sắp xếp streak/nút đăng nhập thì luôn làm ngay, vì
+  // không phụ thuộc dữ liệu cloud.
   window.addEventListener("hsk:auth-changed", function (e) {
+    arrangeHeroLoginArea();
     if (!e.detail || !e.detail.user) renderExamBanner();
   });
   window.addEventListener("hsk:cloud-synced", renderExamBanner);
 
   function init() {
+    // KHÔNG gọi arrangeHeroLoginArea() ở đây: window.__hskAuthUser chưa kịp
+    // xác định (onAuthStateChanged chưa chạy), gọi sớm sẽ tưởng nhầm "chưa
+    // đăng nhập" rồi dời streak xuống, một lát sau đăng nhập xong lại phải
+    // nhảy ngược lên topline — gây giật hình. streak-badge đã có sẵn đúng vị
+    // trí mặc định (topline) trong HTML; hsk:auth-changed sẽ tự sắp xếp lại
+    // ngay khi biết chắc trạng thái đăng nhập (luôn bắn, kể cả khi không
+    // đăng nhập), không cần gọi sớm ở đây.
     // Đợi "ready" rồi mới render lần đầu — xem ghi chú tương tự trong
     // profile.js. window.__hskReady có thể đã true trước khi tới đây.
     if (window.__hskReady) renderExamBanner();
