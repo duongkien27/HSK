@@ -364,15 +364,15 @@ function renderMockExamLive(main) {
           <p>Làm đúng theo cấu trúc đề mẫu chính thức CTI. Nghe audio bên dưới cho phần Nghe, sau đó làm phần Đọc, rồi bấm "Nộp bài" để xem kết quả. Thời gian làm bài được tính và chốt lại khi nộp bài.</p>
         </div>
         <div class="me-audio-sticky">
-          <div class="me-audio-sticky-row">
-            <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe (phát 1 lần từ đầu đến cuối, có thể tua lại)</div>
-            <div class="me-timer" id="meTimer">${CLOCK_ICON_SVG} <span id="meTimerText"></span></div>
-          </div>
+          <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe</div>
           <audio controls preload="none" src="${base}${exam.audio}"></audio>
         </div>
         ${sectionsHtml}
         <div class="me-submit-bar">
-          <div class="me-submit-progress" id="meProgress"></div>
+          <div class="me-submit-info">
+            <div class="me-submit-progress" id="meProgress"></div>
+            <div class="me-timer" id="meTimer">${CLOCK_ICON_SVG} <span id="meTimerText"></span></div>
+          </div>
           <button class="btn btn-primary" id="meSubmitBtn">Nộp bài</button>
         </div>
         <div class="me-result" id="meResult" style="display:none;"></div>
