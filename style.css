@@ -67,13 +67,37 @@ html, body {
 /* Topbar các trang HSK1-4: bố cục 3 cột cân đối (trái/phải co giãn bằng
    nhau, tên web luôn nằm đúng giữa bất kể trái/phải rộng hẹp khác nhau). */
 .topbar { position: relative; }
-.topbar-left, .topbar-right { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+/* QUAN TRỌNG: dùng grid (không phải flex) cho 3 cột — flex:1 ở hai bên chỉ
+   quyết định khoảng co giãn, không phải giới hạn cứng; khi nội dung một bên
+   (vd nút "Đăng nhập" lúc chưa đăng nhập) rộng hơn phần được chia, nó TRÀN
+   NGƯỢC đè lên tên web ở giữa thay vì chỉ tràn ra lề. Grid 2 cột minmax(0,1fr)
+   ở ngoài rìa đảm bảo mỗi cột là một track riêng, không bao giờ chồng lên
+   cột giữa — nội dung quá rộng sẽ tự cắt gọn trong chính cột đó (overflow:
+   hidden) thay vì đè lên chữ giữa.
+   .topbar-3col chỉ áp dụng ở các trang HSK1-4 — profile.html vẫn dùng
+   .topbar dạng flex cũ (không có 3 cột), không bị ảnh hưởng. */
+.topbar.topbar-3col { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; }
+.topbar-left, .topbar-right { display: flex; align-items: center; gap: 10px; min-width: 0; overflow: hidden; }
 .topbar-right { justify-content: flex-end; }
 .topbar-center {
   flex-shrink: 0; font-size: 15px; font-weight: 800; letter-spacing: .2px; opacity: 0.96;
-  white-space: nowrap; padding: 0 10px;
+  white-space: nowrap; text-align: center;
 }
 .topbar-right .streak-badge { padding: 7px 11px; }
+/* .auth-slot mặc định flex-shrink:0 (dùng ở chỗ khác, vd topline trang chủ) —
+   riêng ở đây cho phép co lại nếu thiếu chỗ, nút bên trong tự cắt "..." thay
+   vì tràn đè lên cột giữa. */
+.topbar-right .auth-slot { flex-shrink: 1; min-width: 0; }
+.topbar-right .auth-login { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Màn hình rất hẹp: "qiuhonghsk" ở giữa chỉ là tên hiển thị, không có chức
+   năng gì — nhường hẳn chỗ cho menu/tìm kiếm/streak/đăng nhập (quan trọng
+   hơn) thay vì để chúng bị ép tới mức bị cắt mất (overflow:hidden khiến nút
+   tìm kiếm/đăng nhập biến mất hẳn, không bấm được, nếu không đủ chỗ). */
+@media (max-width: 420px) {
+  .topbar.topbar-3col { grid-template-columns: auto auto; justify-content: space-between; }
+  .topbar-center { display: none; }
+}
 
 /* Vùng tìm kiếm: chỉ còn icon kính lúp trong thanh công cụ; bấm vào mới mở
    ô nhập full-width đè lên thanh công cụ (đỡ chiếm chỗ khi không dùng). */
