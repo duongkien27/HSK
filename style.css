@@ -88,10 +88,11 @@ html, body {
    topbar. */
 .topbar-right #searchToggle { background: none; }
 .topbar-right #searchToggle:hover { background: rgba(255,255,255,0.15); }
-/* .auth-slot mặc định flex-shrink:0 (dùng ở chỗ khác, vd topline trang chủ) —
-   riêng ở đây cho phép co lại nếu thiếu chỗ, nút bên trong tự cắt "..." thay
-   vì tràn đè lên cột giữa. */
-.topbar-right .auth-slot { flex-shrink: 1; min-width: 0; }
+/* Ở các trang HSK, nút đăng nhập luôn là icon (không phải text dài "Đăng
+   nhập" như trang chủ), nên auth-slot không cần co lại — co sẽ làm avatar
+   tròn (kích thước cố định) bị bóp méo/cắt mất 1 góc khi overflow:hidden
+   của topbar-right cắt phần tràn ra. */
+.topbar-right .auth-slot { flex-shrink: 0; }
 .topbar-right .auth-login { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Màn hình rất hẹp: "qiuhonghsk" ở giữa chỉ là tên hiển thị, không có chức
