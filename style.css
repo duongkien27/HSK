@@ -92,7 +92,11 @@ html, body {
    nhập" như trang chủ), nên auth-slot không cần co lại — co sẽ làm avatar
    tròn (kích thước cố định) bị bóp méo/cắt mất 1 góc khi overflow:hidden
    của topbar-right cắt phần tràn ra. */
-.topbar-right .auth-slot { flex-shrink: 0; }
+/* auth-slot mặc định có margin-left:8px (dùng cho chỗ không có flex gap) —
+   ở đây topbar-right đã có gap:10px riêng, cộng thêm margin-left thành dư
+   18px giữa icon search và avatar, khiến tổng bề rộng tràn ra ngoài
+   topbar-right và bị overflow:hidden cắt mất góc trái của streak-badge. */
+.topbar-right .auth-slot { flex-shrink: 0; margin-left: 0; }
 .topbar-right .auth-login { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Màn hình rất hẹp: "qiuhonghsk" ở giữa chỉ là tên hiển thị, không có chức
