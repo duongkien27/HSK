@@ -44,7 +44,7 @@ import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
-  getFirestore, doc, getDoc, setDoc, increment, deleteField
+  getFirestore, doc, getDoc, setDoc, updateDoc, increment, deleteField
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -247,7 +247,12 @@ function pushNow() {
 
   if (!hasAnyChange) return;
 
-  setDoc(doc(db, "users", currentUser.uid), payload, { merge: true })
+  // QUAN TRỌNG: dùng updateDoc(), KHÔNG dùng setDoc() — setDoc không tự hiểu
+  // dấu chấm trong tên field là đường dẫn lồng nhau (coi "known.a.b" là MỘT
+  // field phẳng tên hệt vậy), chỉ updateDoc() mới parse dot-notation thành
+  // field lồng nhau đúng như known.a.b / studyTime.ngày. Đây là lỗi đã gây
+  // ra toàn bộ sự cố "đọc database ra rỗng" trước đó — xem migrateFlatFields.
+  updateDoc(doc(db, "users", currentUser.uid), payload)
     .then(() => {
       if (Object.keys(knownDeltas).length) {
         const newKnownSynced = readKnownSynced();
@@ -269,7 +274,18 @@ function pushNow() {
         writeOtherSynced(newOtherSynced);
       }
     })
-    .catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
+    .catch((e) => {
+      // updateDoc() thất bại nếu tài liệu CHƯA tồn tại (hiếm, vì syncFromCloud
+      // luôn tạo tài liệu rỗng cho tài khoản mới trước khi tới đây) — dự
+      // phòng: tạo tài liệu rỗng rồi thử lại một lần.
+      if (e && e.code === "not-found") {
+        setDoc(doc(db, "users", currentUser.uid), { known: {}, streak: null, studyTime: {}, examGoal: null, mockExamResults: [], updatedAt: Date.now() }, { merge: true })
+          .then(() => updateDoc(doc(db, "users", currentUser.uid), payload))
+          .catch((e2) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e2));
+        return;
+      }
+      console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e);
+    });
 }
 
 function scheduleCloudPush() {
@@ -315,6 +331,40 @@ function showDebugPanel(info) {
   el.textContent = JSON.stringify(info, null, 1);
 }
 
+// Di trú MỘT LẦN các field bị ghi sai do bug setDoc/dot-notation ở trên: một
+// thời gian, pushNow()/roundingFix dùng setDoc({"studyTime.2026-12-10": ...})
+// — setDoc không parse dấu chấm thành đường dẫn lồng nhau, nên mỗi lần ghi
+// tạo ra một field TOP-LEVEL PHẲNG có tên hệt "studyTime.2026-12-10" (chứa
+// dấu chấm trong chính tên field) thay vì field "studyTime" lồng nhau chứa
+// khoá "2026-12-10" như ý định — khiến app luôn đọc cloud.studyTime/known ra
+// rỗng dù dữ liệu thật vẫn còn (chỉ sai chỗ lưu). Hàm này gom các field phẳng
+// đó lại thành cấu trúc lồng nhau đúng, để dùng ngay trong lần đồng bộ này,
+// đồng thời trả về đúng các field phẳng cần xoá (dọn dẹp tài liệu).
+function migrateFlatFields(cloud) {
+  const flatStudyTime = {};
+  const flatKnown = {};
+  const deletions = {};
+  const studyTimeRe = /^studyTime\.(.+)$/;
+  const knownRe = /^known\.([^.]+)\.(.+)$/;
+  Object.keys(cloud).forEach((key) => {
+    const studyMatch = studyTimeRe.exec(key);
+    if (studyMatch) {
+      flatStudyTime[studyMatch[1]] = cloud[key];
+      deletions[key] = deleteField();
+      return;
+    }
+    const knownMatch = knownRe.exec(key);
+    if (knownMatch) {
+      const levelKey = knownMatch[1];
+      const word = knownMatch[2];
+      if (!flatKnown[levelKey]) flatKnown[levelKey] = {};
+      flatKnown[levelKey][word] = cloud[key];
+      deletions[key] = deleteField();
+    }
+  });
+  return { flatStudyTime, flatKnown, deletions };
+}
+
 // LUÔN đọc lại từ Firestore mỗi khi gọi (không còn giới hạn một lần mỗi
 // tab) — gọi mỗi lần tải trang khi đã đăng nhập, xem onAuthStateChanged.
 async function syncFromCloud(uid) {
@@ -345,6 +395,34 @@ async function syncFromCloud(uid) {
   try {
     if (snap.exists()) {
       const cloud = snap.data();
+
+      // Gom lại dữ liệu bị ghi sai thành field phẳng (xem migrateFlatFields)
+      // trước khi dùng cloud.known/cloud.studyTime ở dưới, và đẩy một bản sửa
+      // lên Firestore (gộp đúng cấu trúc + xoá field phẳng cũ) — chỉ chạy
+      // thật sự nếu phát hiện có field phẳng cần gom, nếu không là no-op.
+      const flatMigration = migrateFlatFields(cloud);
+      debugInfo.flatMigration = flatMigration;
+      if (Object.keys(flatMigration.deletions).length) {
+        const mergedKnown = Object.assign({}, cloud.known || {});
+        Object.keys(flatMigration.flatKnown).forEach((levelKey) => {
+          mergedKnown[levelKey] = Object.assign({}, mergedKnown[levelKey] || {}, flatMigration.flatKnown[levelKey]);
+        });
+        const mergedStudyTime = Object.assign({}, cloud.studyTime || {}, flatMigration.flatStudyTime);
+        cloud.known = mergedKnown;
+        cloud.studyTime = mergedStudyTime;
+        // Ghi đúng cấu trúc lồng nhau (field "known"/"studyTime" phẳng, không
+        // dấu chấm trong tên — updateDoc() parse đúng ý: gộp vào 2 field này).
+        updateDoc(ref, { known: mergedKnown, studyTime: roundStudyTimeMap(mergedStudyTime) })
+          .then(() =>
+            // Xoá CÁC FIELD PHẲNG CŨ: phải dùng setDoc({merge:true}), KHÔNG
+            // updateDoc() — ở đây muốn xoá đúng field có TÊN chứa dấu chấm
+            // theo nghĩa đen (vd. "studyTime.2026-12-10"), còn updateDoc() sẽ
+            // hiểu nhầm dấu chấm thành đường dẫn lồng nhau (known.a.b) rồi cố
+            // xoá nhầm một field lồng nhau không tồn tại, để sót field phẳng.
+            setDoc(ref, flatMigration.deletions, { merge: true })
+          )
+          .catch((e) => console.warn("Không gom được field phẳng cũ:", e));
+      }
 
       // (1) Từ đã thuộc: cloud là nền, áp lại phần vừa đổi cục bộ chưa kịp đẩy
       // (bỏ qua nếu isFreshDeviceForThisAccount — xem ghi chú trên).
@@ -381,7 +459,7 @@ async function syncFromCloud(uid) {
         if (cloud.studyTime[k] !== cloudStudyTime[k]) roundingFix[`studyTime.${k}`] = cloudStudyTime[k];
       });
       if (Object.keys(roundingFix).length) {
-        setDoc(ref, roundingFix, { merge: true })
+        updateDoc(ref, roundingFix)
           .catch((e) => console.warn("Không dọn được số thập phân cũ:", e));
       }
       const pendingStudyDelta = isFreshDeviceForThisAccount
@@ -485,9 +563,7 @@ async function syncFromCloud(uid) {
   debugInfo.changedReasons = changedReasons;
   showDebugPanel(debugInfo);
 
-  // TẠM THỜI tắt tự tải lại trang trong lúc chẩn đoán (đang gây nhấp nháy do
-  // "changed" liên tục true) — chỉ còn cập nhật qua hsk:cloud-synced ở trên.
-  // if (changed) window.location.reload();
+  if (changed) window.location.reload();
 }
 
 // profile.html luôn ở thư mục gốc; các trang bài học nằm trong thư mục con

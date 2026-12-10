@@ -1,7 +1,7 @@
 /* Hiện số phiên bản trong thanh công cụ (cạnh streak badge).
    Dùng chung cho mọi trang (trang chọn cấp độ + từng trang HSK1-4). */
 (function () {
-  var APP_VERSION = "v1.4.21";
+  var APP_VERSION = "v1.4.22";
 
   function init() {
     var streakBadge = document.getElementById("streakBadge");
