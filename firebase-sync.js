@@ -12,17 +12,23 @@
    nhập). Sau đó, mọi thay đổi local (học thêm từ, streak) được đẩy lên
    Firestore để lần đăng nhập/thiết bị sau đọc được.
 
-   Ngoại lệ DUY NHẤT là thời gian học của riêng NGÀY HÔM NAY (xem
-   mergeStudyTime): vì đang được ghi dở trên máy này nên khi pull về, nếu
-   local có số lớn hơn cloud thì giữ số local, tránh mất phút vừa học do
-   cloud chưa kịp nhận (xem pushNow/scheduleCloudPush bên dưới). Mọi ngày
-   khác và mọi loại dữ liệu khác vẫn ghi đè tuyệt đối theo cloud như trên. */
+   Ngoại lệ là THỜI GIAN HỌC: ghi-đè-toàn-bộ (last write wins) vốn không hợp
+   với dữ liệu kiểu "cộng dồn theo thời gian thực" như thế này — hai thiết bị
+   cùng đẩy lên gần nhau, hoặc một thiết bị đẩy chậm (debounce) rồi bị một
+   bản pull cũ hơn ghi đè mất, đều có thể làm mất phút đã học, bất kể vá kiểu
+   gì ở phía client (so sánh/merge) cũng chỉ là chắp vá, không triệt để. Nên
+   thời gian học KHÔNG ghi đè cả object: mỗi thiết bị chỉ đẩy lên phần CHÊNH
+   LỆCH (delta) nó mới ghi nhận được kể từ lần đẩy trước, bằng phép cộng dồn
+   nguyên tử (Firestore increment) ngay tại server — xem STUDY_TIME_SYNCED_KEY,
+   computeStudyTimeDelta, pushNow. Nhờ increment cộng đúng dù nhiều thiết bị
+   ghi đồng thời theo bất kỳ thứ tự nào, không còn khái niệm "ghi sau thắng"
+   nên không thể mất dữ liệu do tranh chấp thời điểm nữa. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
-  getFirestore, doc, getDoc, setDoc
+  getFirestore, doc, getDoc, setDoc, increment
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -36,11 +42,18 @@ const firebaseConfig = {
 
 const KNOWN_KEYS = ["hsk1_known_v1", "hsk2_known_v1", "hsk3_known_v1", "hsk4_known_v1", "hsk4b_known_v1"];
 const STREAK_KEY = "hsk_streak_v1";
-// Thời gian học (giây/ngày, do study-stats.js quản lý) và mục tiêu ôn thi —
-// ghi đè theo cloud như known, trừ ngoại lệ ngày hôm nay (xem mergeStudyTime).
+// Thời gian học (giây/ngày, do study-stats.js quản lý) — đồng bộ bằng cộng
+// dồn (increment), xem ghi chú ở đầu file.
 const STUDY_TIME_KEY = "hsk_study_time_v1";
 const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
 const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
+// Số giây mỗi ngày mà THIẾT BỊ NÀY đã đẩy lên cloud thành công tính đến nay
+// (không phải tổng cộng dồn trên cloud — đó có thể gồm cả đóng góp từ thiết
+// bị khác). Dùng để tính phần CHÊNH LỆCH cần đẩy thêm mỗi lần: local hiện có
+// trừ đi số đã đẩy. Lưu riêng (không phải STUDY_TIME_KEY), vì STUDY_TIME_KEY
+// dùng để hiển thị (có thể là tổng đã gộp cả cloud), còn key này chỉ theo
+// dõi tiến độ đồng bộ của riêng thiết bị này.
+const STUDY_TIME_SYNCED_KEY = "hsk_study_time_synced_v1";
 const PUSH_DELAY_MS = 1500;
 
 const app = initializeApp(firebaseConfig);
@@ -81,44 +94,32 @@ function collectLocalData() {
 // kế tiếp streak.js lại tạo ra streak mới khác rỗng, rồi lại bị xoá — lặp vô
 // hạn (reload liên tục). Để tránh việc này, streak chỉ "chảy một chiều" từ
 // cloud xuống khi cloud thực sự có số liệu, không bao giờ bị xoá ở đây.
-// Thời gian học: nếu ghi đè thẳng như known/examGoal thì có nguy cơ mất phút
-// vừa học — ví dụ vừa học xong trên máy này, bản đẩy lên cloud (debounce) chưa
-// kịp tới nơi mà đã chuyển trang/mở tab mới, lần pull kế tiếp kéo về bản cloud
-// CŨ (chưa có phút vừa học) rồi ghi đè mất local.
-//
-// CHỈ merge (lấy giá trị lớn hơn) cho riêng ngày HÔM NAY — ngày duy nhất có
-// thể đang được ghi dở trên máy này nên local có thể mới hơn cloud. Mọi ngày
-// khác vẫn lấy thẳng từ cloud (không merge), để dữ liệu cũ/rác còn sót lại
-// trên máy (vd. học thử lúc chưa đăng nhập) không bị trộn nhầm vào tài khoản
-// rồi lan sang các thiết bị khác — merge toàn bộ lịch sử sẽ không an toàn.
-function mergeStudyTime(localMap, cloudMap, todayKey) {
-  const cm = cloudMap || {};
+// Phần giây của mỗi ngày mà local có nhưng thiết bị này CHƯA đẩy lên cloud
+// (local - đã đẩy trước đó), để gửi increment đúng phần còn thiếu — không
+// bao giờ gửi âm (vd. ngày đó cloud/baseline đã có số lớn hơn local do mới
+// kéo về, không có gì cần đẩy thêm).
+function computeStudyTimeDelta(localMap, syncedBaseline) {
   const lm = localMap || {};
-  const merged = {};
-  Object.keys(cm).forEach((k) => { merged[k] = cm[k]; });
-  if (todayKey) {
-    const localToday = lm[todayKey] || 0;
-    const cloudToday = cm[todayKey] || 0;
-    if (localToday > cloudToday) merged[todayKey] = localToday;
-  }
-  return merged;
+  const sb = syncedBaseline || {};
+  const delta = {};
+  Object.keys(lm).forEach((k) => {
+    const d = (lm[k] || 0) - (sb[k] || 0);
+    if (d > 0) delta[k] = d;
+  });
+  return delta;
 }
 
-function pad2(n) { return n < 10 ? "0" + n : "" + n; }
-function todayDateKey() {
-  const d = new Date();
-  return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
-}
+function readSyncedBaseline() { return readLocal(STUDY_TIME_SYNCED_KEY) || {}; }
+function writeSyncedBaseline(map) { writeLocal(STUDY_TIME_SYNCED_KEY, map); }
 
-function applyCloudData(cloud, studyTimeOverride) {
+function applyCloudData(cloud, studyTimeToWrite) {
   const known = cloud.known || {};
   KNOWN_KEYS.forEach((k) => {
     if (known[k]) writeLocal(k, known[k]);
     else removeLocal(k);
   });
   if (cloud.streak) writeLocal(STREAK_KEY, cloud.streak);
-  const studyTime = studyTimeOverride !== undefined ? studyTimeOverride : cloud.studyTime;
-  if (studyTime && Object.keys(studyTime).length) writeLocal(STUDY_TIME_KEY, studyTime);
+  if (studyTimeToWrite && Object.keys(studyTimeToWrite).length) writeLocal(STUDY_TIME_KEY, studyTimeToWrite);
   else removeLocal(STUDY_TIME_KEY);
   if (cloud.examGoal) writeLocal(EXAM_GOAL_KEY, cloud.examGoal);
   else removeLocal(EXAM_GOAL_KEY);
@@ -130,6 +131,7 @@ function clearLocalData() {
   KNOWN_KEYS.forEach(removeLocal);
   removeLocal(STREAK_KEY);
   removeLocal(STUDY_TIME_KEY);
+  removeLocal(STUDY_TIME_SYNCED_KEY);
   removeLocal(EXAM_GOAL_KEY);
   removeLocal(MOCK_EXAM_RESULTS_KEY);
 }
@@ -167,14 +169,30 @@ let applyingFromCloud = false;
 function pushNow() {
   if (!currentUser) return;
   const local = collectLocalData();
-  setDoc(doc(db, "users", currentUser.uid), {
+  const baseline = readSyncedBaseline();
+  const delta = computeStudyTimeDelta(local.studyTime, baseline);
+  const payload = {
     known: local.known,
     streak: local.streak,
-    studyTime: local.studyTime,
     examGoal: local.examGoal,
     mockExamResults: local.mockExamResults,
     updatedAt: Date.now(),
-  }, { merge: true }).catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
+  };
+  // Thời gian học: chỉ gửi phần CHÊNH LỆCH từng ngày bằng increment (cộng
+  // dồn nguyên tử ở server), không gửi cả object — xem ghi chú đầu file.
+  Object.keys(delta).forEach((day) => {
+    payload[`studyTime.${day}`] = increment(delta[day]);
+  });
+  setDoc(doc(db, "users", currentUser.uid), payload, { merge: true })
+    .then(() => {
+      if (Object.keys(delta).length === 0) return;
+      const newBaseline = readSyncedBaseline();
+      Object.keys(delta).forEach((day) => {
+        newBaseline[day] = (local.studyTime[day] || 0);
+      });
+      writeSyncedBaseline(newBaseline);
+    })
+    .catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
 }
 
 function scheduleCloudPush() {
@@ -222,26 +240,40 @@ async function syncFromCloud(uid) {
   applyingFromCloud = true;
   try {
     if (snap.exists()) {
-      // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local
-      // — riêng thời gian học của HÔM NAY thì giữ giá trị lớn hơn (xem mergeStudyTime).
+      // Tài khoản đã có dữ liệu: Firestore là nguồn đúng cho known/streak/
+      // examGoal/mockExamResults, ghi đè hoàn toàn local như cũ.
+      //
+      // Riêng thời gian học: cloud.studyTime là tổng đã cộng dồn từ MỌI thiết
+      // bị (qua increment) nên luôn đúng và không bao giờ ghi đè trực tiếp lên
+      // local theo nghĩa "mất" — nhưng thiết bị này có thể đang có một phần
+      // CHƯA kịp đẩy lên (đang học dở, hoặc vừa ghi local mà debounce chưa
+      // chạy). Phần đó không nằm trong snapshot cloud vừa tải, nên hiển thị =
+      // cloud + phần-đang-chờ-đẩy đó (pendingDelta), rồi coi cloud là baseline
+      // mới (phần pending vẫn còn "chờ đẩy" y như cũ, sẽ tự gửi tiếp ở lần
+      // push kế tiếp, không đẩy trùng).
       const cloud = snap.data();
-      const mergedStudyTime = mergeStudyTime(before.studyTime, cloud.studyTime, todayDateKey());
-      applyCloudData(cloud, mergedStudyTime);
+      const cloudStudyTime = cloud.studyTime || {};
+      const pendingDelta = computeStudyTimeDelta(before.studyTime, readSyncedBaseline());
+      const displayStudyTime = {};
+      Object.keys(cloudStudyTime).forEach((k) => { displayStudyTime[k] = cloudStudyTime[k]; });
+      Object.keys(pendingDelta).forEach((k) => {
+        displayStudyTime[k] = (displayStudyTime[k] || 0) + pendingDelta[k];
+      });
+      applyCloudData(cloud, displayStudyTime);
+      writeSyncedBaseline(cloudStudyTime);
       // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
       // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
       // điều đó ở đây để không báo "thay đổi" giả và gây tải lại vô ích/lặp lại.
       after = {
         known: cloud.known || {},
         streak: cloud.streak || before.streak,
-        studyTime: mergedStudyTime,
+        studyTime: displayStudyTime,
         examGoal: cloud.examGoal || null,
         mockExamResults: cloud.mockExamResults || [],
       };
-      // Nếu merge cho ra kết quả khác bản cloud gốc (local có phút mới hơn
-      // chưa kịp đẩy lên), đẩy lại lên cloud luôn để không bị mất ở máy khác.
-      if (JSON.stringify(mergedStudyTime) !== JSON.stringify(cloud.studyTime || {})) {
-        scheduleCloudPush();
-      }
+      // Vẫn còn phần chưa đẩy (pendingDelta) sau khi đổi baseline — lên lịch
+      // đẩy nốt luôn, đừng chờ tới lần ghi local tiếp theo mới kích hoạt.
+      if (Object.keys(pendingDelta).length > 0) scheduleCloudPush();
     } else {
       // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
       // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
