@@ -502,7 +502,7 @@ function vocabRowHtml(v, opts = {}) {
       <button class="vspeak" data-speak="${encodeURIComponent(v.hanzi)}" title="Phát âm">${SPEAKER_ICON_SVG}</button>
       <div class="vhanzi hanzi">${v.hanzi}</div>
       <div class="vmid">
-        <span class="vpinyin">${v.pinyin}</span><span class="vpos">${v.pos || ''}</span>
+        <div class="vpinyin-row"><span class="vpinyin">${v.pinyin}</span>${v.pos ? `<span class="vpos" title="${v.pos}">${v.pos}</span>` : ''}</div>
         <div class="vvn">${v.vn}</div>
       </div>
       ${opts.showLesson ? `<div class="vlesson">Bài ${v.lessonId}</div>` : ''}

@@ -298,8 +298,12 @@ html, body {
 }
 .vocab-row .vhanzi { font-size: 22px; font-weight: 700; min-width: 70px; }
 .vocab-row .vmid { flex: 1; min-width: 0; }
+.vocab-row .vpinyin-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
 .vocab-row .vpinyin { color: var(--orange-dark); font-size: 13.5px; font-weight: 600; }
-.vocab-row .vpos { display: inline-block; background: var(--orange-light); color: var(--orange-dark); font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 6px; margin-left: 6px; }
+.vocab-row .vpos {
+  display: inline-block; background: var(--orange-light); color: var(--orange-dark); font-size: 11px; font-weight: 700;
+  padding: 1px 7px; border-radius: 6px; white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis;
+}
 .vocab-row .vvn { font-size: 14px; margin-top: 2px; }
 .vspeak { background: none; border: none; cursor: pointer; color: var(--muted); padding: 0; display: inline-flex; align-items: center; vertical-align: middle; flex-shrink: 0; }
 .icon-speaker { width: 17px; height: 17px; display: block; }
@@ -804,8 +808,17 @@ html, body {
 }
 
 .profile-topbar .streak-badge { margin-left: auto; }
-.profile-topbar-back { color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700; margin-right: 10px; }
+.profile-topbar-back { color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700; margin-right: 10px; flex-shrink: 0; }
 .profile-topbar-back:hover { opacity: 1; text-decoration: underline; }
+
+/* Màn hình hẹp: thanh công cụ trang cá nhân dễ tràn (back-link + badge +
+   streak đầy đủ chữ + version + avatar/nút đăng nhập cộng lại quá rộng) —
+   rút gọn dần để không bị đẩy ra ngoài màn hình. */
+@media (max-width: 480px) {
+  .profile-topbar-back-text { display: none; }
+  .profile-topbar .streak-suffix { display: none; }
+  .profile-topbar .app-version-badge { display: none; }
+}
 
 .app-version-badge {
   font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px;
