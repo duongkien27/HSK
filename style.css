@@ -664,7 +664,11 @@ html, body {
 
 /* Thống kê thời gian học (dùng lại trong trang profile.html) */
 .study-stats-summary { text-align: center; }
-.study-stats-total { font-size: 18px; font-weight: 800; color: var(--orange-dark); }
+.study-stats-today {
+  font-size: 15px; color: var(--ink); margin-bottom: 4px;
+}
+.study-stats-today strong { color: var(--orange-dark); font-size: 17px; }
+.study-stats-total { font-size: 14px; font-weight: 600; color: var(--muted); }
 .study-stats-meta { display: flex; justify-content: center; gap: 22px; margin-top: 6px; font-size: 13px; color: var(--muted); }
 .study-stats-meta strong { color: var(--ink); }
 

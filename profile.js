@@ -102,6 +102,14 @@
     });
   }
 
+  // Cập nhật riêng số phút hôm nay (không vẽ lại cả heatmap/cuộn lại vị trí).
+  function updateTodayStat() {
+    var stats = window.HSKStats;
+    var map = stats.readJSON(stats.TIME_KEY) || {};
+    var el = document.querySelector("#profileHeatmapBody .study-stats-today strong");
+    if (el) el.textContent = Math.round(stats.todaySeconds(map) / 60) + " phút";
+  }
+
   function renderAll() {
     renderGoalCard();
     renderHeatmap();
@@ -112,6 +120,7 @@
     renderVocabChart();
     window.addEventListener("hsk:auth-changed", renderAll);
     window.addEventListener("hsk:exam-goal-changed", renderGoalCard);
+    window.addEventListener("hsk:study-time-updated", updateTodayStat);
   }
 
   if (document.readyState === "loading") {

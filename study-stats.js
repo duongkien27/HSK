@@ -68,8 +68,11 @@
     var key = dateKey(new Date());
     map[key] = (map[key] || 0) + HEARTBEAT_MS / 1000;
     writeJSON(TIME_KEY, pruneOldDays(map));
+    window.dispatchEvent(new CustomEvent("hsk:study-time-updated"));
   }
   setInterval(tickHeartbeat, HEARTBEAT_MS);
+
+  function todaySeconds(map) { return (map && map[dateKey(new Date())]) || 0; }
 
   // ---------- Heatmap ----------
   function levelForSeconds(sec) {
@@ -152,8 +155,10 @@
       return '<span class="hm-col">' + cellsHtml + "</span>";
     }).join("");
 
+    var todaySec = todaySeconds(map);
     return (
       '<div class="study-stats-summary">' +
+        '<div class="study-stats-today">Hôm nay đã học <strong>' + Math.round(todaySec / 60) + ' phút</strong></div>' +
         '<div class="study-stats-total">' + formatHours(stats.totalSeconds) + ' học trong 1 năm qua</div>' +
         '<div class="study-stats-meta">' +
           '<span>Tổng số ngày học: <strong>' + stats.activeDays + '</strong></span>' +
@@ -322,6 +327,7 @@
     formatHours: formatHours,
     formatVN: formatVN,
     daysUntil: daysUntil,
+    todaySeconds: todaySeconds,
     openGoalModal: openGoalModal,
   };
 })();
