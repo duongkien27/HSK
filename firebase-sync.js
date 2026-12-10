@@ -78,6 +78,27 @@ function clearLocalData() {
   removeLocal(STREAK_KEY);
 }
 
+// Mỗi tab/phiên trình duyệt chỉ tải (và ghi đè local bằng) dữ liệu cloud MỘT
+// LẦN, đánh dấu bằng sessionStorage (không phải localStorage, để mỗi tab độc
+// lập). Lý do: onAuthStateChanged bắn callback đầu tiên ở MỌI lần tải trang
+// (vì currentUser luôn bắt đầu là null ở mỗi trang mới), nên nếu cứ pull-và-
+// ghi-đè ở đó thì MỖI LẦN reload/chuyển trang đều ghi đè local bằng bản cloud
+// — nếu bản cloud chưa kịp nhận thay đổi vừa đánh dấu (còn trong lúc chờ đẩy
+// lên, trễ 1.5s) thì thay đổi đó bị xoá mất ngay khi reload. Dùng cờ theo tab
+// để chỉ pull một lần khi thực sự là lượt đăng nhập mới của tab này; các lần
+// tải trang/reload sau đó trong cùng tab chỉ tiếp tục đẩy thay đổi local lên,
+// không pull-ghi-đè lại nữa.
+const SYNCED_UID_KEY = "hsk_cloud_synced_uid";
+function readSyncedUid() {
+  try { return sessionStorage.getItem(SYNCED_UID_KEY); } catch (e) { return null; }
+}
+function writeSyncedUid(uid) {
+  try { sessionStorage.setItem(SYNCED_UID_KEY, uid); } catch (e) { /* storage unavailable */ }
+}
+function clearSyncedUid() {
+  try { sessionStorage.removeItem(SYNCED_UID_KEY); } catch (e) { /* storage unavailable */ }
+}
+
 let currentUser = null;
 let pushTimer = null;
 // true trong lúc đang GHI dữ liệu kéo về từ cloud xuống local (applyCloudData/
@@ -150,6 +171,10 @@ async function syncFromCloud(uid) {
     applyingFromCloud = false;
   }
 
+  // Đánh dấu tab này đã pull xong cho tài khoản này — các lần tải trang sau
+  // trong cùng tab sẽ không pull-ghi-đè lại nữa (xem giải thích ở SYNCED_UID_KEY).
+  writeSyncedUid(uid);
+
   // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đăng
   // nhập — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
   const changed = JSON.stringify(after.known) !== JSON.stringify(before.known)
@@ -173,7 +198,10 @@ function renderAuthUI(user) {
           ${avatarHtml}
           <button type="button" class="auth-logout" title="Đăng xuất">⎋</button>
         </span>`;
-      slot.querySelector(".auth-logout").addEventListener("click", () => signOut(auth));
+      slot.querySelector(".auth-logout").addEventListener("click", () => {
+        clearSyncedUid();
+        signOut(auth);
+      });
     } else {
       slot.innerHTML = `<button type="button" class="auth-login">Đăng nhập Google</button>`;
       slot.querySelector(".auth-login").addEventListener("click", () => {
@@ -188,8 +216,9 @@ function renderAuthUI(user) {
 }
 
 onAuthStateChanged(auth, (user) => {
-  const isNewLogin = !currentUser && user;
   currentUser = user;
   renderAuthUI(user);
-  if (isNewLogin) syncFromCloud(user.uid);
+  if (user && readSyncedUid() !== user.uid) {
+    syncFromCloud(user.uid);
+  }
 });
