@@ -352,21 +352,23 @@
 
   // Trang chủ: khi ĐÃ đăng nhập, streak + avatar nằm chung ở dòng topline trên
   // cùng (cạnh banner mục tiêu ôn thi). Khi CHƯA đăng nhập, không có banner gì
-  // ở đó để "đi kèm" — chuyển streak + nút đăng nhập xuống dưới "Xem các chức
-  // năng chính", xếp 2 dòng, căn giữa (xem #homeHeroLoggedOut). Chỉ cần sắp
-  // xếp lại DOM thuần tuý (không phụ thuộc dữ liệu/cloud), nên chạy NGAY mỗi
-  // khi đổi trạng thái đăng nhập, không cần đợi gì thêm.
+  // ở đó để "đi kèm" — nút đăng nhập chuyển vào CÙNG HÀNG với "Xem các chức
+  // năng chính"/"Báo lỗi" (.home-hero-actions), còn streak xuống dòng riêng
+  // bên dưới, căn giữa (#homeHeroLoggedOut). Chỉ sắp xếp lại DOM thuần tuý
+  // (không phụ thuộc dữ liệu/cloud), nên chạy NGAY mỗi khi đổi trạng thái
+  // đăng nhập, không cần đợi gì thêm.
   function arrangeHeroLoginArea() {
     var topline = document.querySelector(".home-hero-topline");
+    var actionsRow = document.querySelector(".home-hero-actions");
     var loggedOutArea = document.getElementById("homeHeroLoggedOut");
-    if (!topline || !loggedOutArea) return; // chỉ áp dụng ở trang chủ
+    if (!topline || !actionsRow || !loggedOutArea) return; // chỉ áp dụng ở trang chủ
     var streakBadge = document.getElementById("streakBadge");
     var authSlot = document.querySelector(".auth-slot");
     if (window.__hskAuthUser) {
       if (streakBadge) topline.appendChild(streakBadge);
       if (authSlot) topline.appendChild(authSlot);
     } else {
-      if (authSlot) loggedOutArea.appendChild(authSlot);
+      if (authSlot) actionsRow.appendChild(authSlot);
       if (streakBadge) loggedOutArea.appendChild(streakBadge);
     }
   }
