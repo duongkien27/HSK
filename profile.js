@@ -154,12 +154,16 @@
       '</div>';
   }
 
-  // Cập nhật riêng số phút hôm nay (không vẽ lại cả heatmap/cuộn lại vị trí).
+  // Cập nhật lại phần tóm tắt (today/tổng/streak) mỗi khi có nhịp heartbeat
+  // mới, không vẽ lại cả lưới heatmap (371 ô)/cuộn lại vị trí. Phải cập nhật
+  // CẢ "today" lẫn "tổng" CÙNG LÚC từ cùng một map — nếu chỉ sửa mỗi "today"
+  // mà để "tổng" giữ nguyên từ lần render đầy đủ trước đó, hai số sẽ lệch
+  // nhau (vd. "today" mới hơn, lớn hơn cả "tổng" — vô lý).
   function updateTodayStat() {
     var stats = window.HSKStats;
     var map = stats.readJSON(stats.TIME_KEY) || {};
-    var el = document.querySelector("#profileHeatmapBody .study-stats-today strong");
-    if (el) el.textContent = stats.formatMinutes(stats.todaySeconds(map));
+    var el = document.querySelector("#profileHeatmapBody .study-stats-summary");
+    if (el) el.innerHTML = stats.renderSummaryHTML(map);
   }
 
   function renderAll() {

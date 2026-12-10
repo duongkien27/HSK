@@ -317,20 +317,6 @@ localStorage.setItem = function (key, value) {
   }
 };
 
-// TẠM THỜI (chẩn đoán lỗi hiển thị thời gian học) — hiện thông tin đồng bộ
-// ngay trên trang để xem qua ảnh chụp màn hình, không cần mở console. Xoá
-// khi đã xác định xong nguyên nhân.
-function showDebugPanel(info) {
-  var el = document.getElementById("hskDebugPanel");
-  if (!el) {
-    el = document.createElement("pre");
-    el.id = "hskDebugPanel";
-    el.style.cssText = "position:fixed;left:4px;bottom:4px;z-index:99999;max-width:94vw;max-height:40vh;overflow:auto;background:#000;color:#0f0;font-size:10px;padding:6px;border-radius:6px;opacity:0.9;white-space:pre-wrap;";
-    document.body.appendChild(el);
-  }
-  el.textContent = JSON.stringify(info, null, 1);
-}
-
 // Di trú MỘT LẦN các field bị ghi sai do bug setDoc/dot-notation ở trên: một
 // thời gian, pushNow()/roundingFix dùng setDoc({"studyTime.2026-12-10": ...})
 // — setDoc không parse dấu chấm thành đường dẫn lồng nhau, nên mỗi lần ghi
@@ -526,8 +512,6 @@ async function syncFromCloud(uid) {
 
   debugInfo.isFreshDevice = isFreshDeviceForThisAccount;
   debugInfo.afterStudyTime = after.studyTime;
-  console.log("[hsk-sync]", debugInfo);
-  showDebugPanel(debugInfo);
 
   // Còn phần đang chờ đẩy sau khi đồng bộ — đẩy nốt luôn, không chờ lần ghi
   // local tiếp theo mới kích hoạt.
@@ -562,7 +546,7 @@ async function syncFromCloud(uid) {
   if (stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)) changedReasons.push("examGoal");
   if (stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || [])) changedReasons.push("mockExamResults");
   debugInfo.changedReasons = changedReasons;
-  showDebugPanel(debugInfo);
+  console.log("[hsk-sync]", debugInfo);
 }
 
 // profile.html luôn ở thư mục gốc; các trang bài học nằm trong thư mục con

@@ -170,8 +170,26 @@
     return { weeks: weeks, monthLabels: monthLabels };
   }
 
-  function renderHeatmapHTML(map) {
+  // Tách riêng để có thể cập nhật lại CHỈ phần tóm tắt (today/tổng/streak)
+  // mà không phải vẽ lại cả lưới heatmap (371 ô) — dùng khi heartbeat tick
+  // mỗi 15s chỉ cần cập nhật số liệu, không cần vẽ lại lưới/cuộn lại vị trí.
+  // Luôn tính "today" và "tổng" từ CÙNG một map tại CÙNG một thời điểm, để
+  // hai số này không bao giờ lệch nhau (vd. tổng < today do today vừa được
+  // cập nhật fresh hơn còn tổng vẫn giữ số liệu cũ từ lần tính trước đó).
+  function renderSummaryHTML(map) {
     var stats = computeStats(map);
+    var todaySec = todaySeconds(map);
+    return (
+      '<div class="study-stats-today">Hôm nay đã học <strong>' + formatMinutes(todaySec) + '</strong></div>' +
+      '<div class="study-stats-total">' + formatHours(stats.totalSeconds) + ' học trong 1 năm qua</div>' +
+      '<div class="study-stats-meta">' +
+        '<span>Tổng số ngày học: <strong>' + stats.activeDays + '</strong></span>' +
+        '<span>Chuỗi dài nhất: <strong>' + stats.maxStreak + '</strong> ngày</span>' +
+      '</div>'
+    );
+  }
+
+  function renderHeatmapHTML(map) {
     var grid = buildHeatmapGrid(map);
     var monthsHtml = grid.monthLabels.map(function (m) {
       return '<span class="hm-month">' + (m || "") + "</span>";
@@ -186,16 +204,8 @@
       return '<span class="hm-col">' + cellsHtml + "</span>";
     }).join("");
 
-    var todaySec = todaySeconds(map);
     return (
-      '<div class="study-stats-summary">' +
-        '<div class="study-stats-today">Hôm nay đã học <strong>' + formatMinutes(todaySec) + '</strong></div>' +
-        '<div class="study-stats-total">' + formatHours(stats.totalSeconds) + ' học trong 1 năm qua</div>' +
-        '<div class="study-stats-meta">' +
-          '<span>Tổng số ngày học: <strong>' + stats.activeDays + '</strong></span>' +
-          '<span>Chuỗi dài nhất: <strong>' + stats.maxStreak + '</strong> ngày</span>' +
-        '</div>' +
-      '</div>' +
+      '<div class="study-stats-summary">' + renderSummaryHTML(map) + '</div>' +
       '<div class="study-heatmap-wrap">' +
         '<div class="hm-months">' + monthsHtml + '</div>' +
         '<div class="hm-grid">' + colsHtml + '</div>' +
@@ -365,6 +375,7 @@
     readJSON: readJSON,
     computeStats: computeStats,
     renderHeatmapHTML: renderHeatmapHTML,
+    renderSummaryHTML: renderSummaryHTML,
     formatHours: formatHours,
     formatVN: formatVN,
     daysUntil: daysUntil,
