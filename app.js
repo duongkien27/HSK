@@ -257,9 +257,9 @@ function renderMockExam(main) {
           <audio controls preload="none" src="${base}nghe.mp3"></audio>
         </div>
         <div class="mock-exam-actions">
-          <a href="#/mock-exam/live"><button class="btn btn-primary">🖊 Làm bài thi trực tiếp trên web</button></a>
-          <a href="${base}de-thi.pdf" target="_blank" rel="noopener"><button class="btn btn-ghost">📄 Mở đề thi (PDF)</button></a>
-          <button class="btn btn-ghost" id="mockExamToggleAnswer">👁 Hiện đáp án</button>
+          <a href="#/mock-exam/live"><button class="btn btn-primary">Làm bài thi trực tiếp trên web</button></a>
+          <a href="${base}de-thi.pdf" target="_blank" rel="noopener"><button class="btn btn-ghost">Mở đề thi (PDF)</button></a>
+          <button class="btn btn-ghost" id="mockExamToggleAnswer">Hiện đáp án</button>
         </div>
         <div class="mock-exam-answer" id="mockExamAnswerWrap" style="display:none;">
           <iframe src="${base}dap-an.pdf" title="Đáp án ${APP_CONFIG.level}" loading="lazy"></iframe>
@@ -278,7 +278,7 @@ function renderMockExam(main) {
   toggleBtn.addEventListener('click', () => {
     const showing = answerWrap.style.display !== 'none';
     answerWrap.style.display = showing ? 'none' : 'block';
-    toggleBtn.textContent = showing ? '👁 Hiện đáp án' : '🙈 Ẩn đáp án';
+    toggleBtn.textContent = showing ? 'Hiện đáp án' : 'Ẩn đáp án';
   });
 }
 
@@ -351,7 +351,7 @@ function renderMockExamLive(main) {
         ${sectionsHtml}
         <div class="me-submit-bar">
           <div class="me-submit-progress" id="meProgress"></div>
-          <button class="btn btn-primary" id="meSubmitBtn">✅ Nộp bài</button>
+          <button class="btn btn-primary" id="meSubmitBtn">Nộp bài</button>
         </div>
         <div class="me-result" id="meResult" style="display:none;"></div>
         <div class="mock-exam-source" style="margin-top:14px;">
@@ -417,7 +417,7 @@ function renderMockExamLive(main) {
         </div>
       `;
       document.getElementById('meSubmitBtn').disabled = true;
-      document.getElementById('meSubmitBtn').textContent = '✅ Đã nộp bài';
+      document.getElementById('meSubmitBtn').textContent = 'Đã nộp bài';
       resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 

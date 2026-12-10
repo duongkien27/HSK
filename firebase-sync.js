@@ -233,7 +233,7 @@ function renderAuthUI(user) {
         <span class="auth-user" title="${user.displayName || user.email || ""} · Đã đồng bộ dữ liệu học">
           <button type="button" class="auth-avatar-btn">${avatarHtml}</button>
           <div class="auth-dropdown">
-            <a class="auth-dropdown-item" href="${profileHref()}">👤 Trang cá nhân</a>
+            <a class="auth-dropdown-item" href="${profileHref()}"><svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><circle cx="12" cy="8" r="4" opacity="0.4"/><path d="M4 20.5C4 16.9 7.58 14 12 14s8 2.9 8 6.5V21H4Z"/></svg> Trang cá nhân</a>
             <button type="button" class="auth-dropdown-item auth-dropdown-logout">⎋ Đăng xuất</button>
           </div>
         </span>`;

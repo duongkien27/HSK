@@ -50,8 +50,8 @@
       '<div class="profile-goal-stats">' +
         '<div class="profile-goal-stat"><span class="pg-label">Cấp độ dự thi</span><span class="pg-value">HSK ' + (goal.level || "?") + '</span></div>' +
         '<div class="profile-goal-stat"><span class="pg-label">Còn lại</span><span class="pg-value">' + remainHtml + '</span></div>' +
-        '<div class="profile-goal-stat"><span class="pg-label">Ngày dự thi</span><span class="pg-value">' + stats.formatVN(goal.examDate) + ' <button type="button" class="pg-edit" title="Sửa">✎</button></span></div>' +
-        '<div class="profile-goal-stat"><span class="pg-label">Điểm mục tiêu</span><span class="pg-value">' + (goal.targetScore == null ? "—" : goal.targetScore) + ' <button type="button" class="pg-edit" title="Sửa">✎</button></span></div>' +
+        '<div class="profile-goal-stat"><span class="pg-label">Ngày dự thi</span><span class="pg-value">' + stats.formatVN(goal.examDate) + ' <button type="button" class="pg-edit" title="Sửa">Sửa</button></span></div>' +
+        '<div class="profile-goal-stat"><span class="pg-label">Điểm mục tiêu</span><span class="pg-value">' + (goal.targetScore == null ? "—" : goal.targetScore) + ' <button type="button" class="pg-edit" title="Sửa">Sửa</button></span></div>' +
       '</div>';
     Array.prototype.forEach.call(host.querySelectorAll(".pg-edit"), function (btn) {
       btn.addEventListener("click", stats.openGoalModal);
