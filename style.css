@@ -310,8 +310,10 @@ html, body {
 }
 .info-btn:hover { opacity: 1; color: var(--orange-dark); }
 .info-btn.on { color: var(--orange-dark); opacity: 1; }
+.icon-ui { width: 16px; height: 16px; display: inline-block; vertical-align: -3px; flex-shrink: 0; }
 .icon-info { width: 15px; height: 15px; display: block; }
 .icon-nav { width: 18px; height: 18px; display: block; flex-shrink: 0; }
+.icon-h2 { width: 18px; height: 18px; flex-shrink: 0; vertical-align: -3px; margin-right: 2px; }
 .vocab-row .vwrite {
   background: var(--orange-light); color: var(--orange-dark); border: none; cursor: pointer;
   flex-shrink: 0; font-size: 11px; font-weight: 700; padding: 6px 10px; border-radius: 8px; white-space: nowrap;
@@ -624,7 +626,8 @@ html, body {
   background: var(--bg); border-radius: 18px; width: 100%; max-width: 420px;
   padding: 20px; display: flex; flex-direction: column; gap: 14px; text-align: center;
 }
-.domain-notice-modal .domain-notice-icon { font-size: 32px; }
+.domain-notice-modal .domain-notice-icon { width: 36px; height: 36px; margin: 0 auto; color: var(--orange-dark); }
+.domain-notice-tip .icon-ui { width: 15px; height: 15px; vertical-align: -2px; margin-right: 2px; }
 .domain-notice-modal h3 { margin: 0; font-size: 17px; color: var(--orange-dark); }
 .domain-notice-modal p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink); }
 .domain-notice-modal .domain-notice-link {

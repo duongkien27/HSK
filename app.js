@@ -7,6 +7,8 @@ const SWITCH_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="ico
 const CHECK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M9.55 17.65 4.4 12.5l1.65-1.65 3.5 3.5 8.4-8.4 1.65 1.65Z"/></svg>';
 const STAR_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" class="icon-ui" aria-hidden="true"><path d="M12,3 L13.6,9.1 L20.56,9.22 L15.42,13.11 L17.29,19.28 L12,15.6 L6.71,19.28 L8.58,13.11 L3.44,9.22 L10.4,9.1 Z"/></svg>';
 const EXAM_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" opacity="0.35"/><path d="M9 12h6v1.6H9zM9 15.4h6V17H9zM9 8.6h3v1.6H9z"/></svg>';
+const HEADPHONE_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v6.5a2.5 2.5 0 0 0 2.5 2.5h1A1.5 1.5 0 0 0 9 18.5v-4A1.5 1.5 0 0 0 7.5 13H6v-2a6 6 0 0 1 12 0v2h-1.5a1.5 1.5 0 0 0-1.5 1.5v4a1.5 1.5 0 0 0 1.5 1.5h1a2.5 2.5 0 0 0 2.5-2.5V11a8 8 0 0 0-8-8Z"/></svg>';
+const CROSS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M6.4 4.98 12 10.59l5.6-5.61L19.02 6.4 13.41 12l5.61 5.6-1.42 1.42L12 13.41l-5.6 5.61-1.42-1.42L10.59 12 4.98 6.4Z"/></svg>';
 /* ===== Lazy per-lesson data loading =====
    APP_CONFIG.dataDir points at a folder containing manifest.json (lesson
    metadata + counts, small) and lessons/{id}.json (full vocab/grammar/texts
@@ -248,12 +250,12 @@ function renderMockExam(main) {
   main.innerHTML = `
     <div class="main-inner">
       <div class="hero">
-        <h1>📝 Đề thi thử ${APP_CONFIG.level}</h1>
+        <h1>${EXAM_ICON_SVG} Đề thi thử ${APP_CONFIG.level}</h1>
         <p>Đề mẫu chính thức do Trung tâm Khảo thí Tiếng Trung Quốc tế (CTI) công bố, kèm file nghe gốc — dùng để làm quen cấu trúc đề thi thật.</p>
       </div>
       <div class="mock-exam-card">
         <div class="mock-exam-audio">
-          <div class="mock-exam-audio-label">🎧 File nghe (phần Nghe)</div>
+          <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} File nghe (phần Nghe)</div>
           <audio controls preload="none" src="${base}nghe.mp3"></audio>
         </div>
         <div class="mock-exam-actions">
@@ -341,11 +343,11 @@ function renderMockExamLive(main) {
     main.innerHTML = `
       <div class="main-inner">
         <div class="hero">
-          <h1>🖊 Làm bài thi thử ${exam.level}</h1>
+          <h1>${EXAM_ICON_SVG} Làm bài thi thử ${exam.level}</h1>
           <p>Làm đúng theo cấu trúc đề mẫu chính thức CTI. Nghe audio bên dưới cho phần Nghe, sau đó làm phần Đọc, rồi bấm "Nộp bài" để xem kết quả.</p>
         </div>
         <div class="me-audio-sticky">
-          <div class="mock-exam-audio-label">🎧 Audio phần Nghe (phát 1 lần từ đầu đến cuối, có thể tua lại)</div>
+          <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe (phát 1 lần từ đầu đến cuối, có thể tua lại)</div>
           <audio controls preload="none" src="${base}${exam.audio}"></audio>
         </div>
         ${sectionsHtml}
@@ -402,9 +404,9 @@ function renderMockExamLive(main) {
         if (chosen === undefined) {
           fb.innerHTML = `<span class="me-fb-skip">Chưa trả lời — đáp án đúng: ${q.answer}</span>`;
         } else if (isCorrect) {
-          fb.innerHTML = `<span class="me-fb-correct">✓ Chính xác</span>`;
+          fb.innerHTML = `<span class="me-fb-correct">${CHECK_ICON_SVG} Chính xác</span>`;
         } else {
-          fb.innerHTML = `<span class="me-fb-wrong">✗ Sai — đáp án đúng: ${q.answer}</span>`;
+          fb.innerHTML = `<span class="me-fb-wrong">${CROSS_ICON_SVG} Sai — đáp án đúng: ${q.answer}</span>`;
         }
       });
       const pct = Math.round((correctTotal / allQuestions.length) * 100);

@@ -16,6 +16,7 @@
 
   var TIME_KEY = "hsk_study_time_v1";
   var GOAL_KEY = "hsk_exam_goal_v1";
+  var GOAL_ICON_SVG = '<svg class="icon-ui" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><circle cx="12" cy="12" r="6" opacity="0.55"/><circle cx="12" cy="12" r="2.5"/></svg>';
   var HEARTBEAT_MS = 15000;
   var IDLE_LIMIT_MS = 90000;
   var KEEP_DAYS = 380; // chỉ giữ ~1 năm gần nhất, tránh dữ liệu phình to mãi
@@ -279,7 +280,7 @@
     if (!goal) {
       banner.innerHTML =
         '<div class="exam-goal-greeting">Xin chào, ' + name + '!</div>' +
-        '<button type="button" class="btn btn-hero-ghost exam-goal-cta">🎯 Đặt mục tiêu ôn thi</button>' +
+        '<button type="button" class="btn btn-hero-ghost exam-goal-cta">' + GOAL_ICON_SVG + ' Đặt mục tiêu ôn thi</button>' +
         detailLink;
       banner.querySelector(".exam-goal-cta").addEventListener("click", openGoalModal);
     } else {
@@ -290,11 +291,11 @@
       banner.innerHTML =
         '<div class="exam-goal-greeting">Xin chào, ' + name + '!</div>' +
         '<div class="exam-goal-stats">' +
-          '<div class="exam-goal-stat"><span class="exam-goal-label">🎯 Tới kỳ thi HSK ' + (goal.level || "?") + '</span>' + remainHtml + '</div>' +
+          '<div class="exam-goal-stat"><span class="exam-goal-label">' + GOAL_ICON_SVG + ' Tới kỳ thi HSK ' + (goal.level || "?") + '</span>' + remainHtml + '</div>' +
           '<div class="exam-goal-stat"><span class="exam-goal-label">Ngày dự thi</span>' +
-            '<strong>' + formatVN(goal.examDate) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">✎</button></div>' +
+            '<strong>' + formatVN(goal.examDate) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">Sửa</button></div>' +
           '<div class="exam-goal-stat"><span class="exam-goal-label">Điểm mục tiêu</span>' +
-            '<strong>' + (goal.targetScore == null ? "—" : goal.targetScore) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">✎</button></div>' +
+            '<strong>' + (goal.targetScore == null ? "—" : goal.targetScore) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">Sửa</button></div>' +
         '</div>' +
         detailLink;
       banner.querySelectorAll(".exam-goal-edit").forEach(function (btn) {
