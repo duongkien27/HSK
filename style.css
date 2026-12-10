@@ -898,13 +898,19 @@ html, body {
 .me-fb-correct { color: var(--green); }
 .me-fb-wrong { color: var(--red); }
 .me-fb-skip { color: var(--muted); }
+.mock-exam-live { padding-bottom: 76px; }
 .me-submit-bar {
-  position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between;
-  gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-  padding: 14px 16px; padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-  margin-top: 8px; box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 15;
+  background: var(--card); border-top: 1px solid var(--line);
+  box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.me-submit-bar-inner {
+  max-width: 920px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px 26px;
 }
 .me-submit-info { display: flex; flex-direction: column; gap: 2px; }
+
 .me-submit-progress { font-size: 13px; font-weight: 700; color: var(--muted); }
 .me-timer { display: flex; align-items: center; gap: 4px; font-size: 12.5px; font-weight: 700; color: var(--orange-dark); }
 .me-result { margin-top: 16px; background: var(--orange-light); border-radius: 14px; padding: 18px; text-align: center; }
@@ -927,6 +933,7 @@ html, body {
   .sidebar.open { transform: translateX(0); }
   .sidebar-backdrop.show { display: block; position: fixed; inset: 56px 0 0 0; background: rgba(0,0,0,0.3); z-index: 25; }
   .main { padding: 16px 14px 60px; }
+  .me-submit-bar-inner { padding: 14px; }
 }
 
 @media (max-width: 720px) {

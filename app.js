@@ -358,26 +358,28 @@ function renderMockExamLive(main) {
     `).join('');
 
     main.innerHTML = `
-      <div class="main-inner">
+      <div class="main-inner mock-exam-live">
         <div class="hero">
           <h1>${EXAM_ICON_SVG} Làm bài thi thử ${exam.level}</h1>
           <p>Làm đúng theo cấu trúc đề mẫu chính thức CTI. Nghe audio bên dưới cho phần Nghe, sau đó làm phần Đọc, rồi bấm "Nộp bài" để xem kết quả. Thời gian làm bài được tính và chốt lại khi nộp bài.</p>
         </div>
         <div class="me-audio-sticky">
           <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe</div>
-          <audio controls preload="none" src="${base}${exam.audio}"></audio>
+          <audio controls preload="none" id="meAudio" src="${base}${exam.audio}"></audio>
         </div>
         ${sectionsHtml}
-        <div class="me-submit-bar">
+        <div class="me-result" id="meResult" style="display:none;"></div>
+        <div class="mock-exam-source" style="margin-top:14px;">
+          Nguồn: ${exam.source}. <a href="https://www.chinesetest.cn" target="_blank" rel="noopener">www.chinesetest.cn</a>
+        </div>
+      </div>
+      <div class="me-submit-bar">
+        <div class="me-submit-bar-inner">
           <div class="me-submit-info">
             <div class="me-submit-progress" id="meProgress"></div>
             <div class="me-timer" id="meTimer">${CLOCK_ICON_SVG} <span id="meTimerText"></span></div>
           </div>
           <button class="btn btn-primary" id="meSubmitBtn">Nộp bài</button>
-        </div>
-        <div class="me-result" id="meResult" style="display:none;"></div>
-        <div class="mock-exam-source" style="margin-top:14px;">
-          Nguồn: ${exam.source}. <a href="https://www.chinesetest.cn" target="_blank" rel="noopener">www.chinesetest.cn</a>
         </div>
       </div>
     `;
@@ -426,6 +428,8 @@ function renderMockExamLive(main) {
         secondsElapsed++;
         updateTimerDisplay();
       }, 1000);
+      const audioEl = document.getElementById('meAudio');
+      if (audioEl) audioEl.play().catch(() => { /* trình duyệt chặn tự phát — người dùng tự bấm play */ });
     }
 
     function doSubmit() {
