@@ -1,0 +1,339 @@
+/* Thống kê thời gian học (heatmap kiểu GitHub) + mục tiêu ôn thi (ngày thi,
+   điểm mục tiêu) hiển thị trên trang chủ cho người đã đăng nhập.
+
+   Thời gian học: đếm bằng "nhịp" (heartbeat) mỗi 15s trong khi tab đang hiển
+   thị và người dùng còn tương tác (chuột/bàn phím/chạm/cuộn) trong 90s gần
+   nhất — tránh tính thời gian khi mở tab rồi bỏ đó không dùng. Lưu theo từng
+   ngày (giây) vào localStorage, đồng bộ lên Firestore qua firebase-sync.js
+   (cùng cơ chế ghi đè không gộp như các dữ liệu khác trong app).
+
+   Mục tiêu ôn thi: cấp độ + ngày thi (chọn từ các đợt thi HSK quốc tế do CTI
+   công bố cho năm 2027) + điểm mục tiêu, lưu localStorage, đồng bộ tương tự.
+   Chỉ hiển thị banner khi đã đăng nhập (để có thể đồng bộ giữa thiết bị) và
+   đã từng đặt mục tiêu. */
+(function () {
+  "use strict";
+
+  var TIME_KEY = "hsk_study_time_v1";
+  var GOAL_KEY = "hsk_exam_goal_v1";
+  var HEARTBEAT_MS = 15000;
+  var IDLE_LIMIT_MS = 90000;
+  var KEEP_DAYS = 380; // chỉ giữ ~1 năm gần nhất, tránh dữ liệu phình to mãi
+
+  // Các đợt thi HSK quốc tế (giấy + trên máy, CTI công bố cho năm 2027).
+  var EXAM_DATES_2027 = [
+    "2027-01-09", "2027-03-14", "2027-04-10", "2027-05-16", "2027-06-26",
+    "2027-07-18", "2027-08-21", "2027-09-12", "2027-10-16", "2027-11-07", "2027-12-11"
+  ];
+  var LEVELS = ["1", "2", "3", "4"];
+
+  function readJSON(key) {
+    try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+  }
+  function writeJSON(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* storage unavailable */ }
+  }
+
+  function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+  function dateKey(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+  function startOfDay(d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
+  function parseISODate(iso) {
+    var parts = iso.split("-");
+    return new Date(+parts[0], +parts[1] - 1, +parts[2]);
+  }
+  function formatVN(iso) {
+    var parts = iso.split("-");
+    return parts[2] + "/" + parts[1] + "/" + parts[0];
+  }
+
+  // ---------- Heartbeat đếm thời gian học ----------
+  var lastActivityAt = Date.now();
+  ["mousemove", "keydown", "touchstart", "scroll", "click"].forEach(function (evt) {
+    window.addEventListener(evt, function () { lastActivityAt = Date.now(); }, { passive: true });
+  });
+
+  function pruneOldDays(map) {
+    var cutoff = startOfDay(new Date());
+    cutoff.setDate(cutoff.getDate() - KEEP_DAYS);
+    Object.keys(map).forEach(function (k) {
+      if (parseISODate(k) < cutoff) delete map[k];
+    });
+    return map;
+  }
+
+  function tickHeartbeat() {
+    if (document.hidden) return;
+    if (Date.now() - lastActivityAt > IDLE_LIMIT_MS) return;
+    var map = readJSON(TIME_KEY) || {};
+    var key = dateKey(new Date());
+    map[key] = (map[key] || 0) + HEARTBEAT_MS / 1000;
+    writeJSON(TIME_KEY, pruneOldDays(map));
+  }
+  setInterval(tickHeartbeat, HEARTBEAT_MS);
+
+  // ---------- Heatmap ----------
+  function levelForSeconds(sec) {
+    if (!sec) return 0;
+    if (sec < 10 * 60) return 1;
+    if (sec < 30 * 60) return 2;
+    if (sec < 60 * 60) return 3;
+    return 4;
+  }
+
+  function computeStats(map) {
+    var days = Object.keys(map).filter(function (k) { return map[k] > 0; });
+    var totalSeconds = days.reduce(function (sum, k) { return sum + map[k]; }, 0);
+    var sorted = days.slice().sort();
+    var maxStreak = 0, cur = 0, prevDate = null;
+    sorted.forEach(function (k) {
+      var d = parseISODate(k);
+      if (prevDate) {
+        var diff = Math.round((d - prevDate) / 86400000);
+        cur = diff === 1 ? cur + 1 : 1;
+      } else {
+        cur = 1;
+      }
+      if (cur > maxStreak) maxStreak = cur;
+      prevDate = d;
+    });
+    return { activeDays: days.length, totalSeconds: totalSeconds, maxStreak: maxStreak };
+  }
+
+  function formatHours(totalSeconds) {
+    var h = totalSeconds / 3600;
+    if (h < 1) return Math.round(totalSeconds / 60) + " phút";
+    return (Math.round(h * 10) / 10) + " giờ";
+  }
+
+  function buildHeatmapGrid(map) {
+    var today = startOfDay(new Date());
+    var totalDays = 371; // 53 tuần
+    var start = new Date(today);
+    start.setDate(start.getDate() - (totalDays - 1));
+    // Lùi về Chủ nhật gần nhất để các cột thẳng hàng theo tuần.
+    start.setDate(start.getDate() - start.getDay());
+
+    var weeks = [];
+    var cursor = new Date(start);
+    var monthLabels = [];
+    var lastMonth = -1;
+    while (cursor <= today) {
+      var week = [];
+      for (var i = 0; i < 7; i++) {
+        var inRange = cursor >= start && cursor <= today;
+        var key = dateKey(cursor);
+        var sec = inRange ? (map[key] || 0) : null;
+        week.push({ key: key, sec: sec, future: cursor > today });
+        if (i === 0) {
+          var m = cursor.getMonth();
+          if (m !== lastMonth) { monthLabels.push("T" + (m + 1)); lastMonth = m; }
+          else monthLabels.push("");
+        }
+        cursor.setDate(cursor.getDate() + 1);
+      }
+      weeks.push(week);
+    }
+    return { weeks: weeks, monthLabels: monthLabels };
+  }
+
+  function renderHeatmapHTML(map) {
+    var stats = computeStats(map);
+    var grid = buildHeatmapGrid(map);
+    var monthsHtml = grid.monthLabels.map(function (m) {
+      return '<span class="hm-month">' + (m || "") + "</span>";
+    }).join("");
+    var colsHtml = grid.weeks.map(function (week) {
+      var cellsHtml = week.map(function (day) {
+        if (day.future) return '<span class="hm-cell hm-empty"></span>';
+        var lvl = levelForSeconds(day.sec);
+        var title = day.key + ": " + (day.sec ? formatHours(day.sec) : "không học");
+        return '<span class="hm-cell l' + lvl + '" title="' + title + '"></span>';
+      }).join("");
+      return '<span class="hm-col">' + cellsHtml + "</span>";
+    }).join("");
+
+    return (
+      '<div class="study-stats-summary">' +
+        '<div class="study-stats-total">' + formatHours(stats.totalSeconds) + ' học trong 1 năm qua</div>' +
+        '<div class="study-stats-meta">' +
+          '<span>Tổng số ngày học: <strong>' + stats.activeDays + '</strong></span>' +
+          '<span>Chuỗi dài nhất: <strong>' + stats.maxStreak + '</strong> ngày</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="study-heatmap-wrap">' +
+        '<div class="hm-months">' + monthsHtml + '</div>' +
+        '<div class="hm-grid">' + colsHtml + '</div>' +
+      '</div>' +
+      '<div class="study-heatmap-legend">Ít <span class="hm-cell l0"></span><span class="hm-cell l1"></span><span class="hm-cell l2"></span><span class="hm-cell l3"></span><span class="hm-cell l4"></span> Nhiều</div>'
+    );
+  }
+
+  function ensureStatsModal() {
+    if (document.getElementById("studyStatsModal")) return;
+    var html =
+      '<div class="modal-overlay" id="studyStatsModal" onclick="if(event.target===this) this.classList.remove(\'show\')">' +
+        '<div class="modal study-stats-modal">' +
+          '<div class="flashcard-header">' +
+            '<span>Thống kê thời gian học</span>' +
+            '<button type="button" class="icon-btn" id="studyStatsCloseBtn">✕</button>' +
+          '</div>' +
+          '<div class="study-stats-body" id="studyStatsBody"></div>' +
+        '</div>' +
+      '</div>';
+    document.body.insertAdjacentHTML("beforeend", html);
+    document.getElementById("studyStatsCloseBtn").addEventListener("click", function () {
+      document.getElementById("studyStatsModal").classList.remove("show");
+    });
+  }
+
+  function openStatsModal() {
+    ensureStatsModal();
+    var map = readJSON(TIME_KEY) || {};
+    document.getElementById("studyStatsBody").innerHTML = renderHeatmapHTML(map);
+    document.getElementById("studyStatsModal").classList.add("show");
+  }
+
+  function renderStatsButton() {
+    document.querySelectorAll("#streakBadge").forEach(function (badge) {
+      if (badge.parentElement && badge.parentElement.querySelector(".study-stats-btn")) return;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "icon-btn study-stats-btn";
+      btn.title = "Thống kê thời gian học";
+      btn.textContent = "📊";
+      btn.addEventListener("click", openStatsModal);
+      badge.insertAdjacentElement("afterend", btn);
+    });
+  }
+
+  // ---------- Mục tiêu ôn thi (banner trang chủ) ----------
+  function ensureGoalModal() {
+    if (document.getElementById("examGoalModal")) return;
+    var levelOptions = LEVELS.map(function (lv) {
+      return '<option value="' + lv + '">HSK ' + lv + '</option>';
+    }).join("");
+    var dateOptions = EXAM_DATES_2027.map(function (iso) {
+      return '<option value="' + iso + '">' + formatVN(iso) + "</option>";
+    }).join("");
+    var html =
+      '<div class="modal-overlay" id="examGoalModal" onclick="if(event.target===this) this.classList.remove(\'show\')">' +
+        '<div class="modal exam-goal-modal">' +
+          '<div class="flashcard-header">' +
+            '<span>Đặt mục tiêu ôn thi</span>' +
+            '<button type="button" class="icon-btn" id="examGoalCloseBtn">✕</button>' +
+          '</div>' +
+          '<form id="examGoalForm" class="exam-goal-form">' +
+            '<label>Cấp độ dự thi' +
+              '<select name="level" id="examGoalLevel">' + levelOptions + '</select>' +
+            '</label>' +
+            '<label>Ngày dự thi <span class="exam-goal-hint">(các đợt thi HSK quốc tế năm 2027)</span>' +
+              '<select name="examDate" id="examGoalDate">' + dateOptions + '</select>' +
+            '</label>' +
+            '<label>Điểm mục tiêu' +
+              '<input type="number" name="targetScore" id="examGoalScore" min="0" max="300" placeholder="VD: 210">' +
+            '</label>' +
+            '<div class="exam-goal-actions">' +
+              '<button type="button" class="btn btn-ghost" id="examGoalClearBtn">Xoá mục tiêu</button>' +
+              '<button type="submit" class="btn">Lưu mục tiêu</button>' +
+            '</div>' +
+          '</form>' +
+        '</div>' +
+      '</div>';
+    document.body.insertAdjacentHTML("beforeend", html);
+    document.getElementById("examGoalCloseBtn").addEventListener("click", closeGoalModal);
+    document.getElementById("examGoalClearBtn").addEventListener("click", function () {
+      try { localStorage.removeItem(GOAL_KEY); } catch (e) { /* storage unavailable */ }
+      closeGoalModal();
+      renderExamBanner();
+    });
+    document.getElementById("examGoalForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var level = document.getElementById("examGoalLevel").value;
+      var examDate = document.getElementById("examGoalDate").value;
+      var scoreVal = document.getElementById("examGoalScore").value;
+      writeJSON(GOAL_KEY, {
+        level: level,
+        examDate: examDate,
+        targetScore: scoreVal === "" ? null : Number(scoreVal),
+      });
+      closeGoalModal();
+      renderExamBanner();
+    });
+  }
+
+  function closeGoalModal() {
+    var modal = document.getElementById("examGoalModal");
+    if (modal) modal.classList.remove("show");
+  }
+
+  function openGoalModal() {
+    ensureGoalModal();
+    var goal = readJSON(GOAL_KEY);
+    if (goal) {
+      document.getElementById("examGoalLevel").value = goal.level || "4";
+      document.getElementById("examGoalDate").value = goal.examDate || EXAM_DATES_2027[0];
+      document.getElementById("examGoalScore").value = goal.targetScore == null ? "" : goal.targetScore;
+    }
+    document.getElementById("examGoalModal").classList.add("show");
+  }
+
+  function daysUntil(iso) {
+    var target = startOfDay(parseISODate(iso));
+    var today = startOfDay(new Date());
+    return Math.round((target - today) / 86400000);
+  }
+
+  function renderExamBanner() {
+    var host = document.querySelector(".home-hero-inner");
+    if (!host) return; // chỉ hiện ở trang chủ
+    var existing = document.getElementById("examGoalBanner");
+    if (existing) existing.remove();
+
+    var user = window.__hskAuthUser;
+    if (!user) return; // chỉ cho người đã đăng nhập (để đồng bộ được giữa thiết bị)
+
+    var goal = readJSON(GOAL_KEY);
+    var name = (user.displayName || user.email || "").split(" ")[0] || "bạn";
+    var banner = document.createElement("div");
+    banner.id = "examGoalBanner";
+    banner.className = "exam-goal-banner";
+
+    if (!goal) {
+      banner.innerHTML =
+        '<div class="exam-goal-greeting">Xin chào, ' + name + '!</div>' +
+        '<button type="button" class="btn btn-hero-ghost exam-goal-cta">🎯 Đặt mục tiêu ôn thi</button>';
+      banner.querySelector(".exam-goal-cta").addEventListener("click", openGoalModal);
+    } else {
+      var remain = daysUntil(goal.examDate);
+      var remainHtml = remain < 0
+        ? '<strong>Đã thi xong</strong>'
+        : '<strong>' + remain + '</strong> ngày';
+      banner.innerHTML =
+        '<div class="exam-goal-greeting">Xin chào, ' + name + '!</div>' +
+        '<div class="exam-goal-stats">' +
+          '<div class="exam-goal-stat"><span class="exam-goal-label">🎯 Tới kỳ thi HSK ' + (goal.level || "?") + '</span>' + remainHtml + '</div>' +
+          '<div class="exam-goal-stat"><span class="exam-goal-label">Ngày dự thi</span>' +
+            '<strong>' + formatVN(goal.examDate) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">✎</button></div>' +
+          '<div class="exam-goal-stat"><span class="exam-goal-label">Điểm mục tiêu</span>' +
+            '<strong>' + (goal.targetScore == null ? "—" : goal.targetScore) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">✎</button></div>' +
+        '</div>';
+      banner.querySelectorAll(".exam-goal-edit").forEach(function (btn) {
+        btn.addEventListener("click", openGoalModal);
+      });
+    }
+    host.insertBefore(banner, host.firstChild);
+  }
+
+  window.addEventListener("hsk:auth-changed", renderExamBanner);
+
+  function init() {
+    renderStatsButton();
+    renderExamBanner();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
