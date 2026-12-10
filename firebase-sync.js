@@ -203,7 +203,7 @@ function renderAuthUI(user) {
         signOut(auth);
       });
     } else {
-      slot.innerHTML = `<button type="button" class="auth-login">Đăng nhập Google</button>`;
+      slot.innerHTML = `<button type="button" class="auth-login">Đăng nhập</button>`;
       slot.querySelector(".auth-login").addEventListener("click", () => {
         signInWithPopup(auth, provider).catch((e) => {
           console.warn("Đăng nhập Google thất bại:", e);

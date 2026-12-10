@@ -20,7 +20,7 @@
       '<p class="domain-notice-tip">💡 Từ đã thuộc và streak hiện chỉ lưu trên trình duyệt này. ' +
       "<strong>Đăng nhập Google</strong> để đồng bộ lên tài khoản, tránh mất tiến độ khi chuyển sang tên miền mới.</p>" +
       '<div class="domain-notice-actions">' +
-      '<button type="button" class="btn btn-ghost" id="domainNoticeLogin">Đăng nhập Google</button>' +
+      '<button type="button" class="btn btn-ghost" id="domainNoticeLogin">Đăng nhập</button>' +
       '<button type="button" class="btn btn-primary" id="domainNoticeClose">Đã hiểu</button>' +
       "</div>" +
       "</div>";
