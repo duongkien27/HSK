@@ -164,6 +164,7 @@ async function route() {
     return;
   }
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
+  if (parts[0] === 'mock-exam' && parts[1] === 'live') { renderMockExamLive(main); highlightNav('mock-exam'); return; }
   if (parts[0] === 'mock-exam') { renderMockExam(main); highlightNav('mock-exam'); return; }
   renderHome(main); highlightNav('home');
 }
@@ -256,7 +257,8 @@ function renderMockExam(main) {
           <audio controls preload="none" src="${base}nghe.mp3"></audio>
         </div>
         <div class="mock-exam-actions">
-          <a href="${base}de-thi.pdf" target="_blank" rel="noopener"><button class="btn btn-primary">📄 Mở đề thi (PDF)</button></a>
+          <a href="#/mock-exam/live"><button class="btn btn-primary">🖊 Làm bài thi trực tiếp trên web</button></a>
+          <a href="${base}de-thi.pdf" target="_blank" rel="noopener"><button class="btn btn-ghost">📄 Mở đề thi (PDF)</button></a>
           <button class="btn btn-ghost" id="mockExamToggleAnswer">👁 Hiện đáp án</button>
         </div>
         <div class="mock-exam-answer" id="mockExamAnswerWrap" style="display:none;">
@@ -277,6 +279,151 @@ function renderMockExam(main) {
     const showing = answerWrap.style.display !== 'none';
     answerWrap.style.display = showing ? 'none' : 'block';
     toggleBtn.textContent = showing ? '👁 Hiện đáp án' : '🙈 Ẩn đáp án';
+  });
+}
+
+/* ===== Đề thi thử — làm bài trực tiếp ===== */
+function mockExamQuestionHtml(q, part, base) {
+  const opts = q.options || part.sharedOptions;
+  const optionsHtml = opts.map(o => {
+    if (o.image) {
+      return `<button type="button" class="me-opt me-opt-img" data-q="${q.id}" data-key="${o.key}">
+        <img src="${base}${o.image}" alt="${o.key}"><span class="me-opt-letter">${o.key}</span>
+      </button>`;
+    }
+    return `<button type="button" class="me-opt me-opt-text" data-q="${q.id}" data-key="${o.key}">
+      <span class="me-opt-letter">${o.key}</span>
+      <span class="me-opt-body"><span class="hanzi">${o.hanzi}</span>${o.pinyin ? `<span class="me-opt-pinyin">${o.pinyin}</span>` : ''}</span>
+    </button>`;
+  }).join('');
+  let promptHtml = '';
+  if (q.prompt_hanzi) {
+    promptHtml = `<div class="me-prompt"><div class="hanzi">${q.prompt_hanzi}</div><div class="me-pinyin">${q.prompt_pinyin || ''}</div></div>`;
+  } else if (q.passage_hanzi) {
+    promptHtml = `<div class="me-prompt me-passage"><div class="hanzi">${q.passage_hanzi}</div><div class="me-pinyin">${q.passage_pinyin || ''}</div></div>
+      <div class="me-prompt me-question-text"><div class="hanzi">${q.question_hanzi}</div><div class="me-pinyin">${q.question_pinyin || ''}</div></div>`;
+  }
+  return `
+    <div class="me-question" id="meQ${q.id}" data-qid="${q.id}" data-answer="${q.answer}">
+      <div class="me-q-head">Câu ${q.id}</div>
+      ${promptHtml}
+      <div class="me-options ${opts.some(o => o.image) ? 'me-options-img' : ''}">${optionsHtml}</div>
+      <div class="me-feedback" id="meFeedback${q.id}"></div>
+    </div>
+  `;
+}
+
+function renderMockExamLive(main) {
+  const level = APP_CONFIG.level.toLowerCase();
+  const base = `../assets/mock-exams/${level}/`;
+  main.innerHTML = `<div class="main-inner"><div class="empty-state">Đang tải đề thi…</div></div>`;
+  fetchJson(base + 'exam.json').then(exam => {
+    const answers = {};
+    let submitted = false;
+
+    const sectionsHtml = exam.sections.map(section => `
+      <div class="me-section">
+        <div class="section-title">${section.label}</div>
+        ${section.parts.map(part => `
+          <div class="me-part">
+            <div class="me-part-label">${part.label}</div>
+            ${part.instruction ? `<div class="me-part-instruction">${part.instruction}</div>` : ''}
+            ${part.sharedOptions && part.sharedOptions[0] && part.sharedOptions[0].image ? `
+              <div class="me-shared-images">
+                ${part.sharedOptions.map(o => `<div class="me-shared-img-item"><img src="${base}${o.image}" alt="${o.key}"><span>${o.key}</span></div>`).join('')}
+              </div>` : ''}
+            ${part.questions.map(q => mockExamQuestionHtml(q, part, base)).join('')}
+          </div>
+        `).join('')}
+      </div>
+    `).join('');
+
+    main.innerHTML = `
+      <div class="main-inner">
+        <div class="hero">
+          <h1>🖊 Làm bài thi thử ${exam.level}</h1>
+          <p>Làm đúng theo cấu trúc đề mẫu chính thức CTI. Nghe audio bên dưới cho phần Nghe, sau đó làm phần Đọc, rồi bấm "Nộp bài" để xem kết quả.</p>
+        </div>
+        <div class="me-audio-sticky">
+          <div class="mock-exam-audio-label">🎧 Audio phần Nghe (phát 1 lần từ đầu đến cuối, có thể tua lại)</div>
+          <audio controls preload="none" src="${base}${exam.audio}"></audio>
+        </div>
+        ${sectionsHtml}
+        <div class="me-submit-bar">
+          <div class="me-submit-progress" id="meProgress"></div>
+          <button class="btn btn-primary" id="meSubmitBtn">✅ Nộp bài</button>
+        </div>
+        <div class="me-result" id="meResult" style="display:none;"></div>
+        <div class="mock-exam-source" style="margin-top:14px;">
+          Nguồn: ${exam.source}. <a href="https://www.chinesetest.cn" target="_blank" rel="noopener">www.chinesetest.cn</a>
+        </div>
+      </div>
+    `;
+
+    const allQuestions = [];
+    exam.sections.forEach(s => s.parts.forEach(p => p.questions.forEach(q => allQuestions.push({ ...q, sectionKey: s.key }))));
+
+    function updateProgress() {
+      const answered = Object.keys(answers).length;
+      document.getElementById('meProgress').textContent = `Đã trả lời ${answered}/${allQuestions.length} câu`;
+    }
+
+    main.querySelectorAll('.me-opt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (submitted) return;
+        const qid = btn.getAttribute('data-q');
+        const key = btn.getAttribute('data-key');
+        answers[qid] = key;
+        const qEl = document.getElementById(`meQ${qid}`);
+        qEl.querySelectorAll('.me-opt').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        updateProgress();
+      });
+    });
+
+    document.getElementById('meSubmitBtn').addEventListener('click', () => {
+      submitted = true;
+      let correctTotal = 0;
+      const bySection = {};
+      allQuestions.forEach(q => {
+        bySection[q.sectionKey] = bySection[q.sectionKey] || { correct: 0, total: 0 };
+        bySection[q.sectionKey].total++;
+        const qEl = document.getElementById(`meQ${q.id}`);
+        const chosen = answers[q.id];
+        const isCorrect = chosen === q.answer;
+        if (isCorrect) { correctTotal++; bySection[q.sectionKey].correct++; }
+        qEl.querySelectorAll('.me-opt').forEach(b => {
+          b.classList.add('disabled');
+          const k = b.getAttribute('data-key');
+          if (k === q.answer) b.classList.add('correct');
+          else if (k === chosen) b.classList.add('wrong');
+        });
+        const fb = document.getElementById(`meFeedback${q.id}`);
+        if (chosen === undefined) {
+          fb.innerHTML = `<span class="me-fb-skip">Chưa trả lời — đáp án đúng: ${q.answer}</span>`;
+        } else if (isCorrect) {
+          fb.innerHTML = `<span class="me-fb-correct">✓ Chính xác</span>`;
+        } else {
+          fb.innerHTML = `<span class="me-fb-wrong">✗ Sai — đáp án đúng: ${q.answer}</span>`;
+        }
+      });
+      const pct = Math.round((correctTotal / allQuestions.length) * 100);
+      const resultEl = document.getElementById('meResult');
+      resultEl.style.display = 'block';
+      resultEl.innerHTML = `
+        <div class="me-result-score">${correctTotal}/${allQuestions.length} câu đúng (${pct}%)</div>
+        <div class="me-result-breakdown">
+          ${Object.entries(bySection).map(([k, v]) => `<div class="me-result-row"><span>${k === 'listening' ? '听力 Nghe' : '阅读 Đọc'}</span><strong>${v.correct}/${v.total}</strong></div>`).join('')}
+        </div>
+      `;
+      document.getElementById('meSubmitBtn').disabled = true;
+      document.getElementById('meSubmitBtn').textContent = '✅ Đã nộp bài';
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    updateProgress();
+  }).catch(() => {
+    main.innerHTML = `<div class="main-inner"><div class="empty-state">Chưa có đề thi trực tiếp cho cấp độ này.</div></div>`;
   });
 }
 

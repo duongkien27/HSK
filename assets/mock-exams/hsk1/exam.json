@@ -1,0 +1,227 @@
+{
+  "level": "HSK1",
+  "audio": "nghe.mp3",
+  "source": "Đề thi mẫu chính thức HSK1 (CTI, www.chinesetest.cn)",
+  "sections": [
+    {
+      "key": "listening",
+      "label": "一、听力 (Nghe)",
+      "parts": [
+        {
+          "key": "l1",
+          "label": "Phần 1 (1–5): Nghe và chọn tranh đúng",
+          "instruction": "Nghe audio rồi chọn bức tranh phù hợp với nội dung.",
+          "questions": [
+            { "id": 1, "options": [
+              { "key": "A", "image": "img/l1-q1-A.jpg" },
+              { "key": "B", "image": "img/l1-q1-B.jpg" },
+              { "key": "C", "image": "img/l1-q1-C.jpg" }
+            ], "answer": "C" },
+            { "id": 2, "options": [
+              { "key": "A", "image": "img/l1-q2-A.jpg" },
+              { "key": "B", "image": "img/l1-q2-B.jpg" },
+              { "key": "C", "image": "img/l1-q2-C.jpg" }
+            ], "answer": "A" },
+            { "id": 3, "options": [
+              { "key": "A", "image": "img/l1-q3-A.jpg" },
+              { "key": "B", "image": "img/l1-q3-B.jpg" },
+              { "key": "C", "image": "img/l1-q3-C.jpg" }
+            ], "answer": "B" },
+            { "id": 4, "options": [
+              { "key": "A", "image": "img/l1-q4-A.jpg" },
+              { "key": "B", "image": "img/l1-q4-B.jpg" },
+              { "key": "C", "image": "img/l1-q4-C.jpg" }
+            ], "answer": "A" },
+            { "id": 5, "options": [
+              { "key": "A", "image": "img/l1-q5-A.jpg" },
+              { "key": "B", "image": "img/l1-q5-B.jpg" },
+              { "key": "C", "image": "img/l1-q5-C.jpg" }
+            ], "answer": "C" }
+          ]
+        },
+        {
+          "key": "l2",
+          "label": "Phần 2 (6–10): Nghe và chọn đáp án đúng",
+          "instruction": "Nghe audio rồi chọn từ/cụm từ phù hợp.",
+          "questions": [
+            { "id": 6, "options": [
+              { "key": "A", "hanzi": "星期四", "pinyin": "xīngqīsì" },
+              { "key": "B", "hanzi": "三块钱", "pinyin": "sān kuài qián" },
+              { "key": "C", "hanzi": "五口人", "pinyin": "wǔ kǒu rén" }
+            ], "answer": "C" },
+            { "id": 7, "options": [
+              { "key": "A", "hanzi": "前边", "pinyin": "qiánbian" },
+              { "key": "B", "hanzi": "做饭", "pinyin": "zuò fàn" },
+              { "key": "C", "hanzi": "不客气", "pinyin": "bú kèqi" }
+            ], "answer": "A" },
+            { "id": 8, "options": [
+              { "key": "A", "hanzi": "不会", "pinyin": "bú huì" },
+              { "key": "B", "hanzi": "写字", "pinyin": "xiě zì" },
+              { "key": "C", "hanzi": "昨天晚上", "pinyin": "zuótiān wǎnshang" }
+            ], "answer": "A" },
+            { "id": 9, "options": [
+              { "key": "A", "hanzi": "好玩儿", "pinyin": "hǎowánr" },
+              { "key": "B", "hanzi": "玩电脑", "pinyin": "wán diànnǎo" },
+              { "key": "C", "hanzi": "上大学了", "pinyin": "shàng dàxué le" }
+            ], "answer": "B" },
+            { "id": 10, "options": [
+              { "key": "A", "hanzi": "汉语课", "pinyin": "Hànyǔ kè" },
+              { "key": "B", "hanzi": "男学生", "pinyin": "nán xuéshēng" },
+              { "key": "C", "hanzi": "我也不认识", "pinyin": "wǒ yě bú rènshi" }
+            ], "answer": "C" }
+          ]
+        },
+        {
+          "key": "l3",
+          "label": "Phần 3 (11–15): Nghe đoạn hội thoại, chọn tranh phù hợp",
+          "instruction": "6 bức tranh A–F dùng chung cho 5 câu hỏi, mỗi câu chỉ dùng 1 tranh.",
+          "sharedOptions": [
+            { "key": "A", "image": "img/l3-A.jpg" },
+            { "key": "B", "image": "img/l3-B.jpg" },
+            { "key": "C", "image": "img/l3-C.jpg" },
+            { "key": "D", "image": "img/l3-D.jpg" },
+            { "key": "E", "image": "img/l3-E.jpg" },
+            { "key": "F", "image": "img/l3-F.jpg" }
+          ],
+          "questions": [
+            { "id": 11, "answer": "E" },
+            { "id": 12, "answer": "F" },
+            { "id": 13, "answer": "B" },
+            { "id": 14, "answer": "D" },
+            { "id": 15, "answer": "A" }
+          ]
+        },
+        {
+          "key": "l4",
+          "label": "Phần 4 (16–20): Nghe đoạn ngắn và câu hỏi, chọn đáp án đúng",
+          "instruction": "Nghe đoạn hội thoại/câu chuyện ngắn rồi chọn đáp án đúng cho câu hỏi được nghe.",
+          "questions": [
+            { "id": 16, "options": [
+              { "key": "A", "hanzi": "病了", "pinyin": "bìng le" },
+              { "key": "B", "hanzi": "没来上学", "pinyin": "méi lái shàngxué" },
+              { "key": "C", "hanzi": "不想睡觉", "pinyin": "bù xiǎng shuìjiào" }
+            ], "answer": "A" },
+            { "id": 17, "options": [
+              { "key": "A", "hanzi": "卖车", "pinyin": "mài chē" },
+              { "key": "B", "hanzi": "打电话", "pinyin": "dǎ diànhuà" },
+              { "key": "C", "hanzi": "找手机", "pinyin": "zhǎo shǒujī" }
+            ], "answer": "B" },
+            { "id": 18, "options": [
+              { "key": "A", "hanzi": "很新", "pinyin": "hěn xīn" },
+              { "key": "B", "hanzi": "太贵了", "pinyin": "tài guì le" },
+              { "key": "C", "hanzi": "不好看", "pinyin": "bù hǎokàn" }
+            ], "answer": "C" },
+            { "id": 19, "options": [
+              { "key": "A", "hanzi": "学校里边", "pinyin": "xuéxiào lǐbian" },
+              { "key": "B", "hanzi": "医院后边", "pinyin": "yīyuàn hòubian" },
+              { "key": "C", "hanzi": "超市后面", "pinyin": "chāoshì hòumiàn" }
+            ], "answer": "A" },
+            { "id": 20, "options": [
+              { "key": "A", "hanzi": "一个月", "pinyin": "yí gè yuè" },
+              { "key": "B", "hanzi": "三个月", "pinyin": "sān gè yuè" },
+              { "key": "C", "hanzi": "六个月", "pinyin": "liù gè yuè" }
+            ], "answer": "C" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reading",
+      "label": "二、阅读 (Đọc hiểu)",
+      "parts": [
+        {
+          "key": "r1",
+          "label": "Phần 1 (21–25): Đọc câu, chọn tranh phù hợp",
+          "instruction": "6 bức tranh A–F dùng chung cho 5 câu, mỗi câu chỉ dùng 1 tranh.",
+          "sharedOptions": [
+            { "key": "A", "image": "img/r1-A.jpg" },
+            { "key": "B", "image": "img/r1-B.jpg" },
+            { "key": "C", "image": "img/r1-C.jpg" },
+            { "key": "D", "image": "img/r1-D.jpg" },
+            { "key": "E", "image": "img/r1-E.jpg" },
+            { "key": "F", "image": "img/r1-F.jpg" }
+          ],
+          "questions": [
+            { "id": 21, "prompt_hanzi": "王先生，再见。", "prompt_pinyin": "Wáng xiānsheng, zàijiàn.", "answer": "F" },
+            { "id": 22, "prompt_hanzi": "弟弟很爱唱歌。", "prompt_pinyin": "Dìdi hěn ài chàng gē.", "answer": "A" },
+            { "id": 23, "prompt_hanzi": "早饭吃鸡蛋和牛奶，怎么样？", "prompt_pinyin": "Zǎofàn chī jīdàn hé niúnǎi, zěnmeyàng?", "answer": "D" },
+            { "id": 24, "prompt_hanzi": "今天是妹妹上小学的第一天。", "prompt_pinyin": "Jīntiān shì mèimei shàng xiǎoxué de dì-yī tiān.", "answer": "B" },
+            { "id": 25, "prompt_hanzi": "早上下雨了，有点儿冷。", "prompt_pinyin": "Zǎoshang xià yǔ le, yǒudiǎnr lěng.", "answer": "C" }
+          ]
+        },
+        {
+          "key": "r2",
+          "label": "Phần 2 (26–30): Nối câu hỏi với câu trả lời phù hợp",
+          "instruction": "6 câu trả lời A–F dùng chung, mỗi câu hỏi chỉ ghép với 1 câu trả lời.",
+          "sharedOptions": [
+            { "key": "A", "hanzi": "2500元。", "pinyin": "2500 yuán." },
+            { "key": "B", "hanzi": "坐出租车。", "pinyin": "Zuò chūzūchē." },
+            { "key": "C", "hanzi": "十岁了。", "pinyin": "Shí suì le." },
+            { "key": "D", "hanzi": "我女朋友。", "pinyin": "Wǒ nǚpéngyou." },
+            { "key": "E", "hanzi": "没关系。", "pinyin": "Méi guānxi." },
+            { "key": "F", "hanzi": "好的，谢谢！", "pinyin": "Hǎo de, xièxie!" }
+          ],
+          "questions": [
+            { "id": 26, "prompt_hanzi": "她是谁？", "prompt_pinyin": "Tā shì shéi?", "answer": "D" },
+            { "id": 27, "prompt_hanzi": "对不起。", "prompt_pinyin": "Duìbuqǐ.", "answer": "E" },
+            { "id": 28, "prompt_hanzi": "你女儿多大了？", "prompt_pinyin": "Nǐ nǚ'ér duō dà le?", "answer": "C" },
+            { "id": 29, "prompt_hanzi": "你怎么回学校？", "prompt_pinyin": "Nǐ zěnme huí xuéxiào?", "answer": "B" },
+            { "id": 30, "prompt_hanzi": "请问，这个电视多少钱？", "prompt_pinyin": "Qǐngwèn, zhège diànshì duōshao qián?", "answer": "A" }
+          ]
+        },
+        {
+          "key": "r3",
+          "label": "Phần 3 (31–35): Điền từ thích hợp vào chỗ trống",
+          "instruction": "6 từ A–F dùng chung, mỗi câu chỉ dùng 1 từ để điền vào chỗ trống ( ).",
+          "sharedOptions": [
+            { "key": "A", "hanzi": "上午", "pinyin": "shàngwǔ" },
+            { "key": "B", "hanzi": "漂亮", "pinyin": "piàoliang" },
+            { "key": "C", "hanzi": "休息", "pinyin": "xiūxi" },
+            { "key": "D", "hanzi": "叫", "pinyin": "jiào" },
+            { "key": "E", "hanzi": "事", "pinyin": "shì" },
+            { "key": "F", "hanzi": "很", "pinyin": "hěn" }
+          ],
+          "questions": [
+            { "id": 31, "prompt_hanzi": "今天书店里有（ ）多小朋友。", "prompt_pinyin": "Jīntiān shūdiàn li yǒu（ ）duō xiǎopéngyǒu.", "answer": "F" },
+            { "id": 32, "prompt_hanzi": "他们（ ）学了中文。", "prompt_pinyin": "Tāmen（ ）xuéle Zhōngwén.", "answer": "A" },
+            { "id": 33, "prompt_hanzi": "我觉得第二个杯子（ )，买那个吧。", "prompt_pinyin": "Wǒ juéde dì-èr gè bēizi（ ), mǎi nàge ba.", "answer": "B" },
+            { "id": 34, "prompt_hanzi": "下课，同学们（ ）一下。", "prompt_pinyin": "Xiàkè, tóngxuémen（ ）yíxià.", "answer": "C" },
+            { "id": 35, "prompt_hanzi": "A：你说什么？我没听见。 B：我说，我明天白天有（ )，不能来了。", "prompt_pinyin": "A: Nǐ shuō shénme? Wǒ méi tīngjiàn. B: Wǒ shuō, wǒ míngtiān báitiān yǒu（ ), bù néng lái le.", "answer": "E" }
+          ]
+        },
+        {
+          "key": "r4",
+          "label": "Phần 4 (36–40): Đọc đoạn văn ngắn, chọn đáp án đúng",
+          "instruction": "Đọc đoạn văn rồi chọn đáp án đúng cho câu hỏi.",
+          "questions": [
+            { "id": 36, "passage_hanzi": "它叫多多，是我的好朋友，也是我的家人。", "passage_pinyin": "Tā jiào Duōduo, shì wǒ de hǎopéngyou, yě shì wǒ de jiārén.", "question_hanzi": "“多多”是：", "question_pinyin": "\"Duōduo\" shì:", "options": [
+              { "key": "A", "hanzi": "小学生", "pinyin": "xiǎoxuéshēng" },
+              { "key": "B", "hanzi": "他的家人", "pinyin": "tā de jiārén" },
+              { "key": "C", "hanzi": "他男朋友", "pinyin": "tā nánpéngyou" }
+            ], "answer": "B" },
+            { "id": 37, "passage_hanzi": "我星期天不上班，要和孩子去看电影。", "passage_pinyin": "Wǒ xīngqītiān bú shàngbān, yào hé háizi qù kàn diànyǐng.", "question_hanzi": "他星期天要：", "question_pinyin": "Tā xīngqītiān yào:", "options": [
+              { "key": "A", "hanzi": "上班", "pinyin": "shàngbān" },
+              { "key": "B", "hanzi": "看电影", "pinyin": "kàn diànyǐng" },
+              { "key": "C", "hanzi": "见同学", "pinyin": "jiàn tóngxué" }
+            ], "answer": "B" },
+            { "id": 38, "passage_hanzi": "妈妈中午做了面条儿，大家都觉得好吃。", "passage_pinyin": "Māma zhōngwǔ zuòle miàntiáor, dàjiā dōu juéde hǎochī.", "question_hanzi": "大家觉得什么好吃？", "question_pinyin": "Dàjiā juéde shénme hǎochī?", "options": [
+              { "key": "A", "hanzi": "包子", "pinyin": "bāozi" },
+              { "key": "B", "hanzi": "面包", "pinyin": "miànbāo" },
+              { "key": "C", "hanzi": "面条儿", "pinyin": "miàntiáor" }
+            ], "answer": "C" },
+            { "id": 39, "passage_hanzi": "八点太早了，我们九点半见吧。", "passage_pinyin": "Bā diǎn tài zǎo le, wǒmen jiǔ diǎn bàn jiàn ba.", "question_hanzi": "他想几点见？", "question_pinyin": "Tā xiǎng jǐ diǎn jiàn?", "options": [
+              { "key": "A", "hanzi": "8:00", "pinyin": "" },
+              { "key": "B", "hanzi": "9:00", "pinyin": "" },
+              { "key": "C", "hanzi": "9:30", "pinyin": "" }
+            ], "answer": "C" },
+            { "id": 40, "passage_hanzi": "我姐姐是医生，她工作很忙。", "passage_pinyin": "Wǒ jiějie shì yīshēng, tā gōngzuò hěn máng.", "question_hanzi": "姐姐：", "question_pinyin": "Jiějie:", "options": [
+              { "key": "A", "hanzi": "工作忙", "pinyin": "gōngzuò máng" },
+              { "key": "B", "hanzi": "还在读书", "pinyin": "hái zài dúshū" },
+              { "key": "C", "hanzi": "到国外了", "pinyin": "dào guówài le" }
+            ], "answer": "A" }
+          ]
+        }
+      ]
+    }
+  ]
+}
