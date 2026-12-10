@@ -56,6 +56,14 @@ function collectLocalData() {
 
 // Ghi đè toàn bộ local bằng dữ liệu cloud (không gộp): mỗi known-key không
 // có trên cloud sẽ bị xoá khỏi local, không giữ lại dữ liệu cũ trên máy này.
+//
+// Riêng streak thì CHỈ ghi đè khi cloud có giá trị — không xoá streak local
+// về rỗng khi cloud chưa có (vd. tài khoản mới). Lý do: streak.js (tính năng
+// đếm ngày liên tục, độc lập với phần đăng nhập) luôn tự ghi một giá trị
+// streak mới mỗi khi tải trang. Nếu ở đây xoá streak về rỗng, lần tải trang
+// kế tiếp streak.js lại tạo ra streak mới khác rỗng, rồi lại bị xoá — lặp vô
+// hạn (reload liên tục). Để tránh việc này, streak chỉ "chảy một chiều" từ
+// cloud xuống khi cloud thực sự có số liệu, không bao giờ bị xoá ở đây.
 function applyCloudData(cloud) {
   const known = cloud.known || {};
   KNOWN_KEYS.forEach((k) => {
@@ -63,7 +71,6 @@ function applyCloudData(cloud) {
     else removeLocal(k);
   });
   if (cloud.streak) writeLocal(STREAK_KEY, cloud.streak);
-  else removeLocal(STREAK_KEY);
 }
 
 function clearLocalData() {
@@ -116,7 +123,10 @@ async function syncFromCloud(uid) {
     // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local.
     const cloud = snap.data();
     applyCloudData(cloud);
-    after = { known: cloud.known || {}, streak: cloud.streak || null };
+    // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
+    // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
+    // điều đó ở đây để không báo "thay đổi" giả và gây tải lại vô ích/lặp lại.
+    after = { known: cloud.known || {}, streak: cloud.streak || before.streak };
   } else {
     // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
     // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
