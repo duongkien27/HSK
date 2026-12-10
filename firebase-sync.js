@@ -143,18 +143,27 @@ function readKnownSynced() { return readLocal(KNOWN_SYNCED_KEY) || {}; }
 function writeKnownSynced(map) { writeLocal(KNOWN_SYNCED_KEY, map); }
 
 // ---------- (2) Thời gian học: delta cộng dồn theo ngày ----------
+// Luôn làm tròn số nguyên (giây) — study-stats.js đã tự làm tròn khi ghi local,
+// nhưng vẫn làm tròn lại ở đây cho chắc (và để tự dọn sạch dữ liệu cũ có số
+// thập phân dài còn sót lại trên cloud từ trước, không cần cờ di trú riêng vì
+// làm tròn là phép không phá hỏng gì — chạy lại nhiều lần vẫn cho cùng kết quả).
+function roundStudyTimeMap(map) {
+  const out = {};
+  Object.keys(map || {}).forEach((k) => { out[k] = Math.round(map[k] || 0); });
+  return out;
+}
 function computeStudyTimeDelta(localMap, syncedBaseline) {
-  const lm = localMap || {};
-  const sb = syncedBaseline || {};
+  const lm = roundStudyTimeMap(localMap);
+  const sb = roundStudyTimeMap(syncedBaseline);
   const delta = {};
   Object.keys(lm).forEach((k) => {
-    const d = (lm[k] || 0) - (sb[k] || 0);
+    const d = lm[k] - (sb[k] || 0);
     if (d > 0) delta[k] = d;
   });
   return delta;
 }
 function readSyncedBaseline() { return readLocal(STUDY_TIME_SYNCED_KEY) || {}; }
-function writeSyncedBaseline(map) { writeLocal(STUDY_TIME_SYNCED_KEY, map); }
+function writeSyncedBaseline(map) { writeLocal(STUDY_TIME_SYNCED_KEY, roundStudyTimeMap(map)); }
 
 // ---------- (3) streak/examGoal/mockExamResults: ảnh chụp bảo vệ ----------
 function readOtherSynced() { return readLocal(OTHER_SYNCED_KEY) || {}; }
@@ -347,7 +356,18 @@ async function syncFromCloud(uid) {
       });
 
       // (2) Thời gian học: cloud (tổng mọi thiết bị) + phần đang chờ đẩy.
-      const cloudStudyTime = cloud.studyTime || {};
+      // Làm tròn cloudStudyTime ngay khi đọc về — dọn sạch số thập phân dài
+      // còn sót lại từ trước (vd. 949.9300000000001), không cần cờ di trú
+      // riêng vì làm tròn không phá hỏng gì dù chạy lại nhiều lần.
+      const cloudStudyTime = roundStudyTimeMap(cloud.studyTime);
+      const roundingFix = {};
+      Object.keys(cloud.studyTime || {}).forEach((k) => {
+        if (cloud.studyTime[k] !== cloudStudyTime[k]) roundingFix[`studyTime.${k}`] = cloudStudyTime[k];
+      });
+      if (Object.keys(roundingFix).length) {
+        setDoc(ref, roundingFix, { merge: true })
+          .catch((e) => console.warn("Không dọn được số thập phân cũ:", e));
+      }
       const pendingStudyDelta = isFreshDeviceForThisAccount
         ? {}
         : computeStudyTimeDelta(before.studyTime, readSyncedBaseline());

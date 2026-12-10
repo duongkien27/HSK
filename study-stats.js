@@ -4,8 +4,9 @@
    Thời gian học: đếm bằng "nhịp" (heartbeat) mỗi 15s trong khi tab đang hiển
    thị và người dùng còn tương tác (chuột/bàn phím/chạm/cuộn) trong 90s gần
    nhất — tránh tính thời gian khi mở tab rồi bỏ đó không dùng. Lưu theo từng
-   ngày (giây) vào localStorage, đồng bộ lên Firestore qua firebase-sync.js
-   (cùng cơ chế ghi đè không gộp như các dữ liệu khác trong app).
+   ngày (giây, làm tròn số nguyên — không giữ thập phân) vào localStorage,
+   đồng bộ lên Firestore qua firebase-sync.js bằng increment() cộng dồn theo
+   ngày.
 
    Mục tiêu ôn thi: cấp độ + ngày thi (chọn từ các đợt thi HSK quốc tế do CTI
    công bố cho năm 2027) + điểm mục tiêu, lưu localStorage, đồng bộ tương tự.
@@ -80,7 +81,9 @@
     var seconds = Math.min(elapsedMs, HEARTBEAT_MS * 1.5) / 1000;
     var map = readJSON(TIME_KEY) || {};
     var key = dateKey(new Date());
-    map[key] = (map[key] || 0) + seconds;
+    // Làm tròn số nguyên (giây) — tránh cộng dồn ra số thập phân dài vô tận
+    // qua hàng trăm/ngàn lần ghi mỗi ngày (sai số dấu phẩy động).
+    map[key] = Math.round((map[key] || 0) + seconds);
     writeJSON(TIME_KEY, pruneOldDays(map));
     window.dispatchEvent(new CustomEvent("hsk:study-time-updated"));
   }
