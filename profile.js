@@ -1,0 +1,122 @@
+/* Trang thống kê cá nhân (profile.html): mục tiêu ôn thi đầy đủ, heatmap thời
+   gian học cỡ lớn, và biểu đồ số từ đã thuộc / tổng số từ cho từng cấp độ.
+   Dùng lại các hàm dữ liệu từ study-stats.js qua window.HSKStats. */
+(function () {
+  "use strict";
+
+  var LEVELS = [
+    { key: "hsk1_known_v1", label: "HSK1", manifest: "hsk1/data/manifest.json", badge: "badge-hsk1" },
+    { key: "hsk2_known_v1", label: "HSK2", manifest: "hsk2/data/manifest.json", badge: "badge-hsk2" },
+    { key: "hsk3_known_v1", label: "HSK3", manifest: "hsk3/data/manifest.json", badge: "badge-hsk3" },
+    { key: "hsk4_known_v1", label: "HSK4 上", manifest: "hsk4/data/manifest.json", badge: "badge-hsk4" },
+    { key: "hsk4b_known_v1", label: "HSK4 下", manifest: "hsk4-2/data/manifest.json", badge: "badge-hsk4b" },
+  ];
+
+  function readJSON(key) {
+    try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+  }
+
+  function knownCount(key) {
+    var map = readJSON(key);
+    return map ? Object.keys(map).length : 0;
+  }
+
+  // ---------- Mục tiêu ôn thi ----------
+  function renderGoalCard() {
+    var host = document.getElementById("profileGoalBody");
+    var stats = window.HSKStats;
+    var user = window.__hskAuthUser;
+
+    if (!user) {
+      host.innerHTML =
+        '<div class="profile-goal-locked">Đăng nhập ở trang chủ để đặt mục tiêu ôn thi và đồng bộ dữ liệu giữa các thiết bị.</div>';
+      return;
+    }
+
+    var goal = stats.readJSON(stats.GOAL_KEY);
+    if (!goal) {
+      host.innerHTML =
+        '<div class="profile-goal-empty">' +
+          '<span>Bạn chưa đặt mục tiêu ôn thi.</span>' +
+          '<button type="button" class="btn btn-primary" id="profileSetGoalBtn">Đặt mục tiêu ôn thi</button>' +
+        '</div>';
+      document.getElementById("profileSetGoalBtn").addEventListener("click", stats.openGoalModal);
+      return;
+    }
+
+    var remain = stats.daysUntil(goal.examDate);
+    var remainHtml = remain < 0 ? "Đã thi xong" : remain + " ngày";
+    host.innerHTML =
+      '<div class="profile-goal-stats">' +
+        '<div class="profile-goal-stat"><span class="pg-label">Cấp độ dự thi</span><span class="pg-value">HSK ' + (goal.level || "?") + '</span></div>' +
+        '<div class="profile-goal-stat"><span class="pg-label">Còn lại</span><span class="pg-value">' + remainHtml + '</span></div>' +
+        '<div class="profile-goal-stat"><span class="pg-label">Ngày dự thi</span><span class="pg-value">' + stats.formatVN(goal.examDate) + ' <button type="button" class="pg-edit" title="Sửa">✎</button></span></div>' +
+        '<div class="profile-goal-stat"><span class="pg-label">Điểm mục tiêu</span><span class="pg-value">' + (goal.targetScore == null ? "—" : goal.targetScore) + ' <button type="button" class="pg-edit" title="Sửa">✎</button></span></div>' +
+      '</div>';
+    Array.prototype.forEach.call(host.querySelectorAll(".pg-edit"), function (btn) {
+      btn.addEventListener("click", stats.openGoalModal);
+    });
+  }
+
+  // ---------- Heatmap thời gian học ----------
+  function renderHeatmap() {
+    var stats = window.HSKStats;
+    var map = stats.readJSON(stats.TIME_KEY) || {};
+    var host = document.getElementById("profileHeatmapBody");
+    host.innerHTML = stats.renderHeatmapHTML(map);
+    // Cuộn sẵn về hôm nay (bên phải) — phần mới nhất là phần người dùng quan tâm nhất.
+    var wrap = host.querySelector(".study-heatmap-wrap");
+    if (wrap) wrap.scrollLeft = wrap.scrollWidth;
+  }
+
+  // ---------- Từ vựng theo cấp độ ----------
+  function fetchJson(url) {
+    return fetch(url).then(function (res) {
+      if (!res.ok) throw new Error("Failed to fetch " + url + ": " + res.status);
+      return res.json();
+    });
+  }
+
+  function renderVocabChart() {
+    var host = document.getElementById("profileVocabChart");
+    Promise.all(LEVELS.map(function (lv) {
+      return fetchJson(lv.manifest).then(function (manifest) {
+        var total = manifest.lessons.reduce(function (s, l) { return s + l.vocabCount; }, 0);
+        return { lv: lv, total: total, known: knownCount(lv.key) };
+      }).catch(function () {
+        return { lv: lv, total: 0, known: knownCount(lv.key) };
+      });
+    })).then(function (rows) {
+      host.innerHTML = rows.map(function (row) {
+        var pct = row.total ? Math.min(100, Math.round((row.known / row.total) * 100)) : 0;
+        return (
+          '<div class="vocab-chart-row">' +
+            '<div class="vocab-chart-head">' +
+              '<span class="vc-level">' + row.lv.label + '</span>' +
+              '<span class="vc-count">' + row.known + '/' + row.total + ' từ (' + pct + '%)</span>' +
+            '</div>' +
+            '<div class="vocab-chart-track"><div class="vocab-chart-fill ' + row.lv.badge + '" style="width:' + pct + '%"></div></div>' +
+          '</div>'
+        );
+      }).join("");
+    });
+  }
+
+  function renderAll() {
+    renderGoalCard();
+    renderHeatmap();
+  }
+
+  function init() {
+    renderAll();
+    renderVocabChart();
+    window.addEventListener("hsk:auth-changed", renderAll);
+    window.addEventListener("hsk:exam-goal-changed", renderGoalCard);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

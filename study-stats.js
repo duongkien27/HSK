@@ -168,40 +168,22 @@
     );
   }
 
-  function ensureStatsModal() {
-    if (document.getElementById("studyStatsModal")) return;
-    var html =
-      '<div class="modal-overlay" id="studyStatsModal" onclick="if(event.target===this) this.classList.remove(\'show\')">' +
-        '<div class="modal study-stats-modal">' +
-          '<div class="flashcard-header">' +
-            '<span>Thống kê thời gian học</span>' +
-            '<button type="button" class="icon-btn" id="studyStatsCloseBtn">✕</button>' +
-          '</div>' +
-          '<div class="study-stats-body" id="studyStatsBody"></div>' +
-        '</div>' +
-      '</div>';
-    document.body.insertAdjacentHTML("beforeend", html);
-    document.getElementById("studyStatsCloseBtn").addEventListener("click", function () {
-      document.getElementById("studyStatsModal").classList.remove("show");
-    });
-  }
-
-  function openStatsModal() {
-    ensureStatsModal();
-    var map = readJSON(TIME_KEY) || {};
-    document.getElementById("studyStatsBody").innerHTML = renderHeatmapHTML(map);
-    document.getElementById("studyStatsModal").classList.add("show");
+  // Trang cá nhân (profile.html) luôn ở thư mục gốc; các trang bài học nằm
+  // trong thư mục con (hsk1/, hsk2/...) nên cần thêm "../" vào đường dẫn.
+  function profileHref() {
+    var inSubfolder = /\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//.test(window.location.pathname);
+    return (inSubfolder ? "../" : "") + "profile.html";
   }
 
   function renderStatsButton() {
+    if (document.body.classList.contains("profile-page")) return; // đã ở trang này rồi
     document.querySelectorAll("#streakBadge").forEach(function (badge) {
       if (badge.parentElement && badge.parentElement.querySelector(".study-stats-btn")) return;
-      var btn = document.createElement("button");
-      btn.type = "button";
+      var btn = document.createElement("a");
       btn.className = "icon-btn study-stats-btn";
-      btn.title = "Thống kê thời gian học";
+      btn.title = "Trang thống kê cá nhân";
       btn.textContent = "📊";
-      btn.addEventListener("click", openStatsModal);
+      btn.href = profileHref();
       badge.insertAdjacentElement("afterend", btn);
     });
   }
@@ -245,6 +227,7 @@
       try { localStorage.removeItem(GOAL_KEY); } catch (e) { /* storage unavailable */ }
       closeGoalModal();
       renderExamBanner();
+      window.dispatchEvent(new CustomEvent("hsk:exam-goal-changed"));
     });
     document.getElementById("examGoalForm").addEventListener("submit", function (e) {
       e.preventDefault();
@@ -258,6 +241,7 @@
       });
       closeGoalModal();
       renderExamBanner();
+      window.dispatchEvent(new CustomEvent("hsk:exam-goal-changed"));
     });
   }
 
@@ -298,10 +282,13 @@
     banner.id = "examGoalBanner";
     banner.className = "exam-goal-banner";
 
+    var detailLink = '<a class="exam-goal-detail-link" href="' + profileHref() + '">Xem thống kê đầy đủ →</a>';
+
     if (!goal) {
       banner.innerHTML =
         '<div class="exam-goal-greeting">Xin chào, ' + name + '!</div>' +
-        '<button type="button" class="btn btn-hero-ghost exam-goal-cta">🎯 Đặt mục tiêu ôn thi</button>';
+        '<button type="button" class="btn btn-hero-ghost exam-goal-cta">🎯 Đặt mục tiêu ôn thi</button>' +
+        detailLink;
       banner.querySelector(".exam-goal-cta").addEventListener("click", openGoalModal);
     } else {
       var remain = daysUntil(goal.examDate);
@@ -316,7 +303,8 @@
             '<strong>' + formatVN(goal.examDate) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">✎</button></div>' +
           '<div class="exam-goal-stat"><span class="exam-goal-label">Điểm mục tiêu</span>' +
             '<strong>' + (goal.targetScore == null ? "—" : goal.targetScore) + '</strong> <button type="button" class="exam-goal-edit" title="Sửa">✎</button></div>' +
-        '</div>';
+        '</div>' +
+        detailLink;
       banner.querySelectorAll(".exam-goal-edit").forEach(function (btn) {
         btn.addEventListener("click", openGoalModal);
       });
@@ -336,4 +324,18 @@
   } else {
     init();
   }
+
+  // Để profile.js (trang thống kê cá nhân) dùng lại, không lặp code.
+  window.HSKStats = {
+    TIME_KEY: TIME_KEY,
+    GOAL_KEY: GOAL_KEY,
+    EXAM_DATES_2027: EXAM_DATES_2027,
+    readJSON: readJSON,
+    computeStats: computeStats,
+    renderHeatmapHTML: renderHeatmapHTML,
+    formatHours: formatHours,
+    formatVN: formatVN,
+    daysUntil: daysUntil,
+    openGoalModal: openGoalModal,
+  };
 })();
