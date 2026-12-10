@@ -34,6 +34,7 @@ const STREAK_KEY = "hsk_streak_v1";
 // (không gộp), do study-stats.js quản lý.
 const STUDY_TIME_KEY = "hsk_study_time_v1";
 const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
+const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
 const PUSH_DELAY_MS = 1500;
 
 const app = initializeApp(firebaseConfig);
@@ -60,6 +61,7 @@ function collectLocalData() {
     streak: readLocal(STREAK_KEY),
     studyTime: readLocal(STUDY_TIME_KEY),
     examGoal: readLocal(EXAM_GOAL_KEY),
+    mockExamResults: readLocal(MOCK_EXAM_RESULTS_KEY),
   };
 }
 
@@ -84,6 +86,8 @@ function applyCloudData(cloud) {
   else removeLocal(STUDY_TIME_KEY);
   if (cloud.examGoal) writeLocal(EXAM_GOAL_KEY, cloud.examGoal);
   else removeLocal(EXAM_GOAL_KEY);
+  if (cloud.mockExamResults) writeLocal(MOCK_EXAM_RESULTS_KEY, cloud.mockExamResults);
+  else removeLocal(MOCK_EXAM_RESULTS_KEY);
 }
 
 function clearLocalData() {
@@ -91,6 +95,7 @@ function clearLocalData() {
   removeLocal(STREAK_KEY);
   removeLocal(STUDY_TIME_KEY);
   removeLocal(EXAM_GOAL_KEY);
+  removeLocal(MOCK_EXAM_RESULTS_KEY);
 }
 
 // Mỗi tab/phiên trình duyệt chỉ tải (và ghi đè local bằng) dữ liệu cloud MỘT
@@ -134,6 +139,7 @@ function scheduleCloudPush() {
       streak: local.streak,
       studyTime: local.studyTime,
       examGoal: local.examGoal,
+      mockExamResults: local.mockExamResults,
       updatedAt: Date.now(),
     }, { merge: true }).catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
   }, PUSH_DELAY_MS);
@@ -145,7 +151,7 @@ function scheduleCloudPush() {
 const nativeSetItem = localStorage.setItem.bind(localStorage);
 localStorage.setItem = function (key, value) {
   nativeSetItem(key, value);
-  if (!applyingFromCloud && currentUser && (KNOWN_KEYS.indexOf(key) !== -1 || key === STREAK_KEY || key === STUDY_TIME_KEY || key === EXAM_GOAL_KEY)) {
+  if (!applyingFromCloud && currentUser && (KNOWN_KEYS.indexOf(key) !== -1 || key === STREAK_KEY || key === STUDY_TIME_KEY || key === EXAM_GOAL_KEY || key === MOCK_EXAM_RESULTS_KEY)) {
     scheduleCloudPush();
   }
 };
@@ -177,14 +183,15 @@ async function syncFromCloud(uid) {
         streak: cloud.streak || before.streak,
         studyTime: cloud.studyTime || {},
         examGoal: cloud.examGoal || null,
+        mockExamResults: cloud.mockExamResults || [],
       };
     } else {
       // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
       // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
       clearLocalData();
-      after = { known: {}, streak: null, studyTime: {}, examGoal: null };
+      after = { known: {}, streak: null, studyTime: {}, examGoal: null, mockExamResults: [] };
       try {
-        await setDoc(ref, { known: {}, streak: null, studyTime: {}, examGoal: null, updatedAt: Date.now() });
+        await setDoc(ref, { known: {}, streak: null, studyTime: {}, examGoal: null, mockExamResults: [], updatedAt: Date.now() });
       } catch (e) {
         console.warn("Không khởi tạo được dữ liệu trên Firestore:", e);
       }
@@ -202,7 +209,8 @@ async function syncFromCloud(uid) {
   const changed = JSON.stringify(after.known) !== JSON.stringify(before.known)
     || JSON.stringify(after.streak) !== JSON.stringify(before.streak)
     || JSON.stringify(after.studyTime) !== JSON.stringify(before.studyTime || {})
-    || JSON.stringify(after.examGoal) !== JSON.stringify(before.examGoal || null);
+    || JSON.stringify(after.examGoal) !== JSON.stringify(before.examGoal || null)
+    || JSON.stringify(after.mockExamResults) !== JSON.stringify(before.mockExamResults || []);
   if (changed) window.location.reload();
 }
 

@@ -12,8 +12,20 @@
     { key: "hsk4b_known_v1", label: "HSK4 下", manifest: "hsk4-2/data/manifest.json", badge: "badge-hsk4b" },
   ];
 
+  var MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
+
   function readJSON(key) {
     try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+  }
+
+  function formatElapsed(s) {
+    var m = Math.floor(s / 60), sec = s % 60;
+    return m + "p" + (sec < 10 ? "0" : "") + sec + "s";
+  }
+
+  function formatDateTime(iso) {
+    var d = new Date(iso);
+    return d.toLocaleDateString("vi-VN") + " " + d.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
   }
 
   function knownCount(key) {
@@ -102,6 +114,46 @@
     });
   }
 
+  // ---------- Đề thi thử ----------
+  function renderExamResults() {
+    var host = document.getElementById("profileExamResultsBody");
+    var list = readJSON(MOCK_EXAM_RESULTS_KEY) || [];
+    if (!list.length) {
+      host.innerHTML =
+        '<div class="profile-exam-empty">Bạn chưa làm bài thi thử nào. ' +
+        '<a href="index.html#/">Vào trang chủ để bắt đầu</a>.</div>';
+      return;
+    }
+
+    var bestByLevel = {};
+    list.forEach(function (r) {
+      if (!bestByLevel[r.level] || r.pct > bestByLevel[r.level].pct) bestByLevel[r.level] = r;
+    });
+    var levels = Object.keys(bestByLevel).sort();
+
+    var recent = list.slice().reverse().slice(0, 10);
+
+    host.innerHTML =
+      '<div class="exam-results-best">' +
+        levels.map(function (lv) {
+          var r = bestByLevel[lv];
+          return '<div class="exam-results-best-item"><span class="erb-level">' + lv + '</span><span class="erb-pct">' + r.pct + '%</span></div>';
+        }).join('') +
+      '</div>' +
+      '<div class="exam-results-list">' +
+        recent.map(function (r) {
+          return (
+            '<div class="exam-results-row">' +
+              '<span class="er-level">' + r.level + '</span>' +
+              '<span class="er-date">' + formatDateTime(r.date) + '</span>' +
+              '<span class="er-score">' + r.correct + '/' + r.total + ' câu (' + r.pct + '%)</span>' +
+              '<span class="er-time">' + formatElapsed(r.elapsedSec) + '</span>' +
+            '</div>'
+          );
+        }).join('') +
+      '</div>';
+  }
+
   // Cập nhật riêng số phút hôm nay (không vẽ lại cả heatmap/cuộn lại vị trí).
   function updateTodayStat() {
     var stats = window.HSKStats;
@@ -118,9 +170,11 @@
   function init() {
     renderAll();
     renderVocabChart();
+    renderExamResults();
     window.addEventListener("hsk:auth-changed", renderAll);
     window.addEventListener("hsk:exam-goal-changed", renderGoalCard);
     window.addEventListener("hsk:study-time-updated", updateTodayStat);
+    window.addEventListener("hsk:mock-exam-result", renderExamResults);
   }
 
   if (document.readyState === "loading") {
