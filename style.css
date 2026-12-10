@@ -617,7 +617,9 @@ html, body {
 .features-modal {
   background: var(--bg); border-radius: 18px; width: 100%; max-width: 440px;
   padding: 16px; display: flex; flex-direction: column; gap: 14px;
+  max-height: 85vh; max-height: 85dvh; overflow-y: auto;
 }
+.features-modal .flashcard-header { position: sticky; top: 0; background: var(--bg); z-index: 1; }
 .domain-notice-modal {
   background: var(--bg); border-radius: 18px; width: 100%; max-width: 420px;
   padding: 20px; display: flex; flex-direction: column; gap: 14px; text-align: center;
