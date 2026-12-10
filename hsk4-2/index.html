@@ -26,25 +26,31 @@
 <meta name="twitter:description" content="Ôn tập đầy đủ 10 bài HSK4下 theo giáo trình 新HSK教程4下 (chuẩn 3.0, bản tiếng Việt): từ vựng, ngữ pháp, bài khóa, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
 <meta name="twitter:image" content="https://qiuhonghsk.web.app/assets/covers/hsk4-2-cover.jpg">
 <link rel="icon" type="image/png" href="../assets/icons/favicon-root.png">
-<link rel="stylesheet" href="../style.css?v=1.1.14">
-<link rel="stylesheet" href="theme.css?v=1.1.14">
+<link rel="stylesheet" href="../style.css?v=1.1.15">
+<link rel="stylesheet" href="theme.css?v=1.1.15">
 </head>
 <body>
 
 <div class="app">
   <!-- Top bar -->
   <header class="topbar">
-    <button class="icon-btn" id="menuToggle" title="Danh sách bài">☰</button>
-    <div class="brand">
+    <div class="topbar-left">
+      <button class="icon-btn" id="menuToggle" title="Danh sách bài">☰</button>
       <span class="brand-badge">HSK4</span>
-      <span class="brand-title">Ôn tập <strong>新HSK教程4下</strong> · chuẩn 3.0</span>
     </div>
-    <div class="topbar-search">
+    <div class="topbar-center">qiuhonghsk</div>
+    <div class="topbar-right">
+      <button class="icon-btn" id="searchToggle" title="Tìm từ vựng">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <div class="streak-badge gray" id="streakBadge">
+        <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
+        <span class="streak-text"><span class="streak-count">0</span></span>
+      </div>
+    </div>
+    <div class="topbar-search-overlay" id="topbarSearchOverlay">
       <input type="search" id="globalSearch" placeholder="Tìm từ vựng (Hán tự / pinyin / nghĩa)…">
-    </div>
-    <div class="streak-badge gray" id="streakBadge">
-      <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
-      <span class="streak-text"><span class="streak-count">0</span></span>
+      <button type="button" class="icon-btn" id="searchClose" title="Đóng">✕</button>
     </div>
   </header>
 
@@ -151,6 +157,7 @@
 <script>
   const APP_CONFIG = {
     level: 'HSK4',
+    badgeLabel: 'HSK4 下',
     pageTitle: 'qiuhonghsk - HSK4 下',
     bookLabelHtml: '新HSK教程4下',
     dataDir: 'data/',
@@ -167,11 +174,11 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="../app.js?v=1.1.14"></script>
-<script src="../streak.js?v=1.1.14"></script>
-<script src="../domain-notice.js?v=1.1.14"></script>
-<script src="../study-stats.js?v=1.1.14"></script>
-<script type="module" src="../firebase-sync.js?v=1.1.14"></script>
+<script src="../app.js?v=1.1.15"></script>
+<script src="../streak.js?v=1.1.15"></script>
+<script src="../domain-notice.js?v=1.1.15"></script>
+<script src="../study-stats.js?v=1.1.15"></script>
+<script type="module" src="../firebase-sync.js?v=1.1.15"></script>
 <div class="modal-overlay" id="feedbackModal" onclick="if(event.target===this) this.classList.remove('show')">
   <div class="modal feedback-modal">
     <div class="flashcard-header">

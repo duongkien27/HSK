@@ -63,9 +63,28 @@ html, body {
 }
 .brand-title { font-size: 14px; font-weight: 500; opacity: 0.95; white-space: nowrap; }
 .brand-title strong { font-weight: 700; }
-.topbar-search { flex: 1; min-width: 0; max-width: 420px; margin-left: auto; }
-.topbar-search input {
-  width: 100%;
+
+/* Topbar các trang HSK1-4: bố cục 3 cột cân đối (trái/phải co giãn bằng
+   nhau, tên web luôn nằm đúng giữa bất kể trái/phải rộng hẹp khác nhau). */
+.topbar { position: relative; }
+.topbar-left, .topbar-right { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.topbar-right { justify-content: flex-end; }
+.topbar-center {
+  flex-shrink: 0; font-size: 15px; font-weight: 800; letter-spacing: .2px; opacity: 0.96;
+  white-space: nowrap; padding: 0 10px;
+}
+.topbar-right .streak-badge { padding: 7px 11px; }
+
+/* Vùng tìm kiếm: chỉ còn icon kính lúp trong thanh công cụ; bấm vào mới mở
+   ô nhập full-width đè lên thanh công cụ (đỡ chiếm chỗ khi không dùng). */
+.topbar-search-overlay {
+  position: absolute; inset: 0; z-index: 5;
+  display: none; align-items: center; gap: 10px; padding: 0 16px;
+  background: linear-gradient(135deg, var(--orange) 0%, var(--accent2) 100%);
+}
+.topbar-search-overlay.show { display: flex; }
+.topbar-search-overlay input {
+  flex: 1; min-width: 0;
   padding: 9px 14px;
   border-radius: 10px;
   border: none;

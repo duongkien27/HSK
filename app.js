@@ -1618,25 +1618,7 @@ function closeMobileSidebar() {
 
 document.addEventListener('DOMContentLoaded', async () => {
   document.title = APP_CONFIG.pageTitle;
-  document.querySelector('.brand-badge').textContent = APP_CONFIG.level;
-  document.querySelector('.brand-title').innerHTML = `Ôn tập <strong>${APP_CONFIG.bookLabelHtml}</strong> · chuẩn 3.0`;
-
-  await loadManifest();
-  document.querySelector('.sidebar-label').textContent = `${LESSONS.length} Bài học`;
-
-  // knownMap được đọc một lần lúc script nạp (đầu file), có thể là dữ liệu
-  // CŨ nếu đã đăng nhập và Firestore có bản mới hơn (đang đọc bất đồng bộ ở
-  // firebase-sync.js). Đợi "ready" (xem ghi chú tương tự trong profile.js)
-  // rồi đọc lại trước khi dựng sidebar/route lần đầu, tránh hiện sai trạng
-  // thái đã thuộc/chưa thuộc rồi phải tải lại trang mới đúng (nhấp nháy).
-  await new Promise((resolve) => {
-    if (window.__hskReady) resolve();
-    else window.addEventListener('hsk:ready', resolve, { once: true });
-  });
-  knownMap = loadKnown();
-
-  buildSidebar();
-  route();
+  document.querySelector('.brand-badge').textContent = APP_CONFIG.badgeLabel || APP_CONFIG.level;
 
   document.getElementById('menuToggle').addEventListener('click', () => {
     document.getElementById('sidebar').classList.toggle('open');
@@ -1657,6 +1639,29 @@ document.addEventListener('DOMContentLoaded', async () => {
         focusVocabAllFilter();
       }
     }, 150);
+  });
+
+  // Vùng tìm kiếm trên thanh công cụ chỉ còn icon kính lúp — bấm vào mới mở
+  // ô nhập (đè lên thanh công cụ), đỡ chiếm chỗ khi không dùng.
+  const searchOverlay = document.getElementById('topbarSearchOverlay');
+  const searchToggle = document.getElementById('searchToggle');
+  function openTopbarSearch() {
+    searchOverlay.classList.add('show');
+    globalSearch.focus();
+  }
+  function closeTopbarSearch() {
+    searchOverlay.classList.remove('show');
+  }
+  if (searchToggle) searchToggle.addEventListener('click', openTopbarSearch);
+  const searchClose = document.getElementById('searchClose');
+  if (searchClose) searchClose.addEventListener('click', closeTopbarSearch);
+  globalSearch.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeTopbarSearch();
+  });
+  // Đóng ô tìm kiếm khi đã điều hướng sang trang vocab-all (ô tìm thật ở đó
+  // đã nhận giá trị qua focusVocabAllFilter) — tránh đè mãi trên thanh công cụ.
+  window.addEventListener('hashchange', () => {
+    if (parseRoute()[0] === 'vocab-all') closeTopbarSearch();
   });
 
   document.getElementById('fcClose').addEventListener('click', closeFlashcardModal);
@@ -1690,4 +1695,25 @@ document.addEventListener('DOMContentLoaded', async () => {
   if ('speechSynthesis' in window) {
     window.speechSynthesis.onvoiceschanged = () => {};
   }
+
+  // Phần phụ thuộc dữ liệu (manifest bài học, knownMap) tải/chờ riêng, KHÔNG
+  // chặn phần gắn sự kiện UI phía trên — nếu không, mọi nút bấm (menu, tìm
+  // kiếm, flashcard...) sẽ bị treo chờ chung cho tới khi tải xong/đồng bộ
+  // xong, có thể mất vài giây nếu mạng chậm.
+  await loadManifest();
+  document.querySelector('.sidebar-label').textContent = `${LESSONS.length} Bài học`;
+
+  // knownMap được đọc một lần lúc script nạp (đầu file), có thể là dữ liệu
+  // CŨ nếu đã đăng nhập và Firestore có bản mới hơn (đang đọc bất đồng bộ ở
+  // firebase-sync.js). Đợi "ready" (xem ghi chú tương tự trong profile.js)
+  // rồi đọc lại trước khi dựng sidebar/route lần đầu, tránh hiện sai trạng
+  // thái đã thuộc/chưa thuộc rồi phải tải lại trang mới đúng (nhấp nháy).
+  await new Promise((resolve) => {
+    if (window.__hskReady) resolve();
+    else window.addEventListener('hsk:ready', resolve, { once: true });
+  });
+  knownMap = loadKnown();
+
+  buildSidebar();
+  route();
 });
