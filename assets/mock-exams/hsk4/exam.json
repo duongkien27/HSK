@@ -1,0 +1,182 @@
+{
+  "level": "HSK4",
+  "audio": "nghe.mp3",
+  "source": "Đề thi mẫu chính thức HSK4 (CTI, www.chinesetest.cn). Phần Viết (写作) chỉ có trong bản PDF, chưa hỗ trợ chấm tự động.",
+  "sections": [
+    {
+      "key": "listening",
+      "label": "一、听力 (Nghe)",
+      "parts": [
+        {
+          "key": "l1",
+          "label": "Phần 1 (1–14): Nghe hội thoại, chọn đáp án đúng",
+          "instruction": "Nghe audio rồi chọn đáp án đúng (chỉ có 4 lựa chọn chữ, không có lời thoại in sẵn).",
+          "questions": [
+            { "id": 1, "options": [{ "key": "A", "hanzi": "地点" }, { "key": "B", "hanzi": "方式" }, { "key": "C", "hanzi": "时间" }, { "key": "D", "hanzi": "人员" }], "answer": "A" },
+            { "id": 2, "options": [{ "key": "A", "hanzi": "做生意" }, { "key": "B", "hanzi": "弹钢琴" }, { "key": "C", "hanzi": "演话剧" }, { "key": "D", "hanzi": "写文章" }], "answer": "B" },
+            { "id": 3, "options": [{ "key": "A", "hanzi": "推迟了" }, { "key": "B", "hanzi": "任务复杂" }, { "key": "C", "hanzi": "没订旅馆" }, { "key": "D", "hanzi": "由小周负责" }], "answer": "B" },
+            { "id": 4, "options": [{ "key": "A", "hanzi": "讲笑话" }, { "key": "B", "hanzi": "擦窗户" }, { "key": "C", "hanzi": "买白酒" }, { "key": "D", "hanzi": "选沙发" }], "answer": "D" },
+            { "id": 5, "options": [{ "key": "A", "hanzi": "还没有想法" }, { "key": "B", "hanzi": "准备回老家" }, { "key": "C", "hanzi": "计划去北京" }, { "key": "D", "hanzi": "后悔留校了" }], "answer": "C" },
+            { "id": 6, "options": [{ "key": "A", "hanzi": "放松一下" }, { "key": "B", "hanzi": "批评儿子" }, { "key": "C", "hanzi": "祝贺小方" }, { "key": "D", "hanzi": "转发消息" }], "answer": "C" },
+            { "id": 7, "options": [{ "key": "A", "hanzi": "性格好" }, { "key": "B", "hanzi": "很细心" }, { "key": "C", "hanzi": "有点儿懒" }, { "key": "D", "hanzi": "非常骄傲" }], "answer": "A" },
+            { "id": 8, "options": [{ "key": "A", "hanzi": "半小时内" }, { "key": "B", "hanzi": "大概一小时" }, { "key": "C", "hanzi": "两小时左右" }, { "key": "D", "hanzi": "至少三小时" }], "answer": "C" },
+            { "id": 9, "options": [{ "key": "A", "hanzi": "袜子破了" }, { "key": "B", "hanzi": "特别吃惊" }, { "key": "C", "hanzi": "误会女的了" }, { "key": "D", "hanzi": "忘带钥匙了" }], "answer": "D" },
+            { "id": 10, "options": [{ "key": "A", "hanzi": "厕所对面" }, { "key": "B", "hanzi": "院子里面" }, { "key": "C", "hanzi": "大厅旁边" }, { "key": "D", "hanzi": "餐厅后面" }], "answer": "A" },
+            { "id": 11, "options": [{ "key": "A", "hanzi": "学费" }, { "key": "B", "hanzi": "车牌号" }, { "key": "C", "hanzi": "门的密码" }, { "key": "D", "hanzi": "租车的价格" }], "answer": "C" },
+            { "id": 12, "options": [{ "key": "A", "hanzi": "他的孙子" }, { "key": "B", "hanzi": "他的同事" }, { "key": "C", "hanzi": "他的兄弟" }, { "key": "D", "hanzi": "他的爱人" }], "answer": "A" },
+            { "id": 13, "options": [{ "key": "A", "hanzi": "工厂" }, { "key": "B", "hanzi": "食堂" }, { "key": "C", "hanzi": "加油站" }, { "key": "D", "hanzi": "健身房" }], "answer": "C" },
+            { "id": 14, "options": [{ "key": "A", "hanzi": "堵车了" }, { "key": "B", "hanzi": "雨太大了" }, { "key": "C", "hanzi": "错过了公交" }, { "key": "D", "hanzi": "身份证丢了" }], "answer": "A" }
+          ]
+        },
+        {
+          "key": "l2",
+          "label": "Phần 2 (15–32): Nghe đoạn hội thoại/văn ngắn, chọn đáp án đúng",
+          "instruction": "Nghe audio rồi chọn đáp án đúng.",
+          "questions": [
+            { "id": 15, "options": [{ "key": "A", "hanzi": "洗毛衣" }, { "key": "B", "hanzi": "点外卖" }, { "key": "C", "hanzi": "寄快递" }, { "key": "D", "hanzi": "买酸奶" }], "answer": "C" },
+            { "id": 16, "options": [{ "key": "A", "hanzi": "休假一天" }, { "key": "B", "hanzi": "举办活动" }, { "key": "C", "hanzi": "安排参观" }, { "key": "D", "hanzi": "请客庆祝" }], "answer": "B" },
+            { "id": 17, "options": [{ "key": "A", "hanzi": "十分精彩" }, { "key": "B", "hanzi": "绿队赢了" }, { "key": "C", "hanzi": "有球员受伤" }, { "key": "D", "hanzi": "是网球比赛" }], "answer": "A" },
+            { "id": 18, "options": [{ "key": "A", "hanzi": "咳嗽" }, { "key": "B", "hanzi": "胳膊痛" }, { "key": "C", "hanzi": "流鼻血" }, { "key": "D", "hanzi": "体温过高" }], "answer": "A" },
+            { "id": 19, "options": [{ "key": "A", "hanzi": "打开手机" }, { "key": "B", "hanzi": "放好行李" }, { "key": "C", "hanzi": "收拾垃圾" }, { "key": "D", "hanzi": "不能用耳机" }], "answer": "D" },
+            { "id": 20, "options": [{ "key": "A", "hanzi": "很感人" }, { "key": "B", "hanzi": "很流行" }, { "key": "C", "hanzi": "非常难听" }, { "key": "D", "hanzi": "缺点很多" }], "answer": "A" },
+            { "id": 21, "options": [{ "key": "A", "hanzi": "赚钱不容易" }, { "key": "B", "hanzi": "家庭的重要" }, { "key": "C", "hanzi": "母亲很辛苦" }, { "key": "D", "hanzi": "怎样照顾儿童" }], "answer": "C" },
+            { "id": 22, "options": [{ "key": "A", "hanzi": "进水了" }, { "key": "B", "hanzi": "太旧了" }, { "key": "C", "hanzi": "不停地响" }, { "key": "D", "hanzi": "无法打印" }], "answer": "D" },
+            { "id": 23, "options": [{ "key": "A", "hanzi": "李师傅" }, { "key": "B", "hanzi": "刘队长" }, { "key": "C", "hanzi": "王教授" }, { "key": "D", "hanzi": "赵教练" }], "answer": "A" },
+            { "id": 24, "options": [{ "key": "A", "hanzi": "成都" }, { "key": "B", "hanzi": "长春" }, { "key": "C", "hanzi": "南京" }, { "key": "D", "hanzi": "上海" }], "answer": "A" },
+            { "id": 25, "options": [{ "key": "A", "hanzi": "很香" }, { "key": "B", "hanzi": "特别咸" }, { "key": "C", "hanzi": "有些苦" }, { "key": "D", "hanzi": "一点儿也不辣" }], "answer": "A" },
+            { "id": 26, "options": [{ "key": "A", "hanzi": "开演唱会" }, { "key": "B", "hanzi": "考上博士" }, { "key": "C", "hanzi": "成为律师" }, { "key": "D", "hanzi": "当一名警察" }], "answer": "C" },
+            { "id": 27, "options": [{ "key": "A", "hanzi": "明年入学" }, { "key": "B", "hanzi": "硕士毕业" }, { "key": "C", "hanzi": "在广东打工" }, { "key": "D", "hanzi": "普通话标准" }], "answer": "B" },
+            { "id": 28, "options": [{ "key": "A", "hanzi": "力气很大" }, { "key": "B", "hanzi": "喜欢热闹" }, { "key": "C", "hanzi": "听力极好" }, { "key": "D", "hanzi": "速度较慢" }], "answer": "A" },
+            { "id": 29, "options": [{ "key": "A", "hanzi": "江边" }, { "key": "B", "hanzi": "森林里" }, { "key": "C", "hanzi": "中国南方" }, { "key": "D", "hanzi": "亚洲西部" }], "answer": "B" },
+            { "id": 30, "options": [{ "key": "A", "hanzi": "留学" }, { "key": "B", "hanzi": "工作" }, { "key": "C", "hanzi": "经济困难" }, { "key": "D", "hanzi": "给孩子看病" }], "answer": "B" },
+            { "id": 31, "options": [{ "key": "A", "hanzi": "写信" }, { "key": "B", "hanzi": "发邮件" }, { "key": "C", "hanzi": "发短信" }, { "key": "D", "hanzi": "打电话" }], "answer": "D" },
+            { "id": 32, "options": [{ "key": "A", "hanzi": "兴趣相同" }, { "key": "B", "hanzi": "感情很好" }, { "key": "C", "hanzi": "每天都散步" }, { "key": "D", "hanzi": "结婚十年了" }], "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reading",
+      "label": "二、阅读 (Đọc hiểu)",
+      "parts": [
+        {
+          "key": "r1",
+          "label": "Phần 1 (33–42): Điền từ thích hợp (có 1 từ gây nhiễu không dùng)",
+          "instruction": "Mỗi nhóm 6 từ A–F dùng chung cho 5 câu, một từ là nhiễu không dùng đến.",
+          "questions": [
+            { "id": 33, "prompt_hanzi": "（ ）一下，同学，请不要在自习室里大声讨论。", "options": [
+              { "key": "A", "hanzi": "之间" }, { "key": "B", "hanzi": "打扰" }, { "key": "C", "hanzi": "免费" }, { "key": "D", "hanzi": "也许" }, { "key": "E", "hanzi": "实在" }, { "key": "F", "hanzi": "街道" }
+            ], "answer": "B" },
+            { "id": 34, "prompt_hanzi": "从1月1日起，我市60岁以上的老年人可以（ ）乘坐公共汽车。", "options": [
+              { "key": "A", "hanzi": "之间" }, { "key": "B", "hanzi": "打扰" }, { "key": "C", "hanzi": "免费" }, { "key": "D", "hanzi": "也许" }, { "key": "E", "hanzi": "实在" }, { "key": "F", "hanzi": "街道" }
+            ], "answer": "C" },
+            { "id": 35, "prompt_hanzi": "我父母都很幽默，爱开玩笑，他们（ ）的对话总是十分有趣。", "options": [
+              { "key": "A", "hanzi": "之间" }, { "key": "B", "hanzi": "打扰" }, { "key": "C", "hanzi": "免费" }, { "key": "D", "hanzi": "也许" }, { "key": "E", "hanzi": "实在" }, { "key": "F", "hanzi": "街道" }
+            ], "answer": "A" },
+            { "id": 36, "prompt_hanzi": "如果你当时没那么粗心，（ ）结果会完全不一样。", "options": [
+              { "key": "A", "hanzi": "之间" }, { "key": "B", "hanzi": "打扰" }, { "key": "C", "hanzi": "免费" }, { "key": "D", "hanzi": "也许" }, { "key": "E", "hanzi": "实在" }, { "key": "F", "hanzi": "街道" }
+            ], "answer": "D" },
+            { "id": 37, "prompt_hanzi": "最近几周天天加班，（ ）辛苦，等到年底我给大家放几天假。", "options": [
+              { "key": "A", "hanzi": "之间" }, { "key": "B", "hanzi": "打扰" }, { "key": "C", "hanzi": "免费" }, { "key": "D", "hanzi": "也许" }, { "key": "E", "hanzi": "实在" }, { "key": "F", "hanzi": "街道" }
+            ], "answer": "E" },
+            { "id": 38, "prompt_hanzi": "A：冰箱里还有我上午做的葡萄汁，给你（ ）一杯？ B：不用了，我肚子有点儿难受，喝不了凉的。", "options": [
+              { "key": "A", "hanzi": "自信" }, { "key": "B", "hanzi": "心情" }, { "key": "C", "hanzi": "修理" }, { "key": "D", "hanzi": "到底" }, { "key": "E", "hanzi": "可惜" }, { "key": "F", "hanzi": "倒" }
+            ], "answer": "F" },
+            { "id": 39, "prompt_hanzi": "A：我都睡一觉了，你怎么还在看小说？ B：就剩几页了，我想知道最后（ ）怎么样了。", "options": [
+              { "key": "A", "hanzi": "自信" }, { "key": "B", "hanzi": "心情" }, { "key": "C", "hanzi": "修理" }, { "key": "D", "hanzi": "到底" }, { "key": "E", "hanzi": "可惜" }, { "key": "F", "hanzi": "倒" }
+            ], "answer": "D" },
+            { "id": 40, "prompt_hanzi": "A：明天就要面试了，我感觉自己还没准备好。 B：别担心，表现得（ ）点儿，你肯定能行。", "options": [
+              { "key": "A", "hanzi": "自信" }, { "key": "B", "hanzi": "心情" }, { "key": "C", "hanzi": "修理" }, { "key": "D", "hanzi": "到底" }, { "key": "E", "hanzi": "可惜" }, { "key": "F", "hanzi": "倒" }
+            ], "answer": "A" },
+            { "id": 41, "prompt_hanzi": "A：昨晚的京剧演出邀请了许多有名的演员，特别好看。 B：早知道我就和你一起去了，真是太（ ）了。", "options": [
+              { "key": "A", "hanzi": "自信" }, { "key": "B", "hanzi": "心情" }, { "key": "C", "hanzi": "修理" }, { "key": "D", "hanzi": "到底" }, { "key": "E", "hanzi": "可惜" }, { "key": "F", "hanzi": "倒" }
+            ], "answer": "E" },
+            { "id": 42, "prompt_hanzi": "A：你的小猫脾气真好，可以随便让人抱。 B：可能是因为它刚吃饱，（ ）比较好，平时才不这样呢。", "options": [
+              { "key": "A", "hanzi": "自信" }, { "key": "B", "hanzi": "心情" }, { "key": "C", "hanzi": "修理" }, { "key": "D", "hanzi": "到底" }, { "key": "E", "hanzi": "可惜" }, { "key": "F", "hanzi": "倒" }
+            ], "answer": "B" }
+          ]
+        },
+        {
+          "key": "r2",
+          "label": "Phần 2 (43–57): Đọc đoạn văn, chọn đáp án đúng",
+          "instruction": "Đọc đoạn văn rồi chọn đáp án đúng cho câu hỏi.",
+          "questions": [
+            { "id": 43, "passage_hanzi": "最近气温变得太快了！昨天最高温度才10℃，我穿着厚外套都觉得冷，今天最高温竟然达到了25℃，虽然我只穿了一件衬衫，但还是热得直出汗。", "question_hanzi": "最近：", "options": [
+              { "key": "A", "hanzi": "多云" }, { "key": "B", "hanzi": "常常下雪" }, { "key": "C", "hanzi": "气温变化大" }, { "key": "D", "hanzi": "夜晚降温了" }
+            ], "answer": "C" },
+            { "id": 44, "passage_hanzi": "北京大兴国际机场的地铁站内，所有工作人员都有一部外语翻译机。这种翻译机支持34种语言翻译，方便与国际旅客交流，提供有效服务。", "question_hanzi": "那种翻译机：", "options": [
+              { "key": "A", "hanzi": "翻译准确" }, { "key": "B", "hanzi": "每部300元" }, { "key": "C", "hanzi": "仅售票员有" }, { "key": "D", "hanzi": "支持多种语言" }
+            ], "answer": "D" },
+            { "id": 45, "passage_hanzi": "老张，放弃很简单，难的是面对压力还能坚持到底。即使别人都怀疑你、反对你，你也要记住，我会永远在你身边陪着你、鼓励你。", "question_hanzi": "他认为老张该怎样做？", "options": [
+              { "key": "A", "hanzi": "改变主意" }, { "key": "B", "hanzi": "接受道歉" }, { "key": "C", "hanzi": "坚持到底" }, { "key": "D", "hanzi": "要有目标" }
+            ], "answer": "C" },
+            { "id": 46, "passage_hanzi": "记课堂笔记有很多好处，它不仅可以加强我们对知识内容的理解，还可以帮我们快速弄清学习的重点，便于期末复习。", "question_hanzi": "记课堂笔记的好处是：", "options": [
+              { "key": "A", "hanzi": "练习汉字" }, { "key": "B", "hanzi": "加强理解" }, { "key": "C", "hanzi": "便于预习" }, { "key": "D", "hanzi": "能发现错误" }
+            ], "answer": "B" },
+            { "id": 47, "passage_hanzi": "同学们，明天秋游，大家最好带瓶矿泉水，可以顺便再拿些小零食，比如饼干、巧克力什么的。但是不用带太多东西，学校为每个人都准备了午餐。", "question_hanzi": "同学们明天最好带上：", "options": [
+              { "key": "A", "hanzi": "零钱" }, { "key": "B", "hanzi": "早餐" }, { "key": "C", "hanzi": "毛巾" }, { "key": "D", "hanzi": "矿泉水" }
+            ], "answer": "D" },
+            { "id": 48, "passage_hanzi": "我的家乡有一座山，小时候我经常和朋友们一起去山上，躺在草地上看风景，特别开心。长大后，尽管我去过很多地方，看了很多美景，但那座山的景色一直都是我心中最美好的回忆。", "question_hanzi": "那座山：", "options": [
+              { "key": "A", "hanzi": "有很多树" }, { "key": "B", "hanzi": "路非常难走" }, { "key": "C", "hanzi": "带给他美好回忆" }, { "key": "D", "hanzi": "现在是著名景点" }
+            ], "answer": "C" },
+            { "id": 49, "passage_hanzi": "遇见认识的人时，打个招呼很正常，但有些人对此却非常紧张。为了不打招呼，他们甚至在看见熟悉的人之后，故意低着头走。如果你遇到了这样的朋友，请不要感到不满，可能他只是比较容易害羞，不敢开口。", "question_hanzi": "有的人会对什么感到紧张？", "options": [
+              { "key": "A", "hanzi": "聚会" }, { "key": "B", "hanzi": "考试" }, { "key": "C", "hanzi": "打招呼" }, { "key": "D", "hanzi": "拒绝别人" }
+            ], "answer": "C" },
+            { "id": 50, "passage_hanzi": "根据调查，人们从关上灯到睡着一般需要10到20分钟。如果经常超过30分钟还没睡着，就是入睡困难了。但也有人一躺下就能睡着，能够\"秒睡\"，这是一件让很多人羡慕的事情。", "question_hanzi": "根据这段话，什么让人羡慕？", "options": [
+              { "key": "A", "hanzi": "入睡快" }, { "key": "B", "hanzi": "收入高" }, { "key": "C", "hanzi": "没有烦恼" }, { "key": "D", "hanzi": "浪漫的爱情" }
+            ], "answer": "A" },
+            { "id": 51, "passage_hanzi": "小谢，我了解了一下你目前的情况。考虑到你刚进我们公司，缺少这方面的经验，所以我打算让你去市场部，从基础学起，慢慢积累经验。明天上午，张经理会向你详细介绍市场部的工作内容，你有任何问题都可以问他。", "question_hanzi": "小谢将去：", "options": [
+              { "key": "A", "hanzi": "市场部" }, { "key": "B", "hanzi": "管理部" }, { "key": "C", "hanzi": "信息部" }, { "key": "D", "hanzi": "广告部" }
+            ], "answer": "A" },
+            { "id": 52, "passage_hanzi": "小谢，我了解了一下你目前的情况。考虑到你刚进我们公司，缺少这方面的经验，所以我打算让你去市场部，从基础学起，慢慢积累经验。明天上午，张经理会向你详细介绍市场部的工作内容，你有任何问题都可以问他。", "question_hanzi": "说话人让小谢去那个部门，是为了让他：", "options": [
+              { "key": "A", "hanzi": "整理文件" }, { "key": "B", "hanzi": "积累经验" }, { "key": "C", "hanzi": "招聘新人" }, { "key": "D", "hanzi": "证明自己" }
+            ], "answer": "B" },
+            { "id": 53, "passage_hanzi": "申请签证时，首先需要在线上填写申请表，接着通过签证申请服务网站选择线下办理时间，然后按时去使馆交护照、照片等材料，并支付费用。同时，在办理签证的过程中，可以通过网站查看办理的情况。申请通过后，使馆会通知申请人的。", "question_hanzi": "申请签证的第一步是：", "options": [
+              { "key": "A", "hanzi": "体检" }, { "key": "B", "hanzi": "答题" }, { "key": "C", "hanzi": "交费" }, { "key": "D", "hanzi": "填写申请表" }
+            ], "answer": "D" },
+            { "id": 54, "passage_hanzi": "申请签证时，首先需要在线上填写申请表，接着通过签证申请服务网站选择线下办理时间，然后按时去使馆交护照、照片等材料，并支付费用。同时，在办理签证的过程中，可以通过网站查看办理的情况。申请通过后，使馆会通知申请人的。", "question_hanzi": "根据这段话，办理签证时，可以通过什么方式了解情况？", "options": [
+              { "key": "A", "hanzi": "读报纸" }, { "key": "B", "hanzi": "查看网站" }, { "key": "C", "hanzi": "联系使馆" }, { "key": "D", "hanzi": "查找资料" }
+            ], "answer": "B" },
+            { "id": 55, "passage_hanzi": "海菜花是一种中国才有的，在水中生活的植物。它喜欢阳光多又暖和的地方，并且对水的要求非常严格，稍微有一点儿污染都会受到影响。所以环保部门往往通过海菜花来判断水是否受到了污染，因此它也被叫作\"环保菜\"。在过去几十年里，受水、气候条件等影响，海菜花的数量一直在减少，不过近几年，由于云南大理加强环境保护，海菜花的数量不断增加。现在，每年5月到10月，洱海北部20公里全部开满了海菜花，十分美丽。", "question_hanzi": "海菜花长在：", "options": [
+              { "key": "A", "hanzi": "树上" }, { "key": "B", "hanzi": "山脚下" }, { "key": "C", "hanzi": "深海区" }, { "key": "D", "hanzi": "暖和的水中" }
+            ], "answer": "D" },
+            { "id": 56, "passage_hanzi": "海菜花是一种中国才有的，在水中生活的植物。它喜欢阳光多又暖和的地方，并且对水的要求非常严格，稍微有一点儿污染都会受到影响。所以环保部门往往通过海菜花来判断水是否受到了污染，因此它也被叫作\"环保菜\"。在过去几十年里，受水、气候条件等影响，海菜花的数量一直在减少，不过近几年，由于云南大理加强环境保护，海菜花的数量不断增加。现在，每年5月到10月，洱海北部20公里全部开满了海菜花，十分美丽。", "question_hanzi": "关于海菜花，可以知道：", "options": [
+              { "key": "A", "hanzi": "叶子很大" }, { "key": "B", "hanzi": "晚上开花" }, { "key": "C", "hanzi": "又叫\"富菜\"" }, { "key": "D", "hanzi": "对生活环境要求严格" }
+            ], "answer": "D" },
+            { "id": 57, "passage_hanzi": "海菜花是一种中国才有的，在水中生活的植物。它喜欢阳光多又暖和的地方，并且对水的要求非常严格，稍微有一点儿污染都会受到影响。所以环保部门往往通过海菜花来判断水是否受到了污染，因此它也被叫作\"环保菜\"。在过去几十年里，受水、气候条件等影响，海菜花的数量一直在减少，不过近几年，由于云南大理加强环境保护，海菜花的数量不断增加。现在，每年5月到10月，洱海北部20公里全部开满了海菜花，十分美丽。", "question_hanzi": "这段话最可能出现在下列哪本杂志中？", "options": [
+              { "key": "A", "hanzi": "《足球少年》" }, { "key": "B", "hanzi": "《植物研究》" }, { "key": "C", "hanzi": "《科技中国》" }, { "key": "D", "hanzi": "《艺术人生》" }
+            ], "answer": "B" }
+          ]
+        },
+        {
+          "key": "r3",
+          "label": "Phần 3 (58–64): Chọn câu điền vào chỗ trống của đoạn văn",
+          "instruction": "Mỗi nhóm có các câu A-C/A-D dùng chung, chọn câu phù hợp điền vào từng chỗ trống của đoạn văn.",
+          "questions": [
+            { "id": 58, "prompt_hanzi": "一位作家花了四个月的时间，（58）＿＿＿，去了41个城市的56家动物园，然后根据这段经历，写了一本与动物园有关的书。有人问这位作家为什么专门去逛动物园，（59）＿＿＿，一直想把全中国的动物园都逛一遍。他认为只有了解动物，（60）＿＿＿，才能使我们成为更好的人。 — Chỗ trống (58):", "options": [
+              { "key": "A", "hanzi": "他说自己从小就很喜欢动物园" }, { "key": "B", "hanzi": "尊重生命" }, { "key": "C", "hanzi": "走遍了中国几乎所有的省" }
+            ], "answer": "C" },
+            { "id": 59, "prompt_hanzi": "一位作家花了四个月的时间，（58）＿＿＿，去了41个城市的56家动物园，然后根据这段经历，写了一本与动物园有关的书。有人问这位作家为什么专门去逛动物园，（59）＿＿＿，一直想把全中国的动物园都逛一遍。他认为只有了解动物，（60）＿＿＿，才能使我们成为更好的人。 — Chỗ trống (59):", "options": [
+              { "key": "A", "hanzi": "他说自己从小就很喜欢动物园" }, { "key": "B", "hanzi": "尊重生命" }, { "key": "C", "hanzi": "走遍了中国几乎所有的省" }
+            ], "answer": "A" },
+            { "id": 60, "prompt_hanzi": "一位作家花了四个月的时间，（58）＿＿＿，去了41个城市的56家动物园，然后根据这段经历，写了一本与动物园有关的书。有人问这位作家为什么专门去逛动物园，（59）＿＿＿，一直想把全中国的动物园都逛一遍。他认为只有了解动物，（60）＿＿＿，才能使我们成为更好的人。 — Chỗ trống (60):", "options": [
+              { "key": "A", "hanzi": "他说自己从小就很喜欢动物园" }, { "key": "B", "hanzi": "尊重生命" }, { "key": "C", "hanzi": "走遍了中国几乎所有的省" }
+            ], "answer": "B" },
+            { "id": 61, "prompt_hanzi": "2023年7月，一些喜爱音乐的人在贵阳举行了一场路边音乐会。（61）＿＿＿，还有不少来自各个职业的普通人。这场音乐会无需门票，人人都能参加，（62）＿＿＿，同时也引起了许多网友关注，很快就在互联网上火了起来，想要参加的人也越来越多，（63）＿＿＿。于是，这样的音乐会开始慢慢从路边走进了大学城、商场前、城市路口……到2025年5月，（64）＿＿＿，参加的总人数超过300万。 — Chỗ trống (61):", "options": [
+              { "key": "A", "hanzi": "因此吸引了不少热情的观众" }, { "key": "B", "hanzi": "演出的歌手除了专业人员外" }, { "key": "C", "hanzi": "贵阳市一共举行了400多场路边音乐会" }, { "key": "D", "hanzi": "一场音乐会远远不够" }
+            ], "answer": "B" },
+            { "id": 62, "prompt_hanzi": "2023年7月，一些喜爱音乐的人在贵阳举行了一场路边音乐会。（61）＿＿＿，还有不少来自各个职业的普通人。这场音乐会无需门票，人人都能参加，（62）＿＿＿，同时也引起了许多网友关注，很快就在互联网上火了起来，想要参加的人也越来越多，（63）＿＿＿。于是，这样的音乐会开始慢慢从路边走进了大学城、商场前、城市路口……到2025年5月，（64）＿＿＿，参加的总人数超过300万。 — Chỗ trống (62):", "options": [
+              { "key": "A", "hanzi": "因此吸引了不少热情的观众" }, { "key": "B", "hanzi": "演出的歌手除了专业人员外" }, { "key": "C", "hanzi": "贵阳市一共举行了400多场路边音乐会" }, { "key": "D", "hanzi": "一场音乐会远远不够" }
+            ], "answer": "A" },
+            { "id": 63, "prompt_hanzi": "2023年7月，一些喜爱音乐的人在贵阳举行了一场路边音乐会。（61）＿＿＿，还有不少来自各个职业的普通人。这场音乐会无需门票，人人都能参加，（62）＿＿＿，同时也引起了许多网友关注，很快就在互联网上火了起来，想要参加的人也越来越多，（63）＿＿＿。于是，这样的音乐会开始慢慢从路边走进了大学城、商场前、城市路口……到2025年5月，（64）＿＿＿，参加的总人数超过300万。 — Chỗ trống (63):", "options": [
+              { "key": "A", "hanzi": "因此吸引了不少热情的观众" }, { "key": "B", "hanzi": "演出的歌手除了专业人员外" }, { "key": "C", "hanzi": "贵阳市一共举行了400多场路边音乐会" }, { "key": "D", "hanzi": "一场音乐会远远不够" }
+            ], "answer": "D" },
+            { "id": 64, "prompt_hanzi": "2023年7月，一些喜爱音乐的人在贵阳举行了一场路边音乐会。（61）＿＿＿，还有不少来自各个职业的普通人。这场音乐会无需门票，人人都能参加，（62）＿＿＿，同时也引起了许多网友关注，很快就在互联网上火了起来，想要参加的人也越来越多，（63）＿＿＿。于是，这样的音乐会开始慢慢从路边走进了大学城、商场前、城市路口……到2025年5月，（64）＿＿＿，参加的总人数超过300万。 — Chỗ trống (64):", "options": [
+              { "key": "A", "hanzi": "因此吸引了不少热情的观众" }, { "key": "B", "hanzi": "演出的歌手除了专业人员外" }, { "key": "C", "hanzi": "贵阳市一共举行了400多场路边音乐会" }, { "key": "D", "hanzi": "一场音乐会远远不够" }
+            ], "answer": "C" }
+          ]
+        }
+      ]
+    }
+  ]
+}
