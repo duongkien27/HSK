@@ -80,9 +80,6 @@ html, body {
   color: white;
   padding: 7px 13px; border-radius: 20px; font-weight: 800; font-size: 14px;
 }
-.streak-badge.on-light { background: var(--orange-light); color: var(--orange-dark); }
-.streak-row { display: flex; justify-content: center; margin-bottom: 10px; }
-
 .streak-flame-wrap {
   display: inline-block; font-size: 16px; line-height: 1;
   filter: grayscale(0) brightness(1); opacity: 1;
@@ -524,14 +521,33 @@ html, body {
 .stroke-controls .btn { flex: 1; }
 
 /* Level picker (landing page) */
-.level-picker {
-  min-height: 100vh; display: flex; align-items: center; justify-content: center;
-  padding: 24px; background: var(--bg);
+.home { min-height: 100vh; background: var(--bg); }
+.home-topbar .streak-badge { margin-left: auto; }
+
+.home-hero {
+  background: linear-gradient(135deg, var(--orange) 0%, var(--accent2) 100%);
+  color: #fff; text-align: center;
+  padding: 56px 24px 72px;
 }
-.level-picker-inner { max-width: 1040px; width: 100%; }
-.level-picker-head { text-align: center; color: var(--ink); margin-bottom: 28px; }
-.level-picker-head h1 { margin: 0 0 8px; font-size: 26px; }
-.level-picker-head p { margin: 0 0 16px; color: var(--muted); font-size: 14.5px; }
+.home-hero-inner { max-width: 720px; margin: 0 auto; }
+.home-hero h1 { margin: 0 0 12px; font-size: 32px; font-weight: 800; letter-spacing: .3px; }
+.home-hero p { margin: 0 0 28px; font-size: 15.5px; color: rgba(255,255,255,0.92); line-height: 1.6; }
+.home-stats { display: flex; justify-content: center; gap: 36px; margin-bottom: 32px; flex-wrap: wrap; }
+.home-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.home-stat strong { font-size: 24px; font-weight: 800; }
+.home-stat span { font-size: 12.5px; color: rgba(255,255,255,0.85); font-weight: 600; text-transform: uppercase; letter-spacing: .4px; }
+.home-hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.btn-hero-primary { background: #fff; color: var(--orange-dark); }
+.btn-hero-primary:hover { background: #fff6ec; }
+.btn-hero-ghost { background: rgba(255,255,255,0.16); color: #fff; }
+.btn-hero-ghost:hover { background: rgba(255,255,255,0.26); }
+
+.home-main { padding: 44px 24px 56px; }
+.home-main-inner { max-width: 1040px; margin: 0 auto; }
+.home-section-title {
+  color: var(--ink); text-align: center;
+  margin: 0 0 22px; font-size: 20px; font-weight: 800;
+}
 .features-modal {
   background: var(--bg); border-radius: 18px; width: 100%; max-width: 440px;
   padding: 16px; display: flex; flex-direction: column; gap: 14px;
@@ -580,9 +596,6 @@ html, body {
   white-space: nowrap; flex-shrink: 0;
 }
 .topbar .app-version-badge { color: #fff; opacity: .85; }
-.streak-row .app-version-badge {
-  background: var(--card); color: var(--muted); border: 1px solid var(--line); margin-left: 8px;
-}
 
 /* Đăng nhập Google (đồng bộ dữ liệu) */
 .auth-slot { display: inline-flex; align-items: center; margin-left: 8px; flex-shrink: 0; }
@@ -592,7 +605,6 @@ html, body {
 }
 .auth-login:hover { filter: brightness(1.1); }
 .topbar .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
-.streak-row .auth-login { background: var(--card); color: var(--muted); border: 1px solid var(--line); }
 .auth-user { display: flex; align-items: center; gap: 6px; }
 .auth-avatar { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
 .auth-avatar-fallback {
@@ -600,13 +612,11 @@ html, body {
   background: var(--orange); color: #fff;
 }
 .topbar .auth-avatar { border: 1.5px solid rgba(255,255,255,0.7); }
-.streak-row .auth-avatar { border: 1.5px solid var(--line); }
 .auth-logout {
   width: 20px; height: 20px; border-radius: 50%; border: none; cursor: pointer; font-size: 11px;
   display: flex; align-items: center; justify-content: center; flex-shrink: 0;
 }
 .topbar .auth-logout { background: rgba(255,255,255,0.18); color: #fff; }
-.streak-row .auth-logout { background: var(--card); color: var(--muted); border: 1px solid var(--line); }
 
 /* Responsive */
 @media (max-width: 860px) {
@@ -618,4 +628,10 @@ html, body {
   .sidebar.open { transform: translateX(0); }
   .sidebar-backdrop.show { display: block; position: fixed; inset: 56px 0 0 0; background: rgba(0,0,0,0.3); z-index: 25; }
   .main { padding: 16px 14px 60px; }
+}
+
+@media (max-width: 480px) {
+  .home-hero { padding: 40px 18px 56px; }
+  .home-hero h1 { font-size: 24px; }
+  .home-stats { gap: 22px; }
 }

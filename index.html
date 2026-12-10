@@ -60,61 +60,74 @@
 </head>
 <body>
 
-<div class="level-picker">
-  <div class="level-picker-inner">
-    <div class="streak-row">
-      <div class="streak-badge on-light gray" id="streakBadge">
-        <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
-        <span class="streak-text"><span class="streak-count">0</span> ngày liên tiếp</span>
+<div class="home">
+  <div class="topbar home-topbar">
+    <div class="brand">
+      <span class="brand-badge">HSK</span>
+      <span class="brand-title">Ôn tập <strong>新HSK教程</strong> · chuẩn 3.0</span>
+    </div>
+    <div class="streak-badge gray" id="streakBadge">
+      <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
+      <span class="streak-text"><span class="streak-count">0</span> ngày liên tiếp</span>
+    </div>
+  </div>
+
+  <div class="home-hero">
+    <div class="home-hero-inner">
+      <h1>欢迎 · Chọn cấp độ ôn tập</h1>
+      <p>Ôn tập từ vựng, ngữ pháp và bài khóa theo giáo trình <strong>新HSK教程</strong> (HSK 3.0, bản tiếng Việt).</p>
+      <div class="home-stats">
+        <div class="home-stat"><strong>4</strong><span>cấp độ</span></div>
+        <div class="home-stat"><strong>68</strong><span>bài học</span></div>
+        <div class="home-stat"><strong>100%</strong><span>miễn phí</span></div>
+      </div>
+      <div class="home-hero-actions">
+        <button type="button" class="btn btn-hero-primary" id="featuresBtn" onclick="document.getElementById('featuresModal').classList.add('show')">Xem các chức năng chính</button>
+        <button type="button" class="btn btn-hero-ghost" id="feedbackBtn" onclick="document.getElementById('feedbackModal').classList.add('show')">Báo lỗi / Góp ý</button>
       </div>
     </div>
-    <!-- <div class="streak-debug-row">
-      <span>Debug:</span>
-      <button type="button" onclick="debugStreakContinue()">Nối chuỗi</button>
-      <button type="button" onclick="debugStreakBreak()">Cắt chuỗi</button>
-    </div> -->
-    <div class="level-picker-head">
-      <h1>欢迎 · Chọn cấp độ ôn tập</h1>
-      <p>Ôn tập từ vựng, ngữ pháp và bài khóa theo giáo trình <b>新HSK教程</b> (HSK 3.0, bản tiếng Việt).</p>
-      <button type="button" class="btn btn-ghost" id="featuresBtn" onclick="document.getElementById('featuresModal').classList.add('show')">Xem các chức năng chính</button>
-      <button type="button" class="btn btn-ghost" id="feedbackBtn" onclick="document.getElementById('feedbackModal').classList.add('show')">Báo lỗi / Góp ý</button>
-    </div>
-    <div class="level-grid">
-      <a class="level-card" href="hsk1/index.html">
-        <img class="level-cover" src="assets/covers/hsk1-cover.jpg" alt="新HSK教程1">
-        <div class="level-info">
-          <span class="level-badge badge-hsk1">HSK1</span>
-          <div class="level-meta">15 bài học</div>
-        </div>
-      </a>
-      <a class="level-card" href="hsk2/index.html">
-        <img class="level-cover" src="assets/covers/hsk2-cover.jpg" alt="新HSK教程2">
-        <div class="level-info">
-          <span class="level-badge badge-hsk2">HSK2</span>
-          <div class="level-meta">15 bài học</div>
-        </div>
-      </a>
-      <a class="level-card" href="hsk3/index.html">
-        <img class="level-cover" src="assets/covers/hsk3-cover.jpg" alt="新HSK教程3">
-        <div class="level-info">
-          <span class="level-badge badge-hsk3">HSK3</span>
-          <div class="level-meta">18 bài học</div>
-        </div>
-      </a>
-      <a class="level-card" href="hsk4/index.html">
-        <img class="level-cover" src="assets/covers/hsk4-cover.jpg" alt="新HSK教程4上">
-        <div class="level-info">
-          <span class="level-badge badge-hsk4">HSK4 上</span>
-          <div class="level-meta">10 bài học</div>
-        </div>
-      </a>
-      <a class="level-card" href="hsk4-2/index.html">
-        <img class="level-cover" src="assets/covers/hsk4-2-cover.jpg" alt="新HSK教程4下">
-        <div class="level-info">
-          <span class="level-badge badge-hsk4b">HSK4 下</span>
-          <div class="level-meta">10 bài học</div>
-        </div>
-      </a>
+  </div>
+
+  <div class="home-main">
+    <div class="home-main-inner">
+      <h2 class="home-section-title">Chọn cấp độ ôn tập</h2>
+      <div class="level-grid">
+        <a class="level-card" href="hsk1/index.html">
+          <img class="level-cover" src="assets/covers/hsk1-cover.jpg" alt="新HSK教程1">
+          <div class="level-info">
+            <span class="level-badge badge-hsk1">HSK1</span>
+            <div class="level-meta">15 bài học</div>
+          </div>
+        </a>
+        <a class="level-card" href="hsk2/index.html">
+          <img class="level-cover" src="assets/covers/hsk2-cover.jpg" alt="新HSK教程2">
+          <div class="level-info">
+            <span class="level-badge badge-hsk2">HSK2</span>
+            <div class="level-meta">15 bài học</div>
+          </div>
+        </a>
+        <a class="level-card" href="hsk3/index.html">
+          <img class="level-cover" src="assets/covers/hsk3-cover.jpg" alt="新HSK教程3">
+          <div class="level-info">
+            <span class="level-badge badge-hsk3">HSK3</span>
+            <div class="level-meta">18 bài học</div>
+          </div>
+        </a>
+        <a class="level-card" href="hsk4/index.html">
+          <img class="level-cover" src="assets/covers/hsk4-cover.jpg" alt="新HSK教程4上">
+          <div class="level-info">
+            <span class="level-badge badge-hsk4">HSK4 上</span>
+            <div class="level-meta">10 bài học</div>
+          </div>
+        </a>
+        <a class="level-card" href="hsk4-2/index.html">
+          <img class="level-cover" src="assets/covers/hsk4-2-cover.jpg" alt="新HSK教程4下">
+          <div class="level-info">
+            <span class="level-badge badge-hsk4b">HSK4 下</span>
+            <div class="level-meta">10 bài học</div>
+          </div>
+        </a>
+      </div>
     </div>
   </div>
 </div>
