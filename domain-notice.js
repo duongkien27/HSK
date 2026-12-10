@@ -17,7 +17,12 @@
       "<p>Kể từ ngày <strong>" + MOVE_DATE + "</strong>, trang web sẽ chuyển sang tên miền mới:</p>" +
       '<a class="domain-notice-link" href="https://' + NEW_DOMAIN + '" target="_blank" rel="noopener">' + NEW_DOMAIN + "</a>" +
       "<p>Vui lòng lưu lại địa chỉ mới để tiếp tục truy cập sau thời điểm trên.</p>" +
+      '<p class="domain-notice-tip">💡 Từ đã thuộc và streak hiện chỉ lưu trên trình duyệt này. ' +
+      "<strong>Đăng nhập Google</strong> để đồng bộ lên tài khoản, tránh mất tiến độ khi chuyển sang tên miền mới.</p>" +
+      '<div class="domain-notice-actions">' +
+      '<button type="button" class="btn btn-ghost" id="domainNoticeLogin">Đăng nhập Google</button>' +
       '<button type="button" class="btn btn-primary" id="domainNoticeClose">Đã hiểu</button>' +
+      "</div>" +
       "</div>";
     document.body.appendChild(overlay);
 
@@ -26,6 +31,11 @@
       overlay.remove();
     }
     document.getElementById("domainNoticeClose").addEventListener("click", close);
+    document.getElementById("domainNoticeLogin").addEventListener("click", function () {
+      close();
+      var loginBtn = document.querySelector(".auth-login");
+      if (loginBtn) loginBtn.click();
+    });
     overlay.addEventListener("click", function (e) {
       if (e.target === overlay) close();
     });
