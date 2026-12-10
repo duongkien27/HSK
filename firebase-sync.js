@@ -80,6 +80,12 @@ function clearLocalData() {
 
 let currentUser = null;
 let pushTimer = null;
+// true trong lúc đang GHI dữ liệu kéo về từ cloud xuống local (applyCloudData/
+// clearLocalData). Khi đó các lệnh ghi local không được coi là "người dùng vừa
+// thay đổi" nên không được lên lịch đẩy ngược lên cloud — nếu không, một tab
+// vừa mở (đang kéo về bản cloud CŨ, vd. do tab khác chưa kịp đẩy mark mới lên)
+// sẽ vô tình đẩy ngược bản cũ đó lên, đè mất thay đổi mới của tab khác.
+let applyingFromCloud = false;
 
 function scheduleCloudPush() {
   if (!currentUser) return;
@@ -101,7 +107,7 @@ function scheduleCloudPush() {
 const nativeSetItem = localStorage.setItem.bind(localStorage);
 localStorage.setItem = function (key, value) {
   nativeSetItem(key, value);
-  if (currentUser && (KNOWN_KEYS.indexOf(key) !== -1 || key === STREAK_KEY)) {
+  if (!applyingFromCloud && currentUser && (KNOWN_KEYS.indexOf(key) !== -1 || key === STREAK_KEY)) {
     scheduleCloudPush();
   }
 };
@@ -119,24 +125,29 @@ async function syncFromCloud(uid) {
   const before = collectLocalData();
   let after;
 
-  if (snap.exists()) {
-    // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local.
-    const cloud = snap.data();
-    applyCloudData(cloud);
-    // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
-    // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
-    // điều đó ở đây để không báo "thay đổi" giả và gây tải lại vô ích/lặp lại.
-    after = { known: cloud.known || {}, streak: cloud.streak || before.streak };
-  } else {
-    // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
-    // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
-    clearLocalData();
-    after = { known: {}, streak: null };
-    try {
-      await setDoc(ref, { known: {}, streak: null, updatedAt: Date.now() });
-    } catch (e) {
-      console.warn("Không khởi tạo được dữ liệu trên Firestore:", e);
+  applyingFromCloud = true;
+  try {
+    if (snap.exists()) {
+      // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local.
+      const cloud = snap.data();
+      applyCloudData(cloud);
+      // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
+      // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
+      // điều đó ở đây để không báo "thay đổi" giả và gây tải lại vô ích/lặp lại.
+      after = { known: cloud.known || {}, streak: cloud.streak || before.streak };
+    } else {
+      // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
+      // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
+      clearLocalData();
+      after = { known: {}, streak: null };
+      try {
+        await setDoc(ref, { known: {}, streak: null, updatedAt: Date.now() });
+      } catch (e) {
+        console.warn("Không khởi tạo được dữ liệu trên Firestore:", e);
+      }
     }
+  } finally {
+    applyingFromCloud = false;
   }
 
   // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đăng
