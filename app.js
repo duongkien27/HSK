@@ -9,6 +9,11 @@ const STAR_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor
 const EXAM_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" opacity="0.35"/><path d="M9 12h6v1.6H9zM9 15.4h6V17H9zM9 8.6h3v1.6H9z"/></svg>';
 const HEADPHONE_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v6.5a2.5 2.5 0 0 0 2.5 2.5h1A1.5 1.5 0 0 0 9 18.5v-4A1.5 1.5 0 0 0 7.5 13H6v-2a6 6 0 0 1 12 0v2h-1.5a1.5 1.5 0 0 0-1.5 1.5v4a1.5 1.5 0 0 0 1.5 1.5h1a2.5 2.5 0 0 0 2.5-2.5V11a8 8 0 0 0-8-8Z"/></svg>';
 const CROSS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M6.4 4.98 12 10.59l5.6-5.61L19.02 6.4 13.41 12l5.61 5.6-1.42 1.42L12 13.41l-5.6 5.61-1.42-1.42L10.59 12 4.98 6.4Z"/></svg>';
+const CLOCK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><path d="M12 6.5a1 1 0 0 1 1 1V12l3.2 2.1a1 1 0 1 1-1.1 1.67L11.4 13.3A1 1 0 0 1 11 12.5V7.5a1 1 0 0 1 1-1Z"/></svg>';
+
+// Thời gian làm bài tiêu chuẩn (phút) theo quy định chính thức của CTI,
+// chỉ tính phần Nghe + Đọc (phần Viết không có trong bài thi trực tuyến).
+const EXAM_DURATION_MIN = { HSK1: 32, HSK2: 42, HSK3: 53, HSK4: 50 };
 /* ===== Lazy per-lesson data loading =====
    APP_CONFIG.dataDir points at a folder containing manifest.json (lesson
    metadata + counts, small) and lessons/{id}.json (full vocab/grammar/texts
@@ -318,10 +323,14 @@ function mockExamQuestionHtml(q, part, base) {
 function renderMockExamLive(main) {
   const level = APP_CONFIG.level.toLowerCase();
   const base = `../assets/mock-exams/${level}/`;
+  const myGen = routeGen;
   main.innerHTML = `<div class="main-inner"><div class="empty-state">Đang tải đề thi…</div></div>`;
   fetchJson(base + 'exam.json').then(exam => {
+    if (myGen !== routeGen) return; // đã chuyển trang khác trong lúc đang tải
     const answers = {};
     let submitted = false;
+    let timerInterval = null;
+    let secondsLeft = (EXAM_DURATION_MIN[exam.level] || 40) * 60;
 
     const sectionsHtml = exam.sections.map(section => `
       <div class="me-section">
@@ -344,10 +353,13 @@ function renderMockExamLive(main) {
       <div class="main-inner">
         <div class="hero">
           <h1>${EXAM_ICON_SVG} Làm bài thi thử ${exam.level}</h1>
-          <p>Làm đúng theo cấu trúc đề mẫu chính thức CTI. Nghe audio bên dưới cho phần Nghe, sau đó làm phần Đọc, rồi bấm "Nộp bài" để xem kết quả.</p>
+          <p>Làm đúng theo cấu trúc đề mẫu chính thức CTI. Nghe audio bên dưới cho phần Nghe, sau đó làm phần Đọc, rồi bấm "Nộp bài" để xem kết quả. Có đếm ngược thời gian làm bài tiêu chuẩn (Nghe + Đọc) — hết giờ sẽ tự động nộp bài.</p>
         </div>
         <div class="me-audio-sticky">
-          <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe (phát 1 lần từ đầu đến cuối, có thể tua lại)</div>
+          <div class="me-audio-sticky-row">
+            <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe (phát 1 lần từ đầu đến cuối, có thể tua lại)</div>
+            <div class="me-timer" id="meTimer">${CLOCK_ICON_SVG} <span id="meTimerText"></span></div>
+          </div>
           <audio controls preload="none" src="${base}${exam.audio}"></audio>
         </div>
         ${sectionsHtml}
@@ -383,8 +395,41 @@ function renderMockExamLive(main) {
       });
     });
 
-    document.getElementById('meSubmitBtn').addEventListener('click', () => {
+    function formatTime(s) {
+      const m = Math.floor(s / 60);
+      const sec = s % 60;
+      return `${m}:${sec < 10 ? '0' : ''}${sec}`;
+    }
+
+    function updateTimerDisplay() {
+      const timerText = document.getElementById('meTimerText');
+      const timerBox = document.getElementById('meTimer');
+      if (!timerText) return;
+      timerText.textContent = formatTime(Math.max(0, secondsLeft));
+      timerBox.classList.toggle('me-timer-low', secondsLeft <= 300);
+    }
+
+    function stopTimer() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    }
+
+    function startTimer() {
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        if (myGen !== routeGen) { stopTimer(); return; }
+        secondsLeft--;
+        updateTimerDisplay();
+        if (secondsLeft <= 0) {
+          stopTimer();
+          doSubmit(true);
+        }
+      }, 1000);
+    }
+
+    function doSubmit(auto) {
+      if (submitted) return;
       submitted = true;
+      stopTimer();
       let correctTotal = 0;
       const bySection = {};
       allQuestions.forEach(q => {
@@ -413,6 +458,7 @@ function renderMockExamLive(main) {
       const resultEl = document.getElementById('meResult');
       resultEl.style.display = 'block';
       resultEl.innerHTML = `
+        ${auto ? `<div class="me-result-auto">${CLOCK_ICON_SVG} Hết giờ làm bài — đã tự động nộp bài</div>` : ''}
         <div class="me-result-score">${correctTotal}/${allQuestions.length} câu đúng (${pct}%)</div>
         <div class="me-result-breakdown">
           ${Object.entries(bySection).map(([k, v]) => `<div class="me-result-row"><span>${k === 'listening' ? '听力 Nghe' : '阅读 Đọc'}</span><strong>${v.correct}/${v.total}</strong></div>`).join('')}
@@ -421,9 +467,12 @@ function renderMockExamLive(main) {
       document.getElementById('meSubmitBtn').disabled = true;
       document.getElementById('meSubmitBtn').textContent = 'Đã nộp bài';
       resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
+    }
+
+    document.getElementById('meSubmitBtn').addEventListener('click', () => doSubmit(false));
 
     updateProgress();
+    startTimer();
   }).catch(() => {
     main.innerHTML = `<div class="main-inner"><div class="empty-state">Chưa có đề thi trực tiếp cho cấp độ này.</div></div>`;
   });
