@@ -10,7 +10,13 @@
    rỗng; tài khoản đã có dữ liệu trên Firestore thì đọc thẳng từ đó, GHI ĐÈ
    toàn bộ lên local (Firestore luôn là nguồn dữ liệu đúng một khi đã đăng
    nhập). Sau đó, mọi thay đổi local (học thêm từ, streak) được đẩy lên
-   Firestore để lần đăng nhập/thiết bị sau đọc được. */
+   Firestore để lần đăng nhập/thiết bị sau đọc được.
+
+   Ngoại lệ DUY NHẤT là thời gian học của riêng NGÀY HÔM NAY (xem
+   mergeStudyTime): vì đang được ghi dở trên máy này nên khi pull về, nếu
+   local có số lớn hơn cloud thì giữ số local, tránh mất phút vừa học do
+   cloud chưa kịp nhận (xem pushNow/scheduleCloudPush bên dưới). Mọi ngày
+   khác và mọi loại dữ liệu khác vẫn ghi đè tuyệt đối theo cloud như trên. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
@@ -30,8 +36,8 @@ const firebaseConfig = {
 
 const KNOWN_KEYS = ["hsk1_known_v1", "hsk2_known_v1", "hsk3_known_v1", "hsk4_known_v1", "hsk4b_known_v1"];
 const STREAK_KEY = "hsk_streak_v1";
-// Thời gian học (giây/ngày) và mục tiêu ôn thi — ghi đè hoàn toàn như known
-// (không gộp), do study-stats.js quản lý.
+// Thời gian học (giây/ngày, do study-stats.js quản lý) và mục tiêu ôn thi —
+// ghi đè theo cloud như known, trừ ngoại lệ ngày hôm nay (xem mergeStudyTime).
 const STUDY_TIME_KEY = "hsk_study_time_v1";
 const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
 const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
@@ -75,22 +81,33 @@ function collectLocalData() {
 // kế tiếp streak.js lại tạo ra streak mới khác rỗng, rồi lại bị xoá — lặp vô
 // hạn (reload liên tục). Để tránh việc này, streak chỉ "chảy một chiều" từ
 // cloud xuống khi cloud thực sự có số liệu, không bao giờ bị xoá ở đây.
-// Thời gian học: nếu ghi đè thẳng như known/examGoal thì có nguy cơ mất dữ
-// liệu vừa học — ví dụ vừa học xong trên máy này, bản đẩy lên cloud (trễ
-// 1.5s) chưa kịp tới nơi mà đã chuyển trang/mở tab mới, lần pull kế tiếp kéo
-// về bản cloud CŨ (chưa có phút vừa học) rồi ghi đè mất local. Vì mỗi ngày
-// chỉ có thể tăng (không bao giờ giảm), lấy giá trị LỚN HƠN giữa local và
-// cloud cho từng ngày là an toàn: không mất phút vừa học trên máy này, mà
-// vẫn nhận được dữ liệu ngày khác từ máy/thiết bị khác qua cloud.
-function mergeStudyTime(localMap, cloudMap) {
-  const merged = {};
-  const lm = localMap || {};
+// Thời gian học: nếu ghi đè thẳng như known/examGoal thì có nguy cơ mất phút
+// vừa học — ví dụ vừa học xong trên máy này, bản đẩy lên cloud (debounce) chưa
+// kịp tới nơi mà đã chuyển trang/mở tab mới, lần pull kế tiếp kéo về bản cloud
+// CŨ (chưa có phút vừa học) rồi ghi đè mất local.
+//
+// CHỈ merge (lấy giá trị lớn hơn) cho riêng ngày HÔM NAY — ngày duy nhất có
+// thể đang được ghi dở trên máy này nên local có thể mới hơn cloud. Mọi ngày
+// khác vẫn lấy thẳng từ cloud (không merge), để dữ liệu cũ/rác còn sót lại
+// trên máy (vd. học thử lúc chưa đăng nhập) không bị trộn nhầm vào tài khoản
+// rồi lan sang các thiết bị khác — merge toàn bộ lịch sử sẽ không an toàn.
+function mergeStudyTime(localMap, cloudMap, todayKey) {
   const cm = cloudMap || {};
-  Object.keys(lm).forEach((k) => { merged[k] = lm[k]; });
-  Object.keys(cm).forEach((k) => {
-    merged[k] = Math.max(merged[k] || 0, cm[k]);
-  });
+  const lm = localMap || {};
+  const merged = {};
+  Object.keys(cm).forEach((k) => { merged[k] = cm[k]; });
+  if (todayKey) {
+    const localToday = lm[todayKey] || 0;
+    const cloudToday = cm[todayKey] || 0;
+    if (localToday > cloudToday) merged[todayKey] = localToday;
+  }
   return merged;
+}
+
+function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+function todayDateKey() {
+  const d = new Date();
+  return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
 }
 
 function applyCloudData(cloud, studyTimeOverride) {
@@ -147,22 +164,36 @@ let pushTimer = null;
 // sẽ vô tình đẩy ngược bản cũ đó lên, đè mất thay đổi mới của tab khác.
 let applyingFromCloud = false;
 
+function pushNow() {
+  if (!currentUser) return;
+  const local = collectLocalData();
+  setDoc(doc(db, "users", currentUser.uid), {
+    known: local.known,
+    streak: local.streak,
+    studyTime: local.studyTime,
+    examGoal: local.examGoal,
+    mockExamResults: local.mockExamResults,
+    updatedAt: Date.now(),
+  }, { merge: true }).catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
+}
+
 function scheduleCloudPush() {
   if (!currentUser) return;
   clearTimeout(pushTimer);
-  pushTimer = setTimeout(() => {
-    if (!currentUser) return;
-    const local = collectLocalData();
-    setDoc(doc(db, "users", currentUser.uid), {
-      known: local.known,
-      streak: local.streak,
-      studyTime: local.studyTime,
-      examGoal: local.examGoal,
-      mockExamResults: local.mockExamResults,
-      updatedAt: Date.now(),
-    }, { merge: true }).catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
-  }, PUSH_DELAY_MS);
+  pushTimer = setTimeout(pushNow, PUSH_DELAY_MS);
 }
+
+// Khi tab bị ẩn hoặc trang sắp đóng (chuyển trang/đóng tab) — đúng lúc có
+// nguy cơ mất thay đổi còn đang chờ debounce — đẩy lên cloud NGAY, không chờ
+// PUSH_DELAY_MS nữa. study-stats.js đã ghi nốt (flush) thời gian học vào
+// localStorage trước đó cho cùng sự kiện này (script của nó nạp trước nên xử
+// lý trước), nên collectLocalData() ở đây đọc được giá trị mới nhất.
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && currentUser) { clearTimeout(pushTimer); pushNow(); }
+});
+window.addEventListener("pagehide", () => {
+  if (currentUser) { clearTimeout(pushTimer); pushNow(); }
+});
 
 // localStorage 'storage' event chỉ bắn ở các tab KHÁC, không bắn ở tab hiện
 // tại khi chính nó gọi setItem — nên cần "nghe" trực tiếp bằng cách bọc lại
@@ -192,9 +223,9 @@ async function syncFromCloud(uid) {
   try {
     if (snap.exists()) {
       // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local
-      // — riêng thời gian học thì merge lấy max từng ngày (xem mergeStudyTime).
+      // — riêng thời gian học của HÔM NAY thì giữ giá trị lớn hơn (xem mergeStudyTime).
       const cloud = snap.data();
-      const mergedStudyTime = mergeStudyTime(before.studyTime, cloud.studyTime);
+      const mergedStudyTime = mergeStudyTime(before.studyTime, cloud.studyTime, todayDateKey());
       applyCloudData(cloud, mergedStudyTime);
       // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
       // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
