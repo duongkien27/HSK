@@ -48,7 +48,14 @@
   }
 
   // ---------- Heartbeat đếm thời gian học ----------
+  // Trước đây chỉ ghi mỗi 15s một lần (tickHeartbeat cộng nguyên HEARTBEAT_MS),
+  // nên một lượt ghé trang ngắn hơn 15s (rất hay gặp — mở bài học xem qua rồi
+  // chuyển trang/đóng tab ngay) không bao giờ được ghi lại, coi như mất trắng.
+  // Giờ đếm bằng khoảng thời gian thực đã trôi qua kể từ lần ghi gần nhất
+  // (lastFlushAt), và chủ động ghi nốt ngay khi tab bị ẩn hoặc trang sắp đóng
+  // (visibilitychange/pagehide), không đợi tới nhịp 15s kế tiếp.
   var lastActivityAt = Date.now();
+  var lastFlushAt = Date.now();
   ["mousemove", "keydown", "touchstart", "scroll", "click"].forEach(function (evt) {
     window.addEventListener(evt, function () { lastActivityAt = Date.now(); }, { passive: true });
   });
@@ -62,16 +69,27 @@
     return map;
   }
 
-  function tickHeartbeat() {
-    if (document.hidden) return;
-    if (Date.now() - lastActivityAt > IDLE_LIMIT_MS) return;
+  function flushElapsed(evenIfHidden) {
+    var now = Date.now();
+    var elapsedMs = now - lastFlushAt;
+    lastFlushAt = now;
+    if (elapsedMs <= 0) return;
+    if (!evenIfHidden && document.hidden) return;
+    if (now - lastActivityAt > IDLE_LIMIT_MS) return;
+    // Chặn cộng khống nếu máy ngủ/tab bị treo lâu rồi mới quay lại chạy tiếp.
+    var seconds = Math.min(elapsedMs, HEARTBEAT_MS * 1.5) / 1000;
     var map = readJSON(TIME_KEY) || {};
     var key = dateKey(new Date());
-    map[key] = (map[key] || 0) + HEARTBEAT_MS / 1000;
+    map[key] = (map[key] || 0) + seconds;
     writeJSON(TIME_KEY, pruneOldDays(map));
     window.dispatchEvent(new CustomEvent("hsk:study-time-updated"));
   }
-  setInterval(tickHeartbeat, HEARTBEAT_MS);
+  setInterval(function () { flushElapsed(false); }, HEARTBEAT_MS);
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) flushElapsed(true);
+    else lastFlushAt = Date.now(); // quay lại tab: bắt đầu đếm mới, không tính thời gian đã ẩn
+  });
+  window.addEventListener("pagehide", function () { flushElapsed(true); });
 
   function todaySeconds(map) { return (map && map[dateKey(new Date())]) || 0; }
 
