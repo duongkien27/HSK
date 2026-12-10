@@ -175,6 +175,10 @@
     window.addEventListener("hsk:exam-goal-changed", renderGoalCard);
     window.addEventListener("hsk:study-time-updated", updateTodayStat);
     window.addEventListener("hsk:mock-exam-result", renderExamResults);
+    // Trang có thể đã render xong (lúc hsk:auth-changed) TRƯỚC KHI firebase-
+    // sync.js đọc xong dữ liệu từ Firestore (mạng có độ trễ) — khi đọc xong,
+    // cập nhật lại ngay thay vì chỉ trông chờ vào việc tải lại trang.
+    window.addEventListener("hsk:cloud-synced", renderAll);
   }
 
   if (document.readyState === "loading") {

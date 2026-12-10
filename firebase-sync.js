@@ -430,9 +430,20 @@ async function syncFromCloud(uid) {
 
   try { localStorage.setItem(SYNCED_FOR_UID_KEY, uid); } catch (e) { /* storage unavailable */ }
 
+  console.log("[hsk-sync] uid=" + uid + " docExists=" + snap.exists() + " isFreshDevice=" + isFreshDeviceForThisAccount
+    + " studyTime=" + JSON.stringify(after.studyTime));
+
   // Còn phần đang chờ đẩy sau khi đồng bộ — đẩy nốt luôn, không chờ lần ghi
   // local tiếp theo mới kích hoạt.
   if (hasPending) scheduleCloudPush();
+
+  // Luôn báo đã đọc xong dữ liệu — trang có thể đã render TRƯỚC KHI đọc xong
+  // (vd. vừa đăng nhập, renderAll() chạy ngay theo hsk:auth-changed trong khi
+  // getDoc còn đang chờ mạng), nên các trang có nghe (profile.js) cần cơ hội
+  // cập nhật lại NGAY ở đây, không chỉ trông chờ vào việc tải lại trang bên
+  // dưới (chỉ tải lại khi "changed" — còn sự kiện này luôn bắn, kể cả khi
+  // không có gì đổi, để chắc chắn UI khớp với local storage mới nhất).
+  window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
 
   // Thời gian học cộng dồn qua increment() ở server nhiều lần có thể lệch
   // rất nhỏ so với tổng tính ở client (sai số dấu phẩy động, do giây có
@@ -451,6 +462,7 @@ async function syncFromCloud(uid) {
     || stableStringify(roundStudyTime(after.studyTime)) !== stableStringify(roundStudyTime(before.studyTime || {}))
     || stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)
     || stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || []);
+
   if (changed) window.location.reload();
 }
 
