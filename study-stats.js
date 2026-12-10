@@ -93,6 +93,15 @@
 
   function todaySeconds(map) { return (map && map[dateKey(new Date())]) || 0; }
 
+  // Làm tròn xuống phút khiến các lượt học ngắn (vài chục giây) hiện "0 phút",
+  // trông như bị mất dữ liệu dù thực ra đã ghi lại đúng. Hiện "<1 phút" khi có
+  // ghi nhận nhưng chưa đủ tròn 1 phút, để người dùng thấy rõ là có tính.
+  function formatMinutes(sec) {
+    if (!sec) return "0 phút";
+    var m = Math.round(sec / 60);
+    return m < 1 ? "<1 phút" : m + " phút";
+  }
+
   // ---------- Heatmap ----------
   function levelForSeconds(sec) {
     if (!sec) return 0;
@@ -123,7 +132,7 @@
 
   function formatHours(totalSeconds) {
     var h = totalSeconds / 3600;
-    if (h < 1) return Math.round(totalSeconds / 60) + " phút";
+    if (h < 1) return formatMinutes(totalSeconds);
     return (Math.round(h * 10) / 10) + " giờ";
   }
 
@@ -177,7 +186,7 @@
     var todaySec = todaySeconds(map);
     return (
       '<div class="study-stats-summary">' +
-        '<div class="study-stats-today">Hôm nay đã học <strong>' + Math.round(todaySec / 60) + ' phút</strong></div>' +
+        '<div class="study-stats-today">Hôm nay đã học <strong>' + formatMinutes(todaySec) + '</strong></div>' +
         '<div class="study-stats-total">' + formatHours(stats.totalSeconds) + ' học trong 1 năm qua</div>' +
         '<div class="study-stats-meta">' +
           '<span>Tổng số ngày học: <strong>' + stats.activeDays + '</strong></span>' +
@@ -347,6 +356,7 @@
     formatVN: formatVN,
     daysUntil: daysUntil,
     todaySeconds: todaySeconds,
+    formatMinutes: formatMinutes,
     openGoalModal: openGoalModal,
   };
 })();

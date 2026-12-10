@@ -75,14 +75,33 @@ function collectLocalData() {
 // kế tiếp streak.js lại tạo ra streak mới khác rỗng, rồi lại bị xoá — lặp vô
 // hạn (reload liên tục). Để tránh việc này, streak chỉ "chảy một chiều" từ
 // cloud xuống khi cloud thực sự có số liệu, không bao giờ bị xoá ở đây.
-function applyCloudData(cloud) {
+// Thời gian học: nếu ghi đè thẳng như known/examGoal thì có nguy cơ mất dữ
+// liệu vừa học — ví dụ vừa học xong trên máy này, bản đẩy lên cloud (trễ
+// 1.5s) chưa kịp tới nơi mà đã chuyển trang/mở tab mới, lần pull kế tiếp kéo
+// về bản cloud CŨ (chưa có phút vừa học) rồi ghi đè mất local. Vì mỗi ngày
+// chỉ có thể tăng (không bao giờ giảm), lấy giá trị LỚN HƠN giữa local và
+// cloud cho từng ngày là an toàn: không mất phút vừa học trên máy này, mà
+// vẫn nhận được dữ liệu ngày khác từ máy/thiết bị khác qua cloud.
+function mergeStudyTime(localMap, cloudMap) {
+  const merged = {};
+  const lm = localMap || {};
+  const cm = cloudMap || {};
+  Object.keys(lm).forEach((k) => { merged[k] = lm[k]; });
+  Object.keys(cm).forEach((k) => {
+    merged[k] = Math.max(merged[k] || 0, cm[k]);
+  });
+  return merged;
+}
+
+function applyCloudData(cloud, studyTimeOverride) {
   const known = cloud.known || {};
   KNOWN_KEYS.forEach((k) => {
     if (known[k]) writeLocal(k, known[k]);
     else removeLocal(k);
   });
   if (cloud.streak) writeLocal(STREAK_KEY, cloud.streak);
-  if (cloud.studyTime) writeLocal(STUDY_TIME_KEY, cloud.studyTime);
+  const studyTime = studyTimeOverride !== undefined ? studyTimeOverride : cloud.studyTime;
+  if (studyTime && Object.keys(studyTime).length) writeLocal(STUDY_TIME_KEY, studyTime);
   else removeLocal(STUDY_TIME_KEY);
   if (cloud.examGoal) writeLocal(EXAM_GOAL_KEY, cloud.examGoal);
   else removeLocal(EXAM_GOAL_KEY);
@@ -172,19 +191,26 @@ async function syncFromCloud(uid) {
   applyingFromCloud = true;
   try {
     if (snap.exists()) {
-      // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local.
+      // Tài khoản đã có dữ liệu: Firestore là nguồn đúng, ghi đè hoàn toàn local
+      // — riêng thời gian học thì merge lấy max từng ngày (xem mergeStudyTime).
       const cloud = snap.data();
-      applyCloudData(cloud);
+      const mergedStudyTime = mergeStudyTime(before.studyTime, cloud.studyTime);
+      applyCloudData(cloud, mergedStudyTime);
       // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
       // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
       // điều đó ở đây để không báo "thay đổi" giả và gây tải lại vô ích/lặp lại.
       after = {
         known: cloud.known || {},
         streak: cloud.streak || before.streak,
-        studyTime: cloud.studyTime || {},
+        studyTime: mergedStudyTime,
         examGoal: cloud.examGoal || null,
         mockExamResults: cloud.mockExamResults || [],
       };
+      // Nếu merge cho ra kết quả khác bản cloud gốc (local có phút mới hơn
+      // chưa kịp đẩy lên), đẩy lại lên cloud luôn để không bị mất ở máy khác.
+      if (JSON.stringify(mergedStudyTime) !== JSON.stringify(cloud.studyTime || {})) {
+        scheduleCloudPush();
+      }
     } else {
       // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
       // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.

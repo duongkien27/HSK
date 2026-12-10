@@ -159,7 +159,7 @@
     var stats = window.HSKStats;
     var map = stats.readJSON(stats.TIME_KEY) || {};
     var el = document.querySelector("#profileHeatmapBody .study-stats-today strong");
-    if (el) el.textContent = Math.round(stats.todaySeconds(map) / 60) + " phút";
+    if (el) el.textContent = stats.formatMinutes(stats.todaySeconds(map));
   }
 
   function renderAll() {
