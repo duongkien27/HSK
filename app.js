@@ -1623,6 +1623,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   await loadManifest();
   document.querySelector('.sidebar-label').textContent = `${LESSONS.length} Bài học`;
 
+  // knownMap được đọc một lần lúc script nạp (đầu file), có thể là dữ liệu
+  // CŨ nếu đã đăng nhập và Firestore có bản mới hơn (đang đọc bất đồng bộ ở
+  // firebase-sync.js). Đợi "ready" (xem ghi chú tương tự trong profile.js)
+  // rồi đọc lại trước khi dựng sidebar/route lần đầu, tránh hiện sai trạng
+  // thái đã thuộc/chưa thuộc rồi phải tải lại trang mới đúng (nhấp nháy).
+  await new Promise((resolve) => {
+    if (window.__hskReady) resolve();
+    else window.addEventListener('hsk:ready', resolve, { once: true });
+  });
+  knownMap = loadKnown();
+
   buildSidebar();
   route();
 

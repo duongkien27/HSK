@@ -551,19 +551,18 @@ async function syncFromCloud(uid) {
     return out;
   }
 
-  // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đồng bộ
-  // — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
+  // Không còn tự tải lại trang nữa: các trang giờ đợi tín hiệu "ready" (xem
+  // markReady ở onAuthStateChanged) rồi mới render LẦN ĐẦU, nên không cần
+  // render-sai-rồi-tải-lại-để-sửa như trước (vừa thừa vừa gây nhấp nháy).
+  // Vẫn tính changedReasons để hiện trong debug panel, hữu ích khi chẩn đoán.
   const changedReasons = [];
   if (stableStringify(after.known) !== stableStringify(before.known)) changedReasons.push("known");
   if (stableStringify(after.streak) !== stableStringify(before.streak)) changedReasons.push("streak");
   if (stableStringify(roundStudyTime(after.studyTime)) !== stableStringify(roundStudyTime(before.studyTime || {}))) changedReasons.push("studyTime");
   if (stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)) changedReasons.push("examGoal");
   if (stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || [])) changedReasons.push("mockExamResults");
-  const changed = changedReasons.length > 0;
   debugInfo.changedReasons = changedReasons;
   showDebugPanel(debugInfo);
-
-  if (changed) window.location.reload();
 }
 
 // profile.html luôn ở thư mục gốc; các trang bài học nằm trong thư mục con
@@ -622,12 +621,27 @@ function renderAuthUI(user) {
   });
 }
 
+// Báo cho trang biết đã có thể hiển thị dữ liệu (đã biết trạng thái đăng
+// nhập, và nếu có đăng nhập thì đã đọc xong Firestore) — các trang (profile.js,
+// study-stats.js, app.js) đợi tín hiệu này trước khi render lần đầu, tránh
+// hiện dữ liệu cũ rồi phải tải lại trang mới đúng (gây nhấp nháy). Script nhỏ
+// ở đầu mỗi trang HTML đã định nghĩa sẵn window.__hskMarkReady (và tự fire
+// sau 2.5s nếu mục này không tải được/mạng lỗi, để trang không bị treo mãi).
+function markReady() {
+  if (typeof window.__hskMarkReady === "function") window.__hskMarkReady();
+}
+
 onAuthStateChanged(auth, (user) => {
   currentUser = user;
   renderAuthUI(user);
   window.__hskAuthUser = user;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
-  // Luôn đọc lại database mỗi lần tải trang khi đã đăng nhập (không còn giới
-  // hạn một lần mỗi tab) — xem ghi chú đầu file.
-  if (user) syncFromCloud(user.uid);
+  if (user) {
+    // Luôn đọc lại database mỗi lần tải trang khi đã đăng nhập (không còn
+    // giới hạn một lần mỗi tab) — xem ghi chú đầu file. Đợi đọc xong rồi mới
+    // báo "ready", để trang chỉ render một lần duy nhất với dữ liệu đúng.
+    syncFromCloud(user.uid).finally(markReady);
+  } else {
+    markReady();
+  }
 });

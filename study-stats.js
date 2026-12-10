@@ -335,10 +335,20 @@
     host.insertBefore(banner, host.firstChild);
   }
 
-  window.addEventListener("hsk:auth-changed", renderExamBanner);
+  // hsk:auth-changed bắn ra TRƯỚC KHI đồng bộ Firestore xong (xem firebase-
+  // sync.js) — lúc ĐĂNG NHẬP không render ngay ở đây (sẽ hiện mục tiêu ôn thi
+  // cũ/sai rồi phải sửa lại ngay sau = nhấp nháy), đợi hsk:cloud-synced thay
+  // thế. Lúc ĐĂNG XUẤT thì cập nhật ngay (ẩn banner), không có gì phải đợi.
+  window.addEventListener("hsk:auth-changed", function (e) {
+    if (!e.detail || !e.detail.user) renderExamBanner();
+  });
+  window.addEventListener("hsk:cloud-synced", renderExamBanner);
 
   function init() {
-    renderExamBanner();
+    // Đợi "ready" rồi mới render lần đầu — xem ghi chú tương tự trong
+    // profile.js. window.__hskReady có thể đã true trước khi tới đây.
+    if (window.__hskReady) renderExamBanner();
+    else window.addEventListener("hsk:ready", renderExamBanner, { once: true });
   }
 
   if (document.readyState === "loading") {

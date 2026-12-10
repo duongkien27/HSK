@@ -168,16 +168,31 @@
   }
 
   function init() {
-    renderAll();
-    renderVocabChart();
-    renderExamResults();
-    window.addEventListener("hsk:auth-changed", renderAll);
+    // Đợi "ready" (đã biết trạng thái đăng nhập, và nếu có thì đã đọc xong
+    // Firestore — xem firebase-sync.js) rồi mới render LẦN ĐẦU, để không hiện
+    // dữ liệu cũ/sai rồi phải sửa lại ngay sau đó (gây nhấp nháy). window.__
+    // hskReady có thể đã true trước khi tới đây (ready fire rất nhanh với
+    // người chưa đăng nhập), nên kiểm tra luôn, không chỉ chờ sự kiện.
+    function firstRender() {
+      renderAll();
+      renderVocabChart();
+      renderExamResults();
+    }
+    if (window.__hskReady) firstRender();
+    else window.addEventListener("hsk:ready", firstRender, { once: true });
+
+    // hsk:auth-changed bắn ra TRƯỚC KHI đồng bộ Firestore xong (xem firebase-
+    // sync.js), nên lúc ĐĂNG NHẬP không render ngay ở đây (sẽ hiện dữ liệu cũ
+    // rồi phải sửa lại ngay sau = nhấp nháy) — đợi hsk:cloud-synced bên dưới.
+    // Lúc ĐĂNG XUẤT thì không có gì phải đợi, cập nhật ngay cho đúng.
+    window.addEventListener("hsk:auth-changed", function (e) {
+      if (!e.detail || !e.detail.user) renderAll();
+    });
     window.addEventListener("hsk:exam-goal-changed", renderGoalCard);
     window.addEventListener("hsk:study-time-updated", updateTodayStat);
     window.addEventListener("hsk:mock-exam-result", renderExamResults);
-    // Trang có thể đã render xong (lúc hsk:auth-changed) TRƯỚC KHI firebase-
-    // sync.js đọc xong dữ liệu từ Firestore (mạng có độ trễ) — khi đọc xong,
-    // cập nhật lại ngay thay vì chỉ trông chờ vào việc tải lại trang.
+    // Cập nhật tiếp nếu có dữ liệu mới từ Firestore sau lần render đầu (vd.
+    // thiết bị khác vừa đẩy lên trong lúc đang xem trang này).
     window.addEventListener("hsk:cloud-synced", renderAll);
   }
 
