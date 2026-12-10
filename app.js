@@ -6,6 +6,7 @@ const CARDS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon
 const SWITCH_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M7 6.5h11.19l-2.6-2.6L17 2.5l4.5 4.5L17 11.5l-1.41-1.41 2.6-2.59H7Z"/><path d="M17 17.5H5.81l2.6 2.6L7 21.5l-4.5-4.5L7 12.5l1.41 1.41-2.6 2.59H17Z"/></svg>';
 const CHECK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M9.55 17.65 4.4 12.5l1.65-1.65 3.5 3.5 8.4-8.4 1.65 1.65Z"/></svg>';
 const STAR_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" class="icon-ui" aria-hidden="true"><path d="M12,3 L13.6,9.1 L20.56,9.22 L15.42,13.11 L17.29,19.28 L12,15.6 L6.71,19.28 L8.58,13.11 L3.44,9.22 L10.4,9.1 Z"/></svg>';
+const EXAM_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" opacity="0.35"/><path d="M9 12h6v1.6H9zM9 15.4h6V17H9zM9 8.6h3v1.6H9z"/></svg>';
 /* ===== Lazy per-lesson data loading =====
    APP_CONFIG.dataDir points at a folder containing manifest.json (lesson
    metadata + counts, small) and lessons/{id}.json (full vocab/grammar/texts
@@ -163,6 +164,7 @@ async function route() {
     return;
   }
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
+  if (parts[0] === 'mock-exam') { renderMockExam(main); highlightNav('mock-exam'); return; }
   renderHome(main); highlightNav('home');
 }
 window.addEventListener('hashchange', route);
@@ -182,7 +184,7 @@ function buildSidebar() {
       <span class="ltitle">${l.title_vn}</span>
     </a>
   `).join('');
-  const NAV_ICONS = { home: HOME_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG };
+  const NAV_ICONS = { home: HOME_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG };
   document.querySelectorAll('.nav-item').forEach(el => {
     const r = el.getAttribute('data-route');
     if (r) el.setAttribute('data-nav', r);
@@ -236,6 +238,46 @@ function renderHome(main) {
       </table>
     </div>
   `;
+}
+
+/* ===== Đề thi thử (official CTI sample test) ===== */
+function renderMockExam(main) {
+  const level = APP_CONFIG.level.toLowerCase(); // hsk1 | hsk2 | hsk3 | hsk4
+  const base = `../assets/mock-exams/${level}/`;
+  main.innerHTML = `
+    <div class="main-inner">
+      <div class="hero">
+        <h1>📝 Đề thi thử ${APP_CONFIG.level}</h1>
+        <p>Đề mẫu chính thức do Trung tâm Khảo thí Tiếng Trung Quốc tế (CTI) công bố, kèm file nghe gốc — dùng để làm quen cấu trúc đề thi thật.</p>
+      </div>
+      <div class="mock-exam-card">
+        <div class="mock-exam-audio">
+          <div class="mock-exam-audio-label">🎧 File nghe (phần Nghe)</div>
+          <audio controls preload="none" src="${base}nghe.mp3"></audio>
+        </div>
+        <div class="mock-exam-actions">
+          <a href="${base}de-thi.pdf" target="_blank" rel="noopener"><button class="btn btn-primary">📄 Mở đề thi (PDF)</button></a>
+          <button class="btn btn-ghost" id="mockExamToggleAnswer">👁 Hiện đáp án</button>
+        </div>
+        <div class="mock-exam-answer" id="mockExamAnswerWrap" style="display:none;">
+          <iframe src="${base}dap-an.pdf" title="Đáp án ${APP_CONFIG.level}" loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="mock-exam-source">
+        Nguồn: Đề thi mẫu chính thức được công bố công khai tại
+        <a href="https://www.chinesetest.cn" target="_blank" rel="noopener">www.chinesetest.cn</a>
+        (Chinese Test Service Website, CTI) — sử dụng phi thương mại cho mục đích ôn luyện, theo điều khoản
+        <a href="https://www.chinesetest.cn/legal-notice" target="_blank" rel="noopener">Legal Notice</a> của CTI.
+      </div>
+    </div>
+  `;
+  const toggleBtn = document.getElementById('mockExamToggleAnswer');
+  const answerWrap = document.getElementById('mockExamAnswerWrap');
+  toggleBtn.addEventListener('click', () => {
+    const showing = answerWrap.style.display !== 'none';
+    answerWrap.style.display = showing ? 'none' : 'block';
+    toggleBtn.textContent = showing ? '👁 Hiện đáp án' : '🙈 Ẩn đáp án';
+  });
 }
 
 /* ===== Vocab row renderer (shared) ===== */

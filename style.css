@@ -806,6 +806,23 @@ html, body {
 .auth-dropdown-logout { color: var(--red); }
 .auth-dropdown-logout:hover { background: #fde3e0; color: var(--red); }
 
+/* Đề thi thử (mock exam) */
+.mock-exam-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 20px; display: flex; flex-direction: column; gap: 16px; margin-bottom: 14px;
+}
+.mock-exam-audio-label { font-size: 13.5px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+.mock-exam-audio audio { width: 100%; }
+.mock-exam-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.mock-exam-answer iframe {
+  width: 100%; height: 70vh; border: 1px solid var(--line); border-radius: 12px; background: #fff;
+}
+.mock-exam-source {
+  font-size: 12.5px; color: var(--muted); line-height: 1.6; padding: 12px 14px;
+  background: var(--orange-light); border-radius: 10px;
+}
+.mock-exam-source a { color: var(--orange-dark); font-weight: 600; }
+
 /* Responsive */
 @media (max-width: 860px) {
   .brand-title { display: none; }
