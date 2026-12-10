@@ -301,6 +301,20 @@ localStorage.setItem = function (key, value) {
   }
 };
 
+// TẠM THỜI (chẩn đoán lỗi hiển thị thời gian học) — hiện thông tin đồng bộ
+// ngay trên trang để xem qua ảnh chụp màn hình, không cần mở console. Xoá
+// khi đã xác định xong nguyên nhân.
+function showDebugPanel(info) {
+  var el = document.getElementById("hskDebugPanel");
+  if (!el) {
+    el = document.createElement("pre");
+    el.id = "hskDebugPanel";
+    el.style.cssText = "position:fixed;left:4px;bottom:4px;z-index:99999;max-width:94vw;max-height:40vh;overflow:auto;background:#000;color:#0f0;font-size:10px;padding:6px;border-radius:6px;opacity:0.9;white-space:pre-wrap;";
+    document.body.appendChild(el);
+  }
+  el.textContent = JSON.stringify(info, null, 1);
+}
+
 // LUÔN đọc lại từ Firestore mỗi khi gọi (không còn giới hạn một lần mỗi
 // tab) — gọi mỗi lần tải trang khi đã đăng nhập, xem onAuthStateChanged.
 async function syncFromCloud(uid) {
@@ -316,6 +330,7 @@ async function syncFromCloud(uid) {
   const before = collectLocalData();
   let after;
   let hasPending = false;
+  const debugInfo = { uid: uid, docExists: snap.exists(), rawCloudStudyTime: null, beforeStudyTime: before.studyTime };
 
   // Baseline *_SYNCED_KEY chỉ đáng tin nếu chúng được ghi khi đăng nhập ĐÚNG
   // tài khoản này, liên tục (không có lượt đăng xuất/đổi tài khoản ở giữa).
@@ -359,6 +374,7 @@ async function syncFromCloud(uid) {
       // Làm tròn cloudStudyTime ngay khi đọc về — dọn sạch số thập phân dài
       // còn sót lại từ trước (vd. 949.9300000000001), không cần cờ di trú
       // riêng vì làm tròn không phá hỏng gì dù chạy lại nhiều lần.
+      debugInfo.rawCloudStudyTime = cloud.studyTime || {};
       const cloudStudyTime = roundStudyTimeMap(cloud.studyTime);
       const roundingFix = {};
       Object.keys(cloud.studyTime || {}).forEach((k) => {
@@ -430,8 +446,10 @@ async function syncFromCloud(uid) {
 
   try { localStorage.setItem(SYNCED_FOR_UID_KEY, uid); } catch (e) { /* storage unavailable */ }
 
-  console.log("[hsk-sync] uid=" + uid + " docExists=" + snap.exists() + " isFreshDevice=" + isFreshDeviceForThisAccount
-    + " studyTime=" + JSON.stringify(after.studyTime));
+  debugInfo.isFreshDevice = isFreshDeviceForThisAccount;
+  debugInfo.afterStudyTime = after.studyTime;
+  console.log("[hsk-sync]", debugInfo);
+  showDebugPanel(debugInfo);
 
   // Còn phần đang chờ đẩy sau khi đồng bộ — đẩy nốt luôn, không chờ lần ghi
   // local tiếp theo mới kích hoạt.
@@ -457,13 +475,19 @@ async function syncFromCloud(uid) {
 
   // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đồng bộ
   // — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
-  const changed = stableStringify(after.known) !== stableStringify(before.known)
-    || stableStringify(after.streak) !== stableStringify(before.streak)
-    || stableStringify(roundStudyTime(after.studyTime)) !== stableStringify(roundStudyTime(before.studyTime || {}))
-    || stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)
-    || stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || []);
+  const changedReasons = [];
+  if (stableStringify(after.known) !== stableStringify(before.known)) changedReasons.push("known");
+  if (stableStringify(after.streak) !== stableStringify(before.streak)) changedReasons.push("streak");
+  if (stableStringify(roundStudyTime(after.studyTime)) !== stableStringify(roundStudyTime(before.studyTime || {}))) changedReasons.push("studyTime");
+  if (stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)) changedReasons.push("examGoal");
+  if (stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || [])) changedReasons.push("mockExamResults");
+  const changed = changedReasons.length > 0;
+  debugInfo.changedReasons = changedReasons;
+  showDebugPanel(debugInfo);
 
-  if (changed) window.location.reload();
+  // TẠM THỜI tắt tự tải lại trang trong lúc chẩn đoán (đang gây nhấp nháy do
+  // "changed" liên tục true) — chỉ còn cập nhật qua hsk:cloud-synced ở trên.
+  // if (changed) window.location.reload();
 }
 
 // profile.html luôn ở thư mục gốc; các trang bài học nằm trong thư mục con
