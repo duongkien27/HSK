@@ -1,0 +1,203 @@
+{
+  "level": "HSK3",
+  "audio": "nghe.mp3",
+  "source": "Đề thi mẫu chính thức HSK3 (CTI, www.chinesetest.cn). Phần Viết (书写) chỉ có trong bản PDF, chưa hỗ trợ chấm tự động.",
+  "sections": [
+    {
+      "key": "listening",
+      "label": "一、听力 (Nghe)",
+      "parts": [
+        {
+          "key": "l1a",
+          "label": "Phần 1 (1–5): Nghe hội thoại, chọn tranh phù hợp",
+          "instruction": "6 bức tranh A–F dùng chung cho 5 câu hỏi.",
+          "sharedOptions": [
+            { "key": "A", "image": "img/l1a-A.jpg" }, { "key": "B", "image": "img/l1a-B.jpg" }, { "key": "C", "image": "img/l1a-C.jpg" },
+            { "key": "D", "image": "img/l1a-D.jpg" }, { "key": "E", "image": "img/l1a-E.jpg" }, { "key": "F", "image": "img/l1a-F.jpg" }
+          ],
+          "questions": [
+            { "id": 1, "answer": "B" }, { "id": 2, "answer": "C" }, { "id": 3, "answer": "A" }, { "id": 4, "answer": "E" }, { "id": 5, "answer": "F" }
+          ]
+        },
+        {
+          "key": "l1b",
+          "label": "Phần 1 (6–10): Nghe hội thoại, chọn tranh phù hợp",
+          "instruction": "5 bức tranh A–E dùng chung cho 5 câu hỏi.",
+          "sharedOptions": [
+            { "key": "A", "image": "img/l1b-A.jpg" }, { "key": "B", "image": "img/l1b-B.jpg" }, { "key": "C", "image": "img/l1b-C.jpg" },
+            { "key": "D", "image": "img/l1b-D.jpg" }, { "key": "E", "image": "img/l1b-E.jpg" }
+          ],
+          "questions": [
+            { "id": 6, "answer": "B" }, { "id": 7, "answer": "A" }, { "id": 8, "answer": "E" }, { "id": 9, "answer": "C" }, { "id": 10, "answer": "D" }
+          ]
+        },
+        {
+          "key": "l2",
+          "label": "Phần 2 (11–20): Nghe hội thoại + câu hỏi, chọn đáp án đúng",
+          "instruction": "Nghe hội thoại và câu hỏi rồi chọn đáp án đúng.",
+          "questions": [
+            { "id": 11, "options": [{ "key": "A", "hanzi": "跳舞" }, { "key": "B", "hanzi": "讲故事" }, { "key": "C", "hanzi": "唱中文歌" }], "answer": "B" },
+            { "id": 12, "options": [{ "key": "A", "hanzi": "住院了" }, { "key": "B", "hanzi": "变胖了" }, { "key": "C", "hanzi": "太累了" }], "answer": "A" },
+            { "id": 13, "options": [{ "key": "A", "hanzi": "9:05" }, { "key": "B", "hanzi": "10:15" }, { "key": "C", "hanzi": "10:30" }], "answer": "B" },
+            { "id": 14, "options": [{ "key": "A", "hanzi": "手表坏了" }, { "key": "B", "hanzi": "书包丢了" }, { "key": "C", "hanzi": "电脑不能开机" }], "answer": "C" },
+            { "id": 15, "options": [{ "key": "A", "hanzi": "宾馆" }, { "key": "B", "hanzi": "球场" }, { "key": "C", "hanzi": "卫生间" }], "answer": "A" },
+            { "id": 16, "options": [{ "key": "A", "hanzi": "是电子书" }, { "key": "B", "hanzi": "和历史有关" }, { "key": "C", "hanzi": "有五千多页" }], "answer": "B" },
+            { "id": 17, "options": [{ "key": "A", "hanzi": "今天" }, { "key": "B", "hanzi": "周六" }, { "key": "C", "hanzi": "星期天" }], "answer": "B" },
+            { "id": 18, "options": [{ "key": "A", "hanzi": "太旧了" }, { "key": "B", "hanzi": "离药店远" }, { "key": "C", "hanzi": "附近环境好" }], "answer": "C" },
+            { "id": 19, "options": [{ "key": "A", "hanzi": "在检票" }, { "key": "B", "hanzi": "担心儿子" }, { "key": "C", "hanzi": "要出国留学" }], "answer": "B" },
+            { "id": 20, "options": [{ "key": "A", "hanzi": "三层的" }, { "key": "B", "hanzi": "红色的" }, { "key": "C", "hanzi": "水果的" }], "answer": "A" }
+          ]
+        },
+        {
+          "key": "l3",
+          "label": "Phần 3 (21–30): Nghe đoạn văn + câu hỏi, chọn đáp án đúng",
+          "instruction": "Nghe đoạn văn ngắn và câu hỏi rồi chọn đáp án đúng.",
+          "questions": [
+            { "id": 21, "options": [{ "key": "A", "hanzi": "不做难题" }, { "key": "B", "hanzi": "复习汉字" }, { "key": "C", "hanzi": "看清楚要求" }], "answer": "C" },
+            { "id": 22, "options": [{ "key": "A", "hanzi": "河边" }, { "key": "B", "hanzi": "街上" }, { "key": "C", "hanzi": "草地上" }], "answer": "C" },
+            { "id": 23, "options": [{ "key": "A", "hanzi": "习惯差" }, { "key": "B", "hanzi": "每晚扫地" }, { "key": "C", "hanzi": "正在洗碗" }], "answer": "A" },
+            { "id": 24, "options": [{ "key": "A", "hanzi": "凉快" }, { "key": "B", "hanzi": "刮大风" }, { "key": "C", "hanzi": "晴天少" }], "answer": "A" },
+            { "id": 25, "options": [{ "key": "A", "hanzi": "经常哭" }, { "key": "B", "hanzi": "总是吃糖" }, { "key": "C", "hanzi": "刷牙时间短" }], "answer": "C" },
+            { "id": 26, "options": [{ "key": "A", "hanzi": "出院了" }, { "key": "B", "hanzi": "要来做客" }, { "key": "C", "hanzi": "已经搬家了" }], "answer": "C" },
+            { "id": 27, "options": [{ "key": "A", "hanzi": "害怕水" }, { "key": "B", "hanzi": "没人教她" }, { "key": "C", "hanzi": "练习不认真" }], "answer": "A" },
+            { "id": 28, "options": [{ "key": "A", "hanzi": "叔叔" }, { "key": "B", "hanzi": "名人" }, { "key": "C", "hanzi": "女朋友" }], "answer": "A" },
+            { "id": 29, "options": [{ "key": "A", "hanzi": "北京市" }, { "key": "B", "hanzi": "中国东北" }, { "key": "C", "hanzi": "其他国家" }], "answer": "C" },
+            { "id": 30, "options": [{ "key": "A", "hanzi": "假期长" }, { "key": "B", "hanzi": "想看世界" }, { "key": "C", "hanzi": "能学外语" }], "answer": "B" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reading",
+      "label": "二、阅读 (Đọc hiểu)",
+      "parts": [
+        {
+          "key": "r1",
+          "label": "Phần 1 (31–40): Nối câu với câu trả lời phù hợp",
+          "instruction": "Mỗi nhóm 5-6 lựa chọn A–F dùng chung, ghép với câu tương ứng.",
+          "questions": [
+            { "id": 31, "prompt_hanzi": "这条裙子很漂亮，但是我有一条几乎一样的。", "options": [
+              { "key": "A", "hanzi": "那我们还是买别的衣服吧。" }, { "key": "B", "hanzi": "您刚才坐几号桌？我让服务员找一下。" },
+              { "key": "C", "hanzi": "我会在里面加菜和肉，其实挺健康的。" }, { "key": "D", "hanzi": "小矮马，它们个子比较小，可爱极了。" },
+              { "key": "E", "hanzi": "当然。我们先坐公交车，然后换地铁。" }, { "key": "F", "hanzi": "我水平不高，怕影响大家。" }
+            ], "answer": "A" },
+            { "id": 32, "prompt_hanzi": "你为什么不参加后天的篮球比赛？", "options": [
+              { "key": "A", "hanzi": "那我们还是买别的衣服吧。" }, { "key": "B", "hanzi": "您刚才坐几号桌？我让服务员找一下。" },
+              { "key": "C", "hanzi": "我会在里面加菜和肉，其实挺健康的。" }, { "key": "D", "hanzi": "小矮马，它们个子比较小，可爱极了。" },
+              { "key": "E", "hanzi": "当然。我们先坐公交车，然后换地铁。" }, { "key": "F", "hanzi": "我水平不高，怕影响大家。" }
+            ], "answer": "F" },
+            { "id": 33, "prompt_hanzi": "我把一个本子忘在这儿了，是黑色的，大概这么大。", "options": [
+              { "key": "A", "hanzi": "那我们还是买别的衣服吧。" }, { "key": "B", "hanzi": "您刚才坐几号桌？我让服务员找一下。" },
+              { "key": "C", "hanzi": "我会在里面加菜和肉，其实挺健康的。" }, { "key": "D", "hanzi": "小矮马，它们个子比较小，可爱极了。" },
+              { "key": "E", "hanzi": "当然。我们先坐公交车，然后换地铁。" }, { "key": "F", "hanzi": "我水平不高，怕影响大家。" }
+            ], "answer": "B" },
+            { "id": 34, "prompt_hanzi": "你不能每天只吃方便面，会生病的。", "options": [
+              { "key": "A", "hanzi": "那我们还是买别的衣服吧。" }, { "key": "B", "hanzi": "您刚才坐几号桌？我让服务员找一下。" },
+              { "key": "C", "hanzi": "我会在里面加菜和肉，其实挺健康的。" }, { "key": "D", "hanzi": "小矮马，它们个子比较小，可爱极了。" },
+              { "key": "E", "hanzi": "当然。我们先坐公交车，然后换地铁。" }, { "key": "F", "hanzi": "我水平不高，怕影响大家。" }
+            ], "answer": "C" },
+            { "id": 35, "prompt_hanzi": "你喜欢动物园里的哪种动物？", "options": [
+              { "key": "A", "hanzi": "那我们还是买别的衣服吧。" }, { "key": "B", "hanzi": "您刚才坐几号桌？我让服务员找一下。" },
+              { "key": "C", "hanzi": "我会在里面加菜和肉，其实挺健康的。" }, { "key": "D", "hanzi": "小矮马，它们个子比较小，可爱极了。" },
+              { "key": "E", "hanzi": "当然。我们先坐公交车，然后换地铁。" }, { "key": "F", "hanzi": "我水平不高，怕影响大家。" }
+            ], "answer": "D" },
+            { "id": 36, "prompt_hanzi": "没问题，有不明白的问我就行。", "options": [
+              { "key": "A", "hanzi": "您好！我是李冰，是您妻子的同事。" }, { "key": "B", "hanzi": "八元五角。要不要来点儿？" },
+              { "key": "C", "hanzi": "经理怎么不在办公室？" }, { "key": "D", "hanzi": "你到哪儿了？表演快开始了。" }, { "key": "E", "hanzi": "我上节数学课没来，能看看你的笔记吗？明天还你。" }
+            ], "answer": "E" },
+            { "id": 37, "prompt_hanzi": "这位是我爱人张南，他在图书馆上班。", "options": [
+              { "key": "A", "hanzi": "您好！我是李冰，是您妻子的同事。" }, { "key": "B", "hanzi": "八元五角。要不要来点儿？" },
+              { "key": "C", "hanzi": "经理怎么不在办公室？" }, { "key": "D", "hanzi": "你到哪儿了？表演快开始了。" }, { "key": "E", "hanzi": "我上节数学课没来，能看看你的笔记吗？明天还你。" }
+            ], "answer": "A" },
+            { "id": 38, "prompt_hanzi": "他休假了，你有事可以给他发邮件。", "options": [
+              { "key": "A", "hanzi": "您好！我是李冰，是您妻子的同事。" }, { "key": "B", "hanzi": "八元五角。要不要来点儿？" },
+              { "key": "C", "hanzi": "经理怎么不在办公室？" }, { "key": "D", "hanzi": "你到哪儿了？表演快开始了。" }, { "key": "E", "hanzi": "我上节数学课没来，能看看你的笔记吗？明天还你。" }
+            ], "answer": "C" },
+            { "id": 39, "prompt_hanzi": "别急，我已经上电梯了。", "options": [
+              { "key": "A", "hanzi": "您好！我是李冰，是您妻子的同事。" }, { "key": "B", "hanzi": "八元五角。要不要来点儿？" },
+              { "key": "C", "hanzi": "经理怎么不在办公室？" }, { "key": "D", "hanzi": "你到哪儿了？表演快开始了。" }, { "key": "E", "hanzi": "我上节数学课没来，能看看你的笔记吗？明天还你。" }
+            ], "answer": "D" },
+            { "id": 40, "prompt_hanzi": "请问香蕉多少钱一公斤？", "options": [
+              { "key": "A", "hanzi": "您好！我是李冰，是您妻子的同事。" }, { "key": "B", "hanzi": "八元五角。要不要来点儿？" },
+              { "key": "C", "hanzi": "经理怎么不在办公室？" }, { "key": "D", "hanzi": "你到哪儿了？表演快开始了。" }, { "key": "E", "hanzi": "我上节数学课没来，能看看你的笔记吗？明天还你。" }
+            ], "answer": "B" }
+          ]
+        },
+        {
+          "key": "r2",
+          "label": "Phần 2 (41–50): Điền từ thích hợp vào chỗ trống",
+          "instruction": "Mỗi nhóm 6 từ A–F dùng chung, chọn từ phù hợp điền vào chỗ trống.",
+          "questions": [
+            { "id": 41, "prompt_hanzi": "女儿下（ ）要上初中三年级了。", "options": [
+              { "key": "A", "hanzi": "地方" }, { "key": "B", "hanzi": "迟到" }, { "key": "C", "hanzi": "封" }, { "key": "D", "hanzi": "学期" }, { "key": "E", "hanzi": "鞋" }, { "key": "F", "hanzi": "终于" }
+            ], "answer": "D" },
+            { "id": 42, "prompt_hanzi": "那个男孩儿这个月一共（ ）七回了。", "options": [
+              { "key": "A", "hanzi": "地方" }, { "key": "B", "hanzi": "迟到" }, { "key": "C", "hanzi": "封" }, { "key": "D", "hanzi": "学期" }, { "key": "E", "hanzi": "鞋" }, { "key": "F", "hanzi": "终于" }
+            ], "answer": "B" },
+            { "id": 43, "prompt_hanzi": "这儿有一（ ）信，好像是给你的。", "options": [
+              { "key": "A", "hanzi": "地方" }, { "key": "B", "hanzi": "迟到" }, { "key": "C", "hanzi": "封" }, { "key": "D", "hanzi": "学期" }, { "key": "E", "hanzi": "鞋" }, { "key": "F", "hanzi": "终于" }
+            ], "answer": "C" },
+            { "id": 44, "prompt_hanzi": "洗手间（ ）小，放不下那么大的洗衣机。", "options": [
+              { "key": "A", "hanzi": "地方" }, { "key": "B", "hanzi": "迟到" }, { "key": "C", "hanzi": "封" }, { "key": "D", "hanzi": "学期" }, { "key": "E", "hanzi": "鞋" }, { "key": "F", "hanzi": "终于" }
+            ], "answer": "A" },
+            { "id": 45, "prompt_hanzi": "在大人的帮助下，妹妹（ ）学会了用筷子吃饭。", "options": [
+              { "key": "A", "hanzi": "地方" }, { "key": "B", "hanzi": "迟到" }, { "key": "C", "hanzi": "封" }, { "key": "D", "hanzi": "学期" }, { "key": "E", "hanzi": "鞋" }, { "key": "F", "hanzi": "终于" }
+            ], "answer": "F" },
+            { "id": 46, "prompt_hanzi": "A：你的声音怎么变成这样了？ B：我昨天开了一晚上空调，早上起来就（ ）了。", "options": [
+              { "key": "A", "hanzi": "或者" }, { "key": "B", "hanzi": "一块儿" }, { "key": "C", "hanzi": "以上" }, { "key": "D", "hanzi": "护照" }, { "key": "E", "hanzi": "马路" }, { "key": "F", "hanzi": "感冒" }
+            ], "answer": "F" },
+            { "id": 47, "prompt_hanzi": "A：您口渴了吧？要不要喝杯茶（ ）咖啡？ B：不用了，我喝矿泉水就行。", "options": [
+              { "key": "A", "hanzi": "或者" }, { "key": "B", "hanzi": "一块儿" }, { "key": "C", "hanzi": "以上" }, { "key": "D", "hanzi": "护照" }, { "key": "E", "hanzi": "马路" }, { "key": "F", "hanzi": "感冒" }
+            ], "answer": "A" },
+            { "id": 48, "prompt_hanzi": "A：别一边过（ ），一边玩手机，小心路上的车！ B：对不起，我以后不这样了。", "options": [
+              { "key": "A", "hanzi": "或者" }, { "key": "B", "hanzi": "一块儿" }, { "key": "C", "hanzi": "以上" }, { "key": "D", "hanzi": "护照" }, { "key": "E", "hanzi": "马路" }, { "key": "F", "hanzi": "感冒" }
+            ], "answer": "E" },
+            { "id": 49, "prompt_hanzi": "A：等我一下，我去洗个澡，然后跟你们（ ）聊天儿。 B：好，快去吧。", "options": [
+              { "key": "A", "hanzi": "或者" }, { "key": "B", "hanzi": "一块儿" }, { "key": "C", "hanzi": "以上" }, { "key": "D", "hanzi": "护照" }, { "key": "E", "hanzi": "马路" }, { "key": "F", "hanzi": "感冒" }
+            ], "answer": "B" },
+            { "id": 50, "prompt_hanzi": "A：你网球为什么打得这么好？ B：因为我去年一半（ ）的时间都在练习打球。", "options": [
+              { "key": "A", "hanzi": "或者" }, { "key": "B", "hanzi": "一块儿" }, { "key": "C", "hanzi": "以上" }, { "key": "D", "hanzi": "护照" }, { "key": "E", "hanzi": "马路" }, { "key": "F", "hanzi": "感冒" }
+            ], "answer": "C" }
+          ]
+        },
+        {
+          "key": "r3",
+          "label": "Phần 3 (51–60): Đọc đoạn văn, chọn đáp án đúng",
+          "instruction": "Đọc đoạn văn ngắn rồi chọn đáp án đúng cho câu hỏi.",
+          "questions": [
+            { "id": 51, "passage_hanzi": "小海刚来中国生活，除了我以外，没什么认识的人。快要到春节了，我想请他来咱们家过节，一起包饺子、看电视。", "question_hanzi": "小海：", "options": [
+              { "key": "A", "hanzi": "是游客" }, { "key": "B", "hanzi": "打算请客" }, { "key": "C", "hanzi": "来中国不久" }
+            ], "answer": "C" },
+            { "id": 52, "passage_hanzi": "难过的时候，我会选择做一些运动，比如出去跑跑步、骑会儿车。每次不需要锻炼太久，只要让身体动起来，我心里就会觉得舒服很多。", "question_hanzi": "他难过时会怎么做？", "options": [
+              { "key": "A", "hanzi": "笑一笑" }, { "key": "B", "hanzi": "锻炼身体" }, { "key": "C", "hanzi": "喝几瓶饮料" }
+            ], "answer": "B" },
+            { "id": 53, "passage_hanzi": "那个公园非常有名，它有个好听的名字，叫\"城市花园\"，因为里面到处都开着漂亮的花。", "question_hanzi": "那个公园：", "options": [
+              { "key": "A", "hanzi": "在山上" }, { "key": "B", "hanzi": "花特别多" }, { "key": "C", "hanzi": "可以坐船" }
+            ], "answer": "B" },
+            { "id": 54, "passage_hanzi": "爷爷在一个小学旁边开了家饭店，只卖面条儿、鸡腿和羊肉包子，孩子们放学后都会去那儿买吃的。", "question_hanzi": "关于那家饭店，可以知道什么？", "options": [
+              { "key": "A", "hanzi": "没有菜单" }, { "key": "B", "hanzi": "在校园里" }, { "key": "C", "hanzi": "受小学生欢迎" }
+            ], "answer": "C" },
+            { "id": 55, "passage_hanzi": "我把名单发给大家了，请再检查一下自己的姓名、电话、邮箱，如果有问题，请在星期日中午前找我。", "question_hanzi": "他让大家检查：", "options": [
+              { "key": "A", "hanzi": "电话号码" }, { "key": "B", "hanzi": "上衣大小" }, { "key": "C", "hanzi": "银行卡号" }
+            ], "answer": "A" },
+            { "id": 56, "passage_hanzi": "为了让班里的学生看得更清楚，我会用不同颜色的笔在黑板上写字：黄色的是常用的字词和句子，白色的是课文，蓝色的是作业。", "question_hanzi": "他用什么颜色的笔写常用字词？", "options": [
+              { "key": "A", "hanzi": "绿色" }, { "key": "B", "hanzi": "蓝色" }, { "key": "C", "hanzi": "黄色" }
+            ], "answer": "C" },
+            { "id": 57, "passage_hanzi": "兴趣是最好的老师。如果对一件事情很感兴趣，人们一般会花更多时间学习，也更容易坚持。比如我对照相很感兴趣，为了提高自己的水平，我常常去外边拍照，还会在网上学习不同的拍照方法。", "question_hanzi": "根据这段话，感兴趣的事情：", "options": [
+              { "key": "A", "hanzi": "不难坚持" }, { "key": "B", "hanzi": "可能变化" }, { "key": "C", "hanzi": "必须是有用的" }
+            ], "answer": "A" },
+            { "id": 58, "passage_hanzi": "兴趣是最好的老师。如果对一件事情很感兴趣，人们一般会花更多时间学习，也更容易坚持。比如我对照相很感兴趣，为了提高自己的水平，我常常去外边拍照，还会在网上学习不同的拍照方法。", "question_hanzi": "为了提高拍照水平，他：", "options": [
+              { "key": "A", "hanzi": "去大学上课" }, { "key": "B", "hanzi": "常出门拍照" }, { "key": "C", "hanzi": "买不同的相机" }
+            ], "answer": "B" },
+            { "id": 59, "passage_hanzi": "我过去一直不快乐，因为我总是在努力让别人满意，以为这样才能得到大家的关注和喜爱。后来我慢慢懂得了：让自己满意才是最重要的。我开始学会对别人说\"不\"，开始认真地关心和照顾自己。这不但让我感到快乐，而且也让我和家人、朋友的关系越来越近了。", "question_hanzi": "他过去：", "options": [
+              { "key": "A", "hanzi": "非常爱生气" }, { "key": "B", "hanzi": "希望别人满意" }, { "key": "C", "hanzi": "不相信身边的人" }
+            ], "answer": "B" },
+            { "id": 60, "passage_hanzi": "我过去一直不快乐，因为我总是在努力让别人满意，以为这样才能得到大家的关注和喜爱。后来我慢慢懂得了：让自己满意才是最重要的。我开始学会对别人说\"不\"，开始认真地关心和照顾自己。这不但让我感到快乐，而且也让我和家人、朋友的关系越来越近了。", "question_hanzi": "他现在学会了：", "options": [
+              { "key": "A", "hanzi": "关心自己" }, { "key": "B", "hanzi": "照顾老人" }, { "key": "C", "hanzi": "怎样养小孩儿" }
+            ], "answer": "A" }
+          ]
+        }
+      ]
+    }
+  ]
+}
