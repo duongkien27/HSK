@@ -175,19 +175,6 @@
     return (inSubfolder ? "../" : "") + "profile.html";
   }
 
-  function renderStatsButton() {
-    if (document.body.classList.contains("profile-page")) return; // đã ở trang này rồi
-    document.querySelectorAll("#streakBadge").forEach(function (badge) {
-      if (badge.parentElement && badge.parentElement.querySelector(".study-stats-btn")) return;
-      var btn = document.createElement("a");
-      btn.className = "icon-btn study-stats-btn";
-      btn.title = "Trang thống kê cá nhân";
-      btn.textContent = "📊";
-      btn.href = profileHref();
-      badge.insertAdjacentElement("afterend", btn);
-    });
-  }
-
   // ---------- Mục tiêu ôn thi (banner trang chủ) ----------
   function ensureGoalModal() {
     if (document.getElementById("examGoalModal")) return;
@@ -315,7 +302,6 @@
   window.addEventListener("hsk:auth-changed", renderExamBanner);
 
   function init() {
-    renderStatsButton();
     renderExamBanner();
   }
 

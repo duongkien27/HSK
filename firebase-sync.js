@@ -206,6 +206,18 @@ async function syncFromCloud(uid) {
   if (changed) window.location.reload();
 }
 
+// profile.html luôn ở thư mục gốc; các trang bài học nằm trong thư mục con
+// (hsk1/, hsk2/...) nên cần thêm "../" vào đường dẫn.
+function profileHref() {
+  const inSubfolder = /\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//.test(window.location.pathname);
+  return (inSubfolder ? "../" : "") + "profile.html";
+}
+
+// Đóng mọi dropdown avatar đang mở khi bấm ra ngoài.
+document.addEventListener("click", () => {
+  document.querySelectorAll(".auth-dropdown.show").forEach((el) => el.classList.remove("show"));
+});
+
 function renderAuthUI(user) {
   document.querySelectorAll(".auth-slot").forEach((el) => el.remove());
   document.querySelectorAll("#streakBadge").forEach((streakBadge) => {
@@ -219,10 +231,21 @@ function renderAuthUI(user) {
         : `<span class="auth-avatar auth-avatar-fallback">${(user.displayName || user.email || "?").charAt(0).toUpperCase()}</span>`;
       slot.innerHTML = `
         <span class="auth-user" title="${user.displayName || user.email || ""} · Đã đồng bộ dữ liệu học">
-          ${avatarHtml}
-          <button type="button" class="auth-logout" title="Đăng xuất">⎋</button>
+          <button type="button" class="auth-avatar-btn">${avatarHtml}</button>
+          <div class="auth-dropdown">
+            <a class="auth-dropdown-item" href="${profileHref()}">👤 Trang cá nhân</a>
+            <button type="button" class="auth-dropdown-item auth-dropdown-logout">⎋ Đăng xuất</button>
+          </div>
         </span>`;
-      slot.querySelector(".auth-logout").addEventListener("click", () => {
+      slot.querySelector(".auth-avatar-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        const dropdown = slot.querySelector(".auth-dropdown");
+        document.querySelectorAll(".auth-dropdown.show").forEach((el) => {
+          if (el !== dropdown) el.classList.remove("show");
+        });
+        dropdown.classList.toggle("show");
+      });
+      slot.querySelector(".auth-dropdown-logout").addEventListener("click", () => {
         clearSyncedUid();
         signOut(auth);
       });
