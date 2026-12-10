@@ -77,7 +77,7 @@ html, body {
 /* Streak badge */
 .streak-badge {
   display: flex; align-items: center; gap: 5px; flex-shrink: 0;
-  background: rgba(255,255,255,0.22); color: white;
+  color: white;
   padding: 7px 13px; border-radius: 20px; font-weight: 800; font-size: 14px;
 }
 .streak-badge.on-light { background: var(--orange-light); color: var(--orange-dark); }
@@ -579,7 +579,7 @@ html, body {
   font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px;
   white-space: nowrap; flex-shrink: 0;
 }
-.topbar .app-version-badge { background: rgba(255,255,255,0.18); color: #fff; }
+.topbar .app-version-badge { color: #fff; opacity: .85; }
 .streak-row .app-version-badge {
   background: var(--card); color: var(--muted); border: 1px solid var(--line); margin-left: 8px;
 }
