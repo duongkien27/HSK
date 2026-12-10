@@ -99,6 +99,20 @@ function removeLocal(key) {
   try { localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
 }
 
+// JSON.stringify thường (so sánh trực tiếp) phụ thuộc THỨ TỰ KHOÁ trong
+// object — Firestore không đảm bảo trả về map field theo đúng thứ tự khoá
+// như lúc ghi local, nên hai object có nội dung giống hệt nhau vẫn có thể ra
+// chuỗi JSON khác nhau nếu khoá bị sắp xếp lại. Dùng hàm này (sắp xếp khoá
+// trước khi stringify, object; giữ nguyên thứ tự phần tử với mảng) ở MỌI chỗ
+// so sánh "có thay đổi hay không", để tránh báo "đã đổi" giả rồi tải lại
+// trang liên tục (loop) dù dữ liệu thực ra giống hệt nhau.
+function stableStringify(value) {
+  if (value === null || typeof value !== "object") return JSON.stringify(value);
+  if (Array.isArray(value)) return "[" + value.map(stableStringify).join(",") + "]";
+  const keys = Object.keys(value).sort();
+  return "{" + keys.map((k) => JSON.stringify(k) + ":" + stableStringify(value[k])).join(",") + "}";
+}
+
 function collectLocalData() {
   const known = {};
   KNOWN_KEYS.forEach((k) => { known[k] = readLocal(k) || {}; });
@@ -149,7 +163,7 @@ function writeOtherSynced(snap) { writeLocal(OTHER_SYNCED_KEY, snap); }
 // thay đổi cục bộ (mới lưu mục tiêu, mới có kết quả thi thử mới...) chưa kịp
 // đẩy lên, cần được bảo vệ (không cho cloud cũ đè mất) khi pull.
 function isFieldPending(localValue, syncedValue) {
-  return JSON.stringify(localValue) !== JSON.stringify(syncedValue !== undefined ? syncedValue : null);
+  return stableStringify(localValue) !== stableStringify(syncedValue !== undefined ? syncedValue : null);
 }
 
 function clearLocalData() {
@@ -400,13 +414,23 @@ async function syncFromCloud(uid) {
   // local tiếp theo mới kích hoạt.
   if (hasPending) scheduleCloudPush();
 
+  // Thời gian học cộng dồn qua increment() ở server nhiều lần có thể lệch
+  // rất nhỏ so với tổng tính ở client (sai số dấu phẩy động, do giây có
+  // nhiều số thập phân) dù về bản chất là "giống nhau" — làm tròn xuống giây
+  // nguyên khi so sánh để tránh báo "đã đổi" giả chỉ vì lệch 0.000001 giây.
+  function roundStudyTime(map) {
+    const out = {};
+    Object.keys(map || {}).forEach((k) => { out[k] = Math.round((map[k] || 0) * 100) / 100; });
+    return out;
+  }
+
   // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đồng bộ
   // — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
-  const changed = JSON.stringify(after.known) !== JSON.stringify(before.known)
-    || JSON.stringify(after.streak) !== JSON.stringify(before.streak)
-    || JSON.stringify(after.studyTime) !== JSON.stringify(before.studyTime || {})
-    || JSON.stringify(after.examGoal) !== JSON.stringify(before.examGoal || null)
-    || JSON.stringify(after.mockExamResults) !== JSON.stringify(before.mockExamResults || []);
+  const changed = stableStringify(after.known) !== stableStringify(before.known)
+    || stableStringify(after.streak) !== stableStringify(before.streak)
+    || stableStringify(roundStudyTime(after.studyTime)) !== stableStringify(roundStudyTime(before.studyTime || {}))
+    || stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)
+    || stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || []);
   if (changed) window.location.reload();
 }
 
