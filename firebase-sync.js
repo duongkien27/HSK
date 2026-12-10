@@ -1,34 +1,50 @@
-/* Đăng nhập Google + đồng bộ dữ liệu học (từ đã thuộc, streak) lên Firestore.
-   Nếu không đăng nhập, hoặc Firebase không tải được, mọi thứ vẫn hoạt động
-   bình thường qua localStorage như trước — tính năng này chỉ bổ sung, không
-   thay thế. Dùng chung cho mọi trang (trang chọn cấp độ + từng trang HSK1-4).
+/* Đăng nhập Google + đồng bộ dữ liệu học (từ đã thuộc, streak, thời gian học,
+   mục tiêu ôn thi, kết quả thi thử) lên Firestore. Nếu không đăng nhập, hoặc
+   Firebase không tải được, mọi thứ vẫn hoạt động bình thường qua localStorage
+   như trước — tính năng này chỉ bổ sung, không thay thế. Dùng chung cho mọi
+   trang (trang chọn cấp độ + từng trang HSK1-4 + trang cá nhân).
 
-   Không gộp (merge) dữ liệu local với dữ liệu trên Firestore, vì mỗi trình
-   duyệt/thiết bị có thể có dữ liệu khác nhau và việc gộp sẽ cho kết quả khó
-   đoán. Quy tắc đơn giản: tài khoản chưa từng đăng nhập (chưa có document)
-   = coi như người dùng mới, dữ liệu local trên máy này bị bỏ qua, bắt đầu từ
-   rỗng; tài khoản đã có dữ liệu trên Firestore thì đọc thẳng từ đó, GHI ĐÈ
-   toàn bộ lên local (Firestore luôn là nguồn dữ liệu đúng một khi đã đăng
-   nhập). Sau đó, mọi thay đổi local (học thêm từ, streak) được đẩy lên
-   Firestore để lần đăng nhập/thiết bị sau đọc được.
+   NGUYÊN TẮC: mỗi khi vào trang / tải lại trang (đã đăng nhập), LUÔN đọc dữ
+   liệu mới nhất từ Firestore (không còn giới hạn "mỗi tab chỉ pull một lần"
+   như trước) — nếu dữ liệu thực sự khác, tải lại trang để hiển thị đúng bản
+   cloud. localStorage vẫn được dùng làm bộ nhớ đệm cho trải nghiệm offline/
+   chưa đăng nhập và để các trang khác (app.js, streak.js, study-stats.js...)
+   đọc/ghi như bình thường, nhưng KHÔNG còn là nguồn sự thật khi đã đăng nhập:
+   nó chỉ phản ánh lại những gì vừa đọc được từ database, cộng với phần thay
+   đổi cục bộ (mới bấm/vừa học) mà thiết bị này biết là CHƯA kịp đẩy lên.
 
-   Ngoại lệ là THỜI GIAN HỌC: ghi-đè-toàn-bộ (last write wins) vốn không hợp
-   với dữ liệu kiểu "cộng dồn theo thời gian thực" như thế này — hai thiết bị
-   cùng đẩy lên gần nhau, hoặc một thiết bị đẩy chậm (debounce) rồi bị một
-   bản pull cũ hơn ghi đè mất, đều có thể làm mất phút đã học, bất kể vá kiểu
-   gì ở phía client (so sánh/merge) cũng chỉ là chắp vá, không triệt để. Nên
-   thời gian học KHÔNG ghi đè cả object: mỗi thiết bị chỉ đẩy lên phần CHÊNH
-   LỆCH (delta) nó mới ghi nhận được kể từ lần đẩy trước, bằng phép cộng dồn
-   nguyên tử (Firestore increment) ngay tại server — xem STUDY_TIME_SYNCED_KEY,
-   computeStudyTimeDelta, pushNow. Nhờ increment cộng đúng dù nhiều thiết bị
-   ghi đồng thời theo bất kỳ thứ tự nào, không còn khái niệm "ghi sau thắng"
-   nên không thể mất dữ liệu do tranh chấp thời điểm nữa. */
+   Vì luôn pull lại mỗi lần tải trang, ghi-đè-toàn-bộ (last write wins) cho
+   MỌI loại dữ liệu đều nguy hiểm — một thay đổi vừa ghi local (đánh dấu từ,
+   học thêm vài giây, đổi mục tiêu...) mà chưa kịp đẩy lên (debounce), gặp
+   đúng lúc trang bị tải lại, sẽ bị bản cloud cũ đè mất nếu không cẩn thận.
+   Nên MỌI trường dữ liệu đều có cơ chế bảo vệ phần thay đổi cục bộ chưa kịp
+   đồng bộ, theo 2 kiểu tuỳ bản chất dữ liệu:
+
+   1) Từ đã thuộc (known): cộng dồn ở mức TỪNG TỪ bằng field path (dot
+      notation) trên Firestore — đánh dấu/bỏ đánh dấu một từ chỉ gửi đúng
+      field đó (true hoặc deleteField()), không gửi cả object. Nhờ vậy nhiều
+      thiết bị cùng đánh dấu các từ KHÁC NHAU gần như đồng thời vẫn gộp đúng
+      ở server, không ai đè mất thay đổi của ai. Khi pull về, lấy cloud làm
+      nền rồi áp lại phần từ vừa đổi cục bộ mà chưa kịp đẩy (so với
+      KNOWN_SYNCED_KEY — "trạng thái từng từ mà thiết bị này biết chắc đã lên
+      cloud" tính đến lần đồng bộ gần nhất).
+
+   2) Thời gian học (studyTime): cộng dồn bằng Firestore increment() theo
+      từng ngày — xem STUDY_TIME_SYNCED_KEY, computeStudyTimeDelta, pushNow.
+
+   3) streak / examGoal / mockExamResults: đây là các giá trị đơn (không
+      phải tập hợp nhiều phần tử độc lập như known), nên áp dụng kiểu bảo vệ
+      đơn giản hơn — so với OTHER_SYNCED_KEY (ảnh chụp giá trị mà thiết bị
+      này biết chắc đã khớp với cloud): nếu local hiện tại KHÁC ảnh chụp đó
+      nghĩa là có thay đổi cục bộ chưa kịp đẩy lên, giữ nguyên giá trị local
+      khi pull (không cho cloud đè mất) và đẩy lại ngay; nếu local vẫn khớp
+      ảnh chụp (không có gì đang chờ) thì nhận thẳng giá trị mới từ cloud. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
-  getFirestore, doc, getDoc, setDoc, increment
+  getFirestore, doc, getDoc, setDoc, increment, deleteField
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -42,18 +58,30 @@ const firebaseConfig = {
 
 const KNOWN_KEYS = ["hsk1_known_v1", "hsk2_known_v1", "hsk3_known_v1", "hsk4_known_v1", "hsk4b_known_v1"];
 const STREAK_KEY = "hsk_streak_v1";
-// Thời gian học (giây/ngày, do study-stats.js quản lý) — đồng bộ bằng cộng
-// dồn (increment), xem ghi chú ở đầu file.
 const STUDY_TIME_KEY = "hsk_study_time_v1";
 const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
 const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
+
+// Trạng thái từng-từ (theo từng KNOWN_KEYS) mà thiết bị này biết chắc đã
+// khớp với Firestore tính đến lần đồng bộ (pull hoặc push) gần nhất. Dùng để
+// tính từ nào vừa được đánh dấu/bỏ đánh dấu cục bộ mà CHƯA kịp đẩy lên.
+const KNOWN_SYNCED_KEY = "hsk_known_synced_v1";
+// Ảnh chụp streak/examGoal/mockExamResults mà thiết bị này biết chắc đã khớp
+// với Firestore tính đến lần đồng bộ gần nhất — xem ghi chú (3) ở đầu file.
+const OTHER_SYNCED_KEY = "hsk_other_synced_v1";
 // Số giây mỗi ngày mà THIẾT BỊ NÀY đã đẩy lên cloud thành công tính đến nay
 // (không phải tổng cộng dồn trên cloud — đó có thể gồm cả đóng góp từ thiết
-// bị khác). Dùng để tính phần CHÊNH LỆCH cần đẩy thêm mỗi lần: local hiện có
-// trừ đi số đã đẩy. Lưu riêng (không phải STUDY_TIME_KEY), vì STUDY_TIME_KEY
-// dùng để hiển thị (có thể là tổng đã gộp cả cloud), còn key này chỉ theo
-// dõi tiến độ đồng bộ của riêng thiết bị này.
+// bị khác). Dùng để tính phần CHÊNH LỆCH cần đẩy thêm mỗi lần.
 const STUDY_TIME_SYNCED_KEY = "hsk_study_time_synced_v1";
+// UID của tài khoản mà các khoá *_SYNCED_KEY ở trên đang phản ánh. Các cơ chế
+// bảo vệ "giữ local nếu đang pending" ở trên CHỈ an toàn khi so sánh local
+// với baseline của ĐÚNG tài khoản đang đăng nhập, liên tục không đăng xuất ở
+// giữa — nếu không, dữ liệu cũ/rác (học thử lúc chưa đăng nhập, hoặc còn sót
+// từ tài khoản trước đã đăng xuất) sẽ bị hiểu nhầm là "vừa đổi, chưa kịp đẩy"
+// rồi lẫn vào tài khoản hiện tại. Nếu uid khác (đăng nhập lần đầu trên máy
+// này, hoặc đổi sang tài khoản khác), coi như CHƯA từng đồng bộ: bỏ qua mọi
+// bảo vệ, nhận thẳng dữ liệu cloud, rồi mới bắt đầu theo dõi baseline từ đây.
+const SYNCED_FOR_UID_KEY = "hsk_synced_for_uid_v1";
 const PUSH_DELAY_MS = 1500;
 
 const app = initializeApp(firebaseConfig);
@@ -67,37 +95,40 @@ function readLocal(key) {
 function writeLocal(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* storage unavailable */ }
 }
-
 function removeLocal(key) {
   try { localStorage.removeItem(key); } catch (e) { /* storage unavailable */ }
 }
 
 function collectLocalData() {
   const known = {};
-  KNOWN_KEYS.forEach((k) => { const v = readLocal(k); if (v) known[k] = v; });
+  KNOWN_KEYS.forEach((k) => { known[k] = readLocal(k) || {}; });
   return {
     known,
     streak: readLocal(STREAK_KEY),
-    studyTime: readLocal(STUDY_TIME_KEY),
+    studyTime: readLocal(STUDY_TIME_KEY) || {},
     examGoal: readLocal(EXAM_GOAL_KEY),
-    mockExamResults: readLocal(MOCK_EXAM_RESULTS_KEY),
+    mockExamResults: readLocal(MOCK_EXAM_RESULTS_KEY) || [],
   };
 }
 
-// Ghi đè toàn bộ local bằng dữ liệu cloud (không gộp): mỗi known-key không
-// có trên cloud sẽ bị xoá khỏi local, không giữ lại dữ liệu cũ trên máy này.
-//
-// Riêng streak thì CHỈ ghi đè khi cloud có giá trị — không xoá streak local
-// về rỗng khi cloud chưa có (vd. tài khoản mới). Lý do: streak.js (tính năng
-// đếm ngày liên tục, độc lập với phần đăng nhập) luôn tự ghi một giá trị
-// streak mới mỗi khi tải trang. Nếu ở đây xoá streak về rỗng, lần tải trang
-// kế tiếp streak.js lại tạo ra streak mới khác rỗng, rồi lại bị xoá — lặp vô
-// hạn (reload liên tục). Để tránh việc này, streak chỉ "chảy một chiều" từ
-// cloud xuống khi cloud thực sự có số liệu, không bao giờ bị xoá ở đây.
-// Phần giây của mỗi ngày mà local có nhưng thiết bị này CHƯA đẩy lên cloud
-// (local - đã đẩy trước đó), để gửi increment đúng phần còn thiếu — không
-// bao giờ gửi âm (vd. ngày đó cloud/baseline đã có số lớn hơn local do mới
-// kéo về, không có gì cần đẩy thêm).
+// ---------- (1) Từ đã thuộc: delta theo từng từ ----------
+// added: từ có trong "current" nhưng không có trong "baseline" (vừa đánh dấu
+// thuộc, chưa kịp đẩy). removed: từ có trong "baseline" nhưng không còn
+// trong "current" (vừa bỏ đánh dấu, chưa kịp đẩy).
+function computeKnownWordDelta(currentMap, baselineMap) {
+  const cur = currentMap || {};
+  const base = baselineMap || {};
+  const added = [];
+  const removed = [];
+  Object.keys(cur).forEach((w) => { if (cur[w] && !base[w]) added.push(w); });
+  Object.keys(base).forEach((w) => { if (base[w] && !cur[w]) removed.push(w); });
+  return { added, removed };
+}
+
+function readKnownSynced() { return readLocal(KNOWN_SYNCED_KEY) || {}; }
+function writeKnownSynced(map) { writeLocal(KNOWN_SYNCED_KEY, map); }
+
+// ---------- (2) Thời gian học: delta cộng dồn theo ngày ----------
 function computeStudyTimeDelta(localMap, syncedBaseline) {
   const lm = localMap || {};
   const sb = syncedBaseline || {};
@@ -108,23 +139,17 @@ function computeStudyTimeDelta(localMap, syncedBaseline) {
   });
   return delta;
 }
-
 function readSyncedBaseline() { return readLocal(STUDY_TIME_SYNCED_KEY) || {}; }
 function writeSyncedBaseline(map) { writeLocal(STUDY_TIME_SYNCED_KEY, map); }
 
-function applyCloudData(cloud, studyTimeToWrite) {
-  const known = cloud.known || {};
-  KNOWN_KEYS.forEach((k) => {
-    if (known[k]) writeLocal(k, known[k]);
-    else removeLocal(k);
-  });
-  if (cloud.streak) writeLocal(STREAK_KEY, cloud.streak);
-  if (studyTimeToWrite && Object.keys(studyTimeToWrite).length) writeLocal(STUDY_TIME_KEY, studyTimeToWrite);
-  else removeLocal(STUDY_TIME_KEY);
-  if (cloud.examGoal) writeLocal(EXAM_GOAL_KEY, cloud.examGoal);
-  else removeLocal(EXAM_GOAL_KEY);
-  if (cloud.mockExamResults) writeLocal(MOCK_EXAM_RESULTS_KEY, cloud.mockExamResults);
-  else removeLocal(MOCK_EXAM_RESULTS_KEY);
+// ---------- (3) streak/examGoal/mockExamResults: ảnh chụp bảo vệ ----------
+function readOtherSynced() { return readLocal(OTHER_SYNCED_KEY) || {}; }
+function writeOtherSynced(snap) { writeLocal(OTHER_SYNCED_KEY, snap); }
+// true nếu local hiện khác với ảnh chụp đã biết là khớp cloud — tức đang có
+// thay đổi cục bộ (mới lưu mục tiêu, mới có kết quả thi thử mới...) chưa kịp
+// đẩy lên, cần được bảo vệ (không cho cloud cũ đè mất) khi pull.
+function isFieldPending(localValue, syncedValue) {
+  return JSON.stringify(localValue) !== JSON.stringify(syncedValue !== undefined ? syncedValue : null);
 }
 
 function clearLocalData() {
@@ -132,65 +157,94 @@ function clearLocalData() {
   removeLocal(STREAK_KEY);
   removeLocal(STUDY_TIME_KEY);
   removeLocal(STUDY_TIME_SYNCED_KEY);
+  removeLocal(KNOWN_SYNCED_KEY);
+  removeLocal(OTHER_SYNCED_KEY);
   removeLocal(EXAM_GOAL_KEY);
   removeLocal(MOCK_EXAM_RESULTS_KEY);
 }
 
-// Mỗi tab/phiên trình duyệt chỉ tải (và ghi đè local bằng) dữ liệu cloud MỘT
-// LẦN, đánh dấu bằng sessionStorage (không phải localStorage, để mỗi tab độc
-// lập). Lý do: onAuthStateChanged bắn callback đầu tiên ở MỌI lần tải trang
-// (vì currentUser luôn bắt đầu là null ở mỗi trang mới), nên nếu cứ pull-và-
-// ghi-đè ở đó thì MỖI LẦN reload/chuyển trang đều ghi đè local bằng bản cloud
-// — nếu bản cloud chưa kịp nhận thay đổi vừa đánh dấu (còn trong lúc chờ đẩy
-// lên, trễ 1.5s) thì thay đổi đó bị xoá mất ngay khi reload. Dùng cờ theo tab
-// để chỉ pull một lần khi thực sự là lượt đăng nhập mới của tab này; các lần
-// tải trang/reload sau đó trong cùng tab chỉ tiếp tục đẩy thay đổi local lên,
-// không pull-ghi-đè lại nữa.
-const SYNCED_UID_KEY = "hsk_cloud_synced_uid";
-function readSyncedUid() {
-  try { return sessionStorage.getItem(SYNCED_UID_KEY); } catch (e) { return null; }
-}
-function writeSyncedUid(uid) {
-  try { sessionStorage.setItem(SYNCED_UID_KEY, uid); } catch (e) { /* storage unavailable */ }
-}
-function clearSyncedUid() {
-  try { sessionStorage.removeItem(SYNCED_UID_KEY); } catch (e) { /* storage unavailable */ }
+// Reset mọi baseline đồng bộ (không đụng tới dữ liệu đang hiển thị) — gọi khi
+// đổi/đăng xuất tài khoản, để lần đăng nhập kế tiếp (tài khoản khác, hoặc
+// cùng tài khoản nhưng sau khi đã đăng xuất) được coi là "chưa từng đồng bộ"
+// và không bảo vệ nhầm dữ liệu cũ còn sót lại trên máy.
+function resetSyncBaselines() {
+  removeLocal(KNOWN_SYNCED_KEY);
+  removeLocal(STUDY_TIME_SYNCED_KEY);
+  removeLocal(OTHER_SYNCED_KEY);
+  removeLocal(SYNCED_FOR_UID_KEY);
 }
 
 let currentUser = null;
 let pushTimer = null;
-// true trong lúc đang GHI dữ liệu kéo về từ cloud xuống local (applyCloudData/
-// clearLocalData). Khi đó các lệnh ghi local không được coi là "người dùng vừa
-// thay đổi" nên không được lên lịch đẩy ngược lên cloud — nếu không, một tab
-// vừa mở (đang kéo về bản cloud CŨ, vd. do tab khác chưa kịp đẩy mark mới lên)
-// sẽ vô tình đẩy ngược bản cũ đó lên, đè mất thay đổi mới của tab khác.
+// true trong lúc đang GHI dữ liệu kéo về từ cloud xuống local. Khi đó các
+// lệnh ghi local không được coi là "người dùng vừa thay đổi" nên không được
+// lên lịch đẩy ngược lên cloud ngay (pushNow tự tính delta đúng ở lần gọi kế
+// tiếp dựa trên baseline, không cần lệnh ghi nào kích hoạt riêng ở đây).
 let applyingFromCloud = false;
 
 function pushNow() {
   if (!currentUser) return;
   const local = collectLocalData();
-  const baseline = readSyncedBaseline();
-  const delta = computeStudyTimeDelta(local.studyTime, baseline);
-  const payload = {
-    known: local.known,
-    streak: local.streak,
-    examGoal: local.examGoal,
-    mockExamResults: local.mockExamResults,
-    updatedAt: Date.now(),
-  };
-  // Thời gian học: chỉ gửi phần CHÊNH LỆCH từng ngày bằng increment (cộng
-  // dồn nguyên tử ở server), không gửi cả object — xem ghi chú đầu file.
-  Object.keys(delta).forEach((day) => {
-    payload[`studyTime.${day}`] = increment(delta[day]);
+  const knownSynced = readKnownSynced();
+  const studyBaseline = readSyncedBaseline();
+  const otherSynced = readOtherSynced();
+  const studyDelta = computeStudyTimeDelta(local.studyTime, studyBaseline);
+
+  const payload = { updatedAt: Date.now() };
+  let hasAnyChange = false;
+
+  // (1) Từ đã thuộc: gửi field path riêng từng từ vừa đổi.
+  const knownDeltas = {}; // levelKey -> {added, removed}
+  KNOWN_KEYS.forEach((levelKey) => {
+    const d = computeKnownWordDelta(local.known[levelKey], knownSynced[levelKey]);
+    if (d.added.length || d.removed.length) {
+      knownDeltas[levelKey] = d;
+      hasAnyChange = true;
+      d.added.forEach((w) => { payload[`known.${levelKey}.${w}`] = true; });
+      d.removed.forEach((w) => { payload[`known.${levelKey}.${w}`] = deleteField(); });
+    }
   });
+
+  // (2) Thời gian học: increment theo ngày.
+  Object.keys(studyDelta).forEach((day) => {
+    payload[`studyTime.${day}`] = increment(studyDelta[day]);
+    hasAnyChange = true;
+  });
+
+  // (3) streak/examGoal/mockExamResults: chỉ gửi field nào đang pending.
+  const otherFields = { streak: local.streak, examGoal: local.examGoal, mockExamResults: local.mockExamResults };
+  const pendingOtherFields = [];
+  Object.keys(otherFields).forEach((field) => {
+    if (isFieldPending(otherFields[field], otherSynced[field])) {
+      payload[field] = otherFields[field];
+      pendingOtherFields.push(field);
+      hasAnyChange = true;
+    }
+  });
+
+  if (!hasAnyChange) return;
+
   setDoc(doc(db, "users", currentUser.uid), payload, { merge: true })
     .then(() => {
-      if (Object.keys(delta).length === 0) return;
-      const newBaseline = readSyncedBaseline();
-      Object.keys(delta).forEach((day) => {
-        newBaseline[day] = (local.studyTime[day] || 0);
-      });
-      writeSyncedBaseline(newBaseline);
+      if (Object.keys(knownDeltas).length) {
+        const newKnownSynced = readKnownSynced();
+        Object.keys(knownDeltas).forEach((levelKey) => {
+          newKnownSynced[levelKey] = local.known[levelKey];
+        });
+        writeKnownSynced(newKnownSynced);
+      }
+      if (Object.keys(studyDelta).length) {
+        const newStudyBaseline = readSyncedBaseline();
+        Object.keys(studyDelta).forEach((day) => {
+          newStudyBaseline[day] = (local.studyTime[day] || 0);
+        });
+        writeSyncedBaseline(newStudyBaseline);
+      }
+      if (pendingOtherFields.length) {
+        const newOtherSynced = readOtherSynced();
+        pendingOtherFields.forEach((field) => { newOtherSynced[field] = otherFields[field]; });
+        writeOtherSynced(newOtherSynced);
+      }
     })
     .catch((e) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e));
 }
@@ -224,6 +278,8 @@ localStorage.setItem = function (key, value) {
   }
 };
 
+// LUÔN đọc lại từ Firestore mỗi khi gọi (không còn giới hạn một lần mỗi
+// tab) — gọi mỗi lần tải trang khi đã đăng nhập, xem onAuthStateChanged.
 async function syncFromCloud(uid) {
   const ref = doc(db, "users", uid);
   let snap;
@@ -236,44 +292,93 @@ async function syncFromCloud(uid) {
 
   const before = collectLocalData();
   let after;
+  let hasPending = false;
+
+  // Baseline *_SYNCED_KEY chỉ đáng tin nếu chúng được ghi khi đăng nhập ĐÚNG
+  // tài khoản này, liên tục (không có lượt đăng xuất/đổi tài khoản ở giữa).
+  // Nếu khác, coi như chưa từng đồng bộ — bỏ mọi bảo vệ pending, nhận thẳng
+  // cloud (như hành vi gốc), tránh lẫn dữ liệu cũ/rác vào tài khoản.
+  let syncedForUid = null;
+  try { syncedForUid = localStorage.getItem(SYNCED_FOR_UID_KEY); } catch (e) { /* storage unavailable */ }
+  const isFreshDeviceForThisAccount = syncedForUid !== uid;
+  if (isFreshDeviceForThisAccount) resetSyncBaselines();
 
   applyingFromCloud = true;
   try {
     if (snap.exists()) {
-      // Tài khoản đã có dữ liệu: Firestore là nguồn đúng cho known/streak/
-      // examGoal/mockExamResults, ghi đè hoàn toàn local như cũ.
-      //
-      // Riêng thời gian học: cloud.studyTime là tổng đã cộng dồn từ MỌI thiết
-      // bị (qua increment) nên luôn đúng và không bao giờ ghi đè trực tiếp lên
-      // local theo nghĩa "mất" — nhưng thiết bị này có thể đang có một phần
-      // CHƯA kịp đẩy lên (đang học dở, hoặc vừa ghi local mà debounce chưa
-      // chạy). Phần đó không nằm trong snapshot cloud vừa tải, nên hiển thị =
-      // cloud + phần-đang-chờ-đẩy đó (pendingDelta), rồi coi cloud là baseline
-      // mới (phần pending vẫn còn "chờ đẩy" y như cũ, sẽ tự gửi tiếp ở lần
-      // push kế tiếp, không đẩy trùng).
       const cloud = snap.data();
-      const cloudStudyTime = cloud.studyTime || {};
-      const pendingDelta = computeStudyTimeDelta(before.studyTime, readSyncedBaseline());
-      const displayStudyTime = {};
-      Object.keys(cloudStudyTime).forEach((k) => { displayStudyTime[k] = cloudStudyTime[k]; });
-      Object.keys(pendingDelta).forEach((k) => {
-        displayStudyTime[k] = (displayStudyTime[k] || 0) + pendingDelta[k];
+
+      // (1) Từ đã thuộc: cloud là nền, áp lại phần vừa đổi cục bộ chưa kịp đẩy
+      // (bỏ qua nếu isFreshDeviceForThisAccount — xem ghi chú trên).
+      const knownSynced = readKnownSynced();
+      const cloudKnown = cloud.known || {};
+      const displayKnown = {};
+      const newKnownSynced = {};
+      KNOWN_KEYS.forEach((levelKey) => {
+        const cloudMap = cloudKnown[levelKey] || {};
+        const d = isFreshDeviceForThisAccount
+          ? { added: [], removed: [] }
+          : computeKnownWordDelta(before.known[levelKey], knownSynced[levelKey]);
+        const display = Object.assign({}, cloudMap);
+        d.added.forEach((w) => { display[w] = true; });
+        d.removed.forEach((w) => { delete display[w]; });
+        displayKnown[levelKey] = display;
+        newKnownSynced[levelKey] = cloudMap;
+        if (d.added.length || d.removed.length) hasPending = true;
       });
-      applyCloudData(cloud, displayStudyTime);
+      writeKnownSynced(newKnownSynced);
+      KNOWN_KEYS.forEach((levelKey) => {
+        if (Object.keys(displayKnown[levelKey]).length) writeLocal(levelKey, displayKnown[levelKey]);
+        else removeLocal(levelKey);
+      });
+
+      // (2) Thời gian học: cloud (tổng mọi thiết bị) + phần đang chờ đẩy.
+      const cloudStudyTime = cloud.studyTime || {};
+      const pendingStudyDelta = isFreshDeviceForThisAccount
+        ? {}
+        : computeStudyTimeDelta(before.studyTime, readSyncedBaseline());
+      const displayStudyTime = Object.assign({}, cloudStudyTime);
+      Object.keys(pendingStudyDelta).forEach((k) => {
+        displayStudyTime[k] = (displayStudyTime[k] || 0) + pendingStudyDelta[k];
+      });
+      if (Object.keys(displayStudyTime).length) writeLocal(STUDY_TIME_KEY, displayStudyTime);
+      else removeLocal(STUDY_TIME_KEY);
       writeSyncedBaseline(cloudStudyTime);
-      // streak chỉ thực sự đổi trên local nếu cloud có giá trị (xem applyCloudData);
-      // nếu không, local vẫn giữ nguyên như trước khi đồng bộ — phản ánh đúng
-      // điều đó ở đây để không báo "thay đổi" giả và gây tải lại vô ích/lặp lại.
+      if (Object.keys(pendingStudyDelta).length) hasPending = true;
+
+      // (3) streak/examGoal/mockExamResults: giữ local nếu đang pending, nếu
+      // không thì nhận thẳng từ cloud.
+      const otherSynced = readOtherSynced();
+      const cloudOther = { streak: cloud.streak || null, examGoal: cloud.examGoal || null, mockExamResults: cloud.mockExamResults || [] };
+      const displayOther = {};
+      const newOtherSynced = Object.assign({}, otherSynced);
+      Object.keys(cloudOther).forEach((field) => {
+        const pending = !isFreshDeviceForThisAccount && isFieldPending(before[field], otherSynced[field]);
+        if (pending) {
+          displayOther[field] = before[field];
+          hasPending = true;
+        } else {
+          displayOther[field] = cloudOther[field];
+          newOtherSynced[field] = cloudOther[field];
+        }
+      });
+      writeOtherSynced(newOtherSynced);
+      if (displayOther.streak) writeLocal(STREAK_KEY, displayOther.streak);
+      // streak chỉ "chảy một chiều": không xoá về rỗng khi chưa có giá trị
+      // nào (tài khoản mới chẳng hạn) — streak.js tự ghi giá trị mới mỗi lần
+      // tải trang, xoá ở đây sẽ gây ghi/xoá lặp vô hạn.
+      if (displayOther.examGoal) writeLocal(EXAM_GOAL_KEY, displayOther.examGoal);
+      else removeLocal(EXAM_GOAL_KEY);
+      if (displayOther.mockExamResults && displayOther.mockExamResults.length) writeLocal(MOCK_EXAM_RESULTS_KEY, displayOther.mockExamResults);
+      else removeLocal(MOCK_EXAM_RESULTS_KEY);
+
       after = {
-        known: cloud.known || {},
-        streak: cloud.streak || before.streak,
+        known: displayKnown,
+        streak: displayOther.streak || before.streak,
         studyTime: displayStudyTime,
-        examGoal: cloud.examGoal || null,
-        mockExamResults: cloud.mockExamResults || [],
+        examGoal: displayOther.examGoal,
+        mockExamResults: displayOther.mockExamResults,
       };
-      // Vẫn còn phần chưa đẩy (pendingDelta) sau khi đổi baseline — lên lịch
-      // đẩy nốt luôn, đừng chờ tới lần ghi local tiếp theo mới kích hoạt.
-      if (Object.keys(pendingDelta).length > 0) scheduleCloudPush();
     } else {
       // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
       // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
@@ -289,12 +394,14 @@ async function syncFromCloud(uid) {
     applyingFromCloud = false;
   }
 
-  // Đánh dấu tab này đã pull xong cho tài khoản này — các lần tải trang sau
-  // trong cùng tab sẽ không pull-ghi-đè lại nữa (xem giải thích ở SYNCED_UID_KEY).
-  writeSyncedUid(uid);
+  try { localStorage.setItem(SYNCED_FOR_UID_KEY, uid); } catch (e) { /* storage unavailable */ }
 
-  // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đăng
-  // nhập — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
+  // Còn phần đang chờ đẩy sau khi đồng bộ — đẩy nốt luôn, không chờ lần ghi
+  // local tiếp theo mới kích hoạt.
+  if (hasPending) scheduleCloudPush();
+
+  // Chỉ tải lại trang khi dữ liệu thực sự thay đổi so với trước khi đồng bộ
+  // — tránh tải lại vô ích (hoặc lặp vô hạn) khi dữ liệu đã khớp sẵn.
   const changed = JSON.stringify(after.known) !== JSON.stringify(before.known)
     || JSON.stringify(after.streak) !== JSON.stringify(before.streak)
     || JSON.stringify(after.studyTime) !== JSON.stringify(before.studyTime || {})
@@ -343,7 +450,7 @@ function renderAuthUI(user) {
         dropdown.classList.toggle("show");
       });
       slot.querySelector(".auth-dropdown-logout").addEventListener("click", () => {
-        clearSyncedUid();
+        resetSyncBaselines();
         signOut(auth);
       });
     } else {
@@ -364,7 +471,7 @@ onAuthStateChanged(auth, (user) => {
   renderAuthUI(user);
   window.__hskAuthUser = user;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
-  if (user && readSyncedUid() !== user.uid) {
-    syncFromCloud(user.uid);
-  }
+  // Luôn đọc lại database mỗi lần tải trang khi đã đăng nhập (không còn giới
+  // hạn một lần mỗi tab) — xem ghi chú đầu file.
+  if (user) syncFromCloud(user.uid);
 });
