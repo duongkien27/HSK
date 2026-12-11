@@ -44,7 +44,8 @@ import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
-  getFirestore, doc, getDoc, setDoc, updateDoc, increment, deleteField
+  getFirestore, doc, getDoc, setDoc, updateDoc, increment, deleteField,
+  collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -648,3 +649,168 @@ onAuthStateChanged(auth, (user) => {
     markReady();
   }
 });
+
+/* ===== Báo lỗi / Góp ý — bình luận công khai lưu thẳng vào Firestore
+   (collection "feedback"), thay cho Google Form nhúng iframe trước đây. Ai
+   cũng xem được danh sách (kể cả chưa đăng nhập), chỉ cần đăng nhập mới gửi
+   được. Hiện dưới dạng 1 nút tròn/pill góc dưới bên phải, bấm vào mở ra 1
+   box chat nhỏ (đóng/mở được) — xuất hiện trên MỌI trang (tiêm bằng JS ở
+   đây, không cần markup riêng từng trang). Vì bình luận công khai, email
+   luôn được ẩn bớt trước khi hiện ra (vd duongkien.hust@gmail.com ->
+   duon**********@gmail.com), không hiện tên thật/ảnh đại diện Google. */
+function maskEmail(email) {
+  if (!email) return "Ẩn danh";
+  const at = email.indexOf("@");
+  if (at <= 0) return email;
+  const local = email.slice(0, at);
+  const domain = email.slice(at);
+  const visible = Math.min(4, Math.max(1, local.length - 1));
+  return local.slice(0, visible) + "*".repeat(Math.max(0, local.length - visible)) + domain;
+}
+
+function escapeHtmlFb(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function feedbackTimeAgo(date) {
+  if (!date) return "";
+  const diffSec = Math.floor((Date.now() - date.getTime()) / 1000);
+  if (diffSec < 60) return "vừa xong";
+  const diffMin = Math.floor(diffSec / 60);
+  if (diffMin < 60) return diffMin + " phút trước";
+  const diffHour = Math.floor(diffMin / 60);
+  if (diffHour < 24) return diffHour + " giờ trước";
+  const diffDay = Math.floor(diffHour / 24);
+  if (diffDay < 30) return diffDay + " ngày trước";
+  return date.toLocaleDateString("vi-VN");
+}
+
+let feedbackUnsub = null;
+
+function renderFeedbackList(docs) {
+  const list = document.getElementById("feedbackList");
+  if (!list) return;
+  if (!docs.length) {
+    list.innerHTML = '<div class="feedback-empty">Chưa có bình luận nào. Hãy là người đầu tiên góp ý!</div>';
+    return;
+  }
+  list.innerHTML = docs.map((d) => {
+    const data = d.data();
+    const when = data.createdAt && data.createdAt.toDate ? feedbackTimeAgo(data.createdAt.toDate()) : "";
+    const label = maskEmail(data.email || "");
+    return (
+      '<div class="feedback-item">' +
+        '<div class="feedback-item-head"><span class="feedback-item-name">' + escapeHtmlFb(label) + '</span><span class="feedback-item-time">' + when + "</span></div>" +
+        '<div class="feedback-item-text">' + escapeHtmlFb(data.text || "") + "</div>" +
+      "</div>"
+    );
+  }).join("");
+  list.scrollTop = list.scrollHeight;
+}
+
+function renderFeedbackCompose() {
+  const compose = document.getElementById("feedbackCompose");
+  if (!compose) return;
+  if (currentUser) {
+    compose.innerHTML =
+      '<textarea id="feedbackInput" placeholder="Mô tả lỗi hoặc góp ý của bạn…" rows="2" maxlength="1000"></textarea>' +
+      '<button type="button" class="feedback-send-btn" id="feedbackSend">Gửi</button>';
+    const input = compose.querySelector("#feedbackInput");
+    const send = compose.querySelector("#feedbackSend");
+    function doSend() {
+      const text = input.value.trim();
+      if (!text) return;
+      send.disabled = true;
+      addDoc(collection(db, "feedback"), {
+        text: text.slice(0, 1000),
+        uid: currentUser.uid,
+        email: currentUser.email || "",
+        page: location.pathname,
+        createdAt: serverTimestamp(),
+      }).then(() => {
+        input.value = "";
+      }).catch((e) => {
+        console.warn("Gửi phản hồi thất bại:", e);
+        alert("Gửi không thành công, thử lại sau.");
+      }).finally(() => {
+        send.disabled = false;
+        input.focus();
+      });
+    }
+    send.addEventListener("click", doSend);
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        doSend();
+      }
+    });
+  } else {
+    compose.innerHTML =
+      '<div class="feedback-login-prompt">' +
+        "<span>Đăng nhập để gửi bình luận</span>" +
+        '<button type="button" class="feedback-login-btn" id="feedbackLoginBtn">Đăng nhập với Google</button>' +
+      "</div>";
+    compose.querySelector("#feedbackLoginBtn").addEventListener("click", () => {
+      signInWithPopup(auth, provider).catch((e) => console.warn("Đăng nhập Google thất bại:", e));
+    });
+  }
+}
+
+function ensureFeedbackWidget() {
+  if (document.getElementById("feedbackFab")) return;
+
+  const fab = document.createElement("button");
+  fab.type = "button";
+  fab.className = "feedback-fab";
+  fab.id = "feedbackFab";
+  fab.innerHTML =
+    '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 4V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>' +
+    "<span>Góp ý</span>";
+
+  const panel = document.createElement("div");
+  panel.className = "feedback-panel";
+  panel.id = "feedbackPanel";
+  panel.innerHTML =
+    '<div class="feedback-panel-header"><span>Báo lỗi / Góp ý</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
+    '<div class="feedback-list" id="feedbackList"><div class="feedback-empty">Đang tải…</div></div>' +
+    '<div class="feedback-compose" id="feedbackCompose"></div>';
+
+  document.body.appendChild(fab);
+  document.body.appendChild(panel);
+
+  renderFeedbackCompose();
+
+  function openPanel() {
+    panel.classList.add("show");
+    fab.classList.add("active");
+    if (!feedbackUnsub) {
+      const q = query(collection(db, "feedback"), orderBy("createdAt", "desc"), limit(50));
+      feedbackUnsub = onSnapshot(
+        q,
+        (snap) => renderFeedbackList([...snap.docs].reverse()),
+        (err) => {
+          console.warn("Không tải được danh sách phản hồi:", err);
+          const list = document.getElementById("feedbackList");
+          if (list) list.innerHTML = '<div class="feedback-empty">Không tải được. Thử lại sau.</div>';
+        }
+      );
+    }
+  }
+  function closePanel() {
+    panel.classList.remove("show");
+    fab.classList.remove("active");
+  }
+  fab.addEventListener("click", () => {
+    if (panel.classList.contains("show")) closePanel();
+    else openPanel();
+  });
+  panel.querySelector("#feedbackPanelClose").addEventListener("click", closePanel);
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", ensureFeedbackWidget);
+} else {
+  ensureFeedbackWidget();
+}
+
+window.addEventListener("hsk:auth-changed", renderFeedbackCompose);

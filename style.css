@@ -531,17 +531,66 @@ html, body {
   overscroll-behavior: contain;
 }
 .modal-overlay.show { display: flex; }
-.modal.feedback-modal {
-  background: var(--bg); border-radius: 14px; width: 100%; max-width: 640px;
-  padding: 16px; display: flex; flex-direction: column; gap: 10px;
-  max-height: 85vh; max-height: 85dvh; overflow-y: auto;
+/* Báo lỗi / Góp ý — nút pill + box chat nhỏ góc dưới bên phải, đọc/ghi
+   trực tiếp Firestore (collection "feedback"), thay cho Google Form nhúng
+   iframe trước đây. Tiêm bằng JS (firebase-sync.js) nên xuất hiện ở MỌI
+   trang, không cần markup riêng. */
+.feedback-fab {
+  position: fixed; right: 18px; bottom: 18px; z-index: 55;
+  display: inline-flex; align-items: center; gap: 7px;
+  background: linear-gradient(135deg, var(--orange) 0%, var(--accent2) 100%);
+  color: #fff; border: none; border-radius: 999px; padding: 11px 18px;
+  font-size: 13.5px; font-weight: 800; cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
 }
-.modal.feedback-modal .flashcard-header { position: sticky; top: 0; background: var(--bg); z-index: 1; }
-.feedback-iframe-wrap {
-  width: 100%; height: min(65vh, 640px); height: min(65dvh, 640px);
-  border-radius: 9px; overflow: hidden; background: var(--card); flex-shrink: 0;
+.feedback-fab:hover { filter: brightness(1.05); }
+.feedback-fab.active { box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.feedback-panel {
+  position: fixed; right: 18px; bottom: 78px; z-index: 56;
+  width: 320px; max-width: calc(100vw - 24px);
+  height: 420px; max-height: calc(100vh - 160px);
+  background: var(--card); border-radius: 14px; border: 1px solid var(--line);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.22);
+  display: none; flex-direction: column; overflow: hidden;
 }
-.feedback-iframe-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
+.feedback-panel.show { display: flex; }
+.feedback-panel-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 14px; background: linear-gradient(135deg, var(--orange) 0%, var(--accent2) 100%);
+  color: #fff; font-weight: 800; font-size: 14px; flex-shrink: 0;
+}
+.feedback-panel-header .icon-btn { width: 28px; height: 28px; font-size: 13px; }
+.feedback-list { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+.feedback-empty { color: var(--muted); font-size: 13px; text-align: center; padding: 20px 10px; }
+.feedback-item-head { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.feedback-item-name { font-weight: 700; font-size: 12px; color: var(--muted); }
+.feedback-item-time { font-size: 11px; color: var(--muted); }
+.feedback-item-text { font-size: 13.5px; color: var(--ink); white-space: pre-wrap; word-break: break-word; margin-top: 2px; }
+.feedback-compose { border-top: 1px solid var(--line); padding: 10px; display: flex; gap: 8px; flex-shrink: 0; }
+.feedback-compose textarea {
+  flex: 1; resize: none; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px;
+  font-family: inherit; font-size: 16px; color: var(--ink); background: var(--bg); outline: none;
+}
+.feedback-send-btn {
+  background: var(--orange); color: #fff; border: none; border-radius: 8px; padding: 0 16px;
+  font-weight: 700; font-size: 13.5px; cursor: pointer; flex-shrink: 0;
+}
+.feedback-send-btn:hover { background: var(--orange-dark); }
+.feedback-send-btn:disabled { opacity: 0.6; cursor: default; }
+.feedback-login-prompt {
+  display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%;
+  padding: 6px 0; font-size: 12.5px; color: var(--muted); text-align: center;
+}
+.feedback-login-btn {
+  background: var(--orange); color: #fff; border: none; border-radius: 8px; padding: 8px 16px;
+  font-weight: 700; font-size: 13px; cursor: pointer;
+}
+.feedback-login-btn:hover { background: var(--orange-dark); }
+@media (max-width: 480px) {
+  .feedback-panel { right: 10px; left: 10px; width: auto; bottom: 74px; height: 60vh; }
+  .feedback-fab span { display: none; }
+  .feedback-fab { padding: 12px; }
+}
 .modal.flashcard-modal {
   background: var(--bg); border-radius: 14px; width: 100%; max-width: 480px;
   padding: 16px; display: flex; flex-direction: column; gap: 14px;

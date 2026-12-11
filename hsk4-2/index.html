@@ -26,8 +26,8 @@
 <meta name="twitter:description" content="Ôn tập đầy đủ 10 bài HSK4下 theo giáo trình 新HSK教程4下 (chuẩn 3.0, bản tiếng Việt): từ vựng, ngữ pháp, bài khóa, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
 <meta name="twitter:image" content="https://qiuhonghsk.web.app/assets/covers/hsk4-2-cover.jpg">
 <link rel="icon" type="image/png" href="../assets/icons/favicon-root.png">
-<link rel="stylesheet" href="../style.css?v=1.1.26">
-<link rel="stylesheet" href="theme.css?v=1.1.26">
+<link rel="stylesheet" href="../style.css?v=1.1.27">
+<link rel="stylesheet" href="theme.css?v=1.1.27">
 </head>
 <body>
 
@@ -64,7 +64,6 @@
         <a href="#/vocab-all" class="nav-item" data-route="vocab-all">Tạo vở tập viết</a>
         <a href="#/flashcard" class="nav-item" data-route="flashcard">Flashcard ôn tập</a>
         <a href="#/mock-exam" class="nav-item" data-route="mock-exam">Đề thi thử chính thức</a>
-        <a href="#" class="nav-item" id="feedbackBtn" onclick="event.preventDefault(); document.getElementById('feedbackModal').classList.add('show')">Báo lỗi / Góp ý</a>
       </div>
       <div class="sidebar-section">
         <div class="sidebar-label">10 Bài học</div>
@@ -174,22 +173,11 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="../app.js?v=1.1.26"></script>
-<script src="../streak.js?v=1.1.26"></script>
-<script src="../domain-notice.js?v=1.1.26"></script>
-<script src="../study-stats.js?v=1.1.26"></script>
-<script type="module" src="../firebase-sync.js?v=1.1.26"></script>
-<div class="modal-overlay" id="feedbackModal" onclick="if(event.target===this) this.classList.remove('show')">
-  <div class="modal feedback-modal">
-    <div class="flashcard-header">
-      <span>Báo lỗi / Góp ý</span>
-      <button type="button" class="icon-btn" onclick="document.getElementById('feedbackModal').classList.remove('show')">✕</button>
-    </div>
-    <div class="feedback-iframe-wrap">
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScXpHIHSPcITQ3qIiOJQ31ERxFsAi-s9YZthizKAB-8DA4FOQ/viewform?embedded=true" loading="lazy">Đang tải…</iframe>
-    </div>
-  </div>
-</div>
+<script src="../app.js?v=1.1.27"></script>
+<script src="../streak.js?v=1.1.27"></script>
+<script src="../domain-notice.js?v=1.1.27"></script>
+<script src="../study-stats.js?v=1.1.27"></script>
+<script type="module" src="../firebase-sync.js?v=1.1.27"></script>
 
 </body>
 </html>
