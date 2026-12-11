@@ -565,6 +565,9 @@ document.addEventListener("click", () => {
 
 function renderAuthUI(user) {
   document.querySelectorAll(".auth-slot").forEach((el) => el.remove());
+  // .auth-dropdown không còn nằm bên trong .auth-slot (xem lý do bên dưới),
+  // nên phải dọn riêng ở đây để tránh để lại bản cũ mỗi lần renderAuthUI chạy lại.
+  document.querySelectorAll(".auth-dropdown").forEach((el) => el.remove());
   document.querySelectorAll("#streakBadge").forEach((streakBadge) => {
     const host = streakBadge.parentElement;
     if (!host) return;
@@ -577,23 +580,30 @@ function renderAuthUI(user) {
       slot.innerHTML = `
         <span class="auth-user" title="${user.displayName || user.email || ""} · Đã đồng bộ dữ liệu học">
           <button type="button" class="auth-avatar-btn">${avatarHtml}</button>
-          <div class="auth-dropdown">
-            <a class="auth-dropdown-item" href="${profileHref()}"><svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><circle cx="12" cy="8" r="4" opacity="0.4"/><path d="M4 20.5C4 16.9 7.58 14 12 14s8 2.9 8 6.5V21H4Z"/></svg> Trang cá nhân</a>
-            <button type="button" class="auth-dropdown-item auth-dropdown-logout">⎋ Đăng xuất</button>
-          </div>
         </span>`;
+      const dropdown = document.createElement("div");
+      dropdown.className = "auth-dropdown";
+      dropdown.innerHTML = `
+        <a class="auth-dropdown-item" href="${profileHref()}"><svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><circle cx="12" cy="8" r="4" opacity="0.4"/><path d="M4 20.5C4 16.9 7.58 14 12 14s8 2.9 8 6.5V21H4Z"/></svg> Trang cá nhân</a>
+        <button type="button" class="auth-dropdown-item auth-dropdown-logout">⎋ Đăng xuất</button>`;
       slot.querySelector(".auth-avatar-btn").addEventListener("click", (e) => {
         e.stopPropagation();
-        const dropdown = slot.querySelector(".auth-dropdown");
         document.querySelectorAll(".auth-dropdown.show").forEach((el) => {
           if (el !== dropdown) el.classList.remove("show");
         });
         dropdown.classList.toggle("show");
       });
-      slot.querySelector(".auth-dropdown-logout").addEventListener("click", () => {
+      dropdown.querySelector(".auth-dropdown-logout").addEventListener("click", () => {
         resetSyncBaselines();
         signOut(auth);
       });
+      // .auth-dropdown vốn định vị position:absolute theo .topbar (ancestor
+      // position:relative gần nhất), không phải theo .auth-slot — nên gắn nó
+      // là con trực tiếp của .topbar (thay vì nằm trong .auth-slot/topbar-right)
+      // không đổi vị trí hiển thị, nhưng thoát khỏi overflow:hidden của
+      // topbar-right (vốn dùng để cắt gọn nội dung quá dài, không tràn sang
+      // cột giữa) — nếu không, dropdown cũng bị cắt mất, không hiện ra được.
+      (host.closest(".topbar") || host).appendChild(dropdown);
     } else {
       // Trang chủ vẫn hiện nút chữ "Đăng nhập" đầy đủ (đủ chỗ, rõ ràng cho
       // người mới); các trang khác (HSK1-4, trang cá nhân) thu gọn thành

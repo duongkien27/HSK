@@ -865,8 +865,7 @@ html, body {
   .exam-results-row { grid-template-columns: 1fr 1fr; row-gap: 2px; }
 }
 
-.profile-topbar .streak-badge { margin-left: auto; }
-.profile-topbar-back { color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700; margin-right: 10px; flex-shrink: 0; }
+.profile-topbar-back { color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700; flex-shrink: 0; }
 .profile-topbar-back:hover { opacity: 1; text-decoration: underline; }
 
 /* Màn hình hẹp: thanh công cụ trang cá nhân dễ tràn (back-link + badge +
