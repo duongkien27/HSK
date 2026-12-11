@@ -215,10 +215,11 @@
   }
 
   // Trang cá nhân (profile.html) luôn ở thư mục gốc; các trang bài học nằm
-  // trong thư mục con (hsk1/, hsk2/...) nên cần thêm "../" vào đường dẫn.
+  // trong thư mục con (hsk1/, hsk2/...) nên cần thêm "../" vào đường dẫn. Gắn
+  // kèm "from" để nút back ở trang cá nhân quay lại đúng trang đã mở nó.
   function profileHref() {
-    var inSubfolder = /\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//.test(window.location.pathname);
-    return (inSubfolder ? "../" : "") + "profile.html";
+    var m = window.location.pathname.match(/\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//);
+    return (m ? "../" : "") + "profile.html" + (m ? "?from=" + m[1] : "");
   }
 
   // ---------- Mục tiêu ôn thi (banner trang chủ) ----------

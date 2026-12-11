@@ -6,14 +6,13 @@
 <title>qiuhonghsk - Thống kê</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" href="assets/icons/favicon-root.png">
-<link rel="stylesheet" href="style.css?v=1.1.25">
+<link rel="stylesheet" href="style.css?v=1.1.26">
 </head>
 <body class="profile-page">
 
 <header class="topbar topbar-3col profile-topbar">
   <div class="topbar-left">
-    <a class="profile-topbar-back" href="index.html">← <span class="profile-topbar-back-text">Trang chủ</span></a>
-    <span class="brand-badge">HSK</span>
+    <a class="profile-topbar-back" href="index.html" id="profileBackLink"><span class="profile-topbar-back-arrow">←</span> <span class="profile-topbar-back-text">Trang chủ</span></a>
   </div>
   <div class="topbar-center">qiuhonghsk</div>
   <div class="topbar-right">
@@ -23,6 +22,18 @@
     </div>
   </div>
 </header>
+<script>
+(function () {
+  // Nút back phải quay lại đúng trang đã mở trang cá nhân (vd vào từ hsk4
+  // thì back về hsk4), không phải luôn về trang chủ — "from" được các trang
+  // HSK1-4 gắn kèm khi tạo link sang đây (xem firebase-sync.js/study-stats.js).
+  var allowed = ["hsk1", "hsk2", "hsk3", "hsk4", "hsk4-2"];
+  var from = new URLSearchParams(location.search).get("from");
+  if (from && allowed.indexOf(from) !== -1) {
+    document.getElementById("profileBackLink").setAttribute("href", from + "/index.html");
+  }
+})();
+</script>
 
 <div class="profile-main">
   <div class="profile-main-inner">
@@ -59,11 +70,11 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="streak.js?v=1.1.25"></script>
-<script src="domain-notice.js?v=1.1.25"></script>
-<script src="version-badge.js?v=1.1.25"></script>
-<script src="study-stats.js?v=1.1.25"></script>
-<script src="profile.js?v=1.1.25"></script>
-<script type="module" src="firebase-sync.js?v=1.1.25"></script>
+<script src="streak.js?v=1.1.26"></script>
+<script src="domain-notice.js?v=1.1.26"></script>
+<script src="version-badge.js?v=1.1.26"></script>
+<script src="study-stats.js?v=1.1.26"></script>
+<script src="profile.js?v=1.1.26"></script>
+<script type="module" src="firebase-sync.js?v=1.1.26"></script>
 </body>
 </html>

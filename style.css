@@ -865,8 +865,12 @@ html, body {
   .exam-results-row { grid-template-columns: 1fr 1fr; row-gap: 2px; }
 }
 
-.profile-topbar-back { color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700; flex-shrink: 0; }
+.profile-topbar-back {
+  color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700;
+  flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px;
+}
 .profile-topbar-back:hover { opacity: 1; text-decoration: underline; }
+.profile-topbar-back-arrow { font-size: 22px; line-height: 1; font-weight: 700; }
 
 /* Màn hình hẹp: thanh công cụ trang cá nhân dễ tràn (back-link + badge +
    streak đầy đủ chữ + version + avatar/nút đăng nhập cộng lại quá rộng) —
