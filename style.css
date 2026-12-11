@@ -963,7 +963,11 @@ html, body {
 
 /* Dòng streak + đăng nhập/avatar ở đầu hero trang chủ (thay cho thanh công
    cụ trên cùng đã bỏ) */
-.home-hero-topline { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+/* position:relative — nếu không, dropdown avatar (position:absolute, xem
+   firebase-sync.js) sẽ định vị theo .home-hero-inner (bao cả tiêu đề/stats/
+   nút bấm, lớn hơn nhiều), tụt xuống tận cuối khối hero thay vì ngay dưới
+   avatar như đáng ra phải thế. */
+.home-hero-topline { display: flex; justify-content: flex-end; margin-bottom: 18px; position: relative; }
 
 /* Số phiên bản trong popup "Các chức năng chính" (trang chủ không còn thanh
    công cụ để hiện cạnh streak badge như các trang khác nữa) */
