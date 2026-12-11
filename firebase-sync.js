@@ -45,7 +45,8 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
   getFirestore, doc, getDoc, setDoc, updateDoc, increment, deleteField,
-  collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp
+  collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp,
+  getCountFromServer
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -687,6 +688,19 @@ function feedbackTimeAgo(date) {
 
 let feedbackUnsub = null;
 
+// Tổng số bình luận thật (không bị giới hạn bởi limit(50) của query hiển
+// thị danh sách) — dùng getCountFromServer riêng (1 lượt đọc rẻ, không cần
+// tải hết toàn bộ document) để hiện cạnh tiêu đề panel.
+function refreshFeedbackCount() {
+  const titleEl = document.getElementById("feedbackPanelTitle");
+  if (!titleEl) return;
+  getCountFromServer(collection(db, "feedback"))
+    .then((snap) => {
+      titleEl.textContent = "Báo lỗi / Góp ý (" + snap.data().count + ")";
+    })
+    .catch(() => {});
+}
+
 function renderFeedbackList(docs) {
   const list = document.getElementById("feedbackList");
   if (!list) return;
@@ -729,6 +743,7 @@ function renderFeedbackCompose() {
         createdAt: serverTimestamp(),
       }).then(() => {
         input.value = "";
+        refreshFeedbackCount();
       }).catch((e) => {
         console.warn("Gửi phản hồi thất bại:", e);
         alert("Gửi không thành công, thử lại sau.");
@@ -771,7 +786,7 @@ function ensureFeedbackWidget() {
   panel.className = "feedback-panel";
   panel.id = "feedbackPanel";
   panel.innerHTML =
-    '<div class="feedback-panel-header"><span>Báo lỗi / Góp ý</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
+    '<div class="feedback-panel-header"><span id="feedbackPanelTitle">Báo lỗi / Góp ý</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
     '<div class="feedback-list" id="feedbackList"><div class="feedback-empty">Đang tải…</div></div>' +
     '<div class="feedback-compose" id="feedbackCompose"></div>';
 
@@ -783,6 +798,7 @@ function ensureFeedbackWidget() {
   function openPanel() {
     panel.classList.add("show");
     fab.classList.add("active");
+    refreshFeedbackCount();
     if (!feedbackUnsub) {
       const q = query(collection(db, "feedback"), orderBy("createdAt", "desc"), limit(50));
       feedbackUnsub = onSnapshot(
