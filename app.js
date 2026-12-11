@@ -1500,8 +1500,15 @@ const WB_CSS = `
   }
   .toolbar button { background: #4a7fd1; color: #fff; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 14px; }
   .toolbar button:hover { background: #3a6fc1; }
-  .book { width: 210mm; margin: 16px auto; background: #fff; box-shadow: 0 0 12px rgba(0,0,0,0.25); }
-  .lesson-page { padding: 14mm 10mm; }
+  #measureRoot { position: absolute; visibility: hidden; left: -99999px; top: 0; width: 190mm; }
+  #pages { width: 210mm; margin: 16px auto; }
+  .a4-page {
+    width: 210mm; min-height: 297mm; box-sizing: border-box;
+    padding: 14mm 10mm; margin: 0 auto 14px; background: #fff;
+    box-shadow: 0 0 12px rgba(0,0,0,0.25); position: relative;
+  }
+  .a4-page:last-child { margin-bottom: 0; }
+  .page-footer { position: absolute; bottom: 6mm; right: 10mm; font-size: 10px; color: #999; }
   .lesson-title {
     text-align: center; font-size: 20px; font-weight: 700; margin-bottom: 14px;
     color: #1d3557; border-bottom: 3px solid #1d3557; padding-bottom: 6px;
@@ -1534,7 +1541,9 @@ const WB_CSS = `
   @media print {
     body { background: #fff; }
     .toolbar { display: none; }
-    .book { box-shadow: none; margin: 0; width: auto; }
+    #pages { width: auto; margin: 0; }
+    .a4-page { box-shadow: none; margin: 0; page-break-after: always; }
+    .a4-page:last-child { page-break-after: auto; }
   }
 `;
 
@@ -1553,12 +1562,67 @@ function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
     <strong>${escapeHtml(title)}</strong>
     <button onclick="window.print()">Tải PDF</button>
   </div>
-  <div class="book">
-    <section class="lesson-page">
-      <div class="lesson-title">${escapeHtml(title)}</div>
-      ${wordsHtml}
-    </section>
+  <div id="measureRoot">
+    <div class="lesson-title" id="titleProbe">${escapeHtml(title)}</div>
+    ${wordsHtml}
   </div>
+  <div id="pages"></div>
+  <script>
+  (function () {
+    // Chia nội dung thành từng trang A4 THẬT (đo chiều cao từng word-block
+    // bằng DOM thật thay vì tính toán bằng tay), để xem trên màn hình đã
+    // đúng y như khi in/xuất PDF, không còn phụ thuộc hoàn toàn vào việc
+    // trình duyệt tự ngắt trang lúc in.
+    var PAGE_CONTENT_H_MM = 297 - 14 * 2; // trừ padding trên/dưới của .a4-page
+    var measureRoot = document.getElementById('measureRoot');
+    var pagesRoot = document.getElementById('pages');
+    var titleEl = document.getElementById('titleProbe');
+    var blocks = Array.prototype.slice.call(measureRoot.querySelectorAll('.word-block'));
+
+    var probe = document.createElement('div');
+    probe.style.cssText = 'position:absolute;visibility:hidden;height:' + PAGE_CONTENT_H_MM + 'mm;';
+    document.body.appendChild(probe);
+    var PAGE_H = probe.offsetHeight - 8; // chừa chút để không tràn sát mép do làm tròn
+    document.body.removeChild(probe);
+
+    var titleH = titleEl.offsetHeight;
+    var FOOTER_H = 18; // chỗ trống dành cho số trang ở cuối mỗi trang
+
+    var pages = [];
+    var current = [];
+    var currentH = 0;
+    blocks.forEach(function (block) {
+      var h = block.offsetHeight;
+      var reserve = pages.length === 0 ? titleH : 0;
+      var limit = PAGE_H - reserve - FOOTER_H;
+      if (current.length > 0 && currentH + h > limit) {
+        pages.push(current);
+        current = [];
+        currentH = 0;
+      }
+      current.push(block);
+      currentH += h;
+    });
+    if (current.length) pages.push(current);
+
+    pages.forEach(function (pageBlocks, pageIdx) {
+      var page = document.createElement('section');
+      page.className = 'a4-page';
+      if (pageIdx === 0) {
+        var titleClone = titleEl.cloneNode(true);
+        titleClone.removeAttribute('id');
+        page.appendChild(titleClone);
+      }
+      pageBlocks.forEach(function (block) { page.appendChild(block); });
+      var footer = document.createElement('div');
+      footer.className = 'page-footer';
+      footer.textContent = 'Trang ' + (pageIdx + 1) + '/' + pages.length;
+      page.appendChild(footer);
+      pagesRoot.appendChild(page);
+    });
+    measureRoot.remove();
+  })();
+  </script>
 </body>
 </html>`;
 }
