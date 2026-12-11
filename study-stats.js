@@ -368,6 +368,15 @@
     if (window.__hskAuthUser) {
       if (streakBadge) topline.appendChild(streakBadge);
       if (authSlot) topline.appendChild(authSlot);
+      // .auth-dropdown (menu "Trang cá nhân"/"Đăng xuất") không còn nằm
+      // trong .auth-slot — nó được firebase-sync.js gắn thẳng vào host của
+      // streakBadge TẠI THỜI ĐIỂM đăng nhập, mà lúc đó (vừa đăng nhập, chưa
+      // kịp chạy xong hàm này) host vẫn đang là #homeHeroLoggedOut (vị trí
+      // lúc CHƯA đăng nhập). Nếu không dời nó theo cùng ở đây, dropdown sẽ
+      // bị bỏ lại chỗ cũ, định vị sai hẳn so với avatar vừa chuyển vào
+      // topline — chuyển nó theo authSlot để luôn cùng chỗ.
+      var dropdown = document.querySelector(".auth-dropdown");
+      if (dropdown) topline.appendChild(dropdown);
     } else {
       if (authSlot) actionsRow.appendChild(authSlot);
       if (streakBadge) loggedOutArea.appendChild(streakBadge);
