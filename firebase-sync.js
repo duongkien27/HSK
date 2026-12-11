@@ -587,7 +587,7 @@ function renderAuthUI(user) {
       dropdown.className = "auth-dropdown";
       dropdown.innerHTML = `
         <a class="auth-dropdown-item" href="${profileHref()}"><svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><circle cx="12" cy="8" r="4" opacity="0.4"/><path d="M4 20.5C4 16.9 7.58 14 12 14s8 2.9 8 6.5V21H4Z"/></svg> Trang cá nhân</a>
-        <button type="button" class="auth-dropdown-item auth-dropdown-logout">⎋ Đăng xuất</button>`;
+        <button type="button" class="auth-dropdown-item auth-dropdown-logout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-nav" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Đăng xuất</button>`;
       slot.querySelector(".auth-avatar-btn").addEventListener("click", (e) => {
         e.stopPropagation();
         document.querySelectorAll(".auth-dropdown.show").forEach((el) => {
