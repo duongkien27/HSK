@@ -1548,10 +1548,15 @@ const WB_CSS = `
     body { background: #fff; }
     .toolbar { display: none; }
     #pages { width: auto; margin: 0; }
-    .a4-page {
-      box-shadow: none; margin: 0; page-break-after: always;
-      height: 297mm; overflow: hidden;
-    }
+    /* Không ép .a4-page cao đúng 297mm nữa: Safari iOS trên thực tế KHÔNG
+       tuân theo @page{margin:0} mà vẫn tự áp lề in riêng (không override
+       được bằng CSS), nên một khối cao đúng 297mm vẫn tràn ra ngoài vùng in
+       thật trên iOS, lại đẩy sang 1 trang trắng kế tiếp — y hệt lỗi cũ.
+       Thay vào đó: để box tự thấp theo đúng nội dung (vốn đã được đo/chừa dư
+       SAFETY_BUFFER_MM ở JS bên dưới để luôn NHỎ HƠN một trang giấy thật dù
+       lề in thực tế là bao nhiêu), chỉ dựa vào page-break-after để ngắt
+       trang — không còn phụ thuộc phải biết đúng kích thước vùng in. */
+    .a4-page { box-shadow: none; margin: 0; min-height: 0; page-break-after: always; }
     .a4-page:last-child { page-break-after: auto; }
   }
 `;
@@ -1582,7 +1587,16 @@ function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
     // bằng DOM thật thay vì tính toán bằng tay), để xem trên màn hình đã
     // đúng y như khi in/xuất PDF, không còn phụ thuộc hoàn toàn vào việc
     // trình duyệt tự ngắt trang lúc in.
-    var PAGE_CONTENT_H_MM = 297 - 14 * 2; // trừ padding trên/dưới của .a4-page
+    // SAFETY_BUFFER_MM: Safari iOS trên thực tế tự áp lề in riêng khi in,
+    // không tuân theo @page{margin:0} ta khai báo (và CSS không có cách nào
+    // hỏi được trình duyệt/máy in lề thật là bao nhiêu) — nếu không chừa dư
+    // hẳn, nội dung mỗi trang vẫn có thể vượt quá vùng in thật trên iOS, đẩy
+    // phần vượt sang 1 trang giấy gần như trắng kế tiếp, lặp lại ở MỌI trang
+    // (đúng lỗi đã gặp dù màn hình xem trước hiển thị đúng 1 trang/tờ).
+    // Chừa dư nhiều hơn mức cần thiết thì chỉ tốn thêm chút giấy trắng cuối
+    // mỗi trang — an toàn hơn nhiều so với lặp lại lỗi trang trắng xen kẽ.
+    var SAFETY_BUFFER_MM = 30;
+    var PAGE_CONTENT_H_MM = 297 - 14 * 2 - SAFETY_BUFFER_MM;
     var measureRoot = document.getElementById('measureRoot');
     var pagesRoot = document.getElementById('pages');
     var titleEl = document.getElementById('titleProbe');
@@ -1591,7 +1605,7 @@ function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
     var probe = document.createElement('div');
     probe.style.cssText = 'position:absolute;visibility:hidden;height:' + PAGE_CONTENT_H_MM + 'mm;';
     document.body.appendChild(probe);
-    var PAGE_H = probe.offsetHeight - 8; // chừa chút để không tràn sát mép do làm tròn
+    var PAGE_H = probe.offsetHeight; // SAFETY_BUFFER_MM đã chừa dư sẵn ở trên
     document.body.removeChild(probe);
 
     var titleH = titleEl.offsetHeight;
