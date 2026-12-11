@@ -1491,7 +1491,13 @@ function wbBuildWordBlock(v, strokeData) {
 }
 
 const WB_CSS = `
-  @page { size: A4; margin: 12mm 10mm; }
+  /* margin:0 — lề trang đã được tạo bằng padding của .a4-page (14mm/10mm);
+     nếu @page cũng đặt margin riêng, lề sẽ bị cộng dồn 2 lần, khiến mỗi
+     trang .a4-page (cao đúng 297mm) tràn ra ngoài vùng in thực tế (chỉ còn
+     297mm trừ lề @page), đẩy phần tràn đó sang một trang giấy trắng kế
+     tiếp — lặp lại ở MỌI trang, ra đúng hiện tượng "cứ 1 trang nội dung lại
+     kèm 1 trang trắng". */
+  @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
   body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; padding: 0; color: #222; background: #e9e9e9; }
   .toolbar {
@@ -1542,7 +1548,10 @@ const WB_CSS = `
     body { background: #fff; }
     .toolbar { display: none; }
     #pages { width: auto; margin: 0; }
-    .a4-page { box-shadow: none; margin: 0; page-break-after: always; }
+    .a4-page {
+      box-shadow: none; margin: 0; page-break-after: always;
+      height: 297mm; overflow: hidden;
+    }
     .a4-page:last-child { page-break-after: auto; }
   }
 `;
