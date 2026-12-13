@@ -1416,76 +1416,94 @@ function isHanziChar(ch) {
   return /[一-鿿]/.test(ch);
 }
 
-function wbStrokeSvg(strokesSubset) {
-  const paths = strokesSubset.map(d => `<path d="${d}" fill="#111" stroke="#111" stroke-width="1"/>`).join('');
-  return `<svg viewBox="0 0 1024 1024"><g transform="scale(1,-1) translate(0,-900)">${paths}</g></svg>`;
-}
-
 const WB_CONTENT_WIDTH_MM = 170;
 const WB_CELL_MM = 12;
-const WB_GAP_MM = 2;
 
-function wbMakeTzCell(text, guide) {
-  const cls = guide ? 'glyph guide' : 'glyph';
-  return `<div class="tz-cell">${text ? `<span class="${cls}">${escapeHtml(text)}</span>` : ''}</div>`;
+// Vẽ chữ bằng chính dữ liệu NÉT BÚT THẬT (strokeData từ HanziWriter) thay vì
+// chữ đánh máy bằng font hệ thống (vd KaiTi) — font đó không có sẵn trên hầu
+// hết thiết bị (Windows/Mac/điện thoại thường không cài font thư pháp Hán),
+// nên trình duyệt tự thay bằng font chữ in thông thường, mất hẳn nét "viết
+// tay" cần cho vở tập viết. Dùng SVG nét thật đảm bảo đúng kiểu chữ ở MỌI
+// thiết bị, không phụ thuộc font máy có cài hay không.
+// Số thứ tự nét: đặt ở điểm BẮT ĐẦU của mỗi nét (medians[i][0] trong dữ liệu
+// HanziWriter). Dữ liệu path/medians dùng chung 1 hệ toạ độ gốc, cả hai đều
+// cần phép biến đổi scale(1,-1) translate(0,-900) để hiện đúng chiều — path
+// được vẽ qua transform đó trên <g>, còn số thì tính thẳng toạ độ đã biến
+// đổi (y' = 900 - y) rồi vẽ ở NGOÀI <g> đó, để chữ số không bị lật ngược.
+function wbStrokeNumberMarks(data) {
+  if (!data.medians) return '';
+  return data.medians.map((median, i) => {
+    const [mx, my] = median[0];
+    const y = 900 - my;
+    return `<text class="stroke-num" x="${mx}" y="${y}">${i + 1}</text>`;
+  }).join('');
 }
 
-function wbBuildCharSection(ch, strokeData) {
+function wbGlyphMarkup(ch, strokeData, color, opacity, showNumbers) {
   const data = strokeData[ch];
-  const strokeCount = data ? data.strokes.length : 0;
-  let buildHtml = '';
-  if (data) {
-    for (let i = 1; i <= strokeCount; i++) {
-      buildHtml += `<div class="stroke-box">${wbStrokeSvg(data.strokes.slice(0, i))}</div>`;
-    }
-  } else {
-    buildHtml = `<span style="font-size:12px;color:#999;">(không tìm thấy dữ liệu nét cho "${ch}")</span>`;
+  if (data && data.strokes && data.strokes.length) {
+    const paths = data.strokes.map(d => `<path d="${d}" fill="${color}"/>`).join('');
+    const numbers = showNumbers ? wbStrokeNumberMarks(data) : '';
+    return `<svg class="glyph-svg" viewBox="0 0 1024 1024" style="opacity:${opacity}"><g transform="scale(1,-1) translate(0,-900)">${paths}</g>${numbers}</svg>`;
   }
-
-  const totalCells = Math.max(3, Math.floor(WB_CONTENT_WIDTH_MM / WB_CELL_MM));
-  const guideCells = Math.min(2, totalCells);
-  let practiceHtml = '';
-  for (let i = 0; i < guideCells; i++) practiceHtml += wbMakeTzCell(ch, true);
-  for (let i = guideCells; i < totalCells; i++) practiceHtml += wbMakeTzCell('', false);
-
-  return `
-    <div class="char-section">
-      <div class="char-label-col">${ch}<span class="cnt">${strokeCount} nét</span></div>
-      <div class="stroke-build">${buildHtml}</div>
-    </div>
-    <div class="practice-row">${practiceHtml}</div>
-  `;
+  // Không có dữ liệu nét (hiếm, vd lỗi mạng khi tải) — chữ đánh máy vẫn còn
+  // hơn không hiển thị gì, nhưng không phải hàng mẫu chuẩn để đồ theo.
+  return `<span class="glyph" style="color:${color};opacity:${opacity};">${escapeHtml(ch)}</span>`;
 }
 
-function wbBuildWholeWordRow(word) {
-  const chars = [...word].filter(isHanziChar);
-  const groupWidthMm = chars.length * WB_CELL_MM;
-  const repeats = Math.max(2, Math.floor((WB_CONTENT_WIDTH_MM + WB_GAP_MM) / (groupWidthMm + WB_GAP_MM)));
-  const guideRepeats = Math.min(2, repeats);
+function wbMakeTzCell(ch, strokeData, color, opacity, showNumbers) {
+  return `<div class="tz-cell">${ch ? wbGlyphMarkup(ch, strokeData, color, opacity, showNumbers) : ''}</div>`;
+}
+
+// Hàng "dựng nét": mỗi ô nhỏ hiện thêm 1 nét so với ô trước, cho thấy chữ
+// được viết dần từng nét một theo đúng thứ tự — logic gốc ban đầu, nay thêm
+// lại thành 1 hàng riêng phía trên 2 hàng luyện viết.
+function wbBuildStrokeOrderRow(ch, strokeData) {
+  const data = strokeData[ch];
+  if (!data || !data.strokes || !data.strokes.length) {
+    return `<div class="stroke-order-row"><span class="stroke-order-missing">(không tìm thấy dữ liệu nét cho "${escapeHtml(ch)}")</span></div>`;
+  }
   let html = '';
-  for (let r = 0; r < repeats; r++) {
-    const guide = r < guideRepeats;
-    let groupHtml = '';
-    for (const ch of chars) {
-      groupHtml += wbMakeTzCell(guide ? ch : '', guide);
-    }
-    html += `<div class="word-group">${groupHtml}</div>`;
+  for (let i = 1; i <= data.strokes.length; i++) {
+    const paths = data.strokes.slice(0, i).map(d => `<path d="${d}" fill="#111"/>`).join('');
+    html += `<div class="stroke-box"><svg viewBox="0 0 1024 1024"><g transform="scale(1,-1) translate(0,-900)">${paths}</g></svg></div>`;
   }
-  return `<div class="practice-row">${html}</div>`;
+  return `<div class="stroke-order-row">${html}</div>`;
 }
 
-function wbBuildWordBlock(v, strokeData) {
-  const chars = [...v.hanzi].filter(isHanziChar);
-  let charSections = '';
-  for (const ch of chars) {
-    charSections += wbBuildCharSection(ch, strokeData);
+// Mỗi từ đơn (1 chữ Hán) 1 khối: hàng tiêu đề (số thứ tự, pinyin, nghĩa, số
+// nét) + hàng dựng nét (xem wbBuildStrokeOrderRow) + 1 hàng mẫu/mờ dần để
+// đồ theo + 1 hàng trống để tự viết.
+function wbBuildSingleCharEntry(v, index, strokeData) {
+  const ch = v.hanzi;
+  const strokeCount = strokeData[ch] ? strokeData[ch].strokes.length : null;
+  const totalCells = Math.max(6, Math.floor(WB_CONTENT_WIDTH_MM / WB_CELL_MM));
+
+  // Hàng 1: ô đầu là chữ mẫu đậm KÈM SỐ THỨ TỰ NÉT, các ô sau mờ dần (opacity
+  // giảm dần, không có số — tránh rối mắt) để đồ theo.
+  let fadeHtml = wbMakeTzCell(ch, strokeData, '#111', 1, true);
+  const fadeCells = totalCells - 1;
+  for (let i = 0; i < fadeCells; i++) {
+    const opacity = Math.max(0.12, 0.6 - (0.48 * i) / Math.max(1, fadeCells - 1));
+    fadeHtml += wbMakeTzCell(ch, strokeData, '#c0392b', opacity.toFixed(2), false);
   }
-  const wordRow = chars.length > 1 ? wbBuildWholeWordRow(v.hanzi) : '';
+
+  // Hàng 2: toàn bộ ô trống để tự viết không có chữ mẫu.
+  let blankHtml = '';
+  for (let i = 0; i < totalCells; i++) blankHtml += wbMakeTzCell('', strokeData, '', 0);
+
   return `
-    <div class="word-block">
-      <div class="word-header">${escapeHtml(v.hanzi)} <span style="font-weight:400;">/${escapeHtml(v.pinyin || '')}/</span> <span class="vn">${escapeHtml(v.vn || '')}</span></div>
-      ${charSections}
-      ${wordRow}
+    <div class="char-entry">
+      <div class="char-entry-header">
+        <span class="ce-no">${String(index + 1).padStart(2, '0')}</span>
+        <span class="ce-hanzi">${escapeHtml(ch)}</span>
+        <span class="ce-pinyin">${escapeHtml(v.pinyin || '')}</span>
+        <span class="ce-vn">${escapeHtml(v.vn || '')}</span>
+        ${strokeCount != null ? `<span class="ce-strokes">${strokeCount} nét</span>` : ''}
+      </div>
+      ${wbBuildStrokeOrderRow(ch, strokeData)}
+      <div class="practice-row">${fadeHtml}</div>
+      <div class="practice-row">${blankHtml}</div>
     </div>
   `;
 }
@@ -1519,31 +1537,34 @@ const WB_CSS = `
     text-align: center; font-size: 20px; font-weight: 700; margin-bottom: 14px;
     color: #1d3557; border-bottom: 3px solid #1d3557; padding-bottom: 6px;
   }
-  .word-block { border: 1px solid #888; margin-bottom: 10px; page-break-inside: avoid; }
-  .word-header { background: #1d3557; color: #fff; text-align: center; font-weight: 700; font-size: 15px; padding: 5px 4px; }
-  .word-header .vn { font-weight: 400; font-style: italic; }
-  .char-section { display: flex; border-top: 1px solid #ccc; }
-  .char-section:first-of-type { border-top: none; }
-  .char-label-col {
-    width: 70px; flex: 0 0 70px; display: flex; flex-direction: column; align-items: center; justify-content: center;
-    border-right: 1px solid #ccc; font-size: 34px; font-weight: 700; font-family: "KaiTi","STKaiti", serif; padding: 4px 2px;
+  .char-entry { border: 1px solid #888; margin-bottom: 10px; page-break-inside: avoid; }
+  .char-entry-header {
+    display: flex; align-items: baseline; gap: 10px; background: #1d3557; color: #fff;
+    font-size: 13.5px; padding: 6px 10px; flex-wrap: wrap;
   }
-  .char-label-col .cnt { font-size: 10px; font-weight: 400; color: #666; font-family: Arial, sans-serif; }
-  .stroke-build { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 2px; padding: 3px; }
-  .stroke-box { width: 30px; height: 30px; border: 1px solid #ddd; background: #fafafa; }
+  .ce-no { font-weight: 700; opacity: 0.75; }
+  .ce-hanzi { font-size: 18px; font-weight: 700; font-family: "KaiTi","STKaiti", serif; }
+  .ce-pinyin { font-style: italic; }
+  .ce-vn { font-weight: 700; flex: 1; }
+  .ce-strokes { font-size: 11.5px; opacity: 0.8; white-space: nowrap; }
+  .stroke-order-row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; padding: 4px; background: #fafafa; border-top: 1px solid #ccc; }
+  .stroke-box { width: 30px; height: 30px; border: 1px solid #ddd; background: #fff; flex-shrink: 0; }
   .stroke-box svg { width: 100%; height: 100%; display: block; }
+  .stroke-order-missing { font-size: 12px; color: #999; }
   .practice-row { display: flex; flex-wrap: wrap; border-top: 1px dashed #bbb; }
   .tz-cell {
     position: relative; width: 12mm; height: 12mm; border: 1px solid #999; margin: -1px 0 0 -1px;
     overflow: hidden; flex: none; display: flex; align-items: center; justify-content: center;
   }
-  .word-group { display: flex; margin-right: 2mm; }
-  .word-group:last-child { margin-right: 0; }
   .tz-cell::before, .tz-cell::after { content: ""; position: absolute; }
   .tz-cell::before { left: 50%; top: 0; bottom: 0; border-left: 1px dashed #b7c0cc; transform: translateX(-50%); }
   .tz-cell::after { top: 50%; left: 0; right: 0; border-top: 1px dashed #b7c0cc; transform: translateY(-50%); }
-  .tz-cell .glyph { position: relative; z-index: 1; font-family: "KaiTi","STKaiti", serif; }
-  .tz-cell .glyph.guide { color: #c0392b; opacity: 0.55; font-size: 32px; }
+  .tz-cell .glyph { position: relative; z-index: 1; font-family: "KaiTi","STKaiti", serif; font-size: 32px; }
+  .tz-cell .glyph-svg { position: relative; z-index: 1; width: 72%; height: 72%; display: block; }
+  .stroke-num {
+    font-size: 110px; font-weight: 800; fill: #2a6fd1; text-anchor: middle; dominant-baseline: central;
+    paint-order: stroke; stroke: #fff; stroke-width: 30px; stroke-linejoin: round;
+  }
   @media print {
     body { background: #fff; }
     .toolbar { display: none; }
@@ -1562,7 +1583,7 @@ const WB_CSS = `
 `;
 
 function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
-  const wordsHtml = vocabList.map(v => wbBuildWordBlock(v, strokeData)).join('');
+  const wordsHtml = vocabList.map((v, i) => wbBuildSingleCharEntry(v, i, strokeData)).join('');
   const title = `${levelLabel} - Bài ${lesson.id} - Vở tập viết từ mới`;
   return `<!DOCTYPE html>
 <html lang="vi">
@@ -1600,7 +1621,7 @@ function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
     var measureRoot = document.getElementById('measureRoot');
     var pagesRoot = document.getElementById('pages');
     var titleEl = document.getElementById('titleProbe');
-    var blocks = Array.prototype.slice.call(measureRoot.querySelectorAll('.word-block'));
+    var blocks = Array.prototype.slice.call(measureRoot.querySelectorAll('.char-entry'));
 
     var probe = document.createElement('div');
     probe.style.cssText = 'position:absolute;visibility:hidden;height:' + PAGE_CONTENT_H_MM + 'mm;';
@@ -1662,7 +1683,11 @@ async function openWritingWorkbook(lessonId) {
     if (win) win.document.body.textContent = 'Không tìm thấy bài học.';
     return;
   }
-  const vocabList = lesson.vocab || [];
+  // Chỉ tạo vở tập viết cho TỪ ĐƠN (từ vựng đúng 1 chữ Hán) — từ ghép (2+
+  // chữ) không có đủ dữ liệu đáng tin cậy ở mức từng chữ riêng lẻ (pinyin
+  // lưu theo cả từ, không tách được rạch ròi theo từng âm tiết/chữ), nên bỏ
+  // qua để tránh hiện sai thông tin.
+  const vocabList = (lesson.vocab || []).filter(v => [...v.hanzi].filter(isHanziChar).length === 1);
   const chars = [...new Set(vocabList.flatMap(v => [...v.hanzi].filter(isHanziChar)))];
   const strokeData = {};
   await Promise.all(chars.map(async ch => {
