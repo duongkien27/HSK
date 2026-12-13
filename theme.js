@@ -15,7 +15,9 @@
 (function () {
   var PARTICLE_CONFIG = {
     noel: { emoji: ["❄️"], count: 26, durationRange: [9, 16], sizeRange: [14, 24] },
-    tet: { emoji: ["🌸", "🌼"], count: 18, durationRange: [10, 18], sizeRange: [16, 26] },
+    // Hoa đào (đào phai, cánh hồng) — không phải hoa mai (vàng), nên chỉ
+    // dùng 🌸 (trông hồng) cho cả hạt rơi lẫn hoa trên cây.
+    tet: { emoji: ["🌸"], count: 20, durationRange: [10, 18], sizeRange: [16, 26] },
   };
 
   var activeTheme = null;
@@ -104,6 +106,33 @@
     return pts.join(" ");
   }
 
+  // Vài chỏm tuyết nhỏ đọng trên đỉnh răng cưa của mỗi tầng lá — chỉ đặt ở
+  // NHỮNG ĐIỂM NHÔ RA (jag=1, do jaggedTierPoints tính) để trông như tuyết
+  // thật sự nằm trên các mép lá, không phải rải ngẫu nhiên vô nghĩa.
+  function snowCapsSvg(cx, topY, baseY, topW, baseW) {
+    var steps = 6;
+    var caps = "";
+    for (var i = 0; i <= steps; i += 2) {
+      var f = i / steps;
+      var y = topY + (baseY - topY) * f;
+      var halfW = (topW + (baseW - topW) * f) / 2;
+      var w = 5 + f * 3;
+      caps += '<ellipse cx="' + (cx - halfW).toFixed(1) + '" cy="' + (y - 1.5).toFixed(1) + '" rx="' + w.toFixed(1) + '" ry="2.6" fill="rgba(255,255,255,0.88)"/>';
+      caps += '<ellipse cx="' + (cx + halfW).toFixed(1) + '" cy="' + (y - 1.5).toFixed(1) + '" rx="' + w.toFixed(1) + '" ry="2.6" fill="rgba(255,255,255,0.88)"/>';
+    }
+    return caps;
+  }
+
+  function presentBoxSvg(x, y, size, boxColor, ribbonColor) {
+    var half = size / 2;
+    return (
+      '<rect x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + size + '" height="' + size + '" rx="2" fill="' + boxColor + '"/>' +
+      '<rect x="' + (x + half - 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="4" height="' + size + '" fill="' + ribbonColor + '"/>' +
+      '<rect x="' + x.toFixed(1) + '" y="' + (y + half - 2).toFixed(1) + '" width="' + size + '" height="4" fill="' + ribbonColor + '"/>' +
+      '<path d="M' + (x + half - 7) + ' ' + y + ' Q ' + (x + half) + ' ' + (y - 10) + ' ' + (x + half + 7) + ' ' + y + '" fill="none" stroke="' + ribbonColor + '" stroke-width="3"/>'
+    );
+  }
+
   function buildNoelSVG() {
     var cx = 80;
     var tiers = [
@@ -114,15 +143,23 @@
     var greens = ["#1f7a40", "#239149", "#2aa855"];
     var tierSvg = tiers
       .map(function (t, i) {
-        return '<polygon points="' + jaggedTierPoints(cx, t.topY, t.baseY, t.topW, t.baseW) + '" fill="' + greens[i] + '"/>';
+        return (
+          '<polygon points="' + jaggedTierPoints(cx, t.topY, t.baseY, t.topW, t.baseW) + '" fill="' + greens[i] + '"/>' +
+          snowCapsSvg(cx, t.topY, t.baseY, t.topW, t.baseW)
+        );
       })
       .join("");
     var trunk = '<rect x="' + (cx - 10) + '" y="168" width="20" height="28" rx="3" fill="#6b4226"/>';
+    // Ụ tuyết dưới gốc cây, gắn 2 hộp quà bên cạnh — giống hình ông già Noel
+    // vác quà làm tham khảo (bao, hộp quà, cây thông) dù không copy nguyên hình.
+    var snowGround = '<ellipse cx="' + cx + '" cy="198" rx="78" ry="8" fill="rgba(255,255,255,0.9)"/>';
+    var gifts = presentBoxSvg(cx - 34, 180, 20, "#d9273a", "#ffd35c") + presentBoxSvg(cx + 16, 184, 17, "#2a6fd1", "#ffffff");
     var star = '<path d="' + starPath(cx, 2, 11) + '" fill="#ffd35c"/>';
     var garland =
       '<path d="' + garlandWavePath(cx, 22, 162, 4, 40) + '" fill="none" stroke="#ffd35c" stroke-width="2" opacity="0.85"/>';
     var ornColors = ["#ffcf4d", "#e24b3c", "#ffffff"];
     var orns = "";
+    var lights = "";
     for (var i = 0; i < 10; i++) {
       var tier = tiers[Math.floor(Math.random() * tiers.length)];
       var f = 0.28 + Math.random() * 0.68;
@@ -132,21 +169,59 @@
       orns +=
         '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4.3" fill="' + ornColors[i % ornColors.length] + '"/>';
     }
+    // Đèn nháy nhỏ dọc theo dây đèn (garland) — thêm chi tiết lấp lánh ngoài
+    // các quả châu tròn, giống dây đèn LED quấn quanh cây thật.
+    for (var j = 1; j < 9; j++) {
+      var fl = j / 9;
+      var ly = 22 + (162 - 22) * fl;
+      var lx = cx + Math.sin(fl * Math.PI * 4) * 40 * (0.25 + fl * 0.9);
+      lights += '<circle cx="' + lx.toFixed(1) + '" cy="' + ly.toFixed(1) + '" r="2.1" fill="#fff4c2"/>';
+    }
     return (
-      '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' + trunk + tierSvg + garland + orns + star + "</svg>"
+      '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' +
+      snowGround + gifts + trunk + tierSvg + garland + lights + orns + star +
+      "</svg>"
     );
   }
 
+  // Hoa đào (đào phai) — cánh hồng, nhuỵ vàng cam, KHÔNG phải hoa mai vàng.
+  var PETAL_COLORS = ["#f4a0bd", "#f28fb0", "#f7b4cc"];
   function blossomFlower(cx, cy, r, rotationDeg) {
+    var petalColor = PETAL_COLORS[Math.floor(Math.random() * PETAL_COLORS.length)];
     var petals = "";
     for (var i = 0; i < 5; i++) {
       var rad = ((rotationDeg + i * 72) * Math.PI) / 180;
       var px = cx + Math.cos(rad) * r;
       var py = cy + Math.sin(rad) * r;
-      petals += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (r * 0.62).toFixed(1) + '" fill="#ffd35c"/>';
+      petals += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (r * 0.62).toFixed(1) + '" fill="' + petalColor + '"/>';
     }
-    petals += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 0.42).toFixed(1) + '" fill="#ff8a3d"/>';
+    petals += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 0.4).toFixed(1) + '" fill="#ffb627"/>';
+    // Vài tua nhuỵ nhỏ quanh tâm — chi tiết thường thấy ở hoa đào thật.
+    for (var s = 0; s < 4; s++) {
+      var srad = ((rotationDeg + s * 90 + 20) * Math.PI) / 180;
+      var sx = cx + Math.cos(srad) * r * 0.5;
+      var sy = cy + Math.sin(srad) * r * 0.5;
+      petals += '<circle cx="' + sx.toFixed(1) + '" cy="' + sy.toFixed(1) + '" r="0.9" fill="#d9273a"/>';
+    }
     return "<g>" + petals + "</g>";
+  }
+
+  // Nụ hoa chưa nở — hình giọt nước nhỏ, rải thêm cho cành đầy đặn hơn mà
+  // không tốn 5 cánh đầy đủ.
+  function blossomBud(cx, cy, r) {
+    return '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + r.toFixed(1) + '" fill="#f7c4d8"/>';
+  }
+
+  // Lá non — hình oval thon, gắn lệch khỏi 1 điểm trên cành theo 1 góc ngẫu
+  // nhiên, điểm xuyết thêm màu xanh giữa rừng hoa hồng cho đỡ đơn điệu.
+  function leafShape(x, y, angleDeg, len) {
+    var rad = (angleDeg * Math.PI) / 180;
+    var mx = x + Math.cos(rad) * (len / 2);
+    var my = y - Math.sin(rad) * (len / 2);
+    return (
+      '<ellipse cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" rx="' + (len / 2).toFixed(1) + '" ry="2.6" ' +
+      'fill="#4a9a5a" transform="rotate(' + (-angleDeg).toFixed(1) + ' ' + mx.toFixed(1) + ' ' + my.toFixed(1) + ')"/>'
+    );
   }
 
   function liXiEnvelope(x, topY) {
@@ -208,6 +283,28 @@
       })
       .join("");
 
+    // Nụ hoa rải thêm ở vài điểm giữa cành khác (không trùng midFlowers) —
+    // cành đầy đặn hơn mà không phải chỗ nào cũng là hoa nở trọn 5 cánh.
+    var buds = branches
+      .filter(function (_, i) {
+        return i % 4 === 1;
+      })
+      .map(function (b) {
+        return blossomBud((b.x1 + b.x2) / 2 + (Math.random() * 6 - 3), (b.y1 + b.y2) / 2 + (Math.random() * 6 - 3), 2.4 + Math.random() * 1.6);
+      })
+      .join("");
+
+    // Vài lá non điểm xuyết — gắn lệch khỏi những nhánh sâu nhất (đầu cành),
+    // 1 góc ngẫu nhiên khác hướng cành, cho đỡ đơn điệu toàn hoa.
+    var leaves = branches
+      .filter(function (b) {
+        return b.depth <= 2 && Math.random() < 0.5;
+      })
+      .map(function (b) {
+        return leafShape(b.x2, b.y2, Math.random() * 360, 10 + Math.random() * 6);
+      })
+      .join("");
+
     var lixiSvg = "";
     var candidates = branches.filter(function (b) {
       return b.depth >= 2 && b.depth <= 3;
@@ -218,7 +315,11 @@
       lixiSvg += liXiEnvelope(b.x2, b.y2);
     }
 
-    return '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' + branchSvg + midFlowers + flowers + lixiSvg + "</svg>";
+    return (
+      '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' +
+      branchSvg + leaves + buds + midFlowers + flowers + lixiSvg +
+      "</svg>"
+    );
   }
 
   var DECO_BUILDERS = { noel: buildNoelSVG, tet: buildTetSVG };
