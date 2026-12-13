@@ -1471,12 +1471,18 @@ function wbBuildStrokeOrderRow(ch, strokeData) {
   return `<div class="stroke-order-row">${html}</div>`;
 }
 
-// Mỗi từ đơn (1 chữ Hán) 1 khối: hàng tiêu đề (số thứ tự, pinyin, nghĩa, số
-// nét) + hàng dựng nét (xem wbBuildStrokeOrderRow) + 1 hàng mẫu/mờ dần để
-// đồ theo + 1 hàng trống để tự viết.
-function wbBuildSingleCharEntry(v, index, strokeData) {
-  const ch = v.hanzi;
+// Mỗi chữ Hán mới 1 khối: hàng tiêu đề (số thứ tự, pinyin, nghĩa, số nét) +
+// hàng dựng nét (xem wbBuildStrokeOrderRow) + 1 hàng mẫu/mờ dần để đồ theo +
+// 1 hàng trống để tự viết. "entry" là {hanzi, pinyin, vn, contextWord,
+// contextVn} — contextWord có giá trị khi chữ này không có nghĩa/pinyin
+// riêng (chỉ xuất hiện trong từ ghép), lúc đó hiện nghĩa kèm từ gốc thay vì
+// bịa nghĩa riêng cho 1 chữ.
+function wbBuildSingleCharEntry(entry, index, strokeData) {
+  const ch = entry.hanzi;
   const strokeCount = strokeData[ch] ? strokeData[ch].strokes.length : null;
+  const vnLabel = entry.contextWord
+    ? `(trong ${escapeHtml(entry.contextWord)}: ${escapeHtml(entry.contextVn || '')})`
+    : escapeHtml(entry.vn || '');
   const totalCells = Math.max(6, Math.floor(WB_CONTENT_WIDTH_MM / WB_CELL_MM));
 
   // Hàng 1: ô đầu là chữ mẫu đậm KÈM SỐ THỨ TỰ NÉT, các ô sau mờ dần (opacity
@@ -1497,8 +1503,8 @@ function wbBuildSingleCharEntry(v, index, strokeData) {
       <div class="char-entry-header">
         <span class="ce-no">${String(index + 1).padStart(2, '0')}</span>
         <span class="ce-hanzi">${escapeHtml(ch)}</span>
-        <span class="ce-pinyin">${escapeHtml(v.pinyin || '')}</span>
-        <span class="ce-vn">${escapeHtml(v.vn || '')}</span>
+        <span class="ce-pinyin">${escapeHtml(entry.pinyin || '')}</span>
+        <span class="ce-vn${entry.contextWord ? ' ce-context' : ''}">${vnLabel}</span>
         ${strokeCount != null ? `<span class="ce-strokes">${strokeCount} nét</span>` : ''}
       </div>
       ${wbBuildStrokeOrderRow(ch, strokeData)}
@@ -1546,6 +1552,7 @@ const WB_CSS = `
   .ce-hanzi { font-size: 18px; font-weight: 700; font-family: "KaiTi","STKaiti", serif; }
   .ce-pinyin { font-style: italic; }
   .ce-vn { font-weight: 700; flex: 1; }
+  .ce-vn.ce-context { font-weight: 400; font-style: italic; opacity: 0.85; }
   .ce-strokes { font-size: 11.5px; opacity: 0.8; white-space: nowrap; }
   .stroke-order-row { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; padding: 4px; background: #fafafa; border-top: 1px solid #ccc; }
   .stroke-box { width: 30px; height: 30px; border: 1px solid #ddd; background: #fff; flex-shrink: 0; }
@@ -1582,8 +1589,8 @@ const WB_CSS = `
   }
 `;
 
-function wbBuildPageHtml(levelLabel, lesson, vocabList, strokeData) {
-  const wordsHtml = vocabList.map((v, i) => wbBuildSingleCharEntry(v, i, strokeData)).join('');
+function wbBuildPageHtml(levelLabel, lesson, entries, strokeData) {
+  const wordsHtml = entries.map((entry, i) => wbBuildSingleCharEntry(entry, i, strokeData)).join('');
   const title = `${levelLabel} - Bài ${lesson.id} - Vở tập viết từ mới`;
   return `<!DOCTYPE html>
 <html lang="vi">
@@ -1683,12 +1690,51 @@ async function openWritingWorkbook(lessonId) {
     if (win) win.document.body.textContent = 'Không tìm thấy bài học.';
     return;
   }
-  // Chỉ tạo vở tập viết cho TỪ ĐƠN (từ vựng đúng 1 chữ Hán) — từ ghép (2+
-  // chữ) không có đủ dữ liệu đáng tin cậy ở mức từng chữ riêng lẻ (pinyin
-  // lưu theo cả từ, không tách được rạch ròi theo từng âm tiết/chữ), nên bỏ
-  // qua để tránh hiện sai thông tin.
-  const vocabList = (lesson.vocab || []).filter(v => [...v.hanzi].filter(isHanziChar).length === 1);
-  const chars = [...new Set(vocabList.flatMap(v => [...v.hanzi].filter(isHanziChar)))];
+  // Tạo vở tập viết cho MỌI chữ Hán mới trong bài (không chỉ từ đơn). Từ
+  // ghép (2+ chữ) không có pinyin/nghĩa tách sẵn theo từng chữ (dữ liệu lưu
+  // pinyin theo cả từ, vd "qiānzhèng" cho 签证) — với những chữ CHỈ xuất
+  // hiện trong từ ghép, tra pinyin đúng-theo-ngữ-cảnh-từ từ
+  // assets/data/char-pinyin.json (tạo sẵn bằng thư viện pinyin chuẩn, tách
+  // theo từng từ vựng thật chứ không đoán mò), và ghi rõ nghĩa kèm từ gốc
+  // (vd "(trong 专业: chuyên ngành)") thay vì bịa nghĩa riêng cho 1 chữ.
+  const vocab = lesson.vocab || [];
+  const standaloneMap = {};
+  vocab.forEach(v => {
+    const hzChars = [...v.hanzi].filter(isHanziChar);
+    if (hzChars.length === 1) standaloneMap[hzChars[0]] = v;
+  });
+
+  let charPinyinMap = {};
+  try {
+    const inSubfolder = /\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//.test(window.location.pathname);
+    charPinyinMap = await fetchJson(`${inSubfolder ? '../' : ''}assets/data/char-pinyin.json`);
+  } catch (e) {
+    console.warn('Không tải được char-pinyin.json:', e);
+  }
+
+  const seen = new Set();
+  const entries = [];
+  vocab.forEach(v => {
+    const hzChars = [...v.hanzi].filter(isHanziChar);
+    hzChars.forEach(ch => {
+      if (seen.has(ch)) return;
+      seen.add(ch);
+      if (standaloneMap[ch]) {
+        const sv = standaloneMap[ch];
+        entries.push({ hanzi: ch, pinyin: sv.pinyin, vn: sv.vn, contextWord: null });
+      } else {
+        entries.push({
+          hanzi: ch,
+          pinyin: charPinyinMap[ch] || '',
+          vn: null,
+          contextWord: v.hanzi,
+          contextVn: v.vn,
+        });
+      }
+    });
+  });
+
+  const chars = entries.map(e => e.hanzi);
   const strokeData = {};
   await Promise.all(chars.map(async ch => {
     try {
@@ -1697,7 +1743,7 @@ async function openWritingWorkbook(lessonId) {
       strokeData[ch] = null;
     }
   }));
-  const html = wbBuildPageHtml(APP_CONFIG.level, lesson, vocabList, strokeData);
+  const html = wbBuildPageHtml(APP_CONFIG.level, lesson, entries, strokeData);
   if (win && !win.closed) {
     win.document.open();
     win.document.write(html);
