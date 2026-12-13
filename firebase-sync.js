@@ -60,6 +60,16 @@ const firebaseConfig = {
 
 const LOGIN_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>';
 
+// Theme toàn site (Mặc định / Giáng sinh / Tết...) — chỉ tài khoản này được
+// đổi (xem firestore.rules: so khớp request.auth.token.email, không phải
+// field tự khai nên không giả mạo được).
+const THEME_ADMIN_EMAIL = "duongkien.hust@gmail.com";
+const THEME_OPTIONS = [
+  { id: "default", label: "🟠 Mặc định" },
+  { id: "noel", label: "🎄 Giáng sinh" },
+  { id: "tet", label: "🧧 Tết" },
+];
+
 const KNOWN_KEYS = ["hsk1_known_v1", "hsk2_known_v1", "hsk3_known_v1", "hsk4_known_v1", "hsk4b_known_v1"];
 const STREAK_KEY = "hsk_streak_v1";
 const STUDY_TIME_KEY = "hsk_study_time_v1";
@@ -586,9 +596,15 @@ function renderAuthUI(user) {
         </span>`;
       const dropdown = document.createElement("div");
       dropdown.className = "auth-dropdown";
+      const themeItemsHtml = user.email === THEME_ADMIN_EMAIL
+        ? `<div class="auth-dropdown-sep"></div>
+           <div class="auth-dropdown-label">Đổi theme (admin)</div>
+           ${THEME_OPTIONS.map((t) => `<button type="button" class="auth-dropdown-item" data-theme-opt="${t.id}">${t.label}</button>`).join("")}`
+        : "";
       dropdown.innerHTML = `
         <a class="auth-dropdown-item" href="${profileHref()}"><svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><circle cx="12" cy="8" r="4" opacity="0.4"/><path d="M4 20.5C4 16.9 7.58 14 12 14s8 2.9 8 6.5V21H4Z"/></svg> Trang cá nhân</a>
-        <button type="button" class="auth-dropdown-item auth-dropdown-logout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-nav" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Đăng xuất</button>`;
+        <button type="button" class="auth-dropdown-item auth-dropdown-logout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-nav" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Đăng xuất</button>
+        ${themeItemsHtml}`;
       slot.querySelector(".auth-avatar-btn").addEventListener("click", (e) => {
         e.stopPropagation();
         document.querySelectorAll(".auth-dropdown.show").forEach((el) => {
@@ -599,6 +615,16 @@ function renderAuthUI(user) {
       dropdown.querySelector(".auth-dropdown-logout").addEventListener("click", () => {
         resetSyncBaselines();
         signOut(auth);
+      });
+      dropdown.querySelectorAll("[data-theme-opt]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setDoc(doc(db, "config", "theme"), { theme: btn.dataset.themeOpt, updatedAt: serverTimestamp() })
+            .catch((e) => {
+              console.warn("Đổi theme thất bại:", e);
+              alert("Đổi theme không thành công, thử lại sau.");
+            });
+          dropdown.classList.remove("show");
+        });
       });
       // .auth-dropdown vốn định vị position:absolute theo .topbar (ancestor
       // position:relative gần nhất), không phải theo .auth-slot — nên gắn nó
@@ -650,6 +676,21 @@ onAuthStateChanged(auth, (user) => {
     markReady();
   }
 });
+
+// Theme toàn site — public read (xem firestore.rules), lắng nghe liên tục
+// (onSnapshot, không phải getDoc 1 lần) để khi admin đổi theme, MỌI tab
+// đang mở (kể cả người chưa đăng nhập) cũng đổi theo ngay không cần tải
+// lại trang. theme.js (file riêng, load trên mọi trang) lắng nghe sự kiện
+// này để áp theme + hiệu ứng động tương ứng.
+onSnapshot(
+  doc(db, "config", "theme"),
+  (snap) => {
+    const theme = snap.exists() ? snap.data().theme || "default" : "default";
+    window.__hskTheme = theme;
+    window.dispatchEvent(new CustomEvent("hsk:theme-changed", { detail: { theme } }));
+  },
+  (err) => console.warn("Không đọc được theme:", err)
+);
 
 /* ===== Báo lỗi / Góp ý — bình luận công khai lưu thẳng vào Firestore
    (collection "feedback"), thay cho Google Form nhúng iframe trước đây. Ai

@@ -20,5 +20,16 @@ service cloud.firestore {
         && request.resource.data.text.size() <= 1000;
       allow update, delete: if false;
     }
+
+    // Theme toàn site (mặc định/noel/tết...) — ai cũng đọc được (kể cả
+    // chưa đăng nhập, để hiện đúng theme ngay từ đầu), chỉ admin (xác định
+    // qua email xác thực của Google, không phải field tự khai trong dữ
+    // liệu gửi lên — request.auth.token.email lấy từ chính token đã xác
+    // thực, không giả mạo được) mới được đổi.
+    match /config/theme {
+      allow read: if true;
+      allow write: if request.auth != null
+        && request.auth.token.email == "duongkien.hust@gmail.com";
+    }
   }
 }

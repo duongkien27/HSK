@@ -14,6 +14,33 @@
   font-synthesis: none;
 }
 
+/* Theme toàn site (đổi được từ dropdown avatar, chỉ admin — xem
+   firebase-sync.js/theme.js): ghi đè đúng các biến màu cam/đỏ-cam vốn đã
+   dùng xuyên suốt topbar/hero/badge toàn site, nên đổi theme là đổi màu ở
+   MỌI trang (trang chủ lẫn HSK1-4) mà không cần sửa từng chỗ riêng lẻ. */
+:root[data-theme="noel"] {
+  --orange: #b3141f;
+  --orange-dark: #7e0e17;
+  --orange-light: #fdecec;
+  --accent2: #1b7a43;
+}
+:root[data-theme="tet"] {
+  --orange: #c8102e;
+  --orange-dark: #8e0a1f;
+  --orange-light: #fff4d6;
+  --accent2: #e8b923;
+}
+
+/* Hiệu ứng động theo theme (tuyết rơi dịp Noel, hoa đào/mai rơi dịp Tết) —
+   tạo bằng theme.js, phủ cả màn hình, không chặn thao tác (pointer-events:
+   none) và nằm dưới modal/panel (z-index thấp hơn feedback widget/modal). */
+.theme-particles { position: fixed; inset: 0; pointer-events: none; z-index: 40; overflow: hidden; }
+.theme-particle { position: absolute; top: -10%; line-height: 1; animation: theme-fall linear infinite; will-change: transform; }
+@keyframes theme-fall {
+  0% { transform: translate(0, -10vh) rotate(0deg); }
+  100% { transform: translate(var(--drift, 0px), 110vh) rotate(30deg); }
+}
+
 * { box-sizing: border-box; }
 
 html, body {
@@ -949,7 +976,7 @@ html, body {
 
 .auth-dropdown {
   display: none; position: absolute; top: calc(100% + 8px); right: 0; z-index: 50;
-  min-width: 170px; background: var(--card); border: 1px solid var(--line); border-radius: 9px;
+  min-width: 190px; background: var(--card); border: 1px solid var(--line); border-radius: 9px;
   box-shadow: 0 10px 28px rgba(0,0,0,0.2); overflow: hidden; padding: 4px;
 }
 .auth-dropdown.show { display: block; }
@@ -962,6 +989,8 @@ html, body {
 .auth-dropdown-item:hover { background: var(--orange-light); color: var(--orange-dark); }
 .auth-dropdown-logout { color: var(--red); }
 .auth-dropdown-logout:hover { background: #fde3e0; color: var(--red); }
+.auth-dropdown-sep { height: 1px; background: var(--line); margin: 4px 2px; }
+.auth-dropdown-label { font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .3px; padding: 4px 12px 2px; }
 
 /* Đề thi thử (mock exam) */
 .mock-exam-card {
