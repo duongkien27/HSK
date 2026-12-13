@@ -731,13 +731,17 @@ let feedbackUnsub = null;
 
 // Tổng số bình luận thật (không bị giới hạn bởi limit(50) của query hiển
 // thị danh sách) — dùng getCountFromServer riêng (1 lượt đọc rẻ, không cần
-// tải hết toàn bộ document) để hiện cạnh tiêu đề panel.
+// tải hết toàn bộ document) để hiện cạnh tiêu đề panel VÀ ngay trên nút nổi
+// (để thấy số mà không cần mở panel).
 function refreshFeedbackCount() {
   const titleEl = document.getElementById("feedbackPanelTitle");
-  if (!titleEl) return;
+  const fabCountEl = document.getElementById("feedbackFabCount");
+  if (!titleEl && !fabCountEl) return;
   getCountFromServer(collection(db, "feedback"))
     .then((snap) => {
-      titleEl.textContent = "Báo lỗi / Góp ý (" + snap.data().count + ")";
+      const count = snap.data().count;
+      if (titleEl) titleEl.textContent = "Báo lỗi / Góp ý (" + count + ")";
+      if (fabCountEl) fabCountEl.textContent = "(" + count + ")";
     })
     .catch(() => {});
 }
@@ -821,7 +825,8 @@ function ensureFeedbackWidget() {
   fab.id = "feedbackFab";
   fab.innerHTML =
     '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 4V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>' +
-    "<span>Góp ý</span>";
+    "<span>Góp ý</span>" +
+    '<span class="feedback-fab-count" id="feedbackFabCount"></span>';
 
   const panel = document.createElement("div");
   panel.className = "feedback-panel";
@@ -835,6 +840,7 @@ function ensureFeedbackWidget() {
   document.body.appendChild(panel);
 
   renderFeedbackCompose();
+  refreshFeedbackCount();
 
   function openPanel() {
     panel.classList.add("show");

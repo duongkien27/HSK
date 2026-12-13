@@ -575,6 +575,7 @@ html, body {
 }
 .feedback-fab:hover { filter: brightness(1.05); }
 .feedback-fab.active { box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.feedback-fab-count { opacity: 0.85; font-weight: 700; }
 .feedback-panel {
   position: fixed; right: 18px; bottom: 78px; z-index: 56;
   width: 320px; max-width: calc(100vw - 24px);
