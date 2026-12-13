@@ -113,6 +113,14 @@ html, body {
   background-repeat: repeat-x; background-position: bottom left; background-size: 100px 12px;
   pointer-events: none;
 }
+/* Dải đỏ-viền-vàng ở mép dưới topbar khi theme Tết đang bật — cùng cách
+   làm với dải tuyết Noel ở trên. */
+:root[data-theme="tet"] .topbar::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2260%22%20height%3D%2212%22%3E%3Cpath%20d%3D%22M0%2012%20Q%2015%202%2030%207%20T%2060%205%20L60%2012%20Z%22%20fill%3D%22rgba%28200%2C16%2C46%2C0.85%29%22/%3E%3Cpath%20d%3D%22M0%2012%20Q%2015%202%2030%207%20T%2060%205%22%20fill%3D%22none%22%20stroke%3D%22rgba%28232%2C185%2C35%2C0.9%29%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E");
+  background-repeat: repeat-x; background-position: bottom left; background-size: 60px 12px;
+  pointer-events: none;
+}
 /* QUAN TRỌNG: dùng grid (không phải flex) cho 3 cột — flex:1 ở hai bên chỉ
    quyết định khoảng co giãn, không phải giới hạn cứng; khi nội dung một bên
    (vd nút "Đăng nhập" lúc chưa đăng nhập) rộng hơn phần được chia, nó TRÀN
