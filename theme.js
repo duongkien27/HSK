@@ -4,7 +4,14 @@
    được ghi — xem firestore.rules). File này KHÔNG phụ thuộc Firebase,
    chỉ phản ứng với sự kiện, nên dùng được trên mọi trang (kể cả nếu
    firebase-sync.js tải chậm/lỗi mạng — khi đó theme đơn giản là giữ mặc
-   định, trang vẫn hoạt động bình thường). */
+   định, trang vẫn hoạt động bình thường).
+
+   Ảnh minh hoạ hero (cây thông/cành mai) được TẠO BẰNG JS mỗi lần áp theme
+   (thay vì 1 SVG tĩnh vẽ tay cố định) — cây thông dùng các tầng lá hình
+   răng cưa (jagged) rải ngẫu nhiên, cành mai dùng thuật toán phân nhánh đệ
+   quy (random branching) rồi gắn hoa/lì xì vào đầu mỗi nhánh — cho ra hình
+   phức tạp, tự nhiên và mỗi lần tải trang một khác, thay vì vài hình cố
+   định lặp lại y hệt nhau. */
 (function () {
   var PARTICLE_CONFIG = {
     noel: { emoji: ["❄️"], count: 26, durationRange: [9, 16], sizeRange: [14, 24] },
@@ -55,15 +62,185 @@
     hero.appendChild(particleContainer);
   }
 
+  // ===== Tạo hình minh hoạ bằng JS =====
+
+  function starPath(cx, cy, r) {
+    var pts = [];
+    for (var i = 0; i < 10; i++) {
+      var angle = Math.PI / 2 + (i * Math.PI) / 5;
+      var radius = i % 2 === 0 ? r : r * 0.45;
+      var x = cx + Math.cos(angle) * radius;
+      var y = cy - Math.sin(angle) * radius;
+      pts.push((i === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1));
+    }
+    return pts.join(" ") + " Z";
+  }
+
+  // Viền răng cưa (jagged) thay vì tam giác phẳng — mỗi tầng lá thông zigzag
+  // vào/ra xen kẽ dọc 2 cạnh, giống tán lá thông thật hơn tam giác trơn.
+  function jaggedTierPoints(cx, topY, baseY, topW, baseW) {
+    var steps = 6;
+    var left = [], right = [];
+    for (var i = 0; i <= steps; i++) {
+      var f = i / steps;
+      var y = topY + (baseY - topY) * f;
+      var halfW = (topW + (baseW - topW) * f) / 2;
+      var jag = i % 2 === 0 ? 1 : 0.72 + Math.random() * 0.1;
+      left.push((cx - halfW * jag).toFixed(1) + "," + y.toFixed(1));
+      right.unshift((cx + halfW * jag).toFixed(1) + "," + y.toFixed(1));
+    }
+    return left.concat(right).join(" ");
+  }
+
+  function garlandWavePath(cx, topY, bottomY, waves, amp) {
+    var steps = waves * 10;
+    var pts = [];
+    for (var i = 0; i <= steps; i++) {
+      var f = i / steps;
+      var y = topY + (bottomY - topY) * f;
+      var x = cx + Math.sin(f * Math.PI * waves) * amp * (0.25 + f * 0.9);
+      pts.push((i === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1));
+    }
+    return pts.join(" ");
+  }
+
+  function buildNoelSVG() {
+    var cx = 80;
+    var tiers = [
+      { topY: 8, baseY: 78, topW: 8, baseW: 86 },
+      { topY: 48, baseY: 122, topW: 8, baseW: 102 },
+      { topY: 90, baseY: 164, topW: 8, baseW: 120 },
+    ];
+    var greens = ["#1f7a40", "#239149", "#2aa855"];
+    var tierSvg = tiers
+      .map(function (t, i) {
+        return '<polygon points="' + jaggedTierPoints(cx, t.topY, t.baseY, t.topW, t.baseW) + '" fill="' + greens[i] + '"/>';
+      })
+      .join("");
+    var trunk = '<rect x="' + (cx - 10) + '" y="168" width="20" height="28" rx="3" fill="#6b4226"/>';
+    var star = '<path d="' + starPath(cx, 2, 11) + '" fill="#ffd35c"/>';
+    var garland =
+      '<path d="' + garlandWavePath(cx, 22, 162, 4, 40) + '" fill="none" stroke="#ffd35c" stroke-width="2" opacity="0.85"/>';
+    var ornColors = ["#ffcf4d", "#e24b3c", "#ffffff"];
+    var orns = "";
+    for (var i = 0; i < 10; i++) {
+      var tier = tiers[Math.floor(Math.random() * tiers.length)];
+      var f = 0.28 + Math.random() * 0.68;
+      var y = tier.topY + (tier.baseY - tier.topY) * f;
+      var halfW = (tier.topW + (tier.baseW - tier.topW) * f) / 2;
+      var x = cx + (Math.random() * 2 - 1) * halfW * 0.78;
+      orns +=
+        '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4.3" fill="' + ornColors[i % ornColors.length] + '"/>';
+    }
+    return (
+      '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' + trunk + tierSvg + garland + orns + star + "</svg>"
+    );
+  }
+
+  function blossomFlower(cx, cy, r, rotationDeg) {
+    var petals = "";
+    for (var i = 0; i < 5; i++) {
+      var rad = ((rotationDeg + i * 72) * Math.PI) / 180;
+      var px = cx + Math.cos(rad) * r;
+      var py = cy + Math.sin(rad) * r;
+      petals += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (r * 0.62).toFixed(1) + '" fill="#ffd35c"/>';
+    }
+    petals += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 0.42).toFixed(1) + '" fill="#ff8a3d"/>';
+    return "<g>" + petals + "</g>";
+  }
+
+  function liXiEnvelope(x, topY) {
+    var boxY = topY + 8;
+    return (
+      '<line x1="' + x.toFixed(1) + '" y1="' + topY.toFixed(1) + '" x2="' + x.toFixed(1) + '" y2="' + boxY.toFixed(1) + '" stroke="#8a6d1f" stroke-width="1.2"/>' +
+      '<rect x="' + (x - 7).toFixed(1) + '" y="' + boxY.toFixed(1) + '" width="14" height="18" rx="2.5" fill="#d9273a" stroke="#e8b923" stroke-width="1.5"/>' +
+      '<circle cx="' + x.toFixed(1) + '" cy="' + (boxY + 9).toFixed(1) + '" r="3.4" fill="none" stroke="#e8b923" stroke-width="1.3"/>'
+    );
+  }
+
+  // Phân nhánh đệ quy (random branching) — mỗi lần gọi tự rẽ 1-2 nhánh con
+  // với góc/độ dài ngẫu nhiên, dừng khi quá sâu hoặc nhánh quá ngắn (điểm
+  // dừng = đầu cành, nơi gắn hoa). Cho ra dáng cây tự nhiên, không đối xứng
+  // cứng nhắc như vẽ tay, và khác nhau mỗi lần tải trang.
+  function growBranches(x, y, angle, length, depth, branches, terminals) {
+    if (depth <= 0 || length < 10) {
+      terminals.push({ x: x, y: y });
+      return;
+    }
+    var rad = (angle * Math.PI) / 180;
+    var x2 = x + Math.cos(rad) * length;
+    var y2 = y - Math.sin(rad) * length;
+    branches.push({ x1: x, y1: y, x2: x2, y2: y2, depth: depth });
+    var nChildren = depth >= 4 ? 2 : Math.random() < 0.55 ? 2 : 1;
+    for (var i = 0; i < nChildren; i++) {
+      var spread = 16 + Math.random() * 24;
+      var newAngle = angle + (i === 0 ? spread : -spread) * (0.6 + Math.random() * 0.6);
+      growBranches(x2, y2, newAngle, length * (0.6 + Math.random() * 0.16), depth - 1, branches, terminals);
+    }
+  }
+
+  function buildTetSVG() {
+    var branches = [];
+    var terminals = [];
+    growBranches(26, 196, 60, 58, 5, branches, terminals);
+
+    var branchSvg = branches
+      .map(function (b) {
+        var w = Math.max(1.3, b.depth * 1.1);
+        return (
+          '<line x1="' + b.x1.toFixed(1) + '" y1="' + b.y1.toFixed(1) + '" x2="' + b.x2.toFixed(1) + '" y2="' + b.y2.toFixed(1) +
+          '" stroke="#6b4226" stroke-width="' + w.toFixed(1) + '" stroke-linecap="round"/>'
+        );
+      })
+      .join("");
+
+    var flowers = terminals
+      .map(function (t) {
+        return blossomFlower(t.x, t.y, 6.5 + Math.random() * 3, Math.random() * 360);
+      })
+      .join("");
+    var midFlowers = branches
+      .filter(function (_, i) {
+        return i % 3 === 0;
+      })
+      .map(function (b) {
+        return blossomFlower((b.x1 + b.x2) / 2, (b.y1 + b.y2) / 2, 5.5 + Math.random() * 2, Math.random() * 360);
+      })
+      .join("");
+
+    var lixiSvg = "";
+    var candidates = branches.filter(function (b) {
+      return b.depth >= 2 && b.depth <= 3;
+    });
+    for (var k = 0; k < 2 && candidates.length; k++) {
+      var idx = Math.floor(Math.random() * candidates.length);
+      var b = candidates.splice(idx, 1)[0];
+      lixiSvg += liXiEnvelope(b.x2, b.y2);
+    }
+
+    return '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' + branchSvg + midFlowers + flowers + lixiSvg + "</svg>";
+  }
+
+  var DECO_BUILDERS = { noel: buildNoelSVG, tet: buildTetSVG };
+
+  function renderHeroDeco(theme) {
+    var container = document.getElementById("homeHeroDeco");
+    if (!container) return;
+    var builder = DECO_BUILDERS[theme];
+    container.innerHTML = builder ? builder() : "";
+  }
+
   function applyTheme(theme) {
     if (theme === activeTheme) return;
     activeTheme = theme;
     if (theme && theme !== "default") {
       document.documentElement.setAttribute("data-theme", theme);
       spawnParticles(theme);
+      renderHeroDeco(theme);
     } else {
       document.documentElement.removeAttribute("data-theme");
       clearParticles();
+      renderHeroDeco(null);
     }
   }
 
