@@ -25,6 +25,13 @@
     clearParticles();
     var cfg = PARTICLE_CONFIG[theme];
     if (!cfg) return;
+    // Chỉ rơi trong khu vực hero (nền cam/theo theme) ở TRANG CHỦ — không
+    // phải toàn trang — nên gắn vào chính .home-hero (position:relative,
+    // overflow:hidden sẵn có) thay vì document.body. Các trang khác (HSK1-4,
+    // trang cá nhân) không có .home-hero nên tự nhiên không có hiệu ứng rơi,
+    // đúng yêu cầu "tuyết/hoa chỉ rơi ở trang chọn cấp độ".
+    var hero = document.querySelector(".home-hero");
+    if (!hero) return;
     particleContainer = document.createElement("div");
     particleContainer.className = "theme-particles";
     particleContainer.setAttribute("aria-hidden", "true");
@@ -45,7 +52,7 @@
         "--drift:" + driftPx + "px;";
       particleContainer.appendChild(el);
     }
-    document.body.appendChild(particleContainer);
+    hero.appendChild(particleContainer);
   }
 
   function applyTheme(theme) {
