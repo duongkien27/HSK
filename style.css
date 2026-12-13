@@ -84,10 +84,6 @@ html, body {
   white-space: nowrap; text-align: center;
 }
 .topbar-right .streak-badge { padding: 6px 11px; background: #fff; color: var(--orange-dark); }
-/* Icon tìm kiếm: bỏ nền (khác icon-btn khác), chỉ còn icon trần trên nền
-   topbar. */
-.topbar-right #searchToggle { background: none; }
-.topbar-right #searchToggle:hover { background: rgba(255,255,255,0.15); }
 /* Ở các trang HSK, nút đăng nhập luôn là icon (không phải text dài "Đăng
    nhập" như trang chủ), nên auth-slot không cần co lại — co sẽ làm avatar
    tròn (kích thước cố định) bị bóp méo/cắt mất 1 góc khi overflow:hidden
@@ -100,32 +96,12 @@ html, body {
 .topbar-right .auth-login { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Màn hình rất hẹp: "qiuhonghsk" ở giữa chỉ là tên hiển thị, không có chức
-   năng gì — nhường hẳn chỗ cho menu/tìm kiếm/streak/đăng nhập (quan trọng
-   hơn) thay vì để chúng bị ép tới mức bị cắt mất (overflow:hidden khiến nút
-   tìm kiếm/đăng nhập biến mất hẳn, không bấm được, nếu không đủ chỗ). */
+   năng gì — nhường hẳn chỗ cho menu/streak/đăng nhập (quan trọng hơn) thay
+   vì để chúng bị ép tới mức bị cắt mất (overflow:hidden khiến nút đăng
+   nhập biến mất hẳn, không bấm được, nếu không đủ chỗ). */
 @media (max-width: 420px) {
   .topbar.topbar-3col { grid-template-columns: auto auto; justify-content: space-between; }
   .topbar-center { display: none; }
-}
-
-/* Vùng tìm kiếm: chỉ còn icon kính lúp trong thanh công cụ; bấm vào mới mở
-   ô nhập full-width đè lên thanh công cụ (đỡ chiếm chỗ khi không dùng). */
-.topbar-search-overlay {
-  position: absolute; inset: 0; z-index: 5;
-  display: none; align-items: center; gap: 10px; padding: 0 16px;
-  background: linear-gradient(135deg, var(--orange) 0%, var(--accent2) 100%);
-}
-.topbar-search-overlay.show { display: flex; }
-.topbar-search-overlay input {
-  flex: 1; min-width: 0;
-  padding: 9px 14px;
-  border-radius: 8px;
-  border: none;
-  background: rgba(255,255,255,0.92);
-  /* 16px, không phải nhỏ hơn — dưới 16px, Safari iOS tự động zoom cả trang
-     khi focus vào input, làm nội dung hai bên bị cắt mất (trông như tràn). */
-  font-size: 16px;
-  outline: none;
 }
 
 /* Streak badge */
@@ -333,8 +309,7 @@ html, body {
 /* Vocab table */
 .vocab-toolbar { display: flex; gap: 10px; margin-bottom: 12px; align-items: center; flex-wrap: wrap; }
 .vocab-toolbar input[type=search] {
-  /* 16px — dưới ngưỡng này Safari iOS tự động zoom cả trang khi focus vào
-     input (xem ghi chú tương tự ở .topbar-search-overlay input). */
+  /* 16px — dưới ngưỡng này Safari iOS tự động zoom cả trang khi focus vào input. */
   flex: 1; min-width: 180px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); font-size: 16px;
 }
 .vocab-toolbar select,
@@ -845,8 +820,7 @@ html, body {
 .exam-goal-form label { display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; font-weight: 700; color: var(--ink); }
 .exam-goal-hint { font-weight: 400; color: var(--muted); font-size: 12px; }
 .exam-goal-form select, .exam-goal-form input {
-  /* 16px — dưới ngưỡng này Safari iOS tự động zoom cả trang khi focus vào
-     input (xem ghi chú tương tự ở .topbar-search-overlay input). */
+  /* 16px — dưới ngưỡng này Safari iOS tự động zoom cả trang khi focus vào input. */
   padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line);
   font-size: 16px; font-family: inherit; color: var(--ink); background-color: var(--card);
 }

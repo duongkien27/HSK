@@ -604,15 +604,6 @@ function renderVocabAll(main) {
   if (state.searchQuery) search.focus();
 }
 
-/* Called by topbar global search */
-function focusVocabAllFilter() {
-  const el = document.getElementById('vocabAllSearch');
-  if (el) {
-    el.value = state.searchQuery;
-    el.dispatchEvent(new Event('input'));
-  }
-}
-
 /* ===== Lesson page ===== */
 function renderLesson(main, lesson, tab) {
   const idx = LESSONS.findIndex(l => l.id === lesson.id);
@@ -1784,43 +1775,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     document.getElementById('sidebarBackdrop').classList.toggle('show');
   });
   document.getElementById('sidebarBackdrop').addEventListener('click', closeMobileSidebar);
-
-  const globalSearch = document.getElementById('globalSearch');
-  let debounceTimer;
-  globalSearch.addEventListener('input', () => {
-    state.searchQuery = globalSearch.value;
-    clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => {
-      if (parseRoute()[0] !== 'vocab-all') {
-        location.hash = '#/vocab-all';
-      } else {
-        focusVocabAllFilter();
-      }
-    }, 150);
-  });
-
-  // Vùng tìm kiếm trên thanh công cụ chỉ còn icon kính lúp — bấm vào mới mở
-  // ô nhập (đè lên thanh công cụ), đỡ chiếm chỗ khi không dùng.
-  const searchOverlay = document.getElementById('topbarSearchOverlay');
-  const searchToggle = document.getElementById('searchToggle');
-  function openTopbarSearch() {
-    searchOverlay.classList.add('show');
-    globalSearch.focus();
-  }
-  function closeTopbarSearch() {
-    searchOverlay.classList.remove('show');
-  }
-  if (searchToggle) searchToggle.addEventListener('click', openTopbarSearch);
-  const searchClose = document.getElementById('searchClose');
-  if (searchClose) searchClose.addEventListener('click', closeTopbarSearch);
-  globalSearch.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeTopbarSearch();
-  });
-  // Đóng ô tìm kiếm khi đã điều hướng sang trang vocab-all (ô tìm thật ở đó
-  // đã nhận giá trị qua focusVocabAllFilter) — tránh đè mãi trên thanh công cụ.
-  window.addEventListener('hashchange', () => {
-    if (parseRoute()[0] === 'vocab-all') closeTopbarSearch();
-  });
 
   document.getElementById('fcClose').addEventListener('click', closeFlashcardModal);
   setupFlashcardSwipe();

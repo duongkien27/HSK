@@ -2,6 +2,19 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
+<script>
+(function () {
+  // Nếu trang được mở qua GitHub Pages (duongkien27.github.io/HSK/...) thay
+  // vì domain chính thức (qiuhonghsk.web.app) — chuyển hướng ngay sang domain
+  // chính, giữ nguyên đường dẫn/query/hash. Tránh 2 bản trùng nội dung tồn
+  // tại song song (trùng SEO, và đăng nhập Google/Firestore chỉ hoạt động
+  // đúng trên domain đã cấu hình trong Firebase Auth, không phải GitHub Pages).
+  if (location.hostname === "duongkien27.github.io") {
+    var path = location.pathname.replace(/^\/HSK/, "") || "/";
+    location.replace("https://qiuhonghsk.web.app" + path + location.search + location.hash);
+  }
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>qiuhonghsk - HSK1</title>
 <meta name="description" content="Ôn tập đầy đủ 15 bài HSK1 theo giáo trình 新HSK教程1 (chuẩn 3.0, bản tiếng Việt): từ vựng, ngữ pháp, bài khóa, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
@@ -26,8 +39,8 @@
 <meta name="twitter:description" content="Ôn tập đầy đủ 15 bài HSK1 theo giáo trình 新HSK教程1 (chuẩn 3.0, bản tiếng Việt): từ vựng, ngữ pháp, bài khóa, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
 <meta name="twitter:image" content="https://qiuhonghsk.web.app/assets/covers/hsk1-cover.jpg">
 <link rel="icon" type="image/png" href="../assets/icons/favicon-root.png">
-<link rel="stylesheet" href="../style.css?v=1.1.33">
-<link rel="stylesheet" href="theme.css?v=1.1.33">
+<link rel="stylesheet" href="../style.css?v=1.1.34">
+<link rel="stylesheet" href="theme.css?v=1.1.34">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K2CWKC3S"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -50,13 +63,6 @@
         <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
         <span class="streak-text"><span class="streak-count">0</span></span>
       </div>
-      <button class="icon-btn" id="searchToggle" title="Tìm từ vựng">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      </button>
-    </div>
-    <div class="topbar-search-overlay" id="topbarSearchOverlay">
-      <input type="search" id="globalSearch" placeholder="Tìm từ vựng (Hán tự / pinyin / nghĩa)…">
-      <button type="button" class="icon-btn" id="searchClose" title="Đóng">✕</button>
     </div>
   </header>
 
@@ -177,11 +183,11 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="../app.js?v=1.1.33"></script>
-<script src="../streak.js?v=1.1.33"></script>
-<script src="../domain-notice.js?v=1.1.33"></script>
-<script src="../study-stats.js?v=1.1.33"></script>
-<script type="module" src="../firebase-sync.js?v=1.1.33"></script>
+<script src="../app.js?v=1.1.34"></script>
+<script src="../streak.js?v=1.1.34"></script>
+<script src="../domain-notice.js?v=1.1.34"></script>
+<script src="../study-stats.js?v=1.1.34"></script>
+<script type="module" src="../firebase-sync.js?v=1.1.34"></script>
 
 </body>
 </html>
