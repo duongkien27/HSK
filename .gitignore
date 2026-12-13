@@ -71,3 +71,6 @@ node_modules/
 # local dev tooling / generated worksheets (not part of the deployed site)
 scripts/
 worksheets/
+
+# local-only reference images (not used by any code, not for deployment)
+assets/theme/
