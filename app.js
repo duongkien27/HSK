@@ -211,6 +211,18 @@ function buildSidebar() {
   if (switchLink) switchLink.innerHTML = `${SWITCH_ICON_SVG} ${switchLink.textContent.trim()}`;
 }
 
+// Chỉ thành viên đã đăng nhập mới tải được PDF giáo trình (tránh chia sẻ
+// link Drive tràn lan khi chưa xác thực). window.__hskAuthUser được
+// firebase-sync.js cập nhật mỗi khi trạng thái đăng nhập thay đổi.
+function requireLoginToDownload(e) {
+  if (!window.__hskAuthUser) {
+    e.preventDefault();
+    alert('Bạn cần đăng nhập để tải giáo trình. Vui lòng đăng nhập (nút ở góc trên) rồi thử lại.');
+    return false;
+  }
+  return true;
+}
+
 /* ===== Home ===== */
 function renderHome(main) {
   const totalVocab = totalVocabCount();
@@ -232,7 +244,7 @@ function renderHome(main) {
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 10px;">
         <a href="#/vocab-all"><button class="btn btn-primary">Xem toàn bộ từ vựng</button></a>
         <a href="#/flashcard"><button class="btn btn-ghost">Bắt đầu Flashcard</button></a>
-        ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener"><button class="btn btn-ghost">Tải giáo trình</button></a>` : ''}
+        ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener" onclick="return requireLoginToDownload(event)"><button class="btn btn-ghost">Tải giáo trình</button></a>` : ''}
       </div>
 
       <div class="section-title">Danh sách bài học</div>
