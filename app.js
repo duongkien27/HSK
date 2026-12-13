@@ -232,6 +232,7 @@ function renderHome(main) {
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 10px;">
         <a href="#/vocab-all"><button class="btn btn-primary">Xem toàn bộ từ vựng</button></a>
         <a href="#/flashcard"><button class="btn btn-ghost">Bắt đầu Flashcard</button></a>
+        ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener"><button class="btn btn-ghost">Tải giáo trình</button></a>` : ''}
       </div>
 
       <div class="section-title">Danh sách bài học</div>
