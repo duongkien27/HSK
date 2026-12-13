@@ -688,10 +688,14 @@ html, body {
 .home-hero {
   position: relative;
   overflow: hidden;
+  /* Dùng thẳng var(--orange)/var(--accent2) (giống topbar/feedback panel…)
+     thay vì màu cố định — trước đây hero vẫn giữ nguyên màu cam dù đổi
+     theme (chỉ các phần nhỏ như badge/nút đổi theo), nhìn "đơn giản"/không
+     rõ đổi theme vì mảng nền LỚN NHẤT lại không phản ứng theo theme. */
   background:
     radial-gradient(ellipse 60% 70% at 12% -15%, rgba(255,255,255,.28), transparent 60%),
     radial-gradient(ellipse 65% 85% at 108% 115%, rgba(0,0,0,.28), transparent 60%),
-    linear-gradient(150deg, #f4974f 0%, #e2692f 32%, #c94a34 64%, #8c2d26 100%);
+    linear-gradient(150deg, var(--orange) 0%, var(--accent2) 100%);
   color: #fff; text-align: center;
   padding: 56px 24px 72px;
 }
@@ -707,6 +711,17 @@ html, body {
   color: rgba(255,255,255,0.07);
   font-family: "PingFang SC", "Microsoft YaHei", "Heiti SC", "SimHei", "Noto Sans SC", sans-serif;
   pointer-events: none; user-select: none; z-index: 0;
+}
+/* Ảnh minh hoạ theo theme (cây thông Noel / cành mai Tết) — mặc định ẩn
+   (mobile-first); chỉ hiện từ @media (min-width: 1040px) trở lên, vì cột
+   nội dung giữa rộng 720px căn giữa, cần dư tối thiểu ~148px mỗi bên để ảnh
+   rộng 130px (neo cách lề trái 18px) không bao giờ đè vào cột đó — dưới
+   ngưỡng này ẩn hẳn để không có nguy cơ chồng chữ, thay vì chỉ thu nhỏ. */
+.home-hero-deco { position: absolute; inset: 0; pointer-events: none; z-index: 0; display: none; }
+.home-hero-deco svg { position: absolute; left: 18px; bottom: 0; width: 130px; height: auto; opacity: 0.95; display: none; }
+@media (min-width: 1040px) {
+  :root[data-theme="noel"] .home-hero-deco, :root[data-theme="tet"] .home-hero-deco { display: block; }
+  :root[data-theme="noel"] .deco-noel, :root[data-theme="tet"] .deco-tet { display: block; }
 }
 .home-hero-inner { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; }
 .home-hero h1 { margin: 0 0 12px; font-size: 32px; font-weight: 800; letter-spacing: .3px; }
