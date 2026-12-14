@@ -829,11 +829,6 @@ html, body {
 .domain-notice-tip .icon-ui { width: 15px; height: 15px; vertical-align: -2px; margin-right: 2px; }
 .domain-notice-modal h3 { margin: 0; font-size: 17px; color: var(--orange-dark); }
 .domain-notice-modal p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink); }
-.domain-notice-modal .domain-notice-link {
-  font-weight: 800; color: var(--orange-dark); word-break: break-all;
-  text-decoration: underline;
-}
-.domain-notice-modal .domain-notice-link:hover { color: var(--orange); }
 .domain-notice-tip {
   background: var(--orange-light); color: var(--orange-dark); border-radius: 9px;
   padding: 10px 12px; font-size: 13px; text-align: left;
