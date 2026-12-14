@@ -8,9 +8,7 @@
   var STORAGE_KEY = "whatsNewShown_" + WHATS_NEW_VERSION;
   var FEATURES = [
     "<strong>Luyện ngữ pháp với AI</strong> – đặt câu áp dụng từng điểm ngữ pháp, được AI chấm đúng/sai và gợi ý sửa ngay trong tab Ngữ pháp.",
-    "<strong>Theme mùa lễ hội</strong> – trang chủ có thể đổi giao diện Giáng sinh/Tết với hiệu ứng động.",
-    "<strong>Tải giáo trình PDF</strong> – thêm nút tải file PDF giáo trình ngay tại mỗi cấp độ (cần đăng nhập).",
-    "<strong>Flashcard thông minh hơn</strong> – ôn xong hiện số từ đã/chưa thuộc, có thể học lại hoặc chuyển ngay sang bài tiếp theo."
+    "<strong>Tải giáo trình PDF</strong> – thêm nút tải file PDF giáo trình ngay tại mỗi cấp độ (cần đăng nhập)."
   ];
 
   function showNotice() {
