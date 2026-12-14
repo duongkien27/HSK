@@ -1081,6 +1081,7 @@ function escapeHtml(s) {
 let fcDeck = [];
 let fcIndex = 0;
 let fcMode = 'hanzi'; // front shown
+let fcScope = 'all';
 
 function renderFlashcardSetup(main) {
   main.innerHTML = `
@@ -1132,6 +1133,7 @@ function renderFlashcardSetup(main) {
     else { const lid = parseInt(scope.replace('lesson-', ''), 10); deck = ALL_VOCAB.filter(v => v.lessonId === lid); }
     if (!deck.length) { alert('Không có từ nào trong phạm vi này (có thể bạn đã thuộc hết!).'); return; }
     shuffle(deck);
+    fcScope = scope;
     fcDeck = deck;
     fcIndex = 0;
     openFlashcardModal();
@@ -1181,13 +1183,33 @@ function showFlashcard() {
   document.getElementById('fcSwipeNo').style.opacity = 0;
   const progress = document.getElementById('fcProgress');
   updateFcStats();
+  const controls = document.querySelector('.flashcard-controls');
   if (fcIndex >= fcDeck.length) {
-    document.getElementById('fcFront').innerHTML = `<div style="font-size:20px; display:flex; align-items:center; justify-content:center; gap:8px;">Hoàn thành!</div><div class="fc-hint">Bạn đã ôn qua ${fcDeck.length} thẻ.</div>`;
+    const known = fcDeck.filter(v => isKnown(v.key)).length;
+    const unknownCnt = fcDeck.length - known;
+    const next = fcNextLessonTarget();
+    document.getElementById('fcFront').innerHTML = `
+      <div class="fc-complete">
+        <div style="font-size:20px; display:flex; align-items:center; justify-content:center; gap:8px;">Hoàn thành!</div>
+        <div class="fc-hint">Bạn đã ôn qua ${fcDeck.length} thẻ.</div>
+        <div class="fc-complete-stats">
+          <span class="fc-known">${known} từ đã thuộc</span>
+          <span class="fc-unknown">${unknownCnt} từ chưa thuộc</span>
+        </div>
+        <div class="fc-complete-actions">
+          <button class="btn btn-ghost" id="fcRestartBtn">↻ Học lại</button>
+          <button class="btn btn-primary" id="fcNextLessonBtn">${next ? 'Bài tiếp theo' : 'Hoàn tất'}</button>
+        </div>
+      </div>`;
     document.getElementById('fcBack').innerHTML = '';
     progress.textContent = `${fcDeck.length} / ${fcDeck.length}`;
     document.getElementById('fcAnswers').style.visibility = 'hidden';
+    if (controls) controls.style.display = 'none';
+    document.getElementById('fcRestartBtn').addEventListener('click', fcRestart);
+    document.getElementById('fcNextLessonBtn').addEventListener('click', fcGoNext);
     return;
   }
+  if (controls) controls.style.display = '';
   document.getElementById('fcAnswers').style.visibility = 'visible';
   document.getElementById('fcPrev').disabled = fcIndex === 0;
   const v = fcDeck[fcIndex];
@@ -1225,6 +1247,39 @@ function fcNext(correct) {
     if (!correct && isKnown(v.key)) toggleKnown(v.key);
   }
   fcIndex++;
+  showFlashcard();
+}
+
+function fcNextLessonTarget() {
+  if (!fcScope.startsWith('lesson-')) return null;
+  const lid = parseInt(fcScope.replace('lesson-', ''), 10);
+  const idx = LESSONS.findIndex(l => l.id === lid);
+  if (idx === -1) return null;
+  return LESSONS[idx + 1] || null;
+}
+
+function fcRestart() {
+  shuffle(fcDeck);
+  fcIndex = 0;
+  showFlashcard();
+}
+
+async function fcGoNext() {
+  const next = fcNextLessonTarget();
+  if (!next) { closeFlashcardModal(); location.hash = '#/'; return; }
+  const btn = document.getElementById('fcNextLessonBtn');
+  if (btn) { btn.disabled = true; btn.textContent = 'Đang tải…'; }
+  await ensureLessonLoaded(next.id);
+  const deck = ALL_VOCAB.filter(v => v.lessonId === next.id);
+  if (!deck.length) {
+    alert('Bài tiếp theo chưa có từ vựng.');
+    if (btn) { btn.disabled = false; btn.textContent = 'Bài tiếp theo'; }
+    return;
+  }
+  shuffle(deck);
+  fcScope = 'lesson-' + next.id;
+  fcDeck = deck;
+  fcIndex = 0;
   showFlashcard();
 }
 
