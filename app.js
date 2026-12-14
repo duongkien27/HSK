@@ -1108,7 +1108,14 @@ async function geminiRequest(body, key) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body)
   });
-  if (!res.ok) throw new Error(`Lỗi gọi AI (HTTP ${res.status}).`);
+  if (!res.ok) {
+    let detail = '';
+    try {
+      const errBody = await res.json();
+      detail = (errBody.error && errBody.error.message) || '';
+    } catch (e) { /* response body wasn't JSON, ignore */ }
+    throw new Error(`Lỗi gọi AI (HTTP ${res.status})${detail ? ': ' + detail : ''}`);
+  }
   const data = await res.json();
   return (data.candidates && data.candidates[0] && data.candidates[0].content &&
     data.candidates[0].content.parts || []).map(p => p.text || '').join('');
