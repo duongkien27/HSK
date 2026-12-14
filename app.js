@@ -1102,7 +1102,7 @@ function escapeHtml(s) {
    instead of silently doing nothing. */
 async function geminiRequest(body, key) {
   if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(key)}`;
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
