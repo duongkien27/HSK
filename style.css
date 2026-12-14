@@ -626,10 +626,14 @@ html, body {
   background: var(--bg); border-radius: 14px; width: 100%; max-width: 480px;
   padding: 16px; display: flex; flex-direction: column; gap: 14px;
 }
-.flashcard-header { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); font-weight: 700; }
+.flashcard-header { position: relative; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); font-weight: 700; }
 .flashcard-header .icon-btn { background: var(--line); color: var(--ink); margin-left: auto; }
+.fc-header-center {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: flex; align-items: center; gap: 10px; max-width: 70%;
+}
 .fc-lesson { font-size: 12.5px; font-weight: 600; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 110px; }
-.fc-stats { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; }
+.fc-stats { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; white-space: nowrap; }
 .fc-known { color: #22a55a; }
 .fc-known::before { content: '●'; margin-right: 4px; font-size: 10px; }
 .fc-unknown { color: #e5484d; }
