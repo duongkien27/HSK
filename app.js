@@ -1096,12 +1096,11 @@ function escapeHtml(s) {
 
 /* ===== AI sentence-grading exercises (Gemini free tier) =====
    Used by the Grammar tab ("đặt câu áp dụng ngữ pháp") and the vocab
-   translate/sentence exercises. APP_CONFIG.geminiApiKey is empty by default;
-   the markup/wiring below always renders, but calling the API fails fast
-   with a clear Vietnamese message if no key is configured, instead of
-   silently doing nothing. */
-async function geminiRequest(body) {
-  const key = APP_CONFIG.geminiApiKey;
+   translate/sentence exercises. APP_CONFIG.geminiApiKeyGrammar is empty by
+   default; the markup/wiring below always renders, but calling the API
+   fails fast with a clear Vietnamese message if no key is configured,
+   instead of silently doing nothing. */
+async function geminiRequest(body, key) {
   if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
   const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`;
   const res = await fetch(url, {
@@ -1115,11 +1114,13 @@ async function geminiRequest(body) {
     data.candidates[0].content.parts || []).map(p => p.text || '').join('');
 }
 
+/* Dùng 2 API key Gemini riêng (2 tài khoản Google khác nhau) cho 2 tác vụ,
+   để chấm bài ngữ pháp và chat không tranh chung 1 quota free-tier. */
 async function callGeminiJudge(promptText) {
   const text = await geminiRequest({
     contents: [{ parts: [{ text: promptText }] }],
     generationConfig: { temperature: 0.2 }
-  });
+  }, APP_CONFIG.geminiApiKeyGrammar);
   return parseAiVerdict(text);
 }
 
@@ -1208,7 +1209,7 @@ async function callGeminiChat(history) {
     systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT }] },
     contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
     generationConfig: { temperature: 0.4 }
-  });
+  }, APP_CONFIG.geminiApiKeyChat);
   return text.trim() || 'AI không trả lời được, thử lại sau.';
 }
 
