@@ -39,8 +39,8 @@
 <meta name="twitter:description" content="Ôn tập đầy đủ 10 bài HSK4上 theo giáo trình 新HSK教程4上 (chuẩn 3.0, bản tiếng Việt): từ vựng, ngữ pháp, bài khóa, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
 <meta name="twitter:image" content="https://qiuhonghsk.web.app/assets/covers/hsk4-cover.jpg">
 <link rel="icon" type="image/png" href="../assets/icons/favicon-root.png">
-<link rel="stylesheet" href="../style.css?v=1.1.46">
-<link rel="stylesheet" href="theme.css?v=1.1.46">
+<link rel="stylesheet" href="../style.css?v=1.1.47">
+<link rel="stylesheet" href="theme.css?v=1.1.47">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K2CWKC3S"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -177,7 +177,10 @@
     dataDir: 'data/',
     audioDir: '../Audio/HSK4/',
     storageKey: 'hsk4_known_v1',
-    courseBookUrl: 'https://drive.google.com/drive/folders/1lkAlV0udf66RNnPbEQNINhsSjhjJxsQr?usp=sharing'
+    courseBookUrl: 'https://drive.google.com/drive/folders/1lkAlV0udf66RNnPbEQNINhsSjhjJxsQr?usp=sharing',
+    // Gemini API key (free tier, https://aistudio.google.com/apikey) dùng để
+    // chấm bài tập đặt câu/dịch câu bằng AI. Để trống thì tính năng này tự ẩn.
+    geminiApiKey: ''
   };
 </script>
 <script>
@@ -189,12 +192,12 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="../app.js?v=1.1.46"></script>
-<script src="../theme.js?v=1.1.46"></script>
-<script src="../streak.js?v=1.1.46"></script>
-<script src="../domain-notice.js?v=1.1.46"></script>
-<script src="../study-stats.js?v=1.1.46"></script>
-<script type="module" src="../firebase-sync.js?v=1.1.46"></script>
+<script src="../app.js?v=1.1.47"></script>
+<script src="../theme.js?v=1.1.47"></script>
+<script src="../streak.js?v=1.1.47"></script>
+<script src="../domain-notice.js?v=1.1.47"></script>
+<script src="../study-stats.js?v=1.1.47"></script>
+<script type="module" src="../firebase-sync.js?v=1.1.47"></script>
 
 </body>
 </html>

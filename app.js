@@ -859,9 +859,26 @@ function renderGrammarTab(el, lesson) {
       <h3 class="hanzi">${g.title}</h3>
       <div class="explain">${g.explanation_vn}</div>
       ${g.examples && g.examples.length ? g.examples.map(exampleRowHtml).join('') : ''}
+      ${aiExerciseHtml('Luyện tập: đặt 1 câu áp dụng ngữ pháp này', 'Nhập câu Hán tự của bạn…')}
     </div>
   `).join('');
   attachVocabRowEvents(el);
+  attachAiExerciseEvents(el, lesson.grammar, buildGrammarAiPrompt);
+}
+
+function buildGrammarAiPrompt(g, answer) {
+  const examplesText = (g.examples || []).map(ex => `- ${ex.cn}${ex.vn ? ` (${ex.vn})` : ''}`).join('\n');
+  return `Bạn là giáo viên tiếng Trung chấm bài cho người Việt học HSK.
+Điểm ngữ pháp đang luyện: "${g.title}".
+Giải thích ngữ pháp: ${g.explanation_vn}
+Câu ví dụ mẫu:
+${examplesText || '(không có)'}
+
+Học viên đặt câu sau để áp dụng đúng ngữ pháp trên:
+"${answer}"
+
+Hãy đánh giá câu này có dùng ĐÚNG cấu trúc ngữ pháp "${g.title}" không (ngữ pháp sai, thiếu, thừa thành phần, hoặc dùng cấu trúc khác thì tính là sai dù câu vẫn có thể đúng nghĩa). Chỉ trả lời bằng đúng 1 object JSON, không kèm chữ nào khác, không bọc trong markdown, theo đúng format:
+{"verdict":"correct|partial|incorrect","feedback":"nhận xét ngắn gọn bằng tiếng Việt, nêu rõ lỗi sai nếu có","correction":"nếu sai hoặc gần đúng thì viết lại 1 câu đúng tương tự, nếu đã đúng để chuỗi rỗng"}`;
 }
 
 function audioSrc(filename) {
@@ -1075,6 +1092,100 @@ function renderTextsTab(el, lesson) {
 
 function escapeHtml(s) {
   return (s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+/* ===== AI sentence-grading exercises (Gemini free tier) =====
+   Used by the Grammar tab ("đặt câu áp dụng ngữ pháp") and the vocab
+   translate/sentence exercises. APP_CONFIG.geminiApiKey is empty by default;
+   the markup/wiring below always renders, but calling the API fails fast
+   with a clear Vietnamese message if no key is configured, instead of
+   silently doing nothing. */
+async function callGeminiJudge(promptText) {
+  const key = APP_CONFIG.geminiApiKey;
+  if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: promptText }] }],
+      generationConfig: { temperature: 0.2 }
+    })
+  });
+  if (!res.ok) throw new Error(`Lỗi gọi AI (HTTP ${res.status}).`);
+  const data = await res.json();
+  const text = (data.candidates && data.candidates[0] && data.candidates[0].content &&
+    data.candidates[0].content.parts || []).map(p => p.text || '').join('');
+  return parseAiVerdict(text);
+}
+
+function parseAiVerdict(text) {
+  const match = text.match(/\{[\s\S]*\}/);
+  if (match) {
+    try {
+      const obj = JSON.parse(match[0]);
+      if (obj && obj.verdict) return obj;
+    } catch (e) { /* fall through to raw-text fallback below */ }
+  }
+  return { verdict: 'unknown', feedback: text.trim() || 'AI không trả về kết quả hợp lệ, thử lại sau.' };
+}
+
+const AI_VERDICT_META = {
+  correct: { icon: '✅', label: 'Đúng', cls: 'ai-correct' },
+  partial: { icon: '⚠️', label: 'Gần đúng', cls: 'ai-partial' },
+  incorrect: { icon: '❌', label: 'Chưa đúng', cls: 'ai-incorrect' },
+  unknown: { icon: 'ℹ️', label: '', cls: 'ai-unknown' }
+};
+
+function renderAiVerdictHtml(v) {
+  const m = AI_VERDICT_META[v.verdict] || AI_VERDICT_META.unknown;
+  return `
+    <div class="ai-verdict ${m.cls}">
+      <div class="ai-verdict-head">${m.icon} ${m.label}</div>
+      ${v.feedback ? `<div class="ai-verdict-feedback">${escapeHtml(v.feedback)}</div>` : ''}
+      ${v.correction ? `<div class="ai-verdict-correction"><strong>Gợi ý câu đúng:</strong> ${escapeHtml(v.correction)}</div>` : ''}
+    </div>`;
+}
+
+function aiExerciseHtml(label, placeholder) {
+  return `
+    <div class="ai-exercise">
+      <div class="ai-exercise-label">🤖 ${label}</div>
+      <textarea class="ai-exercise-input" placeholder="${escapeHtml(placeholder)}" rows="2"></textarea>
+      <div class="ai-exercise-actions">
+        <button type="button" class="btn btn-ghost ai-exercise-submit">Chấm bằng AI</button>
+      </div>
+      <div class="ai-exercise-result"></div>
+    </div>`;
+}
+
+/* Wires every .ai-exercise inside el, in DOM order, against the aligned
+   `items` array (same order they were rendered in) — buildPrompt(item,
+   answer) returns the prompt string sent to Gemini for that one exercise. */
+function attachAiExerciseEvents(el, items, buildPrompt) {
+  el.querySelectorAll('.ai-exercise').forEach((node, i) => {
+    const item = items[i];
+    const btn = node.querySelector('.ai-exercise-submit');
+    const input = node.querySelector('.ai-exercise-input');
+    const result = node.querySelector('.ai-exercise-result');
+    btn.addEventListener('click', async () => {
+      const answer = input.value.trim();
+      if (!answer) { input.focus(); return; }
+      const originalLabel = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Đang chấm…';
+      result.innerHTML = '';
+      try {
+        const verdict = await callGeminiJudge(buildPrompt(item, answer));
+        result.innerHTML = renderAiVerdictHtml(verdict);
+      } catch (err) {
+        result.innerHTML = `<div class="ai-exercise-error">${escapeHtml(err.message || 'Không chấm được, thử lại sau.')}</div>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = originalLabel;
+      }
+    });
+  });
 }
 
 /* ===== Flashcard ===== */

@@ -424,6 +424,25 @@ html, body {
 .example-row .ex-pinyin { color: var(--orange-dark); }
 .example-row .ex-vn { color: var(--muted); }
 
+/* AI sentence-grading exercises (Grammar tab, vocab practice) */
+.ai-exercise { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.ai-exercise-label { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.ai-exercise-input {
+  width: 100%; resize: vertical; font: inherit; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--ink);
+}
+.ai-exercise-input:focus { outline: none; border-color: var(--orange); }
+.ai-exercise-actions { margin-top: 8px; }
+.ai-exercise-result:not(:empty) { margin-top: 10px; }
+.ai-verdict { padding: 10px 12px; border-radius: 9px; font-size: 13.5px; background: var(--bg); }
+.ai-verdict-head { font-weight: 700; margin-bottom: 4px; }
+.ai-verdict.ai-correct { background: #e1f3e4; }
+.ai-verdict.ai-partial { background: #fdf2d9; }
+.ai-verdict.ai-incorrect { background: #fbe4e4; }
+.ai-verdict-feedback { line-height: 1.5; }
+.ai-verdict-correction { margin-top: 6px; line-height: 1.5; }
+.ai-exercise-error { font-size: 13px; color: var(--red); }
+
 /* Texts */
 .text-card {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
