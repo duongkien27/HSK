@@ -1131,17 +1131,17 @@ function parseAiVerdict(text) {
 }
 
 const AI_VERDICT_META = {
-  correct: { icon: '✅', label: 'Đúng', cls: 'ai-correct' },
-  partial: { icon: '⚠️', label: 'Gần đúng', cls: 'ai-partial' },
-  incorrect: { icon: '❌', label: 'Chưa đúng', cls: 'ai-incorrect' },
-  unknown: { icon: 'ℹ️', label: '', cls: 'ai-unknown' }
+  correct: { icon: CHECK_ICON_SVG, label: 'Đúng', cls: 'ai-correct' },
+  partial: { icon: '', label: 'Gần đúng', cls: 'ai-partial' },
+  incorrect: { icon: CROSS_ICON_SVG, label: 'Chưa đúng', cls: 'ai-incorrect' },
+  unknown: { icon: '', label: '', cls: 'ai-unknown' }
 };
 
 function renderAiVerdictHtml(v) {
   const m = AI_VERDICT_META[v.verdict] || AI_VERDICT_META.unknown;
   return `
     <div class="ai-verdict ${m.cls}">
-      <div class="ai-verdict-head">${m.icon} ${m.label}</div>
+      <div class="ai-verdict-head">${m.icon}${m.icon ? ' ' : ''}${m.label}</div>
       ${v.feedback ? `<div class="ai-verdict-feedback">${escapeHtml(v.feedback)}</div>` : ''}
       ${v.correction ? `<div class="ai-verdict-correction"><strong>Gợi ý câu đúng:</strong> ${escapeHtml(v.correction)}</div>` : ''}
     </div>`;
@@ -1150,7 +1150,7 @@ function renderAiVerdictHtml(v) {
 function aiExerciseHtml(label, placeholder) {
   return `
     <div class="ai-exercise">
-      <div class="ai-exercise-label">🤖 ${label}</div>
+      <div class="ai-exercise-label">${label}</div>
       <textarea class="ai-exercise-input" placeholder="${escapeHtml(placeholder)}" rows="2"></textarea>
       <div class="ai-exercise-actions">
         <button type="button" class="btn btn-ghost ai-exercise-submit">Chấm bằng AI</button>

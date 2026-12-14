@@ -437,8 +437,10 @@ html, body {
 .ai-verdict { padding: 10px 12px; border-radius: 9px; font-size: 13.5px; background: var(--bg); }
 .ai-verdict-head { font-weight: 700; margin-bottom: 4px; }
 .ai-verdict.ai-correct { background: #e1f3e4; }
+.ai-verdict.ai-correct .ai-verdict-head { color: var(--green); }
 .ai-verdict.ai-partial { background: #fdf2d9; }
 .ai-verdict.ai-incorrect { background: #fbe4e4; }
+.ai-verdict.ai-incorrect .ai-verdict-head { color: var(--red); }
 .ai-verdict-feedback { line-height: 1.5; }
 .ai-verdict-correction { margin-top: 6px; line-height: 1.5; }
 .ai-exercise-error { font-size: 13px; color: var(--red); }
