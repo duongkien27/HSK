@@ -690,6 +690,18 @@ html, body {
 @media (max-width: 480px) {
   .ai-chat-panel { right: 10px; left: 10px; width: auto; bottom: 74px; height: 60vh; }
 }
+
+/* Nút nổi "lên đầu trang" — giữa cạnh dưới, không đụng Góp ý/Hỏi AI ở 2 góc. */
+.back-to-top {
+  position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%) translateY(16px);
+  z-index: 54; width: 42px; height: 42px; border-radius: 50%; border: none;
+  background: var(--card); color: var(--orange-dark); box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.back-to-top svg { width: 20px; height: 20px; }
+.back-to-top.show { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+.back-to-top:hover { filter: brightness(1.05); }
 .modal.flashcard-modal {
   background: var(--bg); border-radius: 14px; width: 100%; max-width: 480px;
   padding: 16px; display: flex; flex-direction: column; gap: 14px;
