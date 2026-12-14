@@ -1183,6 +1183,9 @@ function showFlashcard() {
   document.getElementById('fcSwipeNo').style.opacity = 0;
   const progress = document.getElementById('fcProgress');
   updateFcStats();
+  const curCardForLesson = fcIndex < fcDeck.length ? fcDeck[fcIndex] : fcDeck[fcDeck.length - 1];
+  const curLessonId = curCardForLesson ? curCardForLesson.lessonId : null;
+  document.getElementById('fcLessonLabel').textContent = curLessonId != null ? fcLessonLabel(curLessonId) : '';
   const controls = document.querySelector('.flashcard-controls');
   if (fcIndex >= fcDeck.length) {
     const known = fcDeck.filter(v => isKnown(v.key)).length;
@@ -1192,6 +1195,7 @@ function showFlashcard() {
       <div class="fc-complete">
         <div style="font-size:20px; display:flex; align-items:center; justify-content:center; gap:8px;">Hoàn thành!</div>
         <div class="fc-hint">Bạn đã ôn qua ${fcDeck.length} thẻ.</div>
+        ${curLessonId != null ? `<div class="fc-complete-lesson">${fcLessonLabel(curLessonId, true)}</div>` : ''}
         <div class="fc-complete-stats">
           <span class="fc-known">${known} từ đã thuộc</span>
           <span class="fc-unknown">${unknownCnt} từ chưa thuộc</span>
@@ -1248,6 +1252,12 @@ function fcNext(correct) {
   }
   fcIndex++;
   showFlashcard();
+}
+
+function fcLessonLabel(lessonId, withTitle) {
+  const lesson = LESSONS.find(l => l.id === lessonId);
+  if (!lesson) return '';
+  return withTitle ? `Bài ${lesson.id}: ${lesson.title_vn}` : `Bài ${lesson.id}`;
 }
 
 function fcNextLessonTarget() {
