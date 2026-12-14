@@ -1211,21 +1211,24 @@ Luôn trả lời bằng tiếng Việt, ngắn gọn, dễ hiểu; được ph�
 
 let aiChatHistory = [];
 
-/* Nếu người dùng đang xem 1 bài học cụ thể, gửi kèm từ vựng/ngữ pháp của
-   đúng bài đó cho AI, để trả lời bám sát nội dung đang học thay vì chỉ dựa
-   kiến thức chung chung. Tính lại mỗi lần gửi vì người dùng có thể chuyển
-   bài khác ngay trong lúc đang chat. */
-function buildLessonContextBlock() {
-  const parts = parseRoute();
-  if (parts[0] !== 'lesson' || !parts[1]) return '';
-  const lesson = LESSONS.find(l => l.id === parseInt(parts[1], 10));
-  if (!lesson || !lesson._loaded) return '';
-  const vocabLine = lesson.vocab.map(v => `${v.hanzi}(${v.pinyin}: ${v.vn})`).join(', ');
-  const grammarLine = lesson.grammar.map(g => g.title).join('; ');
-  return `\n\nNgữ cảnh bổ sung: người dùng đang xem Bài ${lesson.id} (${lesson.title_vn}) của ${APP_CONFIG.level}.
-Từ vựng bài này: ${vocabLine || '(chưa có)'}
-Điểm ngữ pháp bài này: ${grammarLine || '(chưa có)'}
-Nếu câu hỏi liên quan tới từ/ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác theo đúng bài học, thay vì chỉ dựa kiến thức chung.`;
+/* Gửi kèm TOÀN BỘ từ vựng + điểm ngữ pháp (theo từng bài) của cấp độ đang
+   mở (vd toàn bộ HSK1) cho AI, không chỉ riêng bài đang xem - để trả lời
+   được cả câu hỏi về từ/ngữ pháp ở bài khác trong cùng cấp độ. Không gộp
+   chéo sang cấp độ khác vì mỗi trang HSK1-4 là 1 app riêng, dữ liệu riêng.
+   ensureAllLessonsLoaded() chỉ thực sự fetch ở lần gọi đầu tiên (lần sau
+   mọi bài đã _loaded nên trả về ngay), nên chỉ chậm hơn 1 chút ở tin nhắn
+   chat đầu tiên của phiên truy cập. */
+async function buildLevelContextBlock() {
+  await ensureAllLessonsLoaded();
+  const vocabLine = ALL_VOCAB.map(v => `${v.hanzi}(${v.pinyin}: ${v.vn})`).join(', ');
+  const grammarLine = LESSONS
+    .filter(l => l.grammar.length)
+    .map(l => `Bài ${l.id}: ${l.grammar.map(g => g.title).join(', ')}`)
+    .join('; ');
+  return `\n\nNgữ cảnh bổ sung: đây là toàn bộ nội dung ${APP_CONFIG.level} (${LESSONS.length} bài) mà người dùng đang ôn tập.
+Từ vựng toàn cấp độ: ${vocabLine}
+Điểm ngữ pháp theo từng bài: ${grammarLine}
+Nếu câu hỏi liên quan tới từ/ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác (nói rõ nó ở Bài mấy nếu người dùng hỏi), thay vì chỉ dựa kiến thức chung.`;
 }
 
 /* Gọi API dạng streaming (SSE) để chữ hiện dần ra thay vì đợi xong mới hiện
@@ -1234,12 +1237,13 @@ Nếu câu hỏi liên quan tới từ/ngữ pháp trong danh sách trên, ưu t
 async function callGeminiChatStream(history, onChunk) {
   const key = APP_CONFIG.geminiApiKeyChat;
   if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
+  const contextBlock = await buildLevelContextBlock();
   const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse&key=${encodeURIComponent(key)}`;
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + buildLessonContextBlock() }] },
+      systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + contextBlock }] },
       contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
       generationConfig: { temperature: 0.4 }
     })
@@ -1316,6 +1320,7 @@ function ensureAiChatWidget() {
   fab.addEventListener('click', () => {
     panel.classList.toggle('show');
     fab.classList.toggle('active');
+    ensureAllLessonsLoaded(); // tải trước ngầm để tin nhắn đầu tiên không phải đợi
   });
   document.getElementById('aiChatClose').addEventListener('click', () => {
     panel.classList.remove('show');
