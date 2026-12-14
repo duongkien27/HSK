@@ -1100,22 +1100,26 @@ function escapeHtml(s) {
    the markup/wiring below always renders, but calling the API fails fast
    with a clear Vietnamese message if no key is configured, instead of
    silently doing nothing. */
-async function callGeminiJudge(promptText) {
+async function geminiRequest(body) {
   const key = APP_CONFIG.geminiApiKey;
   if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
   const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`;
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: promptText }] }],
-      generationConfig: { temperature: 0.2 }
-    })
+    body: JSON.stringify(body)
   });
   if (!res.ok) throw new Error(`Lỗi gọi AI (HTTP ${res.status}).`);
   const data = await res.json();
-  const text = (data.candidates && data.candidates[0] && data.candidates[0].content &&
+  return (data.candidates && data.candidates[0] && data.candidates[0].content &&
     data.candidates[0].content.parts || []).map(p => p.text || '').join('');
+}
+
+async function callGeminiJudge(promptText) {
+  const text = await geminiRequest({
+    contents: [{ parts: [{ text: promptText }] }],
+    generationConfig: { temperature: 0.2 }
+  });
   return parseAiVerdict(text);
 }
 
@@ -1185,6 +1189,100 @@ function attachAiExerciseEvents(el, items, buildPrompt) {
         btn.textContent = originalLabel;
       }
     });
+  });
+}
+
+/* ===== AI chat widget (floating button, opposite corner from Góp ý) =====
+   Simple multi-turn Q&A scoped to Chinese/HSK study topics via a system
+   instruction; history lives in memory only (cleared on reload), no
+   Firestore persistence needed for this. */
+const AI_CHAT_SYSTEM_PROMPT = `Bạn là trợ lý học tiếng Trung Quốc (HSK) cho người Việt, trong 1 trang web ôn luyện HSK1-4.
+Chỉ trả lời các câu hỏi liên quan tới: từ vựng, ngữ pháp, cách đọc/viết Hán tự, mẹo học tiếng Trung, hoặc cách dùng các chức năng của trang web này.
+Nếu người dùng hỏi điều không liên quan (thời sự, đời sống riêng tư, môn học khác, v.v.), hãy từ chối lịch sự bằng tiếng Việt và gợi ý họ hỏi về tiếng Trung/HSK thay vào đó.
+Luôn trả lời bằng tiếng Việt, ngắn gọn, dễ hiểu; được phép xen Hán tự + pinyin khi cần ví dụ.`;
+
+let aiChatHistory = [];
+
+async function callGeminiChat(history) {
+  const text = await geminiRequest({
+    systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT }] },
+    contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
+    generationConfig: { temperature: 0.4 }
+  });
+  return text.trim() || 'AI không trả lời được, thử lại sau.';
+}
+
+function aiChatMsgHtml(role, text) {
+  return `<div class="ai-chat-msg ${role === 'user' ? 'user' : 'ai'}">${escapeHtml(text)}</div>`;
+}
+
+function renderAiChatHistory(listEl) {
+  listEl.innerHTML = aiChatHistory.length
+    ? aiChatHistory.map(m => aiChatMsgHtml(m.role, m.text)).join('')
+    : '<div class="ai-chat-empty">Hỏi mình bất cứ điều gì về từ vựng, ngữ pháp hay cách học tiếng Trung nhé!</div>';
+  listEl.scrollTop = listEl.scrollHeight;
+}
+
+function ensureAiChatWidget() {
+  if (document.getElementById('aiChatFab')) return;
+
+  const fab = document.createElement('button');
+  fab.type = 'button';
+  fab.className = 'ai-chat-fab';
+  fab.id = 'aiChatFab';
+  fab.innerHTML = '<span>Hỏi AI</span>';
+  document.body.appendChild(fab);
+
+  const panel = document.createElement('div');
+  panel.className = 'ai-chat-panel';
+  panel.id = 'aiChatPanel';
+  panel.innerHTML =
+    '<div class="ai-chat-panel-header"><span>Trợ lý học tiếng Trung</span><button type="button" class="icon-btn" id="aiChatClose" title="Đóng">✕</button></div>' +
+    '<div class="ai-chat-list" id="aiChatList"></div>' +
+    '<div class="ai-chat-compose">' +
+    '<textarea id="aiChatInput" rows="1" placeholder="Hỏi về từ vựng, ngữ pháp…"></textarea>' +
+    '<button type="button" class="ai-chat-send-btn" id="aiChatSend">Gửi</button>' +
+    '</div>';
+  document.body.appendChild(panel);
+
+  const list = document.getElementById('aiChatList');
+  renderAiChatHistory(list);
+
+  fab.addEventListener('click', () => {
+    panel.classList.toggle('show');
+    fab.classList.toggle('active');
+  });
+  document.getElementById('aiChatClose').addEventListener('click', () => {
+    panel.classList.remove('show');
+    fab.classList.remove('active');
+  });
+
+  const input = document.getElementById('aiChatInput');
+  const sendBtn = document.getElementById('aiChatSend');
+
+  async function send() {
+    const text = input.value.trim();
+    if (!text) return;
+    aiChatHistory.push({ role: 'user', text });
+    renderAiChatHistory(list);
+    input.value = '';
+    sendBtn.disabled = true;
+    list.insertAdjacentHTML('beforeend', '<div class="ai-chat-msg ai loading" id="aiChatLoading">Đang trả lời…</div>');
+    list.scrollTop = list.scrollHeight;
+    try {
+      const reply = await callGeminiChat(aiChatHistory);
+      aiChatHistory.push({ role: 'model', text: reply });
+    } catch (err) {
+      aiChatHistory.push({ role: 'model', text: err.message || 'Không hỏi được AI, thử lại sau.' });
+    } finally {
+      sendBtn.disabled = false;
+      renderAiChatHistory(list);
+    }
+  }
+
+  sendBtn.addEventListener('click', send);
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
   });
 }
 
@@ -1996,6 +2094,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   if ('speechSynthesis' in window) {
     window.speechSynthesis.onvoiceschanged = () => {};
   }
+
+  ensureAiChatWidget();
 
   // Phần phụ thuộc dữ liệu (manifest bài học, knownMap) tải/chờ riêng, KHÔNG
   // chặn phần gắn sự kiện UI phía trên — nếu không, mọi nút bấm (menu, tìm
