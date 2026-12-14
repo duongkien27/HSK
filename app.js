@@ -1211,13 +1211,70 @@ Luôn trả lời bằng tiếng Việt, ngắn gọn, dễ hiểu; được ph�
 
 let aiChatHistory = [];
 
-async function callGeminiChat(history) {
-  const text = await geminiRequest({
-    systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT }] },
-    contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
-    generationConfig: { temperature: 0.4 }
-  }, APP_CONFIG.geminiApiKeyChat);
-  return text.trim() || 'AI không trả lời được, thử lại sau.';
+/* Nếu người dùng đang xem 1 bài học cụ thể, gửi kèm từ vựng/ngữ pháp của
+   đúng bài đó cho AI, để trả lời bám sát nội dung đang học thay vì chỉ dựa
+   kiến thức chung chung. Tính lại mỗi lần gửi vì người dùng có thể chuyển
+   bài khác ngay trong lúc đang chat. */
+function buildLessonContextBlock() {
+  const parts = parseRoute();
+  if (parts[0] !== 'lesson' || !parts[1]) return '';
+  const lesson = LESSONS.find(l => l.id === parseInt(parts[1], 10));
+  if (!lesson || !lesson._loaded) return '';
+  const vocabLine = lesson.vocab.map(v => `${v.hanzi}(${v.pinyin}: ${v.vn})`).join(', ');
+  const grammarLine = lesson.grammar.map(g => g.title).join('; ');
+  return `\n\nNgữ cảnh bổ sung: người dùng đang xem Bài ${lesson.id} (${lesson.title_vn}) của ${APP_CONFIG.level}.
+Từ vựng bài này: ${vocabLine || '(chưa có)'}
+Điểm ngữ pháp bài này: ${grammarLine || '(chưa có)'}
+Nếu câu hỏi liên quan tới từ/ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác theo đúng bài học, thay vì chỉ dựa kiến thức chung.`;
+}
+
+/* Gọi API dạng streaming (SSE) để chữ hiện dần ra thay vì đợi xong mới hiện
+   1 lần - cảm giác nhanh hơn dù tổng thời gian xử lý của Google không đổi.
+   onChunk(text) được gọi mỗi khi nhận thêm 1 đoạn text mới. */
+async function callGeminiChatStream(history, onChunk) {
+  const key = APP_CONFIG.geminiApiKeyChat;
+  if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse&key=${encodeURIComponent(key)}`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + buildLessonContextBlock() }] },
+      contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
+      generationConfig: { temperature: 0.4 }
+    })
+  });
+  if (!res.ok) {
+    let detail = '';
+    try {
+      const errBody = await res.json();
+      detail = (errBody.error && errBody.error.message) || '';
+    } catch (e) { /* response body wasn't JSON, ignore */ }
+    throw new Error(`Lỗi gọi AI (HTTP ${res.status})${detail ? ': ' + detail : ''}`);
+  }
+
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder('utf-8');
+  let buffer = '';
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    const lines = buffer.split('\n');
+    buffer = lines.pop(); // dòng cuối có thể chưa đọc hết, giữ lại chờ chunk sau
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed.startsWith('data:')) continue;
+      const jsonStr = trimmed.slice(5).trim();
+      if (!jsonStr) continue;
+      try {
+        const obj = JSON.parse(jsonStr);
+        const parts = obj.candidates && obj.candidates[0] && obj.candidates[0].content && obj.candidates[0].content.parts;
+        const chunkText = parts ? parts.map(p => p.text || '').join('') : '';
+        if (chunkText) onChunk(chunkText);
+      } catch (e) { /* dòng JSON chưa trọn vẹn hoặc không hợp lệ, bỏ qua */ }
+    }
+  }
 }
 
 function aiChatMsgHtml(role, text) {
@@ -1275,11 +1332,22 @@ function ensureAiChatWidget() {
     renderAiChatHistory(list);
     input.value = '';
     sendBtn.disabled = true;
-    list.insertAdjacentHTML('beforeend', '<div class="ai-chat-msg ai loading" id="aiChatLoading">Đang trả lời…</div>');
+
+    const aiBubble = document.createElement('div');
+    aiBubble.className = 'ai-chat-msg ai loading';
+    aiBubble.textContent = 'Đang trả lời…';
+    list.appendChild(aiBubble);
     list.scrollTop = list.scrollHeight;
+
+    let fullText = '';
     try {
-      const reply = await callGeminiChat(aiChatHistory);
-      aiChatHistory.push({ role: 'model', text: reply });
+      await callGeminiChatStream(aiChatHistory, chunk => {
+        fullText += chunk;
+        aiBubble.classList.remove('loading');
+        aiBubble.textContent = fullText;
+        list.scrollTop = list.scrollHeight;
+      });
+      aiChatHistory.push({ role: 'model', text: fullText.trim() || 'AI không trả lời được, thử lại sau.' });
     } catch (err) {
       aiChatHistory.push({ role: 'model', text: err.message || 'Không hỏi được AI, thử lại sau.' });
     } finally {
