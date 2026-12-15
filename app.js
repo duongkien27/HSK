@@ -1311,6 +1311,29 @@ function renderAiChatHistory(listEl) {
   listEl.scrollTop = listEl.scrollHeight;
 }
 
+/* Đọc quota free/ngày còn lại của key OpenRouter đang dùng (endpoint
+   /api/v1/key chỉ đọc thông tin tài khoản, KHÔNG tính vào quota request
+   của model nên gọi thoải mái). Trả về null nếu chưa cấu hình key hoặc
+   lỗi mạng, để chỗ gọi tự bỏ qua, không hiện gì thay vì hiện lỗi. */
+async function fetchAiQuota() {
+  const key = APP_CONFIG.openRouterApiKey;
+  if (!key) return null;
+  try {
+    const res = await fetch('https://openrouter.ai/api/v1/key', {
+      headers: { 'Authorization': `Bearer ${key}` }
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    return (data.data && data.data.free_model_daily_requests) || null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function renderAiQuota(quotaEl, quota) {
+  quotaEl.textContent = quota ? `Còn ${quota.remaining}/${quota.limit} lượt hôm nay` : '';
+}
+
 function ensureAiChatWidget() {
   if (document.getElementById('aiChatFab')) return;
 
@@ -1325,7 +1348,10 @@ function ensureAiChatWidget() {
   panel.className = 'ai-chat-panel';
   panel.id = 'aiChatPanel';
   panel.innerHTML =
-    '<div class="ai-chat-panel-header"><span>Trợ lý học tiếng Trung</span><button type="button" class="icon-btn" id="aiChatClose" title="Đóng">✕</button></div>' +
+    '<div class="ai-chat-panel-header">' +
+      '<div class="ai-chat-panel-title"><span>Trợ lý học tiếng Trung</span><span class="ai-chat-quota" id="aiChatQuota"></span></div>' +
+      '<button type="button" class="icon-btn" id="aiChatClose" title="Đóng">✕</button>' +
+    '</div>' +
     '<div class="ai-chat-list" id="aiChatList"></div>' +
     '<div class="ai-chat-compose">' +
     '<textarea id="aiChatInput" rows="1" placeholder="Hỏi về từ vựng, ngữ pháp…"></textarea>' +
@@ -1334,12 +1360,14 @@ function ensureAiChatWidget() {
   document.body.appendChild(panel);
 
   const list = document.getElementById('aiChatList');
+  const quotaEl = document.getElementById('aiChatQuota');
   renderAiChatHistory(list);
 
   fab.addEventListener('click', () => {
     panel.classList.toggle('show');
     fab.classList.toggle('active');
     ensureAllLessonsLoaded(); // tải trước ngầm để tin nhắn đầu tiên không phải đợi
+    fetchAiQuota().then(q => renderAiQuota(quotaEl, q));
   });
   document.getElementById('aiChatClose').addEventListener('click', () => {
     panel.classList.remove('show');
@@ -1377,6 +1405,7 @@ function ensureAiChatWidget() {
     } finally {
       sendBtn.disabled = false;
       renderAiChatHistory(list);
+      fetchAiQuota().then(q => renderAiQuota(quotaEl, q));
     }
   }
 
