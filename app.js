@@ -1094,30 +1094,39 @@ function escapeHtml(s) {
   return (s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-/* ===== AI sentence-grading exercises (Gemini free tier) =====
+/* ===== AI sentence-grading exercises (OpenRouter free tier) =====
    Used by the Grammar tab ("đặt câu áp dụng ngữ pháp") and the vocab
-   translate/sentence exercises. APP_CONFIG.geminiApiKeyGrammar is empty by
-   default; the markup/wiring below always renders, but calling the API
-   fails fast with a clear Vietnamese message if no key is configured,
-   instead of silently doing nothing. */
-function isRetryableGeminiStatus(status) { return status === 503 || status === 429; }
+   translate/sentence exercises. Dùng OpenRouter (openrouter.ai) thay vì
+   gọi thẳng Gemini, vì quota free trực tiếp của Google cho model mới
+   nhất quá thấp (20 request/ngày) - OpenRouter cho quota free rộng hơn
+   hẳn cho model Gemma miễn phí đã đo thử (latency ~1.3s, uptime ~99.6%).
+   APP_CONFIG.openRouterApiKey trống theo mặc định; markup/wiring vẫn
+   render bình thường, chỉ gọi API fail rõ ràng bằng tiếng Việt nếu chưa
+   có key, thay vì im lặng không làm gì. */
+const AI_MODEL = 'google/gemma-4-31b-it:free';
+function isRetryableAiStatus(status) { return status === 503 || status === 429; }
 function sleep(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
 
-/* Gọi Gemini dạng streaming (SSE) cho mọi tác vụ (chấm câu lẫn chat) - chữ
-   hiện dần ra thay vì đợi xong mới hiện 1 lần, đỡ cảm giác "treo" khi free
-   tier đang chậm. Tự động thử lại tối đa 3 lần nếu gặp lỗi tạm thời (503
-   quá tải / 429 rate limit - thường chỉ thoáng qua vài giây), không thử
-   lại với lỗi khác (vd key sai, model sai) vì thử lại cũng không ích gì.
-   onChunk(text) gọi mỗi khi nhận thêm 1 đoạn text mới; trả về toàn bộ text
-   sau khi stream kết thúc. */
-async function streamGemini(body, key, onChunk) {
+/* Gọi OpenRouter (API tương thích OpenAI) dạng streaming (SSE) cho mọi
+   tác vụ (chấm câu lẫn chat) - chữ hiện dần ra thay vì đợi xong mới hiện
+   1 lần, đỡ cảm giác "treo" khi free tier đang chậm. Tự động thử lại tối
+   đa 3 lần nếu gặp lỗi tạm thời (503 quá tải / 429 rate limit - thường
+   chỉ thoáng qua vài giây), không thử lại với lỗi khác vì thử lại cũng
+   không ích gì. onChunk(text) gọi mỗi khi nhận thêm 1 đoạn text mới; trả
+   về toàn bộ text sau khi stream kết thúc. */
+async function streamAi(messages, extraBody, onChunk) {
+  const key = APP_CONFIG.openRouterApiKey;
   if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse&key=${encodeURIComponent(key)}`;
-  const payload = JSON.stringify(body);
+  const url = 'https://openrouter.ai/api/v1/chat/completions';
+  const payload = JSON.stringify({ model: AI_MODEL, messages, stream: true, ...extraBody });
   const MAX_ATTEMPTS = 3;
   let res;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-    res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload });
+    res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${key}` },
+      body: payload
+    });
     if (res.ok) break;
     let detail = '';
     try {
@@ -1125,7 +1134,7 @@ async function streamGemini(body, key, onChunk) {
       detail = (errBody.error && errBody.error.message) || '';
     } catch (e) { /* response body wasn't JSON, ignore */ }
     const err = new Error(`Lỗi gọi AI (HTTP ${res.status})${detail ? ': ' + detail : ''}`);
-    if (!isRetryableGeminiStatus(res.status) || attempt === MAX_ATTEMPTS) throw err;
+    if (!isRetryableAiStatus(res.status) || attempt === MAX_ATTEMPTS) throw err;
     await sleep(attempt * 1200);
   }
 
@@ -1143,11 +1152,10 @@ async function streamGemini(body, key, onChunk) {
       const trimmed = line.trim();
       if (!trimmed.startsWith('data:')) continue;
       const jsonStr = trimmed.slice(5).trim();
-      if (!jsonStr) continue;
+      if (!jsonStr || jsonStr === '[DONE]') continue;
       try {
         const obj = JSON.parse(jsonStr);
-        const parts = obj.candidates && obj.candidates[0] && obj.candidates[0].content && obj.candidates[0].content.parts;
-        const chunkText = parts ? parts.map(p => p.text || '').join('') : '';
+        const chunkText = (obj.choices && obj.choices[0] && obj.choices[0].delta && obj.choices[0].delta.content) || '';
         if (chunkText) { fullText += chunkText; onChunk(chunkText); }
       } catch (e) { /* dòng JSON chưa trọn vẹn hoặc không hợp lệ, bỏ qua */ }
     }
@@ -1155,20 +1163,14 @@ async function streamGemini(body, key, onChunk) {
   return fullText;
 }
 
-/* Dùng 2 API key Gemini riêng (2 tài khoản Google khác nhau) cho 2 tác vụ,
-   để chấm bài ngữ pháp và chat không tranh chung 1 quota free-tier.
-   onChunk (tuỳ chọn) nhận text thô ngay khi đang stream, để hiện dần ra
+/* onChunk (tuỳ chọn) nhận text thô ngay khi đang stream, để hiện dần ra
    trước khi parse thành verdict lúc nhận xong toàn bộ. */
 async function callGeminiJudge(promptText, onChunk) {
-  const text = await streamGemini({
-    contents: [{ parts: [{ text: promptText }] }],
-    generationConfig: {
-      temperature: 0.2,
-      thinkingConfig: { thinkingBudget: 0 },
-      responseMimeType: 'application/json', // ép đúng JSON, khỏi lẫn chữ thừa, cũng giảm token sinh ra
-      maxOutputTokens: 300
-    }
-  }, APP_CONFIG.geminiApiKeyGrammar, onChunk || (() => {}));
+  const text = await streamAi(
+    [{ role: 'user', content: promptText }],
+    { temperature: 0.2, max_tokens: 300, response_format: { type: 'json_object' } },
+    onChunk || (() => {})
+  );
   return parseAiVerdict(text);
 }
 
@@ -1281,15 +1283,17 @@ async function buildLevelContextBlock() {
 Nếu câu hỏi liên quan tới ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác (nói rõ nó ở Bài mấy nếu người dùng hỏi), thay vì chỉ dựa kiến thức chung. Với từ vựng, có thể tự dịch/giải thích bình thường theo kiến thức chung.`;
 }
 
-/* Trả lời chat cũng stream qua streamGemini() ở trên (tự thử lại nếu 503/429),
-   chỉ khác nội dung gửi đi: kèm system prompt + context toàn bộ cấp độ. */
+/* Trả lời chat cũng stream qua streamAi() ở trên (tự thử lại nếu 503/429),
+   chỉ khác nội dung gửi đi: kèm system prompt + context ngữ pháp cấp độ.
+   history dùng role 'model' (quy ước cũ theo Gemini) nên đổi thành
+   'assistant' cho đúng chuẩn OpenAI mà OpenRouter dùng. */
 async function callGeminiChatStream(history, onChunk) {
   const contextBlock = await buildLevelContextBlock();
-  return streamGemini({
-    systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + contextBlock }] },
-    contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
-    generationConfig: { temperature: 0.4, thinkingConfig: { thinkingBudget: 0 }, maxOutputTokens: 500 }
-  }, APP_CONFIG.geminiApiKeyChat, onChunk);
+  const messages = [
+    { role: 'system', content: AI_CHAT_SYSTEM_PROMPT + contextBlock },
+    ...history.map(m => ({ role: m.role === 'model' ? 'assistant' : m.role, content: m.text }))
+  ];
+  return streamAi(messages, { temperature: 0.4, max_tokens: 500 }, onChunk);
 }
 
 function aiChatMsgHtml(role, text) {

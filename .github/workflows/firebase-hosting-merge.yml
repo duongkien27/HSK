@@ -11,13 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Inject Gemini API keys (kept out of git history as repo secrets)
+      - name: Inject OpenRouter API key (kept out of git history as a repo secret)
         run: |
-          grep -rl '__GEMINI_API_KEY__' --include='*.html' . | xargs -r sed -i "s/__GEMINI_API_KEY__/${GEMINI_API_KEY}/g"
-          grep -rl '__GEMINI_API_KEY_CHAT__' --include='*.html' . | xargs -r sed -i "s/__GEMINI_API_KEY_CHAT__/${GEMINI_API_KEY_CHAT}/g"
+          grep -rl '__OPENROUTER_API_KEY__' --include='*.html' . | xargs -r sed -i "s/__OPENROUTER_API_KEY__/${OPENROUTER_API_KEY}/g"
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEY_CHAT: ${{ secrets.GEMINI_API_KEY_CHAT }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
