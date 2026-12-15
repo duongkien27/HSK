@@ -434,6 +434,7 @@ html, body {
 .ai-exercise-input:focus { outline: none; border-color: var(--orange); }
 .ai-exercise-actions { margin-top: 8px; }
 .ai-exercise-result:not(:empty) { margin-top: 10px; }
+.ai-exercise-result.ai-exercise-streaming { font-size: 13px; color: var(--muted); white-space: pre-wrap; }
 .ai-verdict { padding: 10px 12px; border-radius: 9px; font-size: 13.5px; background: var(--bg); }
 .ai-verdict-head { font-weight: 700; margin-bottom: 4px; }
 .ai-verdict.ai-correct { background: #e1f3e4; }

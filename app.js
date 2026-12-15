@@ -1100,34 +1100,70 @@ function escapeHtml(s) {
    default; the markup/wiring below always renders, but calling the API
    fails fast with a clear Vietnamese message if no key is configured,
    instead of silently doing nothing. */
-async function geminiRequest(body, key) {
+function isRetryableGeminiStatus(status) { return status === 503 || status === 429; }
+function sleep(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
+
+/* Gọi Gemini dạng streaming (SSE) cho mọi tác vụ (chấm câu lẫn chat) - chữ
+   hiện dần ra thay vì đợi xong mới hiện 1 lần, đỡ cảm giác "treo" khi free
+   tier đang chậm. Tự động thử lại tối đa 3 lần nếu gặp lỗi tạm thời (503
+   quá tải / 429 rate limit - thường chỉ thoáng qua vài giây), không thử
+   lại với lỗi khác (vd key sai, model sai) vì thử lại cũng không ích gì.
+   onChunk(text) gọi mỗi khi nhận thêm 1 đoạn text mới; trả về toàn bộ text
+   sau khi stream kết thúc. */
+async function streamGemini(body, key, onChunk) {
   if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(key)}`;
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body)
-  });
-  if (!res.ok) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse&key=${encodeURIComponent(key)}`;
+  const payload = JSON.stringify(body);
+  const MAX_ATTEMPTS = 3;
+  let res;
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload });
+    if (res.ok) break;
     let detail = '';
     try {
       const errBody = await res.json();
       detail = (errBody.error && errBody.error.message) || '';
     } catch (e) { /* response body wasn't JSON, ignore */ }
-    throw new Error(`Lỗi gọi AI (HTTP ${res.status})${detail ? ': ' + detail : ''}`);
+    const err = new Error(`Lỗi gọi AI (HTTP ${res.status})${detail ? ': ' + detail : ''}`);
+    if (!isRetryableGeminiStatus(res.status) || attempt === MAX_ATTEMPTS) throw err;
+    await sleep(attempt * 1200);
   }
-  const data = await res.json();
-  return (data.candidates && data.candidates[0] && data.candidates[0].content &&
-    data.candidates[0].content.parts || []).map(p => p.text || '').join('');
+
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder('utf-8');
+  let buffer = '';
+  let fullText = '';
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    const lines = buffer.split('\n');
+    buffer = lines.pop(); // dòng cuối có thể chưa đọc hết, giữ lại chờ chunk sau
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed.startsWith('data:')) continue;
+      const jsonStr = trimmed.slice(5).trim();
+      if (!jsonStr) continue;
+      try {
+        const obj = JSON.parse(jsonStr);
+        const parts = obj.candidates && obj.candidates[0] && obj.candidates[0].content && obj.candidates[0].content.parts;
+        const chunkText = parts ? parts.map(p => p.text || '').join('') : '';
+        if (chunkText) { fullText += chunkText; onChunk(chunkText); }
+      } catch (e) { /* dòng JSON chưa trọn vẹn hoặc không hợp lệ, bỏ qua */ }
+    }
+  }
+  return fullText;
 }
 
 /* Dùng 2 API key Gemini riêng (2 tài khoản Google khác nhau) cho 2 tác vụ,
-   để chấm bài ngữ pháp và chat không tranh chung 1 quota free-tier. */
-async function callGeminiJudge(promptText) {
-  const text = await geminiRequest({
+   để chấm bài ngữ pháp và chat không tranh chung 1 quota free-tier.
+   onChunk (tuỳ chọn) nhận text thô ngay khi đang stream, để hiện dần ra
+   trước khi parse thành verdict lúc nhận xong toàn bộ. */
+async function callGeminiJudge(promptText, onChunk) {
+  const text = await streamGemini({
     contents: [{ parts: [{ text: promptText }] }],
     generationConfig: { temperature: 0.2 }
-  }, APP_CONFIG.geminiApiKeyGrammar);
+  }, APP_CONFIG.geminiApiKeyGrammar, onChunk || (() => {}));
   return parseAiVerdict(text);
 }
 
@@ -1187,10 +1223,17 @@ function attachAiExerciseEvents(el, items, buildPrompt) {
       btn.disabled = true;
       btn.textContent = 'Đang chấm…';
       result.innerHTML = '';
+      result.classList.add('ai-exercise-streaming');
+      let partial = '';
       try {
-        const verdict = await callGeminiJudge(buildPrompt(item, answer));
+        const verdict = await callGeminiJudge(buildPrompt(item, answer), chunk => {
+          partial += chunk;
+          result.textContent = partial;
+        });
+        result.classList.remove('ai-exercise-streaming');
         result.innerHTML = renderAiVerdictHtml(verdict);
       } catch (err) {
+        result.classList.remove('ai-exercise-streaming');
         result.innerHTML = `<div class="ai-exercise-error">${escapeHtml(err.message || 'Không chấm được, thử lại sau.')}</div>`;
       } finally {
         btn.disabled = false;
@@ -1231,54 +1274,15 @@ Từ vựng toàn cấp độ: ${vocabLine}
 Nếu câu hỏi liên quan tới từ/ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác (nói rõ nó ở Bài mấy nếu người dùng hỏi), thay vì chỉ dựa kiến thức chung.`;
 }
 
-/* Gọi API dạng streaming (SSE) để chữ hiện dần ra thay vì đợi xong mới hiện
-   1 lần - cảm giác nhanh hơn dù tổng thời gian xử lý của Google không đổi.
-   onChunk(text) được gọi mỗi khi nhận thêm 1 đoạn text mới. */
+/* Trả lời chat cũng stream qua streamGemini() ở trên (tự thử lại nếu 503/429),
+   chỉ khác nội dung gửi đi: kèm system prompt + context toàn bộ cấp độ. */
 async function callGeminiChatStream(history, onChunk) {
-  const key = APP_CONFIG.geminiApiKeyChat;
-  if (!key) throw new Error('Chưa cấu hình API key AI cho trang này.');
   const contextBlock = await buildLevelContextBlock();
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse&key=${encodeURIComponent(key)}`;
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + contextBlock }] },
-      contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
-      generationConfig: { temperature: 0.4 }
-    })
-  });
-  if (!res.ok) {
-    let detail = '';
-    try {
-      const errBody = await res.json();
-      detail = (errBody.error && errBody.error.message) || '';
-    } catch (e) { /* response body wasn't JSON, ignore */ }
-    throw new Error(`Lỗi gọi AI (HTTP ${res.status})${detail ? ': ' + detail : ''}`);
-  }
-
-  const reader = res.body.getReader();
-  const decoder = new TextDecoder('utf-8');
-  let buffer = '';
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    buffer += decoder.decode(value, { stream: true });
-    const lines = buffer.split('\n');
-    buffer = lines.pop(); // dòng cuối có thể chưa đọc hết, giữ lại chờ chunk sau
-    for (const line of lines) {
-      const trimmed = line.trim();
-      if (!trimmed.startsWith('data:')) continue;
-      const jsonStr = trimmed.slice(5).trim();
-      if (!jsonStr) continue;
-      try {
-        const obj = JSON.parse(jsonStr);
-        const parts = obj.candidates && obj.candidates[0] && obj.candidates[0].content && obj.candidates[0].content.parts;
-        const chunkText = parts ? parts.map(p => p.text || '').join('') : '';
-        if (chunkText) onChunk(chunkText);
-      } catch (e) { /* dòng JSON chưa trọn vẹn hoặc không hợp lệ, bỏ qua */ }
-    }
-  }
+  return streamGemini({
+    systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + contextBlock }] },
+    contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
+    generationConfig: { temperature: 0.4 }
+  }, APP_CONFIG.geminiApiKeyChat, onChunk);
 }
 
 function aiChatMsgHtml(role, text) {
