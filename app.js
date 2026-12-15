@@ -1162,7 +1162,12 @@ async function streamGemini(body, key, onChunk) {
 async function callGeminiJudge(promptText, onChunk) {
   const text = await streamGemini({
     contents: [{ parts: [{ text: promptText }] }],
-    generationConfig: { temperature: 0.2, thinkingConfig: { thinkingBudget: 0 } }
+    generationConfig: {
+      temperature: 0.2,
+      thinkingConfig: { thinkingBudget: 0 },
+      responseMimeType: 'application/json', // ép đúng JSON, khỏi lẫn chữ thừa, cũng giảm token sinh ra
+      maxOutputTokens: 300
+    }
   }, APP_CONFIG.geminiApiKeyGrammar, onChunk || (() => {}));
   return parseAiVerdict(text);
 }
@@ -1283,7 +1288,7 @@ async function callGeminiChatStream(history, onChunk) {
   return streamGemini({
     systemInstruction: { parts: [{ text: AI_CHAT_SYSTEM_PROMPT + contextBlock }] },
     contents: history.map(m => ({ role: m.role, parts: [{ text: m.text }] })),
-    generationConfig: { temperature: 0.4, thinkingConfig: { thinkingBudget: 0 } }
+    generationConfig: { temperature: 0.4, thinkingConfig: { thinkingBudget: 0 }, maxOutputTokens: 500 }
   }, APP_CONFIG.geminiApiKeyChat, onChunk);
 }
 
