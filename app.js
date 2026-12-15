@@ -1254,24 +1254,26 @@ Luôn trả lời bằng tiếng Việt, ngắn gọn, dễ hiểu; được ph�
 
 let aiChatHistory = [];
 
-/* Gửi kèm TOÀN BỘ từ vựng + điểm ngữ pháp (theo từng bài) của cấp độ đang
-   mở (vd toàn bộ HSK1) cho AI, không chỉ riêng bài đang xem - để trả lời
-   được cả câu hỏi về từ/ngữ pháp ở bài khác trong cùng cấp độ. Không gộp
-   chéo sang cấp độ khác vì mỗi trang HSK1-4 là 1 app riêng, dữ liệu riêng.
-   ensureAllLessonsLoaded() chỉ thực sự fetch ở lần gọi đầu tiên (lần sau
-   mọi bài đã _loaded nên trả về ngay), nên chỉ chậm hơn 1 chút ở tin nhắn
-   chat đầu tiên của phiên truy cập. */
+/* Gửi kèm điểm ngữ pháp (theo từng bài) của cấp độ đang mở (vd toàn bộ
+   HSK1) cho AI, không chỉ riêng bài đang xem - để trả lời được cả câu hỏi
+   về ngữ pháp ở bài khác trong cùng cấp độ. KHÔNG kèm từ vựng (dù có cũng
+   lấy được) vì AI đã tự dịch được từ vựng thông dụng, trong khi gửi hết
+   danh sách từ vựng làm context quá dài (~10k ký tự), khiến model phải
+   đọc hết đống đó mỗi lần trả lời, chậm đi rõ rệt - đánh đổi không đáng vì
+   lợi ích chính của context chỉ nằm ở ngữ pháp (vốn đặc thù riêng theo
+   giáo trình, AI không tự biết). Không gộp chéo sang cấp độ khác vì mỗi
+   trang HSK1-4 là 1 app riêng, dữ liệu riêng. ensureAllLessonsLoaded() chỉ
+   thực sự fetch ở lần gọi đầu tiên (lần sau mọi bài đã _loaded nên trả về
+   ngay), nên chỉ chậm hơn 1 chút ở tin nhắn chat đầu tiên của phiên truy cập. */
 async function buildLevelContextBlock() {
   await ensureAllLessonsLoaded();
-  const vocabLine = ALL_VOCAB.map(v => `${v.hanzi}(${v.pinyin}: ${v.vn})`).join(', ');
   const grammarLine = LESSONS
     .filter(l => l.grammar.length)
     .map(l => `Bài ${l.id}: ${l.grammar.map(g => g.title).join(', ')}`)
     .join('; ');
-  return `\n\nNgữ cảnh bổ sung: đây là toàn bộ nội dung ${APP_CONFIG.level} (${LESSONS.length} bài) mà người dùng đang ôn tập.
-Từ vựng toàn cấp độ: ${vocabLine}
+  return `\n\nNgữ cảnh bổ sung: đây là các điểm ngữ pháp theo từng bài của ${APP_CONFIG.level} (${LESSONS.length} bài) mà người dùng đang ôn tập.
 Điểm ngữ pháp theo từng bài: ${grammarLine}
-Nếu câu hỏi liên quan tới từ/ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác (nói rõ nó ở Bài mấy nếu người dùng hỏi), thay vì chỉ dựa kiến thức chung.`;
+Nếu câu hỏi liên quan tới ngữ pháp trong danh sách trên, ưu tiên dùng đúng thông tin này để trả lời chính xác (nói rõ nó ở Bài mấy nếu người dùng hỏi), thay vì chỉ dựa kiến thức chung. Với từ vựng, có thể tự dịch/giải thích bình thường theo kiến thức chung.`;
 }
 
 /* Trả lời chat cũng stream qua streamGemini() ở trên (tự thử lại nếu 503/429),
