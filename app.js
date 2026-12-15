@@ -1172,7 +1172,7 @@ async function streamAi(messages, extraBody, onChunk) {
 async function callGeminiJudge(promptText, onChunk) {
   const text = await streamAi(
     [{ role: 'user', content: promptText }],
-    { temperature: 0.2, max_tokens: 300, response_format: { type: 'json_object' } },
+    { temperature: 0.2, max_tokens: 400, reasoning: { max_tokens: 60 }, response_format: { type: 'json_object' } },
     onChunk || (() => {})
   );
   return parseAiVerdict(text);
@@ -1297,7 +1297,7 @@ async function callGeminiChatStream(history, onChunk) {
     { role: 'system', content: AI_CHAT_SYSTEM_PROMPT + contextBlock },
     ...history.map(m => ({ role: m.role === 'model' ? 'assistant' : m.role, content: m.text }))
   ];
-  return streamAi(messages, { temperature: 0.4, max_tokens: 500 }, onChunk);
+  return streamAi(messages, { temperature: 0.4, max_tokens: 600, reasoning: { max_tokens: 60 } }, onChunk);
 }
 
 function aiChatMsgHtml(role, text) {
