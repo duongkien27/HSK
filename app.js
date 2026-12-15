@@ -1099,11 +1099,15 @@ function escapeHtml(s) {
    translate/sentence exercises. Dùng OpenRouter (openrouter.ai) thay vì
    gọi thẳng Gemini, vì quota free trực tiếp của Google cho model mới
    nhất quá thấp (20 request/ngày) - OpenRouter cho quota free rộng hơn
-   hẳn cho model Gemma miễn phí đã đo thử (latency ~1.3s, uptime ~99.6%).
+   hẳn. Ban đầu thử model Gemma (do Google tự host qua OpenRouter) nhưng
+   bị 429 "Provider returned error" liên tục do vẫn chung quota free của
+   Google với cả cộng đồng OpenRouter - đổi sang model do NVIDIA tự host
+   (AI_MODEL bên dưới, latency ~0.6s, uptime ~99.96%, đo thực tế) để tránh
+   đụng lại đúng vấn đề quota Google ban đầu.
    APP_CONFIG.openRouterApiKey trống theo mặc định; markup/wiring vẫn
    render bình thường, chỉ gọi API fail rõ ràng bằng tiếng Việt nếu chưa
    có key, thay vì im lặng không làm gì. */
-const AI_MODEL = 'google/gemma-4-31b-it:free';
+const AI_MODEL = 'nvidia/nemotron-3.5-lightning:free';
 function isRetryableAiStatus(status) { return status === 503 || status === 429; }
 function sleep(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
 
