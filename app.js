@@ -12,8 +12,10 @@ const CROSS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon
 const CLOCK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><path d="M12 6.5a1 1 0 0 1 1 1V12l3.2 2.1a1 1 0 1 1-1.1 1.67L11.4 13.3A1 1 0 0 1 11 12.5V7.5a1 1 0 0 1 1-1Z"/></svg>';
 const PENCIL_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25Z"/><path d="M20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"/></svg>';
 
-// Lịch sử các lần làm bài thi thử trực tiếp — ghi đè hoàn toàn khi đồng bộ
-// (giống studyTime/examGoal trong firebase-sync.js), chỉ giữ 20 lần gần nhất.
+// Lịch sử các lần làm bài thi thử trực tiếp — khi đồng bộ, firebase-sync.js
+// CHỈ ĐẨY LÊN đúng các lần mới (không ghi đè toàn bộ, để không mất lượt thi
+// vừa làm ở thiết bị khác), và hợp lại (local + cloud, theo "date") khi tải
+// về, chỉ giữ 20 lần gần nhất.
 const MOCK_EXAM_RESULTS_KEY = 'hsk_mock_exam_results_v1';
 function saveMockExamResult(result) {
   let list = [];

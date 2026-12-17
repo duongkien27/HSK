@@ -32,21 +32,31 @@
    2) Thời gian học (studyTime): cộng dồn bằng Firestore increment() theo
       từng ngày — xem STUDY_TIME_SYNCED_KEY, computeStudyTimeDelta, pushNow.
 
-   3) streak / examGoal / mockExamResults: đây là các giá trị đơn (không
-      phải tập hợp nhiều phần tử độc lập như known), nên áp dụng kiểu bảo vệ
-      đơn giản hơn — so với OTHER_SYNCED_KEY (ảnh chụp giá trị mà thiết bị
-      này biết chắc đã khớp với cloud): nếu local hiện tại KHÁC ảnh chụp đó
-      nghĩa là có thay đổi cục bộ chưa kịp đẩy lên, giữ nguyên giá trị local
-      khi pull (không cho cloud đè mất) và đẩy lại ngay; nếu local vẫn khớp
-      ảnh chụp (không có gì đang chờ) thì nhận thẳng giá trị mới từ cloud. */
+   3) examGoal: ĐÚNG MỘT giá trị đơn do người dùng tự sửa (mục tiêu ôn thi),
+      không có khái niệm "hợp nhất" — so với OTHER_SYNCED_KEY (ảnh chụp giá
+      trị mà thiết bị này biết chắc đã khớp với cloud): nếu local hiện tại
+      KHÁC ảnh chụp đó nghĩa là có thay đổi cục bộ chưa kịp đẩy lên, giữ
+      nguyên giá trị local khi pull (không cho cloud đè mất) và đẩy lại ngay;
+      nếu local vẫn khớp ảnh chụp (không có gì đang chờ) thì nhận thẳng giá
+      trị mới từ cloud.
+
+   4) streak: giá trị đơn nhưng được NHIỀU THIẾT BỊ cùng tự tính lại mỗi lần
+      tải trang (streak.js) — không thể dùng kiểu (3) vì một thiết bị có dữ
+      liệu cũ/thiếu có thể tự "reset" sai rồi bị hiểu nhầm là thay đổi hợp lệ.
+      Thay vào đó hợp (merge) theo chuỗi ngày — xem mergeStreak().
+
+   5) mockExamResults: MỘT TẬP kết quả có thể được thêm từ nhiều thiết bị gần
+      như đồng thời (giống known, không phải giá trị đơn như examGoal) — đẩy
+      lên bằng arrayUnion() (chỉ các lần thi MỚI, theo "date"), và hợp
+      (local ∪ cloud, cắt còn 20 gần nhất) khi tải về — xem mergeMockExamResults(). */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
   getFirestore, doc, getDoc, setDoc, updateDoc, increment, deleteField,
-  collection, addDoc, query, orderBy, limit, onSnapshot, serverTimestamp,
-  getCountFromServer
+  arrayUnion, collection, addDoc, query, orderBy, limit, onSnapshot,
+  serverTimestamp, getCountFromServer
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -223,6 +233,23 @@ function mergeStreak(localStreak, cloudStreak) {
   return newer;
 }
 
+const MOCK_EXAM_RESULTS_MAX = 20;
+// mockExamResults cũng từng là ghi-đè-toàn-bộ (như examGoal) — nhưng khác
+// examGoal (chỉ 1 giá trị, sửa ở 1 thiết bị là ý người dùng), đây là MỘT TẬP
+// kết quả có thể được thêm từ NHIỀU thiết bị gần như đồng thời (thi thử trên
+// điện thoại rồi thi thử trên máy tính) — ghi đè toàn bộ y như known/streak
+// trước khi sửa có thể làm MẤT kết quả vừa thêm ở thiết bị kia nếu nó chưa
+// kịp pull về bản mới nhất. Áp dụng kiểu cộng dồn như known (theo khoá
+// "date" — mỗi lần làm bài có timestamp ISO riêng, không trùng nhau).
+function mergeMockExamResults(cloudList, extraItems) {
+  const byDate = new Map();
+  (cloudList || []).forEach((item) => { if (item && item.date) byDate.set(item.date, item); });
+  (extraItems || []).forEach((item) => { if (item && item.date) byDate.set(item.date, item); });
+  return [...byDate.values()]
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0))
+    .slice(-MOCK_EXAM_RESULTS_MAX);
+}
+
 function clearLocalData() {
   KNOWN_KEYS.forEach(removeLocal);
   removeLocal(STREAK_KEY);
@@ -282,8 +309,9 @@ function pushNow() {
     hasAnyChange = true;
   });
 
-  // (3) streak/examGoal/mockExamResults: chỉ gửi field nào đang pending.
-  const otherFields = { streak: local.streak, examGoal: local.examGoal, mockExamResults: local.mockExamResults };
+  // (3) streak/examGoal: chỉ gửi field nào đang pending (ghi đè toàn bộ —
+  // đúng vì đây là giá trị đơn do CHÍNH thiết bị này vừa sửa).
+  const otherFields = { streak: local.streak, examGoal: local.examGoal };
   const pendingOtherFields = [];
   Object.keys(otherFields).forEach((field) => {
     if (isFieldPending(otherFields[field], otherSynced[field])) {
@@ -292,6 +320,17 @@ function pushNow() {
       hasAnyChange = true;
     }
   });
+
+  // mockExamResults: KHÔNG ghi đè toàn bộ (có thể mất kết quả thiết bị khác
+  // vừa thêm mà thiết bị này chưa kịp pull về) — chỉ gửi đúng các kết quả MỚI
+  // (theo "date", chưa có trong otherSynced) bằng arrayUnion(), giống cách
+  // known đánh dấu từng từ một thay vì gửi cả object.
+  const syncedMockDates = new Set((otherSynced.mockExamResults || []).map((r) => r && r.date));
+  const newMockItems = (local.mockExamResults || []).filter((r) => r && r.date && !syncedMockDates.has(r.date));
+  if (newMockItems.length) {
+    payload.mockExamResults = arrayUnion(...newMockItems);
+    hasAnyChange = true;
+  }
 
   if (!hasAnyChange) return;
 
@@ -316,9 +355,15 @@ function pushNow() {
         });
         writeSyncedBaseline(newStudyBaseline);
       }
-      if (pendingOtherFields.length) {
+      if (pendingOtherFields.length || newMockItems.length) {
         const newOtherSynced = readOtherSynced();
         pendingOtherFields.forEach((field) => { newOtherSynced[field] = otherFields[field]; });
+        if (newMockItems.length) {
+          // Chỉ cần nhớ đã đẩy xong các "date" này — danh sách ĐẦY ĐỦ (gộp
+          // đúng + cắt còn 20) sẽ được chốt lại ở lần pull (syncFromCloud) kế
+          // tiếp qua mergeMockExamResults(), không cần đoán ở đây.
+          newOtherSynced.mockExamResults = mergeMockExamResults(newOtherSynced.mockExamResults, newMockItems);
+        }
         writeOtherSynced(newOtherSynced);
       }
     })
@@ -526,6 +571,25 @@ async function syncFromCloud(uid) {
             // chung (pushNow) sẽ không phát hiện ra việc này vì newOtherSynced
             // vừa được đặt khớp với giá trị local ở trên.
             updateDoc(ref, { streak: merged }).catch((e) => console.warn("Không tự sửa được streak trên cloud:", e));
+          }
+          return;
+        }
+        if (field === "mockExamResults") {
+          // Không chọn "local HOẶC cloud" như examGoal — HỢP (union) theo
+          // "date" để không thiết bị nào làm mất kết quả thi thử của thiết bị
+          // kia: phần cục bộ chưa kịp đẩy (isFreshDeviceForThisAccount thì bỏ
+          // qua, như known/studyTime) được gộp thêm vào cloud, không thay nó.
+          const extra = isFreshDeviceForThisAccount ? [] : (before.mockExamResults || []);
+          const merged = mergeMockExamResults(cloudOther.mockExamResults, extra);
+          displayOther.mockExamResults = merged;
+          newOtherSynced.mockExamResults = merged;
+          if (stableStringify(merged) !== stableStringify(cloudOther.mockExamResults)) {
+            hasPending = true;
+            // Local có kết quả cloud chưa có (hoặc cloud còn thừa field name
+            // null cũ) -> tự ghi lại bản đã hợp lên cloud ngay, lý do giống
+            // streak ở trên: newOtherSynced vừa khớp local nên pushNow sẽ
+            // không tự phát hiện ra để đẩy.
+            updateDoc(ref, { mockExamResults: merged }).catch((e) => console.warn("Không tự gộp được kết quả thi thử lên cloud:", e));
           }
           return;
         }
