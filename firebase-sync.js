@@ -189,6 +189,40 @@ function isFieldPending(localValue, syncedValue) {
   return stableStringify(localValue) !== stableStringify(syncedValue !== undefined ? syncedValue : null);
 }
 
+// streak không dùng isFieldPending như examGoal/mockExamResults: cơ chế đó so
+// local với "ảnh chụp cuối cùng mà CHÍNH THIẾT BỊ NÀY biết là khớp cloud" —
+// đúng cho các field chỉ có một người sửa tại một thời điểm, nhưng streak có
+// thể bị một thiết bị khác (hoặc cùng thiết bị sau khi xoá dữ liệu trình
+// duyệt) tự tính "reset" sai cục bộ: streak.js chạy TRƯỚC (đồng bộ, lúc tải
+// trang) dựa trên lastDate CŨ/thiếu của riêng thiết bị đó, kết luận nhầm là
+// "đứt chuỗi" rồi ghi count=1 dù thực ra người dùng vẫn đang tiếp nối đúng
+// chuỗi trên cloud. Nếu chỉ lấy "ai có lastDate mới hơn" thì vẫn sai (bản mới
+// reset count=1 có lastDate=hôm nay, "mới" hơn bản cloud lastDate=hôm qua,
+// nhưng count=1 vẫn ghi đè sai count=9). Vì vậy phải tự chạy lại đúng logic
+// "nối chuỗi" của streak.js, lấy mốc ngày MỚI NHẤT giữa 2 bên làm "hôm nay",
+// rồi xét bản còn lại (cũ hơn) có đúng là "hôm qua" của nó không.
+function addDaysStr(dateStr, n) {
+  const d = new Date(dateStr + "T00:00:00");
+  d.setDate(d.getDate() + n);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function mergeStreak(localStreak, cloudStreak) {
+  if (!localStreak) return cloudStreak || null;
+  if (!cloudStreak) return localStreak;
+  if (localStreak.lastDate === cloudStreak.lastDate) {
+    return (localStreak.count || 0) >= (cloudStreak.count || 0) ? localStreak : cloudStreak;
+  }
+  const newer = localStreak.lastDate > cloudStreak.lastDate ? localStreak : cloudStreak;
+  const older = newer === localStreak ? cloudStreak : localStreak;
+  // older đúng là "hôm qua" của newer -> nối tiếp đúng chuỗi, lấy count cao
+  // nhất trong 2 cách tính (newer có thể đã tự nối đúng rồi, hoặc chưa).
+  if (addDaysStr(older.lastDate, 1) === newer.lastDate) {
+    return { count: Math.max(newer.count || 0, (older.count || 0) + 1), lastDate: newer.lastDate };
+  }
+  // Không liền ngày -> newer thực sự là bản ghi mới hơn, không gì để nối.
+  return newer;
+}
+
 function clearLocalData() {
   KNOWN_KEYS.forEach(removeLocal);
   removeLocal(STREAK_KEY);
@@ -481,6 +515,20 @@ async function syncFromCloud(uid) {
       const displayOther = {};
       const newOtherSynced = Object.assign({}, otherSynced);
       Object.keys(cloudOther).forEach((field) => {
+        if (field === "streak") {
+          const merged = mergeStreak(before.streak, cloudOther.streak);
+          displayOther.streak = merged;
+          newOtherSynced.streak = merged;
+          if (stableStringify(merged) !== stableStringify(cloudOther.streak)) {
+            hasPending = true;
+            // Local đang tiến xa hơn (lastDate mới hơn, hoặc cùng ngày nhưng
+            // count cao hơn) — tự sửa lại cloud ngay tại đây: cơ chế pending
+            // chung (pushNow) sẽ không phát hiện ra việc này vì newOtherSynced
+            // vừa được đặt khớp với giá trị local ở trên.
+            updateDoc(ref, { streak: merged }).catch((e) => console.warn("Không tự sửa được streak trên cloud:", e));
+          }
+          return;
+        }
         const pending = !isFreshDeviceForThisAccount && isFieldPending(before[field], otherSynced[field]);
         if (pending) {
           displayOther[field] = before[field];
