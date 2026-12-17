@@ -1001,6 +1001,152 @@ function buildPassageRuby(cn, pinyinLine, highlightCn) {
   return out.join('');
 }
 
+/* ===== Chép chính tả (dictation) =====
+   Mỗi file audio bài khóa (t.audio_dialogue) có 1 file .csv cùng tên
+   trong thư mục con Timestamp/ (vd "1-1.mp3" -> "Timestamp/1-1.csv"),
+   liệt kê mốc thời gian bắt đầu/kết thúc của từng câu khớp theo thứ tự
+   với t.lines. Cho phép nghe lại đúng 1 câu rồi gõ lại, so khớp từng
+   ký tự để chấm đúng/sai. */
+const timestampCache = new Map();
+
+function parseDictationCsvLine(line) {
+  const result = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (inQuotes) {
+      if (c === '"') {
+        if (line[i + 1] === '"') { cur += '"'; i++; } else { inQuotes = false; }
+      } else cur += c;
+    } else if (c === '"') { inQuotes = true; }
+    else if (c === ',') { result.push(cur); cur = ''; }
+    else cur += c;
+  }
+  result.push(cur);
+  return result;
+}
+
+function parseDictationCsv(raw) {
+  const text = raw.replace(/^\uFEFF/, '');
+  const lines = text.split(/\r?\n/).filter(l => l.trim().length);
+  return lines.slice(1).map(line => {
+    const cols = parseDictationCsvLine(line);
+    return { start: parseFloat(cols[1]), end: parseFloat(cols[2]), text: (cols[3] || '').trim() };
+  });
+}
+
+function fetchDictationTimestamps(audioFilename) {
+  const csvName = audioFilename.replace(/\.mp3$/i, '.csv');
+  const url = APP_CONFIG.audioDir + 'Timestamp/' + encodeURIComponent(csvName);
+  if (timestampCache.has(url)) return timestampCache.get(url);
+  const promise = fetch(url).then(res => {
+    if (!res.ok) throw new Error('missing timestamp file');
+    return res.text();
+  }).then(parseDictationCsv);
+  timestampCache.set(url, promise);
+  return promise;
+}
+
+/* So khớp từng ký tự (thuật toán LCS) giữa câu gõ và câu đúng, để báo
+   đúng/thừa/thiếu đúng vị trí thay vì lệch hết khi gõ thừa/thiếu 1 chữ
+   ở giữa câu. */
+function diffDictationChars(a, b) {
+  const m = a.length, n = b.length;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+    }
+  }
+  let i = m, j = n;
+  const ops = [];
+  while (i > 0 && j > 0) {
+    if (a[i - 1] === b[j - 1]) { ops.push({ type: 'match', ch: a[i - 1] }); i--; j--; }
+    else if (dp[i - 1][j] >= dp[i][j - 1]) { ops.push({ type: 'extra', ch: a[i - 1] }); i--; }
+    else { ops.push({ type: 'missing', ch: b[j - 1] }); j--; }
+  }
+  while (i > 0) { ops.push({ type: 'extra', ch: a[--i] }); }
+  while (j > 0) { ops.push({ type: 'missing', ch: b[--j] }); }
+  ops.reverse();
+  return ops;
+}
+
+function renderDictationCheck(input, answer) {
+  const a = input.replace(/\s+/g, '');
+  const b = answer.replace(/\s+/g, '');
+  const ops = diffDictationChars(a, b);
+  const allCorrect = ops.every(o => o.type === 'match');
+  const html = ops.map(o => {
+    const cls = o.type === 'match' ? 'dict-correct' : o.type === 'extra' ? 'dict-extra' : 'dict-missing';
+    return `<span class="${cls}">${escapeHtml(o.ch)}</span>`;
+  }).join('');
+  return { allCorrect, html };
+}
+
+function buildDictationBodyHtml(t, timestamps) {
+  const rows = t.lines.map((l, li) => {
+    const seg = timestamps[li];
+    if (!seg) return '';
+    const avatars = l.speaker ? `<div class="dlg-avatars">${resolveSpeakers(l.speaker).map(avatarChipHtml).join('')}</div>` : '';
+    return `
+      <div class="dictation-line" data-start="${seg.start}" data-end="${seg.end}" data-answer="${encodeURIComponent(l.cn)}">
+        <div class="dictation-head">
+          ${avatars}
+          <button type="button" class="icon-btn dictation-play" title="Nghe câu này">${SPEAKER_ICON_SVG}</button>
+        </div>
+        <div class="dictation-input-row">
+          <input type="text" class="dictation-input" placeholder="Gõ lại câu bạn nghe được…">
+          <button type="button" class="btn btn-ghost dictation-check">Kiểm tra</button>
+        </div>
+        <div class="dictation-result"></div>
+      </div>`;
+  }).join('');
+  return rows || '<div class="empty-state">Không có dữ liệu chép chính tả cho bài khóa này.</div>';
+}
+
+/* 1 <audio> dùng chung cho mọi câu trong thẻ bài khóa này - mỗi lần bấm
+   nghe 1 câu khác phải gỡ listener timeupdate của câu trước, không thì
+   nó vẫn áp mốc dừng cũ cho lần phát mới. */
+function wireDictationEvents(container, audioEl) {
+  if (!audioEl) return;
+  function playSegment(start, end) {
+    if (audioEl._dictationOnTime) {
+      audioEl.removeEventListener('timeupdate', audioEl._dictationOnTime);
+      audioEl._dictationOnTime = null;
+    }
+    function onTime() {
+      if (audioEl.currentTime >= end) {
+        audioEl.pause();
+        audioEl.removeEventListener('timeupdate', onTime);
+        audioEl._dictationOnTime = null;
+      }
+    }
+    audioEl._dictationOnTime = onTime;
+    audioEl.currentTime = start;
+    audioEl.addEventListener('timeupdate', onTime);
+    audioEl.play();
+  }
+  container.querySelectorAll('.dictation-line').forEach(line => {
+    const start = parseFloat(line.getAttribute('data-start'));
+    const end = parseFloat(line.getAttribute('data-end'));
+    const answer = decodeURIComponent(line.getAttribute('data-answer'));
+    const input = line.querySelector('.dictation-input');
+    const result = line.querySelector('.dictation-result');
+
+    line.querySelector('.dictation-play').addEventListener('click', () => playSegment(start, end));
+
+    function check() {
+      const val = input.value.trim();
+      if (!val) { input.focus(); return; }
+      const { allCorrect, html } = renderDictationCheck(val, answer);
+      result.innerHTML = `<div class="dictation-diff ${allCorrect ? 'dict-all-correct' : ''}">${html}</div>`;
+    }
+    line.querySelector('.dictation-check').addEventListener('click', check);
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+  });
+}
+
 function renderTextsTab(el, lesson) {
   if (!lesson.texts.length) { el.innerHTML = `<div class="empty-state">Chưa có dữ liệu bài khóa.</div>`; return; }
   const highlightCn = buildVocabHighlighter(lesson);
@@ -1027,6 +1173,7 @@ function renderTextsTab(el, lesson) {
           <div class="toggle-row">
             <button class="toggle-chip" data-toggle="pinyin">Pinyin</button>
             <button class="toggle-chip" data-toggle="vn">Bản dịch</button>
+            ${t.audio_dialogue ? '<button class="toggle-chip" data-toggle="dictation">Chép chính tả</button>' : ''}
             <span class="toggle-note">Chọn các từ mới để xem nghĩa</span>
           </div>
           <div class="text-body">
@@ -1052,6 +1199,7 @@ function renderTextsTab(el, lesson) {
               ${t.translation_vn ? `<div class="dlg-vn toggle-part-vn hide-content" style="white-space:pre-line;">${t.translation_vn}</div>` : ''}
             `}
           </div>
+          ${t.audio_dialogue ? `<div class="dictation-body toggle-part-dictation hide-content" id="dictationBody-${ti}"><div class="empty-state">Đang tải…</div></div>` : ''}
           ${qaSectionHtml(t.questions)}
         </div>
         <div class="text-illustration">
@@ -1070,6 +1218,26 @@ function renderTextsTab(el, lesson) {
       const on = chip.classList.contains('on');
       card.querySelectorAll(`.toggle-part-${kind}`).forEach(p => p.classList.toggle('hide-content', !on));
       card.querySelectorAll(`.toggle-ruby-${kind}`).forEach(p => p.classList.toggle('ruby-hide', !on));
+    });
+  });
+  lesson.texts.forEach((t, ti) => {
+    if (!t.audio_dialogue) return;
+    const card = el.querySelector(`.text-card[data-text-idx="${ti}"]`);
+    const dictBody = card.querySelector('.dictation-body');
+    const chip = card.querySelector('[data-toggle="dictation"]');
+    let loaded = false;
+    chip.addEventListener('click', () => {
+      const on = chip.classList.contains('on');
+      card.querySelector('.text-body').classList.toggle('hide-content', on);
+      if (on && !loaded) {
+        loaded = true;
+        fetchDictationTimestamps(t.audio_dialogue).then(timestamps => {
+          dictBody.innerHTML = buildDictationBodyHtml(t, timestamps);
+          wireDictationEvents(dictBody, card.querySelector('.audio-block audio'));
+        }).catch(() => {
+          dictBody.innerHTML = `<div class="empty-state">Không tải được dữ liệu chép chính tả cho câu này.</div>`;
+        });
+      }
     });
   });
   el.querySelectorAll('[data-qa-reveal]').forEach(btn => {

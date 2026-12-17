@@ -517,6 +517,23 @@ html, body {
 .dlg-cn { font-size: 16.5px; line-height: 1.55; }
 .dlg-vn { color: var(--muted); font-size: 13.5px; margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); }
 .new-word { color: var(--red); cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+
+/* Chép chính tả (dictation) — nghe lại từng câu + gõ lại + so khớp */
+.dictation-line { background: var(--bg); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+.dictation-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.dictation-input-row { display: flex; gap: 8px; }
+.dictation-play { flex-shrink: 0; }
+.dictation-input {
+  flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+  font-family: inherit; font-size: 16px; background: var(--card); color: var(--ink);
+}
+.dictation-input:focus { outline: none; border-color: var(--orange); }
+.dictation-check { flex-shrink: 0; }
+.dictation-result:not(:empty) { margin-top: 8px; }
+.dictation-diff { font-size: 19px; line-height: 1.6; letter-spacing: 1px; }
+.dict-correct { color: var(--green); }
+.dict-extra { color: var(--red); text-decoration: line-through; }
+.dict-missing { color: var(--muted); border-bottom: 2px dotted var(--red); }
 .new-word:hover { color: var(--orange-dark); }
 
 /* Passage — letter / diary page styling */
