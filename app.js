@@ -1084,9 +1084,74 @@ function renderDictationCheck(input, answer) {
   return { allCorrect, html };
 }
 
+/* Bỏ dấu câu/khoảng trắng để so khớp nội dung giữa dòng thoại và dòng
+   CSV, bất kể dấu câu khác kiểu (， vs , ， 「」 vs ngoặc thường...). */
+function normalizeForMatch(s) {
+  return (s || '').replace(/[，。？！：；、“”‘’（）()\[\]【】\s,.?!:;'"-]/g, '');
+}
+
+/* Độ dài LCS (không cần truy vết, chỉ cần độ dài) - dùng để đo "mức độ
+   giống nhau" giữa 2 chuỗi, dùng O(n) bộ nhớ vì gọi lặp lại nhiều lần
+   khi căn chỉnh toàn bộ các câu của 1 bài khóa. */
+function lcsLength(a, b) {
+  const n = b.length;
+  let prev = new Array(n + 1).fill(0);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = new Array(n + 1).fill(0);
+    for (let j = 1; j <= n; j++) {
+      cur[j] = a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : Math.max(prev[j], cur[j - 1]);
+    }
+    prev = cur;
+  }
+  return prev[n];
+}
+
+/* Căn các dòng thoại (t.lines) với các mốc thời gian trong file CSV theo
+   NỘI DUNG (không theo vị trí/index), vì 2 thứ này không luôn khớp 1-1:
+   - Có dòng không lời thoại (lời dẫn chuyện trong ngoặc) -> không có
+     mốc thời gian tương ứng, cần bỏ qua mà không làm lệch các dòng sau.
+   - 1 dòng thoại dài đôi khi bị CSV tách thành nhiều dòng nhỏ hơn (theo
+     dấu câu) -> cần gộp nhiều dòng CSV liên tiếp lại cho 1 dòng thoại.
+   - File CSV transcribe tự động nên thỉnh thoảng sai khác 1-2 chữ đồng
+     âm so với text gốc (vd "然后在" <-> "然后再", tên riêng bị nghe nhầm
+     chữ khác) -> so khớp tuyệt đối từng ký tự sẽ trượt, nên dùng độ
+     tương đồng LCS + độ dài gần bằng nhau để vẫn nhận ra đúng câu. */
+function alignLinesToTimestamps(lines, timestamps) {
+  let ti = 0;
+  return lines.map(line => {
+    const target = normalizeForMatch(line.cn);
+    if (!target) return null;
+    let acc = '';
+    let segStart = null, segEnd = null;
+    let consumed = 0;
+    let j = ti;
+    while (j < timestamps.length && acc.length < target.length + 6) {
+      const segNorm = normalizeForMatch(timestamps[j].text);
+      if (!segNorm) { j++; continue; }
+      const trial = acc + segNorm;
+      const simTrial = lcsLength(trial, target) / target.length;
+      const simBefore = acc ? lcsLength(acc, target) / target.length : 0;
+      if (acc.length > 0 && simTrial <= simBefore) break; // dòng CSV tiếp theo không còn thuộc câu này nữa
+      if (segStart === null) segStart = timestamps[j].start;
+      segEnd = timestamps[j].end;
+      acc = trial;
+      j++;
+      consumed++;
+      if (acc.length >= target.length) break;
+    }
+    const finalSim = acc ? lcsLength(acc, target) / target.length : 0;
+    const lengthRatio = acc.length ? Math.min(acc.length, target.length) / Math.max(acc.length, target.length) : 0;
+    const accept = consumed > 0 && (finalSim >= 0.6 || (lengthRatio >= 0.75 && finalSim >= 0.3));
+    if (!accept) return null;
+    ti = j;
+    return { start: segStart, end: segEnd };
+  });
+}
+
 function buildDictationBodyHtml(t, timestamps) {
+  const aligned = alignLinesToTimestamps(t.lines, timestamps);
   const rows = t.lines.map((l, li) => {
-    const seg = timestamps[li];
+    const seg = aligned[li];
     if (!seg) return '';
     const avatars = l.speaker ? `<div class="dlg-avatars">${resolveSpeakers(l.speaker).map(avatarChipHtml).join('')}</div>` : '';
     return `
