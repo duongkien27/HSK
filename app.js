@@ -1148,9 +1148,29 @@ function alignLinesToTimestamps(lines, timestamps) {
   });
 }
 
+/* Dữ liệu bài học đôi khi gộp cả 1 đoạn văn dài thành 1 "line" duy nhất,
+   dù file CSV timestamp có chia sẵn theo từng câu (nhiều mốc thời gian).
+   Với bài dạng đoạn văn, tự tách câu theo dấu câu kết thúc trước khi căn
+   với CSV, để mỗi câu có 1 ô chép chính tả riêng thay vì gộp cả đoạn vào
+   1 ô duy nhất. */
+function splitIntoSentences(text) {
+  const parts = text.split(/([。！？!?]+[”’"'）)]*)/);
+  const sentences = [];
+  for (let i = 0; i < parts.length; i += 2) {
+    const s = ((parts[i] || '') + (parts[i + 1] || '')).trim();
+    if (s) sentences.push(s);
+  }
+  return sentences;
+}
+
 function buildDictationBodyHtml(t, timestamps) {
-  const aligned = alignLinesToTimestamps(t.lines, timestamps);
-  const rows = t.lines.map((l, li) => {
+  let lines = t.lines;
+  if (t.type === 'passage') {
+    lines = [];
+    t.lines.forEach(l => splitIntoSentences(l.cn).forEach(s => lines.push({ cn: s, speaker: null })));
+  }
+  const aligned = alignLinesToTimestamps(lines, timestamps);
+  const rows = lines.map((l, li) => {
     const seg = aligned[li];
     if (!seg) return '';
     const avatars = l.speaker ? `<div class="dlg-avatars">${resolveSpeakers(l.speaker).map(avatarChipHtml).join('')}</div>` : '';
