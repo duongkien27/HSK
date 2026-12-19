@@ -37,7 +37,12 @@ const ALL_VOCAB = [];
 const lessonLoadPromises = new Map();
 
 function fetchJson(url) {
-  return fetch(url).then(res => {
+  // cache: 'no-store' — không chỉ dựa vào header Cache-Control: no-cache của
+  // Firebase Hosting (chỉ áp dụng cho các lần tải MỚI sau khi deploy; bản đã
+  // lỡ lưu trong cache trình duyệt từ TRƯỚC đó vẫn dùng lại cho tới khi hết
+  // hạn, nên sửa data xong vẫn có người thấy bản cũ) — mà buộc trình duyệt
+  // luôn hỏi lại server mỗi lần, bỏ qua hẳn mọi bản đã cache trước đó.
+  return fetch(url, { cache: 'no-store' }).then(res => {
     if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
     return res.json();
   });
