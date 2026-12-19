@@ -16,7 +16,7 @@
     ],
     "headers": [
       {
-        "source": "**/*.@(css|js)",
+        "source": "**/*.@(css|js|json)",
         "headers": [
           { "key": "Cache-Control", "value": "no-cache" }
         ]
