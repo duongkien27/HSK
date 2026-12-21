@@ -982,10 +982,51 @@ function ensureFeedbackWidget() {
   panel.querySelector("#feedbackPanelClose").addEventListener("click", closePanel);
 }
 
+/* ===== "Mua trà đá" — nút nổi xếp trên Góp ý, bấm ra popup hiện mã QR
+   chuyển khoản ủng hộ + lời cảm ơn. Tĩnh hoàn toàn (không đọc/ghi Firestore),
+   đặt cạnh ensureFeedbackWidget() vì cùng là widget nổi tiêm vào mọi trang. */
+function ensureTipWidget() {
+  if (document.getElementById("tipFab")) return;
+
+  const inSubfolder = /\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//.test(window.location.pathname);
+  const qrSrc = `${inSubfolder ? "../" : ""}assets/support/tra-da-qr.jpg`;
+
+  const fab = document.createElement("button");
+  fab.type = "button";
+  fab.className = "tip-fab";
+  fab.id = "tipFab";
+  fab.innerHTML =
+    '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 2h13l-.7 4H19a1 1 0 0 1 1 1c0 4.4-2.9 8-7 8.8V18h2a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2h2v-2.2C6.9 15 4 11.4 4 7a1 1 0 0 1 1-1h2.7L7 2Zm1.1 6c.3 3 2.6 5.3 5.4 5.9V13a1 1 0 0 1 1-1c3-.4 5.2-2.3 5.6-5H5.1Z"/></svg>' +
+    "<span>Mua trà đá</span>";
+
+  const overlay = document.createElement("div");
+  overlay.className = "modal-overlay tip-modal-overlay";
+  overlay.id = "tipModalOverlay";
+  overlay.innerHTML = `
+    <div class="modal tip-modal">
+      <div class="tip-modal-header">
+        <span>🧋 Mời mình một cốc trà đá</span>
+        <button type="button" class="icon-btn" id="tipModalClose" title="Đóng">✕</button>
+      </div>
+      <img class="tip-modal-qr" src="${qrSrc}" alt="Mã QR chuyển khoản mua trà đá">
+      <div class="tip-modal-thanks">Cảm ơn bạn đã ủng hộ mình có thêm động lực làm web học tập này 💛</div>
+    </div>`;
+
+  document.body.appendChild(fab);
+  document.body.appendChild(overlay);
+
+  function openModal() { overlay.classList.add("show"); }
+  function closeModal() { overlay.classList.remove("show"); }
+  fab.addEventListener("click", openModal);
+  overlay.querySelector("#tipModalClose").addEventListener("click", closeModal);
+  overlay.addEventListener("click", (e) => { if (e.target === overlay) closeModal(); });
+}
+
 if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", ensureFeedbackWidget);
+  document.addEventListener("DOMContentLoaded", () => { ensureFeedbackWidget(); ensureTipWidget(); });
 } else {
   ensureFeedbackWidget();
+  ensureTipWidget();
 }
 
 window.addEventListener("hsk:auth-changed", renderFeedbackCompose);

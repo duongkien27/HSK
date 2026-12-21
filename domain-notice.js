@@ -4,14 +4,15 @@
    đáng thông báo, cập nhật WHATS_NEW_VERSION + nội dung FEATURES bên dưới để
    popup hiện lại đúng 1 lần cho người dùng cũ. */
 (function () {
-  var WHATS_NEW_VERSION = "1.3.8";
+  var WHATS_NEW_VERSION = "1.4.8";
   var STORAGE_KEY = "whatsNewShown_" + WHATS_NEW_VERSION;
   var FEATURES = [
     "<strong>Luyện ngữ pháp với AI</strong> – đặt câu áp dụng từng điểm ngữ pháp, được AI chấm đúng/sai và gợi ý sửa ngay trong tab Ngữ pháp.",
     "<strong>Tải giáo trình PDF</strong> – thêm nút tải file PDF giáo trình ngay tại mỗi cấp độ (cần đăng nhập).",
     "<strong>Hỏi AI</strong> – trợ lý chat trả lời câu hỏi về từ vựng, ngữ pháp và cách học tiếng Trung, nút nổi ở góc dưới bên trái.",
     "<strong>Chép chính tả</strong> – nghe lại từng câu trong bài khóa rồi gõ lại, kiểm tra đúng/sai theo từng chữ, ngay trong tab Bài khóa.",
-    "<strong>Đề thi thử</strong> – đề thi mẫu chính thức của CTI theo từng cấp độ, có file nghe và làm bài trực tiếp trên web."
+    "<strong>Đề thi thử</strong> – đề thi mẫu chính thức của CTI theo từng cấp độ, có file nghe và làm bài trực tiếp trên web.",
+    "<strong>Mua trà đá</strong> – nút nổi ngay trên Góp ý, bấm vào để ủng hộ mình một cốc trà đá qua mã QR nếu thấy web hữu ích 🧋."
   ];
 
   function showNotice() {
