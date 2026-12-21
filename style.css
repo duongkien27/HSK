@@ -688,11 +688,12 @@ html, body {
 }
 .tip-modal-header {
   position: sticky; top: 0; z-index: 1;
-  display: flex; align-items: center; justify-content: space-between;
+  display: grid; grid-template-columns: 28px 1fr 28px; align-items: center;
   padding: 14px 16px; background: linear-gradient(135deg, #2f9e5c 0%, #1f7a44 100%);
   color: #fff; font-weight: 800; font-size: 15px; flex-shrink: 0;
 }
-.tip-modal-header .icon-btn { width: 28px; height: 28px; font-size: 13px; flex-shrink: 0; }
+.tip-modal-header span { grid-column: 2; text-align: center; }
+.tip-modal-header .icon-btn { grid-column: 3; width: 28px; height: 28px; font-size: 13px; flex-shrink: 0; }
 /* Ảnh QR gốc rất cao (chụp cả banner ngân hàng) — nếu không giới hạn, modal
    sẽ cao hơn màn hình và đẩy header (chứa nút ✕) ra ngoài tầm nhìn, không
    bấm tắt được. position:sticky ở header đã phòng hờ thêm, cộng với giới
