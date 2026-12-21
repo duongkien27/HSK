@@ -163,6 +163,11 @@ async function route() {
   const main = document.getElementById('main');
   closeMobileSidebar();
 
+  // Khi đang làm bài thi thử, thanh "Nộp bài" cố định cuối màn hình che mất
+  // nút nổi Hỏi AI / Góp ý (cả 2 cũng cố định cuối màn hình) — đánh dấu ở
+  // <body> để CSS đẩy 2 nút đó lên cao hơn, tránh chồng lấp (xem style.css).
+  document.body.classList.toggle('mock-exam-live-page', parts[0] === 'mock-exam' && parts[1] === 'live');
+
   if (parts[0] === 'lesson' && parts[1]) {
     const id = parseInt(parts[1], 10);
     const tab = parts[2] || 'vocab';

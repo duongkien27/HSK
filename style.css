@@ -1228,6 +1228,18 @@ html, body {
 .me-submit-info { display: flex; flex-direction: column; gap: 2px; }
 
 .me-submit-progress { font-size: 13px; font-weight: 700; color: var(--muted); }
+/* Thanh "Nộp bài" (~72px + safe-area) đè lên nút nổi Hỏi AI/Góp ý/lên-đầu-
+   trang (cũng cố định cuối màn hình) — đẩy cả 3 lên cao hơn thanh này khi
+   đang làm bài thi thử (xem body.mock-exam-live-page ở route() trong app.js). */
+body.mock-exam-live-page .ai-chat-fab,
+body.mock-exam-live-page .feedback-fab,
+body.mock-exam-live-page .back-to-top {
+  bottom: calc(72px + env(safe-area-inset-bottom, 0px) + 18px);
+}
+body.mock-exam-live-page .ai-chat-panel,
+body.mock-exam-live-page .feedback-panel {
+  bottom: calc(72px + env(safe-area-inset-bottom, 0px) + 78px);
+}
 .me-timer { display: flex; align-items: center; gap: 4px; font-size: 12.5px; font-weight: 700; color: var(--orange-dark); }
 .me-result { margin-top: 16px; background: var(--orange-light); border-radius: 10px; padding: 18px; text-align: center; }
 .me-result-score { font-size: 24px; font-weight: 800; color: var(--orange-dark); margin-bottom: 4px; }
