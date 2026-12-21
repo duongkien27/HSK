@@ -1005,11 +1005,11 @@ function ensureTipWidget() {
   overlay.innerHTML = `
     <div class="modal tip-modal">
       <div class="tip-modal-header">
-        <span>🧋 Mời mình một cốc trà đá</span>
+        <span>🧋 Cảm ơn bạn</span>
         <button type="button" class="icon-btn" id="tipModalClose" title="Đóng">✕</button>
       </div>
       <img class="tip-modal-qr" src="${qrSrc}" alt="Mã QR chuyển khoản mua trà đá">
-      <div class="tip-modal-thanks">Cảm ơn bạn đã ủng hộ mình có thêm động lực làm web học tập này 💛</div>
+      <div class="tip-modal-thanks">Chúc bạn học tập hiệu quả</div>
     </div>`;
 
   document.body.appendChild(fab);
