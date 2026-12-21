@@ -989,7 +989,10 @@ function ensureTipWidget() {
   if (document.getElementById("tipFab")) return;
 
   const inSubfolder = /\/(hsk1|hsk2|hsk3|hsk4|hsk4-2)\//.test(window.location.pathname);
-  const qrSrc = `${inSubfolder ? "../" : ""}assets/support/tra-da-qr.jpg`;
+  // ?t=... để luôn tải mới, không dùng lại bản cache cũ của trình duyệt —
+  // header Cache-Control: no-cache (xem firebase.json) chỉ chặn cache MỚI từ
+  // lúc đó trở đi, không tự xoá bản đã lỡ cache từ TRƯỚC trên máy người dùng.
+  const qrSrc = `${inSubfolder ? "../" : ""}assets/support/tra-da-qr.jpg?t=${Date.now()}`;
 
   const fab = document.createElement("button");
   fab.type = "button";
