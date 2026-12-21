@@ -698,7 +698,7 @@ html, body {
    sẽ cao hơn màn hình và đẩy header (chứa nút ✕) ra ngoài tầm nhìn, không
    bấm tắt được. position:sticky ở header đã phòng hờ thêm, cộng với giới
    hạn chiều cao + cho phép cuộn ở .tip-modal phía trên. */
-.tip-modal-qr { width: 100%; max-height: 70vh; object-fit: contain; display: block; }
+.tip-modal-qr { width: 100%; display: block; }
 .tip-modal-thanks { padding: 14px 16px; font-size: 13.5px; color: var(--ink); text-align: center; }
 
 /* Trợ lý AI — nút nổi đối xứng với Góp ý, ở góc dưới bên trái. */
