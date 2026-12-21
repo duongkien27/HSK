@@ -996,8 +996,8 @@ function ensureTipWidget() {
   fab.className = "tip-fab";
   fab.id = "tipFab";
   fab.innerHTML =
-    '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 2h13l-.7 4H19a1 1 0 0 1 1 1c0 4.4-2.9 8-7 8.8V18h2a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2h2v-2.2C6.9 15 4 11.4 4 7a1 1 0 0 1 1-1h2.7L7 2Zm1.1 6c.3 3 2.6 5.3 5.4 5.9V13a1 1 0 0 1 1-1c3-.4 5.2-2.3 5.6-5H5.1Z"/></svg>' +
-    "<span>Mua trà đá</span>";
+    '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 21s-6.7-4.2-9.3-8.3C1 10 1.7 6.6 4.6 5.1c2.4-1.3 5-0.4 6.4 1.6l1 1.4 1-1.4c1.4-2 4-2.9 6.4-1.6 2.9 1.5 3.6 4.9 1.9 7.6C18.7 16.8 12 21 12 21Z"/></svg>' +
+    "<span>Donate</span>";
 
   const overlay = document.createElement("div");
   overlay.className = "modal-overlay tip-modal-overlay";
