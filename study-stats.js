@@ -17,6 +17,7 @@
 
   var TIME_KEY = "hsk_study_time_v1";
   var GOAL_KEY = "hsk_exam_goal_v1";
+  var STREAK_KEY = "hsk_streak_v1";
   var GOAL_ICON_SVG = '<svg class="icon-ui" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><circle cx="12" cy="12" r="6" opacity="0.55"/><circle cx="12" cy="12" r="2.5"/></svg>';
   var HEARTBEAT_MS = 15000;
   var IDLE_LIMIT_MS = 90000;
@@ -176,15 +177,43 @@
   // Luôn tính "today" và "tổng" từ CÙNG một map tại CÙNG một thời điểm, để
   // hai số này không bao giờ lệch nhau (vd. tổng < today do today vừa được
   // cập nhật fresh hơn còn tổng vẫn giữ số liệu cũ từ lần tính trước đó).
+  // Streak hiện tại (hsk_streak_v1, tính riêng bởi streak.js — tự reset về 1
+  // nếu một thiết bị có dữ liệu cũ/thiếu chạy trước, rồi có thể bị đẩy nhầm
+  // lên cloud đè mất số đúng, xem firebase-sync.js/mergeStreak) có thể lệch
+  // THẤP HƠN chuỗi dài nhất tính từ lịch sử học thực tế (maxStreak — không
+  // bao giờ sai vì tính lại từ đầu mỗi lần, không qua cơ chế đồng bộ dễ lỗi
+  // ở trên). Khi lệch, cho người dùng một nút để "khôi phục" streak hiện tại
+  // về đúng bằng maxStreak (giữ nguyên lastDate đang có, vì chuỗi đang chạy
+  // tới hôm nay/hôm qua mới đáng tin, chỉ SỐ ĐẾM mới bị sai).
+  function currentStreakGap(stats) {
+    var cur = readJSON(STREAK_KEY);
+    var curCount = (cur && cur.count) || 0;
+    return stats.maxStreak > curCount ? { cur: cur, maxStreak: stats.maxStreak } : null;
+  }
+
+  // Trả về true nếu có sửa (và đã ghi lên localStorage — firebase-sync.js tự
+  // bắt được thay đổi này và đẩy lên cloud như mọi lần ghi STREAK_KEY khác).
+  function repairStreak(maxStreak) {
+    var cur = readJSON(STREAK_KEY);
+    var curCount = (cur && cur.count) || 0;
+    if (maxStreak <= curCount) return false;
+    writeJSON(STREAK_KEY, { count: maxStreak, lastDate: (cur && cur.lastDate) || dateKey(new Date()) });
+    return true;
+  }
+
   function renderSummaryHTML(map) {
     var stats = computeStats(map);
     var todaySec = todaySeconds(map);
+    var gap = currentStreakGap(stats);
+    var fixHtml = gap
+      ? ' <button type="button" class="streak-fix-btn" id="streakFixBtn" data-max-streak="' + stats.maxStreak + '" title="Streak hiện tại đang thấp hơn chuỗi dài nhất do một lần đồng bộ lỗi trước đây — bấm để khôi phục đúng số">🔧 Sửa lại streak</button>'
+      : '';
     return (
       '<div class="study-stats-today">Hôm nay đã học <strong>' + formatMinutes(todaySec) + '</strong></div>' +
       '<div class="study-stats-total">' + formatHours(stats.totalSeconds) + ' học trong 1 năm qua</div>' +
       '<div class="study-stats-meta">' +
         '<span>Tổng số ngày học: <strong>' + stats.activeDays + '</strong></span>' +
-        '<span>Chuỗi dài nhất: <strong>' + stats.maxStreak + '</strong> ngày</span>' +
+        '<span>Chuỗi dài nhất: <strong>' + stats.maxStreak + '</strong> ngày' + fixHtml + '</span>' +
       '</div>'
     );
   }
@@ -430,5 +459,6 @@
     todaySeconds: todaySeconds,
     formatMinutes: formatMinutes,
     openGoalModal: openGoalModal,
+    repairStreak: repairStreak,
   };
 })();

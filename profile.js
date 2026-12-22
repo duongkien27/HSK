@@ -79,6 +79,17 @@
     // Cuộn sẵn về hôm nay (bên phải) — phần mới nhất là phần người dùng quan tâm nhất.
     var wrap = host.querySelector(".study-heatmap-wrap");
     if (wrap) wrap.scrollLeft = wrap.scrollWidth;
+    var fixBtn = host.querySelector("#streakFixBtn");
+    if (fixBtn) {
+      fixBtn.addEventListener("click", function () {
+        var maxStreak = Number(fixBtn.dataset.maxStreak);
+        if (!stats.repairStreak(maxStreak)) return;
+        // Cập nhật ngay badge streak đang hiện trên trang (không đợi tải lại
+        // trang) — streak.js chỉ tự vẽ lại lúc tải trang, không nghe sự kiện.
+        document.querySelectorAll(".streak-count").forEach(function (el) { el.textContent = maxStreak; });
+        renderHeatmap();
+      });
+    }
   }
 
   // ---------- Từ vựng theo cấp độ ----------
