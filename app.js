@@ -240,16 +240,129 @@ function requireLoginToDownload(e) {
 }
 
 /* ===== Home ===== */
+/* Băng giới thiệu ở trang chủ cấp độ: lời chào, trò chơi và tính năng nổi bật. */
+function homeSlides() {
+  const first = LESSONS[0] ? LESSONS[0].id : 1;
+  const hasDictation = !APP_CONFIG.audioDir.includes('HSK4-2'); // 4 下 chưa có file mốc thời gian
+  return [
+    {
+      title: '欢迎 · Chào mừng bạn!', cta: 'Vào bài đầu tiên', href: `#/lesson/${first}/vocab`, mark: '学',
+      text: `Ôn tập từ vựng, ngữ pháp và bài khóa của giáo trình ${APP_CONFIG.bookLabelHtml} (chuẩn 3.0, bản tiếng Việt), đầy đủ ${LESSONS.length} bài.`,
+    },
+    ...Object.entries(GAMES).map(([id, g]) => ({ kicker: 'Trò chơi 3D', title: g.title, text: g.desc, cta: 'Chơi ngay', href: `#/games/${id}`, image: gameCover(g) })),
+    {
+      kicker: 'Luyện thi', title: 'Đề thi thử chính thức', text: 'Đề mẫu của CTI, có file nghe, tính giờ và chấm điểm ngay trên web.', cta: 'Làm thử', href: '#/mock-exam',
+      visual: '<div class="pv-exam"><i>1</i><b class="ok">A</b><b>B</b><b>C</b><i>2</i><b>A</b><b>B</b><b class="ok">C</b><i>3</i><b>A</b><b class="ok">B</b><b>C</b></div>',
+    },
+    {
+      kicker: 'Trợ lý AI', title: 'Hỏi AI bất cứ lúc nào', text: 'Thắc mắc từ vựng, ngữ pháp hay cách học? Nhắn cho trợ lý và nhận câu trả lời ngay.', cta: 'Mở trò chuyện', action: 'chat',
+      visual: '<div class="pv-chat"><p>“了” dùng khi nào vậy?</p><p>Khi việc đã xong hoặc có thay đổi, ví dụ 下雨了。</p></div>',
+    },
+    hasDictation && {
+      kicker: 'Luyện nghe', title: 'Chép chính tả', text: 'Nghe từng câu trong bài khóa rồi gõ lại, xem đúng sai theo từng chữ.', cta: 'Nghe thử', href: `#/lesson/${first}/texts`,
+      visual: `<div class="pv-dict"><span>${[14, 26, 38, 22, 44, 30, 18, 36, 24, 12].map(h => `<i style="height:${h}px"></i>`).join('')}</span><p>我<mark>门</mark>去学校<u>|</u></p></div>`,
+    },
+    {
+      kicker: 'Luyện viết', title: 'Đặt câu, AI chấm', text: 'Tự đặt câu với từng điểm ngữ pháp, AI chỉ ra chỗ sai và gợi ý cách sửa.', cta: 'Thử đặt câu', href: `#/lesson/${first}/grammar`,
+      visual: '<div class="pv-chat"><p>我明天去了北京。</p><p>“明天” chưa xảy ra nên bỏ “了”: 我明天去北京。</p></div>',
+    },
+  ].filter(Boolean);
+}
+
+function homeSlidesHtml() {
+  const slides = homeSlides();
+  return `
+    <section class="promo" aria-roledescription="carousel" aria-label="Giới thiệu tính năng">
+      <div class="promo-stage">
+        ${slides.map((s, i) => `
+          <div class="promo-slide${s.image ? ' has-image' : ''}" role="group" aria-label="${i + 1} trên ${slides.length}">
+            ${s.image ? `<img src="${s.image}" alt="" draggable="false">` : ''}
+            ${s.mark ? `<span class="promo-mark hanzi" aria-hidden="true">${s.mark}</span>` : ''}
+            <div class="promo-text">
+              ${s.kicker ? `<div class="promo-kicker">${s.kicker}</div>` : ''}
+              ${i ? `<h2>${s.title}</h2>` : `<h1>${s.title}</h1>`}
+              <p>${s.text}</p>
+              ${s.action ? `<button type="button" class="promo-cta" data-action="${s.action}">${s.cta}</button>` : `<a class="promo-cta" href="${s.href}">${s.cta}</a>`}
+            </div>
+            ${s.visual ? `<div class="promo-visual" aria-hidden="true">${s.visual}</div>` : ''}
+          </div>`).join('')}
+      </div>
+      <div class="promo-nav">
+        <button type="button" class="promo-arrow" data-step="-1" aria-label="Slide trước">‹</button>
+        <div class="promo-dots">${slides.map((s, i) => `<button type="button" data-go="${i}" aria-label="${s.title.replace(/"/g, '')}"></button>`).join('')}</div>
+        <button type="button" class="promo-arrow" data-step="1" aria-label="Slide sau">›</button>
+      </div>
+    </section>`;
+}
+
+function startHomeSlides(root) {
+  const SLIDE_MS = 6000;
+  const slides = [...root.querySelectorAll('.promo-slide')];
+  const dots = [...root.querySelectorAll('.promo-dots button')];
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let current = 0;
+  let held = false;
+
+  function paint() {
+    slides.forEach((s, i) => { s.classList.toggle('on', i === current); s.inert = i !== current; });
+    dots.forEach((d, i) => { d.classList.toggle('on', i === current); d.toggleAttribute('aria-current', i === current); });
+  }
+  function go(index, dir) {
+    const next = (index + slides.length) % slides.length;
+    if (next === current) return;
+    const from = slides[current], to = slides[next];
+    current = next;
+    paint();
+    if (still) return;
+    const opts = { duration: 480, easing: 'cubic-bezier(.3,.7,.2,1)' };
+    from.animate([{ visibility: 'visible', transform: 'none' }, { visibility: 'visible', transform: `translateX(${-100 * dir}%)` }], opts);
+    to.animate([{ transform: `translateX(${100 * dir}%)` }, { transform: 'none' }], opts);
+  }
+  paint();
+
+  // Thời gian chờ được đếm lại sau mỗi lần chuyển; dừng khi người dùng đang xem/chạm.
+  let waited = 0;
+  const TICK = 250;
+  const timer = setInterval(() => {
+    if (!root.isConnected) { clearInterval(timer); return; }
+    if (still || held || document.hidden || root.contains(document.activeElement) || document.querySelector('.modal-overlay.show')) return;
+    waited += TICK;
+    if (waited >= SLIDE_MS) { waited = 0; go(current + 1, 1); }
+  }, TICK);
+  const move = (index, dir) => { waited = 0; go(index, dir); };
+
+  root.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') held = true; });
+  root.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') held = false; });
+  root.addEventListener('click', (e) => {
+    const step = e.target.closest('[data-step]');
+    const dot = e.target.closest('[data-go]');
+    if (step) { const d = Number(step.dataset.step); move(current + d, d); }
+    else if (dot) { const i = Number(dot.dataset.go); move(i, i > current ? 1 : -1); }
+    else if (e.target.closest('[data-action="chat"]')) {
+      const panel = document.getElementById('aiChatPanel');
+      if (!panel.classList.contains('show')) document.getElementById('aiChatFab').click();
+    }
+    // Bấm chuột/chạm thì bỏ focus để băng chạy tiếp; điều khiển bằng bàn phím (detail = 0) thì giữ.
+    if (e.detail && root.contains(document.activeElement)) document.activeElement.blur();
+  });
+  let start = null;
+  const stage = root.querySelector('.promo-stage');
+  stage.addEventListener('touchstart', (e) => { start = { x: e.touches[0].clientX, y: e.touches[0].clientY }; held = true; }, { passive: true });
+  stage.addEventListener('touchend', (e) => {
+    held = false;
+    const dx = e.changedTouches[0].clientX - start.x, dy = e.changedTouches[0].clientY - start.y;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) move(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+  }, { passive: true });
+  stage.addEventListener('touchcancel', () => { held = false; }, { passive: true });
+}
+
 function renderHome(main) {
   const totalVocab = totalVocabCount();
   const totalGrammar = totalGrammarCount();
   const totalTexts = totalTextsCount();
   main.innerHTML = `
     <div class="main-inner">
-      <div class="hero">
-        <h1>欢迎 · Chào mừng bạn!</h1>
-        <p>Ôn tập từ vựng, ngữ pháp và bài khóa của giáo trình ${APP_CONFIG.bookLabelHtml} (chuẩn 3.0, bản tiếng Việt) — đầy đủ ${LESSONS.length} bài.</p>
-      </div>
+      ${homeSlidesHtml()}
       <div class="stat-grid">
         <div class="stat-card"><div class="num">${LESSONS.length}</div><div class="label">Bài học</div></div>
         <div class="stat-card"><div class="num">${totalVocab}</div><div class="label">Từ vựng</div></div>
@@ -284,6 +397,7 @@ function renderHome(main) {
       </table>
     </div>
   `;
+  startHomeSlides(main.querySelector('.promo'));
 }
 
 /* ===== Đề thi thử (official CTI sample test) ===== */
@@ -1688,7 +1802,7 @@ function ensureAiChatWidget() {
 const GAMES = {
   'word-drop': {
     title: 'Rơi chữ', cover: 'lantern', bestKey: 'hsk_lantern_best_v1', script: 'lantern3d.js', entry: 'startLantern3D',
-    desc: 'Đèn trời mang chữ Hán đang rơi xuống hồ. Chọn đúng nghĩa để thắp sáng, thả đèn bay lên.',
+    desc: 'Chọn đúng nghĩa để chiếc đèn trời đang rơi bừng sáng và bay lên.',
     how: ['Đọc chữ trên đèn, bấm nghĩa đúng trong 4 ô.', 'Trả lời càng sớm càng nhiều điểm.', 'Sai hoặc để đèn chạm nước là mất 1 mạng.'],
     diffs: { easy: ['Dễ', '9 giây'], normal: ['Vừa', '6,5 giây'], hard: ['Khó', '4,4 giây'] },
     pinyin: true, minWords: 4, start: 'Thả đèn',
