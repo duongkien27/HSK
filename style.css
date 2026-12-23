@@ -14,42 +14,6 @@
   font-synthesis: none;
 }
 
-/* Theme toàn site (đổi được từ dropdown avatar, chỉ admin — xem
-   firebase-sync.js/theme.js): ghi đè đúng các biến màu cam/đỏ-cam vốn đã
-   dùng xuyên suốt topbar/hero/badge toàn site, nên đổi theme là đổi màu ở
-   MỌI trang (trang chủ lẫn HSK1-4) mà không cần sửa từng chỗ riêng lẻ. */
-:root[data-theme="noel"] {
-  --orange: #b3141f;
-  --orange-dark: #7e0e17;
-  --orange-light: #fdecec;
-  --accent2: #1b7a43;
-}
-:root[data-theme="tet"] {
-  --orange: #c8102e;
-  --orange-dark: #8e0a1f;
-  --orange-light: #fff4d6;
-  --accent2: #e8b923;
-}
-
-/* Hiệu ứng động theo theme (tuyết rơi dịp Noel, hoa đào/mai rơi dịp Tết) —
-   tạo bằng theme.js, CHỈ phủ khu vực .home-hero (nền cam/theo theme ở trang
-   chủ) — không phải toàn trang — nên dùng position:absolute theo hero
-   (position:relative, overflow:hidden sẵn có) thay vì fixed theo viewport,
-   để tuyết/hoa không "rơi tiếp" xuống khu vực chọn cấp độ màu trắng bên
-   dưới. Không chặn thao tác (pointer-events:none); z-index 0 — cùng lớp
-   với chữ 汉/ảnh minh hoạ nền, phía SAU cột nội dung (z-index 1) để chữ
-   luôn rõ, không bị hạt tuyết/hoa che. */
-.theme-particles { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
-/* top/bottom dùng % (tính theo chiều cao CHÍNH .home-hero, vì đó là khối
-   chứa định vị tuyệt đối gần nhất) — không dùng vh/transform như trước, vì
-   vh luôn tính theo viewport bất kể hero cao bao nhiêu, khiến hạt vẫn "lọt"
-   ra ngoài hero trước khi tới điểm 100% nếu hero thấp hơn màn hình. */
-.theme-particle { position: absolute; top: -10%; line-height: 1; animation: theme-fall linear infinite; will-change: top, transform; }
-@keyframes theme-fall {
-  0% { top: -10%; transform: translateX(0) rotate(0deg); }
-  100% { top: 110%; transform: translateX(var(--drift, 0px)) rotate(30deg); }
-}
-
 * { box-sizing: border-box; }
 
 html, body {
@@ -103,25 +67,24 @@ html, body {
 /* Topbar các trang HSK1-4: bố cục 3 cột cân đối (trái/phải co giãn bằng
    nhau, tên web luôn nằm đúng giữa bất kể trái/phải rộng hẹp khác nhau). */
 .topbar { position: relative; }
-/* Dải tuyết trắng ở mép dưới thanh topbar (trang HSK1-4 + trang cá nhân)
-   khi theme Noel đang bật — lặp ngang (background-repeat), không đè lên
-   chữ "qiuhonghsk"/badge/nút (chỉ cao 8px, áp sát mép dưới topbar, các
-   phần tử khác đều nằm phía trên). SVG vẽ trực tiếp bằng data URI (không
-   phải file ảnh ngoài) để không phụ thuộc có tải được asset khác hay không. */
-:root[data-theme="noel"] .topbar::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22100%22%20height%3D%2212%22%3E%3Cpath%20d%3D%22M0%2012%20C%2010%204%2C%2020%2010%2C%2030%206%20C%2040%203%2C%2050%209%2C%2060%207%20C%2070%204%2C%2080%2010%2C%2090%206%20C%2095%204%2C%2098%206%2C%20100%207%20L100%2012%20Z%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.8%29%22/%3E%3C/svg%3E");
-  background-repeat: repeat-x; background-position: bottom left; background-size: 100px 12px;
-  pointer-events: none;
+/* Theme lễ (theme.js): cành thông / cành đào ở khoảng trống giữa thanh đầu trang. */
+@media (min-width: 1000px) {
+  :root[data-theme] .level-topbar::after {
+    content: ""; position: absolute; left: 50%; top: 0; width: 400px; height: 62px; transform: translateX(-50%);
+    background: url("assets/home/bough-noel.webp") center top / contain no-repeat; pointer-events: none;
+  }
+  :root[data-theme="tet"] .level-topbar::after { background-image: url("assets/home/bough-tet.webp"); }
 }
-/* Dải đỏ-viền-vàng ở mép dưới topbar khi theme Tết đang bật — cùng cách
-   làm với dải tuyết Noel ở trên. */
-:root[data-theme="tet"] .topbar::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2260%22%20height%3D%2212%22%3E%3Cpath%20d%3D%22M0%2012%20Q%2015%202%2030%207%20T%2060%205%20L60%2012%20Z%22%20fill%3D%22rgba%28200%2C16%2C46%2C0.85%29%22/%3E%3Cpath%20d%3D%22M0%2012%20Q%2015%202%2030%207%20T%2060%205%22%20fill%3D%22none%22%20stroke%3D%22rgba%28232%2C185%2C35%2C0.9%29%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E");
-  background-repeat: repeat-x; background-position: bottom left; background-size: 60px 12px;
-  pointer-events: none;
+/* Màn hẹp không còn chỗ trên thanh đầu trang: treo một món nhỏ ở góc thẻ trang chủ. */
+@media (max-width: 999px) {
+  :root[data-theme] .promo::after {
+    content: ""; position: absolute; z-index: 2; right: 18px; top: -4px; width: 40px; height: 78px; pointer-events: none;
+    background: url("assets/home/hang-noel-1.webp") center bottom / contain no-repeat, linear-gradient(#e9c46a, #e9c46a) center top / 2px 36px no-repeat;
+    transform-origin: 50% 0; animation: hang-sway 5.6s ease-in-out infinite alternate;
+  }
+  :root[data-theme="tet"] .promo::after { height: 92px; background-image: url("assets/home/hang-tet-1.webp"), linear-gradient(#a3262b, #a3262b); }
 }
+@media (prefers-reduced-motion: reduce) { .promo::after { animation: none !important; } }
 /* QUAN TRỌNG: dùng grid (không phải flex) cho 3 cột — flex:1 ở hai bên chỉ
    quyết định khoảng co giãn, không phải giới hạn cứng; khi nội dung một bên
    (vd nút "Đăng nhập" lúc chưa đăng nhập) rộng hơn phần được chia, nó TRÀN
@@ -159,9 +122,8 @@ html, body {
   .topbar-center { display: none; }
 }
 
-/* Thanh đầu trang nền sáng; hai theme lễ (noel, tet) giữ dải màu của riêng chúng. */
-.topbar { --tb-soft: rgba(255, 255, 255, .18); --tb-soft-on: rgba(255, 255, 255, .32); --tb-strong: #fff; }
-:root:not([data-theme]) .topbar {
+/* Thanh đầu trang nền sáng. */
+:root .topbar {
   --tb-soft: var(--orange-light); --tb-soft-on: color-mix(in srgb, var(--orange) 24%, #fff); --tb-strong: color-mix(in srgb, var(--orange-dark) 72%, #000);
   background: var(--card); color: var(--ink); border-bottom: 1px solid var(--line); box-shadow: none;
 }
@@ -169,10 +131,10 @@ html, body {
 .level-topbar .topbar-left, .level-topbar .topbar-right { overflow: visible; }
 .topbar .icon-btn, .topbar .auth-login-icon { background: var(--tb-soft); color: var(--tb-strong); border-radius: 10px; }
 .topbar .icon-btn:hover, .topbar .auth-login-icon:hover { background: var(--tb-soft-on); }
-:root:not([data-theme]) .topbar .streak-badge { background: var(--orange-light); color: var(--tb-strong); }
-:root:not([data-theme]) .topbar .auth-avatar { border-color: var(--line); }
-:root:not([data-theme]) .topbar .app-version-badge { color: var(--muted); }
-:root:not([data-theme]) .profile-topbar-back { color: var(--tb-strong); }
+:root .topbar .streak-badge { background: var(--orange-light); color: var(--tb-strong); }
+:root .topbar .auth-avatar { border-color: var(--line); }
+:root .topbar .app-version-badge { color: var(--muted); }
+:root .profile-topbar-back { color: var(--tb-strong); }
 .level-topbar .auth-avatar { width: 34px; height: 34px; }
 .site-name { color: inherit; font-size: 17px; font-weight: 800; text-decoration: none; margin: 0 4px; }
 .level-pick {
@@ -1141,16 +1103,32 @@ html, body {
 .home-hero-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 100%; }
 /* Sương sáng phía sau chữ để dễ đọc. */
 .home-hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 238, 212, .82) 0%, rgba(255, 238, 212, .6) 30%, rgba(255, 238, 212, 0) 54%); }
-:root[data-theme] .home-hero-art::after { display: none; }
-/* Theme Noel/Tết: nhuộm cảnh nền theo màu theme, chữ chuyển sang trắng. */
-:root[data-theme] .home { --hero-ink: #fff; }
-:root[data-theme] .home-hero { background: linear-gradient(120deg, var(--orange-dark) 0%, var(--orange) 100%); }
-:root[data-theme] .home-hero-art { opacity: .3; mix-blend-mode: luminosity; }
-.home-hero-deco { position: absolute; inset: 0; pointer-events: none; display: none; }
-.home-hero-deco svg { position: absolute; left: 52%; bottom: 0; width: 130px; height: auto; }
-@media (min-width: 1040px) {
-  :root[data-theme="noel"] .home-hero-deco, :root[data-theme="tet"] .home-hero-deco { display: block; }
+
+/* Trang chủ theo mùa: ảnh nền, đồ treo và tuyết/cánh đào do theme.js gắn vào. */
+.home-air { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+:root[data-theme] .home-kites { display: none; }
+:root[data-theme="noel"] .home { --hero-ink: #fff; }
+:root[data-theme="noel"] .home-hero { background: #2c3f7c; }
+:root[data-theme="noel"] .home-hero-art::after { background: linear-gradient(90deg, rgba(24, 34, 84, .8) 0%, rgba(24, 34, 84, .58) 32%, rgba(24, 34, 84, 0) 56%); }
+:root[data-theme="tet"] .home { --hero-ink: #5a0d18; }
+:root[data-theme="tet"] .home-hero { background: #bcdcf3; }
+:root[data-theme="tet"] .home-hero-art::after { background: linear-gradient(90deg, rgba(255, 244, 228, .86) 0%, rgba(255, 244, 228, .64) 32%, rgba(255, 244, 228, 0) 56%); }
+.home-hang span { position: absolute; top: 0; width: clamp(54px, 5.4vw, 80px); transform-origin: 50% 0; animation: hang-sway 5.6s ease-in-out infinite alternate; }
+.home-hang span::before { content: ""; display: block; width: 2px; height: var(--drop); margin: 0 auto -2px; background: #e9c46a; }
+:root[data-theme="tet"] .home-hang span::before { background: #a3262b; }
+.home-hang img { display: block; width: 100%; }
+.home-hang span:nth-child(1) { left: 43%; --drop: 74px; }
+.home-hang span:nth-child(2) { left: 49.5%; --drop: 34px; animation-duration: 6.6s; animation-delay: -2.4s; }
+.home-hang span:nth-child(3) { left: 56%; --drop: 60px; animation-duration: 5s; animation-delay: -4s; }
+.home-hang span:nth-child(4) { left: 62.5%; --drop: 24px; animation-duration: 6.1s; animation-delay: -1.2s; }
+@media (min-width: 761px) and (max-width: 900px) { :root[data-theme] .home-hero-art img { object-position: 50% 100%; } }
+/* Màn rộng cắt bớt chiều cao ảnh: giữ lại ngọn cây. */
+@media (min-width: 1400px) {
+  :root[data-theme] .home-hero-art img { object-position: 60% 72%; }
+  :root[data-theme] .home-hero-inner { min-height: clamp(500px, 72vh, 780px); }
 }
+@keyframes hang-sway { from { transform: rotate(-4.5deg); } to { transform: rotate(4.5deg); } }
+@media (prefers-reduced-motion: reduce) { .home-hang span { animation: none; } }
 
 .home-kites img { position: absolute; width: clamp(92px, 10vw, 150px); transform-origin: 50% 30%; animation: kite-sway 7s ease-in-out infinite alternate; }
 .home-kites img:nth-child(1) { left: 48%; top: 19%; }
@@ -1180,7 +1158,8 @@ html, body {
 .btn-hero:hover { transform: translateY(-2px); }
 .btn-hero:focus-visible, .home-main a:focus-visible { outline: 3px solid #1f6f9c; outline-offset: 3px; }
 .btn-hero-primary { background: #c23a22; color: #fff; }
-:root[data-theme] .btn-hero-primary { background: #fff; color: var(--orange-dark); }
+:root[data-theme="noel"] .btn-hero-primary { background: #d3222f; }
+:root[data-theme="tet"] .btn-hero-primary { background: #c8102e; }
 .btn-hero-ghost { background: var(--hero-glass); color: #2d1420; }
 
 .home-main { padding: 48px 32px 120px; display: flex; flex-direction: column; gap: 60px; }
@@ -1225,6 +1204,11 @@ html, body {
   .home-hero { background: #64b2d6; }
   .home-hero-art img { top: auto; bottom: 0; height: 650px; }
   .home-hero-art::after { background: linear-gradient(180deg, rgba(255, 238, 212, .45) 0%, rgba(255, 238, 212, .45) 40%, rgba(255, 238, 212, 0) 62%); }
+  :root[data-theme="noel"] .home-hero-art::after { background: linear-gradient(180deg, rgba(24, 34, 84, .5) 0%, rgba(24, 34, 84, .4) 40%, rgba(24, 34, 84, 0) 60%); }
+  :root[data-theme="tet"] .home-hero-art::after { background: linear-gradient(180deg, rgba(255, 244, 228, .5) 0%, rgba(255, 244, 228, .5) 40%, rgba(255, 244, 228, 0) 62%); }
+  .home-hang { display: none; }
+  /* Chữ dài làm phần đầu cao hơn ảnh: cho mép trên của ảnh tan vào màu trời. */
+  :root[data-theme] .home-hero-art img { -webkit-mask-image: linear-gradient(transparent, #000 110px); mask-image: linear-gradient(transparent, #000 110px); }
   /* Chừa đáy cố định cho diều và sĩ tử, chữ dài bao nhiêu cũng không đè lên. */
   .home-hero-inner { min-height: 0; padding: 14px 18px 370px; }
   .home-brand { font-size: 17px; }

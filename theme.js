@@ -1,355 +1,192 @@
-/* Áp theme toàn site (mặc định/Noel/Tết) + hiệu ứng động tương ứng. Đọc
-   theme qua sự kiện "hsk:theme-changed" do firebase-sync.js bắn ra (đã
-   onSnapshot Firestore collection "config/theme", public read, chỉ admin
-   được ghi — xem firestore.rules). File này KHÔNG phụ thuộc Firebase,
-   chỉ phản ứng với sự kiện, nên dùng được trên mọi trang (kể cả nếu
-   firebase-sync.js tải chậm/lỗi mạng — khi đó theme đơn giản là giữ mặc
-   định, trang vẫn hoạt động bình thường).
+/* Giao diện theo mùa (Noel, Tết) cho toàn site. Theme do admin chọn, lưu ở
+   Firestore "config/theme"; firebase-sync.js đọc rồi bắn "hsk:theme-changed".
+   Theme lần trước được nhớ lại trên máy để trang không nháy ảnh khi mở.
 
-   Ảnh minh hoạ hero (cây thông/cành mai) được TẠO BẰNG JS mỗi lần áp theme
-   (thay vì 1 SVG tĩnh vẽ tay cố định) — cây thông dùng các tầng lá hình
-   răng cưa (jagged) rải ngẫu nhiên, cành mai dùng thuật toán phân nhánh đệ
-   quy (random branching) rồi gắn hoa/lì xì vào đầu mỗi nhánh — cho ra hình
-   phức tạp, tự nhiên và mỗi lần tải trang một khác, thay vì vài hình cố
-   định lặp lại y hệt nhau. */
+   Trang chủ: đổi ảnh nền 3D (assets/home/hero-<theme>.jpg), treo quả châu /
+   đèn lồng và vẽ tuyết, đèn nháy hoặc cánh đào trên canvas phía sau chữ.
+   Các trang khác: chỉ có cành trang trí ở thanh đầu trang (xem style.css). */
 (function () {
-  var PARTICLE_CONFIG = {
-    noel: { emoji: ["❄️"], count: 26, durationRange: [9, 16], sizeRange: [14, 24] },
-    // Hoa đào (đào phai, cánh hồng) — không phải hoa mai (vàng), nên chỉ
-    // dùng 🌸 (trông hồng) cho cả hạt rơi lẫn hoa trên cây.
-    tet: { emoji: ["🌸"], count: 20, durationRange: [10, 18], sizeRange: [16, 26] },
+  var CACHE = "hsk_theme_last_v1";
+  var THEMES = { noel: 1, tet: 1 };
+  var active = null, hangers = null, stopAir = null;
+
+  // Toạ độ bóng đèn trên cây thông, tính theo tỉ lệ của ảnh nền.
+  var BULBS = {
+    wide: [[0.865,0.829,"ffd98a"],[0.869,0.839,"ffd98a"],[0.863,0.849,"ff9d8a"],[0.844,0.855,"ff9d8a"],[0.816,0.857,"ffd98a"],[0.78,0.854,"ffd98a"],[0.743,0.847,"ffd98a"],[0.707,0.836,"ff9d8a"],[0.678,0.822,"ff9d8a"],[0.657,0.807,"9fd8ff"],[0.647,0.792,"ffd98a"],[0.847,0.761,"ffd98a"],[0.854,0.768,"ffd98a"],[0.852,0.774,"ffd98a"],[0.839,0.778,"ff9d8a"],[0.818,0.78,"ff9d8a"],[0.789,0.778,"9fd8ff"],[0.757,0.773,"ff9d8a"],[0.725,0.766,"ffd98a"],[0.697,0.756,"ff9d8a"],[0.676,0.745,"ffd98a"],[0.662,0.734,"9fd8ff"],[0.829,0.697,"ffd98a"],[0.838,0.7,"ffd98a"],[0.839,0.703,"9fd8ff"],[0.831,0.705,"ffd98a"],[0.816,0.706,"ffd98a"],[0.793,0.704,"ff9d8a"],[0.767,0.701,"ff9d8a"],[0.74,0.696,"ffd98a"],[0.714,0.689,"9fd8ff"],[0.693,0.682,"ffd98a"],[0.679,0.674,"ffd98a"],[0.671,0.666,"ffd98a"],[0.821,0.636,"ffd98a"],[0.824,0.636,"ff9d8a"],[0.82,0.636,"ff9d8a"],[0.81,0.635,"ffd98a"],[0.793,0.634,"ffd98a"],[0.773,0.631,"ff9d8a"],[0.75,0.627,"ff9d8a"],[0.729,0.622,"9fd8ff"],[0.71,0.617,"9fd8ff"],[0.696,0.612,"ffd98a"],[0.687,0.607,"ffd98a"],[0.804,0.574,"9fd8ff"],[0.808,0.573,"ffd98a"],[0.807,0.571,"ffd98a"],[0.8,0.568,"ffd98a"],[0.789,0.566,"9fd8ff"],[0.774,0.563,"ff9d8a"],[0.757,0.56,"ffd98a"],[0.74,0.556,"ffd98a"],[0.724,0.553,"ffd98a"],[0.711,0.549,"ffd98a"],[0.703,0.546,"ff9d8a"],[0.698,0.542,"ffd98a"],[0.787,0.514,"ffd98a"],[0.792,0.511,"ff9d8a"],[0.792,0.507,"9fd8ff"],[0.788,0.504,"9fd8ff"],[0.781,0.501,"ffd98a"],[0.771,0.498,"ff9d8a"],[0.759,0.495,"9fd8ff"],[0.747,0.492,"ffd98a"],[0.736,0.489,"ffd98a"],[0.726,0.487,"ffd98a"],[0.718,0.484,"ff9d8a"],[0.714,0.482,"ffd98a"],[0.774,0.45,"ffd98a"],[0.775,0.446,"9fd8ff"],[0.773,0.443,"ffd98a"],[0.77,0.439,"9fd8ff"],[0.764,0.436,"ffd98a"],[0.757,0.433,"ff9d8a"],[0.75,0.43,"ffd98a"],[0.744,0.428,"ff9d8a"],[0.738,0.425,"ffd98a"],[0.733,0.423,"ffd98a"],[0.731,0.421,"ff9d8a"],[0.73,0.419,"ffd98a"]],
+    tall: [[0.798,0.861,"ffd98a"],[0.791,0.869,"ffd98a"],[0.768,0.875,"ff9d8a"],[0.731,0.88,"ff9d8a"],[0.681,0.882,"ffd98a"],[0.626,0.88,"ffd98a"],[0.573,0.875,"ffd98a"],[0.526,0.867,"ff9d8a"],[0.49,0.857,"ff9d8a"],[0.47,0.847,"9fd8ff"],[0.464,0.836,"ffd98a"],[0.776,0.816,"ffd98a"],[0.774,0.821,"ffd98a"],[0.759,0.825,"ffd98a"],[0.731,0.829,"ff9d8a"],[0.692,0.83,"ff9d8a"],[0.646,0.829,"9fd8ff"],[0.598,0.826,"ff9d8a"],[0.554,0.821,"ffd98a"],[0.519,0.814,"ff9d8a"],[0.496,0.806,"ffd98a"],[0.485,0.797,"9fd8ff"],[0.752,0.772,"ffd98a"],[0.755,0.775,"ffd98a"],[0.746,0.778,"9fd8ff"],[0.726,0.78,"ffd98a"],[0.696,0.781,"ffd98a"],[0.659,0.78,"ff9d8a"],[0.619,0.778,"ff9d8a"],[0.58,0.774,"ffd98a"],[0.546,0.769,"9fd8ff"],[0.522,0.764,"ffd98a"],[0.508,0.758,"ffd98a"],[0.504,0.752,"ffd98a"],[0.733,0.732,"ffd98a"],[0.729,0.733,"ff9d8a"],[0.716,0.734,"ff9d8a"],[0.694,0.734,"ffd98a"],[0.665,0.733,"ffd98a"],[0.633,0.731,"ff9d8a"],[0.6,0.729,"ff9d8a"],[0.571,0.725,"9fd8ff"],[0.547,0.721,"9fd8ff"],[0.532,0.717,"ffd98a"],[0.525,0.712,"ffd98a"],[0.71,0.69,"9fd8ff"],[0.71,0.69,"ffd98a"],[0.702,0.69,"ffd98a"],[0.686,0.689,"ffd98a"],[0.666,0.688,"9fd8ff"],[0.641,0.686,"ff9d8a"],[0.616,0.684,"ffd98a"],[0.591,0.681,"ffd98a"],[0.571,0.678,"ffd98a"],[0.556,0.675,"ffd98a"],[0.548,0.672,"ff9d8a"],[0.547,0.669,"ffd98a"],[0.686,0.65,"ffd98a"],[0.688,0.649,"ff9d8a"],[0.683,0.647,"9fd8ff"],[0.674,0.646,"9fd8ff"],[0.66,0.644,"ffd98a"],[0.643,0.642,"ff9d8a"],[0.625,0.64,"9fd8ff"],[0.607,0.638,"ffd98a"],[0.592,0.636,"ffd98a"],[0.58,0.634,"ffd98a"],[0.572,0.632,"ff9d8a"],[0.569,0.629,"ffd98a"],[0.661,0.61,"ff9d8a"],[0.663,0.609,"ffd98a"],[0.661,0.607,"9fd8ff"],[0.656,0.605,"ffd98a"],[0.648,0.603,"9fd8ff"],[0.638,0.601,"ffd98a"],[0.628,0.599,"ff9d8a"],[0.618,0.597,"ffd98a"],[0.608,0.595,"ff9d8a"],[0.601,0.593,"ffd98a"],[0.596,0.591,"ffd98a"],[0.594,0.59,"ff9d8a"],[0.595,0.588,"ffd98a"],[0.598,0.586,"ffd98a"],[0.633,0.573,"ffd98a"]],
   };
 
-  var activeTheme = null;
-  var particleContainer = null;
+  function rand(a, b) { return a + Math.random() * (b - a); }
 
-  function clearParticles() {
-    if (particleContainer) {
-      particleContainer.remove();
-      particleContainer = null;
-    }
+  function setArt(hero, theme) {
+    var img = hero.querySelector(".home-hero-art img"), src = hero.querySelector(".home-hero-art source");
+    var name = "assets/home/hero" + (theme ? "-" + theme : "");
+    if (img.getAttribute("src") === name + ".jpg") return;
+    src.setAttribute("srcset", name + "-mobile.jpg");
+    img.setAttribute("src", name + ".jpg");
   }
 
-  function spawnParticles(theme) {
-    clearParticles();
-    var cfg = PARTICLE_CONFIG[theme];
-    if (!cfg) return;
-    // Chỉ rơi trong khu vực hero (nền cam/theo theme) ở TRANG CHỦ — không
-    // phải toàn trang — nên gắn vào chính .home-hero (position:relative,
-    // overflow:hidden sẵn có) thay vì document.body. Các trang khác (HSK1-4,
-    // trang cá nhân) không có .home-hero nên tự nhiên không có hiệu ứng rơi,
-    // đúng yêu cầu "tuyết/hoa chỉ rơi ở trang chọn cấp độ".
+  function setHangers(hero, theme) {
+    if (hangers) { hangers.remove(); hangers = null; }
+    if (!theme) return;
+    hangers = document.createElement("div");
+    hangers.className = "home-hang";
+    hangers.setAttribute("aria-hidden", "true");
+    for (var i = 1; i <= 4; i++) hangers.insertAdjacentHTML("beforeend", '<span><img src="assets/home/hang-' + theme + "-" + i + '.webp" alt=""></span>');
+    hero.insertBefore(hangers, hero.querySelector(".home-hero-inner"));
+  }
+
+  function sprite(size, draw) {
+    var c = document.createElement("canvas");
+    c.width = c.height = size;
+    draw(c.getContext("2d"), size);
+    return c;
+  }
+  function glowSprite(rgb, core) {
+    return sprite(64, function (g) {
+      var r = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      r.addColorStop(0, "rgba(" + rgb + ",1)"); r.addColorStop(core, "rgba(" + rgb + ",.75)"); r.addColorStop(1, "rgba(" + rgb + ",0)");
+      g.fillStyle = r; g.fillRect(0, 0, 64, 64);
+    });
+  }
+  function petalSprite(edge, mid) {
+    return sprite(64, function (g) {
+      var r = g.createLinearGradient(0, 60, 0, 4);
+      r.addColorStop(0, mid); r.addColorStop(1, edge);
+      g.fillStyle = r;
+      g.beginPath(); g.moveTo(32, 61);
+      g.bezierCurveTo(6, 44, 6, 14, 25, 5); g.quadraticCurveTo(29, 6, 32, 13); g.quadraticCurveTo(35, 6, 39, 5); g.bezierCurveTo(58, 14, 58, 44, 32, 61);
+      g.fill();
+      g.strokeStyle = "rgba(255,255,255,.4)"; g.lineWidth = 1.5;
+      g.beginPath(); g.moveTo(32, 56); g.lineTo(32, 22); g.stroke();
+    });
+  }
+
+  // Tuyết / cánh đào có chiều sâu: hạt gần to, nhanh; hạt xa nhỏ, chậm.
+  function startAir(hero, theme) {
+    var cv = document.createElement("canvas"), g = cv.getContext("2d");
+    if (!g) return null;
+    cv.className = "home-air"; cv.setAttribute("aria-hidden", "true");
+    hero.insertBefore(cv, hero.querySelector(".home-hero-inner"));
+    var img = hero.querySelector(".home-hero-art img");
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var W = 0, H = 0, items = [], lights = [], raf = 0, last = 0, t = 0, seen = true;
+    var flakes = theme === "noel" ? [glowSprite("255,255,255", 0.35), glowSprite("255,255,255", 0.62)] : null;
+    var petals = theme === "tet" ? [petalSprite("#ffc4d6", "#f0608c"), petalSprite("#ffdbe6", "#f78fb0"), petalSprite("#ff9dbd", "#e34d7e")] : null;
+    var glows = {};
+
+    function make(anywhere) {
+      var d = Math.pow(Math.random(), 1.7); // 0 = xa, 1 = gần
+      return {
+        d: d, x: rand(-0.1, 1.1) * W, y: anywhere ? rand(-0.05, 1) * H : -30,
+        s: theme === "noel" ? 2.5 + d * 9 : 7 + d * 13, v: theme === "noel" ? 22 + d * 62 : 24 + d * 40,
+        a: rand(0, 6.28), b: rand(0, 6.28), w: rand(0.6, 1.5) * (Math.random() < 0.5 ? -1 : 1), k: Math.floor(rand(0, 3)),
+      };
+    }
+    function size() {
+      var r = Math.min(window.devicePixelRatio || 1, 1.5), w = hero.clientWidth, h = hero.clientHeight;
+      if (!w || !h) return;
+      var fresh = !items.length || Math.abs(w - W) > 40;
+      W = w; H = h; cv.width = Math.round(W * r); cv.height = Math.round(H * r); g.setTransform(r, 0, 0, r, 0, 0);
+      if (fresh) {
+        var n = Math.round(Math.min(150, (W * H) / (theme === "noel" ? 6200 : 19000)));
+        items = [];
+        for (var i = 0; i < n; i++) items.push(make(true));
+      }
+      place(); draw();
+    }
+    // Khớp bóng đèn với ảnh đang hiển thị kiểu object-fit: cover.
+    function place() {
+      lights = [];
+      if (theme !== "noel" || !img.naturalWidth || (img.currentSrc || img.src).indexOf("noel") < 0) return;
+      var tall = (img.currentSrc || img.src).indexOf("mobile") > 0, k = Math.max(img.offsetWidth / img.naturalWidth, img.offsetHeight / img.naturalHeight);
+      var iw = img.naturalWidth * k, ih = img.naturalHeight * k, pos = getComputedStyle(img).objectPosition.split(" ").map(parseFloat);
+      var ox = img.offsetLeft + ((img.offsetWidth - iw) * pos[0]) / 100, oy = img.offsetTop + ((img.offsetHeight - ih) * pos[1]) / 100;
+      lights = BULBS[tall ? "tall" : "wide"].map(function (b, i) { return { x: ox + b[0] * iw, y: oy + b[1] * ih, c: b[2], p: i * 2.4, s: ih * 0.045 }; });
+    }
+    function draw() {
+      g.clearRect(0, 0, W, H);
+      g.globalCompositeOperation = "lighter";
+      lights.forEach(function (l) {
+        var a = Math.pow(0.5 + 0.5 * Math.sin(t * 2.1 + l.p), 3);
+        if (a < 0.03) return;
+        var n = parseInt(l.c, 16), sp = glows[l.c] || (glows[l.c] = glowSprite((n >> 16) + "," + ((n >> 8) & 255) + "," + (n & 255), 0.12));
+        g.globalAlpha = a * 0.95; g.drawImage(sp, l.x - l.s / 2, l.y - l.s / 2, l.s, l.s);
+      });
+      g.globalCompositeOperation = "source-over";
+      items.forEach(function (o) {
+        if (flakes) {
+          g.globalAlpha = 0.35 + o.d * 0.5;
+          g.drawImage(flakes[o.d > 0.75 ? 0 : 1], o.x - o.s / 2, o.y - o.s / 2, o.s, o.s);
+          return;
+        }
+        // Cánh hoa lật quanh hai trục: cos của góc lật làm cánh hẹp lại.
+        g.save();
+        g.translate(o.x, o.y); g.rotate(o.a);
+        g.scale(1, 0.25 + 0.75 * Math.abs(Math.cos(o.b)));
+        g.globalAlpha = 0.6 + o.d * 0.4;
+        g.drawImage(petals[o.k], -o.s / 2, -o.s / 2, o.s, o.s);
+        g.restore();
+      });
+      g.globalAlpha = 1;
+    }
+    function step(now) {
+      raf = requestAnimationFrame(step);
+      var dt = Math.min(0.05, (now - last) / 1000 || 0);
+      last = now; t += dt;
+      var gust = Math.sin(t * 0.35) * 0.6 + Math.sin(t * 0.83 + 1) * 0.4;
+      items.forEach(function (o, i) {
+        var depth = 0.35 + o.d * 0.65;
+        o.a += dt * o.w; o.b += dt * o.w * 1.7;
+        o.y += dt * o.v * (petals ? 0.75 + 0.35 * Math.sin(o.b) : 1);
+        o.x += dt * depth * ((petals ? 34 : 14) + gust * 26 + Math.sin(t * 0.9 + o.k * 2 + o.w * 9) * 16);
+        if (o.y > H + 24) items[i] = make(false);
+        else if (o.x > W * 1.1) o.x = -W * 0.08;
+        else if (o.x < -W * 0.1) o.x = W * 1.08;
+      });
+      draw();
+    }
+    function toggle() {
+      var run = seen && !document.hidden && !still;
+      if (run && !raf) { last = performance.now(); raf = requestAnimationFrame(step); }
+      else if (!run && raf) { cancelAnimationFrame(raf); raf = 0; }
+    }
+    var ro = new ResizeObserver(size), io = new IntersectionObserver(function (e) { seen = e[e.length - 1].isIntersecting; toggle(); });
+    ro.observe(hero); io.observe(hero);
+    img.addEventListener("load", size); document.addEventListener("visibilitychange", toggle);
+    size(); toggle();
+    return function () {
+      cancelAnimationFrame(raf); ro.disconnect(); io.disconnect();
+      img.removeEventListener("load", size); document.removeEventListener("visibilitychange", toggle);
+      cv.remove();
+    };
+  }
+
+  function decorate() {
     var hero = document.querySelector(".home-hero");
     if (!hero) return;
-    particleContainer = document.createElement("div");
-    particleContainer.className = "theme-particles";
-    particleContainer.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < cfg.count; i++) {
-      var el = document.createElement("span");
-      el.className = "theme-particle";
-      el.textContent = cfg.emoji[Math.floor(Math.random() * cfg.emoji.length)];
-      var size = cfg.sizeRange[0] + Math.random() * (cfg.sizeRange[1] - cfg.sizeRange[0]);
-      var duration = cfg.durationRange[0] + Math.random() * (cfg.durationRange[1] - cfg.durationRange[0]);
-      var delay = Math.random() * duration;
-      var leftPercent = Math.random() * 100;
-      var driftPx = Math.round(Math.random() * 80 - 40);
-      el.style.cssText =
-        "left:" + leftPercent.toFixed(1) + "%;" +
-        "font-size:" + size.toFixed(0) + "px;" +
-        "animation-duration:" + duration.toFixed(1) + "s;" +
-        "animation-delay:-" + delay.toFixed(1) + "s;" +
-        "--drift:" + driftPx + "px;";
-      particleContainer.appendChild(el);
-    }
-    hero.appendChild(particleContainer);
+    if (stopAir) { stopAir(); stopAir = null; }
+    setArt(hero, active);
+    setHangers(hero, active);
+    if (active) stopAir = startAir(hero, active);
   }
 
-  // ===== Tạo hình minh hoạ bằng JS =====
-
-  function starPath(cx, cy, r) {
-    var pts = [];
-    for (var i = 0; i < 10; i++) {
-      var angle = Math.PI / 2 + (i * Math.PI) / 5;
-      var radius = i % 2 === 0 ? r : r * 0.45;
-      var x = cx + Math.cos(angle) * radius;
-      var y = cy - Math.sin(angle) * radius;
-      pts.push((i === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1));
-    }
-    return pts.join(" ") + " Z";
-  }
-
-  // Viền răng cưa (jagged) thay vì tam giác phẳng — mỗi tầng lá thông zigzag
-  // vào/ra xen kẽ dọc 2 cạnh, giống tán lá thông thật hơn tam giác trơn.
-  function jaggedTierPoints(cx, topY, baseY, topW, baseW) {
-    var steps = 6;
-    var left = [], right = [];
-    for (var i = 0; i <= steps; i++) {
-      var f = i / steps;
-      var y = topY + (baseY - topY) * f;
-      var halfW = (topW + (baseW - topW) * f) / 2;
-      var jag = i % 2 === 0 ? 1 : 0.72 + Math.random() * 0.1;
-      left.push((cx - halfW * jag).toFixed(1) + "," + y.toFixed(1));
-      right.unshift((cx + halfW * jag).toFixed(1) + "," + y.toFixed(1));
-    }
-    return left.concat(right).join(" ");
-  }
-
-  function garlandWavePath(cx, topY, bottomY, waves, amp) {
-    var steps = waves * 10;
-    var pts = [];
-    for (var i = 0; i <= steps; i++) {
-      var f = i / steps;
-      var y = topY + (bottomY - topY) * f;
-      var x = cx + Math.sin(f * Math.PI * waves) * amp * (0.25 + f * 0.9);
-      pts.push((i === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1));
-    }
-    return pts.join(" ");
-  }
-
-  // Vài chỏm tuyết nhỏ đọng trên đỉnh răng cưa của mỗi tầng lá — chỉ đặt ở
-  // NHỮNG ĐIỂM NHÔ RA (jag=1, do jaggedTierPoints tính) để trông như tuyết
-  // thật sự nằm trên các mép lá, không phải rải ngẫu nhiên vô nghĩa.
-  function snowCapsSvg(cx, topY, baseY, topW, baseW) {
-    var steps = 6;
-    var caps = "";
-    for (var i = 0; i <= steps; i += 2) {
-      var f = i / steps;
-      var y = topY + (baseY - topY) * f;
-      var halfW = (topW + (baseW - topW) * f) / 2;
-      var w = 5 + f * 3;
-      caps += '<ellipse cx="' + (cx - halfW).toFixed(1) + '" cy="' + (y - 1.5).toFixed(1) + '" rx="' + w.toFixed(1) + '" ry="2.6" fill="rgba(255,255,255,0.88)"/>';
-      caps += '<ellipse cx="' + (cx + halfW).toFixed(1) + '" cy="' + (y - 1.5).toFixed(1) + '" rx="' + w.toFixed(1) + '" ry="2.6" fill="rgba(255,255,255,0.88)"/>';
-    }
-    return caps;
-  }
-
-  function presentBoxSvg(x, y, size, boxColor, ribbonColor) {
-    var half = size / 2;
-    return (
-      '<rect x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + size + '" height="' + size + '" rx="2" fill="' + boxColor + '"/>' +
-      '<rect x="' + (x + half - 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="4" height="' + size + '" fill="' + ribbonColor + '"/>' +
-      '<rect x="' + x.toFixed(1) + '" y="' + (y + half - 2).toFixed(1) + '" width="' + size + '" height="4" fill="' + ribbonColor + '"/>' +
-      '<path d="M' + (x + half - 7) + ' ' + y + ' Q ' + (x + half) + ' ' + (y - 10) + ' ' + (x + half + 7) + ' ' + y + '" fill="none" stroke="' + ribbonColor + '" stroke-width="3"/>'
-    );
-  }
-
-  function buildNoelSVG() {
-    var cx = 80;
-    var tiers = [
-      { topY: 8, baseY: 78, topW: 8, baseW: 86 },
-      { topY: 48, baseY: 122, topW: 8, baseW: 102 },
-      { topY: 90, baseY: 164, topW: 8, baseW: 120 },
-    ];
-    var greens = ["#1f7a40", "#239149", "#2aa855"];
-    var tierSvg = tiers
-      .map(function (t, i) {
-        return (
-          '<polygon points="' + jaggedTierPoints(cx, t.topY, t.baseY, t.topW, t.baseW) + '" fill="' + greens[i] + '"/>' +
-          snowCapsSvg(cx, t.topY, t.baseY, t.topW, t.baseW)
-        );
-      })
-      .join("");
-    var trunk = '<rect x="' + (cx - 10) + '" y="168" width="20" height="28" rx="3" fill="#6b4226"/>';
-    // Ụ tuyết dưới gốc cây, gắn 2 hộp quà bên cạnh — giống hình ông già Noel
-    // vác quà làm tham khảo (bao, hộp quà, cây thông) dù không copy nguyên hình.
-    var snowGround = '<ellipse cx="' + cx + '" cy="198" rx="78" ry="8" fill="rgba(255,255,255,0.9)"/>';
-    var gifts = presentBoxSvg(cx - 34, 180, 20, "#d9273a", "#ffd35c") + presentBoxSvg(cx + 16, 184, 17, "#2a6fd1", "#ffffff");
-    var star = '<path d="' + starPath(cx, 2, 11) + '" fill="#ffd35c"/>';
-    var garland =
-      '<path d="' + garlandWavePath(cx, 22, 162, 4, 40) + '" fill="none" stroke="#ffd35c" stroke-width="2" opacity="0.85"/>';
-    var ornColors = ["#ffcf4d", "#e24b3c", "#ffffff"];
-    var orns = "";
-    var lights = "";
-    for (var i = 0; i < 10; i++) {
-      var tier = tiers[Math.floor(Math.random() * tiers.length)];
-      var f = 0.28 + Math.random() * 0.68;
-      var y = tier.topY + (tier.baseY - tier.topY) * f;
-      var halfW = (tier.topW + (tier.baseW - tier.topW) * f) / 2;
-      var x = cx + (Math.random() * 2 - 1) * halfW * 0.78;
-      orns +=
-        '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4.3" fill="' + ornColors[i % ornColors.length] + '"/>';
-    }
-    // Đèn nháy nhỏ dọc theo dây đèn (garland) — thêm chi tiết lấp lánh ngoài
-    // các quả châu tròn, giống dây đèn LED quấn quanh cây thật.
-    for (var j = 1; j < 9; j++) {
-      var fl = j / 9;
-      var ly = 22 + (162 - 22) * fl;
-      var lx = cx + Math.sin(fl * Math.PI * 4) * 40 * (0.25 + fl * 0.9);
-      lights += '<circle cx="' + lx.toFixed(1) + '" cy="' + ly.toFixed(1) + '" r="2.1" fill="#fff4c2"/>';
-    }
-    return (
-      '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' +
-      snowGround + gifts + trunk + tierSvg + garland + lights + orns + star +
-      "</svg>"
-    );
-  }
-
-  // Hoa đào (đào phai) — cánh hồng, nhuỵ vàng cam, KHÔNG phải hoa mai vàng.
-  var PETAL_COLORS = ["#f4a0bd", "#f28fb0", "#f7b4cc"];
-  function blossomFlower(cx, cy, r, rotationDeg) {
-    var petalColor = PETAL_COLORS[Math.floor(Math.random() * PETAL_COLORS.length)];
-    var petals = "";
-    for (var i = 0; i < 5; i++) {
-      var rad = ((rotationDeg + i * 72) * Math.PI) / 180;
-      var px = cx + Math.cos(rad) * r;
-      var py = cy + Math.sin(rad) * r;
-      petals += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="' + (r * 0.62).toFixed(1) + '" fill="' + petalColor + '"/>';
-    }
-    petals += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (r * 0.4).toFixed(1) + '" fill="#ffb627"/>';
-    // Vài tua nhuỵ nhỏ quanh tâm — chi tiết thường thấy ở hoa đào thật.
-    for (var s = 0; s < 4; s++) {
-      var srad = ((rotationDeg + s * 90 + 20) * Math.PI) / 180;
-      var sx = cx + Math.cos(srad) * r * 0.5;
-      var sy = cy + Math.sin(srad) * r * 0.5;
-      petals += '<circle cx="' + sx.toFixed(1) + '" cy="' + sy.toFixed(1) + '" r="0.9" fill="#d9273a"/>';
-    }
-    return "<g>" + petals + "</g>";
-  }
-
-  // Nụ hoa chưa nở — hình giọt nước nhỏ, rải thêm cho cành đầy đặn hơn mà
-  // không tốn 5 cánh đầy đủ.
-  function blossomBud(cx, cy, r) {
-    return '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + r.toFixed(1) + '" fill="#f7c4d8"/>';
-  }
-
-  // Lá non — hình oval thon, gắn lệch khỏi 1 điểm trên cành theo 1 góc ngẫu
-  // nhiên, điểm xuyết thêm màu xanh giữa rừng hoa hồng cho đỡ đơn điệu.
-  function leafShape(x, y, angleDeg, len) {
-    var rad = (angleDeg * Math.PI) / 180;
-    var mx = x + Math.cos(rad) * (len / 2);
-    var my = y - Math.sin(rad) * (len / 2);
-    return (
-      '<ellipse cx="' + mx.toFixed(1) + '" cy="' + my.toFixed(1) + '" rx="' + (len / 2).toFixed(1) + '" ry="2.6" ' +
-      'fill="#4a9a5a" transform="rotate(' + (-angleDeg).toFixed(1) + ' ' + mx.toFixed(1) + ' ' + my.toFixed(1) + ')"/>'
-    );
-  }
-
-  function liXiEnvelope(x, topY) {
-    var boxY = topY + 8;
-    return (
-      '<line x1="' + x.toFixed(1) + '" y1="' + topY.toFixed(1) + '" x2="' + x.toFixed(1) + '" y2="' + boxY.toFixed(1) + '" stroke="#8a6d1f" stroke-width="1.2"/>' +
-      '<rect x="' + (x - 7).toFixed(1) + '" y="' + boxY.toFixed(1) + '" width="14" height="18" rx="2.5" fill="#d9273a" stroke="#e8b923" stroke-width="1.5"/>' +
-      '<circle cx="' + x.toFixed(1) + '" cy="' + (boxY + 9).toFixed(1) + '" r="3.4" fill="none" stroke="#e8b923" stroke-width="1.3"/>'
-    );
-  }
-
-  // Phân nhánh đệ quy (random branching) — mỗi lần gọi tự rẽ 1-2 nhánh con
-  // với góc/độ dài ngẫu nhiên, dừng khi quá sâu hoặc nhánh quá ngắn (điểm
-  // dừng = đầu cành, nơi gắn hoa). Cho ra dáng cây tự nhiên, không đối xứng
-  // cứng nhắc như vẽ tay, và khác nhau mỗi lần tải trang.
-  function growBranches(x, y, angle, length, depth, branches, terminals) {
-    if (depth <= 0 || length < 10) {
-      terminals.push({ x: x, y: y });
-      return;
-    }
-    var rad = (angle * Math.PI) / 180;
-    var x2 = x + Math.cos(rad) * length;
-    var y2 = y - Math.sin(rad) * length;
-    branches.push({ x1: x, y1: y, x2: x2, y2: y2, depth: depth });
-    var nChildren = depth >= 4 ? 2 : Math.random() < 0.55 ? 2 : 1;
-    for (var i = 0; i < nChildren; i++) {
-      var spread = 16 + Math.random() * 24;
-      var newAngle = angle + (i === 0 ? spread : -spread) * (0.6 + Math.random() * 0.6);
-      growBranches(x2, y2, newAngle, length * (0.6 + Math.random() * 0.16), depth - 1, branches, terminals);
-    }
-  }
-
-  function buildTetSVG() {
-    var branches = [];
-    var terminals = [];
-    growBranches(26, 196, 60, 58, 5, branches, terminals);
-
-    var branchSvg = branches
-      .map(function (b) {
-        var w = Math.max(1.3, b.depth * 1.1);
-        return (
-          '<line x1="' + b.x1.toFixed(1) + '" y1="' + b.y1.toFixed(1) + '" x2="' + b.x2.toFixed(1) + '" y2="' + b.y2.toFixed(1) +
-          '" stroke="#6b4226" stroke-width="' + w.toFixed(1) + '" stroke-linecap="round"/>'
-        );
-      })
-      .join("");
-
-    var flowers = terminals
-      .map(function (t) {
-        return blossomFlower(t.x, t.y, 6.5 + Math.random() * 3, Math.random() * 360);
-      })
-      .join("");
-    var midFlowers = branches
-      .filter(function (_, i) {
-        return i % 3 === 0;
-      })
-      .map(function (b) {
-        return blossomFlower((b.x1 + b.x2) / 2, (b.y1 + b.y2) / 2, 5.5 + Math.random() * 2, Math.random() * 360);
-      })
-      .join("");
-
-    // Nụ hoa rải thêm ở vài điểm giữa cành khác (không trùng midFlowers) —
-    // cành đầy đặn hơn mà không phải chỗ nào cũng là hoa nở trọn 5 cánh.
-    var buds = branches
-      .filter(function (_, i) {
-        return i % 4 === 1;
-      })
-      .map(function (b) {
-        return blossomBud((b.x1 + b.x2) / 2 + (Math.random() * 6 - 3), (b.y1 + b.y2) / 2 + (Math.random() * 6 - 3), 2.4 + Math.random() * 1.6);
-      })
-      .join("");
-
-    // Vài lá non điểm xuyết — gắn lệch khỏi những nhánh sâu nhất (đầu cành),
-    // 1 góc ngẫu nhiên khác hướng cành, cho đỡ đơn điệu toàn hoa.
-    var leaves = branches
-      .filter(function (b) {
-        return b.depth <= 2 && Math.random() < 0.5;
-      })
-      .map(function (b) {
-        return leafShape(b.x2, b.y2, Math.random() * 360, 10 + Math.random() * 6);
-      })
-      .join("");
-
-    var lixiSvg = "";
-    var candidates = branches.filter(function (b) {
-      return b.depth >= 2 && b.depth <= 3;
-    });
-    for (var k = 0; k < 2 && candidates.length; k++) {
-      var idx = Math.floor(Math.random() * candidates.length);
-      var b = candidates.splice(idx, 1)[0];
-      lixiSvg += liXiEnvelope(b.x2, b.y2);
-    }
-
-    return (
-      '<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">' +
-      branchSvg + leaves + buds + midFlowers + flowers + lixiSvg +
-      "</svg>"
-    );
-  }
-
-  var DECO_BUILDERS = { noel: buildNoelSVG, tet: buildTetSVG };
-
-  function renderHeroDeco(theme) {
-    var container = document.getElementById("homeHeroDeco");
-    if (!container) return;
-    var builder = DECO_BUILDERS[theme];
-    container.innerHTML = builder ? builder() : "";
-  }
-
-  function applyTheme(theme) {
-    if (theme === activeTheme) return;
-    activeTheme = theme;
-    if (theme && theme !== "default") {
-      document.documentElement.setAttribute("data-theme", theme);
-      spawnParticles(theme);
-      renderHeroDeco(theme);
-    } else {
-      document.documentElement.removeAttribute("data-theme");
-      clearParticles();
-      renderHeroDeco(null);
-    }
+  function apply(theme) {
+    theme = THEMES[theme] ? theme : null;
+    if (theme === active) return;
+    active = theme;
+    if (theme) document.documentElement.setAttribute("data-theme", theme);
+    else document.documentElement.removeAttribute("data-theme");
+    if (document.readyState !== "loading") decorate();
   }
 
   window.addEventListener("hsk:theme-changed", function (e) {
-    applyTheme(e.detail && e.detail.theme);
+    var theme = e.detail && e.detail.theme;
+    try { localStorage.setItem(CACHE, theme || "default"); } catch (err) { /* chế độ riêng tư */ }
+    apply(theme);
   });
-  // Phòng trường hợp firebase-sync.js (module) đã nhận theme và set
-  // window.__hskTheme TRƯỚC KHI script này (thường, không phải module, nên
-  // chạy sớm hơn) kịp gắn listener ở trên — kiểm tra luôn giá trị có sẵn.
-  if (window.__hskTheme) applyTheme(window.__hskTheme);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", decorate);
+  var last = null;
+  try { last = localStorage.getItem(CACHE); } catch (err) { /* chế độ riêng tư */ }
+  apply(window.__hskTheme || last);
 })();
