@@ -102,10 +102,32 @@ function loadKnown() {
 let knownMap = loadKnown();
 function isKnown(key) { return !!knownMap[key]; }
 function toggleKnown(key) {
-  if (knownMap[key]) delete knownMap[key];
-  else knownMap[key] = true;
+  const known = !knownMap[key];
+  knownMap = loadKnown(); // tab khác hoặc lần đồng bộ vừa rồi có thể đã thêm từ
+  if (known) knownMap[key] = true;
+  else delete knownMap[key];
   localStorage.setItem(KNOWN_KEY, JSON.stringify(knownMap));
   paintLessonProgress();
+}
+// Dữ liệu từ đã thuộc đổi ở nơi khác (Firestore, tab khác, quay lại bằng nút Back).
+function refreshKnown() {
+  const fresh = loadKnown(), a = Object.keys(fresh), same = a.length === knownCount() && a.every(k => knownMap[k]);
+  knownMap = fresh;
+  if (same || !LESSONS.length || !document.querySelector('.lesson-item')) return;
+  paintLessonProgress();
+  if (/^#?\/?(home)?$/.test(location.hash)) { route(); return; }
+  document.querySelectorAll('.vocab-row[data-key]').forEach(paintKnownRow);
+}
+window.addEventListener('hsk:cloud-synced', refreshKnown);
+window.addEventListener('storage', e => { if (e.key === KNOWN_KEY) refreshKnown(); });
+window.addEventListener('pageshow', e => { if (e.persisted) refreshKnown(); });
+function paintKnownRow(row) {
+  const known = isKnown(row.getAttribute('data-key')), btn = row.querySelector('.know-toggle');
+  row.classList.toggle('known', known);
+  if (!btn) return;
+  btn.innerHTML = known ? CHECK_ICON_SVG : STAR_ICON_SVG;
+  btn.style.background = known ? '#e1f3e4' : 'var(--line)';
+  btn.style.color = known ? 'var(--green)' : 'var(--muted)';
 }
 function knownCount() { return Object.keys(knownMap).length; }
 
@@ -783,12 +805,7 @@ function attachVocabRowEvents(container) {
     btn.addEventListener('click', () => {
       const key = btn.getAttribute('data-key');
       toggleKnown(key);
-      const row = container.querySelector(`.vocab-row[data-key="${key}"]`);
-      const known = isKnown(key);
-      row.classList.toggle('known', known);
-      btn.innerHTML = known ? CHECK_ICON_SVG : STAR_ICON_SVG;
-      btn.style.background = known ? '#e1f3e4' : 'var(--line)';
-      btn.style.color = known ? 'var(--green)' : 'var(--muted)';
+      paintKnownRow(container.querySelector(`.vocab-row[data-key="${key}"]`));
       const hc = document.getElementById('homeKnownCount');
       if (hc) hc.textContent = knownCount();
     });

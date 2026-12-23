@@ -18,6 +18,10 @@
     try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
   }
 
+  // Đổi lượt là các hiệu ứng đang chạy dở tự dừng, để không ghi đè số mới.
+  let turn = 0;
+  function later(fn, ms) { const t = turn; setTimeout(() => { if (t === turn) fn(); }, ms); }
+
   function badges() { return document.querySelectorAll('.streak-badge'); }
   function setMode(mode) {
     badges().forEach(b => { b.classList.remove('gray', 'lit', 'igniting', 'extinguishing'); b.classList.add(mode); });
@@ -31,8 +35,9 @@
   function tweenCount(from, to, duration) {
     from = from || 0;
     if (from === to) { setCountInstant(to); return; }
-    const start = performance.now();
+    const start = performance.now(), t = turn;
     function step(now) {
+      if (t !== turn) return;
       const p = Math.min(1, (now - start) / duration);
       setCountInstant(Math.round(from + (to - from) * p));
       if (p < 1) requestAnimationFrame(step);
@@ -49,15 +54,15 @@
   function playBreak(oldCount) {
     setMode('lit');
     setCountInstant(oldCount || 1);
-    setTimeout(() => {
+    later(() => {
       setMode('extinguishing');
-      setTimeout(() => {
+      later(() => {
         setMode('gray');
         setCountInstant(1);
-        setTimeout(() => {
+        later(() => {
           setMode('igniting');
           pulseOnce();
-          setTimeout(() => setMode('lit'), 650);
+          later(() => setMode('lit'), 650);
         }, 450);
       }, 550);
     }, 300);
@@ -65,10 +70,10 @@
   function playFirstVisit() {
     setMode('gray');
     setCountInstant(1);
-    setTimeout(() => {
+    later(() => {
       setMode('igniting');
       pulseOnce();
-      setTimeout(() => setMode('lit'), 650);
+      later(() => setMode('lit'), 650);
     }, 350);
   }
   function showStatic(count, mode) {
@@ -77,6 +82,7 @@
   }
 
   function resolveAndRender() {
+    turn++;
     const old = readRaw();
     const today = todayStr();
     let data, event;
@@ -100,6 +106,24 @@
     else if (event === 'continue') playContinue(old.count, data.count);
     else if (event === 'reset') playBreak(old && old.count);
   }
+
+  // Firestore vừa trả về số khác số đang hiện (máy này có dữ liệu cũ).
+  window.addEventListener('hsk:cloud-synced', () => {
+    const cur = readRaw();
+    if (!cur) { resolveAndRender(); return; }
+    const shown = document.querySelector('.streak-count');
+    if (shown && Number(shown.textContent) === cur.count) return;
+    turn++;
+    showStatic(cur.count, 'lit');
+  });
+  // Trang mở sẵn qua ngày mới (hay gặp trên điện thoại): tính tiếp chuỗi khi quay lại.
+  function onReturn() {
+    const cur = readRaw();
+    if (!document.hidden && (!cur || cur.lastDate !== todayStr())) resolveAndRender();
+  }
+  document.addEventListener('visibilitychange', onReturn);
+  window.addEventListener('pageshow', (e) => { if (e.persisted) onReturn(); });
+  setInterval(onReturn, 60000);
 
   /* ===== Debug helpers (temporary) =====
      Simulate day boundaries so the animation can be tested without waiting for real time to pass. */

@@ -5,7 +5,7 @@
    thị và người dùng còn tương tác (chuột/bàn phím/chạm/cuộn) trong 90s gần
    nhất — tránh tính thời gian khi mở tab rồi bỏ đó không dùng. Lưu theo từng
    ngày (giây, làm tròn số nguyên — không giữ thập phân) vào localStorage,
-   đồng bộ lên Firestore qua firebase-sync.js bằng increment() cộng dồn theo
+   đồng bộ lên Firestore qua firebase-sync.js, mỗi máy một ô riêng theo
    ngày.
 
    Mục tiêu ôn thi: cấp độ + ngày thi (chọn từ các đợt thi HSK quốc tế do CTI
@@ -93,7 +93,7 @@
     if (document.hidden) flushElapsed(true);
     else lastFlushAt = Date.now(); // quay lại tab: bắt đầu đếm mới, không tính thời gian đã ẩn
   });
-  window.addEventListener("pagehide", function () { flushElapsed(true); });
+  window.addEventListener("pagehide", function () { flushElapsed(false); }); // tab đã ẩn từ trước thì không tính quãng ẩn
 
   function todaySeconds(map) { return (map && map[dateKey(new Date())]) || 0; }
 

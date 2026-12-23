@@ -29,8 +29,11 @@
       KNOWN_SYNCED_KEY — "trạng thái từng từ mà thiết bị này biết chắc đã lên
       cloud" tính đến lần đồng bộ gần nhất).
 
-   2) Thời gian học (studyTime): cộng dồn bằng Firestore increment() theo
-      từng ngày — xem STUDY_TIME_SYNCED_KEY, computeStudyTimeDelta, pushNow.
+   2) Thời gian học: MỖI THIẾT BỊ ghi vào ô riêng của nó (studyBy.<máy>.<ngày>)
+      TỔNG số giây máy đó đã học, tổng hiển thị = cộng mọi máy + studyTime (số
+      cũ, giờ chỉ đọc). Trước đây dùng increment(): khi trang bị đóng trước
+      lúc nhận phản hồi, máy tưởng chưa gửi nên gửi lại và bị cộng đôi. Ghi
+      số tuyệt đối thì gửi lại bao nhiêu lần cũng ra một kết quả.
 
    3) examGoal: ĐÚNG MỘT giá trị đơn do người dùng tự sửa (mục tiêu ôn thi),
       không có khái niệm "hợp nhất" — so với OTHER_SYNCED_KEY (ảnh chụp giá
@@ -40,22 +43,24 @@
       nếu local vẫn khớp ảnh chụp (không có gì đang chờ) thì nhận thẳng giá
       trị mới từ cloud.
 
-   4) streak: giá trị đơn nhưng được NHIỀU THIẾT BỊ cùng tự tính lại mỗi lần
-      tải trang (streak.js) — không thể dùng kiểu (3) vì một thiết bị có dữ
-      liệu cũ/thiếu có thể tự "reset" sai rồi bị hiểu nhầm là thay đổi hợp lệ.
-      Thay vào đó hợp (merge) theo chuỗi ngày — xem mergeStreak().
+   4) streak: nhiều thiết bị cùng tự tính lại mỗi lần tải trang (streak.js) nên
+      một máy có dữ liệu cũ có thể tự "reset" sai — hợp (merge) theo chuỗi ngày,
+      xem mergeStreak() và healStreak().
 
-   5) mockExamResults: MỘT TẬP kết quả có thể được thêm từ nhiều thiết bị gần
-      như đồng thời (giống known, không phải giá trị đơn như examGoal) — đẩy
-      lên bằng arrayUnion() (chỉ các lần thi MỚI, theo "date"), và hợp
-      (local ∪ cloud, cắt còn 20 gần nhất) khi tải về — xem mergeMockExamResults(). */
+   5) mockExamResults: tập kết quả thêm từ nhiều thiết bị — arrayUnion() khi đẩy
+      lên, hợp theo "date" khi tải về (hiện 20 lần gần nhất).
+
+   6) gameBest: điểm cao từng trò chơi — lấy số lớn nhất.
+
+   KHÔNG BAO GIỜ đẩy lên khi chưa đọc xong cloud của đúng tài khoản này (xem
+   syncedUid): dữ liệu trên máy lúc đó có thể cũ hoặc là của người khác. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import {
   getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
-  getFirestore, doc, getDoc, setDoc, updateDoc, increment, deleteField,
-  arrayUnion, collection, addDoc, query, orderBy, limit, onSnapshot,
+  getFirestore, doc, getDoc, setDoc, updateDoc, deleteField,
+  arrayUnion, runTransaction, collection, addDoc, query, orderBy, limit, onSnapshot,
   serverTimestamp, getCountFromServer
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
@@ -85,6 +90,8 @@ const STREAK_KEY = "hsk_streak_v1";
 const STUDY_TIME_KEY = "hsk_study_time_v1";
 const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
 const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
+const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_best_v1"];
+const SYNCED_DATA_KEYS = [...KNOWN_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
 // Trạng thái từng-từ (theo từng KNOWN_KEYS) mà thiết bị này biết chắc đã
 // khớp với Firestore tính đến lần đồng bộ (pull hoặc push) gần nhất. Dùng để
@@ -93,9 +100,14 @@ const KNOWN_SYNCED_KEY = "hsk_known_synced_v1";
 // Ảnh chụp streak/examGoal/mockExamResults mà thiết bị này biết chắc đã khớp
 // với Firestore tính đến lần đồng bộ gần nhất — xem ghi chú (3) ở đầu file.
 const OTHER_SYNCED_KEY = "hsk_other_synced_v1";
-// Số giây mỗi ngày mà THIẾT BỊ NÀY đã đẩy lên cloud thành công tính đến nay
-// (không phải tổng cộng dồn trên cloud — đó có thể gồm cả đóng góp từ thiết
-// bị khác). Dùng để tính phần CHÊNH LỆCH cần đẩy thêm mỗi lần.
+// Mã của trình duyệt này, để thời gian học của mỗi máy nằm ở ô riêng.
+const DEVICE_ID_KEY = "hsk_device_id_v1";
+// Giây/ngày do CÁC MÁY KHÁC (và số cũ) đóng góp, theo lần đọc cloud gần nhất.
+// Phần của máy này = số đang hiển thị trên máy trừ đi phần này.
+const STUDY_OTHERS_KEY = "hsk_study_others_v2";
+// Giây/ngày của máy này mà cloud đã nhận.
+const STUDY_PUSHED_KEY = "hsk_study_pushed_v2";
+// Baseline của cách cộng dồn cũ, chỉ đọc một lần khi nâng cấp.
 const STUDY_TIME_SYNCED_KEY = "hsk_study_time_synced_v1";
 // UID của tài khoản mà các khoá *_SYNCED_KEY ở trên đang phản ánh. Các cơ chế
 // bảo vệ "giữ local nếu đang pending" ở trên CHỈ an toàn khi so sánh local
@@ -107,6 +119,9 @@ const STUDY_TIME_SYNCED_KEY = "hsk_study_time_synced_v1";
 // bảo vệ, nhận thẳng dữ liệu cloud, rồi mới bắt đầu theo dõi baseline từ đây.
 const SYNCED_FOR_UID_KEY = "hsk_synced_for_uid_v1";
 const PUSH_DELAY_MS = 1500;
+const STUDY_PUSH_DELAY_MS = 60000; // nhịp đếm giờ học 15s/lần: gom lại cho đỡ tốn lượt ghi
+const RESYNC_AFTER_MS = 30000; // quay lại trang sau chừng này thì đọc lại cloud
+const RETRY_MS = 15000;
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -146,6 +161,7 @@ function collectLocalData() {
     studyTime: readLocal(STUDY_TIME_KEY) || {},
     examGoal: readLocal(EXAM_GOAL_KEY),
     mockExamResults: readLocal(MOCK_EXAM_RESULTS_KEY) || [],
+    gameBest: Object.fromEntries(GAME_BEST_KEYS.map((k) => [k, Number(readLocal(k)) || 0])),
   };
 }
 
@@ -166,7 +182,7 @@ function computeKnownWordDelta(currentMap, baselineMap) {
 function readKnownSynced() { return readLocal(KNOWN_SYNCED_KEY) || {}; }
 function writeKnownSynced(map) { writeLocal(KNOWN_SYNCED_KEY, map); }
 
-// ---------- (2) Thời gian học: delta cộng dồn theo ngày ----------
+// ---------- (2) Thời gian học: mỗi máy một ô ----------
 // Luôn làm tròn số nguyên (giây) — study-stats.js đã tự làm tròn khi ghi local,
 // nhưng vẫn làm tròn lại ở đây cho chắc (và để tự dọn sạch dữ liệu cũ có số
 // thập phân dài còn sót lại trên cloud từ trước, không cần cờ di trú riêng vì
@@ -186,8 +202,24 @@ function computeStudyTimeDelta(localMap, syncedBaseline) {
   });
   return delta;
 }
-function readSyncedBaseline() { return readLocal(STUDY_TIME_SYNCED_KEY) || {}; }
-function writeSyncedBaseline(map) { writeLocal(STUDY_TIME_SYNCED_KEY, roundStudyTimeMap(map)); }
+function deviceId() {
+  let id = readLocal(DEVICE_ID_KEY);
+  if (!id) {
+    id = "d" + Array.from(crypto.getRandomValues(new Uint8Array(6)), (b) => b.toString(16).padStart(2, "0")).join("");
+    writeLocal(DEVICE_ID_KEY, id);
+  }
+  return id;
+}
+function maxPerDay(a, b) {
+  const out = Object.assign({}, a);
+  Object.keys(b).forEach((k) => { out[k] = Math.max(out[k] || 0, b[k]); });
+  return out;
+}
+function sumPerDay(maps) {
+  const out = {};
+  maps.forEach((m) => Object.keys(m || {}).forEach((k) => { out[k] = (out[k] || 0) + Math.round(m[k] || 0); }));
+  return out;
+}
 
 // ---------- (3) streak/examGoal/mockExamResults: ảnh chụp bảo vệ ----------
 function readOtherSynced() { return readLocal(OTHER_SYNCED_KEY) || {}; }
@@ -233,6 +265,15 @@ function mergeStreak(localStreak, cloudStreak) {
   return newer;
 }
 
+// Số ngày học liên tiếp tính từ lịch sử là mức tối thiểu chắc chắn đúng của
+// streak — dùng để tự sửa khi số đếm từng bị một máy cũ hạ xuống.
+function healStreak(streak, studyTime) {
+  if (!streak || !streak.lastDate) return streak;
+  let n = 1; // lastDate là ngày đã vào trang, dù chưa kịp ghi giây nào
+  for (let d = addDaysStr(streak.lastDate, -1); studyTime[d] > 0; d = addDaysStr(d, -1)) n++;
+  return n > (streak.count || 0) ? { count: n, lastDate: streak.lastDate } : streak;
+}
+
 const MOCK_EXAM_RESULTS_MAX = 20;
 // mockExamResults cũng từng là ghi-đè-toàn-bộ (như examGoal) — nhưng khác
 // examGoal (chỉ 1 giá trị, sửa ở 1 thiết bị là ý người dùng), đây là MỘT TẬP
@@ -251,14 +292,8 @@ function mergeMockExamResults(cloudList, extraItems) {
 }
 
 function clearLocalData() {
-  KNOWN_KEYS.forEach(removeLocal);
-  removeLocal(STREAK_KEY);
-  removeLocal(STUDY_TIME_KEY);
-  removeLocal(STUDY_TIME_SYNCED_KEY);
-  removeLocal(KNOWN_SYNCED_KEY);
-  removeLocal(OTHER_SYNCED_KEY);
-  removeLocal(EXAM_GOAL_KEY);
-  removeLocal(MOCK_EXAM_RESULTS_KEY);
+  SYNCED_DATA_KEYS.forEach(removeLocal);
+  resetSyncBaselines();
 }
 
 // Reset mọi baseline đồng bộ (không đụng tới dữ liệu đang hiển thị) — gọi khi
@@ -266,149 +301,165 @@ function clearLocalData() {
 // cùng tài khoản nhưng sau khi đã đăng xuất) được coi là "chưa từng đồng bộ"
 // và không bảo vệ nhầm dữ liệu cũ còn sót lại trên máy.
 function resetSyncBaselines() {
-  removeLocal(KNOWN_SYNCED_KEY);
-  removeLocal(STUDY_TIME_SYNCED_KEY);
-  removeLocal(OTHER_SYNCED_KEY);
-  removeLocal(SYNCED_FOR_UID_KEY);
+  [KNOWN_SYNCED_KEY, STUDY_TIME_SYNCED_KEY, STUDY_OTHERS_KEY, STUDY_PUSHED_KEY, OTHER_SYNCED_KEY, SYNCED_FOR_UID_KEY].forEach(removeLocal);
 }
 
 let currentUser = null;
+let syncedUid = null; // tài khoản mà trang này đã đọc xong cloud; chỉ khi đó mới được đẩy lên
+let lastSyncAt = 0;
 let pushTimer = null;
+let retryTimer = null;
 // true trong lúc đang GHI dữ liệu kéo về từ cloud xuống local. Khi đó các
 // lệnh ghi local không được coi là "người dùng vừa thay đổi" nên không được
-// lên lịch đẩy ngược lên cloud ngay (pushNow tự tính delta đúng ở lần gọi kế
-// tiếp dựa trên baseline, không cần lệnh ghi nào kích hoạt riêng ở đây).
+// lên lịch đẩy ngược lên cloud.
 let applyingFromCloud = false;
 
-function pushNow() {
-  if (!currentUser) return;
+const canPush = () => !!currentUser && syncedUid === currentUser.uid;
+
+// So dữ liệu trên máy với phần cloud đã biết, ra đúng những gì cần gửi. Mọi thứ
+// gửi đi đều gửi lại được nhiều lần mà không đổi kết quả, nên không sợ trang bị
+// đóng trước khi nhận phản hồi. Trả về null nếu không có gì mới; commit() ghi
+// nhận phần đã gửi sau khi thành công.
+function buildPush() {
   const local = collectLocalData();
+  const payload = {};
+  const commits = [];
+
+  // (1) Từ đã thuộc: field path riêng cho từng từ vừa đổi.
   const knownSynced = readKnownSynced();
-  const studyBaseline = readSyncedBaseline();
-  const otherSynced = readOtherSynced();
-  const studyDelta = computeStudyTimeDelta(local.studyTime, studyBaseline);
-
-  const payload = { updatedAt: Date.now() };
-  let hasAnyChange = false;
-
-  // (1) Từ đã thuộc: gửi field path riêng từng từ vừa đổi.
-  const knownDeltas = {}; // levelKey -> {added, removed}
-  KNOWN_KEYS.forEach((levelKey) => {
-    const d = computeKnownWordDelta(local.known[levelKey], knownSynced[levelKey]);
-    if (d.added.length || d.removed.length) {
-      knownDeltas[levelKey] = d;
-      hasAnyChange = true;
-      d.added.forEach((w) => { payload[`known.${levelKey}.${w}`] = true; });
-      d.removed.forEach((w) => { payload[`known.${levelKey}.${w}`] = deleteField(); });
-    }
-  });
-
-  // (2) Thời gian học: increment theo ngày.
-  Object.keys(studyDelta).forEach((day) => {
-    payload[`studyTime.${day}`] = increment(studyDelta[day]);
-    hasAnyChange = true;
-  });
-
-  // (3) streak/examGoal: chỉ gửi field nào đang pending (ghi đè toàn bộ —
-  // đúng vì đây là giá trị đơn do CHÍNH thiết bị này vừa sửa).
-  const otherFields = { streak: local.streak, examGoal: local.examGoal };
-  const pendingOtherFields = [];
-  Object.keys(otherFields).forEach((field) => {
-    if (isFieldPending(otherFields[field], otherSynced[field])) {
-      payload[field] = otherFields[field];
-      pendingOtherFields.push(field);
-      hasAnyChange = true;
-    }
-  });
-
-  // mockExamResults: KHÔNG ghi đè toàn bộ (có thể mất kết quả thiết bị khác
-  // vừa thêm mà thiết bị này chưa kịp pull về) — chỉ gửi đúng các kết quả MỚI
-  // (theo "date", chưa có trong otherSynced) bằng arrayUnion(), giống cách
-  // known đánh dấu từng từ một thay vì gửi cả object.
-  const syncedMockDates = new Set((otherSynced.mockExamResults || []).map((r) => r && r.date));
-  const newMockItems = (local.mockExamResults || []).filter((r) => r && r.date && !syncedMockDates.has(r.date));
-  if (newMockItems.length) {
-    payload.mockExamResults = arrayUnion(...newMockItems);
-    hasAnyChange = true;
-  }
-
-  if (!hasAnyChange) return;
-
-  // QUAN TRỌNG: dùng updateDoc(), KHÔNG dùng setDoc() — setDoc không tự hiểu
-  // dấu chấm trong tên field là đường dẫn lồng nhau (coi "known.a.b" là MỘT
-  // field phẳng tên hệt vậy), chỉ updateDoc() mới parse dot-notation thành
-  // field lồng nhau đúng như known.a.b / studyTime.ngày. Đây là lỗi đã gây
-  // ra toàn bộ sự cố "đọc database ra rỗng" trước đó — xem migrateFlatFields.
-  updateDoc(doc(db, "users", currentUser.uid), payload)
-    .then(() => {
-      if (Object.keys(knownDeltas).length) {
-        const newKnownSynced = readKnownSynced();
-        Object.keys(knownDeltas).forEach((levelKey) => {
-          newKnownSynced[levelKey] = local.known[levelKey];
-        });
-        writeKnownSynced(newKnownSynced);
-      }
-      if (Object.keys(studyDelta).length) {
-        const newStudyBaseline = readSyncedBaseline();
-        Object.keys(studyDelta).forEach((day) => {
-          newStudyBaseline[day] = (local.studyTime[day] || 0);
-        });
-        writeSyncedBaseline(newStudyBaseline);
-      }
-      if (pendingOtherFields.length || newMockItems.length) {
-        const newOtherSynced = readOtherSynced();
-        pendingOtherFields.forEach((field) => { newOtherSynced[field] = otherFields[field]; });
-        if (newMockItems.length) {
-          // Chỉ cần nhớ đã đẩy xong các "date" này — danh sách ĐẦY ĐỦ (gộp
-          // đúng + cắt còn 20) sẽ được chốt lại ở lần pull (syncFromCloud) kế
-          // tiếp qua mergeMockExamResults(), không cần đoán ở đây.
-          newOtherSynced.mockExamResults = mergeMockExamResults(newOtherSynced.mockExamResults, newMockItems);
-        }
-        writeOtherSynced(newOtherSynced);
-      }
-    })
-    .catch((e) => {
-      // updateDoc() thất bại nếu tài liệu CHƯA tồn tại (hiếm, vì syncFromCloud
-      // luôn tạo tài liệu rỗng cho tài khoản mới trước khi tới đây) — dự
-      // phòng: tạo tài liệu rỗng rồi thử lại một lần.
-      if (e && e.code === "not-found") {
-        setDoc(doc(db, "users", currentUser.uid), { known: {}, streak: null, studyTime: {}, examGoal: null, mockExamResults: [], updatedAt: Date.now() }, { merge: true })
-          .then(() => updateDoc(doc(db, "users", currentUser.uid), payload))
-          .catch((e2) => console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e2));
-        return;
-      }
-      console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e);
+  KNOWN_KEYS.forEach((level) => {
+    const d = computeKnownWordDelta(local.known[level], knownSynced[level]);
+    if (!d.added.length && !d.removed.length) return;
+    d.added.forEach((w) => { payload[`known.${level}.${w}`] = true; });
+    d.removed.forEach((w) => { payload[`known.${level}.${w}`] = deleteField(); });
+    commits.push(() => {
+      // Chỉ áp đúng phần vừa gửi: baseline có thể đã được một lần đọc cloud cập nhật.
+      const snap = readKnownSynced();
+      const m = snap[level] = snap[level] || {};
+      d.added.forEach((w) => { m[w] = true; });
+      d.removed.forEach((w) => { delete m[w]; });
+      writeKnownSynced(snap);
     });
-}
+  });
 
-function scheduleCloudPush() {
-  if (!currentUser) return;
-  clearTimeout(pushTimer);
-  pushTimer = setTimeout(pushNow, PUSH_DELAY_MS);
-}
-
-// Khi tab bị ẩn hoặc trang sắp đóng (chuyển trang/đóng tab) — đúng lúc có
-// nguy cơ mất thay đổi còn đang chờ debounce — đẩy lên cloud NGAY, không chờ
-// PUSH_DELAY_MS nữa. study-stats.js đã ghi nốt (flush) thời gian học vào
-// localStorage trước đó cho cùng sự kiện này (script của nó nạp trước nên xử
-// lý trước), nên collectLocalData() ở đây đọc được giá trị mới nhất.
-document.addEventListener("visibilitychange", () => {
-  if (document.hidden && currentUser) { clearTimeout(pushTimer); pushNow(); }
-});
-window.addEventListener("pagehide", () => {
-  if (currentUser) { clearTimeout(pushTimer); pushNow(); }
-});
-
-// localStorage 'storage' event chỉ bắn ở các tab KHÁC, không bắn ở tab hiện
-// tại khi chính nó gọi setItem — nên cần "nghe" trực tiếp bằng cách bọc lại
-// setItem để biết khi nào dữ liệu từ vựng/streak của tab này thay đổi.
-const nativeSetItem = localStorage.setItem.bind(localStorage);
-localStorage.setItem = function (key, value) {
-  nativeSetItem(key, value);
-  if (!applyingFromCloud && currentUser && (KNOWN_KEYS.indexOf(key) !== -1 || key === STREAK_KEY || key === STUDY_TIME_KEY || key === EXAM_GOAL_KEY || key === MOCK_EXAM_RESULTS_KEY)) {
-    scheduleCloudPush();
+  // (2) Thời gian học: tổng của riêng máy này theo ngày.
+  const mine = computeStudyTimeDelta(local.studyTime, readLocal(STUDY_OTHERS_KEY));
+  const pushed = readLocal(STUDY_PUSHED_KEY) || {};
+  const days = Object.keys(mine).filter((k) => mine[k] > (pushed[k] || 0));
+  if (days.length) {
+    const id = deviceId();
+    const sent = {};
+    days.forEach((k) => { sent[k] = mine[k]; payload[`studyBy.${id}.${k}`] = mine[k]; });
+    commits.push(() => writeLocal(STUDY_PUSHED_KEY, maxPerDay(readLocal(STUDY_PUSHED_KEY) || {}, sent)));
   }
-};
+
+  const synced = readOtherSynced();
+  const remember = (field, value) => commits.push(() => writeOtherSynced(Object.assign(readOtherSynced(), { [field]: value })));
+
+  // (3)(4) Giá trị đơn.
+  ["streak", "examGoal"].forEach((field) => {
+    if (field === "streak" && !local.streak) return;
+    if (!isFieldPending(local[field], synced[field])) return;
+    payload[field] = local[field];
+    remember(field, local[field]);
+  });
+
+  // (5) Kết quả thi thử: chỉ gửi các lần cloud chưa có.
+  const cloudDates = new Set((synced.mockExamResults || []).map((r) => r && r.date));
+  const newMock = local.mockExamResults.filter((r) => r && r.date && !cloudDates.has(r.date));
+  if (newMock.length) {
+    payload.mockExamResults = arrayUnion(...newMock);
+    commits.push(() => {
+      const snap = readOtherSynced();
+      snap.mockExamResults = (snap.mockExamResults || []).concat(newMock);
+      writeOtherSynced(snap);
+    });
+  }
+
+  // (6) Điểm cao trò chơi.
+  GAME_BEST_KEYS.forEach((k) => {
+    const v = local.gameBest[k];
+    if (v <= ((synced.gameBest || {})[k] || 0)) return;
+    payload[`gameBest.${k}`] = v;
+    commits.push(() => {
+      const snap = readOtherSynced();
+      snap.gameBest = Object.assign({}, snap.gameBest, { [k]: v });
+      writeOtherSynced(snap);
+    });
+  });
+
+  if (!Object.keys(payload).length) return null;
+  payload.updatedAt = Date.now();
+  return { payload, commit: () => commits.forEach((f) => f()) };
+}
+
+// Trả về true nếu cloud đã có mọi thay đổi trên máy.
+async function pushNow() {
+  clearTimeout(pushTimer);
+  pushTimer = null;
+  if (!canPush()) return false;
+  const push = buildPush();
+  if (!push) return true;
+  const uid = currentUser.uid;
+  const ref = doc(db, "users", uid);
+  try {
+    // QUAN TRỌNG: updateDoc(), KHÔNG setDoc() — chỉ updateDoc() hiểu dấu chấm
+    // trong tên field là đường dẫn lồng nhau (xem migrateFlatFields).
+    await updateDoc(ref, push.payload).catch(async (e) => {
+      if (!e || e.code !== "not-found") throw e;
+      await setDoc(ref, { updatedAt: Date.now() }, { merge: true });
+      await updateDoc(ref, push.payload);
+    });
+  } catch (e) {
+    console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e);
+    if (canPush()) scheduleCloudPush(RETRY_MS);
+    return false;
+  }
+  // Trong lúc chờ mạng có thể đã đổi tài khoản: baseline trên máy không còn là của uid này.
+  if (!canPush() || currentUser.uid !== uid) return true;
+  push.commit();
+  // Người dùng có thể đã đổi tiếp trong lúc chờ (vd. bỏ dấu đúng từ vừa gửi).
+  if (buildPush()) scheduleCloudPush();
+  return true;
+}
+
+// Thay đổi thường: đợi 1,5s kể từ thay đổi cuối. Các lịch chậm hơn (đếm giờ học,
+// thử lại) chỉ đặt khi chưa có lịch nào.
+function scheduleCloudPush(delay = PUSH_DELAY_MS) {
+  if (!currentUser || (delay > PUSH_DELAY_MS && pushTimer)) return;
+  clearTimeout(pushTimer);
+  pushTimer = setTimeout(pushNow, delay);
+}
+
+// Khi tab bị ẩn hoặc trang sắp đóng — đẩy lên NGAY, không chờ nữa.
+// study-stats.js đã ghi nốt thời gian học vào localStorage trước đó cho cùng sự
+// kiện này (script của nó nạp trước). Khi quay lại, đọc lại cloud: điện thoại
+// giữ trang mở nhiều ngày, hoặc nút Back dựng lại trang cũ từ bộ nhớ.
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) pushNow();
+  else resync();
+});
+window.addEventListener("pagehide", () => { pushNow(); });
+window.addEventListener("pageshow", (e) => { if (e.persisted) resync(true); });
+window.addEventListener("online", () => resync());
+
+function resync(force) {
+  if (!currentUser || (!force && canPush() && Date.now() - lastSyncAt < RESYNC_AFTER_MS)) return;
+  syncFromCloud(currentUser.uid);
+}
+
+// Sự kiện 'storage' chỉ bắn ở các tab KHÁC, nên bọc setItem/removeItem để biết
+// khi nào chính tab này đổi dữ liệu. Phải bọc trên Storage.prototype: gán thẳng
+// localStorage.setItem không có tác dụng ở Safari/Firefox (bị hiểu là lưu một
+// mục tên "setItem").
+["setItem", "removeItem"].forEach((name) => {
+  const native = Storage.prototype[name];
+  Storage.prototype[name] = function (key, ...rest) {
+    native.call(this, key, ...rest);
+    if (this !== window.localStorage || applyingFromCloud || !currentUser || !SYNCED_DATA_KEYS.includes(key)) return;
+    scheduleCloudPush(key === STUDY_TIME_KEY ? STUDY_PUSH_DELAY_MS : PUSH_DELAY_MS);
+  };
+});
 
 // Di trú MỘT LẦN các field bị ghi sai do bug setDoc/dot-notation ở trên: một
 // thời gian, pushNow()/roundingFix dùng setDoc({"studyTime.2026-12-10": ...})
@@ -444,235 +495,160 @@ function migrateFlatFields(cloud) {
   return { flatStudyTime, flatKnown, deletions };
 }
 
-// LUÔN đọc lại từ Firestore mỗi khi gọi (không còn giới hạn một lần mỗi
-// tab) — gọi mỗi lần tải trang khi đã đăng nhập, xem onAuthStateChanged.
-async function syncFromCloud(uid) {
+// Đọc cloud, hợp với phần máy này chưa kịp gửi rồi ghi xuống localStorage. Gọi
+// mỗi lần tải trang và mỗi lần quay lại trang. Trong lúc chạy thì khoá đẩy lên.
+let syncing = null;
+function syncFromCloud(uid) {
+  if (syncing && syncing.uid === uid) return syncing.promise;
+  syncedUid = null;
+  clearTimeout(retryTimer);
+  const job = { uid };
+  job.promise = runSync(uid)
+    .catch((e) => {
+      console.warn("Không tải được dữ liệu từ Firestore:", e);
+      retryTimer = setTimeout(() => resync(true), RETRY_MS);
+    })
+    .finally(() => { if (syncing === job) syncing = null; });
+  syncing = job;
+  return job.promise;
+}
+
+async function runSync(uid) {
   const ref = doc(db, "users", uid);
-  let snap;
-  try {
-    snap = await getDoc(ref);
-  } catch (e) {
-    console.warn("Không tải được dữ liệu từ Firestore:", e);
-    return;
-  }
+  const snap = await getDoc(ref);
+  if (!currentUser || currentUser.uid !== uid) return; // đã đổi tài khoản trong lúc chờ
 
-  const before = collectLocalData();
-  let after;
-  let hasPending = false;
-  const debugInfo = { uid: uid, docExists: snap.exists(), rawCloudStudyTime: null, beforeStudyTime: before.studyTime };
-
-  // Baseline *_SYNCED_KEY chỉ đáng tin nếu chúng được ghi khi đăng nhập ĐÚNG
-  // tài khoản này, liên tục (không có lượt đăng xuất/đổi tài khoản ở giữa).
-  // Nếu khác, coi như chưa từng đồng bộ — bỏ mọi bảo vệ pending, nhận thẳng
-  // cloud (như hành vi gốc), tránh lẫn dữ liệu cũ/rác vào tài khoản.
+  // Từ đây tới hết phần ghi local KHÔNG được có await: các tab/nhịp đếm giờ khác
+  // có thể ghi xen vào giữa.
+  // Baseline chỉ đáng tin nếu được ghi khi đăng nhập ĐÚNG tài khoản này, liên
+  // tục. Nếu không, bỏ qua dữ liệu trên máy và nhận thẳng cloud.
   let syncedForUid = null;
   try { syncedForUid = localStorage.getItem(SYNCED_FOR_UID_KEY); } catch (e) { /* storage unavailable */ }
-  const isFreshDeviceForThisAccount = syncedForUid !== uid;
-  if (isFreshDeviceForThisAccount) resetSyncBaselines();
+  const fresh = syncedForUid !== uid;
+  if (fresh) resetSyncBaselines();
+
+  const before = collectLocalData();
+  const cloud = snap.exists() ? snap.data() : {};
+
+  // Gom dữ liệu bị ghi sai thành field phẳng (xem migrateFlatFields), nếu còn.
+  const flat = migrateFlatFields(cloud);
+  if (Object.keys(flat.deletions).length) {
+    const mergedKnown = Object.assign({}, cloud.known || {});
+    Object.keys(flat.flatKnown).forEach((level) => {
+      mergedKnown[level] = Object.assign({}, mergedKnown[level] || {}, flat.flatKnown[level]);
+    });
+    cloud.known = mergedKnown;
+    cloud.studyTime = Object.assign({}, cloud.studyTime || {}, flat.flatStudyTime);
+    updateDoc(ref, { known: mergedKnown, studyTime: roundStudyTimeMap(cloud.studyTime) })
+      // Xoá field phẳng cũ phải dùng setDoc({merge:true}): tên field chứa dấu
+      // chấm theo nghĩa đen, updateDoc() sẽ hiểu nhầm thành đường dẫn.
+      .then(() => setDoc(ref, flat.deletions, { merge: true }))
+      .catch((e) => console.warn("Không gom được field phẳng cũ:", e));
+  }
 
   applyingFromCloud = true;
   try {
-    if (snap.exists()) {
-      const cloud = snap.data();
+    // Tài khoản đăng nhập lần đầu: bắt đầu từ rỗng, không mang dữ liệu có sẵn
+    // trên máy lên.
+    if (!snap.exists()) clearLocalData();
 
-      // Gom lại dữ liệu bị ghi sai thành field phẳng (xem migrateFlatFields)
-      // trước khi dùng cloud.known/cloud.studyTime ở dưới, và đẩy một bản sửa
-      // lên Firestore (gộp đúng cấu trúc + xoá field phẳng cũ) — chỉ chạy
-      // thật sự nếu phát hiện có field phẳng cần gom, nếu không là no-op.
-      const flatMigration = migrateFlatFields(cloud);
-      debugInfo.flatMigration = flatMigration;
-      if (Object.keys(flatMigration.deletions).length) {
-        const mergedKnown = Object.assign({}, cloud.known || {});
-        Object.keys(flatMigration.flatKnown).forEach((levelKey) => {
-          mergedKnown[levelKey] = Object.assign({}, mergedKnown[levelKey] || {}, flatMigration.flatKnown[levelKey]);
-        });
-        const mergedStudyTime = Object.assign({}, cloud.studyTime || {}, flatMigration.flatStudyTime);
-        cloud.known = mergedKnown;
-        cloud.studyTime = mergedStudyTime;
-        // Ghi đúng cấu trúc lồng nhau (field "known"/"studyTime" phẳng, không
-        // dấu chấm trong tên — updateDoc() parse đúng ý: gộp vào 2 field này).
-        updateDoc(ref, { known: mergedKnown, studyTime: roundStudyTimeMap(mergedStudyTime) })
-          .then(() =>
-            // Xoá CÁC FIELD PHẲNG CŨ: phải dùng setDoc({merge:true}), KHÔNG
-            // updateDoc() — ở đây muốn xoá đúng field có TÊN chứa dấu chấm
-            // theo nghĩa đen (vd. "studyTime.2026-12-10"), còn updateDoc() sẽ
-            // hiểu nhầm dấu chấm thành đường dẫn lồng nhau (known.a.b) rồi cố
-            // xoá nhầm một field lồng nhau không tồn tại, để sót field phẳng.
-            setDoc(ref, flatMigration.deletions, { merge: true })
-          )
-          .catch((e) => console.warn("Không gom được field phẳng cũ:", e));
-      }
-
-      // (1) Từ đã thuộc: cloud là nền, áp lại phần vừa đổi cục bộ chưa kịp đẩy
-      // (bỏ qua nếu isFreshDeviceForThisAccount — xem ghi chú trên).
-      const knownSynced = readKnownSynced();
-      const cloudKnown = cloud.known || {};
-      const displayKnown = {};
-      const newKnownSynced = {};
-      KNOWN_KEYS.forEach((levelKey) => {
-        const cloudMap = cloudKnown[levelKey] || {};
-        const d = isFreshDeviceForThisAccount
-          ? { added: [], removed: [] }
-          : computeKnownWordDelta(before.known[levelKey], knownSynced[levelKey]);
-        const display = Object.assign({}, cloudMap);
+    // (1) Từ đã thuộc: cloud là nền, áp lại phần vừa đổi mà chưa kịp gửi.
+    const knownSynced = readKnownSynced();
+    const newKnownSynced = {};
+    KNOWN_KEYS.forEach((level) => {
+      const cloudMap = (cloud.known || {})[level] || {};
+      const display = Object.assign({}, cloudMap);
+      if (!fresh) {
+        const d = computeKnownWordDelta(before.known[level], knownSynced[level]);
         d.added.forEach((w) => { display[w] = true; });
         d.removed.forEach((w) => { delete display[w]; });
-        displayKnown[levelKey] = display;
-        newKnownSynced[levelKey] = cloudMap;
-        if (d.added.length || d.removed.length) hasPending = true;
-      });
-      writeKnownSynced(newKnownSynced);
-      KNOWN_KEYS.forEach((levelKey) => {
-        if (Object.keys(displayKnown[levelKey]).length) writeLocal(levelKey, displayKnown[levelKey]);
-        else removeLocal(levelKey);
-      });
-
-      // (2) Thời gian học: cloud (tổng mọi thiết bị) + phần đang chờ đẩy.
-      // Làm tròn cloudStudyTime ngay khi đọc về — dọn sạch số thập phân dài
-      // còn sót lại từ trước (vd. 949.9300000000001), không cần cờ di trú
-      // riêng vì làm tròn không phá hỏng gì dù chạy lại nhiều lần.
-      debugInfo.rawCloudStudyTime = cloud.studyTime || {};
-      const cloudStudyTime = roundStudyTimeMap(cloud.studyTime);
-      const roundingFix = {};
-      Object.keys(cloud.studyTime || {}).forEach((k) => {
-        if (cloud.studyTime[k] !== cloudStudyTime[k]) roundingFix[`studyTime.${k}`] = cloudStudyTime[k];
-      });
-      if (Object.keys(roundingFix).length) {
-        updateDoc(ref, roundingFix)
-          .catch((e) => console.warn("Không dọn được số thập phân cũ:", e));
       }
-      const pendingStudyDelta = isFreshDeviceForThisAccount
-        ? {}
-        : computeStudyTimeDelta(before.studyTime, readSyncedBaseline());
-      const displayStudyTime = Object.assign({}, cloudStudyTime);
-      Object.keys(pendingStudyDelta).forEach((k) => {
-        displayStudyTime[k] = (displayStudyTime[k] || 0) + pendingStudyDelta[k];
-      });
-      if (Object.keys(displayStudyTime).length) writeLocal(STUDY_TIME_KEY, displayStudyTime);
-      else removeLocal(STUDY_TIME_KEY);
-      writeSyncedBaseline(cloudStudyTime);
-      if (Object.keys(pendingStudyDelta).length) hasPending = true;
+      newKnownSynced[level] = cloudMap;
+      if (Object.keys(display).length) writeLocal(level, display);
+      else removeLocal(level);
+    });
+    writeKnownSynced(newKnownSynced);
 
-      // (3) streak/examGoal/mockExamResults: giữ local nếu đang pending, nếu
-      // không thì nhận thẳng từ cloud.
-      const otherSynced = readOtherSynced();
-      const cloudOther = { streak: cloud.streak || null, examGoal: cloud.examGoal || null, mockExamResults: cloud.mockExamResults || [] };
-      const displayOther = {};
-      const newOtherSynced = Object.assign({}, otherSynced);
-      Object.keys(cloudOther).forEach((field) => {
-        if (field === "streak") {
-          const merged = mergeStreak(before.streak, cloudOther.streak);
-          displayOther.streak = merged;
-          newOtherSynced.streak = merged;
-          if (stableStringify(merged) !== stableStringify(cloudOther.streak)) {
-            hasPending = true;
-            // Local đang tiến xa hơn (lastDate mới hơn, hoặc cùng ngày nhưng
-            // count cao hơn) — tự sửa lại cloud ngay tại đây: cơ chế pending
-            // chung (pushNow) sẽ không phát hiện ra việc này vì newOtherSynced
-            // vừa được đặt khớp với giá trị local ở trên.
-            updateDoc(ref, { streak: merged }).catch((e) => console.warn("Không tự sửa được streak trên cloud:", e));
-          }
-          return;
-        }
-        if (field === "mockExamResults") {
-          // Không chọn "local HOẶC cloud" như examGoal — HỢP (union) theo
-          // "date" để không thiết bị nào làm mất kết quả thi thử của thiết bị
-          // kia: phần cục bộ chưa kịp đẩy (isFreshDeviceForThisAccount thì bỏ
-          // qua, như known/studyTime) được gộp thêm vào cloud, không thay nó.
-          const extra = isFreshDeviceForThisAccount ? [] : (before.mockExamResults || []);
-          const merged = mergeMockExamResults(cloudOther.mockExamResults, extra);
-          displayOther.mockExamResults = merged;
-          newOtherSynced.mockExamResults = merged;
-          if (stableStringify(merged) !== stableStringify(cloudOther.mockExamResults)) {
-            hasPending = true;
-            // Local có kết quả cloud chưa có (hoặc cloud còn thừa field name
-            // null cũ) -> tự ghi lại bản đã hợp lên cloud ngay, lý do giống
-            // streak ở trên: newOtherSynced vừa khớp local nên pushNow sẽ
-            // không tự phát hiện ra để đẩy.
-            updateDoc(ref, { mockExamResults: merged }).catch((e) => console.warn("Không tự gộp được kết quả thi thử lên cloud:", e));
-          }
-          return;
-        }
-        const pending = !isFreshDeviceForThisAccount && isFieldPending(before[field], otherSynced[field]);
-        if (pending) {
-          displayOther[field] = before[field];
-          hasPending = true;
-        } else {
-          displayOther[field] = cloudOther[field];
-          newOtherSynced[field] = cloudOther[field];
-        }
-      });
-      writeOtherSynced(newOtherSynced);
-      if (displayOther.streak) writeLocal(STREAK_KEY, displayOther.streak);
-      // streak chỉ "chảy một chiều": không xoá về rỗng khi chưa có giá trị
-      // nào (tài khoản mới chẳng hạn) — streak.js tự ghi giá trị mới mỗi lần
-      // tải trang, xoá ở đây sẽ gây ghi/xoá lặp vô hạn.
-      if (displayOther.examGoal) writeLocal(EXAM_GOAL_KEY, displayOther.examGoal);
-      else removeLocal(EXAM_GOAL_KEY);
-      if (displayOther.mockExamResults && displayOther.mockExamResults.length) writeLocal(MOCK_EXAM_RESULTS_KEY, displayOther.mockExamResults);
-      else removeLocal(MOCK_EXAM_RESULTS_KEY);
+    // (2) Thời gian học.
+    const id = deviceId();
+    const by = cloud.studyBy || {};
+    const cloudMine = roundStudyTimeMap(by[id]);
+    const others = sumPerDay([cloud.studyTime, ...Object.keys(by).filter((k) => k !== id).map((k) => by[k])]);
+    const knownOthers = readLocal(STUDY_OTHERS_KEY);
+    // Chưa có STUDY_OTHERS_KEY = lần đầu sau khi bỏ cách cộng dồn cũ: phần chưa
+    // gửi tính theo baseline cũ.
+    const localMine = fresh ? {} : computeStudyTimeDelta(before.studyTime, knownOthers || readLocal(STUDY_TIME_SYNCED_KEY));
+    const studyTime = sumPerDay([others, maxPerDay(cloudMine, localMine)]);
+    writeLocal(STUDY_OTHERS_KEY, others);
+    writeLocal(STUDY_PUSHED_KEY, cloudMine);
+    removeLocal(STUDY_TIME_SYNCED_KEY);
+    if (Object.keys(studyTime).length) writeLocal(STUDY_TIME_KEY, studyTime);
+    else removeLocal(STUDY_TIME_KEY);
 
-      after = {
-        known: displayKnown,
-        streak: displayOther.streak || before.streak,
-        studyTime: displayStudyTime,
-        examGoal: displayOther.examGoal,
-        mockExamResults: displayOther.mockExamResults,
-      };
-    } else {
-      // Tài khoản đăng nhập lần đầu: coi như người dùng mới, bỏ qua dữ liệu
-      // local hiện có trên máy này (không mang lên), bắt đầu từ rỗng.
-      clearLocalData();
-      after = { known: {}, streak: null, studyTime: {}, examGoal: null, mockExamResults: [] };
-      try {
-        await setDoc(ref, { known: {}, streak: null, studyTime: {}, examGoal: null, mockExamResults: [], updatedAt: Date.now() });
-      } catch (e) {
-        console.warn("Không khởi tạo được dữ liệu trên Firestore:", e);
-      }
-    }
+    // (4) Streak. Máy vừa đổi tài khoản thì số đếm trên máy là của người khác,
+    // chỉ dùng được thông tin "hôm nay có vào học".
+    const localStreak = fresh && before.streak ? { count: 1, lastDate: before.streak.lastDate } : before.streak;
+    const streak = healStreak(mergeStreak(localStreak, cloud.streak || null), studyTime);
+    if (streak) writeLocal(STREAK_KEY, streak);
+
+    // (3) Mục tiêu ôn thi: giữ bản trên máy nếu vừa sửa mà chưa kịp gửi.
+    const oldSynced = readOtherSynced();
+    const goalPending = !fresh && isFieldPending(before.examGoal, oldSynced.examGoal);
+    const examGoal = goalPending ? before.examGoal : cloud.examGoal || null;
+    if (examGoal) writeLocal(EXAM_GOAL_KEY, examGoal);
+    else removeLocal(EXAM_GOAL_KEY);
+
+    // (5) Kết quả thi thử.
+    const cloudMock = cloud.mockExamResults || [];
+    const mock = mergeMockExamResults(cloudMock, fresh ? [] : before.mockExamResults);
+    if (mock.length) writeLocal(MOCK_EXAM_RESULTS_KEY, mock);
+    else removeLocal(MOCK_EXAM_RESULTS_KEY);
+    if (cloudMock.length > MOCK_EXAM_RESULTS_MAX * 3) trimCloudMockResults(ref);
+
+    // (6) Điểm cao trò chơi.
+    const cloudBest = cloud.gameBest || {};
+    GAME_BEST_KEYS.forEach((k) => {
+      const best = Math.max(cloudBest[k] || 0, fresh ? 0 : before.gameBest[k]);
+      if (best) writeLocal(k, best);
+      else removeLocal(k);
+    });
+
+    // Ghi đúng những gì cloud ĐANG có; phần khác biệt sẽ do buildPush() gửi.
+    writeOtherSynced({
+      streak: cloud.streak || null,
+      examGoal: goalPending ? oldSynced.examGoal : cloud.examGoal || null,
+      mockExamResults: cloudMock,
+      gameBest: cloudBest,
+    });
+    localStorage.setItem(SYNCED_FOR_UID_KEY, uid);
   } finally {
     applyingFromCloud = false;
   }
 
-  try { localStorage.setItem(SYNCED_FOR_UID_KEY, uid); } catch (e) { /* storage unavailable */ }
+  syncedUid = uid;
+  lastSyncAt = Date.now();
+  if (buildPush()) scheduleCloudPush();
 
-  debugInfo.isFreshDevice = isFreshDeviceForThisAccount;
-  debugInfo.afterStudyTime = after.studyTime;
-
-  // Còn phần đang chờ đẩy sau khi đồng bộ — đẩy nốt luôn, không chờ lần ghi
-  // local tiếp theo mới kích hoạt.
-  if (hasPending) scheduleCloudPush();
-
-  // Luôn báo đã đọc xong dữ liệu — trang có thể đã render TRƯỚC KHI đọc xong
-  // (vd. vừa đăng nhập, renderAll() chạy ngay theo hsk:auth-changed trong khi
-  // getDoc còn đang chờ mạng), nên các trang có nghe (profile.js) cần cơ hội
-  // cập nhật lại NGAY ở đây, không chỉ trông chờ vào việc tải lại trang bên
-  // dưới (chỉ tải lại khi "changed" — còn sự kiện này luôn bắn, kể cả khi
-  // không có gì đổi, để chắc chắn UI khớp với local storage mới nhất).
+  // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
   window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
+}
 
-  // Thời gian học cộng dồn qua increment() ở server nhiều lần có thể lệch
-  // rất nhỏ so với tổng tính ở client (sai số dấu phẩy động, do giây có
-  // nhiều số thập phân) dù về bản chất là "giống nhau" — làm tròn xuống giây
-  // nguyên khi so sánh để tránh báo "đã đổi" giả chỉ vì lệch 0.000001 giây.
-  function roundStudyTime(map) {
-    const out = {};
-    Object.keys(map || {}).forEach((k) => { out[k] = Math.round((map[k] || 0) * 100) / 100; });
-    return out;
-  }
+// arrayUnion() chỉ thêm nên mảng dài dần; thỉnh thoảng cắt bớt trong transaction
+// để không xoá nhầm kết quả máy khác vừa thêm.
+function trimCloudMockResults(ref) {
+  runTransaction(db, async (tx) => {
+    const list = ((await tx.get(ref)).data() || {}).mockExamResults || [];
+    tx.update(ref, { mockExamResults: mergeMockExamResults(list, []) });
+  }).catch((e) => console.warn("Không cắt bớt được kết quả thi thử:", e));
+}
 
-  // Không còn tự tải lại trang nữa: các trang giờ đợi tín hiệu "ready" (xem
-  // markReady ở onAuthStateChanged) rồi mới render LẦN ĐẦU, nên không cần
-  // render-sai-rồi-tải-lại-để-sửa như trước (vừa thừa vừa gây nhấp nháy).
-  // Vẫn tính changedReasons để hiện trong debug panel, hữu ích khi chẩn đoán.
-  const changedReasons = [];
-  if (stableStringify(after.known) !== stableStringify(before.known)) changedReasons.push("known");
-  if (stableStringify(after.streak) !== stableStringify(before.streak)) changedReasons.push("streak");
-  if (stableStringify(roundStudyTime(after.studyTime)) !== stableStringify(roundStudyTime(before.studyTime || {}))) changedReasons.push("studyTime");
-  if (stableStringify(after.examGoal) !== stableStringify(before.examGoal || null)) changedReasons.push("examGoal");
-  if (stableStringify(after.mockExamResults) !== stableStringify(before.mockExamResults || [])) changedReasons.push("mockExamResults");
-  debugInfo.changedReasons = changedReasons;
-  console.log("[hsk-sync]", debugInfo);
+// Gửi nốt thay đổi đang chờ rồi mới đăng xuất.
+async function logout() {
+  const saved = await Promise.race([pushNow(), new Promise((r) => setTimeout(() => r(false), 4000))]);
+  if (!saved && !confirm("Một số thay đổi chưa lưu được lên tài khoản (mạng yếu). Đăng xuất bây giờ sẽ mất phần đó. Vẫn đăng xuất?")) return;
+  syncedUid = null;
+  resetSyncBaselines();
+  signOut(auth);
 }
 
 // profile.html luôn ở thư mục gốc; các trang bài học nằm trong thư mục con
@@ -725,8 +701,7 @@ function renderAuthUI(user) {
         dropdown.classList.toggle("show");
       });
       dropdown.querySelector(".auth-dropdown-logout").addEventListener("click", () => {
-        resetSyncBaselines();
-        signOut(auth);
+        logout();
       });
       dropdown.querySelectorAll("[data-theme-opt]").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -776,6 +751,7 @@ function markReady() {
 
 onAuthStateChanged(auth, (user) => {
   currentUser = user;
+  if (!user || syncedUid !== user.uid) syncedUid = null;
   renderAuthUI(user);
   window.__hskAuthUser = user;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
@@ -895,7 +871,7 @@ function renderFeedbackCompose() {
       addDoc(collection(db, "feedback"), {
         text: text.slice(0, 1000),
         uid: currentUser.uid,
-        email: currentUser.email || "",
+        email: maskEmail(currentUser.email), // bình luận công khai: không lưu email thật
         page: location.pathname,
         createdAt: serverTimestamp(),
       }).then(() => {
