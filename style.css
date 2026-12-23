@@ -1004,7 +1004,10 @@ html, body {
 .fc-known::before { content: '●'; margin-right: 4px; font-size: 10px; }
 .fc-unknown { color: #e5484d; }
 .fc-unknown::before { content: '●'; margin-right: 4px; font-size: 10px; }
-.flashcard-stage { perspective: 1200px; position: relative; touch-action: none; }
+.flashcard-stage { perspective: 1200px; position: relative; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+/* Phải đặt cho cả phần tử con: mặt thẻ có overflow riêng nên không chịu touch-action của khung ngoài. */
+.flashcard-stage, .flashcard-stage * { touch-action: none; }
+.fc-ghost { position: fixed; z-index: 1100; pointer-events: none; }
 .flashcard-stage.dragging { transition: none; }
 .flashcard {
   position: relative; width: 100%; height: 440px; cursor: pointer;

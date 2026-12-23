@@ -2203,7 +2203,11 @@ function closeFlashcardModal() {
 
 function showFlashcard() {
   const card = document.getElementById('flashcard');
+  // Về mặt trước ngay, không xoay: nếu xoay thì lộ mặt sau (đáp án) của thẻ mới.
+  card.style.transition = 'none';
   card.classList.remove('flipped');
+  void card.offsetWidth;
+  card.style.transition = '';
   const stage = document.getElementById('flashcardStage');
   stage.classList.remove('dragging');
   stage.style.transition = '';
@@ -2259,6 +2263,7 @@ function showFlashcard() {
     front.innerHTML = `<div class="fc-vn">${v.vn}</div><div class="fc-hint">Chạm để lật thẻ</div>`;
     back.innerHTML = `<div class="fc-hanzi hanzi">${v.hanzi}</div><div class="fc-pinyin">${v.pinyin}</div><div class="fc-pos">${v.pos || ''}</div>${examplesHtml}`;
   }
+  front.scrollTop = back.scrollTop = 0;
   attachVocabRowEvents(back);
 }
 
@@ -2323,116 +2328,136 @@ async function fcGoNext() {
   showFlashcard();
 }
 
-/* Swipe right = "Đã thuộc" (correct), swipe left = "Chưa thuộc" (incorrect).
-   Drag is applied to the stage wrapper (translateX + rotate) so it never
-   fights with the card's own rotateY flip transform.
+/* Vuốt phải = "Đã thuộc", vuốt trái = "Chưa thuộc". Kéo cả khung ngoài (stage)
+   nên không đụng phép lật rotateY của thẻ.
 
-   The stage uses touch-action:none (set in CSS, permanently — toggling it
-   from inside a pointerdown handler is too late on real phones: the
-   browser's touch/pan decision for a gesture is made before JS runs, so a
-   touch-action change made after the gesture has started doesn't apply to
-   it). With no native panning on the stage at all, every drag — horizontal
-   or not — reaches us as pointermove and never leaks to whatever scrollable
-   element the browser would otherwise hand it to (including the page behind
-   the modal). Because that also disables the browser's own vertical
-   scrolling of long back-side content, we scroll it manually here when a
-   drag turns out to be vertical-dominant. */
+   Trình duyệt không được tự cuộn ở đây, nếu không nó giành cử chỉ và bắn
+   pointercancel giữa chừng. touch-action phải đặt trên MỌI phần tử trong stage
+   (xem style.css): mặt thẻ là vùng cuộn riêng nên không chịu touch-action của
+   phần tử cha. Vì vậy nội dung dài ở mặt sau được cuộn bằng tay bên dưới. */
+
+/* Thẻ vừa vuốt bay đi là một BẢN SAO; thẻ mới vào chỗ ngay nên vuốt liền tay
+   không bị chạm trượt và không bao giờ có hai lượt chuyển thẻ chồng nhau. */
+function fcThrowGhost(stage, dir) {
+  const r = stage.parentElement.getBoundingClientRect();
+  const ghost = stage.cloneNode(true);
+  ghost.removeAttribute('id');
+  ghost.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
+  ghost.setAttribute('aria-hidden', 'true');
+  ghost.classList.add('fc-ghost');
+  Object.assign(ghost.style, { left: `${r.left + stage.offsetLeft - stage.parentElement.offsetLeft}px`,
+    top: `${r.top + stage.offsetTop - stage.parentElement.offsetTop}px`, width: `${stage.offsetWidth}px` });
+  document.body.appendChild(ghost);
+  const from = ghost.style.transform || 'none';
+  const done = () => ghost.remove();
+  ghost.animate([{ transform: from, opacity: 1 }, { transform: `translateX(${dir * 700}px) rotate(${dir * 26}deg)`, opacity: 0 }],
+    { duration: 260, easing: 'ease-out', fill: 'forwards' }).finished.then(done, done);
+}
+
 function setupFlashcardSwipe() {
   const stage = document.getElementById('flashcardStage');
   const card = document.getElementById('flashcard');
   const hintYes = document.getElementById('fcSwipeYes');
   const hintNo = document.getElementById('fcSwipeNo');
-  const THRESHOLD = 90;
-  let dragging = false;
-  let moved = false;
-  let mode = null; // 'swipe' | 'scroll', decided once movement is clear
-  let startX = 0;
-  let lastY = 0;
-  let pointerId = null;
+  const SLOP = 10;         // ngón tay rung dưới mức này vẫn là chạm
+  const FLICK_DIST = 28;   // búng nhanh thì chỉ cần đi chừng này
+  const FLICK_SPEED = 0.35; // px/ms
+  let drag = null;
+  let glide = 0;
+  let blockClickUntil = 0;
 
-  function setHints(dx) {
-    const progress = Math.min(Math.abs(dx) / THRESHOLD, 1);
-    hintYes.style.opacity = dx > 0 ? progress : 0;
-    hintNo.style.opacity = dx < 0 ? progress : 0;
+  const threshold = () => Math.min(90, stage.offsetWidth * 0.25);
+  const face = () => document.getElementById(card.classList.contains('flipped') ? 'fcBack' : 'fcFront');
+  // Tốc độ trong 100ms cuối; giữ yên ngón rồi mới nhả thì coi như bằng 0.
+  function speed(axis, now) {
+    const pts = drag.trail.filter(p => now - p.t <= 100);
+    if (pts.length < 2) return 0;
+    const first = pts[0], last = pts[pts.length - 1];
+    return (last[axis] - first[axis]) / Math.max(now - first.t, 8);
   }
-  function resetStage() {
-    dragging = false;
+  function settle() {
     stage.classList.remove('dragging');
-    stage.style.transition = '';
+    stage.style.transition = 'transform .25s ease';
     stage.style.transform = '';
     hintYes.style.opacity = 0;
     hintNo.style.opacity = 0;
   }
 
   stage.addEventListener('pointerdown', e => {
+    if (!e.isPrimary || e.button !== 0) return; // bỏ qua ngón thứ hai
+    cancelAnimationFrame(glide);
+    const onButton = !!e.target.closest('button, a');
     if (fcIndex >= fcDeck.length) return;
-    if (e.target.closest('button, a, audio, input, .toggle-chip')) return;
-    dragging = true;
-    moved = false;
-    mode = null;
-    startX = e.clientX;
-    lastY = e.clientY;
-    pointerId = e.pointerId;
-    stage.setPointerCapture(pointerId);
-    stage.classList.add('dragging');
+    if (e.target.closest('audio, input')) return;
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, lastY: e.clientY, mode: null, onButton,
+      trail: [{ x: e.clientX, y: e.clientY, t: e.timeStamp }] };
+    // Bắt đầu trên nút: chỉ giành con trỏ khi đã rõ là vuốt, để chạm nút vẫn ăn.
+    if (!onButton) stage.setPointerCapture(e.pointerId);
   });
 
   stage.addEventListener('pointermove', e => {
-    if (!dragging || e.pointerId !== pointerId) return;
-    const dx = e.clientX - startX;
-    const dyStep = e.clientY - lastY;
-    lastY = e.clientY;
-    if (!mode) {
-      if (Math.abs(dx) > 5 || Math.abs(dyStep) > 5) {
-        moved = true;
-        mode = Math.abs(dx) > Math.abs(dyStep) ? 'swipe' : 'scroll';
-        if (mode === 'scroll') stage.classList.remove('dragging');
-      }
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    drag.trail.push({ x: e.clientX, y: e.clientY, t: e.timeStamp });
+    if (drag.trail.length > 30) drag.trail.shift();
+    if (!drag.mode) {
+      if (Math.hypot(dx, dy) < SLOP) return;
+      // Đo từ điểm chạm đầu; thẻ không có gì để cuộn thì dễ dãi hơn với vuốt chéo.
+      const f = face(), canScroll = f.scrollHeight > f.clientHeight + 1;
+      drag.mode = Math.abs(dx) > Math.abs(dy) * (canScroll ? 0.9 : 0.6) ? 'swipe' : 'scroll';
+      if (drag.onButton) stage.setPointerCapture(e.pointerId);
+      if (drag.mode === 'swipe') { stage.style.transition = ''; stage.classList.add('dragging'); }
     }
-    if (mode === 'scroll') {
-      const face = card.classList.contains('flipped')
-        ? document.getElementById('fcBack') : document.getElementById('fcFront');
-      face.scrollTop -= dyStep;
+    if (drag.mode === 'scroll') {
+      face().scrollTop -= e.clientY - drag.lastY;
+      drag.lastY = e.clientY;
       return;
     }
     stage.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
-    setHints(dx);
+    const progress = Math.min(Math.abs(dx) / threshold(), 1);
+    hintYes.style.opacity = dx > 0 ? progress : 0;
+    hintNo.style.opacity = dx < 0 ? progress : 0;
   });
 
-  function onRelease(e) {
-    if (!dragging || e.pointerId !== pointerId) return;
-    dragging = false;
-    if (mode === 'scroll') return;
-    const dx = e.clientX - startX;
-    if (Math.abs(dx) > THRESHOLD) {
-      const correct = dx > 0;
-      const dir = correct ? 1 : -1;
-      stage.classList.remove('dragging');
-      stage.style.transition = 'transform .3s ease, opacity .3s ease';
-      stage.style.transform = `translateX(${dir * 700}px) rotate(${dir * 26}deg)`;
-      stage.style.opacity = '0';
-      setTimeout(() => {
-        stage.style.transition = '';
-        stage.style.transform = '';
-        stage.style.opacity = '';
-        hintYes.style.opacity = 0;
-        hintNo.style.opacity = 0;
-        fcNext(correct);
-      }, 260);
-    } else if (moved) {
-      stage.classList.remove('dragging');
-      stage.style.transition = 'transform .25s ease';
-      stage.style.transform = '';
-      hintYes.style.opacity = 0;
-      hintNo.style.opacity = 0;
-      setTimeout(() => { stage.style.transition = ''; }, 260);
-    } else {
-      resetStage();
-      card.classList.toggle('flipped');
+  stage.addEventListener('pointerup', e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const { mode, onButton } = drag;
+    const dx = e.clientX - drag.x, vx = speed('x', e.timeStamp), vy = speed('y', e.timeStamp);
+    drag = null;
+    if (!mode) {
+      if (!onButton) card.classList.toggle('flipped');
+      return;
     }
-  }
-  stage.addEventListener('pointerup', onRelease);
-  stage.addEventListener('pointercancel', resetStage);
+    blockClickUntil = performance.now() + 80; // vuốt từ nút loa không được tính là bấm loa
+    if (mode === 'scroll') {
+      const f = face();
+      let v = vy, last = performance.now();
+      const step = now => {
+        f.scrollTop -= v * (now - last);
+        v *= Math.pow(0.996, now - last);
+        last = now;
+        if (Math.abs(v) > 0.03) glide = requestAnimationFrame(step);
+      };
+      if (Math.abs(v) > 0.1) glide = requestAnimationFrame(step);
+      return;
+    }
+    const dir = Math.sign(dx), along = vx * dir;
+    const flick = Math.abs(dx) > FLICK_DIST && along > FLICK_SPEED;
+    const far = Math.abs(dx) > threshold() && along > -FLICK_SPEED; // đang búng ngược về thì là đổi ý
+    if (!flick && !far) { settle(); return; }
+    fcThrowGhost(stage, dir);
+    fcNext(dir > 0); // showFlashcard() đưa stage về giữa
+  });
+  stage.addEventListener('pointercancel', e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    drag = null;
+    settle();
+  });
+  stage.addEventListener('click', e => {
+    if (performance.now() < blockClickUntil) { e.stopPropagation(); e.preventDefault(); }
+  }, true);
+  // Dự phòng cho trình duyệt cũ/trong ứng dụng không theo touch-action.
+  stage.addEventListener('touchmove', e => { if (drag && e.cancelable) e.preventDefault(); }, { passive: false });
 }
 
 /* ===== Stroke order / handwriting practice (HanziWriter) ===== */
