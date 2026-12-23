@@ -241,14 +241,10 @@ function requireLoginToDownload(e) {
 }
 
 /* ===== Home ===== */
-/* Băng giới thiệu ở trang chủ cấp độ: lời chào, trò chơi và tính năng nổi bật. */
+/* Băng giới thiệu ở trang chủ cấp độ: trò chơi và tính năng nổi bật. */
 function homeSlides() {
   const first = LESSONS[0] ? LESSONS[0].id : 1;
   return [
-    {
-      title: '欢迎 · Chào mừng bạn!', cta: 'Vào bài đầu tiên', href: `#/lesson/${first}/vocab`, mark: '学',
-      text: `Ôn tập từ vựng, ngữ pháp và bài khóa của giáo trình ${APP_CONFIG.bookLabelHtml} (chuẩn 3.0, bản tiếng Việt), đầy đủ ${LESSONS.length} bài.`,
-    },
     ...Object.entries(GAMES).map(([id, g]) => ({ kicker: 'Trò chơi 3D', title: g.title, text: g.desc, cta: 'Chơi ngay', href: `#/games/${id}`, image: gameCover(g) })),
     {
       kicker: 'Luyện thi', title: 'Đề thi thử chính thức', text: 'Đề mẫu của CTI, có file nghe, tính giờ và chấm điểm ngay trên web.', cta: 'Làm thử', href: '#/mock-exam',
@@ -281,10 +277,9 @@ function homeSlidesHtml() {
         ${slides.map((s, i) => `
           <div class="promo-slide${s.image ? ' has-image' : ''}" role="group" aria-label="${i + 1} trên ${slides.length}">
             ${s.image ? `<img src="${s.image}" alt="" draggable="false">` : ''}
-            ${s.mark ? `<span class="promo-mark hanzi" aria-hidden="true">${s.mark}</span>` : ''}
             <div class="promo-text">
               ${s.kicker ? `<div class="promo-kicker">${s.kicker}</div>` : ''}
-              ${i ? `<h2>${s.title}</h2>` : `<h1>${s.title}</h1>`}
+              <h2>${s.title}</h2>
               <p>${s.text}</p>
               ${s.action ? `<button type="button" class="promo-cta" data-action="${s.action}">${s.cta}</button>` : `<a class="promo-cta" href="${s.href}">${s.cta}</a>`}
             </div>
@@ -360,46 +355,94 @@ function startHomeSlides(root) {
   stage.addEventListener('touchcancel', () => { held = false; }, { passive: true });
 }
 
+/* Số từ đã thuộc của từng bài, lấy từ knownMap (khóa dạng "bài__thứ tự__chữ") nên đồng bộ theo tài khoản. */
+function knownByLesson() {
+  const n = {};
+  Object.keys(knownMap).forEach(k => { const id = parseInt(k, 10); n[id] = (n[id] || 0) + 1; });
+  return n;
+}
+/* Bài nên học tiếp: bài xa nhất đã có từ thuộc, xong bài đó thì sang bài sau. */
+function nextLesson(known) {
+  const at = LESSONS.reduce((m, l, i) => (known[l.id] ? i : m), -1);
+  if (at < 0) return LESSONS[0];
+  return known[LESSONS[at].id] >= LESSONS[at].vocabCount ? LESSONS[at + 1] || LESSONS[at] : LESSONS[at];
+}
+const levelDir = () => location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p));
+// Cảnh đại diện từng bài (số thứ tự bài khóa), chọn sao cho các bài gần nhau khác bối cảnh.
+const LESSON_SCENES = { hsk1: '011010201012100', hsk2: '010011100200200', hsk3: '001001002000100000', hsk4: '0000010000', 'hsk4-2': '0000000000' };
+const lessonScene = (l) => `../assets/people/posters/${levelDir()}-${l.id}-${LESSON_SCENES[levelDir()][LESSONS.indexOf(l)] || 0}.webp${GAME_ASSET_VERSION}`;
+const DOWNLOAD_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M4 16.5h16V20a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" opacity="0.35"/><path d="M10.9 3h2.2v8.2h3.4L12 16.6l-4.5-5.4h3.4Z"/></svg>';
+
 function renderHome(main) {
-  const totalVocab = totalVocabCount();
-  const totalGrammar = totalGrammarCount();
-  const totalTexts = totalTextsCount();
+  const known = knownByLesson(), next = nextLesson(known), started = Object.keys(known).length > 0;
+  const total = totalVocabCount(), learned = knownCount(), left = next.vocabCount - (known[next.id] || 0);
+  const pct = (l) => Math.min(100, Math.round((known[l.id] || 0) / l.vocabCount * 100));
+  const tools = [
+    ['#/flashcard', CARDS_ICON_SVG, 'Flashcard', 'Lật thẻ ôn từ'],
+    ['#/games', GAME_ICON_SVG, 'Trò chơi', 'Vừa chơi vừa nhớ từ'],
+    ['#/mock-exam', EXAM_ICON_SVG, 'Thi thử', 'Đề mẫu chính thức'],
+    ['#/vocab-all', BOOK_ICON_SVG, 'Vở tập viết', 'In ra để luyện chữ'],
+  ];
+  const lessonCard = (l) => `
+    <a class="lesson-card${l === next ? ' is-next' : ''}" href="#/lesson/${l.id}/vocab">
+      <img src="${lessonScene(l)}" alt="" loading="lazy" onerror="this.remove()">
+      <div class="lc-body">
+        <div class="lc-no">Bài ${l.id}</div>
+        <div class="lc-cn hanzi">${l.title_cn}</div>
+        <div class="lc-vn">${l.title_vn}</div>
+        <div class="lc-prog${pct(l) === 100 ? ' done' : ''}">
+          <span class="lc-bar"><i style="width:${pct(l)}%"></i></span>
+          <span>${pct(l) === 100 ? `${CHECK_ICON_SVG} Thuộc hết ${l.vocabCount} từ` : `${known[l.id] || 0}/${l.vocabCount} từ`}</span>
+        </div>
+      </div>
+    </a>`;
+  const PROMO_AFTER = 6; // băng giới thiệu nằm giữa danh sách, không đẩy bài học xuống dưới
   main.innerHTML = `
-    <div class="main-inner">
-      ${homeSlidesHtml()}
-      <div class="stat-grid">
-        <div class="stat-card"><div class="num">${LESSONS.length}</div><div class="label">Bài học</div></div>
-        <div class="stat-card"><div class="num">${totalVocab}</div><div class="label">Từ vựng</div></div>
-        <div class="stat-card"><div class="num">${totalGrammar}</div><div class="label">Điểm ngữ pháp</div></div>
-        <div class="stat-card"><div class="num">${totalTexts}</div><div class="label">Bài khóa</div></div>
-        <div class="stat-card"><div class="num" id="homeKnownCount">${knownCount()}</div><div class="label">Từ đã thuộc</div></div>
-      </div>
-      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 10px;">
-        <a href="#/games"><button class="btn btn-ghost">Trò chơi</button></a>
-        <a href="#/flashcard"><button class="btn btn-ghost">Bắt đầu Flashcard</button></a>
-        <a href="#/mock-exam"><button class="btn btn-ghost">Thi thử</button></a>
-        ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener" onclick="return requireLoginToDownload(event)"><button class="btn btn-ghost">Tải giáo trình</button></a>` : ''}
-      </div>
+    <div class="main-inner level-home">
+      <section class="resume">
+        <div class="resume-text">
+          <p class="resume-where">${!started ? `Bắt đầu bài ${next.id}` : left > 0 ? `Học tiếp bài ${next.id}` : 'Bạn đã học tới bài cuối'}</p>
+          <h1 class="hanzi">${next.title_cn}</h1>
+          <p class="resume-vn">${next.title_vn}</p>
+          <a class="resume-cta" href="#/lesson/${next.id}/vocab">${!started ? 'Vào bài đầu tiên' : left > 0 ? `Học ${left} từ còn lại` : `Ôn lại bài ${next.id}`}</a>
+          <nav class="resume-parts" aria-label="Các phần của bài ${next.id}">
+            ${next.grammarCount ? `<a href="#/lesson/${next.id}/grammar">Ngữ pháp</a>` : ''}
+            <a href="#/lesson/${next.id}/texts">Hội thoại 3D</a>
+            <a href="#/lesson/${next.id}/quiz">Quiz</a>
+          </nav>
+        </div>
+        <img class="resume-scene" src="${lessonScene(next)}" alt="Cảnh hội thoại bài ${next.id}" onerror="this.remove()">
+      </section>
 
-      <div class="section-title">Danh sách bài học</div>
+      <section class="level-prog" aria-label="Tiến độ ${APP_CONFIG.level}">
+        <div class="level-prog-head"><p><strong id="homeKnownCount">${learned}</strong> / ${total} từ đã thuộc</p>
+          <p class="level-size">${LESSONS.length} bài, ${totalGrammarCount()} điểm ngữ pháp, ${totalTextsCount()} bài khóa</p></div>
+        <div class="level-track">${LESSONS.map(l => `<a href="#/lesson/${l.id}/vocab" style="flex-grow:${l.vocabCount}" class="${l === next ? 'on' : ''}" title="Bài ${l.id}: ${known[l.id] || 0}/${l.vocabCount} từ" aria-label="Bài ${l.id}, thuộc ${known[l.id] || 0} trên ${l.vocabCount} từ"><span><i style="width:${pct(l)}%"></i></span><b>${l.id}</b></a>`).join('')}</div>
+      </section>
+
+      <nav class="tool-row" aria-label="Luyện tập">
+        ${tools.map(([href, icon, name, desc]) => `<a href="${href}">${icon}<span><strong>${name}</strong><small>${desc}</small></span></a>`).join('')}
+      </nav>
+
+      <div class="list-head">
+        <h2>Bài học</h2>
+        ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener" onclick="return requireLoginToDownload(event)">${DOWNLOAD_ICON_SVG} Tải giáo trình PDF</a>` : ''}
+      </div>
       <div class="lesson-grid">
-        ${LESSONS.map(l => `
-          <a class="lesson-card" href="#/lesson/${l.id}/vocab">
-            <span class="tag">Bài ${l.id}</span>
-            <div class="lc-cn hanzi">${l.title_cn}</div>
-            <div class="lc-vn">${l.title_vn}</div>
-            <div class="lc-meta">${l.vocabCount} từ vựng · ${l.grammarCount} ngữ pháp · ${l.textsCount} bài khóa</div>
-          </a>
-        `).join('')}
+        ${LESSONS.slice(0, PROMO_AFTER).map(lessonCard).join('')}
+        ${homeSlidesHtml()}
+        ${LESSONS.slice(PROMO_AFTER).map(lessonCard).join('')}
       </div>
 
-      <div class="section-title">Chú thích viết tắt từ loại</div>
-      <table class="legend-table">
-        <thead><tr><th>Hán tự</th><th>Tiếng Việt</th><th>Viết tắt</th></tr></thead>
-        <tbody>
-          ${POS_TABLE.map(p => `<tr><td class="hanzi">${p.pos_cn}</td><td>${p.pos_vn}</td><td><strong>${p.abbr}</strong></td></tr>`).join('')}
-        </tbody>
-      </table>
+      <details class="pos-legend">
+        <summary>Chú thích viết tắt từ loại</summary>
+        <table class="legend-table">
+          <thead><tr><th>Hán tự</th><th>Tiếng Việt</th><th>Viết tắt</th></tr></thead>
+          <tbody>
+            ${POS_TABLE.map(p => `<tr><td class="hanzi">${p.pos_cn}</td><td>${p.pos_vn}</td><td><strong>${p.abbr}</strong></td></tr>`).join('')}
+          </tbody>
+        </table>
+      </details>
     </div>
   `;
   startHomeSlides(main.querySelector('.promo'));
