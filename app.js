@@ -11,6 +11,8 @@ const HEADPHONE_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="
 const CROSS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M6.4 4.98 12 10.59l5.6-5.61L19.02 6.4 13.41 12l5.61 5.6-1.42 1.42L12 13.41l-5.6 5.61-1.42-1.42L10.59 12 4.98 6.4Z"/></svg>';
 const CLOCK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><path d="M12 6.5a1 1 0 0 1 1 1V12l3.2 2.1a1 1 0 1 1-1.1 1.67L11.4 13.3A1 1 0 0 1 11 12.5V7.5a1 1 0 0 1 1-1Z"/></svg>';
 const PENCIL_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25Z"/><path d="M20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"/></svg>';
+const GAME_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M6.5 6h11a4.5 4.5 0 0 1 4.44 5.26l-.9 5.3a3 3 0 0 1-5.39 1.2L14.4 16H9.6l-1.25 1.76a3 3 0 0 1-5.39-1.2l-.9-5.3A4.5 4.5 0 0 1 6.5 6Z" opacity="0.35"/><path d="M7 9.5h1.6v1.6H10v1.6H8.6V14H7v-1.3H5.4v-1.6H7Z"/><circle cx="16" cy="10.2" r="1.1"/><circle cx="18.2" cy="12.4" r="1.1"/></svg>';
+const HEART_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-6.7-4.2-9.3-8.3C1 10 1.7 6.6 4.6 5.1c2.4-1.3 5-0.4 6.4 1.6l1 1.4 1-1.4c1.4-2 4-2.9 6.4-1.6 2.9 1.5 3.6 4.9 1.9 7.6C18.7 16.8 12 21 12 21Z"/></svg>';
 
 // Lịch sử các lần làm bài thi thử trực tiếp — khi đồng bộ, firebase-sync.js
 // CHỈ ĐẨY LÊN đúng các lần mới (không ghi đè toàn bộ, để không mất lượt thi
@@ -194,6 +196,8 @@ async function route() {
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
   if (parts[0] === 'mock-exam' && parts[1] === 'live') { renderMockExamLive(main); highlightNav('mock-exam'); return; }
   if (parts[0] === 'mock-exam') { renderMockExam(main); highlightNav('mock-exam'); return; }
+  if (parts[0] === 'games' && parts[1] === 'word-drop') { renderWordDropSetup(main); highlightNav('games'); return; }
+  if (parts[0] === 'games') { renderGamesHub(main); highlightNav('games'); return; }
   renderHome(main); highlightNav('home');
 }
 window.addEventListener('hashchange', route);
@@ -213,7 +217,7 @@ function buildSidebar() {
       <span class="ltitle">${l.title_vn}</span>
     </a>
   `).join('');
-  const NAV_ICONS = { home: HOME_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG };
+  const NAV_ICONS = { home: HOME_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG, games: GAME_ICON_SVG };
   document.querySelectorAll('.nav-item').forEach(el => {
     const r = el.getAttribute('data-route');
     if (r) el.setAttribute('data-nav', r);
@@ -1678,6 +1682,245 @@ function ensureAiChatWidget() {
   input.addEventListener('keydown', e => {
     if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
   });
+}
+
+/* ===== Trò chơi từ vựng ===== */
+function renderGamesHub(main) {
+  main.innerHTML = `
+    <div class="main-inner">
+      <div class="section-title">${GAME_ICON_SVG} Trò chơi từ vựng</div>
+      <p class="page-desc">Ôn từ vựng qua các trò chơi nhanh — có điểm số, mạng sống và animation.</p>
+      <div class="games-grid">
+        <a href="#/games/word-drop" class="game-card">
+          <div class="game-card-icon">🍂</div>
+          <div class="game-card-title">Rơi chữ</div>
+          <div class="game-card-desc">Chọn đúng nghĩa trước khi chữ Hán rơi chạm đáy.</div>
+        </a>
+        <div class="game-card game-card-soon">
+          <div class="game-card-icon">🏃</div>
+          <div class="game-card-title">Đường đua từ vựng</div>
+          <div class="game-card-desc">Chạy và chọn đúng nhánh theo nghĩa của từ.</div>
+          <div class="game-card-badge">Sắp ra mắt</div>
+        </div>
+        <div class="game-card game-card-soon">
+          <div class="game-card-icon">🎯</div>
+          <div class="game-card-title">Bắn chữ</div>
+          <div class="game-card-desc">Bắn trúng đúng từ theo nghĩa yêu cầu trước khi chúng bay qua.</div>
+          <div class="game-card-badge">Sắp ra mắt</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+/* ----- Rơi chữ (Word Drop) ----- */
+function renderWordDropSetup(main) {
+  main.innerHTML = `
+    <div class="main-inner">
+      <div class="section-title">${GAME_ICON_SVG} Rơi chữ</div>
+      <p class="page-desc">Hán tự rơi dần xuống — bấm đúng nghĩa trước khi nó chạm đáy. Sai hoặc để rơi hết 3 lần là thua.</p>
+      <div class="fc-setup">
+        <label>Phạm vi từ vựng</label>
+        <select id="wdScope">
+          <option value="all">Toàn bộ ${LESSONS.length} bài (${totalVocabCount()} từ)</option>
+          <option value="unknown">Chỉ từ chưa thuộc (${totalVocabCount() - knownCount()} từ)</option>
+          ${LESSONS.map(l => `<option value="lesson-${l.id}">Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}
+        </select>
+        <label>Độ khó (tốc độ rơi)</label>
+        <div class="radio-group" id="wdDiffGroup">
+          <div class="radio-chip" data-diff="easy">Dễ</div>
+          <div class="radio-chip active" data-diff="normal">Vừa</div>
+          <div class="radio-chip" data-diff="hard">Khó</div>
+        </div>
+        <div style="margin-top:20px;">
+          <button class="btn btn-primary" id="wdStart">Bắt đầu chơi</button>
+        </div>
+      </div>
+    </div>
+  `;
+  let wdDiff = 'normal';
+  document.querySelectorAll('#wdDiffGroup .radio-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('#wdDiffGroup .radio-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      wdDiff = chip.getAttribute('data-diff');
+    });
+  });
+  document.getElementById('wdStart').addEventListener('click', async () => {
+    const scope = document.getElementById('wdScope').value;
+    const btn = document.getElementById('wdStart');
+    const originalLabel = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Đang tải…';
+    try {
+      if (scope === 'all' || scope === 'unknown') await ensureAllLessonsLoaded();
+      else await ensureLessonLoaded(parseInt(scope.replace('lesson-', ''), 10));
+    } finally {
+      btn.disabled = false;
+      btn.textContent = originalLabel;
+    }
+    let deck;
+    if (scope === 'all') deck = ALL_VOCAB.slice();
+    else if (scope === 'unknown') deck = ALL_VOCAB.filter(v => !isKnown(v.key));
+    else { const lid = parseInt(scope.replace('lesson-', ''), 10); deck = ALL_VOCAB.filter(v => v.lessonId === lid); }
+    if (deck.length < 4) { alert('Cần ít nhất 4 từ trong phạm vi này để chơi (và để có đủ đáp án nhiễu).'); return; }
+    shuffle(deck);
+    startWordDrop(main, deck, wdDiff);
+  });
+}
+
+function startWordDrop(main, deck, diff) {
+  const baseDuration = diff === 'easy' ? 7200 : diff === 'hard' ? 3600 : 5200;
+  const wrongPoolSource = ALL_VOCAB.length >= 20 ? ALL_VOCAB : deck;
+  let idx = 0;
+  let score = 0;
+  let lives = 3;
+  let roundToken = 0;
+  let rafId = null;
+
+  main.innerHTML = `
+    <div class="main-inner wd-game">
+      <div class="wd-topbar">
+        <button type="button" class="btn btn-ghost wd-quit" id="wdQuit">${CROSS_ICON_SVG} Thoát</button>
+        <div class="wd-score">Điểm: <span id="wdScoreVal">0</span></div>
+        <div class="wd-lives" id="wdLives"></div>
+      </div>
+      <div class="wd-dropzone" id="wdDropzone">
+        <div class="wd-floor"></div>
+      </div>
+      <div class="wd-answers" id="wdAnswers"></div>
+    </div>
+  `;
+  document.getElementById('wdQuit').addEventListener('click', () => {
+    cancelAnimationFrame(rafId);
+    location.hash = '#/games';
+  });
+
+  function renderLives() {
+    const livesEl = document.getElementById('wdLives');
+    if (!livesEl) return;
+    livesEl.innerHTML = Array.from({ length: 3 }).map((_, i) =>
+      `<span class="wd-heart${i < lives ? '' : ' wd-heart-lost'}">${HEART_ICON_SVG}</span>`
+    ).join('');
+  }
+  renderLives();
+
+  function pickChoices(correct) {
+    const seen = new Set([correct.vn]);
+    const wrongs = [];
+    const pool = wrongPoolSource.slice();
+    shuffle(pool);
+    for (const w of pool) {
+      if (wrongs.length >= 3) break;
+      if (seen.has(w.vn)) continue;
+      seen.add(w.vn);
+      wrongs.push(w.vn);
+    }
+    const choices = [correct.vn, ...wrongs];
+    shuffle(choices);
+    return choices;
+  }
+
+  function nextRound() {
+    if (idx >= deck.length) { endWordDrop(true); return; }
+    const word = deck[idx++];
+    roundToken++;
+    const myToken = roundToken;
+    const choices = pickChoices(word);
+
+    const dz = document.getElementById('wdDropzone');
+    if (!dz) return;
+    dz.querySelectorAll('.wd-falling').forEach(el => el.remove());
+    const el = document.createElement('div');
+    el.className = 'wd-falling';
+    el.innerHTML = `<div class="wd-hanzi">${word.hanzi}</div><div class="wd-pinyin">${word.pinyin || ''}</div>`;
+    dz.appendChild(el);
+
+    const answersEl = document.getElementById('wdAnswers');
+    answersEl.innerHTML = choices.map((c, i) =>
+      `<button type="button" class="wd-answer-btn" data-i="${i}">${c}</button>`
+    ).join('');
+    answersEl.querySelectorAll('.wd-answer-btn').forEach((btn, i) => {
+      btn.addEventListener('click', () => handleAnswer(btn, word, choices[i], myToken, el));
+    });
+
+    const duration = Math.max(2200, baseDuration - Math.floor(score / 5) * 350);
+    const dzHeight = dz.clientHeight;
+    const elHeight = el.offsetHeight || 80;
+    const start = performance.now();
+    function step(now) {
+      if (myToken !== roundToken) return;
+      const p = Math.min(1, (now - start) / duration);
+      el.style.top = (p * (dzHeight - elHeight)) + 'px';
+      if (p >= 1) { handleMiss(word, myToken, el); return; }
+      rafId = requestAnimationFrame(step);
+    }
+    rafId = requestAnimationFrame(step);
+  }
+
+  function revealCorrect(word) {
+    document.querySelectorAll('.wd-answer-btn').forEach(b => {
+      b.disabled = true;
+      if (b.textContent === word.vn) b.classList.add('wd-answer-correct');
+    });
+  }
+
+  function handleAnswer(btn, word, chosen, myToken, el) {
+    if (myToken !== roundToken) return;
+    roundToken++;
+    const correct = chosen === word.vn;
+    if (correct) {
+      document.querySelectorAll('.wd-answer-btn').forEach(b => { b.disabled = true; });
+      btn.classList.add('wd-answer-correct');
+      el.classList.add('wd-falling-correct');
+      score++;
+      const scoreEl = document.getElementById('wdScoreVal');
+      if (scoreEl) scoreEl.textContent = score;
+    } else {
+      btn.classList.add('wd-answer-wrong');
+      revealCorrect(word);
+      el.classList.add('wd-falling-wrong');
+      lives--;
+      renderLives();
+    }
+    setTimeout(() => { lives <= 0 ? endWordDrop(false) : nextRound(); }, 700);
+  }
+
+  function handleMiss(word, myToken, el) {
+    if (myToken !== roundToken) return;
+    roundToken++;
+    el.classList.add('wd-falling-wrong');
+    revealCorrect(word);
+    lives--;
+    renderLives();
+    setTimeout(() => { lives <= 0 ? endWordDrop(false) : nextRound(); }, 600);
+  }
+
+  function endWordDrop(cleared) {
+    cancelAnimationFrame(rafId);
+    const total = idx;
+    const pct = total ? Math.round((score / total) * 100) : 0;
+    main.innerHTML = `
+      <div class="main-inner">
+        <div class="wd-end">
+          <div class="wd-end-icon">${cleared ? '🏆' : '💥'}</div>
+          <div class="wd-end-title">${cleared ? 'Hoàn thành!' : 'Hết mạng!'}</div>
+          <div class="wd-end-score">${score}/${total} câu đúng (${pct}%)</div>
+          <div class="wd-end-actions">
+            <button type="button" class="btn btn-ghost" id="wdRetryBtn">↻ Chơi lại</button>
+            <button type="button" class="btn btn-primary" id="wdBackBtn">Danh sách trò chơi</button>
+          </div>
+        </div>
+      </div>
+    `;
+    document.getElementById('wdRetryBtn').addEventListener('click', () => {
+      shuffle(deck);
+      startWordDrop(main, deck, diff);
+    });
+    document.getElementById('wdBackBtn').addEventListener('click', () => { location.hash = '#/games'; });
+  }
+
+  nextRound();
 }
 
 /* ===== Flashcard ===== */
