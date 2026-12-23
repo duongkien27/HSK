@@ -3,7 +3,6 @@ const SPEAKER_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="ic
 const HOME_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M12 2 3 10.5 5.5 10.5 5.5 21 18.5 21 18.5 10.5 21 10.5Z"/></svg>';
 const BOOK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M2 5 11 3 11 19 2 21Z"/><path d="M22 5 13 3 13 19 22 21Z"/></svg>';
 const CARDS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><rect x="7" y="2" width="13" height="9" rx="1.8" opacity="0.4"/><rect x="4" y="7" width="13" height="9" rx="1.8"/></svg>';
-const SWITCH_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M7 6.5h11.19l-2.6-2.6L17 2.5l4.5 4.5L17 11.5l-1.41-1.41 2.6-2.59H7Z"/><path d="M17 17.5H5.81l2.6 2.6L7 21.5l-4.5-4.5L7 12.5l1.41 1.41-2.6 2.59H17Z"/></svg>';
 const CHECK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M9.55 17.65 4.4 12.5l1.65-1.65 3.5 3.5 8.4-8.4 1.65 1.65Z"/></svg>';
 const STAR_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" class="icon-ui" aria-hidden="true"><path d="M12,3 L13.6,9.1 L20.56,9.22 L15.42,13.11 L17.29,19.28 L12,15.6 L6.71,19.28 L8.58,13.11 L3.44,9.22 L10.4,9.1 Z"/></svg>';
 const EXAM_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" opacity="0.35"/><path d="M9 12h6v1.6H9zM9 15.4h6V17H9zM9 8.6h3v1.6H9z"/></svg>';
@@ -106,6 +105,7 @@ function toggleKnown(key) {
   if (knownMap[key]) delete knownMap[key];
   else knownMap[key] = true;
   localStorage.setItem(KNOWN_KEY, JSON.stringify(knownMap));
+  paintLessonProgress();
 }
 function knownCount() { return Object.keys(knownMap).length; }
 
@@ -214,7 +214,7 @@ function buildSidebar() {
   const list = document.getElementById('lessonList');
   list.innerHTML = LESSONS.map(l => `
     <a href="#/lesson/${l.id}/vocab" class="lesson-item" data-nav="lesson-${l.id}">
-      <span class="lid">${l.id}</span>
+      <span class="lid"><b>${l.id}</b></span>
       <span class="ltitle">${l.title_vn}</span>
     </a>
   `).join('');
@@ -224,8 +224,43 @@ function buildSidebar() {
     if (r) el.setAttribute('data-nav', r);
     if (r && NAV_ICONS[r]) el.innerHTML = `${NAV_ICONS[r]} ${el.textContent.trim()}`;
   });
-  const switchLink = document.getElementById('levelSwitchLink');
-  if (switchLink) switchLink.innerHTML = `${SWITCH_ICON_SVG} ${switchLink.textContent.trim()}`;
+  paintLessonProgress();
+}
+
+/* Vòng quanh số bài đầy dần theo số từ đã thuộc, thuộc hết thì thành dấu tích. */
+function paintLessonProgress() {
+  const known = knownByLesson(), next = nextLesson(known);
+  LESSONS.forEach(l => {
+    const el = document.querySelector(`[data-nav="lesson-${l.id}"]`);
+    if (!el) return;
+    const n = Math.min(known[l.id] || 0, l.vocabCount), done = n === l.vocabCount;
+    el.classList.toggle('done', done);
+    el.classList.toggle('is-next', l === next);
+    el.title = `Thuộc ${n}/${l.vocabCount} từ`;
+    const lid = el.querySelector('.lid');
+    lid.style.setProperty('--p', n ? Math.max(4, n / l.vocabCount * 100) : 0);
+    lid.innerHTML = done ? `<b>${CHECK_ICON_SVG}</b>` : `<b>${l.id}</b>`;
+  });
+}
+
+/* ===== Nút chọn cấp độ trên thanh đầu trang ===== */
+const LEVELS = [['hsk1', 'HSK1', '#d6372a', 15], ['hsk2', 'HSK2', '#f5a623', 15], ['hsk3', 'HSK3', '#f5821f', 18], ['hsk4', 'HSK4 上', '#7cb342', 10], ['hsk4-2', 'HSK4 下', '#00ab45', 10]];
+function setupLevelPicker() {
+  const btn = document.getElementById('levelPick'), here = levelDir();
+  btn.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2 4.2 6 8.2 10 4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+  const menu = document.createElement('nav');
+  menu.className = 'level-menu';
+  menu.id = 'levelMenu';
+  menu.hidden = true;
+  menu.setAttribute('aria-label', 'Chọn cấp độ');
+  menu.innerHTML = LEVELS.map(([dir, name, color, lessons]) => `<a href="../${dir}/index.html"${dir === here ? ' aria-current="page"' : ''}><i style="background:${color}"></i><span>${name}</span><small>${dir === here ? 'Đang học' : `${lessons} bài`}</small></a>`).join('')
+    + '<a class="level-menu-all" href="../index.html">Trang chọn cấp độ</a>';
+  btn.closest('.topbar').appendChild(menu); // ngoài .topbar-left để không bị overflow:hidden cắt
+  const show = (on) => { menu.hidden = !on; btn.setAttribute('aria-expanded', on); if (on) menu.style.left = `${btn.offsetLeft}px`; };
+  btn.addEventListener('click', () => show(menu.hidden));
+  menu.addEventListener('click', (e) => { const a = e.target.closest('[aria-current]'); if (a) { e.preventDefault(); show(false); } });
+  document.addEventListener('click', (e) => { if (!menu.contains(e.target) && !btn.contains(e.target)) show(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { show(false); btn.focus(); } });
 }
 
 // Chỉ thành viên đã đăng nhập mới tải được PDF giáo trình (tránh chia sẻ
@@ -760,7 +795,8 @@ function attachVocabRowEvents(container) {
   });
   container.querySelectorAll('.vocab-row').forEach(row => {
     row.addEventListener('click', e => {
-      if (e.target.closest('button')) return;
+      // composedPath: icon trong nút sao đã bị thay mới lúc này nên closest('button') không tìm ra nút.
+      if (e.composedPath().some(n => n.tagName === 'BUTTON')) return;
       const v = ALL_VOCAB.find(x => x.key === row.getAttribute('data-key'));
       if (v) openWordModal(v);
     });
@@ -1862,8 +1898,9 @@ function ensureAiChatWidget() {
   fab.type = 'button';
   fab.className = 'ai-chat-fab';
   fab.id = 'aiChatFab';
-  fab.innerHTML = '<span>Hỏi AI</span>';
-  document.body.appendChild(fab);
+  fab.setAttribute('aria-label', 'Hỏi AI');
+  fab.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6.5L7.6 20.7A1 1 0 0 1 6 19.9V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm3 5.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm4 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm4 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Z"/></svg><span>Hỏi AI</span>';
+  document.querySelector('.topbar-right').prepend(fab);
 
   const panel = document.createElement('div');
   panel.className = 'ai-chat-panel';
@@ -2840,6 +2877,8 @@ function closeMobileSidebar() {
 document.addEventListener('DOMContentLoaded', async () => {
   document.title = APP_CONFIG.pageTitle;
   document.querySelector('.brand-badge').textContent = APP_CONFIG.badgeLabel || APP_CONFIG.level;
+
+  setupLevelPicker();
 
   document.getElementById('menuToggle').addEventListener('click', () => {
     document.getElementById('sidebar').classList.toggle('open');

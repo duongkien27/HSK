@@ -159,6 +159,43 @@ html, body {
   .topbar-center { display: none; }
 }
 
+/* Thanh đầu trang nền sáng; hai theme lễ (noel, tet) giữ dải màu của riêng chúng. */
+.topbar { --tb-soft: rgba(255, 255, 255, .18); --tb-soft-on: rgba(255, 255, 255, .32); --tb-strong: #fff; }
+:root:not([data-theme]) .topbar {
+  --tb-soft: var(--orange-light); --tb-soft-on: color-mix(in srgb, var(--orange) 24%, #fff); --tb-strong: color-mix(in srgb, var(--orange-dark) 72%, #000);
+  background: var(--card); color: var(--ink); border-bottom: 1px solid var(--line); box-shadow: none;
+}
+.level-topbar { justify-content: space-between; height: 56px; padding-block: 0; box-sizing: border-box; }
+.level-topbar .topbar-left, .level-topbar .topbar-right { overflow: visible; }
+.topbar .icon-btn, .topbar .auth-login-icon { background: var(--tb-soft); color: var(--tb-strong); border-radius: 10px; }
+.topbar .icon-btn:hover, .topbar .auth-login-icon:hover { background: var(--tb-soft-on); }
+:root:not([data-theme]) .topbar .streak-badge { background: var(--orange-light); color: var(--tb-strong); }
+:root:not([data-theme]) .topbar .auth-avatar { border-color: var(--line); }
+:root:not([data-theme]) .topbar .app-version-badge { color: var(--muted); }
+:root:not([data-theme]) .profile-topbar-back { color: var(--tb-strong); }
+.level-topbar .auth-avatar { width: 34px; height: 34px; }
+.site-name { color: inherit; font-size: 17px; font-weight: 800; text-decoration: none; margin: 0 4px; }
+.level-pick {
+  display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 12px; border: 0; border-radius: 10px;
+  background: var(--tb-soft); color: var(--tb-strong); font: inherit; cursor: pointer; white-space: nowrap;
+}
+.level-pick:hover, .level-pick[aria-expanded="true"] { background: var(--tb-soft-on); }
+.level-pick .brand-badge { padding: 0; background: none; color: inherit; font-size: 14px; letter-spacing: 0; }
+.level-pick svg { transition: transform .15s; } .level-pick[aria-expanded="true"] svg { transform: rotate(180deg); }
+.level-menu {
+  position: absolute; top: calc(100% + 6px); z-index: 50; width: 232px; padding: 6px; box-sizing: border-box; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 32px rgba(40, 30, 20, .16);
+}
+.level-menu a { display: flex; align-items: center; gap: 11px; padding: 11px 12px; border-radius: 9px; color: inherit; font-size: 15px; font-weight: 700; text-decoration: none; }
+.level-menu a:hover, .level-menu a[aria-current] { background: var(--orange-light); }
+.level-menu i { width: 12px; height: 12px; border-radius: 4px; } .level-menu small { margin-left: auto; color: var(--muted); font-size: 12.5px; font-weight: 500; }
+.level-menu .level-menu-all { margin-top: 6px; border-top: 1px solid var(--line); border-radius: 0 0 9px 9px; font-size: 14px; font-weight: 600; }
+.topbar button:focus-visible, .topbar a:focus-visible, .sidebar a:focus-visible { outline: 3px solid var(--orange); outline-offset: 1px; }
+@media (max-width: 560px) {
+  .level-topbar { gap: 8px; padding-inline: 12px; } .level-topbar .topbar-left, .level-topbar .topbar-right { gap: 8px; }
+  .site-name, .ai-chat-fab span { display: none; } .ai-chat-fab { width: 36px; padding: 0; justify-content: center; } .ai-chat-fab svg { width: 20px; height: 20px; }
+}
+
 /* Streak badge */
 .streak-badge {
   display: flex; align-items: center; gap: 5px; flex-shrink: 0;
@@ -235,16 +272,17 @@ html, body {
   cursor: pointer; margin-bottom: 2px; font-weight: 500;
   border: none; background: none; width: 100%; text-align: left;
 }
-.nav-item:hover, .lesson-item:hover { background: var(--orange-light); }
-.nav-item.active, .lesson-item.active { background: var(--orange); color: white; }
+.nav-item:hover, .lesson-item:hover { background: var(--bg); }
+.nav-item.active, .lesson-item.active { background: var(--orange-light); color: color-mix(in srgb, var(--orange-dark) 72%, #000); font-weight: 700; }
+.lesson-item { gap: 11px; padding: 8px 10px; }
 .lesson-item .lid {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 24px; height: 24px; border-radius: 7px;
-  background: var(--orange-light); color: var(--orange-dark);
-  font-size: 12px; font-weight: 800; flex-shrink: 0;
+  display: grid; place-items: center; flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%;
+  background: conic-gradient(var(--orange) calc(var(--p, 0) * 1%), color-mix(in srgb, var(--orange) 20%, #fff) 0);
 }
-.lesson-item.active .lid { background: rgba(255,255,255,0.25); color: white; }
-.lesson-item .ltitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13.5px; }
+.lesson-item .lid b { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; background: var(--card); color: color-mix(in srgb, var(--orange-dark) 72%, #000); font-size: 12.5px; font-weight: 800; }
+.lesson-item.done .lid b { background: var(--orange); color: #fff; } .lesson-item.done .lid svg { width: 15px; height: 15px; }
+.lesson-item .ltitle { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 13.5px; line-height: 1.35; }
+.lesson-item.is-next .ltitle { font-weight: 700; }
 .sidebar-backdrop { display: none; }
 
 /* Main */
@@ -322,7 +360,7 @@ html, body {
   .promo-nav { left: 12px; right: 6px; }
   }
 /* Trang chủ cấp độ: học tiếp → tiến độ → luyện tập → danh sách bài */
-.sidebar .lesson-list { padding-bottom: 72px; } .level-home { padding-bottom: 72px; } /* chừa chỗ cho nút nổi Hỏi AI */
+.level-home { padding-bottom: 72px; } /* chừa chỗ cho nút nổi Góp ý, Donate */
 .resume { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; background: var(--accent2); background: color-mix(in srgb, var(--accent2) 68%, #000); color: #fff; }
 .resume-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 30px 32px 50px; min-width: 0; min-height: 260px; box-sizing: border-box; }
 .promo .resume-where { font-size: 15px; font-weight: 700; opacity: .85; }
@@ -894,19 +932,15 @@ html, body {
    hạn chiều cao + cho phép cuộn ở .tip-modal phía trên. */
 .tip-modal-qr { width: 100%; display: block; }
 
-/* Trợ lý AI — nút nổi đối xứng với Góp ý, ở góc dưới bên trái. */
+/* Trợ lý AI — nút trên thanh đầu trang, khung chat mở ngay bên dưới. */
 .ai-chat-fab {
-  position: fixed; left: 18px; bottom: 18px; z-index: 55;
-  display: inline-flex; align-items: center; gap: 7px;
-  background: linear-gradient(135deg, var(--orange) 0%, var(--accent2) 100%);
-  color: #fff; border: none; border-radius: 999px; padding: 11px 18px;
-  font-size: 13.5px; font-weight: 800; cursor: pointer;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; height: 36px; padding: 0 13px; border: 0; border-radius: 10px;
+  background: var(--tb-soft); color: var(--tb-strong); font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer;
 }
-.ai-chat-fab:hover { filter: brightness(1.05); }
-.ai-chat-fab.active { box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+.ai-chat-fab svg { flex: none; }
+.ai-chat-fab:hover, .ai-chat-fab.active { background: var(--tb-soft-on); }
 .ai-chat-panel {
-  position: fixed; left: 18px; bottom: 78px; z-index: 56;
+  position: fixed; right: 16px; top: 64px; z-index: 56;
   width: 320px; max-width: calc(100vw - 24px);
   height: 420px; max-height: calc(100vh - 160px);
   background: var(--card); border-radius: 14px; border: 1px solid var(--line);
@@ -940,7 +974,7 @@ html, body {
 .ai-chat-send-btn:hover { background: var(--orange-dark); }
 .ai-chat-send-btn:disabled { opacity: 0.6; cursor: default; }
 @media (max-width: 480px) {
-  .ai-chat-panel { right: 10px; left: 10px; width: auto; bottom: 74px; height: 60vh; }
+  .ai-chat-panel { right: 10px; left: 10px; width: auto; height: 60vh; }
 }
 
 /* Nút nổi "lên đầu trang" — giữa cạnh dưới, không đụng Góp ý/Hỏi AI ở 2 góc. */
@@ -1553,9 +1587,9 @@ body.mock-exam-live-page .back-to-top {
   .brand-title { display: none; }
   .sidebar {
     position: fixed; top: 56px; bottom: 0; left: 0; z-index: 30;
-    transform: translateX(-100%); transition: transform .2s; box-shadow: 4px 0 20px rgba(0,0,0,0.15);
+    transform: translateX(-100%); transition: transform .2s;
   }
-  .sidebar.open { transform: translateX(0); }
+  .sidebar.open { transform: translateX(0); box-shadow: 4px 0 20px rgba(0,0,0,0.15); }
   .sidebar-backdrop.show { display: block; position: fixed; inset: 56px 0 0 0; background: rgba(0,0,0,0.3); z-index: 25; }
   .main { padding: 16px 14px 60px; }
   .me-submit-bar-inner { padding: 14px; }

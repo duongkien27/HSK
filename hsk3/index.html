@@ -39,8 +39,8 @@
 <meta name="twitter:description" content="Ôn tập đầy đủ 18 bài HSK3 theo giáo trình 新HSK教程3 (chuẩn 3.0, bản tiếng Việt): từ vựng, ngữ pháp, bài khóa, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
 <meta name="twitter:image" content="https://qiuhonghsk.web.app/assets/covers/hsk3-cover.jpg">
 <link rel="icon" type="image/png" href="../assets/icons/favicon-root.png">
-<link rel="stylesheet" href="../style.css?v=1.4.36">
-<link rel="stylesheet" href="theme.css?v=1.4.36">
+<link rel="stylesheet" href="../style.css?v=1.4.37">
+<link rel="stylesheet" href="theme.css?v=1.4.37">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K2CWKC3S"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -52,12 +52,12 @@
 
 <div class="app">
   <!-- Top bar -->
-  <header class="topbar topbar-3col">
+  <header class="topbar level-topbar">
     <div class="topbar-left">
       <button class="icon-btn" id="menuToggle" title="Danh sách bài">☰</button>
-      <span class="brand-badge">HSK3</span>
+      <a class="site-name" href="../index.html">qiuhonghsk</a>
+      <button type="button" class="level-pick" id="levelPick" aria-expanded="false" aria-controls="levelMenu" title="Đổi cấp độ"><span class="brand-badge">HSK3</span></button>
     </div>
-    <div class="topbar-center">qiuhonghsk</div>
     <div class="topbar-right">
       <div class="streak-badge gray" id="streakBadge">
         <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
@@ -70,12 +70,11 @@
     <!-- Sidebar -->
     <nav class="sidebar" id="sidebar">
       <div class="sidebar-section">
-        <a href="../index.html" class="nav-item" id="levelSwitchLink">Đổi cấp độ</a>
         <a href="#/home" class="nav-item" data-route="home">Trang chủ</a>
-        <a href="#/vocab-all" class="nav-item" data-route="vocab-all">Tạo vở tập viết</a>
-        <a href="#/flashcard" class="nav-item" data-route="flashcard">Flashcard ôn tập</a>
-        <a href="#/mock-exam" class="nav-item" data-route="mock-exam">Đề thi thử chính thức</a>
-        <a href="#/games" class="nav-item" data-route="games">Trò chơi từ vựng</a>
+        <a href="#/flashcard" class="nav-item" data-route="flashcard">Flashcard</a>
+        <a href="#/games" class="nav-item" data-route="games">Trò chơi</a>
+        <a href="#/mock-exam" class="nav-item" data-route="mock-exam">Thi thử</a>
+        <a href="#/vocab-all" class="nav-item" data-route="vocab-all">Vở tập viết</a>
       </div>
       <div class="sidebar-section">
         <div class="sidebar-label">18 Bài học</div>
@@ -193,13 +192,13 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="../app.js?v=1.4.36"></script>
-<script src="../theme.js?v=1.4.36"></script>
-<script src="../streak.js?v=1.4.36"></script>
-<script src="../domain-notice.js?v=1.4.36"></script>
-<script src="../back-to-top.js?v=1.4.36"></script>
-<script src="../study-stats.js?v=1.4.36"></script>
-<script type="module" src="../firebase-sync.js?v=1.4.36"></script>
+<script src="../app.js?v=1.4.37"></script>
+<script src="../theme.js?v=1.4.37"></script>
+<script src="../streak.js?v=1.4.37"></script>
+<script src="../domain-notice.js?v=1.4.37"></script>
+<script src="../back-to-top.js?v=1.4.37"></script>
+<script src="../study-stats.js?v=1.4.37"></script>
+<script type="module" src="../firebase-sync.js?v=1.4.37"></script>
 
 </body>
 </html>
