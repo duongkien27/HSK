@@ -1700,7 +1700,7 @@ function renderGamesHub(main) {
         <a href="#/games/runner" class="game-card">
           <div class="game-card-icon">🏃</div>
           <div class="game-card-title">Đường đua từ vựng</div>
-          <div class="game-card-desc">Game 3D: dẫn chú Shiba chạy qua đúng cửa mang nghĩa của từ.</div>
+          <div class="game-card-desc">Game 3D: đưa sĩ tử chạy qua đúng cửa mang nghĩa của từ.</div>
         </a>
         <div class="game-card game-card-soon">
           <div class="game-card-icon">🎯</div>
@@ -1928,7 +1928,7 @@ function renderRunnerSetup(main) {
   main.innerHTML = `
     <div class="main-inner">
       <div class="section-title">🏃 Đường đua từ vựng</div>
-      <p class="page-desc">Điều khiển chú Shiba chạy qua đúng cửa mang nghĩa của từ. Vuốt hoặc chạm sang trái/phải, trên máy tính dùng phím ← →. Mỗi lượt 20 từ, có 3 mạng.</p>
+      <p class="page-desc">Điều khiển sĩ tử lên kinh ứng thí, chạy qua đúng cửa mang nghĩa của từ. Vuốt hoặc chạm sang trái/phải, trên máy tính dùng phím ← →. Mỗi lượt 20 từ, có 3 mạng.</p>
       <div class="fc-setup">
         <label>Phạm vi từ vựng</label>
         <select id="rnScope">

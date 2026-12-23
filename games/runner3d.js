@@ -1,7 +1,8 @@
-/* Đường đua từ vựng — game 3D (Three.js/WebGL). Chó Shiba chạy qua cổng tam
+/* Đường đua từ vựng — game 3D (Three.js/WebGL). Sĩ tử chạy qua cổng tam
    quan 3 cửa, mỗi cửa mang một nghĩa; app.js nạp file này bằng import() khi
    người chơi bấm bắt đầu nên không ảnh hưởng tốc độ tải các trang khác. */
 import * as T from '../assets/vendor/three-games.min.js';
+import { buildScholar } from './scholar.js';
 
 const ASSETS = new URL('../assets/games/', import.meta.url).href;
 const LANE = 2.7;
@@ -373,7 +374,7 @@ class World {
     grassTex.wrapS = grassTex.wrapT = T.RepeatWrapping;
     grassTex.repeat.set(20, 20);
     this.grassTex = grassTex;
-    this.grassMat = lambert(SEASONS[0].grass, { map: grassTex });
+    this.grassMat = lambert(SEASONS[0].grass, { map: grassTex, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 3000 });
     const grass = new T.Mesh(new T.PlaneGeometry(160, 160, 8, 60), this.grassMat);
     grass.rotation.x = -Math.PI / 2; grass.position.set(0, -0.02, -60); grass.receiveShadow = true;
     this.scene.add(grass);
@@ -538,7 +539,7 @@ function loadAssets(onProgress) {
   if (!assetsPromise) {
     const loader = new T.GLTFLoader();
     loader.setMeshoptDecoder(T.MeshoptDecoder);
-    const names = ['shiba', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'tree_pine', 'tree_pine_tall', 'bush_large', 'rock_small', 'rock_large', 'flower_red', 'mushroom_red', 'fence'];
+    const names = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'tree_pine', 'tree_pine_tall', 'bush_large', 'rock_small', 'rock_large', 'flower_red', 'mushroom_red', 'fence'];
     let done = 0;
     assetsPromise = Promise.all(names.map((n) => loader.loadAsync(`${ASSETS}models/${n}.glb`).then((g) => {
       done++; if (assetsPromise.onProgress) assetsPromise.onProgress(done / names.length);
@@ -644,7 +645,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     const scene = new T.Scene();
     const camera = new T.PerspectiveCamera(55, 1, 0.1, 700);
     const trees = {};
-    Object.entries(assets).forEach(([k, g]) => { if (k !== 'shiba' && k !== 'coin') trees[k] = g.scene; });
+    Object.entries(assets).forEach(([k, g]) => { if (k !== 'scholar' && k !== 'coin') trees[k] = g.scene; });
     const world = new World(scene, trees);
     const particles = new Particles(scene, 420);
 
@@ -658,22 +659,17 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     let gateIdx = 0, gate = null;
 
     /* Nhân vật */
-    const COAT = { Main: 0xef8f35, Main_Light: 0xfff0d8, Eyes_White: 0xffffff };
     const hero = new T.Group();
-    const dog = T.cloneSkinned(assets.shiba.scene);
-    dog.scale.setScalar(0.62);
-    dog.rotation.y = Math.PI;
-    dog.traverse((o) => {
-      if (!o.isMesh) return;
-      o.castShadow = true; o.frustumCulled = false;
-      o.material = lambert(COAT[o.material.name] || 0x15100e);
-    });
-    hero.add(dog);
+    const scholar = buildScholar(assets.scholar);
+    const body = scholar.root;
+    body.scale.setScalar(0.7);
+    body.rotation.y = Math.PI;
+    hero.add(body);
     scene.add(hero);
-    const mixer = new T.AnimationMixer(dog);
-    const clip = (n) => mixer.clipAction(assets.shiba.animations.find((a) => a.name === n));
-    const acts = { run: clip('Gallop'), jump: clip('Gallop_Jump'), hit: clip('Idle_HitReact_Left'), idle: clip('Idle'), eat: clip('Eating'), death: clip('Death') };
-    ['jump', 'hit', 'death'].forEach((k) => { acts[k].setLoop(T.LoopOnce); acts[k].clampWhenFinished = true; });
+    const mixer = new T.AnimationMixer(body);
+    const clip = (n) => mixer.clipAction(assets.scholar.animations.find((a) => a.name === n));
+    const acts = { run: clip('Run'), hit: clip('RecieveHit'), idle: clip('Idle'), death: clip('Death') };
+    ['hit', 'death'].forEach((k) => { acts[k].setLoop(T.LoopOnce); acts[k].clampWhenFinished = true; });
     let act = null;
     function playAct(name, fade = 0.15) {
       const next = acts[name];
@@ -696,9 +692,9 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
 
     /* Trạng thái */
     let mode = 'count', time = 0, countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0;
-    let shake = 0, fovKick = 0, slow = 1;
+    let shake = 0, fovKick = 0, slow = 1, won3d = false;
     let queue, qIndex, score, combo, maxCombo, lives, right, missed, q = null, resolved = true, locked = false;
-    let base = { dist: 9, h: 4.6, fov: 55 };
+    let base;
 
     // Hẹn giờ theo thời gian trong game, để tạm dừng thì mọi thứ cùng dừng.
     const later = (sec, fn) => { timers.add({ at: time + sec, fn }); };
@@ -711,7 +707,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       renderer.setSize(w, h, false);
       camera.aspect = w / h;
       const portrait = w / h < 0.9;
-      base = portrait ? { dist: 11.5, h: 6.4, fov: Math.min(76, 2 * Math.atan(0.36 / (w / h)) * 57.3) } : { dist: 7.6, h: 4.3, fov: 54 };
+      base = portrait ? { look: 1.7, dist: 11.5, h: 6.4, fov: Math.min(76, 2 * Math.atan(0.36 / (w / h)) * 57.3) } : { look: 0.9, dist: 8, h: 4.4, fov: 54 };
       particles.mat.uniforms.scale.value = h * pixelRatio * 0.9;
     };
     window.addEventListener('resize', onResize);
@@ -759,6 +755,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       qIndex = -1; score = 0; combo = 0; maxCombo = 0; lives = 3; right = 0; missed = [];
       q = null; resolved = true; locked = false; lane = 1; laneX = 0; jumpT = -1; slow = 1;
       speed = 0; targetSpeed = 0; world.season = 0;
+      if (won3d) { won3d = false; scholar.cheer(0); }
       gates.forEach((g) => { g.root.visible = false; });
       gate = null;
       renderLives();
@@ -857,7 +854,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     function finish(won) {
       mode = 'end';
       targetSpeed = 0;
-      playAct(won ? 'eat' : 'death', 0.2);
+      playAct(won ? 'idle' : 'death', 0.2);
+      if (won) { won3d = true; later(0.25, () => scholar.cheer(1)); }
       sfx.play(won ? 'level_up' : 'land', 0.6);
       if (won) for (let i = 0; i < 6; i++) later(i * 0.3, () => burst(rand(-3, 3), rand(2.5, 4.5), rand(-4, 0), [0xffd54a, 0xff7f6b, 0x7be0a5, 0x7cc8ff, 0xf9a8c4], 40, 7));
       let best = 0;
@@ -973,23 +971,25 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         const eta = -gz / Math.max(speed, 1);
         if (!locked && eta < 0.42) {
           locked = true;
-          if (lane === q.answer) { gate.bays[lane].target = 1; gate.bays[lane].speed = 11; jumpT = 0; playAct('jump', 0.08); acts.jump.timeScale = 1.25; }
+          if (lane === q.answer) { gate.bays[lane].target = 1; gate.bays[lane].speed = 11; jumpT = 0; }
         }
         if (gz > -1.5) resolve();
       }
 
-      /* Shiba */
+      /* Nhân vật */
       const tx = (lane - 1) * LANE;
       const prev = laneX;
       laneX = damp(laneX, mode === 'count' ? 0 : tx, 11, dt);
       const vx = (laneX - prev) / Math.max(dt, 0.001);
       hero.position.x = laneX;
       if (jumpT >= 0) { jumpT += dt / 0.72; if (jumpT >= 1) { jumpT = -1; sfx.play('land', 0.25); } }
-      hero.position.y = jumpT >= 0 ? Math.sin(Math.PI * jumpT) * 1.25 : 0;
+      hero.position.y = jumpT >= 0 ? Math.sin(Math.PI * jumpT) * 0.95 : won3d ? Math.abs(Math.sin(time * 7)) * 0.5 : 0;
       hero.rotation.y = damp(hero.rotation.y, T.MathUtils.clamp(-vx * 0.05, -0.6, 0.6), 14, dt);
       hero.rotation.z = damp(hero.rotation.z, T.MathUtils.clamp(-vx * 0.014, -0.2, 0.2), 12, dt);
-      acts.run.timeScale = 0.55 + speed * 0.055;
+      // Đang bay thì gần như giữ nguyên thế sải chân.
+      acts.run.timeScale = jumpT >= 0 ? 0.35 : 0.7 + speed * 0.062;
       mixer.update(dt);
+      scholar.update(dt, time, speed);
 
       if (speed > 6 && jumpT < 0) {
         dustT -= dt;
@@ -1024,8 +1024,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       camera.position.x = damp(camera.position.x, cx, k, dt);
       camera.position.y = damp(camera.position.y, cy + Math.sin(time * 9) * speed * 0.0016, k, dt);
       camera.position.z = damp(camera.position.z, cz, k, dt);
-      const close = mode === 'end' ? 1 : mode === 'play' ? 0 : 1 - Math.min(1, introTime() / 2.4);
-      look.set(damp(look.x, T.MathUtils.lerp(laneX * 0.42, laneX, close), 9, dt), damp(look.y, T.MathUtils.lerp(1.7, 0.9, close), 5, dt), damp(look.z, T.MathUtils.lerp(-7, 0, close), 5, dt));
+      const close = mode === 'end' ? 1 : mode === 'play' ? 0 : 1 - Math.pow(Math.min(1, introTime() / 2.6), 2.5);
+      look.set(damp(look.x, T.MathUtils.lerp(laneX * 0.42, laneX, close), 9, dt), damp(look.y, T.MathUtils.lerp(base.look, 0.9, close), 5, dt), damp(look.z, T.MathUtils.lerp(-7, 0, close), 5, dt));
       camera.lookAt(look);
       if (shake > 0.01) { camera.position.x += rand(-1, 1) * shake * 0.4; camera.position.y += rand(-1, 1) * shake * 0.4; camera.rotation.z += rand(-1, 1) * shake * 0.03; }
       world.sky.position.copy(camera.position);
