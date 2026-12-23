@@ -1700,7 +1700,7 @@ function renderGamesHub(main) {
         <a href="#/games/runner" class="game-card">
           <div class="game-card-icon">🏃</div>
           <div class="game-card-title">Đường đua từ vựng</div>
-          <div class="game-card-desc">Chạy và chọn đúng nhánh theo nghĩa của từ.</div>
+          <div class="game-card-desc">Game 3D: dẫn chú Shiba chạy qua đúng cửa mang nghĩa của từ.</div>
         </a>
         <div class="game-card game-card-soon">
           <div class="game-card-icon">🎯</div>
@@ -1928,7 +1928,7 @@ function renderRunnerSetup(main) {
   main.innerHTML = `
     <div class="main-inner">
       <div class="section-title">🏃 Đường đua từ vựng</div>
-      <p class="page-desc">Từ hiện ở trên — chọn đúng nghĩa bên trái hay bên phải trước khi cổng chạm vạch chạy. Dùng phím ← → hoặc bấm trực tiếp. Sai hoặc không kịp chọn 3 lần là thua.</p>
+      <p class="page-desc">Điều khiển chú Shiba chạy qua đúng cửa mang nghĩa của từ. Vuốt hoặc chạm sang trái/phải, trên máy tính dùng phím ← →. Mỗi lượt 20 từ, có 3 mạng.</p>
       <div class="fc-setup">
         <label>Phạm vi từ vựng</label>
         <select id="rnScope">
@@ -1973,175 +1973,40 @@ function renderRunnerSetup(main) {
     if (scope === 'all') deck = ALL_VOCAB.slice();
     else if (scope === 'unknown') deck = ALL_VOCAB.filter(v => !isKnown(v.key));
     else { const lid = parseInt(scope.replace('lesson-', ''), 10); deck = ALL_VOCAB.filter(v => v.lessonId === lid); }
-    if (deck.length < 2) { alert('Cần ít nhất 2 từ trong phạm vi này để chơi.'); return; }
-    shuffle(deck);
-    startRunner(main, deck, rnDiff);
+    if (deck.length < 3) { alert('Cần ít nhất 3 từ trong phạm vi này để chơi.'); return; }
+    btn.disabled = true;
+    btn.textContent = 'Đang tải…';
+    try {
+      await startRunner(deck, rnDiff);
+    } catch (e) {
+      console.error(e);
+      alert('Không tải được game. Kiểm tra mạng rồi thử lại.');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = originalLabel;
+    }
   });
 }
 
-function startRunner(main, deck, diff) {
-  const baseDuration = diff === 'easy' ? 6600 : diff === 'hard' ? 3400 : 5000;
-  const wrongPoolSource = ALL_VOCAB.length >= 20 ? ALL_VOCAB : deck;
-  let idx = 0;
-  let score = 0;
-  let lives = 3;
-  let roundToken = 0;
-  let rafId = null;
-  let keyHandler = null;
-
-  main.innerHTML = `
-    <div class="main-inner rn-game">
-      <div class="wd-topbar">
-        <button type="button" class="btn btn-ghost wd-quit" id="rnQuit">${CROSS_ICON_SVG} Thoát</button>
-        <div class="wd-score">Điểm: <span id="rnScoreVal">0</span></div>
-        <div class="wd-lives" id="rnLives"></div>
-      </div>
-      <div class="rn-prompt" id="rnPrompt"></div>
-      <div class="rn-track" id="rnTrack">
-        <div class="rn-lane-line"></div>
-        <div class="rn-gate" id="rnGate"></div>
-        <div class="rn-runner" id="rnRunner">🏃</div>
-      </div>
-      <div class="rn-hint">Bấm vào ô trái/phải, hoặc dùng phím ← →</div>
-    </div>
-  `;
-  function cleanupAndGo(hash) {
-    cancelAnimationFrame(rafId);
-    if (keyHandler) document.removeEventListener('keydown', keyHandler);
-    location.hash = hash;
+// Game 3D nặng hơn hẳn phần còn lại của app nên chỉ nạp khi thực sự chơi.
+const GAME_ASSET_VERSION = new URL(document.currentScript.src).search;
+async function startRunner(deck, diff) {
+  if (!document.querySelector('link[data-games]')) {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = `../games/games3d.css${GAME_ASSET_VERSION}`;
+    css.dataset.games = '1';
+    document.head.appendChild(css);
+    await new Promise(resolve => { css.onload = css.onerror = resolve; });
   }
-  document.getElementById('rnQuit').addEventListener('click', () => cleanupAndGo('#/games'));
-
-  function renderLives() {
-    const livesEl = document.getElementById('rnLives');
-    if (!livesEl) return;
-    livesEl.innerHTML = Array.from({ length: 3 }).map((_, i) =>
-      `<span class="wd-heart${i < lives ? '' : ' wd-heart-lost'}">${HEART_ICON_SVG}</span>`
-    ).join('');
-  }
-  renderLives();
-
-  function pickWrong(correct) {
-    const pool = wrongPoolSource.slice();
-    shuffle(pool);
-    for (const w of pool) {
-      if (w.vn !== correct.vn) return w.vn;
-    }
-    return correct.vn;
-  }
-
-  function nextRound() {
-    if (idx >= deck.length) { endRunner(true); return; }
-    const word = deck[idx++];
-    roundToken++;
-    const myToken = roundToken;
-    const wrongVn = pickWrong(word);
-    const correctSide = Math.random() < 0.5 ? 'left' : 'right';
-    const sides = correctSide === 'left'
-      ? { left: word.vn, right: wrongVn }
-      : { left: wrongVn, right: word.vn };
-
-    const runner = document.getElementById('rnRunner');
-    runner.classList.remove('rn-dash-left', 'rn-dash-right', 'rn-stumble');
-    runner.style.transform = '';
-    document.getElementById('rnPrompt').innerHTML = `<div class="rn-prompt-hanzi">${word.hanzi}</div><div class="rn-prompt-pinyin">${word.pinyin || ''}</div>`;
-
-    const track = document.getElementById('rnTrack');
-    const gate = document.getElementById('rnGate');
-    gate.innerHTML = `
-      <div class="rn-lane rn-lane-left" data-side="left">${sides.left}</div>
-      <div class="rn-lane rn-lane-right" data-side="right">${sides.right}</div>
-    `;
-    gate.style.top = '-110px';
-    gate.querySelectorAll('.rn-lane').forEach(el => {
-      el.addEventListener('click', () => handleChoice(el.getAttribute('data-side'), word, sides, myToken));
-    });
-
-    if (keyHandler) document.removeEventListener('keydown', keyHandler);
-    keyHandler = (e) => {
-      if (myToken !== roundToken) return;
-      if (e.key === 'ArrowLeft') handleChoice('left', word, sides, myToken);
-      else if (e.key === 'ArrowRight') handleChoice('right', word, sides, myToken);
-    };
-    document.addEventListener('keydown', keyHandler);
-
-    const trackHeight = track.clientHeight;
-    const runnerRow = trackHeight - 92; // vị trí hàng người chạy (đáy track)
-    const start = performance.now();
-    function step(now) {
-      if (myToken !== roundToken) return;
-      const p = Math.min(1, (now - start) / baseDuration);
-      gate.style.top = (-110 + p * (runnerRow + 110)) + 'px';
-      if (p >= 1) { handleMiss(word, sides, myToken); return; }
-      rafId = requestAnimationFrame(step);
-    }
-    rafId = requestAnimationFrame(step);
-  }
-
-  function revealCorrect(sides, word) {
-    document.querySelectorAll('.rn-lane').forEach(el => {
-      el.classList.add(el.textContent === word.vn ? 'rn-lane-correct' : 'rn-lane-wrong');
-    });
-  }
-
-  function handleChoice(side, word, sides, myToken) {
-    if (myToken !== roundToken) return;
-    roundToken++;
-    const runner = document.getElementById('rnRunner');
-    const correct = sides[side] === word.vn;
-    document.querySelectorAll('.rn-lane').forEach(el => el.style.pointerEvents = 'none');
-    if (correct) {
-      document.querySelector(`.rn-lane[data-side="${side}"]`).classList.add('rn-lane-correct');
-      runner.classList.add(side === 'left' ? 'rn-dash-left' : 'rn-dash-right');
-      score++;
-      const scoreEl = document.getElementById('rnScoreVal');
-      if (scoreEl) scoreEl.textContent = score;
-    } else {
-      document.querySelector(`.rn-lane[data-side="${side}"]`).classList.add('rn-lane-wrong');
-      revealCorrect(sides, word);
-      runner.classList.add('rn-stumble');
-      lives--;
-      renderLives();
-    }
-    setTimeout(() => { lives <= 0 ? endRunner(false) : nextRound(); }, 700);
-  }
-
-  function handleMiss(word, sides, myToken) {
-    if (myToken !== roundToken) return;
-    roundToken++;
-    revealCorrect(sides, word);
-    document.getElementById('rnRunner').classList.add('rn-stumble');
-    lives--;
-    renderLives();
-    setTimeout(() => { lives <= 0 ? endRunner(false) : nextRound(); }, 600);
-  }
-
-  function endRunner(cleared) {
-    cancelAnimationFrame(rafId);
-    if (keyHandler) document.removeEventListener('keydown', keyHandler);
-    const total = idx;
-    const pct = total ? Math.round((score / total) * 100) : 0;
-    main.innerHTML = `
-      <div class="main-inner">
-        <div class="wd-end">
-          <div class="wd-end-icon">${cleared ? '🏆' : '💥'}</div>
-          <div class="wd-end-title">${cleared ? 'Về đích!' : 'Vấp ngã!'}</div>
-          <div class="wd-end-score">${score}/${total} câu đúng (${pct}%)</div>
-          <div class="wd-end-actions">
-            <button type="button" class="btn btn-ghost" id="rnRetryBtn">↻ Chơi lại</button>
-            <button type="button" class="btn btn-primary" id="rnBackBtn">Danh sách trò chơi</button>
-          </div>
-        </div>
-      </div>
-    `;
-    document.getElementById('rnRetryBtn').addEventListener('click', () => {
-      shuffle(deck);
-      startRunner(main, deck, diff);
-    });
-    document.getElementById('rnBackBtn').addEventListener('click', () => { location.hash = '#/games'; });
-  }
-
-  nextRound();
+  const game = await import(`./games/runner3d.js${GAME_ASSET_VERSION}`);
+  game.startRunner3D({
+    deck,
+    pool: ALL_VOCAB.length >= 20 ? ALL_VOCAB.slice() : deck,
+    diff,
+    speak,
+    onExit: () => { location.hash = '#/games'; },
+  });
 }
 
 /* ===== Flashcard ===== */

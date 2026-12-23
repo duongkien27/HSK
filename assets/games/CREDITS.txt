@@ -1,0 +1,5 @@
+3D models and sound effects used by the vocabulary games are CC0 1.0 (public domain):
+- Shiba Inu, coin: Quaternius (https://quaternius.com)
+- Nature Kit models, sounds: Kenney (https://www.kenney.nl)
+Optimized copies from the npm package @netforge/asset-library-files.
+three.js (assets/vendor/three-games.min.js) is MIT licensed, (c) three.js authors.
