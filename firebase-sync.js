@@ -119,7 +119,6 @@ const STUDY_TIME_SYNCED_KEY = "hsk_study_time_synced_v1";
 // bảo vệ, nhận thẳng dữ liệu cloud, rồi mới bắt đầu theo dõi baseline từ đây.
 const SYNCED_FOR_UID_KEY = "hsk_synced_for_uid_v1";
 const PUSH_DELAY_MS = 1500;
-const STUDY_PUSH_DELAY_MS = 60000; // nhịp đếm giờ học 15s/lần: gom lại cho đỡ tốn lượt ghi
 const RESYNC_AFTER_MS = 30000; // quay lại trang sau chừng này thì đọc lại cloud
 const RETRY_MS = 15000;
 
@@ -423,8 +422,8 @@ async function pushNow() {
   return true;
 }
 
-// Thay đổi thường: đợi 1,5s kể từ thay đổi cuối. Các lịch chậm hơn (đếm giờ học,
-// thử lại) chỉ đặt khi chưa có lịch nào.
+// Thay đổi thường: đợi 1,5s kể từ thay đổi cuối. Lịch thử lại (chậm hơn)
+// chỉ đặt khi chưa có lịch nào.
 function scheduleCloudPush(delay = PUSH_DELAY_MS) {
   if (!currentUser || (delay > PUSH_DELAY_MS && pushTimer)) return;
   clearTimeout(pushTimer);
@@ -457,7 +456,7 @@ function resync(force) {
   Storage.prototype[name] = function (key, ...rest) {
     native.call(this, key, ...rest);
     if (this !== window.localStorage || applyingFromCloud || !currentUser || !SYNCED_DATA_KEYS.includes(key)) return;
-    scheduleCloudPush(key === STUDY_TIME_KEY ? STUDY_PUSH_DELAY_MS : PUSH_DELAY_MS);
+    scheduleCloudPush();
   };
 });
 
