@@ -2,7 +2,7 @@
    bốn con diều mang chữ Hán bay lượn; chạm vào diều mang đúng chữ để bắn. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
-import { Particles, canvasTexture, createShell, damp, lambert, makeHanziQuestion, pick, rand, shuffled } from './shell.js';
+import { Particles, canvasTexture, createShell, damp, lambert, makeHanziQuestion, brief, fitText, pick, rand, shuffled } from './shell.js';
 
 const RUN_LENGTH = 20;
 const DIFFS = {
@@ -388,10 +388,24 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       valley.side[0].position.x = portrait ? -4.7 : -9.8; valley.side[1].position.x = portrait ? 4.9 : 10.4;
       hero.position.x = portrait ? -1.15 : -3;
       active.forEach((k, i) => slotFor(k, i));
+      clearCard();
     };
     sh.canPause = () => mode === 'play' || mode === 'count';
     sh.lowQuality = () => { valley.sun.castShadow = false; };
 
+    // Hạ các con diều vừa đủ để không con nào bay khuất sau thẻ đề bài.
+    const rest = new T.PerspectiveCamera(), top = new T.Vector3();
+    function clearCard() {
+      if (!active.length || !card.classList.contains('ask')) return;
+      const h = root.clientHeight, edge = card.offsetTop + card.offsetHeight + 4;
+      rest.copy(camera, false);
+      rest.position.set(portrait ? 0.2 : 0.4, portrait ? 3.5 : 3, portrait ? 10.2 : 9.8); rest.lookAt(0, portrait ? 6.1 : 4.7, KITE_Z);
+      rest.updateMatrixWorld(true);
+      const hidden = (d) => active.some((k) => (1 - top.set(k.slot.x, k.slot.y - d + SIZE * 0.5 * k.fit + 0.6 * cfg.drift, k.slot.z).project(rest).y) / 2 * h < edge);
+      let d = 0;
+      while (d < 3.5 && hidden(d)) d += 0.1;
+      active.forEach((k) => { k.slot.y -= d; });
+    }
     function slotFor(k, i) {
       if (portrait) k.slot.set((i % 2 ? 1 : -1) * halfW * 0.48, i < 2 ? 11 : 5.7, KITE_Z + (i < 2 ? 0 : 1.8));
       else k.slot.set((i - 1.5) * Math.min(6.6, halfW * 0.46), 6.3 + (i % 2 ? 1.1 : -0.8), KITE_Z);
@@ -418,6 +432,9 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       const s = card.querySelector('span'); s.textContent = small;
       if (meaning) s.append(Object.assign(document.createElement('em'), { textContent: meaning }));
       card.className = `g3-word show ${cls}`;
+      // Đề dài mà giữ chữ to thì thẻ phình xuống che mất hàng diều trên.
+      const b = card.querySelector('b'); b.style.fontSize = '';
+      if (cls === 'ask') fitText(b, root.clientHeight < 480 ? 40 : 60);
       card.animate([{ transform: 'translateX(-50%) translateY(-24px) scale(.85)', opacity: 0 }, { transform: 'translateX(-50%)', opacity: 1 }], { duration: 280, easing: 'cubic-bezier(.2,.8,.3,1.2)' });
     }
 
@@ -435,7 +452,8 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       });
       left = Math.max(cfg.time * 0.62, cfg.time - right * 0.14); q.time = left;
       resolved = false; tickAt = 0;
-      setCard(q.word.vn, 'Bắn chữ Hán có nghĩa này', '', 'ask');
+      setCard(brief(q.word.vn), 'Bắn chữ Hán có nghĩa này', '', 'ask');
+      clearCard();
       sfx.play('flutter');
     }
 

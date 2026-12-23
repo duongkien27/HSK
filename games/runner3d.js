@@ -61,7 +61,7 @@ function drawPlaque(ctx, w, h, text) {
   for (;;) {
     lines = wrap();
     const fits = lines.length * size * 1.12 <= h - 56 && lines.every((l) => ctx.measureText(l).width <= w - 70);
-    if (fits || size <= 40) break;
+    if (fits || size <= 26) break;
     size -= 6;
   }
   lines.forEach((l, i) => ctx.fillText(l, w / 2, h / 2 + (i - (lines.length - 1) / 2) * size * 1.12 + size * 0.04));

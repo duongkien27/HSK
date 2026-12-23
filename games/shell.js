@@ -89,6 +89,17 @@ export class Particles {
 }
 
 /* ---------- Câu hỏi ---------- */
+// Nghĩa quá dài thì bỏ phần chú thích trong ngoặc khi ra đề; trả lời xong vẫn hiện nghĩa đầy đủ.
+export function brief(vn) {
+  if (vn.length <= 40) return vn;
+  const s = vn.replace(/\s*\([^)]*\)/g, '').replace(/^[\s,;]+|[\s,;]+$/g, '');
+  return s || vn.replace(/^\(([^)]*)\)$/, '$1');
+}
+// Thu cỡ chữ của el tới khi không cao quá max px.
+export function fitText(el, max, min = 14) {
+  el.style.fontSize = '';
+  for (let s = parseFloat(getComputedStyle(el).fontSize); el.offsetHeight > max && s > min;) el.style.fontSize = `${s = Math.max(min, s - 1.5)}px`;
+}
 const senses = (vn) => vn.toLowerCase().split(/[,;/()]/).map((s) => s.trim()).filter(Boolean);
 export function makeQuestion(word, pool, wrongCount) {
   const used = new Set(senses(word.vn));
@@ -101,7 +112,7 @@ export function makeQuestion(word, pool, wrongCount) {
     wrong.push(w.vn);
   }
   const options = shuffled([word.vn, ...wrong]);
-  return { word, options, answer: options.indexOf(word.vn) };
+  return { word, options: options.map(brief), answer: options.indexOf(word.vn) };
 }
 
 // Hỏi nghĩa, đáp án là chữ Hán. Ưu tiên một, hai chữ nhiễu trông giống (chung một
@@ -291,6 +302,10 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
     setProgress(f) { $('.g3-progress i').style.width = `${f * 100}%`; },
     setAnswers(options, active) {
       $('.g3-answers').innerHTML = options.map((o, i) => `<button type="button" class="g3-ans${i === active ? ' on' : ''}" data-i="${i}">${esc(o)}</button>`).join('');
+      // Câu dài: cả hàng cùng một cỡ chữ để không lộ đáp án nào khác thường.
+      const box = $('.g3-answers');
+      box.style.removeProperty('--ans');
+      for (let s = 15; box.offsetHeight > box.childElementCount / getComputedStyle(box).gridTemplateColumns.split(' ').length * 92 && s >= 12; s--) box.style.setProperty('--ans', `${s}px`);
       root.querySelectorAll('.g3-ans').forEach((el, i) => el.animate([{ transform: 'translateY(60px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, delay: 60 * i, easing: 'cubic-bezier(.2,.8,.3,1.2)', fill: 'backwards' }));
     },
     markAnswers(answer, chosen) {
