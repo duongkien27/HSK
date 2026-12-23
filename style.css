@@ -526,6 +526,41 @@ html, body {
   .text-illustration { flex: none; max-width: none; width: 100%; max-height: 260px; position: static; order: -1; }
 }
 
+/* Hội thoại 3D (scene3d/stage.js) */
+.text-side { flex: 0 0 48%; max-width: 480px; align-self: flex-start; position: sticky; top: 14px; }
+.text-side .text-illustration { position: relative; top: 0; max-width: none; width: 100%; aspect-ratio: 1 / 1; background: #efdcb4; }
+.text-side .text-illustration img[hidden], .text-side .show-book > :not(img) { display: none; }
+.s3-poster { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #efdcb4 center / cover; color: #fff; cursor: pointer; display: grid; place-content: center; justify-items: center; gap: 12px; font: inherit; }
+.s3-poster::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(30, 18, 8, .08), rgba(30, 18, 8, .5)); }
+.s3-go { position: relative; width: 74px; height: 74px; padding: 17px; border-radius: 50%; background: var(--orange-dark); box-shadow: 0 8px 26px rgba(30, 18, 8, .35); transition: transform .15s; }
+.s3-poster:hover .s3-go { transform: scale(1.07); }
+.s3-poster.busy .s3-go { animation: s3-wait 1s ease-in-out infinite alternate; }
+@keyframes s3-wait { to { transform: scale(.88); opacity: .7; } }
+.s3-hint { position: relative; font-size: 17px; font-weight: 700; text-shadow: 0 1px 6px rgba(30, 18, 8, .7); }
+.s3-swap { display: block; margin: 8px auto 0; padding: 6px 10px; border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px; text-decoration: underline; cursor: pointer; }
+.s3 { position: absolute; inset: 0; background: #efdcb4; overflow: hidden; }
+.s3-view { position: absolute; inset: 0; } .s3-view canvas { display: block; cursor: pointer; }
+.s3-sub { position: absolute; left: 10px; right: 10px; bottom: 50px; padding: 6px 12px; border-radius: 12px; background: rgba(24, 16, 10, .72); color: rgba(255, 255, 255, .72); font-size: 17px; line-height: 1.45; text-align: center; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.s3-sub div { position: relative; max-height: 2.9em; overflow: hidden; } .s3-sub.on { opacity: 1; } .s3-sub i { font-style: normal; } .s3-sub .d { color: #fff; } .s3-sub .c { color: #ffd35c; }
+.s3-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 4px; padding: 16px 6px 4px; background: linear-gradient(transparent, rgba(24, 16, 10, .72)); }
+.s3-bar button { flex: none; min-width: 38px; height: 38px; padding: 8px; border: 0; border-radius: 10px; background: none; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.s3-bar button:hover { background: rgba(255, 255, 255, .18); } .s3-bar svg { display: block; width: 22px; height: 22px; }
+.s3-bar button:focus-visible, .s3-poster:focus-visible, .s3-swap:focus-visible { outline: 3px solid #ffd35c; outline-offset: -3px; }
+.s3-bar input { flex: 1; min-width: 0; height: 22px; margin: 0; background: none; appearance: none; -webkit-appearance: none; cursor: pointer; }
+.s3-bar input::-webkit-slider-runnable-track { height: 5px; border-radius: 5px; background: linear-gradient(90deg, #ffd35c var(--p, 0%), rgba(255, 255, 255, .4) var(--p, 0%)); }
+.s3-bar input::-moz-range-track { height: 5px; border-radius: 5px; background: linear-gradient(90deg, #ffd35c var(--p, 0%), rgba(255, 255, 255, .4) var(--p, 0%)); }
+.s3-bar input::-webkit-slider-thumb { -webkit-appearance: none; width: 15px; height: 15px; margin-top: -5px; border-radius: 50%; background: #fff; }
+.s3-bar input::-moz-range-thumb { width: 15px; height: 15px; border: 0; border-radius: 50%; background: #fff; }
+.s3.big { position: fixed; z-index: 150; } .s3-lock { overflow: hidden; }
+.s3.big .s3-sub { left: 50%; right: auto; width: min(860px, 94vw); transform: translateX(-50%); bottom: 64px; font-size: clamp(19px, 2.4vw, 28px); }
+.s3.big .s3-bar { padding-bottom: 10px; }
+.dlg-line.speaking .dlg-bubble { background: var(--orange-light); }
+.dlg-avatars.jump { cursor: pointer; }
+@media (max-width: 720px) {
+  .text-side { flex: none; width: 100%; max-width: none; order: -1; top: 0; z-index: 5; background: var(--card); padding-bottom: 4px; }
+  .text-side .text-illustration { aspect-ratio: 4 / 3; max-height: none; }
+}
+
 /* Reading comprehension Q&A */
 .qa-section { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); }
 .qa-title { font-size: 14px; font-weight: 800; color: var(--orange-dark); margin-bottom: 10px; }

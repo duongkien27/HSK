@@ -1,0 +1,41 @@
+3D dialogue scenes (scene3d/):
+- *.glb: Microsoft Rocketbox avatars, https://github.com/microsoft/Microsoft-Rocketbox, MIT License,
+  Copyright (c) 2020 Microsoft. Converted to GLB; clothes, hair and skin tones recoloured (body+head where two are listed):
+    xiaoyu: Female_Adult_12
+    wangyifei: Female_Adult_08+Female_Adult_03
+    baijiayue: Female_Adult_01+Female_Party_01
+    annie: Female_Adult_15
+    chentianzhong: Male_Adult_09
+    liwen: Male_Adult_10
+    yangtongle: Business_Male_06+Male_Adult_10
+    wangyixue: Female_Adult_05
+    liuming: Business_Male_02
+    liuxiaoxue: Female_Child_01
+    classmate: Female_Child_01
+    liuxiaoming: Male_Child_01
+    landlord: Male_Adult_14
+    uncle: Male_Adult_13
+    grandpa: Male_Adult_03
+    aunt: Female_Adult_14
+    neighbor: Female_Adult_11
+    teacher: Female_Adult_09
+    doctor: Medical_Male_03
+    nurse: Medical_Female_01
+    agent: Business_Female_04
+    colleague: Female_Adult_08
+    clerk_f: Female_Adult_01+Medical_Female_01
+    clerk_m: Male_Adult_02
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+  documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+  the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+  to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above
+  copyright notice and this permission notice shall be included in all copies or substantial portions of the
+  Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+  LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+  SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+  OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+  DEALINGS IN THE SOFTWARE.
+
+- room/: Poly Haven (https://polyhaven.com), CC0 1.0. Authors: Patrik Pangerl, Rico Cilliers, James Ray Cock,
+  Dimitrios Savva. Optimized copies from the npm package fitout-assets.
