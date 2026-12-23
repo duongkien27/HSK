@@ -241,7 +241,7 @@ function requireLoginToDownload(e) {
 }
 
 /* ===== Home ===== */
-/* Băng giới thiệu ở trang chủ cấp độ: trò chơi và tính năng nổi bật. */
+/* Băng đầu trang chủ cấp độ: slide học tiếp, rồi tới trò chơi và tính năng nổi bật. */
 function homeSlides() {
   const first = LESSONS[0] ? LESSONS[0].id : 1;
   return [
@@ -269,13 +269,15 @@ function homeSlides() {
   ];
 }
 
-function homeSlidesHtml() {
-  const slides = homeSlides();
+/* first: { title, html } là slide học tiếp, luôn đứng đầu */
+function homeSlidesHtml(first) {
+  const slides = homeSlides(), count = slides.length + 1;
   return `
-    <section class="promo" aria-roledescription="carousel" aria-label="Giới thiệu tính năng">
+    <section class="promo" aria-roledescription="carousel" aria-label="Học tiếp và tính năng nổi bật">
       <div class="promo-stage">
+        <div class="promo-slide resume" role="group" aria-label="1 trên ${count}">${first.html}</div>
         ${slides.map((s, i) => `
-          <div class="promo-slide${s.image ? ' has-image' : ''}" role="group" aria-label="${i + 1} trên ${slides.length}">
+          <div class="promo-slide${s.image ? ' has-image' : ''}" role="group" aria-label="${i + 2} trên ${count}">
             ${s.image ? `<img src="${s.image}" alt="" draggable="false">` : ''}
             <div class="promo-text">
               ${s.kicker ? `<div class="promo-kicker">${s.kicker}</div>` : ''}
@@ -288,7 +290,7 @@ function homeSlidesHtml() {
       </div>
       <div class="promo-nav">
         <button type="button" class="promo-arrow" data-step="-1" aria-label="Slide trước">‹</button>
-        <div class="promo-dots">${slides.map((s, i) => `<button type="button" data-go="${i}" aria-label="${s.title.replace(/"/g, '')}"></button>`).join('')}</div>
+        <div class="promo-dots">${[first, ...slides].map((s, i) => `<button type="button" data-go="${i}" aria-label="${s.title.replace(/"/g, '')}"></button>`).join('')}</div>
         <button type="button" class="promo-arrow" data-step="1" aria-label="Slide sau">›</button>
       </div>
     </section>`;
@@ -396,23 +398,22 @@ function renderHome(main) {
         </div>
       </div>
     </a>`;
-  const PROMO_AFTER = 6; // băng giới thiệu nằm giữa danh sách, không đẩy bài học xuống dưới
+  const resume = `
+    <div class="resume-text">
+      <p class="resume-where">${!started ? `Bắt đầu bài ${next.id}` : left > 0 ? `Học tiếp bài ${next.id}` : 'Bạn đã học tới bài cuối'}</p>
+      <h1 class="hanzi">${next.title_cn}</h1>
+      <p class="resume-vn">${next.title_vn}</p>
+      <a class="resume-cta" href="#/lesson/${next.id}/vocab">${!started ? 'Vào bài đầu tiên' : left > 0 ? `Học ${left} từ còn lại` : `Ôn lại bài ${next.id}`}</a>
+      <nav class="resume-parts" aria-label="Các phần của bài ${next.id}">
+        ${next.grammarCount ? `<a href="#/lesson/${next.id}/grammar">Ngữ pháp</a>` : ''}
+        <a href="#/lesson/${next.id}/texts">Hội thoại 3D</a>
+        <a href="#/lesson/${next.id}/quiz">Quiz</a>
+      </nav>
+    </div>
+    <img class="resume-scene" src="${lessonScene(next)}" alt="Cảnh hội thoại bài ${next.id}" onerror="this.remove()">`;
   main.innerHTML = `
     <div class="main-inner level-home">
-      <section class="resume">
-        <div class="resume-text">
-          <p class="resume-where">${!started ? `Bắt đầu bài ${next.id}` : left > 0 ? `Học tiếp bài ${next.id}` : 'Bạn đã học tới bài cuối'}</p>
-          <h1 class="hanzi">${next.title_cn}</h1>
-          <p class="resume-vn">${next.title_vn}</p>
-          <a class="resume-cta" href="#/lesson/${next.id}/vocab">${!started ? 'Vào bài đầu tiên' : left > 0 ? `Học ${left} từ còn lại` : `Ôn lại bài ${next.id}`}</a>
-          <nav class="resume-parts" aria-label="Các phần của bài ${next.id}">
-            ${next.grammarCount ? `<a href="#/lesson/${next.id}/grammar">Ngữ pháp</a>` : ''}
-            <a href="#/lesson/${next.id}/texts">Hội thoại 3D</a>
-            <a href="#/lesson/${next.id}/quiz">Quiz</a>
-          </nav>
-        </div>
-        <img class="resume-scene" src="${lessonScene(next)}" alt="Cảnh hội thoại bài ${next.id}" onerror="this.remove()">
-      </section>
+      ${homeSlidesHtml({ title: `Bài ${next.id}`, html: resume })}
 
       <section class="level-prog" aria-label="Tiến độ ${APP_CONFIG.level}">
         <div class="level-prog-head"><p><strong id="homeKnownCount">${learned}</strong> / ${total} từ đã thuộc</p>
@@ -429,9 +430,7 @@ function renderHome(main) {
         ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener" onclick="return requireLoginToDownload(event)">${DOWNLOAD_ICON_SVG} Tải giáo trình PDF</a>` : ''}
       </div>
       <div class="lesson-grid">
-        ${LESSONS.slice(0, PROMO_AFTER).map(lessonCard).join('')}
-        ${homeSlidesHtml()}
-        ${LESSONS.slice(PROMO_AFTER).map(lessonCard).join('')}
+        ${LESSONS.map(lessonCard).join('')}
       </div>
 
       <details class="pos-legend">
