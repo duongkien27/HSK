@@ -10,6 +10,7 @@ const EXAM_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-
 const HEADPHONE_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v6.5a2.5 2.5 0 0 0 2.5 2.5h1A1.5 1.5 0 0 0 9 18.5v-4A1.5 1.5 0 0 0 7.5 13H6v-2a6 6 0 0 1 12 0v2h-1.5a1.5 1.5 0 0 0-1.5 1.5v4a1.5 1.5 0 0 0 1.5 1.5h1a2.5 2.5 0 0 0 2.5-2.5V11a8 8 0 0 0-8-8Z"/></svg>';
 const CROSS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M6.4 4.98 12 10.59l5.6-5.61L19.02 6.4 13.41 12l5.61 5.6-1.42 1.42L12 13.41l-5.6 5.61-1.42-1.42L10.59 12 4.98 6.4Z"/></svg>';
 const CLOCK_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity="0.3"/><path d="M12 6.5a1 1 0 0 1 1 1V12l3.2 2.1a1 1 0 1 1-1.1 1.67L11.4 13.3A1 1 0 0 1 11 12.5V7.5a1 1 0 0 1 1-1Z"/></svg>';
+const MIC_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-speaker" aria-hidden="true"><path d="M12 14.5a3.5 3.5 0 0 0 3.5-3.5V5a3.5 3.5 0 1 0-7 0v6a3.5 3.5 0 0 0 3.5 3.5Z"/><path d="M6 10.25a.9.9 0 0 0-1.8 0V11a7.8 7.8 0 0 0 6.9 7.75V21H8.6a.9.9 0 0 0 0 1.8h6.8a.9.9 0 0 0 0-1.8h-2.5v-2.25A7.8 7.8 0 0 0 19.8 11v-.75a.9.9 0 0 0-1.8 0V11a6 6 0 0 1-12 0v-.75Z"/></svg>';
 const PENCIL_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-ui" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25Z"/><path d="M20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"/></svg>';
 const GAME_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M6.5 6h11a4.5 4.5 0 0 1 4.44 5.26l-.9 5.3a3 3 0 0 1-5.39 1.2L14.4 16H9.6l-1.25 1.76a3 3 0 0 1-5.39-1.2l-.9-5.3A4.5 4.5 0 0 1 6.5 6Z" opacity="0.35"/><path d="M7 9.5h1.6v1.6H10v1.6H8.6V14H7v-1.3H5.4v-1.6H7Z"/><circle cx="16" cy="10.2" r="1.1"/><circle cx="18.2" cy="12.4" r="1.1"/></svg>';
 const HEART_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-6.7-4.2-9.3-8.3C1 10 1.7 6.6 4.6 5.1c2.4-1.3 5-0.4 6.4 1.6l1 1.4 1-1.4c1.4-2 4-2.9 6.4-1.6 2.9 1.5 3.6 4.9 1.9 7.6C18.7 16.8 12 21 12 21Z"/></svg>';
@@ -260,6 +261,10 @@ function homeSlides() {
     {
       kicker: 'Luyện nghe', title: 'Chép chính tả', text: 'Nghe từng câu trong bài khóa rồi gõ lại, xem đúng sai theo từng chữ.', cta: 'Nghe thử', href: `#/lesson/${first}/texts`,
       visual: `<div class="pv-dict"><span>${[14, 26, 38, 22, 44, 30, 18, 36, 24, 12].map(h => `<i style="height:${h}px"></i>`).join('')}</span><p>我<mark>门</mark>去学校<u>|</u></p></div>`,
+    },
+    {
+      kicker: 'Luyện nói', title: 'Chấm thanh điệu', text: 'Đọc một từ vào micro, xem giọng mình lên xuống có khớp với thanh điệu mẫu không.', cta: 'Đọc thử', href: `#/lesson/${first}/vocab`,
+      visual: '<div class="pv-tone"><svg viewBox="0 0 260 96"><path class="g" d="M20 58Q62 60 108 18M150 14Q196 34 240 84"/><path class="m" d="M20 62Q66 58 108 24M150 20Q190 44 240 78"/></svg><p><b>shí</b><b>jiàn</b></p></div>',
     },
     {
       kicker: 'Luyện viết', title: 'Đặt câu, AI chấm', text: 'Tự đặt câu với từng điểm ngữ pháp, AI chỉ ra chỗ sai và gợi ý cách sửa.', cta: 'Thử đặt câu', href: `#/lesson/${first}/grammar`,
@@ -637,12 +642,28 @@ function renderMockExamLive(main) {
   });
 }
 
+/* ===== Luyện phát âm (pronounce/) — chỉ nạp khi bấm micro ===== */
+// Từ có chữ Latin/số (vd "3D打印机") không tách được âm tiết nên không chấm.
+const canPronounce = (v) => !!v.pinyin && !/[A-Za-z0-9]/.test(v.hanzi);
+async function openPronounceModal(v) {
+  try {
+    const ui = await import(`./pronounce/ui.js${GAME_ASSET_VERSION}`);
+    ui.openPronounce(v, { speak });
+  } catch (e) {
+    console.warn(e);
+    alert('Không mở được phần luyện phát âm. Kiểm tra mạng rồi thử lại.');
+  }
+}
+
 /* ===== Vocab row renderer (shared) ===== */
 function vocabRowHtml(v, opts = {}) {
   const known = isKnown(v.key);
   return `
     <div class="vocab-row ${known ? 'known' : ''}" data-key="${v.key}">
-      <button class="vspeak" data-speak="${encodeURIComponent(v.hanzi)}" title="Phát âm">${SPEAKER_ICON_SVG}</button>
+      <div class="vsound">
+        <button class="vspeak" data-speak="${encodeURIComponent(v.hanzi)}" title="Nghe mẫu" aria-label="Nghe mẫu">${SPEAKER_ICON_SVG}</button>
+        ${canPronounce(v) ? `<button class="vspeak" data-pronounce title="Luyện phát âm" aria-label="Luyện phát âm">${MIC_ICON_SVG}</button>` : ''}
+      </div>
       <div class="vhanzi hanzi">${v.hanzi}</div>
       <div class="vmid">
         <div class="vpinyin-row"><span class="vpinyin">${v.pinyin}</span>${v.pos ? `<span class="vpos" title="${v.pos}">${v.pos}</span>` : ''}</div>
@@ -658,6 +679,12 @@ function vocabRowHtml(v, opts = {}) {
 function attachVocabRowEvents(container) {
   container.querySelectorAll('[data-speak]').forEach(btn => {
     btn.addEventListener('click', () => speak(decodeURIComponent(btn.getAttribute('data-speak'))));
+  });
+  container.querySelectorAll('[data-pronounce]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const v = ALL_VOCAB.find(x => x.key === btn.closest('.vocab-row').getAttribute('data-key'));
+      if (v) openPronounceModal(v);
+    });
   });
   container.querySelectorAll('[data-info-toggle]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -2683,6 +2710,7 @@ function openWordModal(v) {
   document.getElementById('wordPinyin').textContent = v.pinyin || '';
   document.getElementById('wordPos').textContent = v.pos || '';
   document.getElementById('wordVn').textContent = v.vn || '';
+  document.getElementById('wordPronounce').hidden = !canPronounce(v);
   const exEl = document.getElementById('wordExamples');
   exEl.innerHTML = v.examples && v.examples.length ? v.examples.map(exampleRowHtml).join('') : '<div class="empty-state">Chưa có ví dụ.</div>';
   attachVocabRowEvents(exEl);
@@ -2718,6 +2746,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('fcSpeak').addEventListener('click', () => {
     if (fcIndex < fcDeck.length) speak(fcDeck[fcIndex].hanzi);
   });
+  document.getElementById('fcPronounce').innerHTML = `${MIC_ICON_SVG} Luyện đọc`;
+  document.getElementById('fcPronounce').addEventListener('click', () => {
+    if (fcIndex < fcDeck.length && canPronounce(fcDeck[fcIndex])) openPronounceModal(fcDeck[fcIndex]);
+  });
   document.getElementById('fcWrong').addEventListener('click', () => fcNext(false));
   document.getElementById('fcCorrect').addEventListener('click', () => fcNext(true));
   document.getElementById('fcPrev').addEventListener('click', fcPrev);
@@ -2731,6 +2763,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const h = document.getElementById('wordHanzi').textContent;
     if (h) speak(h);
   });
+  document.getElementById('wordPronounce').addEventListener('click', () => { if (currentWordVocab) openPronounceModal(currentWordVocab); });
   document.getElementById('wordWriteBtn').addEventListener('click', () => {
     if (!currentWordVocab) return;
     closeWordModal();

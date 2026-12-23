@@ -4,9 +4,10 @@
    đáng thông báo, cập nhật WHATS_NEW_VERSION + nội dung FEATURES bên dưới để
    popup hiện lại đúng 1 lần cho người dùng cũ. */
 (function () {
-  var WHATS_NEW_VERSION = "1.4.26";
+  var WHATS_NEW_VERSION = "1.4.31";
   var STORAGE_KEY = "whatsNewShown_" + WHATS_NEW_VERSION;
   var FEATURES = [
+    "<strong>Luyện phát âm</strong> – bấm biểu tượng micro cạnh từ vựng, đọc to và xem thanh điệu của mình đúng chưa.",
     "<strong>Trò chơi từ vựng 3D</strong> – Rơi chữ, Đường đua và Bắn chữ: vừa chơi vừa ôn từ của từng cấp độ, mở ở mục Trò chơi từ vựng trong menu.",
     "<strong>Luyện ngữ pháp với AI</strong> – đặt câu áp dụng từng điểm ngữ pháp, được AI chấm đúng/sai và gợi ý sửa ngay trong tab Ngữ pháp.",
     "<strong>Tải giáo trình PDF</strong> – thêm nút tải file PDF giáo trình ngay tại mỗi cấp độ (cần đăng nhập).",
