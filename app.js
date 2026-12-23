@@ -371,8 +371,9 @@ function renderHome(main) {
         <div class="stat-card"><div class="num" id="homeKnownCount">${knownCount()}</div><div class="label">Từ đã thuộc</div></div>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 10px;">
-        <a href="#/vocab-all"><button class="btn btn-primary">Xem toàn bộ từ vựng</button></a>
+        <a href="#/games"><button class="btn btn-primary">Trò chơi</button></a>
         <a href="#/flashcard"><button class="btn btn-ghost">Bắt đầu Flashcard</button></a>
+        <a href="#/mock-exam"><button class="btn btn-ghost">Thi thử</button></a>
         ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener" onclick="return requireLoginToDownload(event)"><button class="btn btn-ghost">Tải giáo trình</button></a>` : ''}
       </div>
 
