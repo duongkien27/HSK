@@ -243,7 +243,6 @@ function requireLoginToDownload(e) {
 /* Băng giới thiệu ở trang chủ cấp độ: lời chào, trò chơi và tính năng nổi bật. */
 function homeSlides() {
   const first = LESSONS[0] ? LESSONS[0].id : 1;
-  const hasDictation = !APP_CONFIG.audioDir.includes('HSK4-2'); // 4 下 chưa có file mốc thời gian
   return [
     {
       title: '欢迎 · Chào mừng bạn!', cta: 'Vào bài đầu tiên', href: `#/lesson/${first}/vocab`, mark: '学',
@@ -258,7 +257,7 @@ function homeSlides() {
       kicker: 'Trợ lý AI', title: 'Hỏi AI bất cứ lúc nào', text: 'Thắc mắc từ vựng, ngữ pháp hay cách học? Nhắn cho trợ lý và nhận câu trả lời ngay.', cta: 'Mở trò chuyện', action: 'chat',
       visual: '<div class="pv-chat"><p>“了” dùng khi nào vậy?</p><p>Khi việc đã xong hoặc có thay đổi, ví dụ 下雨了。</p></div>',
     },
-    hasDictation && {
+    {
       kicker: 'Luyện nghe', title: 'Chép chính tả', text: 'Nghe từng câu trong bài khóa rồi gõ lại, xem đúng sai theo từng chữ.', cta: 'Nghe thử', href: `#/lesson/${first}/texts`,
       visual: `<div class="pv-dict"><span>${[14, 26, 38, 22, 44, 30, 18, 36, 24, 12].map(h => `<i style="height:${h}px"></i>`).join('')}</span><p>我<mark>门</mark>去学校<u>|</u></p></div>`,
     },
@@ -266,7 +265,7 @@ function homeSlides() {
       kicker: 'Luyện viết', title: 'Đặt câu, AI chấm', text: 'Tự đặt câu với từng điểm ngữ pháp, AI chỉ ra chỗ sai và gợi ý cách sửa.', cta: 'Thử đặt câu', href: `#/lesson/${first}/grammar`,
       visual: '<div class="pv-chat"><p>我明天去了北京。</p><p>“明天” chưa xảy ra nên bỏ “了”: 我明天去北京。</p></div>',
     },
-  ].filter(Boolean);
+  ];
 }
 
 function homeSlidesHtml() {
