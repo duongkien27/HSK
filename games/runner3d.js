@@ -3,9 +3,8 @@
    người chơi bấm bắt đầu nên không ảnh hưởng tốc độ tải các trang khác. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
-import { GameAudio } from './audio.js';
+import { Particles, canvasTexture, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
 
-const ASSETS = new URL('../assets/games/', import.meta.url).href;
 const LANE = 2.7;
 const RUN_LENGTH = 20;
 const STEPS = [0.2, 0.7];
@@ -34,90 +33,6 @@ const BENT_PROJECT = BASE_PROJECT.replace(
   'mvPosition.y -= 0.0021 * mvPosition.z * mvPosition.z;\ngl_Position = projectionMatrix * mvPosition;'
 );
 T.ShaderLib.depth.vertexShader = T.ShaderLib.depth.vertexShader.replace('#include <project_vertex>', BASE_PROJECT);
-T.ShaderChunk.project_vertex = BENT_PROJECT;
-
-const rand = (a, b) => a + Math.random() * (b - a);
-const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
-const damp = (cur, target, k, dt) => T.MathUtils.lerp(cur, target, 1 - Math.exp(-k * dt));
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-
-function shuffled(arr) {
-  const a = arr.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
-function canvasTexture(w, h, draw) {
-  const c = document.createElement('canvas');
-  c.width = w; c.height = h;
-  draw(c.getContext('2d'), w, h);
-  const t = new T.CanvasTexture(c);
-  t.colorSpace = T.SRGBColorSpace;
-  t.anisotropy = 4;
-  return t;
-}
-
-const lambert = (color, extra) => new T.MeshLambertMaterial(Object.assign({ color }, extra));
-
-/* ---------- Hạt (bụi, tia lửa, cánh hoa vỡ) ---------- */
-class Particles {
-  constructor(scene, max) {
-    this.max = max;
-    this.items = Array.from({ length: max }, () => ({ life: 0 }));
-    this.next = 0;
-    this.geo = new T.BufferGeometry();
-    this.pos = new Float32Array(max * 3);
-    this.col = new Float32Array(max * 4);
-    this.size = new Float32Array(max);
-    this.geo.setAttribute('position', new T.BufferAttribute(this.pos, 3));
-    this.geo.setAttribute('pcolor', new T.BufferAttribute(this.col, 4));
-    this.geo.setAttribute('psize', new T.BufferAttribute(this.size, 1));
-    this.mat = new T.ShaderMaterial({
-      transparent: true, depthWrite: false,
-      uniforms: { scale: { value: 600 } },
-      vertexShader: `attribute vec4 pcolor; attribute float psize; uniform float scale; varying vec4 vC;
-        void main(){ vC = pcolor; vec4 mv = modelViewMatrix * vec4(position,1.0); mv.y -= 0.0021*mv.z*mv.z;
-        gl_Position = projectionMatrix * mv; gl_PointSize = psize * scale / -mv.z; }`,
-      fragmentShader: `varying vec4 vC; void main(){ float d = length(gl_PointCoord - 0.5);
-        float a = smoothstep(0.5, 0.32, d) * vC.a; if (a < 0.01) discard; gl_FragColor = vec4(vC.rgb, a);
-        #include <colorspace_fragment>
-        }`,
-    });
-    this.points = new T.Points(this.geo, this.mat);
-    this.points.frustumCulled = false;
-    scene.add(this.points);
-    this.tmp = new T.Color();
-  }
-  emit(o) {
-    const p = this.items[this.next];
-    this.next = (this.next + 1) % this.max;
-    Object.assign(p, { grav: 0, drag: 0, scroll: 0, grow: 0, alpha: 1 }, o);
-    p.total = p.life;
-    this.tmp.set(o.color);
-    p.r = this.tmp.r; p.g = this.tmp.g; p.b = this.tmp.b;
-  }
-  update(dt, worldDz) {
-    for (let i = 0; i < this.max; i++) {
-      const p = this.items[i];
-      if (p.life <= 0) { this.size[i] = 0; continue; }
-      p.life -= dt;
-      p.vy -= p.grav * dt;
-      const k = Math.exp(-p.drag * dt);
-      p.vx *= k; p.vy *= k; p.vz *= k;
-      p.x += p.vx * dt; p.y += p.vy * dt; p.z += p.vz * dt + worldDz * p.scroll;
-      const f = Math.max(0, p.life / p.total);
-      this.pos.set([p.x, p.y, p.z], i * 3);
-      this.col.set([p.r, p.g, p.b, p.alpha * Math.min(1, f * 1.8)], i * 4);
-      this.size[i] = p.size * (1 + p.grow * (1 - f)) * (p.grow ? 1 : Math.min(1, f * 2));
-    }
-    this.geo.attributes.position.needsUpdate = true;
-    this.geo.attributes.pcolor.needsUpdate = true;
-    this.geo.attributes.psize.needsUpdate = true;
-  }
-}
 
 /* ---------- Cổng tam quan ---------- */
 const GATE_TEX = { w: 640, h: 300 };
@@ -500,113 +415,22 @@ class World {
   }
 }
 
-/* ---------- Tải tài nguyên ---------- */
-let assetsPromise = null;
-function loadAssets(onProgress) {
-  if (!assetsPromise) {
-    const loader = new T.GLTFLoader();
-    loader.setMeshoptDecoder(T.MeshoptDecoder);
-    const names = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'tree_pine', 'tree_pine_tall', 'bush_large', 'rock_small', 'rock_large', 'flower_red', 'mushroom_red', 'fence'];
-    let done = 0;
-    assetsPromise = Promise.all(names.map((n) => loader.loadAsync(`${ASSETS}models/${n}.glb`).then((g) => {
-      done++; if (assetsPromise.onProgress) assetsPromise.onProgress(done / names.length);
-      return [n, g];
-    }))).then(Object.fromEntries);
-    assetsPromise.catch(() => { assetsPromise = null; });
-  }
-  assetsPromise.onProgress = onProgress;
-  return assetsPromise;
-}
-
-/* ---------- Câu hỏi ---------- */
-const senses = (vn) => vn.toLowerCase().split(/[,;/()]/).map((s) => s.trim()).filter(Boolean);
-function makeQuestion(word, pool) {
-  const used = new Set(senses(word.vn));
-  const wrong = [];
-  for (const w of shuffled(pool)) {
-    if (wrong.length === 2) break;
-    const parts = senses(w.vn);
-    if (w.hanzi === word.hanzi || !parts.length || parts.some((p) => used.has(p))) continue;
-    parts.forEach((p) => used.add(p));
-    wrong.push(w.vn);
-  }
-  const options = shuffled([word.vn, ...wrong]);
-  return { word, options, answer: options.indexOf(word.vn) };
-}
+const MODELS = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'tree_pine', 'tree_pine_tall', 'bush_large', 'rock_small', 'rock_large', 'flower_red', 'mushroom_red', 'fence'];
 
 /* ---------- Game ---------- */
 export function startRunner3D({ deck, pool, diff, speak, onExit }) {
   const cfg = DIFFS[diff] || DIFFS.normal;
-  const root = document.createElement('div');
-  root.className = 'g3';
-  root.innerHTML = `
-    <canvas class="g3-canvas"></canvas>
-    <div class="g3-flash"></div>
-    <div class="g3-hud" hidden>
-      <div class="g3-top">
-        <div class="g3-btns">
-          <button type="button" class="g3-ic" data-a="exit" aria-label="Thoát"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-          <button type="button" class="g3-ic" data-a="pause" aria-label="Tạm dừng"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
-          <button type="button" class="g3-ic" data-a="mute" aria-label="Âm thanh"></button>
-        </div>
-        <div class="g3-stats"><div class="g3-lives"></div><div class="g3-score">0</div></div>
-      </div>
-      <div class="g3-progress"><i></i></div>
-      <button type="button" class="g3-word" aria-label="Nghe lại"><b></b><span></span></button>
-      <div class="g3-combo"></div>
-      <div class="g3-answers"></div>
-    </div>
-    <div class="g3-big"></div>
-    <div class="g3-panel g3-loading"><div class="g3-load-t">Đang dựng đường đua…</div><div class="g3-load"><i></i></div></div>`;
-  document.body.appendChild(root);
-  const prevOverflow = document.documentElement.style.overflow;
-  document.documentElement.style.overflow = 'hidden';
-  const $ = (s) => root.querySelector(s);
-  const sfx = new GameAudio();
+  // Chunk này dùng chung cho mọi vật liệu của thư viện, nên chỉ uốn cong khi
+  // game này đang mở để không ảnh hưởng game khác.
+  T.ShaderChunk.project_vertex = BENT_PROJECT;
+  const shell = createShell({
+    theme: 'g3-run', loadingText: 'Đang dựng đường đua…', bestKey: BEST_KEY, models: MODELS,
+    labels: { win: 'Về đích!', lose: 'Hết lượt!', again: 'Chạy lại' }, speak, onExit, run,
+  });
+  shell.onDestroy = () => { T.ShaderChunk.project_vertex = BASE_PROJECT; };
 
-  let renderer, raf = 0, dead = false, onKey, onHash, onVis, onResize;
-  const timers = new Set();
-
-  function destroy() {
-    if (dead) return;
-    dead = true;
-    cancelAnimationFrame(raf);
-    timers.clear();
-    window.removeEventListener('keydown', onKey);
-    window.removeEventListener('hashchange', onHash);
-    window.removeEventListener('resize', onResize);
-    document.removeEventListener('visibilitychange', onVis);
-    if (window.speechSynthesis) window.speechSynthesis.cancel();
-    sfx.dispose();
-    if (renderer) { renderer.dispose(); renderer.forceContextLoss(); }
-    document.documentElement.style.overflow = prevOverflow;
-    root.remove();
-  }
-  onHash = destroy;
-  window.addEventListener('hashchange', onHash);
-  const exit = () => { destroy(); onExit(); };
-
-  function fail(msg) {
-    const p = $('.g3-panel');
-    p.className = 'g3-panel';
-    p.innerHTML = `<div class="g3-card"><h2>Không mở được game</h2><p>${esc(msg)}</p><div class="g3-row"><button type="button" class="g3-btn pri">Quay lại</button></div></div>`;
-    p.querySelector('button').onclick = exit;
-  }
-
-  try {
-    renderer = new T.WebGLRenderer({ canvas: $('.g3-canvas'), antialias: true, powerPreference: 'high-performance' });
-  } catch (e) {
-    fail('Trình duyệt hoặc máy này không hỗ trợ đồ hoạ 3D (WebGL).');
-    return { destroy };
-  }
-
-  loadAssets((p) => { const b = $('.g3-load i'); if (b) b.style.width = `${p * 100}%`; })
-    .then((assets) => { if (!dead) run(assets); })
-    .catch((e) => { console.error(e); if (!dead) fail('Không tải được dữ liệu game. Kiểm tra mạng rồi thử lại.'); });
-
-  function run(assets) {
-    let pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
-    renderer.setPixelRatio(pixelRatio);
+  function run(sh, assets) {
+    const { root, $, sfx, renderer, later, popup } = sh;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = T.PCFShadowMap;
     const scene = new T.Scene();
@@ -614,7 +438,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     const trees = {};
     Object.entries(assets).forEach(([k, g]) => { if (k !== 'scholar' && k !== 'coin') trees[k] = g.scene; });
     const world = new World(scene, trees);
-    const particles = new Particles(scene, 420);
+    const particles = new Particles(scene, 420, 0.0021);
 
     const shared = {
       red: lambert(0xc62a24), redDark: lambert(0x9e1f1d), gold: lambert(0xf4be42, { emissive: 0x4a3000 }),
@@ -658,34 +482,22 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     let coinNext = 0;
 
     /* Trạng thái */
-    let mode = 'count', time = 0, countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0, critter = 1;
+    let mode = 'count', countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0, critter = 1;
     let shake = 0, fovKick = 0, slow = 1, won3d = false;
     let queue, qIndex, score, combo, maxCombo, lives, right, missed, q = null, resolved = true, locked = false;
     let base;
 
-    // Hẹn giờ theo thời gian trong game, để tạm dừng thì mọi thứ cùng dừng.
-    const later = (sec, fn) => { timers.add({ at: time + sec, fn }); };
-
-    const introTime = () => time - countStart;
+    const introTime = () => sh.time - countStart;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    onResize = () => {
-      const w = root.clientWidth, h = root.clientHeight;
-      renderer.setSize(w, h, false);
+    sh.resize = (w, h) => {
       camera.aspect = w / h;
       const portrait = w / h < 0.9;
       base = portrait ? { look: 1.7, dist: 11.5, h: 6.4, fov: Math.min(76, 2 * Math.atan(0.36 / (w / h)) * 57.3) } : { look: 0.9, dist: 8, h: 4.4, fov: 54 };
-      particles.mat.uniforms.scale.value = h * pixelRatio * 0.9;
+      particles.mat.uniforms.scale.value = h * sh.pixelRatio * 0.9;
     };
-    window.addEventListener('resize', onResize);
-    onResize();
-
-    const muteIcon = () => {
-      $('[data-a=mute]').innerHTML = sfx.muted
-        ? '<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.500l5 5M21 9.500l-5 5"/></svg>'
-        : '<svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.5 9.500zM15.5 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg>';
-    };
-    muteIcon();
+    sh.canPause = () => mode === 'play' || mode === 'count';
+    sh.lowQuality = () => { world.sun.castShadow = false; };
 
     function setLane(i, silent) {
       if (mode !== 'play' || locked || i < 0 || i > 2) return;
@@ -694,59 +506,28 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       root.querySelectorAll('.g3-ans').forEach((el, k) => el.classList.toggle('on', k === lane));
     }
 
-    function renderLives() {
-      $('.g3-lives').innerHTML = [0, 1, 2].map((i) => `<svg class="${i < lives ? '' : 'off'}" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-9.6-9.300C.9 8.2 2.8 4.5 6.5 4.500c2.3 0 4 1.2 5.5 3.2 1.5-2 3.2-3.2 5.5-3.2 3.7 0 5.6 3.7 4.1 7.200C19.5 16.3 12 21 12 21z"/></svg>`).join('');
-    }
-    function popup(text, cls = '') {
-      const el = $('.g3-big');
-      el.className = `g3-big ${cls}`;
-      el.innerHTML = text;
-      el.getAnimations().forEach((a) => a.cancel());
-      el.animate([
-        { opacity: 0, transform: 'translate(-50%,-50%) scale(.3) rotate(-8deg)' },
-        { opacity: 1, transform: 'translate(-50%,-50%) scale(1.15) rotate(2deg)', offset: 0.25 },
-        { opacity: 1, transform: 'translate(-50%,-50%) scale(1)', offset: 0.7 },
-        { opacity: 0, transform: 'translate(-50%,-90%) scale(1.05)' },
-      ], { duration: 950, easing: 'ease-out', fill: 'forwards' });
-    }
-    function flash(color) {
-      const f = $('.g3-flash');
-      f.style.background = color;
-      f.animate([{ opacity: 0.55 }, { opacity: 0 }], { duration: 420, easing: 'ease-out' });
-    }
-
-    function reset() {
-      timers.clear();
-      countStart = time;
+    sh.reset = () => {
+      countStart = sh.time;
       queue = shuffled(deck).slice(0, RUN_LENGTH);
       qIndex = -1; score = 0; combo = 0; maxCombo = 0; lives = 3; right = 0; missed = [];
       q = null; resolved = true; locked = false; lane = 1; laneX = 0; jumpT = -1; slow = 1;
-      speed = 0; targetSpeed = 0; world.season = 0; sfx.season = 0; sfx.stopMusic();
+      speed = 0; targetSpeed = 0; world.season = 0; sfx.season = 0;
       if (won3d) { won3d = false; scholar.cheer(0); }
       gates.forEach((g) => { g.root.visible = false; });
       gate = null;
-      renderLives();
-      $('.g3-score').textContent = '0';
-      $('.g3-progress i').style.width = '0%';
-      $('.g3-combo').textContent = '';
-      $('.g3-word').classList.remove('show');
-      $('.g3-answers').innerHTML = '';
-      $('.g3-hud').hidden = false;
-      const panel = $('.g3-panel'); if (panel) panel.remove();
       mode = 'count';
       playAct('idle', 0.2);
-      ['3', '2', '1'].forEach((n, i) => later(0.35 + i * 0.75, () => { popup(n, 'cn'); sfx.play('count'); }));
-      later(2.6, () => {
+      sh.countdown(() => {
         popup('跑!', 'cn go'); sfx.play('go'); sfx.startMusic();
         mode = 'play'; targetSpeed = cfg.speed; playAct('run', 0.25);
         later(0.35, nextQuestion);
       });
-    }
+    };
 
     function nextQuestion() {
       qIndex++;
       if (qIndex >= queue.length) { finish(true); return; }
-      q = makeQuestion(queue[qIndex], pool);
+      q = makeQuestion(queue[qIndex], pool, 2);
       resolved = false; locked = false; slow = 1;
       const t = Math.max(cfg.time * 0.62, cfg.time - right * 0.09);
       targetSpeed = cfg.speed + right * 0.28;
@@ -758,9 +539,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       w.querySelector('span').textContent = q.word.pinyin || '';
       w.classList.add('show');
       w.animate([{ transform: 'translateX(-50%) translateY(-40px) scale(.7)', opacity: 0 }, { transform: 'translateX(-50%) translateY(6px) scale(1.06)', opacity: 1, offset: 0.6 }, { transform: 'translateX(-50%)', opacity: 1 }], { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' });
-      $('.g3-answers').innerHTML = q.options.map((o, i) => `<button type="button" class="g3-ans${i === lane ? ' on' : ''}" data-i="${i}">${esc(o)}</button>`).join('');
-      root.querySelectorAll('.g3-ans').forEach((el, i) => el.animate([{ transform: 'translateY(60px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, delay: 60 * i, easing: 'cubic-bezier(.2,.8,.3,1.2)', fill: 'backwards' }));
-      if (!sfx.muted) { speak(q.word.hanzi); sfx.duckFor(1.1); }
+      sh.setAnswers(q.options, lane);
+      sh.say(q.word.hanzi);
     }
 
     function burst(x, y, z, colors, n, power) {
@@ -774,16 +554,13 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       resolved = true;
       const ok = lane === q.answer;
       const x = (lane - 1) * LANE;
-      root.querySelectorAll('.g3-ans').forEach((el, i) => {
-        if (i === q.answer) el.classList.add('ok'); else if (i === lane) el.classList.add('bad'); else el.classList.add('dim');
-      });
+      sh.markAnswers(q.answer, lane);
       gate.bays.forEach((b, i) => b.plaque.material.color.set(i === q.answer ? 0xb8ffb0 : 0x8a8a9a));
       if (ok) {
         right++; combo++; maxCombo = Math.max(maxCombo, combo);
         const gain = 100 + Math.min(combo - 1, 10) * 20;
         score += gain;
-        $('.g3-score').textContent = score;
-        $('.g3-score').animate([{ transform: 'scale(1.5)' }, { transform: 'scale(1)' }], { duration: 300 });
+        sh.setScore(score);
         fovKick = reduce ? 0 : 9;
         sfx.play('coin', { vol: 0.8, rate: 1 + Math.min(combo, 8) * 0.04 }); sfx.play('right', { step: Math.min(combo - 1, 5) });
         burst(x, 1.6, -1.5, [0xffd54a, 0xffffff, 0xff7f6b, 0x7be0a5, 0x7cc8ff], 46, 8);
@@ -793,18 +570,17 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
           c.v.set(rand(-3, 3), rand(6, 10), rand(-4, 1));
         }
         popup(combo >= 3 ? `<small>连击</small>×${combo}` : pick(['对!', '好!', '棒!']), 'good');
-        const cb = $('.g3-combo');
-        cb.textContent = combo >= 2 ? `Combo ×${combo}` : '';
+        sh.setCombo(combo);
         if (right % 5 === 0) {
           world.season = (world.season + 1) % SEASONS.length;
           later(0.9, () => { popup(SEASONS[world.season].name, 'cn'); sfx.season = world.season; sfx.play('gong'); });
         }
       } else {
-        lives--; combo = 0; missed.push({ word: q.word, chose: q.options[lane] });
-        renderLives();
-        $('.g3-combo').textContent = '';
+        lives--; combo = 0; missed.push(q.word);
+        sh.setLives(lives);
+        sh.setCombo(0);
         shake = reduce ? 0 : 0.7; slow = 0.22; jumpT = -1;
-        flash('#e2342b');
+        sh.flash('#e2342b');
         playAct('hit', 0.05);
         sfx.play('crash'); sfx.play('hurt', { vol: 0.7 });
         burst(x, 1.4, -1.3, [0x9e1f1d, 0xc62a24, 0xf4be42, 0x6d3a22], 44, 7);
@@ -812,7 +588,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         popup('✗', 'bad');
       }
       gate.bays[q.answer].target = 1;
-      $('.g3-progress i').style.width = `${((qIndex + 1) / queue.length) * 100}%`;
+      sh.setProgress((qIndex + 1) / queue.length);
       if (lives <= 0) { later(0.35, () => finish(false)); return; }
       later(ok ? 0.75 : 1.5, nextQuestion);
       if (!ok) later(0.7, () => { slow = 1; });
@@ -825,40 +601,11 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       if (won) { won3d = true; later(0.25, () => scholar.cheer(1)); }
       sfx.stopMusic(); sfx.play(won ? 'win' : 'lose');
       if (won) for (let i = 0; i < 6; i++) later(i * 0.3, () => burst(rand(-3, 3), rand(2.5, 4.5), rand(-4, 0), [0xffd54a, 0xff7f6b, 0x7be0a5, 0x7cc8ff, 0xf9a8c4], 40, 7));
-      let best = 0;
-      try { best = Number(localStorage.getItem(BEST_KEY)) || 0; if (score > best) localStorage.setItem(BEST_KEY, String(score)); } catch (e) { /* storage unavailable */ }
+      const best = sh.saveBest(score);
       later(won ? 1.5 : 1.2, () => {
-        $('.g3-hud').hidden = true;
         gates.forEach((g) => { g.root.visible = false; });
-        const answered = qIndex + (won ? 0 : 1);
-        const stars = won ? (missed.length === 0 ? 3 : missed.length === 1 ? 2 : 1) : 0;
-        const p = document.createElement('div');
-        p.className = 'g3-panel';
-        p.innerHTML = `<div class="g3-card">
-          <div class="g3-stars">${[0, 1, 2].map((i) => `<svg class="${i < stars ? 'on' : ''}" viewBox="0 0 24 24"><path d="M12 2.500l2.9 6.1 6.6.9-4.8 4.6 1.2 6.600L12 17.500l-5.9 3.2 1.2-6.600L2.5 9.500l6.6-.9z"/></svg>`).join('')}</div>
-          <h2>${won ? 'Về đích!' : 'Hết lượt!'}</h2>
-          <div class="g3-final">${score}</div>
-          <div class="g3-sub">${score > best && score > 0 ? 'Kỷ lục mới!' : `Kỷ lục: ${Math.max(best, score)}`} · Đúng ${right}/${answered} · Combo cao nhất ×${maxCombo}</div>
-          ${missed.length ? `<div class="g3-miss"><h3>Từ cần ôn lại</h3>${missed.map((m) => `<button type="button" data-say="${esc(m.word.hanzi)}"><b>${esc(m.word.hanzi)}</b><i>${esc(m.word.pinyin || '')}</i><span>${esc(m.word.vn)}</span></button>`).join('')}</div>` : ''}
-          <div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="again">Chạy lại</button></div></div>`;
-        root.appendChild(p);
-        p.querySelector('.g3-card').animate([{ transform: 'translateY(60px) scale(.9)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 380, easing: 'cubic-bezier(.2,.8,.3,1.1)' });
+        sh.results({ won, score, best, right, answered: qIndex + (won ? 0 : 1), maxCombo, missed });
       });
-    }
-
-    let paused = false;
-    const musicLabel = () => { $('[data-a=music]').textContent = `Nhạc nền: ${sfx.musicOn ? 'Bật' : 'Tắt'}`; };
-    function setPause(v) {
-      if (v === paused || (mode !== 'play' && mode !== 'count')) return;
-      paused = v;
-      sfx.pause(v);
-      if (v) {
-        const p = document.createElement('div');
-        p.className = 'g3-panel';
-        p.innerHTML = '<div class="g3-card"><h2>Tạm dừng</h2><button type="button" class="g3-toggle" data-a="music"></button><div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="resume">Chơi tiếp</button></div></div>';
-        root.appendChild(p);
-        musicLabel();
-      } else { const p = $('.g3-panel'); if (p) p.remove(); }
     }
 
     let swipe = null;
@@ -878,55 +625,20 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       swipe = null;
     });
     root.addEventListener('pointercancel', () => { swipe = null; });
-    root.addEventListener('click', (e) => {
-      const say = e.target.closest('[data-say]');
-      if (say) { speak(say.dataset.say); return; }
-      if (e.target.closest('.g3-word') && q) { speak(q.word.hanzi); return; }
-      const b = e.target.closest('[data-a]');
-      if (!b) return;
-      const a = b.dataset.a;
-      if (a === 'exit') exit();
-      else if (a === 'pause') setPause(true);
-      else if (a === 'resume') setPause(false);
-      else if (a === 'music') { sfx.toggleMusic(); musicLabel(); }
-      else if (a === 'again') reset();
-      else if (a === 'mute') { if (sfx.toggleMute() && window.speechSynthesis) window.speechSynthesis.cancel(); muteIcon(); b.blur(); }
-    });
-    onKey = (e) => {
+    $('.g3-word').addEventListener('click', () => { if (q) speak(q.word.hanzi); });
+    sh.key = (e) => {
       if (e.key === 'ArrowLeft' || e.key === 'a') setLane(lane - 1);
       else if (e.key === 'ArrowRight' || e.key === 'd') setLane(lane + 1);
       else if (['1', '2', '3'].includes(e.key)) setLane(Number(e.key) - 1);
-      else if (e.key === 'Escape' || e.key === 'p') setPause(!paused);
-      else return;
-      e.preventDefault();
+      else return false;
+      return true;
     };
-    window.addEventListener('keydown', onKey);
-    onVis = () => { if (document.hidden) setPause(true); };
-    document.addEventListener('visibilitychange', onVis);
 
     /* Vòng lặp */
     const look = new T.Vector3(0, 1.8, -7);
-    let last = performance.now(), slowFrames = 0, frames = 0;
 
-    function tick(now) {
-      if (dead) return;
-      raf = requestAnimationFrame(tick);
-      const raw = (now - last) / 1000;
-      last = now;
-      if (paused) return;
-      const dt = Math.min(raw, 0.05);
-      // Máy yếu: hạ độ phân giải trước, rồi mới tắt bóng đổ.
-      frames++; if (raw > 0.028 && raw < 0.3) slowFrames++;
-      if (frames === 90) {
-        if (slowFrames > 45) {
-          if (pixelRatio > 1) { pixelRatio = Math.max(1, pixelRatio - 0.5); renderer.setPixelRatio(pixelRatio); onResize(); }
-          else if (world.sun.castShadow) world.sun.castShadow = false;
-        }
-        frames = slowFrames = 0;
-      }
-      time += dt;
-      [...timers].forEach((t) => { if (time >= t.at) { timers.delete(t); t.fn(); } });
-
+    sh.frame = (dt) => {
+      const time = sh.time;
       speed = damp(speed, targetSpeed * slow, slow < 1 ? 14 : 3.2, dt);
       const dz = speed * dt;
       world.update(dt, dz, time);
@@ -964,7 +676,6 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       const phase1 = acts.run.time / acts.run.getClip().duration;
       // Hai lần chạm đất trong một chu kỳ chạy.
       if (act === acts.run && jumpT < 0 && speed > 3 && STEPS.some((s) => (phase0 < s && phase1 >= s) || (phase1 < phase0 && (s > phase0 || s <= phase1)))) sfx.play('step', { vol: 0.8 });
-      sfx.pump();
       critter -= dt;
       if (critter <= 0 && mode !== 'end') { critter = rand(1.6, 4.5); sfx.play(world.season === 3 ? 'cricket' : 'bird'); }
       scholar.update(dt, time, speed);
@@ -1008,10 +719,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       if (shake > 0.01) { camera.position.x += rand(-1, 1) * shake * 0.4; camera.position.y += rand(-1, 1) * shake * 0.4; camera.rotation.z += rand(-1, 1) * shake * 0.03; }
       world.sky.position.copy(camera.position);
       renderer.render(scene, camera);
-    }
-    reset();
-    raf = requestAnimationFrame((n) => { last = n; tick(n); });
+    };
   }
 
-  return { destroy };
+  return shell;
 }

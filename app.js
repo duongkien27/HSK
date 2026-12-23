@@ -196,8 +196,7 @@ async function route() {
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
   if (parts[0] === 'mock-exam' && parts[1] === 'live') { renderMockExamLive(main); highlightNav('mock-exam'); return; }
   if (parts[0] === 'mock-exam') { renderMockExam(main); highlightNav('mock-exam'); return; }
-  if (parts[0] === 'games' && parts[1] === 'word-drop') { renderWordDropSetup(main); highlightNav('games'); return; }
-  if (parts[0] === 'games' && parts[1] === 'runner') { renderRunnerSetup(main); highlightNav('games'); return; }
+  if (parts[0] === 'games' && GAMES[parts[1]]) { renderGameSetup(main, parts[1]); highlightNav('games'); return; }
   if (parts[0] === 'games') { renderGamesHub(main); highlightNav('games'); return; }
   renderHome(main); highlightNav('home');
 }
@@ -1686,311 +1685,113 @@ function ensureAiChatWidget() {
 }
 
 /* ===== Trò chơi từ vựng ===== */
+const GAMES = {
+  'word-drop': {
+    title: 'Rơi chữ', cover: 'lantern', bestKey: 'hsk_lantern_best_v1', script: 'lantern3d.js', entry: 'startLantern3D',
+    desc: 'Đèn trời mang chữ Hán đang rơi xuống hồ. Chọn đúng nghĩa để thắp sáng, thả đèn bay lên.',
+    how: ['Đọc chữ trên đèn, bấm nghĩa đúng trong 4 ô.', 'Trả lời càng sớm càng nhiều điểm.', 'Sai hoặc để đèn chạm nước là mất 1 mạng.'],
+    diffs: { easy: ['Dễ', '9 giây'], normal: ['Vừa', '6,5 giây'], hard: ['Khó', '4,4 giây'] },
+    pinyin: true, minWords: 4, start: 'Thả đèn',
+  },
+  runner: {
+    title: 'Đường đua từ vựng', cover: 'runner', bestKey: 'hsk_runner_best_v1', script: 'runner3d.js', entry: 'startRunner3D',
+    desc: 'Đưa sĩ tử lên kinh ứng thí, chạy qua đúng cửa mang nghĩa của từ.',
+    how: ['Vuốt hoặc chạm để đổi làn, trên máy tính dùng phím ← →.', 'Chạy qua cửa ghi nghĩa đúng.', 'Tông nhầm cửa là mất 1 mạng.'],
+    diffs: { easy: ['Dễ', '7 giây'], normal: ['Vừa', '5,4 giây'], hard: ['Khó', '4 giây'] },
+    pinyin: false, minWords: 3, start: 'Bắt đầu chạy',
+  },
+};
+// Thư viện 3D nặng hơn hẳn phần còn lại của app nên chỉ nạp khi thực sự chơi.
+const GAME_ASSET_VERSION = new URL(document.currentScript.src).search;
+const gameCover = (g) => `../assets/games/covers/${g.cover}.jpg${GAME_ASSET_VERSION}`;
+const gameBest = (g) => Number(localStorage.getItem(g.bestKey)) || 0;
+
 function renderGamesHub(main) {
   main.innerHTML = `
     <div class="main-inner">
       <div class="section-title">${GAME_ICON_SVG} Trò chơi từ vựng</div>
-      <p class="page-desc">Ôn từ vựng qua các trò chơi nhanh — có điểm số, mạng sống và animation.</p>
+      <p class="page-desc">Ôn từ vựng ${APP_CONFIG.level} bằng trò chơi 3D. Mỗi lượt 20 từ, khoảng 2–3 phút.</p>
       <div class="games-grid">
-        <a href="#/games/word-drop" class="game-card">
-          <div class="game-card-icon">🍂</div>
-          <div class="game-card-title">Rơi chữ</div>
-          <div class="game-card-desc">Chọn đúng nghĩa trước khi chữ Hán rơi chạm đáy.</div>
-        </a>
-        <a href="#/games/runner" class="game-card">
-          <div class="game-card-icon">🏃</div>
-          <div class="game-card-title">Đường đua từ vựng</div>
-          <div class="game-card-desc">Game 3D: đưa sĩ tử chạy qua đúng cửa mang nghĩa của từ.</div>
-        </a>
-        <div class="game-card game-card-soon">
-          <div class="game-card-icon">🎯</div>
-          <div class="game-card-title">Bắn chữ</div>
-          <div class="game-card-desc">Bắn trúng đúng từ theo nghĩa yêu cầu trước khi chúng bay qua.</div>
-          <div class="game-card-badge">Sắp ra mắt</div>
-        </div>
+        ${Object.entries(GAMES).map(([id, g]) => `
+          <a href="#/games/${id}" class="game-card">
+            <img src="${gameCover(g)}" alt="" width="960" height="540" loading="lazy">
+            <div class="game-card-body">
+              <div class="game-card-title">${g.title}</div>
+              <div class="game-card-desc">${g.desc}</div>
+              ${gameBest(g) ? `<div class="game-card-best">Kỷ lục ${gameBest(g)}</div>` : ''}
+            </div>
+          </a>`).join('')}
       </div>
     </div>
   `;
 }
 
-/* ----- Rơi chữ (Word Drop) ----- */
-function renderWordDropSetup(main) {
+function renderGameSetup(main, id) {
+  const g = GAMES[id];
+  const prefKey = `hsk_game_setup_${id}`;
+  const pref = { scope: 'all', diff: 'normal', pinyin: true };
+  try { Object.assign(pref, JSON.parse(localStorage.getItem(prefKey))); } catch (e) { /* dùng mặc định */ }
+  const unknown = totalVocabCount() - knownCount();
+  const chips = (name, options, current) => options.map(([value, label, hint]) => `
+    <label class="gs-opt"><input type="radio" name="${name}" value="${value}" ${value === current ? 'checked' : ''}><span><b>${label}</b><small>${hint}</small></span></label>`).join('');
+
   main.innerHTML = `
     <div class="main-inner">
-      <div class="section-title">${GAME_ICON_SVG} Rơi chữ</div>
-      <p class="page-desc">Hán tự rơi dần xuống — bấm đúng nghĩa trước khi nó chạm đáy. Sai hoặc để rơi hết 3 lần là thua.</p>
-      <div class="fc-setup">
-        <label>Phạm vi từ vựng</label>
-        <select id="wdScope">
-          <option value="all">Toàn bộ ${LESSONS.length} bài (${totalVocabCount()} từ)</option>
-          <option value="unknown">Chỉ từ chưa thuộc (${totalVocabCount() - knownCount()} từ)</option>
-          ${LESSONS.map(l => `<option value="lesson-${l.id}">Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}
-        </select>
-        <label>Độ khó (tốc độ rơi)</label>
-        <div class="radio-group" id="wdDiffGroup">
-          <div class="radio-chip" data-diff="easy">Dễ</div>
-          <div class="radio-chip active" data-diff="normal">Vừa</div>
-          <div class="radio-chip" data-diff="hard">Khó</div>
+      <form class="gs" id="gsForm">
+        <div class="gs-cover">
+          <img src="${gameCover(g)}" alt="" width="960" height="540">
+          <a class="gs-back" href="#/games">‹ Trò chơi</a>
+          <div class="gs-title"><h1>${g.title}</h1>${gameBest(g) ? `<span>Kỷ lục ${gameBest(g)}</span>` : ''}</div>
         </div>
-        <div style="margin-top:20px;">
-          <button class="btn btn-primary" id="wdStart">Bắt đầu chơi</button>
+        <div class="gs-body">
+          <ul class="gs-how">${g.how.map(h => `<li>${h}</li>`).join('')}</ul>
+          <fieldset><legend>Ôn từ nào?</legend>
+            <div class="gs-opts">${chips('scope', [['all', 'Tất cả', `${totalVocabCount()} từ`], ['unknown', 'Chưa thuộc', `${unknown} từ`], ['lesson', 'Theo bài', 'Chọn một bài']], pref.scope)}</div>
+            <select name="lesson" aria-label="Chọn bài">${LESSONS.map(l => `<option value="${l.id}" ${l.id === pref.lesson ? 'selected' : ''}>Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}</select>
+          </fieldset>
+          <fieldset><legend>Tốc độ <small>(thời gian cho mỗi từ)</small></legend>
+            <div class="gs-opts">${chips('diff', Object.entries(g.diffs).map(([k, v]) => [k, ...v]), pref.diff)}</div>
+          </fieldset>
+          ${g.pinyin ? `<label class="gs-switch"><span><b>Hiện pinyin</b><small>Tắt để luyện nhận mặt chữ</small></span><input type="checkbox" name="pinyin" ${pref.pinyin ? 'checked' : ''}><i></i></label>` : ''}
+          <p class="gs-error" role="alert" hidden></p>
+          <button class="gs-start" id="gsStart">${g.start}</button>
         </div>
-      </div>
+      </form>
     </div>
   `;
-  let wdDiff = 'normal';
-  document.querySelectorAll('#wdDiffGroup .radio-chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      document.querySelectorAll('#wdDiffGroup .radio-chip').forEach(c => c.classList.remove('active'));
-      chip.classList.add('active');
-      wdDiff = chip.getAttribute('data-diff');
-    });
-  });
-  document.getElementById('wdStart').addEventListener('click', async () => {
-    const scope = document.getElementById('wdScope').value;
-    const btn = document.getElementById('wdStart');
-    const originalLabel = btn.textContent;
+  const form = document.getElementById('gsForm');
+  const btn = document.getElementById('gsStart');
+  const error = form.querySelector('.gs-error');
+  const showError = (msg) => { error.textContent = msg; error.hidden = !msg; };
+  const sync = () => { form.elements.lesson.hidden = form.elements.scope.value !== 'lesson'; showError(''); };
+  form.addEventListener('change', sync);
+  sync();
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = form.elements;
+    const lessonId = Number(f.lesson.value);
+    const opts = { scope: f.scope.value, lesson: lessonId, diff: f.diff.value, pinyin: f.pinyin ? f.pinyin.checked : true };
+    try { localStorage.setItem(prefKey, JSON.stringify(opts)); } catch (err) { /* storage unavailable */ }
     btn.disabled = true;
     btn.textContent = 'Đang tải…';
     try {
-      if (scope === 'all' || scope === 'unknown') await ensureAllLessonsLoaded();
-      else await ensureLessonLoaded(parseInt(scope.replace('lesson-', ''), 10));
+      if (opts.scope === 'lesson') await ensureLessonLoaded(lessonId);
+      else await ensureAllLessonsLoaded();
+      const deck = ALL_VOCAB.filter(v => opts.scope === 'all' || (opts.scope === 'unknown' ? !isKnown(v.key) : v.lessonId === lessonId));
+      if (deck.length < g.minWords) { showError(`Phạm vi này chỉ còn ${deck.length} từ, cần ít nhất ${g.minWords} từ. Hãy chọn phạm vi khác.`); return; }
+      await startGame(g, deck, opts);
+    } catch (err) {
+      console.error(err);
+      showError('Không tải được game. Kiểm tra mạng rồi thử lại.');
     } finally {
       btn.disabled = false;
-      btn.textContent = originalLabel;
-    }
-    let deck;
-    if (scope === 'all') deck = ALL_VOCAB.slice();
-    else if (scope === 'unknown') deck = ALL_VOCAB.filter(v => !isKnown(v.key));
-    else { const lid = parseInt(scope.replace('lesson-', ''), 10); deck = ALL_VOCAB.filter(v => v.lessonId === lid); }
-    if (deck.length < 4) { alert('Cần ít nhất 4 từ trong phạm vi này để chơi (và để có đủ đáp án nhiễu).'); return; }
-    shuffle(deck);
-    startWordDrop(main, deck, wdDiff);
-  });
-}
-
-function startWordDrop(main, deck, diff) {
-  const baseDuration = diff === 'easy' ? 7200 : diff === 'hard' ? 3600 : 5200;
-  const wrongPoolSource = ALL_VOCAB.length >= 20 ? ALL_VOCAB : deck;
-  let idx = 0;
-  let score = 0;
-  let lives = 3;
-  let roundToken = 0;
-  let rafId = null;
-
-  main.innerHTML = `
-    <div class="main-inner wd-game">
-      <div class="wd-topbar">
-        <button type="button" class="btn btn-ghost wd-quit" id="wdQuit">${CROSS_ICON_SVG} Thoát</button>
-        <div class="wd-score">Điểm: <span id="wdScoreVal">0</span></div>
-        <div class="wd-lives" id="wdLives"></div>
-      </div>
-      <div class="wd-dropzone" id="wdDropzone">
-        <div class="wd-floor"></div>
-      </div>
-      <div class="wd-answers" id="wdAnswers"></div>
-    </div>
-  `;
-  document.getElementById('wdQuit').addEventListener('click', () => {
-    cancelAnimationFrame(rafId);
-    location.hash = '#/games';
-  });
-
-  function renderLives() {
-    const livesEl = document.getElementById('wdLives');
-    if (!livesEl) return;
-    livesEl.innerHTML = Array.from({ length: 3 }).map((_, i) =>
-      `<span class="wd-heart${i < lives ? '' : ' wd-heart-lost'}">${HEART_ICON_SVG}</span>`
-    ).join('');
-  }
-  renderLives();
-
-  function pickChoices(correct) {
-    const seen = new Set([correct.vn]);
-    const wrongs = [];
-    const pool = wrongPoolSource.slice();
-    shuffle(pool);
-    for (const w of pool) {
-      if (wrongs.length >= 3) break;
-      if (seen.has(w.vn)) continue;
-      seen.add(w.vn);
-      wrongs.push(w.vn);
-    }
-    const choices = [correct.vn, ...wrongs];
-    shuffle(choices);
-    return choices;
-  }
-
-  function nextRound() {
-    if (idx >= deck.length) { endWordDrop(true); return; }
-    const word = deck[idx++];
-    roundToken++;
-    const myToken = roundToken;
-    const choices = pickChoices(word);
-
-    const dz = document.getElementById('wdDropzone');
-    if (!dz) return;
-    dz.querySelectorAll('.wd-falling').forEach(el => el.remove());
-    const el = document.createElement('div');
-    el.className = 'wd-falling';
-    el.innerHTML = `<div class="wd-hanzi">${word.hanzi}</div><div class="wd-pinyin">${word.pinyin || ''}</div>`;
-    dz.appendChild(el);
-
-    const answersEl = document.getElementById('wdAnswers');
-    answersEl.innerHTML = choices.map((c, i) =>
-      `<button type="button" class="wd-answer-btn" data-i="${i}">${c}</button>`
-    ).join('');
-    answersEl.querySelectorAll('.wd-answer-btn').forEach((btn, i) => {
-      btn.addEventListener('click', () => handleAnswer(btn, word, choices[i], myToken, el));
-    });
-
-    const duration = Math.max(2200, baseDuration - Math.floor(score / 5) * 350);
-    const dzHeight = dz.clientHeight;
-    const elHeight = el.offsetHeight || 80;
-    const start = performance.now();
-    function step(now) {
-      if (myToken !== roundToken) return;
-      const p = Math.min(1, (now - start) / duration);
-      el.style.top = (p * (dzHeight - elHeight)) + 'px';
-      if (p >= 1) { handleMiss(word, myToken, el); return; }
-      rafId = requestAnimationFrame(step);
-    }
-    rafId = requestAnimationFrame(step);
-  }
-
-  function revealCorrect(word) {
-    document.querySelectorAll('.wd-answer-btn').forEach(b => {
-      b.disabled = true;
-      if (b.textContent === word.vn) b.classList.add('wd-answer-correct');
-    });
-  }
-
-  function handleAnswer(btn, word, chosen, myToken, el) {
-    if (myToken !== roundToken) return;
-    roundToken++;
-    const correct = chosen === word.vn;
-    if (correct) {
-      document.querySelectorAll('.wd-answer-btn').forEach(b => { b.disabled = true; });
-      btn.classList.add('wd-answer-correct');
-      el.classList.add('wd-falling-correct');
-      score++;
-      const scoreEl = document.getElementById('wdScoreVal');
-      if (scoreEl) scoreEl.textContent = score;
-    } else {
-      btn.classList.add('wd-answer-wrong');
-      revealCorrect(word);
-      el.classList.add('wd-falling-wrong');
-      lives--;
-      renderLives();
-    }
-    setTimeout(() => { lives <= 0 ? endWordDrop(false) : nextRound(); }, 700);
-  }
-
-  function handleMiss(word, myToken, el) {
-    if (myToken !== roundToken) return;
-    roundToken++;
-    el.classList.add('wd-falling-wrong');
-    revealCorrect(word);
-    lives--;
-    renderLives();
-    setTimeout(() => { lives <= 0 ? endWordDrop(false) : nextRound(); }, 600);
-  }
-
-  function endWordDrop(cleared) {
-    cancelAnimationFrame(rafId);
-    const total = idx;
-    const pct = total ? Math.round((score / total) * 100) : 0;
-    main.innerHTML = `
-      <div class="main-inner">
-        <div class="wd-end">
-          <div class="wd-end-icon">${cleared ? '🏆' : '💥'}</div>
-          <div class="wd-end-title">${cleared ? 'Hoàn thành!' : 'Hết mạng!'}</div>
-          <div class="wd-end-score">${score}/${total} câu đúng (${pct}%)</div>
-          <div class="wd-end-actions">
-            <button type="button" class="btn btn-ghost" id="wdRetryBtn">↻ Chơi lại</button>
-            <button type="button" class="btn btn-primary" id="wdBackBtn">Danh sách trò chơi</button>
-          </div>
-        </div>
-      </div>
-    `;
-    document.getElementById('wdRetryBtn').addEventListener('click', () => {
-      shuffle(deck);
-      startWordDrop(main, deck, diff);
-    });
-    document.getElementById('wdBackBtn').addEventListener('click', () => { location.hash = '#/games'; });
-  }
-
-  nextRound();
-}
-
-/* ----- Đường đua từ vựng (Vocab Runner) ----- */
-function renderRunnerSetup(main) {
-  main.innerHTML = `
-    <div class="main-inner">
-      <div class="section-title">🏃 Đường đua từ vựng</div>
-      <p class="page-desc">Điều khiển sĩ tử lên kinh ứng thí, chạy qua đúng cửa mang nghĩa của từ. Vuốt hoặc chạm sang trái/phải, trên máy tính dùng phím ← →. Mỗi lượt 20 từ, có 3 mạng.</p>
-      <div class="fc-setup">
-        <label>Phạm vi từ vựng</label>
-        <select id="rnScope">
-          <option value="all">Toàn bộ ${LESSONS.length} bài (${totalVocabCount()} từ)</option>
-          <option value="unknown">Chỉ từ chưa thuộc (${totalVocabCount() - knownCount()} từ)</option>
-          ${LESSONS.map(l => `<option value="lesson-${l.id}">Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}
-        </select>
-        <label>Độ khó (tốc độ chạy)</label>
-        <div class="radio-group" id="rnDiffGroup">
-          <div class="radio-chip" data-diff="easy">Dễ</div>
-          <div class="radio-chip active" data-diff="normal">Vừa</div>
-          <div class="radio-chip" data-diff="hard">Khó</div>
-        </div>
-        <div style="margin-top:20px;">
-          <button class="btn btn-primary" id="rnStart">Bắt đầu chạy</button>
-        </div>
-      </div>
-    </div>
-  `;
-  let rnDiff = 'normal';
-  document.querySelectorAll('#rnDiffGroup .radio-chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      document.querySelectorAll('#rnDiffGroup .radio-chip').forEach(c => c.classList.remove('active'));
-      chip.classList.add('active');
-      rnDiff = chip.getAttribute('data-diff');
-    });
-  });
-  document.getElementById('rnStart').addEventListener('click', async () => {
-    const scope = document.getElementById('rnScope').value;
-    const btn = document.getElementById('rnStart');
-    const originalLabel = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = 'Đang tải…';
-    try {
-      if (scope === 'all' || scope === 'unknown') await ensureAllLessonsLoaded();
-      else await ensureLessonLoaded(parseInt(scope.replace('lesson-', ''), 10));
-    } finally {
-      btn.disabled = false;
-      btn.textContent = originalLabel;
-    }
-    let deck;
-    if (scope === 'all') deck = ALL_VOCAB.slice();
-    else if (scope === 'unknown') deck = ALL_VOCAB.filter(v => !isKnown(v.key));
-    else { const lid = parseInt(scope.replace('lesson-', ''), 10); deck = ALL_VOCAB.filter(v => v.lessonId === lid); }
-    if (deck.length < 3) { alert('Cần ít nhất 3 từ trong phạm vi này để chơi.'); return; }
-    btn.disabled = true;
-    btn.textContent = 'Đang tải…';
-    try {
-      await startRunner(deck, rnDiff);
-    } catch (e) {
-      console.error(e);
-      alert('Không tải được game. Kiểm tra mạng rồi thử lại.');
-    } finally {
-      btn.disabled = false;
-      btn.textContent = originalLabel;
+      btn.textContent = g.start;
     }
   });
 }
 
-// Game 3D nặng hơn hẳn phần còn lại của app nên chỉ nạp khi thực sự chơi.
-const GAME_ASSET_VERSION = new URL(document.currentScript.src).search;
-async function startRunner(deck, diff) {
+async function startGame(g, deck, opts) {
   if (!document.querySelector('link[data-games]')) {
     const css = document.createElement('link');
     css.rel = 'stylesheet';
@@ -1999,11 +1800,12 @@ async function startRunner(deck, diff) {
     document.head.appendChild(css);
     await new Promise(resolve => { css.onload = css.onerror = resolve; });
   }
-  const game = await import(`./games/runner3d.js${GAME_ASSET_VERSION}`);
-  game.startRunner3D({
+  const game = await import(`./games/${g.script}${GAME_ASSET_VERSION}`);
+  game[g.entry]({
     deck,
     pool: ALL_VOCAB.length >= 20 ? ALL_VOCAB.slice() : deck,
-    diff,
+    diff: opts.diff,
+    pinyin: opts.pinyin,
     speak,
     onExit: () => { location.hash = '#/games'; },
   });
