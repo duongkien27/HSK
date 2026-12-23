@@ -1700,6 +1700,13 @@ const GAMES = {
     diffs: { easy: ['Dễ', '7 giây'], normal: ['Vừa', '5,4 giây'], hard: ['Khó', '4 giây'] },
     pinyin: false, minWords: 3, start: 'Bắt đầu chạy',
   },
+  archery: {
+    title: 'Bắn chữ', cover: 'kite', bestKey: 'hsk_kite_best_v1', script: 'kite3d.js', entry: 'startKite3D',
+    desc: 'Xem nghĩa tiếng Việt, giương cung bắn trúng con diều mang đúng chữ Hán.',
+    how: ['Đọc nghĩa ở trên, tìm diều mang đúng chữ Hán.', 'Chạm vào diều để bắn. Bắn nhanh được nhiều điểm hơn.', 'Bắn nhầm hoặc hết giờ là mất 1 mạng.'],
+    diffs: { easy: ['Dễ', '11 giây'], normal: ['Vừa', '8 giây'], hard: ['Khó', '5,5 giây'] },
+    pinyin: false, minWords: 4, start: 'Giương cung',
+  },
 };
 // Thư viện 3D nặng hơn hẳn phần còn lại của app nên chỉ nạp khi thực sự chơi.
 const GAME_ASSET_VERSION = new URL(document.currentScript.src).search;

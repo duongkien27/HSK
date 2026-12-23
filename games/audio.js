@@ -219,6 +219,12 @@ export class GameAudio {
         [7, 5, 4, 2, 0].forEach((d, i) => this.pluck(degree(root, d), t + 0.35 + i * 0.2, 0.5 * v, this.fx, -0.6));
         this.drum(t + 0.3, 0.6 * v);
         break;
+      case 'shoot':
+        this.pluck(43, t, 0.7 * v, this.fx, 3); this.tone(t, 320, 90, 0.12, 0.35 * v, 'triangle');
+        this.hiss(t + 0.02, 0.3, 2400, 1.2, 0.4 * v, this.fx, 'bandpass', 900);
+        break;
+      case 'hitkite': this.hiss(t, 0.09, 2600, 0.6, 0.7 * v); this.tone(t, 240, 120, 0.1, 0.4 * v, 'triangle'); this.hiss(t + 0.05, 0.3, 3400, 1.5, 0.2 * v); break;
+      case 'flutter': for (let i = 0; i < 7; i++) this.hiss(t + i * 0.075, 0.06, 900 + Math.random() * 500, 1, 0.16 * v); break;
       case 'tick': this.block(t, 1050, 0.3 * v); break;
       case 'float': this.hiss(t, 1.1, 350, 0.9, 0.22 * v, this.fx, 'bandpass', 1500); break;
       case 'splash':

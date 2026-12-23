@@ -108,3 +108,23 @@
 @media (max-height: 480px) {
   .g3-lake .g3-word { top: auto; bottom: 74px; }
 }
+
+/* Bắn chữ: đề bài nằm trên thẻ, đáp án là các con diều trong cảnh 3D. */
+.g3-kite { background: #6fb6cf; }
+.g3-kite .g3-loading { background: linear-gradient(#3f8fb8, #ffdcae); }
+.g3-kite .g3-canvas { cursor: crosshair; }
+.g3-kite.hot .g3-canvas { cursor: pointer; }
+.g3-kite .g3-word { min-width: min(320px, 78vw); max-width: calc(100vw - 28px); white-space: normal; padding: 8px 22px 14px; overflow: hidden; }
+.g3-kite .g3-word.ask { pointer-events: none; }
+.g3-kite .g3-word.ask b { font-family: inherit; font-size: clamp(22px, 3.6vh, 32px); font-weight: 850; line-height: 1.2; }
+.g3-kite .g3-word.ask span { font-size: 13.5px; color: #7b6a72; }
+.g3-kite .g3-word em { display: block; font-style: normal; font-weight: 800; color: #2a1a33; }
+.g3-kite .g3-word.yes { background: #e2f7e4; box-shadow: 0 5px 0 #35a35a, 0 14px 30px rgba(30, 10, 50, .28); }
+.g3-kite .g3-word.miss { background: #ffe9e6; box-shadow: 0 5px 0 #d34b40, 0 14px 30px rgba(30, 10, 50, .28); }
+/* Chữ khen ngắn, không che các con diều đang bay. */
+.g3-kite .g3-big { white-space: nowrap; font-size: clamp(54px, 10vh, 92px); }
+.g3-time { position: absolute; left: 0; bottom: 0; width: 100%; height: 7px; background: #35a35a; transform-origin: left; }
+.g3-time.low { background: #e5453d; }
+.g3-word:not(.ask) .g3-time { display: none; }
+@media (max-width: 640px) { .g3-kite .g3-combo { top: auto; bottom: calc(24px + env(safe-area-inset-bottom)); left: auto; right: 18px; font-size: 22px; } }
+@media (max-height: 480px) { .g3-kite .g3-word { min-width: 0; } }

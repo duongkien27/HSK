@@ -104,6 +104,22 @@ export function makeQuestion(word, pool, wrongCount) {
   return { word, options, answer: options.indexOf(word.vn) };
 }
 
+// Hỏi nghĩa, đáp án là chữ Hán. Ưu tiên một, hai chữ nhiễu trông giống (chung một
+// chữ Hán) để người chơi phải nhìn kỹ mặt chữ.
+export function makeHanziQuestion(word, pool, wrongCount) {
+  const used = new Set(senses(word.vn)), seen = new Set([word.hanzi]);
+  const alike = (w) => [...w.hanzi].some((c) => word.hanzi.includes(c));
+  const all = shuffled(pool), near = all.filter(alike).slice(0, 2);
+  const wrong = [];
+  for (const w of [...near, ...all]) {
+    if (wrong.length === wrongCount) break;
+    if (seen.has(w.hanzi) || w.hanzi.length > 6 || senses(w.vn).some((p) => used.has(p))) continue;
+    seen.add(w.hanzi);
+    wrong.push(w.hanzi);
+  }
+  return { word, options: shuffled([word.hanzi, ...wrong]) };
+}
+
 /* ---------- Tải model ---------- */
 const modelCache = {};
 export function loadModels(names, onProgress) {

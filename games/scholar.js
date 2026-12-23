@@ -7,7 +7,7 @@ const ROBE = 0x4b9fd1, TRIM = 0xfdf7e8, INK = 0x24243c, SASH = 0x25407a;
 
 const mat = (color, extra) => new T.MeshLambertMaterial(Object.assign({ color }, extra));
 
-export function buildScholar(gltf) {
+export function buildScholar(gltf, { quiver = false } = {}) {
   const root = T.cloneSkinned(gltf.scene);
   root.updateMatrixWorld(true);
   const bone = (n) => root.getObjectByName(n);
@@ -121,6 +121,20 @@ export function buildScholar(gltf) {
     geo.computeVertexNormals();
   };
 
+  /* Ống tên (thay cho gùi khi bắn cung) */
+  if (quiver) {
+    const q = new T.Group();
+    mesh(new T.CylinderGeometry(0.15, 0.12, 0.82, 14), mat(0x7a2f24), 0, 0, 0, q);
+    [0.36, -0.1, -0.36].forEach((y) => mesh(new T.CylinderGeometry(0.158, 0.158, 0.06, 14), gold, 0, y, 0, q));
+    for (let i = 0; i < 6; i++) {
+      const g = i * 1.05, x = Math.cos(g) * 0.075, z = Math.sin(g) * 0.075;
+      mesh(new T.CylinderGeometry(0.014, 0.014, 0.5, 5), bamboo, x, 0.55, z, q);
+      [0, 1.57].forEach((r) => { mesh(new T.PlaneGeometry(0.11, 0.2), mat(i % 2 ? 0xe2463c : 0xfdf7e8, { side: T.DoubleSide }), x, 0.72, z, q).rotation.y = r + g; });
+    }
+    q.position.set(-0.08, 1.56, -0.36); q.rotation.z = -0.42;
+    wear('Torso', q);
+  }
+
   /* Gùi sách */
   const pack = new T.Group();
   const box = (w, h, d, m, x, y, z) => mesh(new T.BoxGeometry(w, h, d), m, x, y, z, pack);
@@ -153,12 +167,13 @@ export function buildScholar(gltf) {
   mesh(new T.CylinderGeometry(0.014, 0.03, 0.13, 6), gold, 0, -0.35, 0, lamp);
   lamp.position.x = 0.48;
   pack.add(lamp);
-  wear('Torso', pack);
+  if (!quiver) wear('Torso', pack);
 
   /* Giơ hai tay mừng khi về đích */
   const qp = new T.Quaternion(), qr = new T.Quaternion(), axis = new T.Vector3(), rootQ = new T.Quaternion();
   let cheer = 0;
   const rest = {};
+  ['UpperArmL', 'UpperArmR', 'LowerArmL', 'LowerArmR'].forEach((n) => { rest[n] = bone(n).quaternion.clone(); });
   const raise = (name, side, amount) => {
     const bn = bone(name);
     bn.quaternion.copy(rest[name]);
@@ -168,9 +183,21 @@ export function buildScholar(gltf) {
     bn.quaternion.premultiply(qp.clone().invert().multiply(qr).multiply(qp));
   };
 
+  const from = new T.Vector3(), to = new T.Vector3();
   return {
     root,
-    cheer(v) { cheer = v; ['UpperArmL', 'UpperArmR'].forEach((n) => { rest[n] = bone(n).quaternion.clone(); }); },
+    boneAt(name, out) { return bone(name).getWorldPosition(out); },
+    // Xoay một xương để đoạn xương -> con của nó chỉ theo hướng dir (toạ độ thế giới).
+    point(name, child, dir) {
+      const bn = bone(name);
+      bn.getWorldPosition(from); bone(child).getWorldPosition(to);
+      qr.setFromUnitVectors(to.sub(from).normalize(), dir);
+      bn.parent.getWorldQuaternion(qp);
+      bn.quaternion.premultiply(qp.clone().invert().multiply(qr).multiply(qp));
+      bn.updateMatrixWorld(true);
+    },
+    // Trả tay về tư thế gốc trước, vì point() có thể đã xoay chúng.
+    cheer(v) { cheer = v; Object.keys(rest).forEach((n) => bone(n).quaternion.copy(rest[n])); },
     // Gọi sau mixer.update()
     update(dt, t, speed) {
       gust = T.MathUtils.lerp(gust, Math.min(1.25, speed / 15), 1 - Math.exp(-5 * dt));
