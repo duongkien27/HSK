@@ -655,6 +655,48 @@ a.game-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,
 .wd-end-score { font-size: 15px; color: var(--muted); margin-bottom: 22px; }
 .wd-end-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
+/* Đường đua từ vựng (Vocab Runner) */
+.rn-prompt {
+  text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 10px; margin-bottom: 12px;
+}
+.rn-prompt-hanzi { font-size: 28px; font-weight: 700; line-height: 1.2; }
+.rn-prompt-pinyin { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.rn-track {
+  position: relative; height: 320px; overflow: hidden; margin-bottom: 10px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--orange-light) 0%, var(--card) 70%);
+}
+.rn-lane-line {
+  position: absolute; left: 50%; top: 0; bottom: 0; width: 0; border-left: 2px dashed var(--line);
+  transform: translateX(-1px);
+}
+.rn-gate { position: absolute; left: 0; right: 0; top: -110px; display: flex; gap: 6px; padding: 0 10px; }
+.rn-lane {
+  flex: 1; background: var(--card); border: 2px solid var(--orange); border-radius: 12px;
+  padding: 14px 8px; text-align: center; font-size: 14px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12); transition: transform 0.1s ease;
+}
+.rn-lane:hover { transform: translateY(-2px); }
+.rn-lane-correct { background: var(--green, #2f9e5c) !important; border-color: var(--green, #2f9e5c) !important; color: #fff !important; }
+.rn-lane-wrong { background: var(--red, #e24b3c) !important; border-color: var(--red, #e24b3c) !important; color: #fff !important; }
+.rn-runner {
+  position: absolute; left: 50%; bottom: 16px; font-size: 42px; line-height: 1;
+  transform: translateX(-50%); animation: rn-bounce 0.5s ease-in-out infinite alternate;
+  transition: transform 0.35s ease;
+}
+@keyframes rn-bounce { 0% { transform: translateX(-50%) translateY(0); } 100% { transform: translateX(-50%) translateY(-8px); } }
+.rn-runner.rn-dash-left { transform: translateX(calc(-50% - 70px)); animation: none; }
+.rn-runner.rn-dash-right { transform: translateX(calc(-50% + 70px)); animation: none; }
+.rn-runner.rn-stumble { animation: rn-stumble-kf 0.6s ease; }
+@keyframes rn-stumble-kf {
+  0% { transform: translateX(-50%) rotate(0deg); }
+  30% { transform: translateX(-50%) rotate(-25deg) translateY(4px); }
+  60% { transform: translateX(-50%) rotate(15deg); }
+  100% { transform: translateX(-50%) rotate(0deg); }
+}
+.rn-hint { text-align: center; font-size: 12.5px; color: var(--muted); }
+
 /* Flashcard modal */
 .modal-overlay {
   display: none; position: fixed; inset: 0; background: rgba(30,20,10,0.55);
