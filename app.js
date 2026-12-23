@@ -369,7 +369,7 @@ function nextLesson(known) {
 }
 const levelDir = () => location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p));
 // Cảnh đại diện từng bài (số thứ tự bài khóa), chọn sao cho các bài gần nhau khác bối cảnh.
-const LESSON_SCENES = { hsk1: '011010201012100', hsk2: '010011100200200', hsk3: '001001002000100000', hsk4: '0000010000', 'hsk4-2': '0000000000' };
+const LESSON_SCENES = { hsk1: '011010201012100', hsk2: '010011100200200', hsk3: '001001002000200000', hsk4: '0000010101', 'hsk4-2': '0000000000' };
 const lessonScene = (l) => `../assets/people/posters/${levelDir()}-${l.id}-${LESSON_SCENES[levelDir()][LESSONS.indexOf(l)] || 0}.webp${GAME_ASSET_VERSION}`;
 const DOWNLOAD_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M4 16.5h16V20a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" opacity="0.35"/><path d="M10.9 3h2.2v8.2h3.4L12 16.6l-4.5-5.4h3.4Z"/></svg>';
 
