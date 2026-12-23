@@ -975,78 +975,128 @@ html, body {
 .stroke-controls .btn { flex: 1; }
 
 /* Level picker (landing page) */
-.home { min-height: 100vh; background: var(--bg); }
+.home { min-height: 100vh; background: var(--bg); --hero-ink: #2d1420; --hero-glass: rgba(255, 255, 255, .72); }
 
-.home-hero {
-  position: relative;
-  overflow: hidden;
-  /* Dùng thẳng var(--orange)/var(--accent2) (giống topbar/feedback panel…)
-     thay vì màu cố định — trước đây hero vẫn giữ nguyên màu cam dù đổi
-     theme (chỉ các phần nhỏ như badge/nút đổi theo), nhìn "đơn giản"/không
-     rõ đổi theme vì mảng nền LỚN NHẤT lại không phản ứng theo theme. */
-  background:
-    radial-gradient(ellipse 60% 70% at 12% -15%, rgba(255,255,255,.28), transparent 60%),
-    radial-gradient(ellipse 65% 85% at 108% 115%, rgba(0,0,0,.28), transparent 60%),
-    linear-gradient(150deg, var(--orange) 0%, var(--accent2) 100%);
-  color: #fff; text-align: center;
-  padding: 56px 24px 72px;
-}
-.home-hero::before {
-  content: "";
-  position: absolute; inset: 0;
-  background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 2px, transparent 2px 28px);
-  pointer-events: none;
-}
-.home-hero-hanzi {
-  position: absolute; right: 1%; top: 50%; transform: translateY(-50%);
-  font-size: 280px; font-weight: 700; line-height: 1;
-  color: rgba(255,255,255,0.07);
-  font-family: "PingFang SC", "Microsoft YaHei", "Heiti SC", "SimHei", "Noto Sans SC", sans-serif;
-  pointer-events: none; user-select: none; z-index: 0;
-}
-/* Ảnh minh hoạ theo theme (cây thông Noel / cành mai Tết) — do theme.js
-   TẠO BẰNG JS (SVG, xem buildNoelSVG/buildTetSVG), không phải ảnh tĩnh. Mặc
-   định ẩn (mobile-first); chỉ hiện từ @media (min-width: 1040px) trở lên,
-   vì cột nội dung giữa rộng 720px căn giữa, cần dư tối thiểu ~148px mỗi
-   bên để ảnh rộng 130px (neo cách lề trái 18px) không bao giờ đè vào cột
-   đó — dưới ngưỡng này ẩn hẳn để không có nguy cơ chồng chữ, thay vì chỉ
-   thu nhỏ. */
-.home-hero-deco { position: absolute; inset: 0; pointer-events: none; z-index: 0; display: none; }
-.home-hero-deco svg { position: absolute; left: 18px; bottom: 0; width: 130px; height: auto; opacity: 0.95; }
+/* Cảnh nền dựng từ thế giới 3D của trò chơi (assets/home). */
+.home-hero { position: relative; overflow: hidden; color: var(--hero-ink); background: #f3cf9a; }
+.home-hero-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 100%; }
+/* Sương sáng phía sau chữ để dễ đọc. */
+.home-hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 238, 212, .82) 0%, rgba(255, 238, 212, .6) 30%, rgba(255, 238, 212, 0) 54%); }
+:root[data-theme] .home-hero-art::after { display: none; }
+/* Theme Noel/Tết: nhuộm cảnh nền theo màu theme, chữ chuyển sang trắng. */
+:root[data-theme] .home { --hero-ink: #fff; }
+:root[data-theme] .home-hero { background: linear-gradient(120deg, var(--orange-dark) 0%, var(--orange) 100%); }
+:root[data-theme] .home-hero-art { opacity: .3; mix-blend-mode: luminosity; }
+.home-hero-deco { position: absolute; inset: 0; pointer-events: none; display: none; }
+.home-hero-deco svg { position: absolute; left: 52%; bottom: 0; width: 130px; height: auto; }
 @media (min-width: 1040px) {
   :root[data-theme="noel"] .home-hero-deco, :root[data-theme="tet"] .home-hero-deco { display: block; }
 }
-.home-hero-inner { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; }
-.home-hero h1 { margin: 0 0 12px; font-size: 32px; font-weight: 800; letter-spacing: .3px; }
-.home-hero p { margin: 0 0 28px; font-size: 15.5px; color: rgba(255,255,255,0.92); line-height: 1.6; }
-.home-stats { display: flex; justify-content: center; gap: 36px; margin-bottom: 32px; flex-wrap: wrap; }
-.home-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; }
-.home-stat strong { font-size: 24px; font-weight: 800; }
-.home-stat span { font-size: 12.5px; color: rgba(255,255,255,0.85); font-weight: 600; text-transform: uppercase; letter-spacing: .4px; }
-.home-hero-actions { display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; }
-/* Chưa đăng nhập: nút đăng nhập chuyển vào đây, cùng hàng với 2 nút trên —
-   style giống .btn-hero-ghost cho đồng bộ — xem arrangeHeroLoginArea() trong
-   study-stats.js */
-.home-hero-actions .auth-slot { margin-left: 0; }
-.home-hero-actions .auth-login {
-  padding: 10px 18px; border-radius: 8px; font-size: 14px; font-weight: 700;
-  background: rgba(255,255,255,0.16); color: #fff;
+
+.home-kites img { position: absolute; width: clamp(92px, 10vw, 150px); transform-origin: 50% 30%; animation: kite-sway 7s ease-in-out infinite alternate; }
+.home-kites img:nth-child(1) { left: 48%; top: 19%; }
+.home-kites img:nth-child(2) { left: 60%; top: 9%; animation-duration: 8.4s; animation-delay: -3s; }
+.home-kites img:nth-child(3) { left: 73%; top: 14%; animation-duration: 6.4s; animation-delay: -5s; }
+.home-kites img:nth-child(4) { left: 86%; top: 20%; animation-duration: 7.8s; animation-delay: -1.6s; }
+@keyframes kite-sway {
+  0% { transform: translate(-8px, 7px) rotate(-6deg); }
+  50% { transform: translate(5px, -9px) rotate(3deg); }
+  100% { transform: translate(12px, 4px) rotate(7deg); }
 }
-.home-hero-actions .auth-login:hover { background: rgba(255,255,255,0.26); }
+@media (prefers-reduced-motion: reduce) { .home-kites img { animation: none; } }
 
-/* Chưa đăng nhập: streak chuyển xuống đây (dòng riêng dưới hàng nút), căn giữa */
-.home-hero-loggedout { display: flex; justify-content: center; margin-top: 18px; }
-.home-hero-loggedout:empty { margin-top: 0; }
-.btn-hero-primary { background: #fff; color: var(--orange-dark); }
-.btn-hero-primary:hover { background: #fff6ec; }
-.btn-hero-ghost { background: rgba(255,255,255,0.16); color: #fff; }
-.btn-hero-ghost:hover { background: rgba(255,255,255,0.26); }
+.home-hero-inner { position: relative; z-index: 1; max-width: 1264px; min-height: clamp(500px, 68vh, 640px); margin: 0 auto; padding: 18px 32px 84px; display: flex; flex-direction: column; }
+.home-hero-topline { display: flex; align-items: center; gap: 10px; position: relative; z-index: 2; }
+.home-brand { margin-right: auto; font-size: 19px; font-weight: 850; }
+.home-hero-topline .streak-badge { background: var(--hero-glass); color: #2d1420; padding: 8px 14px; border-radius: 20px; }
+.home-hero-topline .auth-slot { margin-left: 0; }
+.home-hero-topline .auth-login { background: #2d1420; color: #fff; padding: 9px 18px; border-radius: 20px; font: inherit; font-size: 14px; font-weight: 700; }
+.home-hero-topline .auth-avatar { width: 38px; height: 38px; border: 2px solid #fff; }
+.nowrap { white-space: nowrap; }
+.home-hero-text { margin: auto 0; max-width: 530px; padding-top: 28px; }
+.home-hero h1 { margin: 0 0 14px; font-size: clamp(34px, 4.2vw, 54px); font-weight: 850; line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+.home-hero p { margin: 0 0 26px; max-width: 420px; font-size: 17px; line-height: 1.55; }
+.home-hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.btn-hero { padding: 14px 24px; border: 0; border-radius: 14px; font: inherit; font-size: 16px; font-weight: 800; text-decoration: none; cursor: pointer; transition: transform .15s; }
+.btn-hero:hover { transform: translateY(-2px); }
+.btn-hero:focus-visible, .home-main a:focus-visible { outline: 3px solid #1f6f9c; outline-offset: 3px; }
+.btn-hero-primary { background: #c23a22; color: #fff; }
+:root[data-theme] .btn-hero-primary { background: #fff; color: var(--orange-dark); }
+.btn-hero-ghost { background: var(--hero-glass); color: #2d1420; }
 
-.home-main { padding: 44px 24px 56px; }
-.home-main-inner { max-width: 1040px; margin: 0 auto; }
-.home-section-title {
-  color: var(--ink); text-align: center;
-  margin: 0 0 22px; font-size: 20px; font-weight: 800;
+.home-main { padding: 48px 32px 120px; display: flex; flex-direction: column; gap: 60px; }
+.home-main-inner { width: 100%; max-width: 1200px; margin: 0 auto; }
+.home-section-title { margin: 0 0 18px; color: var(--ink); font-size: 25px; font-weight: 850; letter-spacing: -.01em; }
+.home-section-note { margin: -10px 0 18px; color: var(--muted); font-size: 15px; }
+
+.level-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.level-card { --lv: #c9342a; position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; box-shadow: 0 2px 10px rgba(74, 44, 20, .1); transition: transform .18s, box-shadow .18s; }
+.level-card:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(74, 44, 20, .18); }
+.lv-hsk2 { --lv: #a86a00; } .lv-hsk3 { --lv: #c4500f; } .lv-hsk4 { --lv: #4f7d1f; } .lv-hsk4-2 { --lv: #00803a; }
+.level-cover { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top; }
+.level-info { flex: 1; display: flex; flex-direction: column; padding: 14px 16px 16px; }
+.level-info h3 { margin: 0; color: var(--lv); font-size: 20px; font-weight: 850; }
+.level-info p { margin: 2px 0 12px; font-size: 14.5px; line-height: 1.4; }
+.level-meta { margin-top: auto; color: var(--muted); font-size: 13.5px; }
+.level-progress { margin-top: 4px; color: var(--muted); font-size: 13.5px; }
+.level-progress i { display: none; height: 6px; margin: 6px 0; overflow: hidden; border-radius: 6px; background: var(--line); }
+.level-progress b { display: block; height: 100%; min-width: 6px; border-radius: 6px; background: var(--lv); }
+.level-card.current { box-shadow: 0 0 0 3px var(--lv), 0 10px 24px rgba(74, 44, 20, .16); }
+.level-card.current .level-progress i { display: block; }
+.level-card.current h3 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.level-card.current h3::after { content: "Đang học"; padding: 4px 9px; border-radius: 20px; background: var(--lv); color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; }
+
+.home-games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.home-game { position: relative; overflow: hidden; border-radius: 18px; aspect-ratio: 16 / 10; color: #fff; text-decoration: none; background: #1c1638; }
+.home-game img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.home-game:hover img { transform: scale(1.05); }
+.home-game > div { position: absolute; inset: auto 0 0; padding: 56px 20px 18px; background: linear-gradient(180deg, rgba(28, 22, 56, 0), rgba(28, 22, 56, .88) 58%); }
+.home-game h3 { margin: 0 0 2px; font-size: 21px; font-weight: 850; }
+.home-game p { margin: 0; font-size: 14.5px; line-height: 1.4; }
+
+.home-links { border-top: 1px solid var(--line); }
+.home-links a { display: flex; align-items: baseline; gap: 20px; padding: 18px 4px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.home-links a::after { content: "→"; margin-left: auto; color: var(--orange-dark); font-size: 20px; transition: transform .18s; }
+.home-links a:hover::after { transform: translateX(5px); }
+.home-links strong { flex: 0 0 150px; font-size: 18px; font-weight: 800; }
+.home-links span { color: var(--muted); font-size: 15px; line-height: 1.4; }
+
+@media (max-width: 1040px) { .level-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) {
+  .home-hero { background: #64b2d6; }
+  .home-hero-art img { top: auto; bottom: 0; height: 650px; }
+  .home-hero-art::after { background: linear-gradient(180deg, rgba(255, 238, 212, .45) 0%, rgba(255, 238, 212, .45) 40%, rgba(255, 238, 212, 0) 62%); }
+  /* Chừa đáy cố định cho diều và sĩ tử, chữ dài bao nhiêu cũng không đè lên. */
+  .home-hero-inner { min-height: 0; padding: 14px 18px 370px; }
+  .home-brand { font-size: 17px; }
+  .home-hero-topline .streak-badge { padding: 8px 12px; }
+  .home-hero-topline .streak-text { font-size: 0; }
+  .home-hero-topline .streak-count { font-size: 14px; }
+  .exam-goal-banner { padding: 11px 14px; }
+  .exam-goal-stats { gap: 6px 18px; }
+  .home-hero-text { margin: 0; padding-top: 26px; }
+  .home-hero h1 { font-size: 34px; }
+  .home-hero p { margin-bottom: 18px; font-size: 16px; }
+  .btn-hero { padding: 13px 18px; font-size: 15px; }
+  .home-kites img { width: 78px; }
+  .home-kites img:nth-child(n) { top: auto; }
+  .home-kites img:nth-child(1) { left: 4%; bottom: 196px; }
+  .home-kites img:nth-child(2) { left: 27%; bottom: 222px; }
+  .home-kites img:nth-child(3) { left: 51%; bottom: 228px; }
+  .home-kites img:nth-child(4) { left: 76%; bottom: 200px; }
+  .home-main { padding: 30px 16px 110px; gap: 44px; }
+  .home-section-title { font-size: 22px; margin-bottom: 14px; }
+  .home-section-note { margin-top: -6px; }
+  .level-grid { grid-template-columns: 1fr; gap: 12px; }
+  .level-card { flex-direction: row; }
+  .level-cover { width: 45%; aspect-ratio: auto; height: 116px; }
+  .level-card.current .level-cover { height: 126px; }
+  .level-info { padding: 12px 14px; }
+  .level-info p { margin-bottom: 6px; }
+  .home-games { grid-template-columns: 1fr; gap: 12px; }
+  .home-game { aspect-ratio: 16 / 9; }
+  .home-links a { gap: 2px 12px; display: grid; grid-template-columns: 1fr auto; align-items: center; }
+  .home-links a::after { grid-area: 1 / 2 / 3 / 3; }
 }
 .features-modal {
   background: var(--bg); border-radius: 14px; width: 100%; max-width: 440px;
@@ -1075,18 +1125,6 @@ html, body {
   margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--line);
 }
 .features-group-title-first { margin-top: 0; padding-top: 0; border-top: none; }
-.level-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px,1fr)); gap: 20px; }
-.level-card {
-  background: var(--card); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ink);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.18); transition: transform .15s, box-shadow .15s;
-  display: flex; flex-direction: column;
-}
-.level-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.28); }
-.level-card .level-cover { width: 100%; aspect-ratio: 3/2; object-fit: cover; object-position: top; display: block; }
-.level-info {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  padding: 14px 16px;
-}
 .level-badge {
   display: inline-block; background: var(--orange); color: white; font-weight: 800; font-size: 14px;
   padding: 5px 14px; border-radius: 8px; letter-spacing: 0.5px;
@@ -1096,7 +1134,6 @@ html, body {
 .level-badge.badge-hsk3 { background: #f5821f; }
 .level-badge.badge-hsk4 { background: #7cb342; }
 .level-badge.badge-hsk4b { background: #00ab45; }
-.level-card .level-meta { font-size: 13px; color: var(--muted); font-weight: 600; }
 
 
 /* Thống kê thời gian học (dùng lại trong trang profile.html) */
@@ -1133,25 +1170,17 @@ html, body {
 .study-heatmap-legend .hm-cell { margin: 0 1px; }
 
 /* Mục tiêu ôn thi (banner trang chủ) */
-.exam-goal-banner {
-  background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.25);
-  border-radius: 12px; padding: 16px 20px; margin-bottom: 26px; text-align: center;
-}
-.exam-goal-greeting { font-size: 15.5px; font-weight: 700; margin-bottom: 10px; }
-.exam-goal-stats { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; }
-.exam-goal-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 13px; }
-.exam-goal-stat strong { font-size: 18px; font-weight: 800; }
-.exam-goal-label { font-size: 11.5px; color: rgba(255,255,255,0.8); text-transform: uppercase; letter-spacing: .3px; font-weight: 600; }
-.exam-goal-edit {
-  background: none; border: none; color: rgba(255,255,255,0.85); cursor: pointer; font-size: 12px;
-  padding: 2px; vertical-align: middle;
-}
-.exam-goal-edit:hover { color: #fff; }
-.exam-goal-detail-link {
-  display: inline-block; margin-top: 12px; font-size: 12.5px; font-weight: 700;
-  color: rgba(255,255,255,0.9); text-decoration: none;
-}
-.exam-goal-detail-link:hover { color: #fff; text-decoration: underline; }
+.exam-goal-banner { align-self: flex-start; max-width: 100%; margin-top: 16px; padding: 12px 18px; border-radius: 16px; background: rgba(255, 255, 255, .8); color: #2d1420; }
+.exam-goal-greeting { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.exam-goal-stats { display: flex; gap: 8px 24px; flex-wrap: wrap; }
+.exam-goal-stat { font-size: 14px; }
+.exam-goal-stat strong { font-size: 17px; font-weight: 850; }
+.exam-goal-label { display: block; font-size: 12.5px; color: #6b5058; }
+.exam-goal-edit { background: none; border: none; color: #a5301c; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; padding: 2px 4px; }
+.exam-goal-cta { background: #2d1420; color: #fff; }
+.exam-goal-detail-link { display: inline-block; margin-top: 8px; font-size: 13.5px; font-weight: 700; color: #a5301c; text-decoration: none; }
+.exam-goal-detail-link:hover { text-decoration: underline; }
+.exam-goal-cta { margin-right: 12px; }
 
 .exam-goal-modal {
   background: var(--bg); border-radius: 14px; width: 100%; max-width: 420px;
@@ -1258,7 +1287,7 @@ html, body {
   white-space: nowrap;
 }
 .auth-login:hover { filter: brightness(1.1); }
-.topbar .auth-login, .home-hero-topline .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
+.topbar .auth-login { background: rgba(255,255,255,0.18); color: #fff; }
 
 /* Mọi trang trừ trang chủ: nút đăng nhập chỉ còn icon (xem firebase-sync.js) */
 .auth-login-icon {
@@ -1274,15 +1303,8 @@ html, body {
   display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800;
   background: var(--orange); color: #fff;
 }
-.topbar .auth-avatar, .home-hero-topline .auth-avatar { border: 1.5px solid rgba(255,255,255,0.7); }
+.topbar .auth-avatar { border: 1.5px solid rgba(255,255,255,0.7); }
 
-/* Dòng streak + đăng nhập/avatar ở đầu hero trang chủ (thay cho thanh công
-   cụ trên cùng đã bỏ) */
-/* position:relative — nếu không, dropdown avatar (position:absolute, xem
-   firebase-sync.js) sẽ định vị theo .home-hero-inner (bao cả tiêu đề/stats/
-   nút bấm, lớn hơn nhiều), tụt xuống tận cuối khối hero thay vì ngay dưới
-   avatar như đáng ra phải thế. */
-.home-hero-topline { display: flex; justify-content: flex-end; margin-bottom: 18px; position: relative; }
 
 /* Số phiên bản trong popup "Các chức năng chính" (trang chủ không còn thanh
    công cụ để hiện cạnh streak badge như các trang khác nữa) */
@@ -1421,17 +1443,6 @@ body.mock-exam-live-page .back-to-top {
   .sidebar-backdrop.show { display: block; position: fixed; inset: 56px 0 0 0; background: rgba(0,0,0,0.3); z-index: 25; }
   .main { padding: 16px 14px 60px; }
   .me-submit-bar-inner { padding: 14px; }
-}
-
-@media (max-width: 720px) {
-  .home-hero-hanzi { font-size: 180px; opacity: .7; }
-}
-
-@media (max-width: 480px) {
-  .home-hero { padding: 40px 18px 56px; }
-  .home-hero h1 { font-size: 24px; }
-  .home-stats { gap: 22px; }
-  .home-hero-hanzi { display: none; }
 }
 
 @media (max-width: 600px) {

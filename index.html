@@ -39,7 +39,7 @@
 <meta name="twitter:description" content="Ôn tập từ vựng, ngữ pháp và bài khóa HSK1, HSK2, HSK3, HSK4 theo giáo trình 新HSK教程 chuẩn 3.0 (bản tiếng Việt). Miễn phí, đánh dấu từ đã thuộc, theo dõi streak học mỗi ngày.">
 <meta name="twitter:image" content="https://qiuhonghsk.web.app/assets/covers/og-image.jpg">
 <link rel="icon" type="image/png" href="assets/icons/favicon-root.png">
-<link rel="stylesheet" href="style.css?v=1.4.28">
+<link rel="stylesheet" href="style.css?v=1.4.29">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-205LXB6XP1"></script>
@@ -65,13 +65,14 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="theme.js?v=1.4.28"></script>
-<script src="streak.js?v=1.4.28"></script>
-<script src="domain-notice.js?v=1.4.28"></script>
-<script src="back-to-top.js?v=1.4.28"></script>
-<script src="version-badge.js?v=1.4.28"></script>
-<script src="study-stats.js?v=1.4.28"></script>
-<script type="module" src="firebase-sync.js?v=1.4.28"></script>
+<script src="theme.js?v=1.4.29"></script>
+<script src="streak.js?v=1.4.29"></script>
+<script src="domain-notice.js?v=1.4.29"></script>
+<script src="back-to-top.js?v=1.4.29"></script>
+<script src="version-badge.js?v=1.4.29"></script>
+<script src="study-stats.js?v=1.4.29"></script>
+<script src="home.js?v=1.4.29"></script>
+<script type="module" src="firebase-sync.js?v=1.4.29"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -93,72 +94,109 @@
 <body>
 
 <div class="home">
-  <div class="home-hero">
-    <span class="home-hero-hanzi" aria-hidden="true">汉</span>
+  <header class="home-hero">
+    <picture class="home-hero-art" aria-hidden="true">
+      <source media="(max-width: 760px)" srcset="assets/home/hero-mobile.jpg">
+      <img src="assets/home/hero.jpg" alt="">
+    </picture>
     <div class="home-hero-deco" aria-hidden="true" id="homeHeroDeco"></div>
+    <div class="home-kites" aria-hidden="true">
+      <img src="assets/home/kite-1.webp" alt=""><img src="assets/home/kite-2.webp" alt=""><img src="assets/home/kite-3.webp" alt=""><img src="assets/home/kite-4.webp" alt="">
+    </div>
     <div class="home-hero-inner">
       <div class="home-hero-topline">
+        <span class="home-brand">qiuhonghsk</span>
         <div class="streak-badge gray" id="streakBadge">
           <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
           <span class="streak-text"><span class="streak-count">0</span> ngày liên tiếp</span>
         </div>
       </div>
-      <h1>欢迎 · 汉语水平考试</h1>
-      <p>Ôn tập từ vựng, ngữ pháp và bài khóa theo giáo trình <strong>新HSK教程</strong> (HSK 3.0, bản tiếng Việt).</p>
-      <div class="home-stats">
-        <div class="home-stat"><strong>4</strong><span>cấp độ</span></div>
-        <div class="home-stat"><strong>68</strong><span>bài học</span></div>
-        <div class="home-stat"><strong>100%</strong><span>miễn phí</span></div>
+      <div class="home-hero-text">
+        <h1>Học HSK 3.0,<br>mỗi ngày một chút</h1>
+        <p>Từ vựng, ngữ pháp và bài khóa theo giáo trình <span class="nowrap">新HSK教程</span> bản tiếng Việt. Miễn phí hoàn toàn.</p>
+        <div class="home-hero-actions">
+          <a class="btn-hero btn-hero-primary" id="homeStart" href="hsk1/index.html">Bắt đầu từ HSK 1</a>
+          <button type="button" class="btn-hero btn-hero-ghost" id="featuresBtn" onclick="document.getElementById('featuresModal').classList.add('show')">Xem các chức năng</button>
+        </div>
       </div>
-      <div class="home-hero-actions">
-        <button type="button" class="btn btn-hero-primary" id="featuresBtn" onclick="document.getElementById('featuresModal').classList.add('show')">Xem các chức năng chính</button>
-      </div>
-      <div class="home-hero-loggedout" id="homeHeroLoggedOut"></div>
     </div>
-  </div>
+  </header>
 
-  <div class="home-main">
-    <div class="home-main-inner">
-      <h2 class="home-section-title">Chọn cấp độ ôn tập</h2>
+  <main class="home-main">
+    <section class="home-main-inner">
+      <h2 class="home-section-title">Chọn cấp độ</h2>
       <div class="level-grid">
-        <a class="level-card" href="hsk1/index.html">
-          <img class="level-cover" src="assets/covers/hsk1-cover.jpg" alt="新HSK教程1">
+        <a class="level-card lv-hsk1" href="hsk1/index.html" data-dir="hsk1" data-name="HSK 1" data-key="hsk1_known_v1">
+          <img class="level-cover" src="assets/covers/hsk1-cover.jpg" alt="Bìa giáo trình 新HSK教程1">
           <div class="level-info">
-            <span class="level-badge badge-hsk1">HSK1</span>
+            <h3>HSK 1</h3>
+            <p>Mới bắt đầu</p>
             <div class="level-meta">15 bài học</div>
           </div>
         </a>
-        <a class="level-card" href="hsk2/index.html">
-          <img class="level-cover" src="assets/covers/hsk2-cover.jpg" alt="新HSK教程2">
+        <a class="level-card lv-hsk2" href="hsk2/index.html" data-dir="hsk2" data-name="HSK 2" data-key="hsk2_known_v1">
+          <img class="level-cover" src="assets/covers/hsk2-cover.jpg" alt="Bìa giáo trình 新HSK教程2">
           <div class="level-info">
-            <span class="level-badge badge-hsk2">HSK2</span>
+            <h3>HSK 2</h3>
+            <p>Giao tiếp hằng ngày</p>
             <div class="level-meta">15 bài học</div>
           </div>
         </a>
-        <a class="level-card" href="hsk3/index.html">
-          <img class="level-cover" src="assets/covers/hsk3-cover.jpg" alt="新HSK教程3">
+        <a class="level-card lv-hsk3" href="hsk3/index.html" data-dir="hsk3" data-name="HSK 3" data-key="hsk3_known_v1">
+          <img class="level-cover" src="assets/covers/hsk3-cover.jpg" alt="Bìa giáo trình 新HSK教程3">
           <div class="level-info">
-            <span class="level-badge badge-hsk3">HSK3</span>
+            <h3>HSK 3</h3>
+            <p>Nói được nhiều chủ đề</p>
             <div class="level-meta">18 bài học</div>
           </div>
         </a>
-        <a class="level-card" href="hsk4/index.html">
-          <img class="level-cover" src="assets/covers/hsk4-cover.jpg" alt="新HSK教程4上">
+        <a class="level-card lv-hsk4" href="hsk4/index.html" data-dir="hsk4" data-name="HSK 4 上" data-key="hsk4_known_v1">
+          <img class="level-cover" src="assets/covers/hsk4-cover.jpg" alt="Bìa giáo trình 新HSK教程4上">
           <div class="level-info">
-            <span class="level-badge badge-hsk4">HSK4 上</span>
+            <h3>HSK 4 上</h3>
+            <p>Trung cấp, nửa đầu</p>
             <div class="level-meta">10 bài học</div>
           </div>
         </a>
-        <a class="level-card" href="hsk4-2/index.html">
-          <img class="level-cover" src="assets/covers/hsk4-2-cover.jpg" alt="新HSK教程4下">
+        <a class="level-card lv-hsk4-2" href="hsk4-2/index.html" data-dir="hsk4-2" data-name="HSK 4 下" data-key="hsk4b_known_v1">
+          <img class="level-cover" src="assets/covers/hsk4-2-cover.jpg" alt="Bìa giáo trình 新HSK教程4下">
           <div class="level-info">
-            <span class="level-badge badge-hsk4b">HSK4 下</span>
+            <h3>HSK 4 下</h3>
+            <p>Trung cấp, nửa sau</p>
             <div class="level-meta">10 bài học</div>
           </div>
         </a>
       </div>
-    </div>
-  </div>
+    </section>
+
+    <section class="home-main-inner">
+      <h2 class="home-section-title">Ôn từ bằng trò chơi</h2>
+      <p class="home-section-note">Lối tắt này dùng từ vựng <strong class="home-level-name">HSK 1</strong>. Muốn chơi cấp khác, chọn cấp độ ở trên rồi bấm Trò chơi.</p>
+      <div class="home-games">
+        <a class="home-game" href="hsk1/index.html#/games/word-drop" data-route="#/games/word-drop">
+          <img src="assets/games/covers/lantern.jpg" alt="" loading="lazy">
+          <div><h3>Rơi chữ</h3><p>Chọn đúng nghĩa để đèn trời bay lên.</p></div>
+        </a>
+        <a class="home-game" href="hsk1/index.html#/games/runner" data-route="#/games/runner">
+          <img src="assets/games/covers/runner.jpg" alt="" loading="lazy">
+          <div><h3>Đường đua từ vựng</h3><p>Chạy qua cánh cửa mang đúng nghĩa.</p></div>
+        </a>
+        <a class="home-game" href="hsk1/index.html#/games/archery" data-route="#/games/archery">
+          <img src="assets/games/covers/kite.jpg" alt="" loading="lazy">
+          <div><h3>Bắn chữ</h3><p>Xem nghĩa, bắn con diều mang đúng chữ.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="home-main-inner">
+      <h2 class="home-section-title">Luyện thêm cùng <span class="home-level-name">HSK 1</span></h2>
+      <div class="home-links">
+        <a href="hsk1/index.html#/mock-exam" data-route="#/mock-exam"><strong>Thi thử</strong><span>Đề mẫu chính thức, có file nghe và chấm điểm</span></a>
+        <a href="hsk1/index.html#/flashcard" data-route="#/flashcard"><strong>Flashcard</strong><span>Lật thẻ, đánh dấu từ đã thuộc</span></a>
+        <a href="hsk1/index.html#/vocab-all" data-route="#/vocab-all"><strong>Vở tập viết</strong><span>Chọn từ rồi in ra giấy ô để luyện chữ</span></a>
+      </div>
+    </section>
+  </main>
 </div>
 
 <div class="modal-overlay" id="featuresModal">
