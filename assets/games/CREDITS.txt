@@ -1,5 +1,6 @@
 3D models and sound effects used by the vocabulary games are CC0 1.0 (public domain):
 - Character body and animations (scholar.glb), coin: Quaternius (https://quaternius.com)
-- Nature Kit models, sounds: Kenney (https://www.kenney.nl)
+- Nature Kit models, sound effects (sfx/): Kenney (https://www.kenney.nl)
 Optimized copies from the npm package @netforge/asset-library-files.
 three.js (assets/vendor/three-games.min.js) is MIT licensed, (c) three.js authors.
+Music and the remaining sounds are synthesized in games/audio.js (original).

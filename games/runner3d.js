@@ -3,14 +3,15 @@
    người chơi bấm bắt đầu nên không ảnh hưởng tốc độ tải các trang khác. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
+import { GameAudio } from './audio.js';
 
 const ASSETS = new URL('../assets/games/', import.meta.url).href;
 const LANE = 2.7;
 const RUN_LENGTH = 20;
+const STEPS = [0.2, 0.7];
 const CHUNK_LEN = 32;
 const CHUNKS = 5;
 const BEST_KEY = 'hsk_runner_best_v1';
-const MUTE_KEY = 'hsk_games_muted_v1';
 
 const DIFFS = {
   easy: { time: 7.0, speed: 12 },
@@ -60,40 +61,6 @@ function canvasTexture(w, h, draw) {
 }
 
 const lambert = (color, extra) => new T.MeshLambertMaterial(Object.assign({ color }, extra));
-
-/* ---------- Âm thanh ---------- */
-class Sfx {
-  constructor() {
-    this.muted = localStorage.getItem(MUTE_KEY) === '1';
-    this.buffers = {};
-    const AC = window.AudioContext || window.webkitAudioContext;
-    this.ctx = AC ? new AC() : null;
-    if (!this.ctx) return;
-    this.ctx.resume();
-    ['coin', 'hit', 'confirm', 'dash', 'level_up', 'ui', 'land', 'hurt'].forEach(async (n) => {
-      try {
-        const buf = await (await fetch(`${ASSETS}sfx/${n}.mp3`)).arrayBuffer();
-        this.buffers[n] = await this.ctx.decodeAudioData(buf);
-      } catch (e) { /* thiếu tiếng thì chơi im lặng */ }
-    });
-  }
-  play(name, vol = 0.5, rate = 1) {
-    if (this.muted || !this.ctx || !this.buffers[name]) return;
-    const src = this.ctx.createBufferSource();
-    const gain = this.ctx.createGain();
-    src.buffer = this.buffers[name];
-    src.playbackRate.value = rate;
-    gain.gain.value = vol;
-    src.connect(gain).connect(this.ctx.destination);
-    src.start();
-  }
-  toggle() {
-    this.muted = !this.muted;
-    try { localStorage.setItem(MUTE_KEY, this.muted ? '1' : '0'); } catch (e) { /* storage unavailable */ }
-    return this.muted;
-  }
-  dispose() { if (this.ctx) this.ctx.close(); }
-}
 
 /* ---------- Hạt (bụi, tia lửa, cánh hoa vỡ) ---------- */
 class Particles {
@@ -595,7 +562,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
   const prevOverflow = document.documentElement.style.overflow;
   document.documentElement.style.overflow = 'hidden';
   const $ = (s) => root.querySelector(s);
-  const sfx = new Sfx();
+  const sfx = new GameAudio();
 
   let renderer, raf = 0, dead = false, onKey, onHash, onVis, onResize;
   const timers = new Set();
@@ -691,7 +658,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     let coinNext = 0;
 
     /* Trạng thái */
-    let mode = 'count', time = 0, countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0;
+    let mode = 'count', time = 0, countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0, critter = 1;
     let shake = 0, fovKick = 0, slow = 1, won3d = false;
     let queue, qIndex, score, combo, maxCombo, lives, right, missed, q = null, resolved = true, locked = false;
     let base;
@@ -722,7 +689,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
 
     function setLane(i, silent) {
       if (mode !== 'play' || locked || i < 0 || i > 2) return;
-      if (i !== lane && !silent) sfx.play('dash', 0.35, 1.1);
+      if (i !== lane && !silent) sfx.play('dash', { vol: 0.7, rate: 1.1 });
       lane = i;
       root.querySelectorAll('.g3-ans').forEach((el, k) => el.classList.toggle('on', k === lane));
     }
@@ -754,7 +721,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       queue = shuffled(deck).slice(0, RUN_LENGTH);
       qIndex = -1; score = 0; combo = 0; maxCombo = 0; lives = 3; right = 0; missed = [];
       q = null; resolved = true; locked = false; lane = 1; laneX = 0; jumpT = -1; slow = 1;
-      speed = 0; targetSpeed = 0; world.season = 0;
+      speed = 0; targetSpeed = 0; world.season = 0; sfx.season = 0; sfx.stopMusic();
       if (won3d) { won3d = false; scholar.cheer(0); }
       gates.forEach((g) => { g.root.visible = false; });
       gate = null;
@@ -768,9 +735,9 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       const panel = $('.g3-panel'); if (panel) panel.remove();
       mode = 'count';
       playAct('idle', 0.2);
-      ['3', '2', '1'].forEach((n, i) => later(0.35 + i * 0.75, () => { popup(n, 'cn'); sfx.play('ui', 0.5, 1 + i * 0.12); }));
+      ['3', '2', '1'].forEach((n, i) => later(0.35 + i * 0.75, () => { popup(n, 'cn'); sfx.play('count'); }));
       later(2.6, () => {
-        popup('跑!', 'cn go'); sfx.play('level_up', 0.45);
+        popup('跑!', 'cn go'); sfx.play('go'); sfx.startMusic();
         mode = 'play'; targetSpeed = cfg.speed; playAct('run', 0.25);
         later(0.35, nextQuestion);
       });
@@ -793,7 +760,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       w.animate([{ transform: 'translateX(-50%) translateY(-40px) scale(.7)', opacity: 0 }, { transform: 'translateX(-50%) translateY(6px) scale(1.06)', opacity: 1, offset: 0.6 }, { transform: 'translateX(-50%)', opacity: 1 }], { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' });
       $('.g3-answers').innerHTML = q.options.map((o, i) => `<button type="button" class="g3-ans${i === lane ? ' on' : ''}" data-i="${i}">${esc(o)}</button>`).join('');
       root.querySelectorAll('.g3-ans').forEach((el, i) => el.animate([{ transform: 'translateY(60px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, delay: 60 * i, easing: 'cubic-bezier(.2,.8,.3,1.2)', fill: 'backwards' }));
-      if (!sfx.muted) speak(q.word.hanzi);
+      if (!sfx.muted) { speak(q.word.hanzi); sfx.duckFor(1.1); }
     }
 
     function burst(x, y, z, colors, n, power) {
@@ -818,7 +785,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         $('.g3-score').textContent = score;
         $('.g3-score').animate([{ transform: 'scale(1.5)' }, { transform: 'scale(1)' }], { duration: 300 });
         fovKick = reduce ? 0 : 9;
-        sfx.play('coin', 0.45, 1 + Math.min(combo, 8) * 0.04); sfx.play('confirm', 0.4);
+        sfx.play('coin', { vol: 0.8, rate: 1 + Math.min(combo, 8) * 0.04 }); sfx.play('right', { step: Math.min(combo - 1, 5) });
         burst(x, 1.6, -1.5, [0xffd54a, 0xffffff, 0xff7f6b, 0x7be0a5, 0x7cc8ff], 46, 8);
         for (let i = 0; i < 8; i++) {
           const c = coins[coinNext]; coinNext = (coinNext + 1) % coins.length;
@@ -830,7 +797,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         cb.textContent = combo >= 2 ? `Combo ×${combo}` : '';
         if (right % 5 === 0) {
           world.season = (world.season + 1) % SEASONS.length;
-          later(0.9, () => { popup(SEASONS[world.season].name, 'cn'); sfx.play('level_up', 0.4); });
+          later(0.9, () => { popup(SEASONS[world.season].name, 'cn'); sfx.season = world.season; sfx.play('gong'); });
         }
       } else {
         lives--; combo = 0; missed.push({ word: q.word, chose: q.options[lane] });
@@ -839,7 +806,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         shake = reduce ? 0 : 0.7; slow = 0.22; jumpT = -1;
         flash('#e2342b');
         playAct('hit', 0.05);
-        sfx.play('hit', 0.7); sfx.play('hurt', 0.4);
+        sfx.play('crash'); sfx.play('hurt', { vol: 0.7 });
         burst(x, 1.4, -1.3, [0x9e1f1d, 0xc62a24, 0xf4be42, 0x6d3a22], 44, 7);
         const b = gate.bays[lane]; b.target = 1; b.speed = 16;
         popup('✗', 'bad');
@@ -856,7 +823,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       targetSpeed = 0;
       playAct(won ? 'idle' : 'death', 0.2);
       if (won) { won3d = true; later(0.25, () => scholar.cheer(1)); }
-      sfx.play(won ? 'level_up' : 'land', 0.6);
+      sfx.stopMusic(); sfx.play(won ? 'win' : 'lose');
       if (won) for (let i = 0; i < 6; i++) later(i * 0.3, () => burst(rand(-3, 3), rand(2.5, 4.5), rand(-4, 0), [0xffd54a, 0xff7f6b, 0x7be0a5, 0x7cc8ff, 0xf9a8c4], 40, 7));
       let best = 0;
       try { best = Number(localStorage.getItem(BEST_KEY)) || 0; if (score > best) localStorage.setItem(BEST_KEY, String(score)); } catch (e) { /* storage unavailable */ }
@@ -880,14 +847,17 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     }
 
     let paused = false;
+    const musicLabel = () => { $('[data-a=music]').textContent = `Nhạc nền: ${sfx.musicOn ? 'Bật' : 'Tắt'}`; };
     function setPause(v) {
       if (v === paused || (mode !== 'play' && mode !== 'count')) return;
       paused = v;
+      sfx.pause(v);
       if (v) {
         const p = document.createElement('div');
         p.className = 'g3-panel';
-        p.innerHTML = '<div class="g3-card"><h2>Tạm dừng</h2><div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="resume">Chơi tiếp</button></div></div>';
+        p.innerHTML = '<div class="g3-card"><h2>Tạm dừng</h2><button type="button" class="g3-toggle" data-a="music"></button><div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="resume">Chơi tiếp</button></div></div>';
         root.appendChild(p);
+        musicLabel();
       } else { const p = $('.g3-panel'); if (p) p.remove(); }
     }
 
@@ -918,8 +888,9 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       if (a === 'exit') exit();
       else if (a === 'pause') setPause(true);
       else if (a === 'resume') setPause(false);
+      else if (a === 'music') { sfx.toggleMusic(); musicLabel(); }
       else if (a === 'again') reset();
-      else if (a === 'mute') { if (sfx.toggle() && window.speechSynthesis) window.speechSynthesis.cancel(); muteIcon(); b.blur(); }
+      else if (a === 'mute') { if (sfx.toggleMute() && window.speechSynthesis) window.speechSynthesis.cancel(); muteIcon(); b.blur(); }
     });
     onKey = (e) => {
       if (e.key === 'ArrowLeft' || e.key === 'a') setLane(lane - 1);
@@ -971,7 +942,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         const eta = -gz / Math.max(speed, 1);
         if (!locked && eta < 0.42) {
           locked = true;
-          if (lane === q.answer) { gate.bays[lane].target = 1; gate.bays[lane].speed = 11; jumpT = 0; }
+          if (lane === q.answer) { gate.bays[lane].target = 1; gate.bays[lane].speed = 11; jumpT = 0; sfx.play('door'); sfx.play('jump'); }
         }
         if (gz > -1.5) resolve();
       }
@@ -982,13 +953,20 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       laneX = damp(laneX, mode === 'count' ? 0 : tx, 11, dt);
       const vx = (laneX - prev) / Math.max(dt, 0.001);
       hero.position.x = laneX;
-      if (jumpT >= 0) { jumpT += dt / 0.72; if (jumpT >= 1) { jumpT = -1; sfx.play('land', 0.25); } }
+      if (jumpT >= 0) { jumpT += dt / 0.72; if (jumpT >= 1) { jumpT = -1; sfx.play('land', { vol: 0.6 }); } }
       hero.position.y = jumpT >= 0 ? Math.sin(Math.PI * jumpT) * 0.95 : won3d ? Math.abs(Math.sin(time * 7)) * 0.5 : 0;
       hero.rotation.y = damp(hero.rotation.y, T.MathUtils.clamp(-vx * 0.05, -0.6, 0.6), 14, dt);
       hero.rotation.z = damp(hero.rotation.z, T.MathUtils.clamp(-vx * 0.014, -0.2, 0.2), 12, dt);
       // Đang bay thì gần như giữ nguyên thế sải chân.
       acts.run.timeScale = jumpT >= 0 ? 0.35 : 0.7 + speed * 0.062;
+      const phase0 = acts.run.time / acts.run.getClip().duration;
       mixer.update(dt);
+      const phase1 = acts.run.time / acts.run.getClip().duration;
+      // Hai lần chạm đất trong một chu kỳ chạy.
+      if (act === acts.run && jumpT < 0 && speed > 3 && STEPS.some((s) => (phase0 < s && phase1 >= s) || (phase1 < phase0 && (s > phase0 || s <= phase1)))) sfx.play('step', { vol: 0.8 });
+      sfx.pump();
+      critter -= dt;
+      if (critter <= 0 && mode !== 'end') { critter = rand(1.6, 4.5); sfx.play(world.season === 3 ? 'cricket' : 'bird'); }
       scholar.update(dt, time, speed);
 
       if (speed > 6 && jumpT < 0) {

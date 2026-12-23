@@ -72,6 +72,7 @@
 .g3-miss h3 { margin: 0 0 6px; font-size: 14px; color: #6d5d74; }
 .g3-miss button { width: 100%; display: flex; align-items: baseline; gap: 10px; border: 0; border-top: 1px solid #eadfcb; background: none; padding: 9px 2px; text-align: left; color: inherit; cursor: pointer; font-size: 14.5px; }
 .g3-miss b { font-size: 21px; } .g3-miss i { color: #a8432f; font-style: normal; } .g3-miss span { margin-left: auto; text-align: right; }
+.g3-toggle { width: 100%; min-height: 46px; margin-top: 16px; border: 2px solid #e6dac6; border-radius: 16px; background: none; color: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .g3-row { display: flex; gap: 10px; margin-top: 20px; }
 .g3-btn { flex: 1; min-height: 50px; border: 0; border-radius: 16px; font-size: 16px; font-weight: 800; background: #ece0cc; color: #4a3a52; box-shadow: 0 4px 0 #cdbb9d; cursor: pointer; }
 .g3-btn.pri { background: #e5453d; color: #fff; box-shadow: 0 4px 0 #a02620; }
