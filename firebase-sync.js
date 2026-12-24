@@ -102,7 +102,7 @@ const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_b
 const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
-const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup }
+const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup, h: thông báo đã xoá }
 const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
 const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
@@ -221,7 +221,12 @@ function mergeToday(mine, cloud) {
 // ---------- (8) Đã xem thông báo tới đâu: máy nào xem xa hơn thì lấy máy đó ----------
 function maxSeen(a, b) {
   if (!a || !b) return a || b || null;
-  return { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0), q: Math.max(a.q || 0, b.q || 0) };
+  const out = { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0), q: Math.max(a.q || 0, b.q || 0) };
+  // h: thông báo người dùng đã xoá, gộp của cả hai máy. Bỏ mục quá cũ vì thông báo đó cũng đã tự ẩn (notices.js).
+  const h = {}, oldest = Math.floor(Date.now() / 864e5) - 9;
+  for (const from of [a.h || {}, b.h || {}]) for (const k in from) if (from[k] > oldest) h[k] = Math.max(h[k] || 0, from[k]);
+  if (Object.keys(h).length) out.h = h;
+  return out;
 }
 
 // ---------- (2) Thời gian học: mỗi máy một ô ----------
@@ -452,7 +457,11 @@ function buildPush() {
   // (8) Đã xem thông báo tới đâu.
   const seen = maxSeen(local.noticeSeen, synced.noticeSeen);
   if (stableStringify(seen) !== stableStringify(synced.noticeSeen || null)) {
-    payload.noticeSeen = seen;
+    // Ghi từng mục, không ghi đè cả cụm: máy khác vừa xoá thông báo khác thì phần đó vẫn còn.
+    const had = synced.noticeSeen || {}, hid = seen.h || {}, hadHid = had.h || {};
+    ["t", "d", "p", "q"].forEach((k) => { if (seen[k] !== had[k]) payload[`noticeSeen.${k}`] = seen[k]; });
+    Object.keys(hid).forEach((k) => { if (hid[k] !== hadHid[k]) payload[`noticeSeen.h.${k}`] = hid[k]; });
+    Object.keys(hadHid).forEach((k) => { if (!(k in hid)) payload[`noticeSeen.h.${k}`] = deleteField(); });
     remember("noticeSeen", seen);
   }
 

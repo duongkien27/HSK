@@ -1,7 +1,8 @@
 /* Chuông thông báo cạnh streak và avatar, dùng chung cho mọi trang.
    - Nhắc việc hôm nay (từ cần ôn, bài hôm nay, từ hay sai, ngày thi): tính tại chỗ từ dữ liệu học.
    - Thông báo của admin: firebase-sync.js đọc từ Firestore rồi đưa qua window.__hskNotices.
-   "Đã xem tới đâu" lưu ở hsk_notice_seen_v1 và được đồng bộ theo tài khoản. */
+   Người dùng xoá thông báo nào thì chỉ ẩn ở tài khoản của họ (h trong hsk_notice_seen_v1: { mã: ngày });
+   nhắc việc bị xoá chỉ ẩn hết hôm đó. "Đã xem tới đâu" lưu ở hsk_notice_seen_v1 và được đồng bộ theo tài khoản. */
 (function () {
   var SEEN_KEY = "hsk_notice_seen_v1", OLD_DAYS = 7, MAX_TITLE = 80, MAX_TEXT = 500;
   var LEVELS = [["hsk1", "hsk1", "HSK 1"], ["hsk2", "hsk2", "HSK 2"], ["hsk3", "hsk3", "HSK 3"], ["hsk4", "hsk4", "HSK 4 上"], ["hsk4-2", "hsk4b", "HSK 4 下"]];
@@ -12,7 +13,7 @@
   function read(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
   function dayOf(ms) { var d = new Date(ms); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5); }
   function today() { return dayOf(Date.now()); }
-  function seen() { return Object.assign({ t: 0, d: 0, p: 0, q: 0 }, read(SEEN_KEY)); }
+  function seen() { return Object.assign({ t: 0, d: 0, p: 0, q: 0, h: {} }, read(SEEN_KEY)); }
   function href(dir, route) { return dir === here ? route : (here ? "../" : "") + dir + "/index.html" + route; }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -34,25 +35,26 @@
         if (r[3] > 0) wrong++;
       });
       if (Object.keys(read(l[1] + "_known_v1") || {}).length) { current = l; active = true; }
-      if (due) out.push({ title: l[2] + " có " + due + " từ cần ôn", text: "Ôn đúng ngày thì nhớ lâu hơn.", href: href(l[0], "#/review") });
-      if (wrong >= 3) out.push({ title: wrong + " từ hay sai ở " + l[2], text: "Ôn bằng thẻ hoặc chơi một ván với đúng những từ này.", href: href(l[0], "#/mistakes") });
+      if (due) out.push({ key: "due-" + l[0], title: l[2] + " có " + due + " từ cần ôn", text: "Ôn đúng ngày thì nhớ lâu hơn.", href: href(l[0], "#/review") });
+      if (wrong >= 3) out.push({ key: "wrong-" + l[0], title: wrong + " từ hay sai ở " + l[2], text: "Ôn bằng thẻ hoặc chơi một ván với đúng những từ này.", href: href(l[0], "#/mistakes") });
     });
     var begun = LEVELS.map(function (l) { return [l, read(l[1] + "_today_v1")]; }).filter(function (x) { return x[1] && x[1].d === day && Object.keys(x[1].done || {}).length; });
     var open = begun.filter(function (x) { return !x[1].done.g; })[0]; // chơi một ván là phần cuối
-    if (open) out.unshift({ title: "Bài hôm nay " + open[0][2] + " còn dở", text: "Làm nốt các phần còn lại.", href: href(open[0][0], "#/today") });
-    else if (!begun.length) out.unshift({ title: active ? "Bài hôm nay " + current[2] + " đang chờ bạn" : "Bắt đầu bài học đầu tiên", text: "Khoảng 10 phút: từ vựng, ngữ pháp, nghe chép và một ván game.", href: href(current[0], "#/today") });
+    if (open) out.unshift({ key: "today", title: "Bài hôm nay " + open[0][2] + " còn dở", text: "Làm nốt các phần còn lại.", href: href(open[0][0], "#/today") });
+    else if (!begun.length) out.unshift({ key: "today", title: active ? "Bài hôm nay " + current[2] + " đang chờ bạn" : "Bắt đầu bài học đầu tiên", text: "Khoảng 10 phút: từ vựng, ngữ pháp, nghe chép và một ván game.", href: href(current[0], "#/today") });
     var week = window.HSKWeek && window.HSKWeek.notice();
-    if (week) out.push({ title: week.title, text: week.text, href: (here ? "../" : "") + "profile.html#week" });
+    if (week) out.push({ key: "week", title: week.title, text: week.text, href: (here ? "../" : "") + "profile.html#week" });
     var goal = read("hsk_exam_goal_v1");
     if (goal && goal.examDate) {
       var p = goal.examDate.split("-").map(Number), left = Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5) - day;
-      if (left >= 0 && left <= 30) out.push({ title: left ? "Còn " + left + " ngày nữa là thi" : "Hôm nay là ngày thi", text: left ? "Làm một đề thi thử để kiểm tra lại." : "Chúc bạn thi tốt!", href: left ? href(current[0], "#/mock-exam") : null });
+      if (left >= 0 && left <= 30) out.push({ key: "exam", title: left ? "Còn " + left + " ngày nữa là thi" : "Hôm nay là ngày thi", text: left ? "Làm một đề thi thử để kiểm tra lại." : "Chúc bạn thi tốt!", href: left ? href(current[0], "#/mock-exam") : null });
     }
-    return out;
+    var h = seen().h;
+    return out.filter(function (x) { return !(h[x.key] >= day); });
   }
   function fromAdmin() {
-    var oldest = today() - OLD_DAYS;
-    return ((window.__hskNotices || {}).items || []).filter(function (n) { return dayOf(n.at) > oldest; }).sort(function (a, b) { return b.at - a.at; });
+    var oldest = today() - OLD_DAYS, h = seen().h;
+    return ((window.__hskNotices || {}).items || []).filter(function (n) { return dayOf(n.at) > oldest && !h[n.id]; }).sort(function (a, b) { return b.at - a.at; });
   }
 
   function countNew() { var s = seen(); return fromAdmin().filter(function (x) { return x.at > s.t; }).length + (s.d < today() ? reminders().length : 0); }
@@ -65,9 +67,17 @@
   function newest(from) { return fromAdmin().reduce(function (m, x) { return Math.max(m, x.at); }, from); }
   function markSeen() { save({ t: newest(seen().t), d: today() }); }
   function save(change) {
-    var s = seen(), next = { t: Math.max(s.t, change.t || 0), d: Math.max(s.d, change.d || 0), p: Math.max(s.p, change.p || 0), q: Math.max(s.q, change.q || 0) };
-    if (next.t !== s.t || next.d !== s.d || next.p !== s.p || next.q !== s.q) try { localStorage.setItem(SEEN_KEY, JSON.stringify(next)); } catch (e) { /* hết chỗ lưu */ }
+    var s = seen(), next = { t: Math.max(s.t, change.t || 0), d: Math.max(s.d, change.d || 0), p: Math.max(s.p, change.p || 0), q: Math.max(s.q, change.q || 0) }, hide = Object.assign({}, s.h, change.h);
+    if (Object.keys(hide).length) next.h = hide;
+    if (next.t !== s.t || next.d !== s.d || next.p !== s.p || next.q !== s.q || change.h) try { localStorage.setItem(SEEN_KEY, JSON.stringify(next)); } catch (e) { /* hết chỗ lưu */ }
     paintCount();
+  }
+
+  // Nhắc việc không có at: ghi ngày hôm nay, mai việc còn thì nhắc lại.
+  function remove(list) {
+    var h = {};
+    list.forEach(function (n) { h[n.id || n.key] = n.at ? dayOf(n.at) : today(); });
+    save({ h: h });
   }
 
   /* ----- Bảng thông báo ----- */
@@ -93,6 +103,18 @@
     li.appendChild(box);
     return li;
   }
+  // Dòng trong bảng của người dùng: thêm nút xoá. Xoá xong đưa tiêu điểm sang dòng kế để bấm tiếp được.
+  function ownRow(n, isNew) {
+    var li = row(n, isNew), del = button("notice-del", "✕", function () {
+      var i = Array.prototype.indexOf.call(panel.querySelectorAll(".notice-del"), del);
+      remove([n]); draw(); place();
+      var left = panel.querySelectorAll(".notice-del");
+      (left[Math.min(i, left.length - 1)] || panel).focus({ preventScroll: true });
+    });
+    del.title = "Xoá"; del.setAttribute("aria-label", "Xoá thông báo: " + n.title);
+    li.appendChild(del);
+    return li;
+  }
   function section(title, rows) {
     if (!rows.length) return;
     panel.body.appendChild(el("h3", "", title));
@@ -113,11 +135,19 @@
     head.lastChild.setAttribute("aria-label", "Đóng");
     if (mode === "send") { drawSend(admin); return; }
 
-    var all = fromAdmin(), day = today(), isToday = function (n) { return dayOf(n.at) >= day; };
-    var fresh = all.filter(isToday).map(function (n) { return row(n, n.at > since.t); }).concat(reminders().map(function (n) { return row(n, since.d < day); }));
+    var all = fromAdmin(), todo = reminders(), day = today(), isToday = function (n) { return dayOf(n.at) >= day; };
+    var fresh = all.filter(isToday).map(function (n) { return ownRow(n, n.at > since.t); }).concat(todo.map(function (n) { return ownRow(n, since.d < day); }));
     section("Hôm nay", fresh);
-    if (!fresh.length) body.appendChild(el("p", "notice-empty", "Bạn đã làm xong mọi việc hôm nay."));
-    section("Những ngày trước", all.filter(function (n) { return !isToday(n); }).map(function (n) { return row(n, n.at > since.t); }));
+    if (!fresh.length) body.appendChild(el("p", "notice-empty", "Hôm nay không còn thông báo nào."));
+    section("Những ngày trước", all.filter(function (n) { return !isToday(n); }).map(function (n) { return ownRow(n, n.at > since.t); }));
+    var every = all.concat(todo);
+    if (every.length > 1) {
+      var clear = button("notice-link notice-clear", "Xoá tất cả", function () {
+        if (clear.dataset.sure !== "1") { clear.dataset.sure = "1"; clear.textContent = "Bấm lần nữa để xoá tất cả"; return; }
+        remove(every); draw(); place(); panel.focus({ preventScroll: true });
+      });
+      body.appendChild(clear);
+    }
     markSeen();
   }
 

@@ -1738,6 +1738,8 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .notice.new::before { content: ""; position: absolute; left: 8px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: #c8202b; }
 .notice strong { display: block; font-size: 15px; line-height: 1.4; } .notice p { margin: 2px 0 0; font-size: 14px; line-height: 1.5; color: #5f574d; white-space: pre-line; } .notice small { display: block; margin-top: 4px; font-size: 12.5px; color: #6b6358; }
 .notice p a { color: inherit; } .notice > .notice-link { margin: 0 0 8px 22px; padding: 4px 0; }
+.notice-del { position: absolute; top: 3px; right: 0; width: 40px; height: 40px; border: 0; border-radius: 9px; background: none; color: #6b6358; font-size: 13px; cursor: pointer; } .notice-del:hover { background: var(--orange-light); color: var(--ink); }
+.notice:has(.notice-del) .notice-body { padding-right: 42px; } .notice-clear { display: block; margin: 8px 0 0 22px; }
 .notice-empty { margin: 14px 12px; font-size: 14.5px; color: #5f574d; }
 .notice-form { display: flex; flex-direction: column; gap: 14px; padding: 4px 8px 14px; border-bottom: 1px solid var(--line); }
 .notice-form fieldset { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; border: 0; } .notice-form legend { padding: 0; margin-bottom: 6px; }
