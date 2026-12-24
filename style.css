@@ -1831,6 +1831,6 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 
 /* Tin mới trong popup lúc mở web (domain-notice.js) */
 .domain-notice-news { padding: 14px 16px; border-radius: 12px; background: var(--orange-light); } .domain-notice-news[hidden] { display: none; }
-.domain-notice-news h3, .domain-notice-news h4 { margin: 0; font-size: 16.5px; color: var(--ink); } .domain-notice-news p { margin-top: 4px; overflow-wrap: anywhere; }
+.domain-notice-news h3, .domain-notice-news h4 { margin: 0; font-size: 16.5px; color: var(--ink); }
 .domain-notice-link { margin-top: 6px; padding: 8px 0 2px; border: 0; background: none; color: color-mix(in srgb, var(--orange-dark) 72%, #000); font: inherit; font-size: 14.5px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-.news-only .domain-notice-news { padding: 6px 0 0; background: none; } .news-only .domain-notice-news h3 { font-size: 19px; } .news-only .domain-notice-news p { margin-top: 8px; font-size: 15.5px; }
+.news-only .domain-notice-news { padding: 6px 0 0; background: none; } .news-only .domain-notice-news h3 { font-size: 19px; }

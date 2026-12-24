@@ -60,22 +60,17 @@
       box.hidden = !n;
       box.textContent = "";
       if (!n) return;
-      var title = document.createElement(opts.newsOnly ? "h3" : "h4"), latest = api.unannounced().sort(function (a, b) { return b.at - a.at; })[0];
+      var title = document.createElement(opts.newsOnly ? "h3" : "h4");
       title.textContent = "Bạn có " + n + " thông báo mới";
       if (opts.newsOnly) title.id = "domainNoticeTitle";
       box.appendChild(title);
-      if (latest || lastTitle) {
-        lastTitle = latest ? latest.title : lastTitle;
-        var p = document.createElement("p"); p.textContent = lastTitle; box.appendChild(p);
-      }
       if (!opts.newsOnly) {
         var link = document.createElement("button");
         link.type = "button"; link.className = "domain-notice-link"; link.dataset.news = ""; link.textContent = "Xem thông báo";
         box.appendChild(link);
       }
-      if (latest) api.announced();
+      if (api.unannounced().length) api.announced();
     }
-    var lastTitle = "";
     paintNews();
     EVENTS.forEach(function (n) { window.addEventListener(n, paintNews); });
     document.getElementById("domainNoticeClose").addEventListener("click", close);
