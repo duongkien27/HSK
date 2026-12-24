@@ -12,21 +12,19 @@
 
   // Toạ độ bóng đèn trên cây thông, tính theo tỉ lệ của ảnh nền.
   var BULBS = {
-    wide: [[0.649,0.807,"ffd98a"],[0.663,0.822,"ff9d8a"],[0.699,0.836,"ffd98a"],[0.763,0.84,"ff9d8a"],[0.813,0.831,"ffd98a"],[0.842,0.815,"ff9d8a"],[0.662,0.755,"ff9d8a"],[0.684,0.758,"ffd98a"],[0.726,0.769,"ff9d8a"],[0.775,0.763,"ffd98a"],[0.81,0.762,"ff9d8a"],[0.837,0.742,"ffd98a"],[0.675,0.689,"ffd98a"],[0.7,0.697,"ff9d8a"],[0.741,0.701,"ffd98a"],[0.78,0.691,"ff9d8a"],[0.811,0.682,"ffd98a"],[0.684,0.629,"ffd98a"],[0.701,0.634,"9fd8ff"],[0.736,0.627,"ffd98a"],[0.769,0.625,"9fd8ff"],[0.799,0.615,"ffd98a"],[0.812,0.609,"9fd8ff"],[0.7,0.567,"9fd8ff"],[0.716,0.568,"ffd98a"],[0.747,0.56,"9fd8ff"],[0.772,0.554,"ffd98a"],[0.793,0.552,"9fd8ff"],[0.705,0.511,"9fd8ff"],[0.714,0.508,"ffd98a"],[0.729,0.499,"9fd8ff"],[0.754,0.495,"ffd98a"],[0.772,0.49,"9fd8ff"],[0.785,0.486,"ffd98a"],[0.719,0.452,"ffd98a"],[0.727,0.445,"9fd8ff"],[0.74,0.442,"ffd98a"],[0.756,0.437,"9fd8ff"],[0.767,0.433,"ffd98a"],[0.773,0.429,"9fd8ff"],[0.733,0.389,"9fd8ff"],[0.738,0.385,"ffd98a"],[0.746,0.376,"9fd8ff"],[0.753,0.376,"ffd98a"],[0.757,0.366,"9fd8ff"],[0.758,0.366,"ffd98a"]],
-    tall: [[0.478,0.855,"ff9d8a"],[0.519,0.865,"ffd98a"],[0.605,0.868,"ff9d8a"],[0.684,0.862,"ffd98a"],[0.74,0.851,"ff9d8a"],[0.771,0.837,"ffd98a"],[0.507,0.812,"ffd98a"],[0.558,0.82,"ff9d8a"],[0.629,0.816,"ffd98a"],[0.686,0.815,"ff9d8a"],[0.741,0.801,"ffd98a"],[0.506,0.764,"ffd98a"],[0.531,0.771,"ff9d8a"],[0.583,0.774,"ffd98a"],[0.642,0.768,"ff9d8a"],[0.694,0.762,"ffd98a"],[0.731,0.754,"ff9d8a"],[0.527,0.727,"ff9d8a"],[0.56,0.725,"ffd98a"],[0.608,0.727,"ff9d8a"],[0.655,0.72,"ffd98a"],[0.692,0.716,"ff9d8a"],[0.716,0.708,"ffd98a"],[0.551,0.685,"ffd98a"],[0.578,0.681,"ff9d8a"],[0.617,0.682,"ffd98a"],[0.657,0.675,"ff9d8a"],[0.689,0.673,"ffd98a"],[0.698,0.67,"ff9d8a"],[0.564,0.644,"ffd98a"],[0.582,0.639,"9fd8ff"],[0.616,0.636,"ffd98a"],[0.644,0.634,"9fd8ff"],[0.67,0.63,"ffd98a"],[0.678,0.626,"9fd8ff"],[0.579,0.603,"ff9d8a"],[0.593,0.602,"ffd98a"],[0.614,0.595,"ff9d8a"],[0.635,0.593,"ffd98a"],[0.65,0.59,"ff9d8a"],[0.658,0.59,"ffd98a"],[0.6,0.563,"ffd98a"],[0.609,0.558,"ff9d8a"],[0.619,0.554,"ffd98a"],[0.629,0.551,"ff9d8a"],[0.635,0.552,"ffd98a"]],
+    wide: [[0.788,0.845,"ff9d8a"],[0.802,0.86,"ffd98a"],[0.816,0.864,"9fd8ff"],[0.83,0.86,"ff9d8a"],[0.844,0.845,"ffd98a"],[0.795,0.743,"ffd98a"],[0.809,0.757,"9fd8ff"],[0.823,0.757,"ff9d8a"],[0.837,0.743,"ffd98a"],[0.802,0.648,"9fd8ff"],[0.816,0.659,"ff9d8a"],[0.83,0.648,"ffd98a"],[0.808,0.568,"ff9d8a"],[0.822,0.568,"ffd98a"]],
+    tall: [[0.65,0.855,"ff9d8a"],[0.68,0.863,"ffd98a"],[0.709,0.866,"9fd8ff"],[0.738,0.863,"ff9d8a"],[0.768,0.855,"ffd98a"],[0.664,0.793,"ffd98a"],[0.694,0.802,"9fd8ff"],[0.723,0.802,"ff9d8a"],[0.753,0.793,"ffd98a"],[0.678,0.737,"9fd8ff"],[0.708,0.743,"ff9d8a"],[0.738,0.737,"ffd98a"],[0.693,0.688,"ff9d8a"],[0.723,0.688,"ffd98a"]],
   };
 
   function rand(a, b) { return a + Math.random() * (b - a); }
 
   function setArt(hero, theme) {
     var img = hero.querySelector(".home-hero-art img"), src = hero.querySelector(".home-hero-art source");
-    // Noel là ảnh 3D liền nhân vật; mặc định và Tết là tranh vẽ, nhân vật đứng lớp riêng (.home-char).
-    var who = theme === "tet" ? "tet" : "main", noel = theme === "noel";
-    var name = "assets/home/" + (noel ? "hero-noel" : "scene-" + who), ext = noel ? ".jpg" : ".webp";
-    if (img.getAttribute("src") === name + ext) return;
-    src.setAttribute("srcset", name + "-mobile" + ext);
-    img.setAttribute("src", name + ext);
-    if (noel) return;
+    // Nền và nhân vật là hai lớp riêng để nhân vật cử động được (.home-char).
+    var who = theme || "main", name = "assets/home/scene-" + who;
+    if (img.getAttribute("src") === name + ".webp") return;
+    src.setAttribute("srcset", name + "-mobile.webp");
+    img.setAttribute("src", name + ".webp");
     var ch = hero.querySelectorAll(".home-char img");
     ch[0].setAttribute("src", "assets/home/char-" + who + ".webp");
     ch[1].setAttribute("src", "assets/home/blink-" + who + ".webp");
