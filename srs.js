@@ -98,12 +98,12 @@ function srsDictation(ops) {
 }
 window.addEventListener('hsk:word', (e) => { if (e.detail.key) srsGrade(e.detail.key, e.detail.ok); });
 
-/* ===== Bài học hôm nay: { d: ngày, n: [từ mới], x: 'bài/bài khoá', done: { r, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
+/* ===== Bài học hôm nay: { d: ngày, n: [từ mới], x: 'bài/bài khoá', done: { r, m, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
 const readToday = () => { const p = readJson(TODAY_KEY); return p && p.d === dayNo() ? p : { d: dayNo(), done: {} }; };
 function finishToday(step, how = 1) { const p = readToday(); p.done = { ...p.done, [step]: how }; writeJson(TODAY_KEY, p); }
 function todayStatus(p = readToday()) {
   const allNew = p.n ? p.n.every(isKnown) : knownCount() >= totalVocabCount();
-  return { r: p.done.r || (dueKeys().length ? 0 : 1), n: p.done.n || (allNew ? 1 : 0), d: p.done.d || 0, g: p.done.g || 0 };
+  return { r: p.done.r || (dueKeys().length ? 0 : 1), m: p.done.m || 0, n: p.done.n || (allNew ? 1 : 0), d: p.done.d || 0, g: p.done.g || 0 };
 }
 async function todayPlan() {
   const p = readToday();
@@ -129,6 +129,7 @@ async function todayPlan() {
 }
 const TODAY_STEPS = [
   ['r', 'Ôn từ đến hạn', () => { const n = dueKeys().length; return n ? `${Math.min(n, TODAY_REVIEW_MAX)} từ` : 'Không có từ nào'; }],
+  ['m', 'Ôn ngữ pháp', () => `${GRAMMAR_PER_DAY} điểm`],
   ['n', 'Học từ mới', (p) => { const n = p.n ? p.n.length : Math.min(TODAY_NEW, Math.max(0, totalVocabCount() - knownCount())); return n ? `${n} từ` : 'Đã học hết'; }],
   ['d', 'Nghe chép', () => '1 đoạn ngắn'],
   ['g', 'Chơi một ván', () => 'Với từ vừa ôn'],
@@ -147,7 +148,7 @@ function homeTodayHtml() {
     <section class="td-home" aria-label="Hôm nay">
       <div class="td-home-head">
         <h2>${due ? `Hôm nay có <b>${due}</b> từ cần ôn` : !srsKeys((r) => r.d > 0).length ? `Bắt đầu với ${TODAY_NEW} từ mỗi ngày` : 'Hôm nay không còn từ nào cần ôn'}</h2>
-        <p>${left ? 'Bài hôm nay khoảng 10 phút, làm lần lượt 4 phần.' : 'Bạn đã làm xong bài hôm nay.'}</p>
+        <p>${left ? `Bài hôm nay khoảng 10 phút, làm lần lượt ${TODAY_STEPS.length} phần.` : 'Bạn đã làm xong bài hôm nay.'}</p>
       </div>
       ${todayStepsHtml(p, st)}
       <div class="td-home-go">
@@ -174,7 +175,7 @@ async function renderToday(main) {
     </div>`;
   const panel = document.getElementById('tdPanel'), again = () => { if (gen === routeGen) route(); };
   if (now) document.getElementById('tdSkip').addEventListener('click', () => { finishToday(now, 2); again(); });
-  ({ r: todayReview, n: todayNew, d: todayDictation, g: todayGame }[now] || todayDone)(panel, p, (how) => { finishToday(now, how); again(); }, again);
+  ({ r: todayReview, m: todayGrammar, n: todayNew, d: todayDictation, g: todayGame }[now] || todayDone)(panel, p, (how) => { finishToday(now, how); again(); }, again);
 }
 
 function todayReview(panel, p, done, again) {
@@ -293,14 +294,15 @@ function playWith(g, deck, exit) {
   return startGame(g, deck, { diff: pref.diff || 'normal', pinyin: pref.pinyin !== false, exit });
 }
 
-function todayDone(panel) {
+function todayDone(panel, plan, done, again) {
   const p = readToday(), left = dueKeys().length, tomorrow = dueKeys(dayNo() + 1).length;
   const learned = (p.n || []).filter(isKnown).length;
   const none = Object.values(p.done).every((s) => s === 2); // bỏ qua cả bài thì không khen
   panel.innerHTML = `<div class="td-hanzi hanzi">${none ? '明天见！' : left ? '好！' : '太棒了！'}</div>
     <h2>${none ? 'Hẹn bạn ngày mai' : 'Xong bài hôm nay'}</h2>
     <p>${learned ? `Bạn vừa học ${learned} từ mới. ` : ''}${left ? `Vẫn còn ${left} từ đến hạn, ôn nốt nếu có thời gian.` : tomorrow ? `Ngày mai có ${tomorrow} từ cần ôn.` : 'Ngày mai chưa có từ nào cần ôn.'}</p>
-    <div class="td-row center">${left ? '<a class="td-cta" href="#/review">Ôn nốt</a>' : ''}<a class="${left ? 'td-link' : 'td-cta'}" href="#/home">Về trang chủ</a></div>`;
+    <div class="td-row center">${left ? '<a class="td-cta" href="#/review">Ôn nốt</a>' : ''}<a class="${left ? 'td-link' : 'td-cta'}" href="#/home">Về trang chủ</a><button type="button" class="td-link" id="tdGrammar">Xem lại ngữ pháp</button></div>`;
+  document.getElementById('tdGrammar').addEventListener('click', () => todayGrammar(panel, p, again));
 }
 
 /* ===== Phiên lật thẻ: từ nào quên thì quay lại ở cuối phiên cho tới khi nhớ, chỉ tính điểm lần đầu ===== */
@@ -333,18 +335,12 @@ function renderReview(main) {
         <p>${all.length ? 'Nhớ thì lần sau hỏi lại sau 1, 3, 7, 16 ngày rồi xa hơn. Quên thì mai hỏi lại ngay.' : 'Bạn chưa có từ nào trong lịch. Học từ mới hoặc đánh dấu từ đã thuộc, web sẽ tự hẹn ngày ôn.'}</p>
         ${due ? `<button type="button" class="td-cta" id="rvStart">${due > size ? `Ôn ${size} từ đầu tiên` : `Ôn ${due} từ`}</button>` : Object.values(todayStatus()).every(Boolean) ? '' : '<a class="td-cta" href="#/today">Làm bài hôm nay</a>'}
       </section>
-      ${totalGrammarCount() ? `<section class="td-grammar">
-        <h3>${GRAMMAR_PER_DAY} ngữ pháp hôm nay</h3>
-        <div id="rvGrammar"><p>Đang tải ngữ pháp…</p></div>
-      </section>` : ''}
       ${all.length ? `<section class="td-week" aria-label="Số từ cần ôn 7 ngày tới">
         <h3>7 ngày tới</h3>
         <ol>${days.map((n, i) => `<li${i ? '' : ' class="now"'}><b>${n}</b><i style="height:${n ? Math.max(6, (n / top) * 84) : 2}px"></i><span>${name(i)}</span></li>`).join('')}</ol>
         <p>${all.length} từ đang nằm trong lịch ôn.</p>
       </section>` : ''}
     </div>`;
-  const grammarBox = document.getElementById('rvGrammar');
-  if (grammarBox) fillDailyGrammar(grammarBox);
   const btn = document.getElementById('rvStart'), gen = routeGen;
   if (btn) btn.addEventListener('click', async () => {
     btn.disabled = true;
@@ -356,7 +352,7 @@ function renderReview(main) {
   });
 }
 
-/* ===== 3 điểm ngữ pháp mỗi ngày =====
+/* ===== 3 điểm ngữ pháp mỗi ngày (một phần của Bài học hôm nay) =====
    Xáo cả cấp độ rồi mỗi ngày lấy 3 điểm kế tiếp, hết lượt thì xáo lại. Hạt giống là số thứ tự ngày
    nên trong ngày mở lại vẫn đúng 3 điểm đó, máy nào cũng giống nhau mà không phải lưu gì. */
 const GRAMMAR_PER_DAY = 3;
@@ -377,17 +373,31 @@ function dailyGrammar(day = dayNo()) {
   const at = (day % round) * GRAMMAR_PER_DAY;
   return shuffled(Math.floor(day / round)).slice(at, at + GRAMMAR_PER_DAY);
 }
-async function fillDailyGrammar(box) {
+let grammarSeen = { d: 0, i: 0 }; // đang xem điểm thứ mấy, để đi đặt câu ở bài học rồi quay lại không phải xem từ đầu
+async function todayGrammar(panel, p, done) {
   const picks = dailyGrammar();
-  try { await Promise.all(picks.map((p) => ensureLessonLoaded(p.id))); } catch (e) {
-    box.innerHTML = '<p>Không tải được ngữ pháp. Kiểm tra mạng rồi mở lại trang này.</p>';
-    return;
-  }
-  box.innerHTML = picks.map((p) => {
-    const g = LESSONS.find((l) => l.id === p.id).grammar[p.i];
-    return g ? grammarCardHtml(g, `<a class="td-link" href="#/lesson/${p.id}/grammar">Đặt câu luyện tập ở bài ${p.id}</a>`) : '';
-  }).join('');
-  attachVocabRowEvents(box);
+  if (grammarSeen.d !== dayNo()) grammarSeen = { d: dayNo(), i: 0 };
+  panel.innerHTML = '<div class="empty-state">Đang tải ngữ pháp…</div>';
+  let points;
+  try {
+    points = (await Promise.all(picks.map((x) => ensureLessonLoaded(x.id)))).map((l, k) => ({ id: l.id, g: l.grammar[picks[k].i] })).filter((x) => x.g);
+  } catch (e) { panel.innerHTML = '<p>Không tải được ngữ pháp. Kiểm tra mạng rồi mở lại trang này.</p>'; return; }
+  if (!panel.isConnected) return;
+  const show = () => {
+    const i = grammarSeen.i, x = points[i], last = i >= points.length - 1;
+    panel.innerHTML = `
+      <div class="td-count">Ngữ pháp ${i + 1}/${points.length}</div>
+      ${grammarCardHtml(x.g, `<a class="td-link" href="#/lesson/${x.id}/grammar">Đặt câu luyện tập ở bài ${x.id}</a>`)}
+      <div class="td-row">
+        ${i ? '<button type="button" class="btn btn-ghost" id="tdPrev">Điểm trước</button>' : '<span></span>'}
+        <button type="button" class="td-cta" id="tdNext">${last ? 'Đã hiểu cả ' + points.length : 'Điểm tiếp theo'}</button>
+      </div>`;
+    attachVocabRowEvents(panel);
+    const go = (n) => { grammarSeen.i = n; show(); document.getElementById('main').scrollTop = 0; };
+    if (i) document.getElementById('tdPrev').addEventListener('click', () => go(i - 1));
+    document.getElementById('tdNext').addEventListener('click', () => { if (last) { grammarSeen.i = 0; done(); } else go(i + 1); });
+  };
+  show();
 }
 
 /* ===== Trang Từ hay sai ===== */
