@@ -502,6 +502,7 @@ function renderHome(main) {
       </details>
     </div>
   `;
+  window.addSiteFooter(main);
   startHomeSlides(main.querySelector('.promo'));
 }
 
