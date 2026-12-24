@@ -1867,9 +1867,9 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
   .home-hero-actions:not(:has(#homeInstall:not([hidden]))) .btn-hero-ghost { padding-inline: 18px; }
 }
 
-/* Logo: ấn son 杨 (assets/icons/logo.svg bản lớn, favicon.svg bản nhỏ) và tên hai màu */
+/* Logo: ô tập viết chữ 学 (assets/icons/logo.svg bản lớn, favicon.svg bản nhỏ) và tên hai màu */
 .site-name, .home-brand { display: inline-flex; align-items: center; gap: 9px; }
 .brand-mark { display: block; flex: none; }
-.brand-hsk { color: #bf2b1c; }
+.brand-hsk { color: #c02d1d; }
 .sf-brand .brand-hsk, :root[data-theme="noel"] .home-brand .brand-hsk { color: #ff9a84; }
 .topbar-center .brand-mark { display: inline-block; vertical-align: -8px; margin-right: 9px; }

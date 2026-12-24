@@ -60,7 +60,7 @@
     if (!can() || off()) return;
     var d = document.createElement("div");
     d.className = "install-card"; d.dataset.install = "";
-    d.innerHTML = '<img src="' + root + 'assets/icons/app-192.png?v=2" alt="" width="52" height="52"><div><b>Mở nhanh hơn vào ngày mai</b><span>Đưa qiuhonghsk ra màn hình chính như một ứng dụng.</span>' +
+    d.innerHTML = '<img src="' + root + 'assets/icons/app-192.png?v=3" alt="" width="52" height="52"><div><b>Mở nhanh hơn vào ngày mai</b><span>Đưa qiuhonghsk ra màn hình chính như một ứng dụng.</span>' +
       '<div class="install-acts"><button type="button" class="btn btn-primary" data-yes>Cài ứng dụng</button><button type="button" class="btn btn-ghost" data-no>Không cần</button></div></div>';
     d.querySelector("[data-yes]").addEventListener("click", open);
     d.querySelector("[data-no]").addEventListener("click", function () { setOff(); d.remove(); });
