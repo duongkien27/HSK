@@ -304,6 +304,7 @@ function todayDone(panel, plan, done, again) {
     <p>${learned ? `Bạn vừa học ${learned} từ mới. ` : ''}${left ? `Vẫn còn ${left} từ đến hạn, ôn nốt nếu có thời gian.` : tomorrow ? `Ngày mai có ${tomorrow} từ cần ôn.` : 'Ngày mai chưa có từ nào cần ôn.'}</p>
     <div class="td-row center">${left ? '<a class="td-cta" href="#/review">Ôn nốt</a>' : ''}<a class="${left ? 'td-link' : 'td-cta'}" href="#/home">Về trang chủ</a><button type="button" class="td-link" id="tdGrammar">Xem lại ngữ pháp</button></div>`;
   document.getElementById('tdGrammar').addEventListener('click', () => todayGrammar(panel, p, again, again, true));
+  if (!none && window.HSKInstall) window.HSKInstall.invite(panel);
 }
 
 /* ===== Phiên lật thẻ: từ nào quên thì quay lại ở cuối phiên cho tới khi nhớ, chỉ tính điểm lần đầu ===== */

@@ -1838,3 +1838,16 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .domain-notice-news h3, .domain-notice-news h4 { margin: 0; font-size: 16.5px; color: var(--ink); }
 .domain-notice-link { margin-top: 6px; padding: 8px 0 2px; border: 0; background: none; color: color-mix(in srgb, var(--orange-dark) 72%, #000); font: inherit; font-size: 14.5px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .news-only .domain-notice-news { padding: 6px 0 0; background: none; } .news-only .domain-notice-news h3 { font-size: 19px; }
+
+/* Cài web như ứng dụng (install.js) */
+[data-install][hidden] { display: none; }
+.install-item { font-family: inherit; }
+.install-modal ol { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 12px; text-align: left; }
+.install-modal li { counter-increment: s; display: flex; gap: 12px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.install-modal li::before { content: counter(s); flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--orange-light); color: color-mix(in srgb, var(--orange-dark) 72%, #000); font-size: 13.5px; font-weight: 800; }
+.install-modal li svg { width: 19px; height: 19px; vertical-align: -4px; }
+.install-card { display: flex; gap: 14px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.install-card img { flex: none; border-radius: 13px; }
+.install-card b { display: block; font-size: 16px; }
+.install-card span { display: block; margin-top: 2px; font-size: 14.5px; line-height: 1.5; color: var(--muted); }
+.install-acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }

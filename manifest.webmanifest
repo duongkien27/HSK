@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "qiuhonghsk - Học HSK 3.0",
+  "short_name": "qiuhonghsk",
+  "description": "Từ vựng, ngữ pháp, bài khóa HSK 1 đến HSK 4, kèm trò chơi và đề thi thử.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["education"],
+  "icons": [
+    { "src": "assets/icons/app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
