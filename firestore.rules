@@ -21,6 +21,23 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
+    // Thông báo của admin. Mỗi document là hộp thư của một người nhận: "all"
+    // cho mọi người (kể cả chưa đăng nhập), hoặc email chữ thường của một tài
+    // khoản, chỉ đúng người đó đọc được. Chỉ admin được gửi, xoá và xem hết.
+    match /notices/{box} {
+      function isAdmin() {
+        return request.auth != null
+          && request.auth.token.email == "duongkien.hust@gmail.com";
+      }
+      allow get: if box == "all" || isAdmin()
+        || (request.auth != null && request.auth.token.email.lower() == box);
+      allow list: if isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 30;
+      allow delete: if isAdmin();
+    }
+
     // Theme toàn site (mặc định/noel/tết...) — ai cũng đọc được (kể cả
     // chưa đăng nhập, để hiện đúng theme ngay từ đầu), chỉ admin (xác định
     // qua email xác thực của Google, không phải field tự khai trong dữ

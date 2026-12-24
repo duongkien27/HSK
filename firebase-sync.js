@@ -66,7 +66,7 @@ import {
 import {
   getFirestore, doc, getDoc, setDoc, updateDoc, deleteField,
   arrayUnion, runTransaction, collection, addDoc, query, orderBy, limit, onSnapshot,
-  serverTimestamp, getCountFromServer
+  serverTimestamp, getCountFromServer, getDocs
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -83,7 +83,7 @@ const LOGIN_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColo
 // Theme toàn site (Mặc định / Giáng sinh / Tết...) — chỉ tài khoản này được
 // đổi (xem firestore.rules: so khớp request.auth.token.email, không phải
 // field tự khai nên không giả mạo được).
-const THEME_ADMIN_EMAIL = "duongkien.hust@gmail.com";
+const ADMIN_EMAIL = "duongkien.hust@gmail.com";
 const THEME_OPTIONS = [
   { id: "default", label: "🟠 Mặc định" },
   { id: "noel", label: "🎄 Giáng sinh" },
@@ -98,7 +98,8 @@ const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
 const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_best_v1"];
 const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
-const SYNCED_DATA_KEYS = [...KNOWN_KEYS, ...SRS_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
+const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất }
+const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
 // Trạng thái từng-từ (theo từng KNOWN_KEYS) mà thiết bị này biết chắc đã
 // khớp với Firestore tính đến lần đồng bộ (pull hoặc push) gần nhất. Dùng để
@@ -172,6 +173,7 @@ function collectLocalData() {
     gameBest: Object.fromEntries(GAME_BEST_KEYS.map((k) => [k, Number(readLocal(k)) || 0])),
     srs: Object.fromEntries(SRS_KEYS.map((k) => [k, readLocal(k) || {}])),
     today: Object.fromEntries(TODAY_KEYS.map((k) => [k, readLocal(k)])),
+    noticeSeen: readLocal(NOTICE_SEEN_KEY),
   };
 }
 
@@ -207,6 +209,12 @@ function mergeToday(mine, cloud) {
   // 1 = đã làm, 2 = bỏ qua: máy nào đã làm thật thì tính là đã làm.
   Object.keys(mine.done || {}).forEach((s) => { done[s] = done[s] ? Math.min(done[s], mine.done[s]) : mine.done[s]; });
   return Object.assign({}, mine, cloud, { done });
+}
+
+// ---------- (8) Đã xem thông báo tới đâu: máy nào xem xa hơn thì lấy máy đó ----------
+function maxSeen(a, b) {
+  if (!a || !b) return a || b || null;
+  return { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0) };
 }
 
 // ---------- (2) Thời gian học: mỗi máy một ô ----------
@@ -433,6 +441,13 @@ function buildPush() {
     payload[`today.${k}`] = value;
     rememberIn("today", k, value);
   });
+
+  // (8) Đã xem thông báo tới đâu.
+  const seen = maxSeen(local.noticeSeen, synced.noticeSeen);
+  if (stableStringify(seen) !== stableStringify(synced.noticeSeen || null)) {
+    payload.noticeSeen = seen;
+    remember("noticeSeen", seen);
+  }
 
   if (!Object.keys(payload).length) return null;
   payload.updatedAt = Date.now();
@@ -672,6 +687,11 @@ async function runSync(uid) {
       else removeLocal(k);
     });
 
+    // (8) Đã xem thông báo tới đâu.
+    const seen = maxSeen(fresh ? null : before.noticeSeen, cloud.noticeSeen);
+    if (seen) writeLocal(NOTICE_SEEN_KEY, seen);
+    else removeLocal(NOTICE_SEEN_KEY);
+
     // Ghi đúng những gì cloud ĐANG có; phần khác biệt sẽ do buildPush() gửi.
     writeOtherSynced({
       streak: cloud.streak || null,
@@ -680,6 +700,7 @@ async function runSync(uid) {
       gameBest: cloudBest,
       srs: cloudSrs,
       today: cloudToday,
+      noticeSeen: cloud.noticeSeen || null,
     });
     localStorage.setItem(SYNCED_FOR_UID_KEY, uid);
   } finally {
@@ -745,7 +766,7 @@ function renderAuthUI(user) {
         </span>`;
       const dropdown = document.createElement("div");
       dropdown.className = "auth-dropdown";
-      const themeItemsHtml = user.email === THEME_ADMIN_EMAIL
+      const themeItemsHtml = user.email === ADMIN_EMAIL
         ? `<div class="auth-dropdown-sep"></div>
            <div class="auth-dropdown-label">Đổi theme (admin)</div>
            ${THEME_OPTIONS.map((t) => `<button type="button" class="auth-dropdown-item" data-theme-opt="${t.id}">${t.label}</button>`).join("")}`
@@ -814,6 +835,7 @@ onAuthStateChanged(auth, (user) => {
   currentUser = user;
   if (!user || syncedUid !== user.uid) syncedUid = null;
   renderAuthUI(user);
+  watchNotices(user);
   window.__hskAuthUser = user;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
   if (user) {
@@ -825,6 +847,54 @@ onAuthStateChanged(auth, (user) => {
     markReady();
   }
 });
+
+/* ===== Thông báo từ admin =====
+   Mỗi người nhận là một "hộp" trong collection "notices": hộp "all" cho mọi
+   người (kể cả chưa đăng nhập), hộp tên là email (chữ thường) cho riêng một
+   tài khoản. Trong hộp là mảng items { id, title, text, at }. Đọc theo tên hộp
+   nên mỗi lần mở trang chỉ tốn 2 lượt đọc. Phần hiển thị nằm ở notices.js. */
+const NOTICE_KEEP = 30; // mỗi hộp giữ chừng này thông báo gần nhất
+let noticeUnsubs = [];
+function watchNotices(user) {
+  noticeUnsubs.forEach((stop) => stop());
+  const boxes = { all: [], mine: [] };
+  const emit = () => {
+    window.__hskNotices = { items: [...boxes.all, ...boxes.mine], admin: user && user.email === ADMIN_EMAIL ? noticeAdmin : null };
+    window.dispatchEvent(new CustomEvent("hsk:notices"));
+  };
+  emit();
+  const watch = (slot, name) => onSnapshot(
+    doc(db, "notices", name),
+    (snap) => { boxes[slot] = ((snap.exists() && snap.data().items) || []).map((it) => ({ ...it, mine: slot === "mine" })); emit(); },
+    (err) => console.warn("Không đọc được thông báo:", err)
+  );
+  noticeUnsubs = [watch("all", "all")];
+  if (user && user.email) noticeUnsubs.push(watch("mine", user.email.toLowerCase()));
+}
+function editNoticeBox(name, change) {
+  const ref = doc(db, "notices", name);
+  return runTransaction(db, async (tx) => {
+    const snap = await tx.get(ref);
+    tx.set(ref, { items: change((snap.exists() && snap.data().items) || []).slice(-NOTICE_KEEP) });
+  });
+}
+const noticeAdmin = {
+  // boxes: ["all"] hoặc danh sách email. Trả về các hộp gửi không được.
+  async send(boxes, title, text) {
+    const at = Date.now(), item = { id: at.toString(36) + Math.random().toString(36).slice(2, 6), title, text, at };
+    const results = await Promise.allSettled(boxes.map((b) => editNoticeBox(b, (items) => [...items, item])));
+    return boxes.filter((b, i) => results[i].status === "rejected" && (console.warn("Không gửi được thông báo:", results[i].reason), true));
+  },
+  async sent() {
+    const byId = new Map();
+    (await getDocs(collection(db, "notices"))).docs.forEach((d) => (d.data().items || []).forEach((it) => {
+      if (!byId.has(it.id)) byId.set(it.id, { ...it, boxes: [] });
+      byId.get(it.id).boxes.push(d.id);
+    }));
+    return [...byId.values()].sort((a, b) => b.at - a.at).slice(0, NOTICE_KEEP);
+  },
+  remove(it) { return Promise.all(it.boxes.map((b) => editNoticeBox(b, (items) => items.filter((x) => x.id !== it.id)))); },
+};
 
 // Theme toàn site — public read (xem firestore.rules), lắng nghe liên tục
 // (onSnapshot, không phải getDoc 1 lần) để khi admin đổi theme, MỌI tab
