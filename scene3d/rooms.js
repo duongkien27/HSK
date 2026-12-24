@@ -9,7 +9,7 @@ const V = (x, y, z) => new T.Vector3(x, y, z), PI = Math.PI;
 export const rnd = (seed) => { let s = seed; return () => { s = (s * 16807) % 2147483647; return (s & 65535) / 65536; }; };
 export const FONT = '"Noto Sans SC","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';
 
-class Kit {
+export class Kit {
   constructor(scene, base, ver) { this.scene = scene; this.g = new T.Group(); scene.add(this.g); this.base = base; this.ver = ver; this.tick = []; }
   mesh(geo, m, x, y, z, p = this.g) { const o = new T.Mesh(geo, m.isMaterial ? m : std(m)); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; }
   box(w, h, d, m, x, y, z, p) { return this.mesh(new T.BoxGeometry(w, h, d), m, x, y, z, p); }
