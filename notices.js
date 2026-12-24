@@ -12,7 +12,7 @@
   function read(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
   function dayOf(ms) { var d = new Date(ms); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5); }
   function today() { return dayOf(Date.now()); }
-  function seen() { return Object.assign({ t: 0, d: 0 }, read(SEEN_KEY)); }
+  function seen() { return Object.assign({ t: 0, d: 0, p: 0 }, read(SEEN_KEY)); }
   function href(dir, route) { return dir === here ? route : (here ? "../" : "") + dir + "/index.html" + route; }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -55,15 +55,18 @@
     return ((window.__hskNotices || {}).items || []).filter(function (n) { return dayOf(n.at) > oldest; }).sort(function (a, b) { return b.at - a.at; });
   }
 
+  function countNew() { var s = seen(); return fromAdmin().filter(function (x) { return x.at > s.t; }).length + (s.d < today() ? reminders().length : 0); }
   function paintCount() {
-    var s = seen(), n = fromAdmin().filter(function (x) { return x.at > s.t; }).length + (s.d < today() ? reminders().length : 0);
+    var n = countNew();
     count.textContent = n > 9 ? "9+" : n || "";
     count.hidden = !n;
     bell.setAttribute("aria-label", n ? "Thông báo, " + n + " mục mới" : "Thông báo");
   }
-  function markSeen() {
-    var s = seen(), next = { t: fromAdmin().reduce(function (m, x) { return Math.max(m, x.at); }, s.t), d: Math.max(s.d, today()) };
-    if (next.t !== s.t || next.d !== s.d) try { localStorage.setItem(SEEN_KEY, JSON.stringify(next)); } catch (e) { /* hết chỗ lưu */ }
+  function newest(from) { return fromAdmin().reduce(function (m, x) { return Math.max(m, x.at); }, from); }
+  function markSeen() { save({ t: newest(seen().t), d: today() }); }
+  function save(change) {
+    var s = seen(), next = { t: Math.max(s.t, change.t || 0), d: Math.max(s.d, change.d || 0), p: Math.max(s.p, change.p || 0) };
+    if (next.t !== s.t || next.d !== s.d || next.p !== s.p) try { localStorage.setItem(SEEN_KEY, JSON.stringify(next)); } catch (e) { /* hết chỗ lưu */ }
     paintCount();
   }
 
@@ -221,5 +224,13 @@
     window.addEventListener("storage", function (e) { if (e.key === SEEN_KEY) paintCount(); });
     document.addEventListener("visibilitychange", function () { if (!document.hidden) refresh(); });
   }
+  // Cho popup lúc mở web (domain-notice.js): số như trên chuông, và tin của admin chưa từng báo.
+  window.HSKNotices = {
+    count: function () { return bell ? countNew() : 0; },
+    unannounced: function () { var s = seen(); return bell ? fromAdmin().filter(function (x) { return x.at > Math.max(s.t, s.p); }) : []; },
+    announced: function () { save({ p: newest(0) }); },
+    open: function () { if (!panel) { window.scrollTo(0, 0); open(); } },
+  };
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();

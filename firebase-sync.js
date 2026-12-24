@@ -102,7 +102,7 @@ const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_b
 const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
-const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất }
+const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p: thông báo mới nhất đã báo bằng popup }
 const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
 const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
@@ -221,7 +221,7 @@ function mergeToday(mine, cloud) {
 // ---------- (8) Đã xem thông báo tới đâu: máy nào xem xa hơn thì lấy máy đó ----------
 function maxSeen(a, b) {
   if (!a || !b) return a || b || null;
-  return { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0) };
+  return { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0) };
 }
 
 // ---------- (2) Thời gian học: mỗi máy một ô ----------
