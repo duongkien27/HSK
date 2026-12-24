@@ -3,13 +3,11 @@
    người chơi bấm bắt đầu nên không ảnh hưởng tốc độ tải các trang khác. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
-import { Particles, canvasTexture, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
+import { BASE_PROJECT, BENT_PROJECT, LANE, World, sceneAt, sceneName } from './runner-world.js';
+import { Particles, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
 
-const LANE = 2.7;
 const RUN_LENGTH = 20;
 const STEPS = [0.2, 0.7];
-const CHUNK_LEN = 32;
-const CHUNKS = 5;
 const BEST_KEY = 'hsk_runner_best_v1';
 
 const DIFFS = {
@@ -17,22 +15,6 @@ const DIFFS = {
   normal: { time: 5.4, speed: 14.5 },
   hard: { time: 4.0, speed: 18 },
 };
-
-const SEASONS = [
-  { name: '春', top: 0x5fb4ee, low: 0xffe3ea, leaf: 0xf9a8c4, leaf2: 0xf48fb1, grass: 0x8fcf6a, sun: 0xfff1d6, sunI: 2.7, hemi: 1.7, petal: 0xffc4d8, star: 0, glow: 0.35 },
-  { name: '夏', top: 0x2f9be8, low: 0xd9f3ff, leaf: 0x5cc26a, leaf2: 0x3fa765, grass: 0x7ecb56, sun: 0xfff6dd, sunI: 2.9, hemi: 1.7, petal: 0xe8ffd0, star: 0, glow: 0.35 },
-  { name: '秋', top: 0x7a6fc0, low: 0xffc27a, leaf: 0xf08a35, leaf2: 0xdc5a34, grass: 0xc3b152, sun: 0xffc98a, sunI: 2.7, hemi: 1.35, petal: 0xff9d4d, star: 0, glow: 0.8 },
-  { name: '夜', top: 0x0d1440, low: 0x4a4f9a, leaf: 0x3f7f8f, leaf2: 0x35648a, grass: 0x3f7a64, sun: 0xa9bcff, sunI: 1.5, hemi: 1.15, petal: 0xffe28a, star: 1, glow: 1.8 },
-];
-
-// Uốn cong mặt đất theo chiều sâu (kiểu Subway Surfers). Riêng depth pass của
-// bóng đổ phải giữ phép chiếu gốc, vì "chiều sâu" ở đó là của đèn.
-const BASE_PROJECT = T.ShaderChunk.project_vertex;
-const BENT_PROJECT = BASE_PROJECT.replace(
-  'gl_Position = projectionMatrix * mvPosition;',
-  'mvPosition.y -= 0.0021 * mvPosition.z * mvPosition.z;\ngl_Position = projectionMatrix * mvPosition;'
-);
-T.ShaderLib.depth.vertexShader = T.ShaderLib.depth.vertexShader.replace('#include <project_vertex>', BASE_PROJECT);
 
 /* ---------- Cổng tam quan ---------- */
 const GATE_TEX = { w: 640, h: 300 };
@@ -157,264 +139,6 @@ class Gate {
   }
 }
 
-/* ---------- Cảnh vật ---------- */
-class World {
-  constructor(scene, models) {
-    this.scene = scene;
-    this.scroll = 0;
-    this.season = 0;
-    const s = SEASONS[0];
-    this.cur = {
-      top: new T.Color(s.top), low: new T.Color(s.low), leaf: new T.Color(s.leaf), leaf2: new T.Color(s.leaf2),
-      grass: new T.Color(s.grass), sun: new T.Color(s.sun), petal: new T.Color(s.petal),
-      sunI: s.sunI, hemi: s.hemi, star: s.star, glow: s.glow,
-    };
-    scene.fog = new T.Fog(s.low, 42, 118);
-    this.hemi = new T.HemisphereLight(0xffffff, 0x9bbf7a, s.hemi);
-    this.sun = new T.DirectionalLight(s.sun, s.sunI);
-    this.sun.position.set(-9, 17, 9);
-    this.sun.target.position.set(0, 0, -7);
-    this.sun.castShadow = true;
-    this.sun.shadow.mapSize.set(1536, 1536);
-    Object.assign(this.sun.shadow.camera, { left: -15, right: 15, top: 16, bottom: -14, near: 1, far: 50 });
-    this.sun.shadow.bias = -0.0006;
-    this.sun.shadow.normalBias = 0.03;
-    scene.add(this.hemi, this.sun, this.sun.target);
-    this.buildSky();
-    this.buildGround();
-    this.leaf = lambert(s.leaf, { flatShading: true });
-    this.leaf2 = lambert(s.leaf2, { flatShading: true });
-    this.lantern = new T.MeshBasicMaterial({ color: 0xe2342b });
-    this.buildChunks(models);
-    this.buildPetals();
-  }
-  buildSky() {
-    this.skyMat = new T.ShaderMaterial({
-      side: T.BackSide, depthWrite: false, fog: false,
-      uniforms: { top: { value: this.cur.top }, low: { value: this.cur.low }, star: { value: 0 }, time: { value: 0 } },
-      vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-      fragmentShader: `varying vec3 vP; uniform vec3 top; uniform vec3 low; uniform float star; uniform float time;
-        float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
-        void main(){ vec3 d = normalize(vP); float t = smoothstep(-0.16, 0.42, d.y);
-          vec3 c = mix(low, top, t);
-          vec3 sd = normalize(vec3(-0.34, 0.2, -1.0)); float s = max(dot(d, sd), 0.0);
-          c += mix(vec3(1.0,0.85,0.6), vec3(0.75,0.82,1.0), star) * (smoothstep(0.9988, 0.9992, s) * 0.8 + pow(s, 60.0) * 0.22);
-          vec2 g = vec2(atan(d.x, -d.z) * 60.0, d.y * 60.0); vec2 id = floor(g); float r = h(id);
-          float tw = 0.6 + 0.4 * sin(time * 2.0 + r * 40.0);
-          c += star * step(0.965, r) * smoothstep(0.32, 0.0, length(fract(g) - 0.5)) * tw * smoothstep(0.0, 0.3, d.y);
-          gl_FragColor = vec4(c, 1.0);
-          #include <colorspace_fragment>
-        }`,
-    });
-    this.sky = new T.Mesh(new T.SphereGeometry(300, 32, 20), this.skyMat);
-    this.sky.renderOrder = -10;
-    this.scene.add(this.sky);
-
-    // Núi xa kiểu tranh thuỷ mặc: 3 lớp, càng xa càng nhạt về màu chân trời.
-    this.mountains = [0.28, 0.5, 0.72].map((mix, layer) => {
-      const shape = new T.Shape();
-      const W = 420;
-      shape.moveTo(-W / 2, -60);
-      for (let x = -W / 2; x <= W / 2; x += 3) {
-        const n = Math.sin(x * 0.045 + layer * 2.1) * 9 + Math.sin(x * 0.11 + layer * 5.3) * 5 + Math.sin(x * 0.29 + layer) * 1.6;
-        shape.lineTo(x, 7 + layer * 9 + n);
-      }
-      shape.lineTo(W / 2, -60);
-      const m = new T.Mesh(new T.ExtrudeGeometry(shape, { depth: 0.1, bevelEnabled: false }), new T.MeshBasicMaterial({ fog: false }));
-      m.material.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace('#include <project_vertex>', BASE_PROJECT); };
-      m.position.set(0, -22, -170 - layer * 26);
-      m.userData.mix = mix;
-      this.scene.add(m);
-      return m;
-    });
-
-    const cloudTex = canvasTexture(256, 128, (c) => {
-      [[70, 80, 38], [110, 62, 48], [155, 70, 42], [190, 86, 30], [130, 88, 44]].forEach(([x, y, r]) => {
-        const g = c.createRadialGradient(x, y, r * 0.2, x, y, r);
-        g.addColorStop(0, 'rgba(255,255,255,.95)'); g.addColorStop(1, 'rgba(255,255,255,0)');
-        c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill();
-      });
-    });
-    this.clouds = Array.from({ length: 9 }, () => {
-      const sp = new T.Sprite(new T.SpriteMaterial({ map: cloudTex, transparent: true, opacity: 0.85, fog: false, depthWrite: false }));
-      const k = rand(26, 52);
-      sp.scale.set(k, k * 0.45, 1);
-      sp.position.set(rand(-120, 120), rand(26, 62), rand(-160, -120));
-      this.scene.add(sp);
-      return sp;
-    });
-  }
-  buildGround() {
-    const grassTex = canvasTexture(256, 256, (c, w, h) => {
-      c.fillStyle = '#fff'; c.fillRect(0, 0, w, h);
-      for (let i = 0; i < 900; i++) {
-        c.fillStyle = `rgba(${Math.random() < 0.5 ? '40,90,30' : '255,255,190'},${rand(0.05, 0.16)})`;
-        c.beginPath(); c.ellipse(rand(0, w), rand(0, h), rand(1, 3), rand(3, 9), rand(-0.5, 0.5), 0, 7); c.fill();
-      }
-      c.fillStyle = 'rgba(30,80,20,.07)'; c.fillRect(0, 0, w, h / 2);
-    });
-    grassTex.wrapS = grassTex.wrapT = T.RepeatWrapping;
-    grassTex.repeat.set(20, 20);
-    this.grassTex = grassTex;
-    this.grassMat = lambert(SEASONS[0].grass, { map: grassTex, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 3000 });
-    const grass = new T.Mesh(new T.PlaneGeometry(160, 160, 8, 60), this.grassMat);
-    grass.rotation.x = -Math.PI / 2; grass.position.set(0, -0.02, -60); grass.receiveShadow = true;
-    this.scene.add(grass);
-
-    const pathTex = canvasTexture(512, 512, (c, w, h) => {
-      c.fillStyle = '#b99f7e'; c.fillRect(0, 0, w, h);
-      const rows = 8, rh = h / rows;
-      for (let r = 0; r < rows; r++) {
-        let x = r % 2 ? -50 : 0;
-        while (x < w) {
-          const bw = r % 2 ? 100 : 128;
-          const l = rand(74, 82);
-          c.fillStyle = `hsl(${rand(32, 40)},38%,${l}%)`;
-          c.beginPath(); c.roundRect(x + 4, r * rh + 4, bw - 8, rh - 8, 9); c.fill();
-          c.fillStyle = 'rgba(255,255,255,.22)';
-          c.beginPath(); c.roundRect(x + 8, r * rh + 7, bw - 18, 6, 3); c.fill();
-          x += bw;
-        }
-      }
-    });
-    pathTex.wrapS = pathTex.wrapT = T.RepeatWrapping;
-    pathTex.repeat.set(1, 18);
-    this.pathTex = pathTex;
-    const width = LANE * 3 + 1.1;
-    const path = new T.Mesh(new T.PlaneGeometry(width, 150, 1, 60), lambert(0xffffff, { map: pathTex }));
-    path.rotation.x = -Math.PI / 2; path.position.set(0, 0.01, -58); path.receiveShadow = true;
-    this.scene.add(path);
-    [-1, 1].forEach((s) => {
-      const curb = new T.Mesh(new T.BoxGeometry(0.34, 0.24, 150, 1, 1, 60), lambert(0xd9cbb4));
-      curb.position.set(s * (width / 2 + 0.1), 0.1, -58); curb.receiveShadow = true;
-      this.scene.add(curb);
-    });
-  }
-  buildChunks(models) {
-    const prims = {};
-    const woodMat = lambert(0x8a5a3c, { flatShading: true });
-    const birch = lambert(0xe9e0d2, { flatShading: true });
-    Object.entries(models).forEach(([name, scene]) => {
-      prims[name] = [];
-      scene.updateMatrixWorld(true);
-      scene.traverse((o) => {
-        if (!o.isMesh) return;
-        const c = o.material.color, hsl = c.getHSL({});
-        const greenish = hsl.h > 0.3 && hsl.h < 0.56 && hsl.s > 0.2;
-        let mat;
-        if (name.startsWith('tree')) {
-          const isLeaf = greenish || (name === 'tree_autumn' && c.b < 0.5);
-          mat = isLeaf ? (name === 'tree_oak' || name === 'tree_autumn' ? this.leaf : this.leaf2) : (name === 'tree_autumn' ? birch : woodMat);
-        } else if (greenish) mat = this.grassTone || (this.grassTone = lambert(SEASONS[0].grass, { flatShading: true }));
-        else if (name.startsWith('rock')) mat = this.rockMat || (this.rockMat = lambert(0xa9a49c, { flatShading: true }));
-        else if (name === 'fence') mat = woodMat;
-        else mat = lambert(c.clone(), { flatShading: true });
-        prims[name].push({ geo: o.geometry, mat, m: o.matrixWorld.clone() });
-      });
-    });
-
-    const post = new T.CylinderGeometry(0.07, 0.09, 3.5, 8);
-    const bulb = new T.SphereGeometry(0.42, 16, 12); bulb.scale(1, 0.82, 1);
-    const cap = new T.CylinderGeometry(0.2, 0.2, 0.1, 12);
-    const arm = new T.BoxGeometry(1.1, 0.08, 0.08);
-    const tassel = new T.CylinderGeometry(0.05, 0.09, 0.42, 6);
-    const lacquer = lambert(0x7c1f1b), gold = lambert(0xf0b93a);
-    const glowTex = canvasTexture(128, 128, (c) => {
-      const g = c.createRadialGradient(64, 64, 4, 64, 64, 64);
-      g.addColorStop(0, 'rgba(255,150,80,1)'); g.addColorStop(0.35, 'rgba(255,90,40,.45)'); g.addColorStop(1, 'rgba(255,60,20,0)');
-      c.fillStyle = g; c.fillRect(0, 0, 128, 128);
-    });
-    this.glowMat = new T.SpriteMaterial({ map: glowTex, fog: false, blending: T.AdditiveBlending, transparent: true, depthWrite: false });
-
-    this.glowMat.onBeforeCompile = (sh) => {
-      sh.vertexShader = sh.vertexShader.replace('gl_Position = projectionMatrix * mvPosition;', 'mvPosition.y -= 0.0021 * mvPosition.z * mvPosition.z;\ngl_Position = projectionMatrix * mvPosition;');
-    };
-
-    const M = new T.Object3D();
-    this.chunks = Array.from({ length: CHUNKS }, (_, ci) => {
-      const g = new T.Group();
-      const place = {};
-      const add = (name, x, z, scale, ry = rand(0, 6.28), sy = 1) => {
-        M.position.set(x, 0, z); M.rotation.set(0, ry, 0); M.scale.set(scale, scale * sy, scale); M.updateMatrix();
-        (place[name] = place[name] || []).push(M.matrix.clone());
-      };
-      [-1, 1].forEach((s) => {
-        for (let i = 0; i < 5; i++) add(pick(['tree_oak', 'tree_fat', 'tree_autumn', 'tree_oak']), s * rand(8.2, 11), -i * (CHUNK_LEN / 5) - rand(0, 4), rand(2.9, 4.1), undefined, rand(0.92, 1.12));
-        for (let i = 0; i < 9; i++) add(pick(['tree_pine', 'tree_pine_tall', 'tree_fat', 'tree_oak']), s * rand(13, 34), -rand(0, CHUNK_LEN), rand(3.6, 6.2));
-        for (let i = 0; i < 6; i++) add('bush_large', s * rand(5.9, 8.5), -rand(0, CHUNK_LEN), rand(1.8, 3));
-        for (let i = 0; i < 9; i++) add(pick(['flower_red', 'flower_red', 'mushroom_red']), s * rand(5.5, 9), -rand(0, CHUNK_LEN), rand(1.6, 2.4));
-        for (let i = 0; i < 2; i++) add(pick(['rock_small', 'rock_large']), s * rand(6.2, 13), -rand(0, CHUNK_LEN), rand(1.8, 3.4));
-        for (let i = 0; i < CHUNK_LEN / 2; i++) add('fence', s * 5.35, -i * 2, 2, Math.PI / 2);
-      });
-      Object.entries(place).forEach(([name, mats]) => prims[name].forEach((p) => {
-        const im = new T.InstancedMesh(p.geo, p.mat, mats.length);
-        mats.forEach((mm, i) => im.setMatrixAt(i, mm.clone().multiply(p.m)));
-        im.castShadow = name !== 'flower_red' && name !== 'mushroom_red'; im.receiveShadow = true; im.frustumCulled = false;
-        g.add(im);
-      }));
-      [-1, 1].forEach((s) => [-4, -20].forEach((z) => {
-        const l = new T.Group();
-        l.position.set(s * 5.75, 0, z);
-        const mk = (geo, mat, x, y) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, 0); m.castShadow = true; l.add(m); };
-        mk(post, lacquer, 0, 1.75); mk(arm, lacquer, -s * 0.45, 3.4);
-        mk(cap, gold, -s * 0.85, 3.2); mk(bulb, this.lantern, -s * 0.85, 2.85); mk(cap, gold, -s * 0.85, 2.5); mk(tassel, gold, -s * 0.85, 2.24);
-        const glow = new T.Sprite(this.glowMat);
-        glow.position.set(-s * 0.85, 2.85, 0); glow.scale.setScalar(2.6); l.add(glow);
-        g.add(l);
-      }));
-      g.position.z = 14 - ci * CHUNK_LEN;
-      this.scene.add(g);
-      return g;
-    });
-  }
-  buildPetals() {
-    const N = 130;
-    const shape = new T.CircleGeometry(0.1, 6); shape.scale(1, 0.62, 1);
-    this.petalMat = new T.MeshBasicMaterial({ color: SEASONS[0].petal, side: T.DoubleSide });
-    this.petals = new T.InstancedMesh(shape, this.petalMat, N);
-    this.petals.frustumCulled = false;
-    this.petalData = Array.from({ length: N }, () => ({ x: rand(-13, 13), y: rand(0, 11), z: rand(-46, 8), s: rand(0.7, 1.5), p: rand(0, 6), v: rand(0.7, 1.5) }));
-    this.pm = new T.Object3D();
-    this.scene.add(this.petals);
-  }
-  update(dt, dz, t) {
-    this.scroll += dz;
-    this.pathTex.offset.y = (this.scroll * 18) / 150;
-    this.grassTex.offset.y = (this.scroll * 20) / 160;
-    this.chunks.forEach((c) => {
-      c.position.z += dz;
-      if (c.position.z > 14 + CHUNK_LEN) c.position.z -= CHUNK_LEN * CHUNKS;
-    });
-    this.petalData.forEach((p, i) => {
-      p.y -= p.v * dt; p.z += dz * 0.75; p.x += Math.sin(t * 1.4 + p.p) * dt * 0.9;
-      if (p.y < 0) p.y += 11;
-      if (p.z > 9) p.z -= 55;
-      this.pm.position.set(p.x, p.y, p.z);
-      this.pm.rotation.set(t * p.v * 2 + p.p, t * p.v + p.p, p.p);
-      this.pm.scale.setScalar(p.s); this.pm.updateMatrix();
-      this.petals.setMatrixAt(i, this.pm.matrix);
-    });
-    this.petals.instanceMatrix.needsUpdate = true;
-    this.clouds.forEach((c) => { c.position.x += dt * 1.1; if (c.position.x > 140) c.position.x = -140; });
-
-    const target = SEASONS[this.season], c = this.cur, k = 1 - Math.exp(-1.1 * dt);
-    this.tmp = this.tmp || new T.Color();
-    ['top', 'low', 'leaf', 'leaf2', 'grass', 'sun', 'petal'].forEach((key) => c[key].lerp(this.tmp.set(target[key]), k));
-    ['sunI', 'hemi', 'star', 'glow'].forEach((key) => { c[key] = T.MathUtils.lerp(c[key], target[key], k); });
-    this.scene.fog.color.copy(c.low);
-    this.leaf.color.copy(c.leaf); this.leaf2.color.copy(c.leaf2);
-    this.grassMat.color.copy(c.grass);
-    if (this.grassTone) this.grassTone.color.copy(c.grass).multiplyScalar(0.86);
-    this.sun.color.copy(c.sun); this.sun.intensity = c.sunI; this.hemi.intensity = c.hemi;
-    this.petalMat.color.copy(c.petal);
-    this.skyMat.uniforms.star.value = c.star; this.skyMat.uniforms.time.value = t;
-    this.glowMat.opacity = Math.min(1, c.glow * 0.6);
-    this.lantern.color.setRGB(0.76 + c.glow * 0.14, 0.05 + c.glow * 0.09, 0.03 + c.glow * 0.02);
-    this.mountains.forEach((m) => m.material.color.copy(c.top).lerp(c.low, m.userData.mix));
-    this.clouds.forEach((s) => { s.material.opacity = 0.85 - c.star * 0.65; });
-  }
-}
-
 const MODELS = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'tree_pine', 'tree_pine_tall', 'bush_large', 'rock_small', 'rock_large', 'flower_red', 'mushroom_red', 'fence'];
 
 /* ---------- Game ---------- */
@@ -482,7 +206,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     let coinNext = 0;
 
     /* Trạng thái */
-    let mode = 'count', countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0, critter = 1;
+    let stage = 0, mode = 'count', countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0, critter = 1;
     let shake = 0, fovKick = 0, slow = 1, won3d = false;
     let queue, qIndex, score, combo, maxCombo, lives, right, missed, q = null, resolved = true, locked = false;
     let base;
@@ -511,7 +235,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       queue = shuffled(deck).slice(0, RUN_LENGTH);
       qIndex = -1; score = 0; combo = 0; maxCombo = 0; lives = 3; right = 0; missed = [];
       q = null; resolved = true; locked = false; lane = 1; laneX = 0; jumpT = -1; slow = 1;
-      speed = 0; targetSpeed = 0; world.season = 0; sfx.season = 0;
+      speed = 0; targetSpeed = 0; stage = Math.floor(rand(0, 20)); world.go(sceneAt(stage), true); sfx.season = 0;
       if (won3d) { won3d = false; scholar.cheer(0); }
       gates.forEach((g) => { g.root.visible = false; });
       gate = null;
@@ -520,7 +244,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       sh.countdown(() => {
         popup('跑!', 'cn go'); sfx.play('go'); sfx.startMusic();
         mode = 'play'; targetSpeed = cfg.speed; playAct('run', 0.25);
-        later(0.35, nextQuestion);
+        later(0.35, nextQuestion); showScene();
       });
     };
 
@@ -541,6 +265,13 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       w.animate([{ transform: 'translateX(-50%) translateY(-40px) scale(.7)', opacity: 0 }, { transform: 'translateX(-50%) translateY(6px) scale(1.06)', opacity: 1, offset: 0.6 }, { transform: 'translateX(-50%)', opacity: 1 }], { duration: 420, easing: 'cubic-bezier(.2,.8,.3,1)' });
       sh.setAnswers(q.options, lane);
       sh.say(q.word.hanzi);
+    }
+
+    const label = document.createElement('div'); label.className = 'g3-scene'; $('.g3-hud').append(label);
+    function showScene() {
+      const [cn, py, vn] = sceneName(sceneAt(stage)); label.innerHTML = `<b>${cn}</b><i>${py}</i><span>${vn}</span>`;
+      label.getAnimations().forEach((a) => a.cancel());
+      label.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none', offset: 0.12 }, { opacity: 1, transform: 'none', offset: 0.8 }, { opacity: 0, transform: 'translateY(-8px)' }], { duration: 2800, easing: 'ease-out', fill: 'backwards' });
     }
 
     function burst(x, y, z, colors, n, power) {
@@ -571,10 +302,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         }
         popup(combo >= 3 ? `<small>连击</small>×${combo}` : pick(['对!', '好!', '棒!']), 'good');
         sh.setCombo(combo);
-        if (right % 5 === 0) {
-          world.season = (world.season + 1) % SEASONS.length;
-          later(0.9, () => { popup(SEASONS[world.season].name, 'cn'); sfx.season = world.season; sfx.play('gong'); });
-        }
+        if (right % 5 === 0) later(0.9, () => { sfx.season = (sfx.season + 1) % 4; sfx.play('gong'); });
       } else {
         lives--; combo = 0; missed.push(q.word);
         sh.setLives(lives);
@@ -588,6 +316,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         popup('✗', 'bad');
       }
       gate.bays[q.answer].target = 1;
+      // Qua cửa nào cũng sang một cảnh mới, đúng hay sai đều vậy.
+      world.go(sceneAt(++stage)); showScene();
       sh.setProgress((qIndex + 1) / queue.length);
       if (lives <= 0) { later(0.35, () => finish(false)); return; }
       later(ok ? 0.75 : 1.5, nextQuestion);
@@ -634,6 +364,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       return true;
     };
 
+    world.warm(renderer, camera);
+
     /* Vòng lặp */
     const look = new T.Vector3(0, 1.8, -7);
 
@@ -677,7 +409,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       // Hai lần chạm đất trong một chu kỳ chạy.
       if (act === acts.run && jumpT < 0 && speed > 3 && STEPS.some((s) => (phase0 < s && phase1 >= s) || (phase1 < phase0 && (s > phase0 || s <= phase1)))) sfx.play('step', { vol: 0.8 });
       critter -= dt;
-      if (critter <= 0 && mode !== 'end') { critter = rand(1.6, 4.5); sfx.play(world.season === 3 ? 'cricket' : 'bird'); }
+      if (critter <= 0 && mode !== 'end') { critter = rand(1.6, 4.5); sfx.play(world.night ? 'cricket' : 'bird'); }
       scholar.update(dt, time, speed);
 
       if (speed > 6 && jumpT < 0) {
@@ -713,6 +445,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       camera.position.x = damp(camera.position.x, cx, k, dt);
       camera.position.y = damp(camera.position.y, cy + Math.sin(time * 9) * speed * 0.0016, k, dt);
       camera.position.z = damp(camera.position.z, cz, k, dt);
+      world.eye = camera.position.z;
       const close = mode === 'end' ? 1 : mode === 'play' ? 0 : 1 - Math.pow(Math.min(1, introTime() / 2.6), 2.5);
       look.set(damp(look.x, T.MathUtils.lerp(laneX * 0.42, laneX, close), 9, dt), damp(look.y, T.MathUtils.lerp(base.look, 0.9, close), 5, dt), damp(look.z, T.MathUtils.lerp(-7, 0, close), 5, dt));
       camera.lookAt(look);
