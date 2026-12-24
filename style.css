@@ -1805,7 +1805,7 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .sf-motto .hanzi { font-size: 18px; }
 .sf-top { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 30px; margin: 34px 0 30px; }
 .sf-brand { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
-.sf-brand img { display: block; border-radius: 13px; } .sf-brand b { display: block; font-size: 24px; font-weight: 800; line-height: 1.25; } .sf-brand small { display: block; font-size: 14.5px; color: #c3d2d1; }
+.sf-brand img { display: block; } .sf-brand b { display: block; font-size: 24px; font-weight: 800; line-height: 1.25; } .sf-brand small { display: block; font-size: 14.5px; color: #c3d2d1; }
 .sf-social { display: flex; gap: 12px; padding-left: 30px; border-left: 1px solid #3c5458; }
 .sf-social a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #24404a; color: #fff; transition: background .2s; } .sf-social a:hover { background: #a3262b; }
 .sf-social svg { width: 20px; height: 20px; } .sf-social a:first-child svg { width: 23px; height: 23px; }
@@ -1866,3 +1866,10 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
   .home-hero-actions .btn-hero-ghost { padding-inline: 10px; white-space: nowrap; }
   .home-hero-actions:not(:has(#homeInstall:not([hidden]))) .btn-hero-ghost { padding-inline: 18px; }
 }
+
+/* Logo: ấn son 杨 (assets/icons/logo.svg bản lớn, favicon.svg bản nhỏ) và tên hai màu */
+.site-name, .home-brand { display: inline-flex; align-items: center; gap: 9px; }
+.brand-mark { display: block; flex: none; }
+.brand-hsk { color: #bf2b1c; }
+.sf-brand .brand-hsk, :root[data-theme="noel"] .home-brand .brand-hsk { color: #ff9a84; }
+.topbar-center .brand-mark { display: inline-block; vertical-align: -8px; margin-right: 9px; }

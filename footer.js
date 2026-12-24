@@ -25,7 +25,7 @@
       '<div class="sf-inner">' +
         '<p class="sf-motto"><span class="hanzi">好好学习，天天向上</span> Học thật tốt, mỗi ngày một tiến bộ</p>' +
         '<div class="sf-top">' +
-          '<a class="sf-brand" href="' + root + 'index.html"><img src="' + root + 'assets/icons/favicon-root.png" alt="" width="52" height="52"><span><b>qiuhonghsk</b><small>Học HSK 3.0, mỗi ngày một chút</small></span></a>' +
+          '<a class="sf-brand" href="' + root + 'index.html"><img src="' + root + 'assets/icons/logo.svg" alt="" width="56" height="56"><span><b>qiuhong<span class="brand-hsk">hsk</span></b><small>Học HSK 3.0, mỗi ngày một chút</small></span></a>' +
           '<div class="sf-social">' + SOCIAL.map(function (s) {
             return '<a href="' + s[1] + '" target="_blank" rel="noopener" aria-label="' + s[0] + '" title="' + s[0] + '"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="' + s[2] + '"/></svg></a>';
           }).join("") + "</div>" +
