@@ -1,7 +1,7 @@
 /* Cài web như ứng dụng (manifest.webmanifest). Không dùng service worker, nên app luôn tải bản mới nhất như web.
    - Chrome, Edge: trình duyệt báo cài được (beforeinstallprompt) thì mở hộp cài của trình duyệt.
    - iPhone, iPad và Android không có hộp cài: hiện hướng dẫn từng bước.
-   Nút nằm trong menu của trang cấp độ, và ở chân trang của trang chủ, trang cá nhân.
+   Nút nằm ở đầu trang chủ (#homeInstall), trong menu của trang cấp độ và ở chân trang cá nhân.
    Lời mời (HSKInstall.invite) chỉ hiện khi xong bài hôm nay. Tắt rồi thì máy này không mời nữa; ghi theo máy, không đồng bộ,
    vì máy khác của cùng tài khoản vẫn có thể chưa cài. */
 (function () {
@@ -75,8 +75,9 @@
     return b;
   }
   function init() {
-    var menu = document.querySelector("#sidebar .sidebar-section");
-    if (menu) {
+    var menu = document.querySelector("#sidebar .sidebar-section"), hero = document.getElementById("homeInstall");
+    if (hero) hero.addEventListener("click", open);
+    else if (menu) {
       var item = button("nav-item install-item");
       item.innerHTML = PHONE + " Cài ứng dụng";
       menu.appendChild(item);

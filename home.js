@@ -63,3 +63,29 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
+
+/* Nút "Xem các chức năng": chạy video giới thiệu. Video chỉ tải khi bấm. Danh sách bằng chữ vẫn mở được ở chân trang. */
+(function () {
+  function play() {
+    if (document.getElementById("introModal")) return;
+    var back = document.activeElement, m = document.createElement("div");
+    m.className = "modal-overlay show intro-overlay"; m.id = "introModal";
+    m.innerHTML = '<div class="intro-box" role="dialog" aria-modal="true" aria-label="Video giới thiệu các chức năng">' +
+      '<video src="assets/video/gioi-thieu.mp4?v=1" poster="assets/video/gioi-thieu.webp" width="720" height="1280" controls autoplay playsinline></video>' +
+      '<button type="button" class="intro-close" aria-label="Đóng video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>';
+    var video = m.querySelector("video");
+    function key(e) { if (e.key === "Escape") close(); }
+    function close() {
+      document.removeEventListener("keydown", key);
+      video.pause(); video.removeAttribute("src"); video.load(); // ngừng tải phần còn lại
+      m.remove();
+      if (back && back.isConnected) back.focus({ preventScroll: true });
+    }
+    m.addEventListener("click", function (e) { if (e.target === m || e.target.closest(".intro-close")) close(); });
+    document.addEventListener("keydown", key);
+    document.body.appendChild(m);
+    m.querySelector(".intro-close").focus({ preventScroll: true });
+  }
+  function init() { document.getElementById("introBtn").addEventListener("click", play); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();
