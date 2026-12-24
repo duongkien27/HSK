@@ -2,7 +2,7 @@
    Firestore "config/theme"; firebase-sync.js đọc rồi bắn "hsk:theme-changed".
    Theme lần trước được nhớ lại trên máy để trang không nháy ảnh khi mở.
 
-   Trang chủ: đổi ảnh nền 3D (assets/home/hero-<theme>.jpg), treo quả châu /
+   Trang chủ: đổi ảnh nền và nhân vật (assets/home), treo quả châu /
    đèn lồng và vẽ tuyết, đèn nháy hoặc cánh đào trên canvas phía sau chữ.
    Các trang khác: chỉ có cành trang trí ở thanh đầu trang (xem style.css). */
 (function () {
@@ -20,10 +20,16 @@
 
   function setArt(hero, theme) {
     var img = hero.querySelector(".home-hero-art img"), src = hero.querySelector(".home-hero-art source");
-    var name = "assets/home/hero" + (theme ? "-" + theme : "");
-    if (img.getAttribute("src") === name + ".jpg") return;
-    src.setAttribute("srcset", name + "-mobile.jpg");
-    img.setAttribute("src", name + ".jpg");
+    // Noel là ảnh 3D liền nhân vật; mặc định và Tết là tranh vẽ, nhân vật đứng lớp riêng (.home-char).
+    var who = theme === "tet" ? "tet" : "main", noel = theme === "noel";
+    var name = "assets/home/" + (noel ? "hero-noel" : "scene-" + who), ext = noel ? ".jpg" : ".webp";
+    if (img.getAttribute("src") === name + ext) return;
+    src.setAttribute("srcset", name + "-mobile" + ext);
+    img.setAttribute("src", name + ext);
+    if (noel) return;
+    var ch = hero.querySelectorAll(".home-char img");
+    ch[0].setAttribute("src", "assets/home/char-" + who + ".webp");
+    ch[1].setAttribute("src", "assets/home/blink-" + who + ".webp");
   }
 
   function setHangers(hero, theme) {
