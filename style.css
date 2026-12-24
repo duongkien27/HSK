@@ -113,14 +113,9 @@ html, body {
 .topbar-right .auth-slot { flex-shrink: 0; margin-left: 0; }
 .topbar-right .auth-login { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-/* Màn hình rất hẹp: "qiuhonghsk" ở giữa chỉ là tên hiển thị, không có chức
-   năng gì — nhường hẳn chỗ cho menu/streak/đăng nhập (quan trọng hơn) thay
-   vì để chúng bị ép tới mức bị cắt mất (overflow:hidden khiến nút đăng
-   nhập biến mất hẳn, không bấm được, nếu không đủ chỗ). */
-@media (max-width: 420px) {
-  .topbar.topbar-3col { grid-template-columns: auto auto; justify-content: space-between; }
-  .topbar-center { display: none; }
-}
+/* Màn hình hẹp: chỉ còn hình logo, bỏ chữ, để streak và đăng nhập đủ chỗ. */
+a.topbar-center { color: inherit; text-decoration: none; }
+@media (max-width: 560px) { .topbar-center > span { display: none; } .topbar-center .brand-mark { margin: 0; } }
 
 /* Thanh đầu trang nền sáng. */
 :root .topbar {
@@ -155,7 +150,8 @@ html, body {
 .topbar button:focus-visible, .topbar a:focus-visible, .sidebar a:focus-visible { outline: 3px solid var(--orange); outline-offset: 1px; }
 @media (max-width: 560px) {
   .level-topbar { gap: 8px; padding-inline: 12px; } .level-topbar .topbar-left, .level-topbar .topbar-right { gap: 8px; }
-  .site-name, .ai-chat-fab span { display: none; } .ai-chat-fab { width: 36px; padding: 0; justify-content: center; } .ai-chat-fab svg { width: 20px; height: 20px; }
+  .site-name > span, .ai-chat-fab span { display: none; } .site-name { flex: none; justify-content: center; height: 40px; margin: 0; }
+  .ai-chat-fab { width: 36px; padding: 0; justify-content: center; } .ai-chat-fab svg { width: 20px; height: 20px; }
 }
 
 /* Streak badge */
@@ -1873,3 +1869,18 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .brand-hsk { color: #c02d1d; }
 .sf-brand .brand-hsk, :root[data-theme="noel"] .home-brand .brand-hsk { color: #ff9a84; }
 .topbar-center .brand-mark { display: inline-block; vertical-align: -8px; margin-right: 9px; }
+@media (max-width: 560px) { .site-name .brand-mark { width: 34px; height: 34px; } }
+@media (max-width: 400px) {
+  .level-topbar { gap: 6px; padding-inline: 10px; } .level-topbar .topbar-left, .level-topbar .topbar-right { gap: 6px; }
+  .level-pick { gap: 4px; padding: 0 9px; } .level-topbar .streak-badge { padding-inline: 8px; }
+}
+@media (max-width: 375px) {
+  .level-topbar, .level-topbar .topbar-left, .level-topbar .topbar-right { gap: 4px; }
+  .level-pick svg { display: none; }
+}
+@media (max-width: 340px) {
+  .level-topbar { padding-inline: 7px; } .level-topbar .streak-flame-wrap { display: none; } .level-pick { padding: 0 7px; }
+  .level-topbar .icon-btn, .level-topbar .ai-chat-fab { width: 34px; }
+}
+/* Trang cá nhân trên điện thoại: logo đứng cạnh nút quay lại. */
+@media (max-width: 560px) { .topbar.profile-topbar { grid-template-columns: auto auto minmax(0, 1fr); } }
