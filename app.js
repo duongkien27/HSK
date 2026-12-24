@@ -2006,10 +2006,11 @@ const GAMES = {
     pinyin: false, minWords: 4, start: 'Giương cung',
   },
   town: {
-    title: 'Một ngày ở phố nhỏ', cover: 'town', bestKey: 'hsk_town_breakfast_best_v1', script: 'town3d.js', entry: 'startTown3D', levels: ['HSK1'],
-    desc: 'Đi lại trong khu phố 3D, hỏi đường và mua đồ bằng tiếng Trung.',
+    title: 'Một ngày ở phố nhỏ', cover: 'town', bestKey: ['hsk_town_breakfast_best_v1', 'hsk_town_lunch_best_v1'], script: 'town3d.js', entry: 'startTown3D', levels: ['HSK1'],
+    desc: 'Đi lại trong khu phố 3D, mua đồ, gọi món và làm phục vụ bằng tiếng Trung.',
     how: ['Điện thoại: giữ và kéo nửa trái màn hình để đi, vuốt nửa phải để xoay góc nhìn. Máy tính: phím W A S D hoặc mũi tên, phím E để nói chuyện.', 'Nghe kỹ rồi trả lời. Nói nhầm thì người ta làm theo đúng câu bạn nói.', 'Chạm vào từ để xem nghĩa. Tra càng ít càng nhiều điểm.'],
-    hero: { annie: ['Nữ', 'Annie'], chentianzhong: ['Nam', 'Thiên Trung'] }, pinyin: true, start: 'Bắt đầu ngày mới', tag: 'Màn 1: Bữa sáng',
+    hero: { annie: ['Nữ', 'Annie'], chentianzhong: ['Nam', 'Thiên Trung'] }, pinyin: true, start: 'Bắt đầu',
+    episodes: { breakfast: ['Màn 1: Bữa sáng', 'Mua đồ giúp bạn'], lunch: ['Màn 2: Bữa trưa', 'Làm phục vụ quán ăn'] },
   },
 };
 // Game kể chuyện viết theo từ vựng của một cấp, nên chỉ hiện ở cấp đó.
@@ -2017,7 +2018,7 @@ const levelGames = () => Object.entries(GAMES).filter(([, g]) => !g.levels || g.
 // Thư viện 3D nặng hơn hẳn phần còn lại của app nên chỉ nạp khi thực sự chơi.
 const GAME_ASSET_VERSION = new URL(document.currentScript.src).search;
 const gameCover = (g) => `../assets/games/covers/${g.cover}.jpg${GAME_ASSET_VERSION}`;
-const gameBest = (g) => Number(localStorage.getItem(g.bestKey)) || 0;
+const gameBest = (g) => Math.max(...[].concat(g.bestKey).map((k) => Number(localStorage.getItem(k)) || 0));
 
 function renderGamesHub(main) {
   main.innerHTML = `
@@ -2042,7 +2043,7 @@ function renderGamesHub(main) {
 function renderGameSetup(main, id) {
   const g = GAMES[id];
   const prefKey = `hsk_game_setup_${id}`;
-  const pref = { scope: 'all', diff: 'normal', pinyin: true, hero: 'annie' };
+  const pref = { scope: 'all', diff: 'normal', pinyin: true, hero: 'annie', episode: 'breakfast' };
   try { Object.assign(pref, JSON.parse(localStorage.getItem(prefKey))); } catch (e) { /* dùng mặc định */ }
   const unknown = totalVocabCount() - knownCount();
   const chips = (name, options, current) => options.map(([value, label, hint]) => `
@@ -2058,7 +2059,8 @@ function renderGameSetup(main, id) {
         </div>
         <div class="gs-body">
           <ul class="gs-how">${g.how.map(h => `<li>${h}</li>`).join('')}</ul>
-          ${g.hero ? `<fieldset><legend>${g.tag}. Bạn vào vai ai?</legend><div class="gs-opts">${chips('hero', Object.entries(g.hero).map(([k, v]) => [k, ...v]), pref.hero)}</div></fieldset>` : `
+          ${g.hero ? `<fieldset><legend>Chọn màn chơi</legend><div class="gs-opts two">${chips('episode', Object.entries(g.episodes).map(([k, v], i) => { const best = Number(localStorage.getItem(g.bestKey[i])) || 0; return [k, v[0], best ? `Kỷ lục ${best}/100` : v[1]]; }), pref.episode)}</div></fieldset>
+          <fieldset><legend>Bạn vào vai ai?</legend><div class="gs-opts">${chips('hero', Object.entries(g.hero).map(([k, v]) => [k, ...v]), pref.hero)}</div></fieldset>` : `
           <fieldset><legend>Ôn từ nào?</legend>
             <div class="gs-opts">${chips('scope', [['all', 'Tất cả', `${totalVocabCount()} từ`], ['unknown', 'Chưa thuộc', `${unknown} từ`], ['lesson', 'Theo bài', 'Chọn một bài']], pref.scope)}</div>
             <select name="lesson" aria-label="Chọn bài">${LESSONS.map(l => `<option value="${l.id}" ${l.id === pref.lesson ? 'selected' : ''}>Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}</select>
@@ -2085,7 +2087,7 @@ function renderGameSetup(main, id) {
     e.preventDefault();
     const f = form.elements;
     const lessonId = g.hero ? 0 : Number(f.lesson.value);
-    const opts = g.hero ? { hero: f.hero.value, pinyin: f.pinyin.checked } : { scope: f.scope.value, lesson: lessonId, diff: f.diff.value, pinyin: f.pinyin ? f.pinyin.checked : true };
+    const opts = g.hero ? { episode: f.episode.value, hero: f.hero.value, pinyin: f.pinyin.checked } : { scope: f.scope.value, lesson: lessonId, diff: f.diff.value, pinyin: f.pinyin ? f.pinyin.checked : true };
     try { localStorage.setItem(prefKey, JSON.stringify(opts)); } catch (err) { /* storage unavailable */ }
     btn.disabled = true;
     btn.textContent = 'Đang tải…';
@@ -2122,6 +2124,7 @@ async function startGame(g, deck, opts) {
     diff: opts.diff,
     pinyin: opts.pinyin,
     hero: opts.hero,
+    episode: opts.episode,
     voice: () => ('speechSynthesis' in window ? pickChineseVoice(window.speechSynthesis.getVoices()) : null),
     speak,
     onExit: () => { location.hash = '#/games'; },

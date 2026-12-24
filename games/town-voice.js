@@ -4,16 +4,16 @@ const DIR = new URL('../assets/games/voice/', import.meta.url).href;
 const HAN = /[㐀-鿿]/;
 
 export class TownVoice {
-  constructor() { this.bin = {}; this.clips = new Map(); this.index = {}; }
+  constructor(dir = '') { this.dir = DIR + dir; this.bin = {}; this.clips = new Map(); this.index = {}; }
   /* Thiếu giọng của ai thì người đó dùng giọng của máy, game vẫn chạy. */
   async load(ids, ver = '') {
     this.ver = ver;
-    try { this.index = await fetch(`${DIR}index.json${ver}`).then((r) => { if (!r.ok) throw new Error('voice'); return r.json(); }); } catch (e) { return; }
+    try { this.index = await fetch(`${this.dir}index.json${ver}`).then((r) => { if (!r.ok) throw new Error('voice'); return r.json(); }); } catch (e) { return; }
     await Promise.all(ids.map((id) => this.file(id, '')));
   }
   file(id, suffix) {
     const k = id + suffix; if (!this.index[id]) return Promise.resolve(null);
-    if (!this.bin[k]) this.bin[k] = fetch(`${DIR}${k}.bin${this.ver}`).then((r) => { if (!r.ok) throw new Error('voice'); return r.arrayBuffer(); }).catch(() => { delete this.bin[k]; return null; });
+    if (!this.bin[k]) this.bin[k] = fetch(`${this.dir}${k}.bin${this.ver}`).then((r) => { if (!r.ok) throw new Error('voice'); return r.arrayBuffer(); }).catch(() => { delete this.bin[k]; return null; });
     return this.bin[k];
   }
   /* Chia câu thành các đoạn đã thu, ưu tiên đoạn dài nhất. Trả về null nếu có chữ chưa thu. */

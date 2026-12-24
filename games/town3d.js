@@ -1,5 +1,5 @@
 /* "Một ngày ở phố nhỏ": đi lại trong khu phố 3D và nói chuyện để xong việc.
-   File này lo điều khiển, máy quay, hội thoại; nội dung màn chơi nằm ở town-breakfast.js. */
+   File này lo điều khiển, máy quay, hội thoại; mỗi màn chơi là một file kịch bản trong EPISODES. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { STAR, Particles, createShell, damp, esc, shuffled, svg } from './shell.js';
 import { buildTown } from './town-world.js';
@@ -8,7 +8,10 @@ import { makeProp } from '../scene3d/props.js';
 import { SCALE } from '../scene3d/scripts.js';
 import { mouthOf, pinyinTable } from '../scene3d/speech.js';
 import { TownVoice } from './town-voice.js';
-import * as BREAKFAST from './town-breakfast.js';
+import * as breakfast from './town-breakfast.js';
+import * as lunch from './town-lunch.js';
+
+const EPISODES = { breakfast, lunch }, ORDER = Object.keys(EPISODES);
 
 const VER = new URL(import.meta.url).search, PEOPLE = new URL('../assets/people/', import.meta.url).href, PINYIN = new URL('../pronounce/pinyin.json', import.meta.url).href + VER;
 const { clamp } = T.MathUtils, V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), PI = Math.PI;
@@ -20,8 +23,9 @@ const I = {
 };
 class Cancelled extends Error {}
 
-export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () => null, onExit }) {
-  const EP = BREAKFAST, CAST = EP.CAST, reading = pinyinTable(PINYIN).catch(() => new Map()), tape = new TownVoice();
+export function startTown3D(options) {
+  const { episode = 'breakfast', hero = 'annie', pinyin = true, speak, voice = () => null, onExit } = options, epId = EPISODES[episode] ? episode : ORDER[0], next = ORDER[ORDER.indexOf(epId) + 1];
+  const EP = EPISODES[epId], CAST = EP.CAST, reading = pinyinTable(PINYIN).catch(() => new Map()), tape = new TownVoice(EP.VOICE);
   const names = { player: hero, ...Object.fromEntries(Object.entries(CAST).map(([id, c]) => [id, c.model])) };
   const sh = createShell({
     theme: 'g3-town', loadingText: 'Đang mở cửa khu phố…', bestKey: EP.BEST_KEY, speak, onExit, run,
@@ -35,7 +39,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
   function run(_, { people: glb, read }) {
     const { root, sfx, renderer } = sh, $ = (s) => root.querySelector(s);
     renderer.outputColorSpace = T.SRGBColorSpace; renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0; renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFShadowMap;
-    const scene = new T.Scene(), camera = new T.PerspectiveCamera(48, 1, 0.1, 220), world = buildTown(scene), fx = new Particles(scene, 90);
+    const scene = new T.Scene(), camera = new T.PerspectiveCamera(48, 1, 0.1, 220), world = buildTown(scene, EP.PLACE), fx = new Particles(scene, 90);
     const fill = new T.DirectionalLight(0xfff1de, 0.9); scene.add(fill, fill.target); // đèn phụ theo máy quay để mặt nhân vật không bị tối
 
     /* ---------- Giao diện ---------- */
@@ -56,15 +60,17 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     const talk = $('.tw-talk'), lineEl = $('.tw-line'), viEl = $('.tw-vi'), optsEl = $('.tw-opts'), acts = $('.tw-acts'), tagEl = $('.tw-tag'), pad = $('.tw-pad'), knob = $('.tw-pad i');
 
     /* ---------- Nhân vật ---------- */
-    const add = (id, model) => { const p = new Person(glb[id], { scale: SCALE[model] || 1 }); p.id = id; p.away = 0; scene.add(p.root); return p; };
+    const add = (id, model) => { const p = new Person(glb[id], { scale: SCALE[model] || 1, seat: !!(CAST[id] && CAST[id].seat) }); p.id = id; p.away = 0; scene.add(p.root); return p; };
     const me = add('player', hero), folk = Object.entries(CAST).map(([id, c]) => { const p = add(id, c.model); p.def = c; p.home = c.yaw; p.bow = 0; return p; }), who = Object.fromEntries([['me', me], ...folk.map((p) => [p.id, p])]);
     const blob = new T.Mesh(new T.CircleGeometry(0.34, 24), new T.MeshBasicMaterial({ color: 0x1a1420, transparent: true, opacity: 0.14, depthWrite: false })); blob.rotation.x = -PI / 2; scene.add(blob);
-    const mark = new T.Group(); { const m = new T.MeshStandardMaterial({ color: 0xffc62e, emissive: 0xc97a00, roughness: 0.35 }); const a = new T.Mesh(new T.ConeGeometry(0.13, 0.24, 6), m), b = new T.Mesh(new T.ConeGeometry(0.13, 0.15, 6), m); a.rotation.x = PI; b.position.y = 0.195; mark.add(a, b); scene.add(mark); }
-    const props = {}, held = {}; // đồ trên tay
+    const mark = new T.Group(); { const m = new T.MeshStandardMaterial({ color: 0xffc62e, emissive: 0xc97a00, roughness: 0.35 }), a = new T.Mesh(new T.ConeGeometry(0.13, 0.24, 6), m), b = new T.Mesh(new T.ConeGeometry(0.13, 0.15, 6), m); a.rotation.x = PI; b.position.y = 0.195; mark.add(a, b); }
+    const marks = [0, 1, 2, 3].map((i) => { const o = i ? mark.clone() : mark; scene.add(o); return o; });
+    if (EP.dress) EP.dress(who);
+    const props = {}, held = {}; let tray = null; // đồ trên tay; tray: khay bưng hai tay
     const give = (id, name) => { if (held[id]) props[id + held[id]].visible = false; held[id] = name; if (!name) return; const k = id + name; if (!props[k]) { props[k] = makeProp(name); scene.add(props[k]); } props[k].visible = true; };
 
     /* ---------- Trạng thái ---------- */
-    let token = 0, running = false, playing = false, mode = 'walk', partner = null, shot = 'npc', cut = true, clock = 0, tagFor = null, busy = false, speaking = null, lift = 0, liftGoal = 0, slide = 0, slideGoal = 0, back = 0, near = null;
+    let token = 0, running = false, playing = false, mode = 'walk', partner = null, focus = null, shot = 'npc', cut = true, clock = 0, tagFor = null, busy = false, speaking = null, lift = 0, liftGoal = 0, slide = 0, slideGoal = 0, back = 0, near = null;
     const S = {}, cam = { yaw: 0, pitch: 0.2, hold: 0, pos: V(), look: V(), dist: 4.2 }, vel = V();
     const keys = new Set(), stick = { id: null, x: 0, y: 0, ox: 0, oy: 0 }, drag = { id: null, x: 0, y: 0 };
 
@@ -107,13 +113,18 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
       talk.hidden = false; talk.classList.toggle('mine', p === me); $('.tw-name').textContent = p === me ? 'Bạn' : p.def.name; lineEl.innerHTML = lineHtml(seg); viEl.hidden = true; viEl.textContent = vi; optsEl.innerHTML = ''; optsEl.className = 'tw-opts';
       talk.cur = { p, text: plain(seg), vi, seg }; talk.scrollTop = 0; resize2(); S.log.push({ p, name: $('.tw-name').textContent, seg, vi, mine: p === me });
     }
-    const frame2 = (s) => { if (shot !== s) { shot = s; cut = true; } };
+    const frame2 = (s, p = partner) => { if (shot !== s || (s === 'npc' && focus !== p)) cut = true; shot = s; if (s === 'npc') focus = p; };
     const button = (label, cls = '') => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.innerHTML = label; return b; };
     const api = {
-      S, world, give, wait, who, mood: (id, d) => mood(who[id], d),
+      S, world, give, wait, who, hero, emit: (o) => fx.emit(o), idle: () => mode === 'walk' && playing && !speaking,
+      carry(o) { if (tray) tray.removeFromParent(); tray = o; if (o) scene.add(o); },
+      leave(id) { who[id].gone = true; who[id].root.visible = false; },
+      shout(id, seg, vi) { utter(who[id], plain(seg)).catch(() => {}); who[id].nod = 1; api.toast(`${who[id].def.name}: ${plain(seg)} (${vi})`); },
+      async fade(fn) { const e = $('.tw-fade'); e.classList.add('on'); await wait(0.45); fn(); await wait(0.25); e.classList.remove('on'); },
+      mood: (id, d) => mood(who[id], d),
       /* Nhân vật nói. go: dừng chờ bấm "Tiếp"; pose: tư thế tay khi nói */
       async say(id, seg, vi, { hold = false, pose, at, nod } = {}) {
-        const n = token, p = who[id]; frame2(p === me ? 'me' : 'npc'); show(p, seg, vi); p.gesture = at ? { at } : pose || null; if (nod) p.nod = 1.4;
+        const n = token, p = who[id]; frame2(p === me ? 'me' : 'npc', p); show(p, seg, vi); p.gesture = at ? { at } : pose || null; if (nod) p.nod = 1.4;
         const done = utter(p, plain(seg));
         if (p === me) { await done; guard(n); await wait(0.25); } else if (!hold) {
           const b = button('Tiếp ›', 'tw-next'); optsEl.append(b); resize2();
@@ -122,8 +133,8 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
         guard(n); p.gesture = null;
       },
       /* Chọn một câu để nói. list: [{ s, vi, like, tag, note }] → trả về lựa chọn sau khi nhân vật mình nói xong */
-      async choose(list, { quiet = false } = {}) {
-        const n = token, order = shuffled(list); optsEl.className = 'tw-opts list'; optsEl.innerHTML = '<small>Bạn trả lời thế nào?</small>';
+      async choose(list, { quiet = false, ask = 'Bạn trả lời thế nào?', extra = '' } = {}) {
+        const n = token, order = shuffled(list); optsEl.className = 'tw-opts list'; optsEl.innerHTML = `<small>${esc(ask)}</small>${extra}`;
         const pickOne = await new Promise((ok) => { order.forEach((o, i) => { const b = button(`<kbd>${i + 1}</kbd><span>${lineOpt(o.s)}</span>`, 'tw-opt'); b.onclick = () => ok(o); optsEl.append(b); }); resize2(); });
         guard(n); sfx.play('tick'); const npc = partner;
         if (!quiet) { await api.say('me', pickOne.s, pickOne.vi, { pose: pickOne.pose || 'beat' }); }
@@ -147,10 +158,10 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
         }
       },
       /* Trả tiền: chạm vào tờ tiền để đưa */
-      async pay(total) {
-        const n = token, bills = []; let left = S.money; [10, 10, 5].forEach((b) => { if (left >= b) { bills.push(b); left -= b; } }); while (left > 0) { bills.push(1); left--; } const on = new Set();
+      async pay(total, { bills = null, text = 'Chạm vào tiền để đưa cho cô bán hàng', label = 'Đưa tiền' } = {}) {
+        const n = token; if (!bills) { bills = []; let left = S.money; [10, 10, 5].forEach((b) => { if (left >= b) { bills.push(b); left -= b; } }); while (left > 0) { bills.push(1); left--; } } const on = new Set();
         optsEl.className = 'tw-opts pay'; const sum = () => [...on].reduce((a, i) => a + bills[i], 0);
-        optsEl.innerHTML = '<small>Chạm vào tiền để đưa cho cô bán hàng</small><div class="tw-bills"></div><div class="tw-row"><b class="tw-sum">0 块</b><button type="button" class="tw-say">Đưa tiền</button></div>';
+        optsEl.innerHTML = `<small>${esc(text)}</small><div class="tw-bills"></div><div class="tw-row"><b class="tw-sum">0 块</b><button type="button" class="tw-say">${label}</button></div>`;
         const box = optsEl.querySelector('.tw-bills'), go = optsEl.querySelector('.tw-say');
         bills.forEach((b, i) => { const e = button(`<b>${b}</b><span>元</span>`, `tw-bill b${b}`); e.setAttribute('aria-pressed', 'false'); e.onclick = () => { if (on.has(i)) on.delete(i); else on.add(i); e.classList.toggle('on', on.has(i)); e.setAttribute('aria-pressed', on.has(i)); optsEl.querySelector('.tw-sum').textContent = `${sum()} 块`; go.disabled = !on.size; sfx.play('tick'); }; box.append(e); }); go.disabled = true; resize2();
         await new Promise((ok) => { go.onclick = ok; }); guard(n); optsEl.innerHTML = ''; me.gesture = 'give'; await wait(0.5); me.gesture = null; return sum() - total;
@@ -165,16 +176,16 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
 
     /* ---------- Vào và ra hội thoại ---------- */
     async function converse(p) {
-      if (busy) return; busy = true; partner = p; const n = token; mode = 'talk'; shot = 'npc'; cut = true; near = null; acts.innerHTML = ''; pad.classList.remove('on'); stick.id = null; keys.clear(); ui.classList.add('talking');
+      if (busy) return; busy = true; partner = focus = p; const n = token; mode = 'talk'; shot = 'npc'; cut = true; near = null; acts.innerHTML = ''; pad.classList.remove('on'); stick.id = null; keys.clear(); ui.classList.add('talking');
       const [px, pz] = p.def.stand || [p.root.position.x, p.root.position.z], d = V(me.root.position.x - px, 0, me.root.position.z - pz); const far = p.def.reach || 1.25;
       if (!p.def.reach) { d.normalize().multiplyScalar(far); me.goal = V(px + d.x, 0, pz + d.z); } else me.goal = V(p.def.from[0], 0, p.def.from[1]);
       try { await wait(0.35); await EP.talk[p.id](api); } catch (e) { if (!(e instanceof Cancelled)) { console.error(e); } if (n !== token) return; }
-      if (n !== token) return; S.wide = false; talk.hidden = true; resize2(); ui.classList.remove('talking'); mode = 'walk'; partner = null; me.goal = null; me.gesture = null; busy = false; cut = true; cam.yaw = me.yaw;
+      if (n !== token) return; S.wide = false; talk.hidden = true; resize2(); ui.classList.remove('talking'); mode = 'walk'; partner = focus = null; me.goal = null; me.gesture = null; busy = false; cut = true; cam.yaw = me.yaw;
       if (S.over) EP.end(api);
     }
     function interactions() {
       const o = []; const P = me.root.position;
-      folk.forEach((p) => { if (!EP.talk[p.id]) return; const [x, z] = p.def.from && p.def.reach ? p.def.from : [p.root.position.x, p.root.position.z], d = Math.hypot(P.x - x, P.z - z); if (d < (p.def.reach ? 1.5 : 2.1)) o.push({ d, id: p.id, label: 'Nói chuyện', icon: I.talk, at: () => p.headPos(V()).add(V(0, 0.36, 0)), run: () => converse(p) }); });
+      folk.forEach((p) => { if (!EP.talk[p.id] || p.gone || (EP.canTalk && !EP.canTalk(p.id, S))) return; const [x, z] = p.def.from && p.def.reach ? p.def.from : [p.root.position.x, p.root.position.z], d = Math.hypot(P.x - x, P.z - z); if (d < (p.def.reach ? 1.5 : 2.1)) o.push({ d, id: p.id, label: (EP.verb && EP.verb(p.id, S)) || 'Nói chuyện', icon: I.talk, at: () => p.headPos(V()).add(V(0, 0.36, 0)), run: () => converse(p) }); });
       api.acts.forEach((a) => { const d = Math.hypot(P.x - a.x, P.z - a.z); if (d < a.r && (!a.when || a.when())) o.push({ ...a, d: d - 0.8, at: () => a.pos.clone() }); });
       return o.sort((a, b) => a.d - b.d);
     }
@@ -220,7 +231,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     const R = 0.3, shop = world.shop;
     function collide(p) {
       for (let k = 0; k < 2; k++) world.solids.forEach((b) => { const x = clamp(p.x, b.x0, b.x1), z = clamp(p.z, b.z0, b.z1), dx = p.x - x, dz = p.z - z, d = Math.hypot(dx, dz); if (d >= R) return; if (d > 1e-5) { p.x = x + (dx / d) * R; p.z = z + (dz / d) * R; } else { const e = [[p.x - b.x0, -1, 0], [b.x1 - p.x, 1, 0], [p.z - b.z0, 0, -1], [b.z1 - p.z, 0, 1]].sort((a, q) => a[0] - q[0])[0]; p.x += e[1] * (e[0] + R); p.z += e[2] * (e[0] + R); } });
-      folk.forEach((q) => { const dx = p.x - q.root.position.x, dz = p.z - q.root.position.z, d = Math.hypot(dx, dz) || 0.01; if (d < 0.62) { p.x += (dx / d) * (0.62 - d); p.z += (dz / d) * (0.62 - d); } });
+      folk.forEach((q) => { if (q.gone) return; const dx = p.x - q.root.position.x, dz = p.z - q.root.position.z, d = Math.hypot(dx, dz) || 0.01; if (d < 0.62) { p.x += (dx / d) * (0.62 - d); p.z += (dz / d) * (0.62 - d); } });
       if (Math.abs(p.x - shop.x) > 3.4) p.z = Math.max(p.z, -4.4); if (Math.abs(p.x + 14) > 8.7) p.z = Math.min(p.z, 4.4);
       return p;
     }
@@ -245,19 +256,22 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
       const sp = speaking && speaking.p === p && !speaking.wait ? speaking : null; let py = null, k = 0; if (sp && sp.line) { const q = sp.line.at(sp.t); if (q) { k = q[2]; if (k > 0.06) py = [read.get(q[0]) || 'a', q[1]]; } } else if (sp) { const n = Math.floor(sp.t / sp.each) % Math.max(1, sp.syl.length), u = (sp.t / sp.each) % 1; k = 0.45 + 0.5 * Math.sin(u * PI); py = [read.get(sp.syl[n]) || 'a', u]; }
       p.energy = damp(p.energy, sp ? 0.8 : 0, sp ? 9 : 4, dt); p.joy = damp(p.joy || 0, 0, 0.5, dt); const joy = clamp(p.joy, -1, 1), sm = joy < -0.2 ? 0 : 0.5 + Math.max(0, joy) * 0.4;
       p.face = { mouthSmileLeft: sm * (sp ? 0.6 : 1), mouthSmileRight: sm * (sp ? 0.55 : 0.95), cheekSquintLeft: sm * 0.6, cheekSquintRight: sm * 0.6, browInnerUp: joy < -0.2 ? 0.6 : 0.12 + k * 0.25, mouthFrownLeft: joy < -0.2 ? 0.4 : 0, mouthFrownRight: joy < -0.2 ? 0.4 : 0, browOuterUpLeft: k * 0.2, browOuterUpRight: k * 0.2 }; if (py) Object.assign(p.face, mouthOf(py[0], py[1], k));
-      const g = p.gesture || (sp ? 'beat' : p.act || 'rest'), carry = held[p.id === 'player' ? 'me' : p.id], pair = /^(open|give|big|small|read)$/.test(g);
-      p.hand('R', carry ? 'bag' : pair || !p.left ? g : 'rest', 6); p.hand('L', carry && !pair ? (sp ? 'beat' : p.gesture && g !== 'rest' ? g : 'rest') : pair ? g : 'rest', 6);
-      if (typeof g === 'object') { const v = g.at, l = Math.sin(Math.atan2(v.x - p.root.position.x, v.z - p.root.position.z) - p.yaw) > 0; p.hand(l ? 'L' : 'R', g, 6); if (!l) p.hand('L', 'rest', 6); else p.hand('R', carry ? 'bag' : 'rest', 6); }
+      const low = p.seat ? 'lap' : 'rest', g = p.gesture || (sp ? 'beat' : p.act || low), carry = held[p.id === 'player' ? 'me' : p.id], pair = /^(open|give|big|small|read)$/.test(g);
+      p.hand('R', carry ? 'bag' : pair || !p.left ? g : low, 6); p.hand('L', carry && !pair ? (sp ? 'beat' : p.gesture && g !== 'rest' ? g : 'rest') : pair ? g : low, 6);
+      if (typeof g === 'object') { const v = g.at, l = Math.sin(Math.atan2(v.x - p.root.position.x, v.z - p.root.position.z) - p.yaw) > 0; p.hand(l ? 'L' : 'R', g, 6); if (!l) p.hand('L', low, 6); else p.hand('R', carry ? 'bag' : low, 6); }
+      if (p === me && tray) { p.hand('L', 'give', 9); p.hand('R', 'give', 9); }
       p.update(dt, t + (p.seed || 0));
+      if (p === me && tray) { tray.position.copy(p.arms[0].at).add(p.arms[1].at).multiplyScalar(0.5); tray.position.y += 0.03; tray.rotation.set(0, p.yaw, 0); }
       if (carry) { const id = p.id === 'player' ? 'me' : p.id, o = props[id + carry], arm = p.arms[1]; o.position.copy(arm.at); if (o.flat) { o.quaternion.copy(arm.grip); o.rotateY(PI); } else o.quaternion.setFromAxisAngle(V(0, 1, 0), p.yaw + PI / 2); }
     }
     let tick = 0;
     function npcs(dt, t) {
       tick++; folk.forEach((p, i) => {
+        if (p.gone) return;
         const d = p.root.position.distanceTo(me.root.position), c = p.def; p.owe = (p.owe || 0) + dt;
         const talkTo = partner === p, seen = d < 3.4 && !c.path; if (!talkTo && d > 11 && (tick + i) % (d > 22 ? 6 : 2)) return; const q = Math.min(p.owe, 0.1); p.owe = 0;
         if (c.path && !talkTo) { const [ax, az] = c.path[p.leg || 0]; if (d < 1.0) { p.pace = damp(p.pace, 0, 8, q); } else if (walkTo(p, ax, az, q, 1.05)) p.leg = ((p.leg || 0) + 1) % c.path.length; }
-        if (talkTo || seen) { const a = Math.atan2(me.root.position.x - p.root.position.x, me.root.position.z - p.root.position.z); if (talkTo) p.want = a; p.lookAt.copy(me.headPos(eye)); } else { if (!c.path) p.want = c.yaw; p.lookAt.set(p.root.position.x + Math.sin(p.want ?? c.yaw) * 4, 1.45, p.root.position.z + Math.cos(p.want ?? c.yaw) * 4); }
+        if (talkTo || seen) { const a = Math.atan2(me.root.position.x - p.root.position.x, me.root.position.z - p.root.position.z); if (talkTo && !c.seat) p.want = a; p.lookAt.copy(me.headPos(eye)); } else { if (!c.path) p.want = c.yaw; p.lookAt.set(p.root.position.x + Math.sin(p.want ?? c.yaw) * 4, 1.45, p.root.position.z + Math.cos(p.want ?? c.yaw) * 4); }
         if (p.gesture && p.gesture.at) p.lookAt.copy(p.gesture.at);
         p.act = c.act && !talkTo ? c.act(t) : null; p.left = !p.act; animate(p, q, t);
         if (p.act && c.act.both) p.hand('L', c.act(t + 1.6), 1.3);
@@ -266,7 +280,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     function cameraStep(dt) {
       cam.hold = Math.max(0, cam.hold - dt); lift = damp(lift, liftGoal, cut ? 1000 : 8, dt); slide = damp(slide, slideGoal, cut ? 1000 : 8, dt); const W = root.clientWidth, H = root.clientHeight, tall = H > W;
       if (mode === 'talk' && partner) {
-        const a = shot === 'me' ? me : partner, b = shot === 'me' ? partner : me, A = a.headPos(V()), B = b.headPos(V()), f = V(B.x - A.x, 0, B.z - A.z).normalize(), s = V(f.z, 0, -f.x).multiplyScalar(partner.def.camSide || 1), top = tall ? 64 / H : 0, free = Math.max(0.3, 1 - lift / H - top), far = S.wide && shot === 'npc' ? 1 : 0; back = damp(back, far, cut ? 1000 : 3, dt); const dist = 1.95 + back * 0.95, need = (0.62 + back * 0.62) / (slide > 1 ? 0.62 : free);
+        const other = focus || partner, a = shot === 'me' ? me : other, b = shot === 'me' ? other : me, A = a.headPos(V()), B = b.headPos(V()), f = V(B.x - A.x, 0, B.z - A.z).normalize(), s = V(f.z, 0, -f.x).multiplyScalar(partner.def.camSide || 1), top = tall ? 64 / H : 0, free = Math.max(0.3, 1 - lift / H - top), far = S.wide && shot === 'npc' ? 1 : 0; back = damp(back, far, cut ? 1000 : 3, dt); const dist = 1.95 + back * 0.95, need = (0.62 + back * 0.62) / (slide > 1 ? 0.62 : free);
         eye.copy(A).addScaledVector(f, dist * 0.86).addScaledVector(s, dist * 0.5); eye.y += 0.06; tmp.copy(A).addScaledVector(s, 0.0); tmp.y -= 0.1 + back * 0.3 + (slide > 1 ? 0.08 : 0); eye.y += back * 0.22;
         const k = cut ? 1 : 1 - Math.exp(-3 * dt); cam.pos.lerp(eye, k); cam.look.lerp(tmp, k); camera.fov = damp(camera.fov, clamp((2 * Math.atan(need / 2 / dist) * 180) / PI, 20, 62), cut ? 1000 : 4, dt);
       } else {
@@ -281,11 +295,11 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     sh.lowQuality = () => { world.sun.castShadow = false; world.sun.shadow.autoUpdate = false; };
     sh.canPause = () => running && playing;
     sh.reset = () => {
-      token++; if (speaking) speaking.end(); running = true; playing = true; busy = false; mode = 'walk'; partner = null; speaking = null; cut = true; near = null; talk.hidden = true; liftGoal = lift = slideGoal = slide = 0; ui.hidden = false; ui.classList.remove('talking'); $('.g3-hud').hidden = false; api.acts.length = 0;
+      token++; if (speaking) speaking.end(); running = true; playing = true; busy = false; mode = 'walk'; partner = focus = null; speaking = null; api.carry(null); $('.tw-fade').classList.remove('on'); cut = true; near = null; talk.hidden = true; liftGoal = lift = slideGoal = slide = 0; ui.hidden = false; ui.classList.remove('talking'); $('.g3-hud').hidden = false; api.acts.length = 0;
       Object.keys(S).forEach((k) => delete S[k]); Object.assign(S, { money: 0, likes: 0, polite: 0, trans: 0, asked: new Set(), slips: [], log: [], minutes: 0, step: 0, start: EP.START, limit: EP.LIMIT });
       Object.values(props).forEach((o) => { o.visible = false; }); Object.keys(held).forEach((k) => delete held[k]);
       const [x, z, yaw] = EP.SPAWN; me.root.position.set(x, 0, z); me.yaw = me.want = yaw; me.goal = me.gesture = null; me.pace = 0; cam.yaw = yaw; cam.pitch = 0.16; vel.set(0, 0, 0);
-      folk.forEach((p) => { const c = p.def; p.root.position.set(c.at[0], 0, c.at[1]); p.yaw = p.want = c.yaw; p.leg = 0; p.gesture = null; p.joy = 0; if (c.hold) give(p.id, c.hold); });
+      folk.forEach((p) => { const c = p.def; p.gone = false; p.root.visible = true; p.root.position.set(c.at[0], 0, c.at[1]); p.yaw = p.want = c.yaw; p.leg = 0; p.gesture = null; p.joy = 0; if (c.hold) give(p.id, c.hold); });
       $('.tw-money b').textContent = 0; $('.tw-likes b').textContent = 0; EP.begin(api); sfx.startMusic();
     };
     let shown = '';
@@ -295,7 +309,8 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
       if (speaking) { if (speaking.wait > 0) { speaking.wait -= dt; if (speaking.wait <= 0) { speaking.wait = 0; speaking.voice = null; } } else { speaking.t += dt; if (speaking.line && sfx.ctx.state === 'running') speaking.t = Math.max(speaking.t, sfx.ctx.currentTime - speaking.line.t0); if (speaking.t > speaking.len) speaking.end(); } }
       movePlayer(dt); if (partner) me.lookAt.copy(partner.headPos(eye)); else me.lookAt.set(me.root.position.x + Math.sin(me.want) * 4, 1.45, me.root.position.z + Math.cos(me.want) * 4);
       me.left = true; animate(me, dt, clock); npcs(dt, clock); blob.position.set(me.root.position.x, 0.03, me.root.position.z); world.update(clock, me.root.position); fx.update(dt, 0);
-      cameraStep(dt); const g = mode === 'walk' && S.goal; mark.visible = !!g; if (g) { const p = who[g]; if (p) p.headPos(mark.position).add(tmp.set(0, 0.5, 0)); else mark.position.copy(world.spots[g]).add(tmp.set(0, 0.6, 0)); mark.position.y += Math.sin(clock * 3) * 0.06; mark.rotation.y = clock * 2; if (tagFor) mark.visible = false; }
+      cameraStep(dt); const goals = mode === 'walk' && S.goal ? [].concat(S.goal) : [];
+      marks.forEach((o, i) => { const g = goals[i]; o.visible = !!g && !(tagFor && (goals.length < 2 || tagFor.id === g)); if (!o.visible) return; const p = who[g]; if (p) p.headPos(o.position).add(tmp.set(0, 0.5, 0)); else o.position.copy(world.spots[g]).add(tmp.set(0, EP.PLACE === 'diner' ? 0.25 : 0.6, 0)); o.position.y += Math.sin(clock * 3) * 0.06; o.rotation.y = clock * 2; });
       if (EP.tick) EP.tick(api, dt); drawActs(); renderer.render(scene, camera);
     };
 
@@ -305,7 +320,8 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
       sh.openPanel(`<div class="g3-stars">${[0, 1, 2].map((i) => svg(STAR, i < stars ? 'on' : '')).join('')}</div><h2>${esc(EP.TITLE)}</h2><p>${esc(note)}</p><div class="g3-final">${score}<small>/100</small></div><div class="g3-sub">${score > best ? 'Kỷ lục mới!' : `Kỷ lục: ${best}`}</div>
         <ul class="tw-rows">${rows.map((r) => `<li><span><b>${esc(r.name)}</b>${esc(r.text)}</span><i>${r.got}/${r.max}</i></li>`).join('')}</ul>
         ${list.length ? `<div class="g3-miss"><h3>Từ bạn đã tra</h3>${list.map((w) => `<button type="button" data-say="${esc(w)}"><b>${esc(w)}</b><i>${esc(EP.WORDS[w][0])}</i><span>${esc(EP.WORDS[w][1])}</span></button>`).join('')}</div>` : ''}
-        <div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="again">Chơi lại</button></div>`);
+        <div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="again">Chơi lại</button></div>${next ? `<button type="button" class="g3-btn pri tw-next-ep">Sang màn ${ORDER.indexOf(next) + 1}: ${esc(EPISODES[next].TITLE)}</button>` : ''}`);
+      const go = root.querySelector('.tw-next-ep'); if (go) go.onclick = () => { sh.destroy(); startTown3D({ ...options, episode: next }); };
     }
     if (window.__twDebug) window.__twDebug({ S, me, who, cam, api, world, scene, renderer, camera, converse, sh, tape, get speaking() { return speaking; } });
   }

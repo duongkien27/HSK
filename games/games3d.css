@@ -202,6 +202,9 @@
 .tw-log small { display: block; font-size: 12.5px; color: #7b6a72; } .tw-log b { font: 600 18px/1.35 "Noto Sans SC", "PingFang SC", sans-serif; }
 .g3-town .g3-final small { font-size: 20px; color: #7b6a72; }
 .tw-rows { list-style: none; margin: 14px 0 0; padding: 0; text-align: left; } .tw-rows li { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 9px 2px; border-top: 1px solid #eadfcb; font-size: 14px; color: #6d5d74; line-height: 1.35; } .tw-rows b { display: block; font-size: 15.5px; color: var(--ink); } .tw-rows i { font-style: normal; font-weight: 850; font-size: 17px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.tw-fade { position: absolute; inset: 0; background: #1b1220; opacity: 0; pointer-events: none; transition: opacity .38s; } .tw-fade.on { opacity: 1; }
+.tw-menu { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; width: 100%; } .tw-menu span { padding: 3px 10px 4px; border-radius: 9px; background: #2f3a34; color: #ffd98a; font: 600 15px/1.4 "Noto Sans SC", "PingFang SC", sans-serif; } .tw-menu b { color: #fff6e0; margin-right: 6px; font-weight: 600; }
+.g3-town .tw-next-ep { width: 100%; margin-top: 10px; }
 @media (min-width: 761px) and (orientation: landscape) {
   .tw-talk { left: auto; right: 24px; bottom: 24px; transform: none; width: min(600px, 47%); max-height: calc(100% - 100px); padding: 18px 22px 22px; }
   .tw.talking .tw-toast { left: 26%; max-width: 44%; top: auto; bottom: 34px; }

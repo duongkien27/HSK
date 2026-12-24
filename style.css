@@ -759,6 +759,7 @@ html, body {
 .gs legend { font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 8px; }
 .gs legend small { font-weight: 500; font-size: 13px; color: var(--muted); }
 .gs-opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.gs-opts.two { grid-template-columns: 1fr 1fr; }
 .gs-opt { cursor: pointer; }
 .gs-opt input { position: absolute; opacity: 0; pointer-events: none; }
 .gs-opt span { display: flex; flex-direction: column; justify-content: center; min-height: 60px; padding: 8px 6px; border: 2px solid var(--line); border-radius: 14px; text-align: center; transition: border-color .15s, background .15s; }

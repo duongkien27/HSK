@@ -58,6 +58,23 @@ function textures() {
   return { tile, stone, pave, grass, wood };
 }
 
+/* Trong quán ăn: bốn bàn, quầy bếp cuối quán, thực đơn trên tường */
+function diner(k, { S, tx, flat, wall, lantern }) {
+  const { x: X, z: F } = S, D = 8.8, dark = 0x7d4a2a, z0 = F - D + 0.2, B = -11.05; // B: tim quầy bếp
+  flat(6.7, D, tx.wood, 3, 4, X, 0.015, F - D / 2 + 0.1); k.box(6.8, 0.08, D, 0xf6ead2, X, 3.05, F - D / 2);
+  [-1, 1].forEach((s) => { k.box(0.04, 1.0, 6, 0x9a5c38, X + s * 3.3, 0.5, F - 3.05); k.box(0.07, 0.06, 6, 0x6b3a20, X + s * 3.29, 1.02, F - 3.05); });
+  const table = (x, z, d) => { k.box(0.78, 0.05, d, 0xa9683c, x, 0.735, z); k.box(0.7, 0.09, d - 0.1, 0x8a5430, x, 0.67, z); [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => k.box(0.055, 0.7, 0.055, 0x7a4628, x + a * 0.33, 0.35, z + b * (d / 2 - 0.07))); wall(x - 0.39, z - d / 2, x + 0.39, z + d / 2, false); k.cyl(0.035, 0.03, 0.13, 0xf3ead6, x, 0.825, z - d / 2 + 0.09); for (let i = 0; i < 5; i++) { const o = k.cyl(0.004, 0.003, 0.2, 0xb9793f, x + (i - 2) * 0.009, 0.9, z - d / 2 + 0.09, undefined, 6); o.rotation.z = (i - 2) * 0.08; } };
+  [[-1, -6.9, 0.95, [0]], [-1, -9.2, 0.95, [0]], [1, -6.95, 1.55, [0.35, -0.4]], [1, -9.3, 0.95, [0]]].forEach(([s, z, d, seats]) => { table(X + s * 2.12, z, d); seats.forEach((q) => { k.chair(X + s * 2.88, z + q, -s * PI / 2, dark, 0xb8493a); wall(X + s * 3.12, z + q - 0.24, X + s * 2.64, z + q + 0.24, false); }); });
+  // quầy bếp, bếp lò, chảo, kệ bát
+  k.box(6.6, 0.92, 0.62, 0x9a5c38, X, 0.46, B); k.box(6.64, 0.05, 0.74, 0xefe3cb, X, 0.945, B); for (let i = 0; i < 9; i++) k.box(0.62, 0.62, 0.02, 0xb8733f, X - 2.88 + i * 0.72, 0.48, B + 0.315); wall(X - 3.4, B - 0.35, X + 3.4, B + 0.35, false);
+  k.box(6.6, 3, 0.05, 0xf1eee4, X, 1.5, z0 + 0.04); for (let i = 1; i < 9; i++) k.box(6.6, 0.008, 0.006, 0xd2ccbc, X, i * 0.32, z0 + 0.07); k.box(6.4, 0.86, 0.6, 0xbfc5c8, X, 0.43, z0 + 0.36); [-1.9, -0.9, 1.1].forEach((dx, i) => { k.cyl(0.2, 0.2, 0.04, 0x2b2e33, X + dx, 0.88, z0 + 0.38, undefined, 24); if (i < 2) { const o = k.mesh(new T.SphereGeometry(0.23, 24, 10, 0, PI * 2, PI / 2, PI / 2), std(0x33373d, { side: T.DoubleSide, metalness: 0.4, roughness: 0.5 }), X + dx, 1.08, z0 + 0.38); o.scale.y = 0.75; const h = k.cyl(0.016, 0.016, 0.3, 0x6b3a20, X + dx + 0.34, 1.12, z0 + 0.38, undefined, 8); h.rotation.z = -1.25; } else [0, 1, 2].forEach((j) => { k.cyl(0.26, 0.26, 0.15, 0xd9a866, X + dx, 0.98 + j * 0.16, z0 + 0.38, undefined, 28); k.cyl(0.268, 0.268, 0.025, 0xa8713f, X + dx, 1.05 + j * 0.16, z0 + 0.38, undefined, 28); }); });
+  [1.72, 2.16].forEach((y, j) => { k.box(2.3, 0.04, 0.3, 0xa9683c, X - 2.0, y, z0 + 0.22); for (let i = 0; i < 8; i++) { if (j) k.cyl(0.085, 0.045, 0.08, i % 3 ? 0xffffff : 0x7fa8c4, X - 2.98 + i * 0.28, y + 0.06, z0 + 0.22); else for (let q = 0; q < 3; q++) k.cyl(0.1, 0.06, 0.025, 0xffffff, X - 2.98 + i * 0.28, y + 0.035 + q * 0.025, z0 + 0.22); } });
+  const board = k.pic(2.5, 1.35, paint(1000, 540, (g, W, H) => { g.fillStyle = '#2f3a34'; g.fillRect(0, 0, W, H); g.strokeStyle = '#b9793f'; g.lineWidth = 22; g.strokeRect(0, 0, W, H); g.fillStyle = '#ffd98a'; g.textAlign = 'center'; g.font = `800 74px ${FONT}`; g.fillText('菜单', W / 2, 98); g.font = `600 58px ${FONT}`; MENU.forEach(([n, p], i) => { const x = i < 4 ? 80 : 560, y = 190 + (i % 4) * 88; g.textAlign = 'left'; g.fillStyle = '#fff6e0'; g.fillText(n, x, y); g.textAlign = 'right'; g.fillStyle = '#ffd98a'; g.fillText(`${p}块`, x + 360, y); }); }), X + 1.95, 2.12, z0 + 0.1); board.userData.live = true;
+  [[-2.1, -5.6], [2.1, -5.6], [-2.1, -8.2], [2.1, -8.2]].forEach(([dx, z]) => lantern(X + dx, 2.62, z, 0.17));
+  { const b = k.sign('欢迎', 1.3, 0.62, '#a5281e', '#ffe7a8', X - 3.27, 2.1, -8.05, PI / 2); b.children[0].userData.live = true; const c = k.sign('好吃', 1.3, 0.62, '#a5281e', '#ffe7a8', X + 3.27, 2.1, -8.2, -PI / 2); c.children[0].userData.live = true; }
+  const v = (x, y, z) => new T.Vector3(x, y, z); return { inside: v(X, 1.5, -8.5), slot0: v(X - 1.25, 1.35, B), slot1: v(X + 1.2, 1.35, B), slot2: v(X + 1.95, 1.35, B), hospital: v(4, 4, -5) };
+}
+
 /* Mặt tầng trệt và tầng trên vẽ trên một tấm, chi tiết nổi dựng bằng khối thật. */
 function shopFront(kind, wall, wood, lit) {
   return paint(1024, 1024, (g, W, H) => {
@@ -83,7 +100,11 @@ function shopFront(kind, wall, wood, lit) {
   });
 }
 
-export function buildTown(scene) {
+/* Thực đơn của quán: tên món, giá một phần */
+export const MENU = [['饺子', 1], ['面条', 10], ['包子', 3], ['米饭', 2], ['茶', 5], ['牛奶', 6], ['水', 1]];
+
+/* place: ngôi nhà mở cửa vào được trong màn này, 'shop' (cửa hàng) hoặc 'diner' (quán ăn) */
+export function buildTown(scene, place = 'shop') {
   const k = new Kit(scene, '', ''), tx = textures(), solids = [], live = new T.Group(); scene.add(live);
   const wall = (x0, z0, x1, z1, tall = true) => solids.push({ x0: Math.min(x0, x1), x1: Math.max(x0, x1), z0: Math.min(z0, z1), z1: Math.max(z0, z1), tall });
   const post = (x, z, r = 0.25) => solids.push({ x0: x - r, x1: x + r, z0: z - r, z1: z + r, tall: false });
@@ -103,8 +124,8 @@ export function buildTown(scene) {
   const eave = (x, z, w, s, y = 3.05) => { const o = k.mesh(uv(new T.BoxGeometry(w + 0.3, 0.1, 1.25), w / 1.5, 0.75), std(0xffffff, { map: tx.tile, roughness: 0.8 }), x, y, z + s * 0.5); o.rotation.x = s * 0.42; k.box(w + 0.3, 0.1, 0.1, 0x6a2a20, x, y - 0.27, z + s * 1.04); };
   const lamps = [], lantern = (x, y, z, r = 0.2) => lamps.push([x, y, z, r]);
 
-  const house = ({ x, side, w = 7, wall: c, wood, text, bg, kind = '', open = false, lit = '#cfe3ea' }) => {
-    const s = side, z = -s * FRONT, d = 6, h = 5.9, cz = z - s * d / 2; // side +1: dãy bắc, mặt nhà nhìn về +z
+  const house = ({ x, side, w = 7, wall: c, wood, text, bg, kind = '', open = false, d = 6, lit = '#cfe3ea' }) => {
+    const s = side, z = -s * FRONT, h = 5.9, cz = z - s * d / 2; // side +1: dãy bắc, mặt nhà nhìn về +z
     if (open) { // cửa hàng để ngỏ: chỉ dựng tường quanh, bên trong là thật
       k.box(w, h - 3.1, d, c, x, 3.1 + (h - 3.1) / 2, cz); [-1, 1].forEach((q) => k.box(0.18, 3.1, d, c, x + q * (w / 2 - 0.09), 1.55, cz)); k.box(w, 3.1, 0.18, c, x, 1.55, z - s * (d - 0.09));
       wall(x - w / 2, z, x - w / 2 + 0.2, z - s * d); wall(x + w / 2 - 0.2, z, x + w / 2, z - s * d); wall(x - w / 2, z - s * (d - 0.2), x + w / 2, z - s * d);
@@ -130,9 +151,9 @@ export function buildTown(scene) {
 
   /* ---------- Dãy nhà ---------- */
   house({ x: -21.5, side: 1, w: 7, wall: 0xe8dcc4, wood: 0x7a4a30, text: '书店', bg: '#2f5d7c', kind: 'books' });
-  house({ x: -14.2, side: 1, w: 7, wall: 0xe6c9a8, wood: 0x8a3a2a, text: '饭店', bg: '#a5281e' });
+  house({ x: -14.2, side: 1, w: 7, wall: 0xe6c9a8, wood: 0x8a3a2a, text: '饭店', bg: '#a5281e', open: place === 'diner', d: place === 'diner' ? 8.8 : 6 });
   house({ x: -6.9, side: 1, w: 7, wall: 0xf0e8d8, wood: 0x5f4632, text: '茶', bg: '#3f6d48', kind: 'tea' });
-  house({ x: 15.6, side: 1, w: 7.4, wall: 0xf2e6c8, wood: 0x8a4a2a, text: '商店', bg: '#b5341f', open: true });
+  house({ x: 15.6, side: 1, w: 7.4, wall: 0xf2e6c8, wood: 0x8a4a2a, text: '商店', bg: '#b5341f', open: place === 'shop' });
   house({ x: 23.2, side: 1, w: 7, wall: 0xdfe3da, wood: 0x6a4a38, text: '银行', bg: '#26416b' });
   house({ x: -1.8, side: -1, w: 7, wall: 0xf0dfc0, wood: 0x7a3a28, text: '面馆', bg: '#a5281e' });
   house({ x: 12.4, side: -1, w: 7, wall: 0xe4d6c2, wood: 0x5f4632, text: '花店', bg: '#a8457a', kind: 'tea' });
@@ -147,19 +168,22 @@ export function buildTown(scene) {
   [[-26.2, 1], [27.6, -1]].forEach(([x, s]) => { [-3.4, 3.4].forEach((z) => { k.cyl(0.24, 0.27, 5, 0xa03326, x, 2.5, z, undefined, 16); k.box(0.7, 0.5, 0.7, 0xb7b0a4, x, 0.25, z); }); k.box(0.35, 0.55, 7.6, 0x2f6d6a, x, 4.4, 0); k.box(0.3, 0.3, 7.4, 0xc99a3c, x, 3.95, 0); const m = () => std(0xffffff, { map: tx.tile }); [-1, 1].forEach((q) => { const o = k.mesh(uv(new T.BoxGeometry(1.1, 0.12, 8.8), 0.8, 5), m(), x + q * 0.42, 5.12, 0); o.rotation.z = -q * 0.55; }); k.box(0.2, 0.22, 9, 0x4a525a, x, 5.42, 0); const b = k.sign('小城', 2.1, 0.9, '#1d4a5c', '#ffe7a8', x + s * 0.24, 4.5, 0, (s * PI) / 2); b.children[0].userData.live = true; wall(x - 0.6, -FRONT - 0.5, x + 0.6, FRONT + 0.5, false); for (let i = 0; i < 3; i++) k.tree(x - s * (3 + i * 2), -4 + i * 4, 4.4, 0x6fa653, i + 40); });
 
   /* ---------- Trong cửa hàng ---------- */
-  const S = { x: 15.6, z: -FRONT };
+  const S = { x: place === 'diner' ? -14.2 : 15.6, z: -FRONT }, eggs = []; let spots;
+  const tag = (t, x, y, z, ry = 0, bg = '#fff6dc') => { const b = k.sign(t, 0.23 * t.length + 0.2, 0.3, bg, '#7a2a1c', x, y, z, ry); b.children[0].userData.live = true; };
+  if (place === 'shop') {
   flat(7, 5.8, tx.wood, 3, 3, S.x, 0.015, S.z - 2.9); k.box(7.02, 0.08, 5.8, 0xf6f1e4, S.x, 3.05, S.z - 2.95);
   { const w = 3.1, z = S.z - 3.75; const c = k.mesh(uv(new T.BoxGeometry(w, 0.94, 0.62), 2, 1), std(0xc08a55, { map: tx.wood }), S.x + 0.2, 0.47, z); c.castShadow = true; k.box(w + 0.12, 0.05, 0.74, 0xf3ead8, S.x + 0.2, 0.965, z); wall(S.x + 0.2 - w / 2, z - 0.32, S.x + 0.2 + w / 2, z + 0.32, false); k.box(0.34, 0.24, 0.26, 0x33383e, S.x + 1.35, 1.1, z); k.box(0.26, 0.16, 0.02, 0x9fd0c0, S.x + 1.35, 1.28, z - 0.08).rotation.x = -0.4; }
   { // kệ sau quầy
     const z = S.z - 5.62, r = rnd(5), P = [0xd8432f, 0xf0b23c, 0x3f8fb0, 0x5fa05a, 0xf4efe2, 0xb9688a, 0xe88a3c]; k.box(6.6, 2.5, 0.06, 0xa9764a, S.x, 1.3, z - 0.14);
     for (let j = 0; j < 4; j++) { k.box(6.6, 0.05, 0.36, 0xc08a55, S.x, 0.55 + j * 0.56, z); for (let x = -3.1; x < 3.1;) { const w = 0.13 + r() * 0.12, h = 0.2 + r() * 0.2, c = P[Math.floor(r() * 7)], y = 0.575 + j * 0.56; if (r() < 0.35) { k.cyl(w * 0.42, w * 0.42, h, c, S.x + x + w / 2, y + h / 2, z + 0.02, undefined, 12); k.cyl(w * 0.43, w * 0.43, h * 0.35, 0xfaf6ea, S.x + x + w / 2, y + h * 0.5, z + 0.02, undefined, 12); } else { k.box(w * 0.94, h, 0.17, c, S.x + x + w / 2, y + h / 2, z + 0.02); k.box(w * 0.7, h * 0.35, 0.005, 0xfaf6ea, S.x + x + w / 2, y + h * 0.58, z + 0.108); } x += w + 0.02 + (r() < 0.12 ? 0.15 : 0); } } }
-  const tag = (t, x, y, z, ry = 0, bg = '#fff6dc') => { const b = k.sign(t, 0.23 * t.length + 0.2, 0.3, bg, '#7a2a1c', x, y, z, ry); b.children[0].userData.live = true; };
   { // bàn trứng bên trái, kệ bánh mì (đã hết) bên phải
     const x = S.x - 2.55, z = S.z - 1.9; k.mesh(uv(new T.BoxGeometry(1.1, 0.75, 1.5), 1, 1), std(0xd0a070, { map: tx.wood }), x, 0.375, z); wall(x - 0.55, z - 0.75, x + 0.55, z + 0.75, false); const b = k.cyl(0.42, 0.33, 0.2, 0xb98a4a, x + 0.02, 0.85, z, undefined, 28); b.castShadow = true; k.cyl(0.385, 0.385, 0.02, 0xe6cf9a, x + 0.02, 0.945, z, undefined, 28); tag('鸡蛋 2块', x + 0.1, 1.36, z - 0.62, PI / 5);
     k.cyl(0.015, 0.015, 0.6, 0x55585c, x + 0.1, 1.0, z - 0.64, undefined, 8);
     const X = S.x + 2.75; [0.35, 0.85, 1.35].forEach((y) => { k.box(0.8, 0.04, 1.9, 0xc08a55, X, y, z); k.box(0.62, 0.025, 1.6, 0xe9dcc0, X, y + 0.035, z); }); [-0.95, 0.95].forEach((q) => k.box(0.8, 1.7, 0.05, 0xa9764a, X, 0.85, z + q)); wall(X - 0.42, z - 1, X + 0.42, z + 1, false); tag('面包', X - 0.3, 1.86, z, -PI / 2); k.box(0.05, 0.2, 0.9, 0xa9764a, X - 0.28, 1.7, z);
   }
-  const eggGeo = new T.SphereGeometry(0.052, 14, 10); eggGeo.scale(1, 1.28, 1); const eggs = Array.from({ length: 14 }, (_, i) => { const o = new T.Mesh(eggGeo, std(i % 3 ? 0xe9b98c : 0xf2d3ae, { roughness: 0.55 })), a = i * 2.4, r = i < 11 ? 0.088 * Math.sqrt(i + 0.3) : 0.07; o.position.set(S.x - 2.53 + Math.cos(a) * r, i < 11 ? 1.0 : 1.085, S.z - 1.9 + Math.sin(a) * r); o.rotation.set(a, 0, a * 0.7); o.castShadow = true; live.add(o); return o; });
+  const eggGeo = new T.SphereGeometry(0.052, 14, 10); eggGeo.scale(1, 1.28, 1); eggs.push(...Array.from({ length: 14 }, (_, i) => { const o = new T.Mesh(eggGeo, std(i % 3 ? 0xe9b98c : 0xf2d3ae, { roughness: 0.55 })), a = i * 2.4, r = i < 11 ? 0.088 * Math.sqrt(i + 0.3) : 0.07; o.position.set(S.x - 2.53 + Math.cos(a) * r, i < 11 ? 1.0 : 1.085, S.z - 1.9 + Math.sin(a) * r); o.rotation.set(a, 0, a * 0.7); o.castShadow = true; live.add(o); return o; }));
+  spots = { eggs: [S.x - 1.55, S.z - 1.9], clerk: [S.x + 0.2, S.z - 4.45], counter: [S.x + 0.2, 0.99, S.z - 3.72], bread: new T.Vector3(S.x + 2.7, 1.4, S.z - 1.9), hospital: new T.Vector3(4, 4, -5), eggPos: new T.Vector3(S.x - 2.5, 1, S.z - 1.9) };
+  } else spots = diner(k, { S, tx, flat, wall, lantern });
 
   /* ---------- Sạp hoa quả của 张阿姨 ---------- */
   { const x = 5.6, z = 4.5; k.box(2.6, 0.7, 1.0, 0x9a6a3e, x, 0.35, z); wall(x - 1.3, z - 0.5, x + 1.3, z + 0.5, false); const fr = [[0xd8323c, -0.86], [0xf0a32c, -0.29], [0xd8c43c, 0.29], [0x8fb84a, 0.86]], q = rnd(3);
@@ -202,11 +226,11 @@ export function buildTown(scene) {
   scene.fog = new T.Fog(0xdfe9ec, 34, 95);
   scene.add(new T.HemisphereLight(0xdcefff, 0xb79f7c, 1.55));
   const sun = new T.DirectionalLight(0xffe3b8, 2.9), dir = new T.Vector3(-8, 19, 7); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.035; sun.shadow.radius = 3; Object.assign(sun.shadow.camera, { left: -13, right: 13, top: 13, bottom: -13, near: 1, far: 46 }); scene.add(sun, sun.target);
-  const inShop = new T.PointLight(0xffe2b0, 14, 9, 1.6); inShop.position.set(S.x, 2.6, S.z - 2.6); scene.add(inShop);
+  const inShop = new T.PointLight(0xffe2b0, 14, 9, 1.6); inShop.position.set(S.x, 2.6, S.z - 2.6); scene.add(inShop); if (place === 'diner') { inShop.intensity = 7; inShop.position.y = 2.2; const o = inShop.clone(); o.position.z = S.z - 6.6; scene.add(o); }
 
   return {
     solids, eggs, live, sun, shop: S,
-    spots: { eggs: [S.x - 1.55, S.z - 1.9], clerk: [S.x + 0.2, S.z - 4.45], counter: [S.x + 0.2, 0.99, S.z - 3.72], bread: new T.Vector3(S.x + 2.7, 1.4, S.z - 1.9), hospital: new T.Vector3(4, 4, -5), eggPos: new T.Vector3(S.x - 2.5, 1, S.z - 1.9) },
+    spots,
     update(t, focus) { swing(t); sun.target.position.set(focus.x, 0, focus.z); sun.position.copy(sun.target.position).add(dir); },
   };
 }

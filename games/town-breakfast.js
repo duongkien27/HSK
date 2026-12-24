@@ -1,7 +1,7 @@
 /* Màn 1 "Bữa sáng" (HSK1): mua đồ ăn sáng giúp 白家月. Lời thoại ngăn từ bằng dấu |, mỗi từ tra trong WORDS. */
 import * as T from '../assets/vendor/three-games.min.js';
 
-export const TITLE = 'Bữa sáng', BEST_KEY = 'hsk_town_breakfast_best_v1';
+export const PLACE = 'shop', VOICE = '', TITLE = 'Bữa sáng', BEST_KEY = 'hsk_town_breakfast_best_v1';
 export const START = 7 * 60 + 30, LIMIT = 8 * 60, MINUTE = 13; // 13 giây thật = 1 phút trong game
 export const SPAWN = [-14, 17.6, Math.PI];
 
@@ -136,7 +136,7 @@ export const WORDS = Object.fromEntries(`早上好 zǎoshang_hǎo chào buổi s
 
 const D = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'], PD = ['líng', 'yī', 'èr', 'sān', 'sì', 'wǔ', 'liù', 'qī', 'bā', 'jiǔ'];
 /* Số tiền, số lượng sinh ra trong lúc chơi: đăng ký luôn vào từ điển */
-function num(n, count = false) {
+export function num(n, count = false) {
   if (n === 2 && count) return '两';
   const t = Math.floor(n / 10), o = n % 10, w = n < 10 ? D[n] : `${t > 1 ? D[t] : ''}十${o ? D[o] : ''}`, p = n < 10 ? PD[n] : `${t > 1 ? PD[t] : ''}shí${o ? PD[o] : ''}`;
   if (!WORDS[w]) WORDS[w] = [p, String(n)]; return w;
@@ -145,7 +145,7 @@ function num(n, count = false) {
 const MILK = 8, EGG = 2;
 const cups = (g, n) => { g.S.wide = n > 0; const [x, y, z] = g.world.spots.counter, L = g.S.cups = g.S.cups || []; while (L.length > n) { const c = L.pop(); c.visible = false; } while (L.length < n) { const i = L.length; if (!POOL[i]) { POOL[i] = makeCup(); g.world.live.add(POOL[i]); } const c = POOL[i]; c.position.set(x - 0.62 + (i % 5) * 0.16, y, z + 0.1 - Math.floor(i / 5) * 0.2); c.visible = true; L.push(c); g.pop(c.position.x, y + 0.1, c.position.z, '#ffffff'); } };
 let POOL = [];
-const makeCup = () => { const o = new T.Group(), a = new T.Mesh(new T.CylinderGeometry(0.052, 0.04, 0.15, 20), new T.MeshStandardMaterial({ color: 0xffffff, roughness: 0.35 })), b = new T.Mesh(new T.CylinderGeometry(0.0535, 0.049, 0.05, 20), new T.MeshStandardMaterial({ color: 0x4f9fd8, roughness: 0.4 })), l = new T.Mesh(new T.CylinderGeometry(0.056, 0.056, 0.012, 20), b.material); a.position.y = 0.075; b.position.y = 0.09; l.position.y = 0.155; a.castShadow = true; o.add(a, b, l); return o; };
+export const makeCup = () => { const o = new T.Group(), a = new T.Mesh(new T.CylinderGeometry(0.052, 0.04, 0.15, 20), new T.MeshStandardMaterial({ color: 0xffffff, roughness: 0.35 })), b = new T.Mesh(new T.CylinderGeometry(0.0535, 0.049, 0.05, 20), new T.MeshStandardMaterial({ color: 0x4f9fd8, roughness: 0.4 })), l = new T.Mesh(new T.CylinderGeometry(0.056, 0.056, 0.012, 20), b.material); a.position.y = 0.075; b.position.y = 0.09; l.position.y = 0.155; a.castShadow = true; o.add(a, b, l); return o; };
 
 export function begin(g) {
   const { S, world } = g; POOL.forEach((c) => c.removeFromParent()); POOL = []; world.eggs.forEach((e) => { e.visible = true; }); Object.assign(S, { milk: 0, eggs: 0, basket: 0, apple: 0, paid: false });
