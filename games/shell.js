@@ -19,6 +19,15 @@ export function shuffled(arr) {
   return a;
 }
 
+/* Chia vị trí đáp án cho cả ván: các ô được dùng đều nhau, không quá 2 câu liền ở cùng một ô. */
+export function dealSlots(count, slots) {
+  const start = shuffled(Array.from({ length: slots }, (_, i) => i));
+  const all = Array.from({ length: count }, (_, i) => start[i % slots]);
+  let out;
+  do out = shuffled(all); while (out.some((v, i) => i > 1 && v === out[i - 1] && v === out[i - 2]));
+  return out;
+}
+
 export function canvasTexture(w, h, draw) {
   const c = document.createElement('canvas');
   c.width = w; c.height = h;
@@ -101,7 +110,8 @@ export function fitText(el, max, min = 14) {
   for (let s = parseFloat(getComputedStyle(el).fontSize); el.offsetHeight > max && s > min;) el.style.fontSize = `${s = Math.max(min, s - 1.5)}px`;
 }
 const senses = (vn) => vn.toLowerCase().split(/[,;/()]/).map((s) => s.trim()).filter(Boolean);
-export function makeQuestion(word, pool, wrongCount) {
+// slot: ô đặt đáp án đúng; bỏ trống thì xếp ngẫu nhiên.
+export function makeQuestion(word, pool, wrongCount, slot) {
   const used = new Set(senses(word.vn));
   const wrong = [];
   for (const w of shuffled(pool)) {
@@ -111,7 +121,8 @@ export function makeQuestion(word, pool, wrongCount) {
     parts.forEach((p) => used.add(p));
     wrong.push(w.vn);
   }
-  const options = shuffled([word.vn, ...wrong]);
+  const options = slot === undefined ? shuffled([word.vn, ...wrong]) : wrong;
+  if (slot !== undefined) options.splice(slot, 0, word.vn);
   return { word, options: options.map(brief), answer: options.indexOf(word.vn) };
 }
 

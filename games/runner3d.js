@@ -4,7 +4,7 @@
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
 import { BASE_PROJECT, BENT_PROJECT, LANE, World, sceneAt, sceneName } from './runner-world.js';
-import { Particles, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
+import { Particles, createShell, damp, dealSlots, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
 
 const RUN_LENGTH = 20;
 const STEPS = [0.2, 0.7];
@@ -208,7 +208,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     /* Trạng thái */
     let stage = 0, mode = 'count', countStart = 0, speed = 0, targetSpeed = 0, lane = 1, laneX = 0, jumpT = -1, dustT = 0, critter = 1;
     let shake = 0, fovKick = 0, slow = 1, won3d = false;
-    let queue, qIndex, score, combo, maxCombo, lives, right, missed, q = null, resolved = true, locked = false;
+    let queue, slots, qIndex, score, combo, maxCombo, lives, right, missed, q = null, resolved = true, locked = false;
     let base;
 
     const introTime = () => sh.time - countStart;
@@ -232,7 +232,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
 
     sh.reset = () => {
       countStart = sh.time;
-      queue = shuffled(deck).slice(0, RUN_LENGTH);
+      queue = shuffled(deck).slice(0, RUN_LENGTH); slots = dealSlots(queue.length, 3);
       qIndex = -1; score = 0; combo = 0; maxCombo = 0; lives = 3; right = 0; missed = [];
       q = null; resolved = true; locked = false; lane = 1; laneX = 0; jumpT = -1; slow = 1;
       speed = 0; targetSpeed = 0; stage = Math.floor(rand(0, 20)); world.go(sceneAt(stage), true); sfx.season = 0;
@@ -251,7 +251,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     function nextQuestion() {
       qIndex++;
       if (qIndex >= queue.length) { finish(true); return; }
-      q = makeQuestion(queue[qIndex], pool, 2);
+      q = makeQuestion(queue[qIndex], pool, 2, slots[qIndex]);
       resolved = false; locked = false; slow = 1;
       const t = Math.max(cfg.time * 0.62, cfg.time - right * 0.09);
       targetSpeed = cfg.speed + right * 0.28;
