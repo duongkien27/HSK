@@ -1,7 +1,7 @@
 /* Popup thông báo dùng chung cho mọi trang: bản quyền sách (mọi người, 1 lần
    trên mỗi trình duyệt) kèm nhắc đăng nhập nếu chưa đăng nhập.
    Có thông báo mới (chuông, xem notices.js) thì popup này báo số lượng; người đã xem bản quyền rồi
-   chỉ thấy lại popup khi admin gửi tin mới, mỗi tin một lần.
+   chỉ thấy popup ngắn, mỗi ngày một lần và thêm một lần khi admin gửi tin mới.
    Nút tải PDF đã khóa cũng mở popup này qua showCopyrightNotice(). */
 (function () {
   var STORAGE_KEY = "copyrightNoticeShown";
@@ -13,13 +13,13 @@
     '<div class="domain-notice-login"><h4>Đăng nhập để giữ tiến độ</h4>' +
     "<p>Từ đã thuộc và streak hiện chỉ lưu trên trình duyệt này. Đăng nhập Google để đồng bộ lên tài khoản, không lo mất khi đổi máy.</p></div>";
 
-  var EVENTS = ["hsk:notices", "hsk:cloud-synced"], NEWS_WAIT_MS = 6000;
+  var EVENTS = ["hsk:notices", "hsk:cloud-synced"], NEWS_WAIT_MS = 15000;
   var settled = false; // đã biết chắc người dùng xem tới đâu: khách, hoặc đã đọc xong database
   var shown = false, startedAt = Date.now();
 
   // Chỉ hiện lúc vừa mở web; đang học dở mà có tin thì để chuông báo.
   function maybeNews() {
-    if (shown || !settled || Date.now() - startedAt > NEWS_WAIT_MS || !window.HSKNotices || !window.HSKNotices.unannounced().length) return;
+    if (shown || !settled || Date.now() - startedAt > NEWS_WAIT_MS || !window.HSKNotices || !(window.__hskNotices || {}).loaded || !window.HSKNotices.due()) return;
     if (/^#\/mock-exam\/live/.test(location.hash) || document.querySelector(".modal-overlay.show, .notice-panel, .g3")) return; // đang thi, đang chơi
     shown = true;
     showNotice({ newsOnly: true });
@@ -69,7 +69,7 @@
         link.type = "button"; link.className = "domain-notice-link"; link.dataset.news = ""; link.textContent = "Xem thông báo";
         box.appendChild(link);
       }
-      if (api.unannounced().length) api.announced();
+      api.announced();
     }
     paintNews();
     EVENTS.forEach(function (n) { window.addEventListener(n, paintNews); });

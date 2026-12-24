@@ -102,7 +102,7 @@ const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_b
 const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
-const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p: thông báo mới nhất đã báo bằng popup }
+const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup }
 const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
 const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
@@ -221,7 +221,7 @@ function mergeToday(mine, cloud) {
 // ---------- (8) Đã xem thông báo tới đâu: máy nào xem xa hơn thì lấy máy đó ----------
 function maxSeen(a, b) {
   if (!a || !b) return a || b || null;
-  return { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0) };
+  return { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0), q: Math.max(a.q || 0, b.q || 0) };
 }
 
 // ---------- (2) Thời gian học: mỗi máy một ô ----------
@@ -880,16 +880,16 @@ const NOTICE_KEEP = 30; // mỗi hộp giữ chừng này thông báo gần nh�
 let noticeUnsubs = [];
 function watchNotices(user) {
   noticeUnsubs.forEach((stop) => stop());
-  const boxes = { all: [], mine: [] };
+  const boxes = { all: [], mine: [] }, waiting = new Set(user && user.email ? ["all", "mine"] : ["all"]);
   const emit = () => {
-    window.__hskNotices = { items: [...boxes.all, ...boxes.mine], admin: user && user.email === ADMIN_EMAIL ? noticeAdmin : null };
+    window.__hskNotices = { items: [...boxes.all, ...boxes.mine], loaded: !waiting.size, admin: user && user.email === ADMIN_EMAIL ? noticeAdmin : null };
     window.dispatchEvent(new CustomEvent("hsk:notices"));
   };
   emit();
   const watch = (slot, name) => onSnapshot(
     doc(db, "notices", name),
-    (snap) => { boxes[slot] = ((snap.exists() && snap.data().items) || []).map((it) => ({ ...it, mine: slot === "mine" })); emit(); },
-    (err) => console.warn("Không đọc được thông báo:", err)
+    (snap) => { boxes[slot] = ((snap.exists() && snap.data().items) || []).map((it) => ({ ...it, mine: slot === "mine" })); waiting.delete(slot); emit(); },
+    (err) => { console.warn("Không đọc được thông báo:", err); waiting.delete(slot); emit(); }
   );
   noticeUnsubs = [watch("all", "all")];
   if (user && user.email) noticeUnsubs.push(watch("mine", user.email.toLowerCase()));
