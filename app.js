@@ -285,18 +285,6 @@ function setupLevelPicker() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { show(false); btn.focus(); } });
 }
 
-// Chỉ thành viên đã đăng nhập mới tải được PDF giáo trình (tránh chia sẻ
-// link Drive tràn lan khi chưa xác thực). window.__hskAuthUser được
-// firebase-sync.js cập nhật mỗi khi trạng thái đăng nhập thay đổi.
-function requireLoginToDownload(e) {
-  if (!window.__hskAuthUser) {
-    e.preventDefault();
-    alert('Bạn cần đăng nhập để tải giáo trình. Vui lòng đăng nhập (nút ở góc trên) rồi thử lại.');
-    return false;
-  }
-  return true;
-}
-
 /* ===== Home ===== */
 /* Băng đầu trang chủ cấp độ: slide học tiếp, rồi tới trò chơi và tính năng nổi bật. */
 function homeSlides() {
@@ -487,7 +475,7 @@ function renderHome(main) {
 
       <div class="list-head">
         <h2>Bài học</h2>
-        ${APP_CONFIG.courseBookUrl ? `<a href="${APP_CONFIG.courseBookUrl}" target="_blank" rel="noopener" onclick="return requireLoginToDownload(event)">${DOWNLOAD_ICON_SVG} Tải giáo trình PDF</a>` : ''}
+        <button type="button" class="pdf-off" aria-disabled="true" onclick="showCopyrightNotice()">${DOWNLOAD_ICON_SVG} Tải giáo trình PDF</button>
       </div>
       <div class="lesson-grid">
         ${LESSONS.map(lessonCard).join('')}
