@@ -1707,7 +1707,8 @@ body.mock-exam-live-page .back-to-top {
 @media (max-width: 760px) {
   .idiom-bar, .home > .idiom-bar { padding: 7px 14px; font-size: 13.5px; gap: 8px; justify-content: flex-start; }
   .home > .idiom-bar { padding-block: 11px; }
-  .idiom-bar .idiom-py, .idiom-tag span { display: none; }
+  .idiom-bar .idiom-py { display: none; }
+  .idiom-bar { flex-wrap: wrap; row-gap: 1px; text-align: left; } .idiom-vn { white-space: normal; } /* nghĩa dài thì xuống dòng */
 }
 @media print { .idiom-bar { display: none; } }
 .td-panel .grammar-card { margin: 12px 0 0; padding: 0; border: 0; background: none; overflow-wrap: anywhere; }
