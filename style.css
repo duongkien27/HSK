@@ -332,7 +332,7 @@ html, body {
 .resume-cta:hover { background: var(--orange-light); }
 .resume-parts { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; }
 .resume-parts a { padding: 6px 0; color: #fff; font-size: 14.5px; font-weight: 600; text-underline-offset: 4px; text-decoration-color: rgba(255, 255, 255, .5); }
-.promo .resume-scene { position: absolute; right: 0; width: 50%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.promo .resume-scene { position: absolute; right: 0; width: 50%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .resume a:focus-visible { outline: 3px solid #ffd84d; outline-offset: 2px; }
 .level-prog { margin: 26px 0 24px; }
 .level-prog-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
@@ -369,7 +369,7 @@ html, body {
 .lesson-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: inherit; text-decoration: none; transition: border-color .15s; }
 .lesson-card:hover { border-color: var(--orange); }
 .lesson-card.is-next { border-color: var(--orange-dark); box-shadow: inset 0 0 0 1px var(--orange-dark); }
-.lesson-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 42%; }
+.lesson-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
 .lc-body { display: flex; flex-direction: column; flex: 1; min-width: 0; padding: 12px 14px 14px; }
 .lc-no { font-size: 12.5px; font-weight: 700; color: var(--orange-dark); }
 .lc-cn { margin: 2px 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
@@ -568,16 +568,13 @@ html, body {
 
 /* Hội thoại 3D (scene3d/stage.js) */
 .text-side { flex: 0 0 48%; max-width: 480px; align-self: flex-start; position: sticky; top: 14px; }
-.text-side .text-illustration { position: relative; top: 0; max-width: none; width: 100%; aspect-ratio: 1 / 1; background: #efdcb4; }
-.text-side .text-illustration img[hidden], .text-side .show-book > :not(img) { display: none; }
-.s3-poster { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #efdcb4 center / cover; color: #fff; cursor: pointer; display: grid; place-content: center; justify-items: center; gap: 12px; font: inherit; }
-.s3-poster::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(30, 18, 8, .08), rgba(30, 18, 8, .5)); }
-.s3-go { position: relative; width: 74px; height: 74px; padding: 17px; border-radius: 50%; background: var(--orange-dark); box-shadow: 0 8px 26px rgba(30, 18, 8, .35); transition: transform .15s; }
-.s3-poster:hover .s3-go { transform: scale(1.07); }
-.s3-poster.busy .s3-go { animation: s3-wait 1s ease-in-out infinite alternate; }
-@keyframes s3-wait { to { transform: scale(.88); opacity: .7; } }
-.s3-hint { position: relative; font-size: 17px; font-weight: 700; text-shadow: 0 1px 6px rgba(30, 18, 8, .7); }
-.s3-swap { display: block; margin: 8px auto 0; padding: 6px 10px; border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px; text-decoration: underline; cursor: pointer; }
+.text-side .text-illustration { position: relative; top: 0; max-width: none; width: 100%; }
+.text-side .text-illustration.is-3d { aspect-ratio: 1 / 1; background: #efdcb4; }
+.text-side .text-illustration.is-3d > img { position: absolute; inset: 0; }
+.s3-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin-top: 10px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--orange-dark); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.s3-toggle:hover { border-color: var(--orange); background: var(--orange-light); }
+.s3-toggle:disabled { color: var(--muted); background: none; cursor: default; }
+.s3-toggle svg { width: 20px; height: 20px; }
 .s3 { position: absolute; inset: 0; background: #efdcb4; overflow: hidden; }
 .s3-view { position: absolute; inset: 0; } .s3-view canvas { display: block; cursor: pointer; }
 .s3-sub { position: absolute; left: 10px; right: 10px; bottom: 50px; padding: 6px 12px; border-radius: 12px; background: rgba(24, 16, 10, .72); color: rgba(255, 255, 255, .72); font-size: 17px; line-height: 1.45; text-align: center; opacity: 0; transition: opacity .2s; pointer-events: none; }
@@ -585,7 +582,7 @@ html, body {
 .s3-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 4px; padding: 16px 6px 4px; background: linear-gradient(transparent, rgba(24, 16, 10, .72)); }
 .s3-bar button { flex: none; min-width: 38px; height: 38px; padding: 8px; border: 0; border-radius: 10px; background: none; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .s3-bar button:hover { background: rgba(255, 255, 255, .18); } .s3-bar svg { display: block; width: 22px; height: 22px; }
-.s3-bar button:focus-visible, .s3-poster:focus-visible, .s3-swap:focus-visible { outline: 3px solid #ffd35c; outline-offset: -3px; }
+.s3-bar button:focus-visible, .s3-toggle:focus-visible { outline: 3px solid #ffd35c; outline-offset: -3px; }
 .s3-bar input { flex: 1; min-width: 0; height: 22px; margin: 0; background: none; appearance: none; -webkit-appearance: none; cursor: pointer; }
 .s3-bar input::-webkit-slider-runnable-track { height: 5px; border-radius: 5px; background: linear-gradient(90deg, #ffd35c var(--p, 0%), rgba(255, 255, 255, .4) var(--p, 0%)); }
 .s3-bar input::-moz-range-track { height: 5px; border-radius: 5px; background: linear-gradient(90deg, #ffd35c var(--p, 0%), rgba(255, 255, 255, .4) var(--p, 0%)); }
@@ -598,7 +595,8 @@ html, body {
 .dlg-avatars.jump { cursor: pointer; }
 @media (max-width: 720px) {
   .text-side { flex: none; width: 100%; max-width: none; order: -1; top: 0; z-index: 5; background: var(--card); padding-bottom: 4px; }
-  .text-side .text-illustration { aspect-ratio: 4 / 3; max-height: none; }
+  .text-side .text-illustration { max-height: 260px; } .text-side .text-illustration img { max-height: 260px; }
+  .text-side .text-illustration.is-3d { aspect-ratio: 4 / 3; max-height: none; } .text-side .text-illustration.is-3d > img { max-height: none; }
 }
 
 /* Reading comprehension Q&A */

@@ -427,9 +427,12 @@ function nextLesson(known) {
   return known[LESSONS[at].id] >= LESSONS[at].vocabCount ? LESSONS[at + 1] || LESSONS[at] : LESSONS[at];
 }
 const levelDir = () => location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p));
-// Cảnh đại diện từng bài (số thứ tự bài khóa), chọn sao cho các bài gần nhau khác bối cảnh.
-const LESSON_SCENES = { hsk1: '011010201012100', hsk2: '010011100200200', hsk3: '001001002000200000', hsk4: '0000010101', 'hsk4-2': '0000000000' };
-const lessonScene = (l) => `../assets/people/posters/${levelDir()}-${l.id}-${LESSON_SCENES[levelDir()][LESSONS.indexOf(l)] || 0}.webp${GAME_ASSET_VERSION}`;
+// Ảnh bìa từng bài = tranh trong sách của bài khóa có câu tiêu đề (số thứ tự bài khóa, từ 1).
+// Bài khóa đó không có tranh thì lấy tranh gần nội dung tiêu đề nhất trong cùng bài.
+const LESSON_COVERS = { hsk1: '131311332222313', hsk2: '413212132231321', hsk3: '121224242322212312', hsk4: '3331214241', 'hsk4-2': '4342113121' };
+const lessonCover = (l) => textImageSrc(l, (LESSON_COVERS[levelDir()][LESSONS.indexOf(l)] || 1) - 1);
+// Ảnh có vật chính nằm thấp: dời khung cắt xuống.
+const coverPos = (l) => { const y = { 'hsk2/9': 74, 'hsk3/8': 72 }[`${levelDir()}/${l.id}`]; return y ? ` style="object-position:50% ${y}%"` : ''; };
 const DOWNLOAD_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M4 16.5h16V20a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" opacity="0.35"/><path d="M10.9 3h2.2v8.2h3.4L12 16.6l-4.5-5.4h3.4Z"/></svg>';
 
 function renderHome(main) {
@@ -444,7 +447,7 @@ function renderHome(main) {
   ];
   const lessonCard = (l) => `
     <a class="lesson-card${l === next ? ' is-next' : ''}" href="#/lesson/${l.id}/vocab">
-      <img src="${lessonScene(l)}" alt="" loading="lazy" onerror="this.remove()">
+      <img src="${lessonCover(l)}" alt=""${coverPos(l)} loading="lazy" onerror="this.remove()">
       <div class="lc-body">
         <div class="lc-no">Bài ${l.id}</div>
         <div class="lc-cn hanzi">${l.title_cn}</div>
@@ -463,11 +466,11 @@ function renderHome(main) {
       <a class="resume-cta" href="#/lesson/${next.id}/vocab">${!started ? 'Vào bài đầu tiên' : left > 0 ? `Học ${left} từ còn lại` : `Ôn lại bài ${next.id}`}</a>
       <nav class="resume-parts" aria-label="Các phần của bài ${next.id}">
         ${next.grammarCount ? `<a href="#/lesson/${next.id}/grammar">Ngữ pháp</a>` : ''}
-        <a href="#/lesson/${next.id}/texts">Hội thoại 3D</a>
+        <a href="#/lesson/${next.id}/texts">Bài khóa</a>
         <a href="#/lesson/${next.id}/quiz">Quiz</a>
       </nav>
     </div>
-    <img class="resume-scene" src="${lessonScene(next)}" alt="Cảnh hội thoại bài ${next.id}" onerror="this.remove()">`;
+    <img class="resume-scene" src="${lessonCover(next)}" alt="Tranh minh họa bài ${next.id}"${coverPos(next)} onerror="this.remove()">`;
   main.innerHTML = `
     <div class="main-inner level-home">
       ${homeSlidesHtml({ title: `Bài ${next.id}`, html: resume })}
@@ -1185,7 +1188,7 @@ function avatarChipHtml(s) {
 }
 
 function textImageSrc(lesson, ti) {
-  return `../assets/texts/${APP_CONFIG.level.toLowerCase()}/${lesson.id}-${ti + 1}.jpg`;
+  return `../assets/texts/${levelDir()}/${lesson.id}-${ti + 1}.jpg${GAME_ASSET_VERSION}`;
 }
 
 function escapeRegExp(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
@@ -1484,56 +1487,57 @@ function wireDictationEvents(container, audioEl) {
   });
 }
 
-/* ===== Hội thoại 3D (scene3d/) — thay tranh minh họa của các bài hội thoại ===== */
-// Mọi bài hội thoại có băng nghe đều có cảnh 3D; bài đọc giữ tranh trong sách.
+/* ===== Hội thoại 3D (scene3d/) — nút phát thêm dưới tranh trong sách ===== */
+// Mọi bài hội thoại có băng nghe đều có cảnh 3D.
 const scene3dId = (lesson, ti) => {
   const t = lesson.texts[ti];
-  return t.type === 'dialogue' && t.audio_dialogue ? `${location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p))}/${lesson.id}/${ti}` : '';
+  return t.type === 'dialogue' && t.audio_dialogue ? `${levelDir()}/${lesson.id}/${ti}` : '';
 };
+const S3_PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7Z"/></svg>';
 
 let closeScene3d = null; // mỗi lúc chỉ dựng một cảnh cho nhẹ máy
 function mountScene3d(card, lesson, t, ti) {
   const box = card.querySelector('.text-illustration'), book = box.querySelector('img');
   const id = scene3dId(lesson, ti), audio = card.querySelector('.audio-block audio');
   const rows = [...card.querySelectorAll('.dlg-line')];
-  card.querySelector('.text-scene').classList.add('has-3d');
-  box.insertAdjacentHTML('beforeend', `
-    <button type="button" class="s3-poster" style="background-image:url('../assets/people/posters/${id.replace(/\//g, '-')}.webp${GAME_ASSET_VERSION}')">
-      <span class="s3-go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7Z"/></svg></span>
-      <span class="s3-hint">Xem hội thoại 3D</span>
-    </button>`);
-  box.insertAdjacentHTML('afterend', '<button type="button" class="s3-swap">Xem tranh trong sách</button>');
   const side = document.createElement('div');
-  side.className = 'text-side'; box.before(side); side.append(box, box.nextElementSibling || '');
-  const swap = card.querySelector('.s3-swap'), poster = box.querySelector('.s3-poster');
-  side.append(swap);
-  book.hidden = true;
-  // Vài bài không có tranh trong sách: chỉ còn cảnh 3D.
+  side.className = 'text-side'; box.before(side); side.append(box);
+  side.insertAdjacentHTML('beforeend', '<button type="button" class="s3-toggle"></button>');
+  const btn = side.querySelector('.s3-toggle');
+  // Vài bài không có tranh trong sách: thay bằng ảnh chụp cảnh hội thoại.
   let noBook = false;
-  const lostBook = () => { noBook = true; swap.remove(); };
-  if (book.complete && !book.naturalWidth) lostBook(); else book.addEventListener('error', lostBook);
-  let stage = null;
-  const useBook = (on) => { book.hidden = !on; box.classList.toggle('show-book', on); swap.textContent = on ? 'Xem hội thoại 3D' : 'Xem tranh trong sách'; };
-  swap.addEventListener('click', () => useBook(book.hidden));
-  poster.addEventListener('click', async () => {
-    if (poster.classList.contains('busy')) return;
-    const hint = poster.querySelector('.s3-hint'), undo = [];
-    poster.classList.add('busy'); hint.textContent = 'Đang dựng cảnh…';
+  const lostBook = () => {
+    if (noBook) { book.hidden = true; return; }
+    noBook = true; label(); book.src = `../assets/people/posters/${id.replace(/\//g, '-')}.webp${GAME_ASSET_VERSION}`;
+  };
+  const label = () => { btn.innerHTML = box.classList.contains('is-3d') ? (noBook ? 'Đóng hội thoại 3D' : 'Xem tranh trong sách') : `${S3_PLAY_ICON} Xem hội thoại 3D`; };
+  label();
+  book.addEventListener('error', lostBook);
+  if (book.complete && !book.naturalWidth) lostBook();
+  let close = null;
+  btn.addEventListener('click', async () => {
+    if (btn.disabled) return;
+    if (close) { close(); return; }
+    const undo = [];
+    btn.disabled = true; btn.textContent = 'Đang dựng cảnh…';
     try {
       const mod = await import(`./scene3d/stage.js${GAME_ASSET_VERSION}`);
       const marks = alignLinesToTimestamps(t.lines, await fetchDictationTimestamps(t.audio_dialogue));
+      if (!box.isConnected) return; // đã rời trang trong lúc chờ tải
       const lines = t.lines.map((l, i) => ({ cn: l.cn, names: resolveSpeakers(l.speaker).map(s => s.label), ...(marks[i] || {}) }));
-      stage = await mod.createStage(box, {
+      if (closeScene3d) closeScene3d();
+      box.classList.add('is-3d');
+      const stage = await mod.createStage(box, {
         id, lines, audio, audioUrl: audio.src, pinyinUrl: `../pronounce/pinyin.json${GAME_ASSET_VERSION}`,
         onLine: (i) => rows.forEach((r, k) => r.classList.toggle('speaking', k === i)),
       });
+      if (!box.isConnected) { stage.destroy(); return; }
       if (closeScene3d) closeScene3d();
-      closeScene3d = () => {
-        closeScene3d = null; audio.pause(); stage.destroy(); undo.forEach(f => f());
+      close = closeScene3d = () => {
+        close = closeScene3d = null; audio.pause(); stage.destroy(); undo.forEach(f => f());
         rows.forEach(r => r.classList.remove('speaking'));
-        poster.classList.remove('busy'); hint.textContent = 'Xem hội thoại 3D'; box.append(poster);
+        box.classList.remove('is-3d'); label();
       };
-      poster.remove();
       // Bấm ảnh nhân vật cạnh lời thoại để nghe lại từ câu đó.
       rows.forEach((r, i) => {
         if (lines[i].start === undefined) return;
@@ -1543,11 +1547,11 @@ function mountScene3d(card, lesson, t, ti) {
         a.addEventListener('click', jump);
         undo.push(() => { a.classList.remove('jump'); a.removeAttribute('title'); a.removeEventListener('click', jump); });
       });
+      label(); btn.disabled = false;
       audio.play().catch(() => {});
     } catch (e) {
       console.warn(e);
-      if (noBook) { hint.textContent = 'Máy này chưa hiện được cảnh 3D'; poster.classList.remove('busy'); return; }
-      poster.remove(); useBook(true); swap.remove();
+      box.classList.remove('is-3d'); btn.textContent = 'Máy này chưa hiện được cảnh 3D';
     }
   });
 }
@@ -1607,7 +1611,7 @@ function renderTextsTab(el, lesson) {
           ${t.audio_dialogue ? `<div class="dictation-body toggle-part-dictation hide-content" id="dictationBody-${ti}"><div class="empty-state">Đang tải…</div></div>` : ''}
           ${qaSectionHtml(t.questions)}
         </div>
-        <div class="text-illustration" ${scene3dId(lesson, ti) ? 'data-scene3d' : ''}>
+        <div class="text-illustration">
           <img src="${textImageSrc(lesson, ti)}" alt="${t.label}" ${scene3dId(lesson, ti) ? '' : 'loading="lazy" onerror="this.parentElement.remove()"'}>
         </div>
       </div>
