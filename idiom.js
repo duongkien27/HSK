@@ -78,7 +78,14 @@
   bar.type = "button"; bar.setAttribute("aria-haspopup", "dialog");
   bar.addEventListener("click", open);
   paint();
-  document.querySelector(".home-hero, .topbar").after(bar);
+  // Trang cấp độ chỉ cuộn bên trong #main: đặt dải vào đó để nó trôi đi khi cuộn. Mỗi lần đổi trang app.js
+  // vẽ lại cả #main nên phải đặt lại (observer chạy trước khi màn hình vẽ, không bị nháy).
+  var main = document.getElementById("main");
+  if (main) {
+    var put = function () { if (main.firstChild !== bar) main.prepend(bar); };
+    put();
+    new MutationObserver(put).observe(main, { childList: true });
+  } else document.querySelector(".home-hero, .topbar").after(bar);
   // Để tab mở qua đêm thì khi quay lại vẫn đúng câu của ngày mới.
   document.addEventListener("visibilitychange", function () { if (!document.hidden) paint(); });
 })();
