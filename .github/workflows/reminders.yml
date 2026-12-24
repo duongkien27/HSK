@@ -26,10 +26,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: scripts
+          sparse-checkout: .github/reminders
       - name: Gửi nhắc học
         env:
           SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_QIUHONGHSK }}
           SLOT: ${{ inputs.slot || (github.event.schedule == '43 4 * * *' && 'trua') || (github.event.schedule == '43 14 * * *' && 'khuya') || 'toi' }}
           CHECK: ${{ inputs.check && '--check' || '' }}
-        run: node scripts/send-reminders.mjs "$SLOT" $CHECK
+        run: node .github/reminders/send.mjs "$SLOT" $CHECK

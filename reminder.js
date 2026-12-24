@@ -1,7 +1,7 @@
 /* Nhắc học mỗi ngày qua thông báo của máy (kể cả khi đã đóng web).
    Trên Firestore, users/{uid}.push = { slot: "trua" | "toi" | "khuya", dev: { <mã máy>: { t: mã nhận tin, at } }, last }.
    Mỗi máy chỉ ghi ô của mình trong dev, nên các máy không đè nhau. "last" (ngày nhắc gần nhất) do
-   scripts/send-reminders.mjs ghi; script đó chạy trên GitHub Actions và quyết định nhắc ai, nội dung gì.
+   .github/reminders/send.mjs ghi; script đó chạy trên GitHub Actions và quyết định nhắc ai, nội dung gì.
    Phần hiển thị nằm trong bảng thông báo (notices.js gọi HSKReminder.section). */
 const ON_KEY = "hsk_reminder_on_v1"; // uid đã bật trên máy này
 const REFRESH_MS = 14 * 864e5; // mã nhận tin có thể bị thu hồi nếu lâu không làm mới
