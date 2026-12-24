@@ -333,12 +333,18 @@ function renderReview(main) {
         <p>${all.length ? 'Nhớ thì lần sau hỏi lại sau 1, 3, 7, 16 ngày rồi xa hơn. Quên thì mai hỏi lại ngay.' : 'Bạn chưa có từ nào trong lịch. Học từ mới hoặc đánh dấu từ đã thuộc, web sẽ tự hẹn ngày ôn.'}</p>
         ${due ? `<button type="button" class="td-cta" id="rvStart">${due > size ? `Ôn ${size} từ đầu tiên` : `Ôn ${due} từ`}</button>` : Object.values(todayStatus()).every(Boolean) ? '' : '<a class="td-cta" href="#/today">Làm bài hôm nay</a>'}
       </section>
+      ${totalGrammarCount() ? `<section class="td-grammar">
+        <h3>${GRAMMAR_PER_DAY} ngữ pháp hôm nay</h3>
+        <div id="rvGrammar"><p>Đang tải ngữ pháp…</p></div>
+      </section>` : ''}
       ${all.length ? `<section class="td-week" aria-label="Số từ cần ôn 7 ngày tới">
         <h3>7 ngày tới</h3>
         <ol>${days.map((n, i) => `<li${i ? '' : ' class="now"'}><b>${n}</b><i style="height:${n ? Math.max(6, (n / top) * 84) : 2}px"></i><span>${name(i)}</span></li>`).join('')}</ol>
         <p>${all.length} từ đang nằm trong lịch ôn.</p>
       </section>` : ''}
     </div>`;
+  const grammarBox = document.getElementById('rvGrammar');
+  if (grammarBox) fillDailyGrammar(grammarBox);
   const btn = document.getElementById('rvStart'), gen = routeGen;
   if (btn) btn.addEventListener('click', async () => {
     btn.disabled = true;
@@ -348,6 +354,40 @@ function renderReview(main) {
       if (words.length) startReviewRun(words, () => { if (gen === routeGen) route(); }); else route();
     } catch (e) { btn.disabled = false; btn.textContent = 'Không tải được từ, bấm để thử lại'; }
   });
+}
+
+/* ===== 3 điểm ngữ pháp mỗi ngày =====
+   Xáo cả cấp độ rồi mỗi ngày lấy 3 điểm kế tiếp, hết lượt thì xáo lại. Hạt giống là số thứ tự ngày
+   nên trong ngày mở lại vẫn đúng 3 điểm đó, máy nào cũng giống nhau mà không phải lưu gì. */
+const GRAMMAR_PER_DAY = 3;
+function dailyGrammar(day = dayNo()) {
+  const all = LESSONS.flatMap((l) => Array.from({ length: l.grammarCount }, (_, i) => ({ id: l.id, i })));
+  const round = Math.max(1, Math.floor(all.length / GRAMMAR_PER_DAY)), shuffled = (n) => {
+    const a = all.slice();
+    let s = Math.imul(n + 1, 0x9e3779b1);
+    for (let i = a.length - 1; i > 0; i--) {
+      s = (s + 0x6d2b79f5) | 0;
+      let t = Math.imul(s ^ (s >>> 15), 1 | s);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      const j = ((t ^ (t >>> 14)) >>> 0) % (i + 1);
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
+  const at = (day % round) * GRAMMAR_PER_DAY;
+  return shuffled(Math.floor(day / round)).slice(at, at + GRAMMAR_PER_DAY);
+}
+async function fillDailyGrammar(box) {
+  const picks = dailyGrammar();
+  try { await Promise.all(picks.map((p) => ensureLessonLoaded(p.id))); } catch (e) {
+    box.innerHTML = '<p>Không tải được ngữ pháp. Kiểm tra mạng rồi mở lại trang này.</p>';
+    return;
+  }
+  box.innerHTML = picks.map((p) => {
+    const g = LESSONS.find((l) => l.id === p.id).grammar[p.i];
+    return g ? grammarCardHtml(g, `<a class="td-link" href="#/lesson/${p.id}/grammar">Đặt câu luyện tập ở bài ${p.id}</a>`) : '';
+  }).join('');
+  attachVocabRowEvents(box);
 }
 
 /* ===== Trang Từ hay sai ===== */

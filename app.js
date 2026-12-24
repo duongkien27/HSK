@@ -1107,16 +1107,19 @@ function exampleRowHtml(ex) {
   `;
 }
 
-function renderGrammarTab(el, lesson) {
-  if (!lesson.grammar.length) { el.innerHTML = `<div class="empty-state">Chưa có dữ liệu ngữ pháp.</div>`; return; }
-  el.innerHTML = lesson.grammar.map(g => `
+function grammarCardHtml(g, footer = '') {
+  return `
     <div class="grammar-card">
       <h3 class="hanzi">${g.title}</h3>
       <div class="explain">${g.explanation_vn}</div>
-      ${g.examples && g.examples.length ? g.examples.map(exampleRowHtml).join('') : ''}
-      ${aiExerciseHtml('Luyện tập: đặt 1 câu áp dụng ngữ pháp này', 'Nhập câu Hán tự của bạn…')}
-    </div>
-  `).join('');
+      ${(g.examples || []).map(exampleRowHtml).join('')}
+      ${footer}
+    </div>`;
+}
+
+function renderGrammarTab(el, lesson) {
+  if (!lesson.grammar.length) { el.innerHTML = `<div class="empty-state">Chưa có dữ liệu ngữ pháp.</div>`; return; }
+  el.innerHTML = lesson.grammar.map(g => grammarCardHtml(g, aiExerciseHtml('Luyện tập: đặt 1 câu áp dụng ngữ pháp này', 'Nhập câu Hán tự của bạn…'))).join('');
   attachVocabRowEvents(el);
   attachAiExerciseEvents(el, lesson.grammar, buildGrammarAiPrompt);
 }
