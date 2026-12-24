@@ -1233,11 +1233,20 @@ html, body {
   .home-hero-art::after { background: none; }
   :root[data-theme="noel"] .home-hero-art::after { background: none; }
   :root[data-theme="tet"] .home-hero-art::after { background: none; }
-  .home-hang { display: none; }
   /* Chữ dài làm phần đầu cao hơn ảnh: cho mép trên của ảnh tan vào màu trời. */
   .home-hero-art img { -webkit-mask-image: linear-gradient(transparent, #000 110px); mask-image: linear-gradient(transparent, #000 110px); }
   /* Chừa đáy cố định cho diều và sĩ tử, chữ dài bao nhiêu cũng không đè lên. */
   .home-hero-inner { min-height: 0; padding: 14px 18px 370px; }
+  /* Lời chúc theo mùa: treo thành một dây ngang giữa nút bấm và nhân vật. */
+  :root[data-theme] .home-hero-inner { padding-bottom: 468px; }
+  .home-hang { position: absolute; left: 0; right: 0; bottom: 378px; height: 80px; pointer-events: none; }
+  .home-hang::before { content: ""; position: absolute; left: -6%; right: -6%; top: -24px; height: 40px; border-bottom: 2px solid #e9c46a; border-radius: 0 0 50% 50%; }
+  :root[data-theme="tet"] .home-hang::before { border-color: #a3262b; }
+  .home-hang span { width: 50px; margin-left: -25px; }
+  .home-hang span:nth-child(1) { left: 14%; top: 7px; --drop: 8px; }
+  .home-hang span:nth-child(2) { left: 38%; top: 14px; --drop: 8px; }
+  .home-hang span:nth-child(3) { left: 62%; top: 14px; --drop: 8px; }
+  .home-hang span:nth-child(4) { left: 86%; top: 7px; --drop: 8px; }
   .home-brand { font-size: 17px; }
   .home-hero-topline .streak-badge { padding: 8px 12px; }
   .home-hero-topline .streak-text { font-size: 0; }
@@ -1267,6 +1276,11 @@ html, body {
   .home-game { aspect-ratio: 16 / 9; }
   .home-links a { gap: 2px 12px; display: grid; grid-template-columns: 1fr auto; align-items: center; }
   .home-links a::after { grid-area: 1 / 2 / 3 / 3; }
+}
+/* Điện thoại xoay ngang: nhân vật to hơn, dạt lời chúc sang hai bên. */
+@media (min-width: 560px) and (max-width: 760px) {
+  .home-cast { z-index: 1; }
+  .home-hang span:nth-child(1) { left: 9%; } .home-hang span:nth-child(2) { left: 25%; } .home-hang span:nth-child(3) { left: 75%; } .home-hang span:nth-child(4) { left: 91%; }
 }
 .features-modal {
   background: var(--bg); border-radius: 14px; width: 100%; max-width: 440px;
