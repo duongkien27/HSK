@@ -95,7 +95,7 @@
     return ago <= 0 ? hm : ago === 1 ? "Hôm qua " + hm : d.getDate() + "/" + (d.getMonth() + 1) + " " + hm;
   }
   function row(n, isNew) {
-    var li = el("li", "notice" + (isNew ? " new" : "")), box = el(n.href ? "a" : "div", "notice-body");
+    var li = el("li", "notice" + (isNew ? " new" : "") + (n.at ? " from-admin" : "")), box = el(n.href ? "a" : "div", "notice-body");
     if (n.href) { box.href = n.href; box.addEventListener("click", close); }
     box.appendChild(el("strong", "", n.title));
     if (n.text) box.appendChild(n.at ? richText(n.text) : el("p", "", n.text));
@@ -148,6 +148,7 @@
       });
       body.appendChild(clear);
     }
+    if (window.HSKReminder) body.appendChild(window.HSKReminder.section());
     markSeen();
   }
 

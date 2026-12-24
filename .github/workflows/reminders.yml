@@ -1,0 +1,35 @@
+name: Nhắc học hằng ngày
+# Giờ UTC. GitHub thường chạy trễ vài phút tới vài chục phút, nên đặt sớm hơn giờ ghi trên web.
+on:
+  schedule:
+    - cron: "43 4 * * *" # 11:43 giờ Việt Nam
+    - cron: "43 12 * * *" # 19:43
+    - cron: "43 14 * * *" # 21:43
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Khung giờ
+        type: choice
+        options: [trua, toi, khuya]
+        default: toi
+      check:
+        description: Chỉ kiểm tra, không gửi
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency: reminders
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - name: Gửi nhắc học
+        env:
+          SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_QIUHONGHSK }}
+          SLOT: ${{ inputs.slot || (github.event.schedule == '43 4 * * *' && 'trua') || (github.event.schedule == '43 14 * * *' && 'khuya') || 'toi' }}
+          CHECK: ${{ inputs.check && '--check' || '' }}
+        run: node scripts/send-reminders.mjs "$SLOT" $CHECK

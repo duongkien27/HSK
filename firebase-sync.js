@@ -60,6 +60,9 @@
 
    8) noticeSeen, 9) week: xem maxSeen() và week.js.
 
+   10) push (nhắc học qua thông báo của máy): không đi qua localStorage, mỗi máy
+      ghi thẳng ô của mình, xem reminder.js.
+
    KHÔNG BAO GIỜ đẩy lên khi chưa đọc xong cloud của đúng tài khoản này (xem
    syncedUid): dữ liệu trên máy lúc đó có thể cũ hoặc là của người khác. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -71,6 +74,7 @@ import {
   arrayUnion, runTransaction, collection, addDoc, query, orderBy, limit, onSnapshot,
   serverTimestamp, getCountFromServer, getDocs
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import { initReminder } from "./reminder.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyA4mXi2S9pVbn1mEWSF8vdhgu_76DZurJk",
@@ -141,6 +145,7 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 const provider = new GoogleAuthProvider();
+const reminder = initReminder({ app, deviceId, remove: deleteField, save: (uid, change) => updateUser(doc(db, "users", uid), change) });
 
 function readLocal(key) {
   try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
@@ -478,6 +483,15 @@ function buildPush() {
   return { payload, commit: () => commits.forEach((f) => f()) };
 }
 
+// Tài khoản mới chưa có document thì tạo trước rồi ghi.
+async function updateUser(ref, change) {
+  await updateDoc(ref, change).catch(async (e) => {
+    if (!e || e.code !== "not-found") throw e;
+    await setDoc(ref, { updatedAt: Date.now() }, { merge: true });
+    await updateDoc(ref, change);
+  });
+}
+
 // Trả về true nếu cloud đã có mọi thay đổi trên máy.
 async function pushNow() {
   clearTimeout(pushTimer);
@@ -490,11 +504,7 @@ async function pushNow() {
   try {
     // QUAN TRỌNG: updateDoc(), KHÔNG setDoc() — chỉ updateDoc() hiểu dấu chấm
     // trong tên field là đường dẫn lồng nhau (xem migrateFlatFields).
-    await updateDoc(ref, push.payload).catch(async (e) => {
-      if (!e || e.code !== "not-found") throw e;
-      await setDoc(ref, { updatedAt: Date.now() }, { merge: true });
-      await updateDoc(ref, push.payload);
-    });
+    await updateUser(ref, push.payload);
   } catch (e) {
     console.warn("Đồng bộ dữ liệu lên Firestore thất bại:", e);
     if (canPush()) scheduleCloudPush(RETRY_MS);
@@ -745,6 +755,7 @@ async function runSync(uid) {
 
   // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
   window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
+  reminder.onCloud(uid, cloud.push);
 }
 
 // arrayUnion() chỉ thêm nên mảng dài dần; thỉnh thoảng cắt bớt trong transaction
@@ -760,6 +771,7 @@ function trimCloudMockResults(ref) {
 async function logout() {
   const saved = await Promise.race([pushNow(), new Promise((r) => setTimeout(() => r(false), 4000))]);
   if (!saved && !confirm("Một số thay đổi chưa lưu được lên tài khoản (mạng yếu). Đăng xuất bây giờ sẽ mất phần đó. Vẫn đăng xuất?")) return;
+  await reminder.beforeLogout();
   syncedUid = null;
   resetSyncBaselines();
   signOut(auth);
@@ -867,6 +879,7 @@ onAuthStateChanged(auth, (user) => {
   currentUser = user;
   if (!user || syncedUid !== user.uid) syncedUid = null;
   renderAuthUI(user);
+  reminder.setUser(user ? user.uid : null);
   watchNotices(user);
   window.__hskAuthUser = user;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
