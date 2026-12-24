@@ -7,6 +7,7 @@ import { Person, loadGlb } from '../scene3d/person.js';
 import { makeProp } from '../scene3d/props.js';
 import { SCALE } from '../scene3d/scripts.js';
 import { mouthOf, pinyinTable } from '../scene3d/speech.js';
+import { TownVoice } from './town-voice.js';
 import * as BREAKFAST from './town-breakfast.js';
 
 const VER = new URL(import.meta.url).search, PEOPLE = new URL('../assets/people/', import.meta.url).href, PINYIN = new URL('../pronounce/pinyin.json', import.meta.url).href + VER;
@@ -20,14 +21,14 @@ const I = {
 class Cancelled extends Error {}
 
 export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () => null, onExit }) {
-  const EP = BREAKFAST, CAST = EP.CAST, reading = pinyinTable(PINYIN).catch(() => new Map());
+  const EP = BREAKFAST, CAST = EP.CAST, reading = pinyinTable(PINYIN).catch(() => new Map()), tape = new TownVoice();
   const names = { player: hero, ...Object.fromEntries(Object.entries(CAST).map(([id, c]) => [id, c.model])) };
   const sh = createShell({
     theme: 'g3-town', loadingText: 'Đang mở cửa khu phố…', bestKey: EP.BEST_KEY, speak, onExit, run,
     async load(progress) {
-      const ids = Object.keys(names); let n = 0;
+      const ids = Object.keys(names), voices = tape.load([hero, ...Object.keys(CAST)], VER); let n = 0;
       const got = await Promise.all(ids.map(async (id) => { const g = await loadGlb(`${PEOPLE}${names[id]}.glb${VER}`); progress(++n / (ids.length + 1)); return [id, g]; }));
-      return { people: Object.fromEntries(got), read: await reading };
+      await voices; return { people: Object.fromEntries(got), read: await reading };
     },
   });
 
@@ -71,15 +72,22 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     const pitchOf = (p) => (p === me ? (hero === 'annie' ? 1.25 : 0.95) : p.def.pitch || 1);
     function utter(p, text, rate = 0.85) {
       const syl = [...text].filter((c) => HAN.test(c)), each = 0.235 / rate, est = syl.length * each + ([...text].length - syl.length) * 0.18 + 0.15;
-      if (window.speechSynthesis) speechSynthesis.cancel();
-      const job = speaking = { p, syl, each, t: 0, len: est, over: false };
+      if (speaking) speaking.end();
+      const job = speaking = { p, syl, each, t: 0, len: est, wait: 4, over: false };
       return new Promise((ok) => {
-        job.end = () => { if (job.over) return; job.over = true; if (speaking === job) speaking = null; ok(); };
-        const v = voice(); if (sfx.muted || !v) return; // không có giọng: miệng vẫn nhép theo thời lượng ước tính
-        const u = new SpeechSynthesisUtterance(text); u.lang = 'zh-CN'; u.voice = v; u.rate = rate; u.pitch = pitchOf(p); job.voice = u; job.wait = 1.2;
-        u.onstart = () => { job.wait = 0; job.t = 0; job.len = est * 2 + 2; }; u.onend = job.end; u.onerror = () => { job.wait = 0; job.voice = null; job.len = Math.max(job.t, est); };
-        speechSynthesis.speak(u); sfx.duckFor(est + 0.6);
+        job.end = () => { if (job.over) return; job.over = true; if (job.line) job.line.stop(); if (job.voice) speechSynthesis.cancel(); if (speaking === job) speaking = null; ok(); };
+        tape.line(sfx.ctx, sfx.master, p === me ? hero : p.id, text, rate < 0.7).catch(() => null).then((line) => {
+          if (job.over) return; if (!line) { machine(job, text, rate, est); return; }
+          job.line = line; job.wait = 0; job.t = 0; job.len = line.len + 0.12; line.start(); sfx.duckFor(line.len);
+        });
       });
+    }
+    // Dự phòng khi không tải được giọng thu sẵn: dùng giọng của máy.
+    function machine(job, text, rate, est) {
+      const v = voice(); if (sfx.muted || !v) { job.wait = 0; return; } // không có giọng: miệng vẫn nhép theo thời lượng ước tính
+      const u = new SpeechSynthesisUtterance(text); u.lang = 'zh-CN'; u.voice = v; u.rate = rate; u.pitch = pitchOf(job.p); job.voice = u; job.wait = 1.2;
+      u.onstart = () => { job.wait = 0; job.t = 0; job.len = est * 2 + 2; }; u.onend = job.end; u.onerror = () => { job.wait = 0; job.voice = null; job.len = Math.max(job.t, est); };
+      speechSynthesis.speak(u); sfx.duckFor(est + 0.6);
     }
 
     /* ---------- Công cụ cho kịch bản ---------- */
@@ -97,7 +105,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     function resize2() { const w = wide(); liftGoal = talk.hidden || w ? 0 : talk.offsetHeight + 14; slideGoal = talk.hidden || !w ? 0 : talk.offsetWidth + 24; if (!w) ui.style.setProperty('--talk', `${talk.offsetHeight}px`); else ui.style.removeProperty('--talk'); }
     function show(p, seg, vi) {
       talk.hidden = false; talk.classList.toggle('mine', p === me); $('.tw-name').textContent = p === me ? 'Bạn' : p.def.name; lineEl.innerHTML = lineHtml(seg); viEl.hidden = true; viEl.textContent = vi; optsEl.innerHTML = ''; optsEl.className = 'tw-opts';
-      talk.cur = { p, text: plain(seg), vi, seg }; talk.scrollTop = 0; resize2(); S.log.push({ name: $('.tw-name').textContent, seg, vi, mine: p === me });
+      talk.cur = { p, text: plain(seg), vi, seg }; talk.scrollTop = 0; resize2(); S.log.push({ p, name: $('.tw-name').textContent, seg, vi, mine: p === me });
     }
     const frame2 = (s) => { if (shot !== s) { shot = s; cut = true; } };
     const button = (label, cls = '') => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.innerHTML = label; return b; };
@@ -109,7 +117,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
         const done = utter(p, plain(seg));
         if (p === me) { await done; guard(n); await wait(0.25); } else if (!hold) {
           const b = button('Tiếp ›', 'tw-next'); optsEl.append(b); resize2();
-          await new Promise((ok) => { b.onclick = ok; api.skip = ok; }); api.skip = null; sfx.play('tick'); if (speaking) { if (window.speechSynthesis) speechSynthesis.cancel(); speaking.end && speaking.end(); }
+          await new Promise((ok) => { b.onclick = ok; api.skip = ok; }); api.skip = null; sfx.play('tick'); if (speaking) speaking.end();
         } else await wait(0.5);
         guard(n); p.gesture = null;
       },
@@ -184,8 +192,8 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     lineEl.onclick = (e) => { const b = e.target.closest('.w'); if (b) lookUp(b.dataset.w); };
     $('.tw-tools').onclick = (e) => { const b = e.target.closest('button'), c = talk.cur; if (!b || !c) return; if (b.dataset.t === 'vi') { if (viEl.hidden) S.trans++; viEl.hidden = !viEl.hidden; resize2(); return; } if (speaking) { speaking.end(); } utter(c.p, c.text, b.dataset.t === 'slow' ? 0.55 : 0.85); };
     $('.tw-note').onclick = () => {
-      if (mode === 'talk') return; const p = sh.openPanel(`<h2>Sổ tay</h2><p>${esc($('.tw-goal span').textContent)}</p><div class="tw-log">${S.log.length ? S.log.map((l) => `<button type="button" data-say="${esc(plain(l.seg))}" class="${l.mine ? 'me' : ''}"><small>${esc(l.name)}</small><b>${esc(plain(l.seg))}</b></button>`).join('') : '<p>Bạn chưa nói chuyện với ai.</p>'}</div><div class="g3-row"><button type="button" class="g3-btn pri" data-n="x">Đóng</button></div>`);
-      playing = false; const log = p.querySelector('.tw-log'); log.scrollTop = log.scrollHeight; p.addEventListener('click', (e) => { if (e.target.closest('[data-n]') || e.target === p) { sh.closePanel(); playing = true; } });
+      if (mode === 'talk') return; const p = sh.openPanel(`<h2>Sổ tay</h2><p>${esc($('.tw-goal span').textContent)}</p><div class="tw-log">${S.log.length ? S.log.map((l, i) => `<button type="button" data-log="${i}" class="${l.mine ? 'me' : ''}"><small>${esc(l.name)}</small><b>${esc(plain(l.seg))}</b></button>`).join('') : '<p>Bạn chưa nói chuyện với ai.</p>'}</div><div class="g3-row"><button type="button" class="g3-btn pri" data-n="x">Đóng</button></div>`);
+      playing = false; const log = p.querySelector('.tw-log'); log.scrollTop = log.scrollHeight; p.addEventListener('click', (e) => { const b = e.target.closest('[data-log]'); if (b) { const l = S.log[b.dataset.log]; utter(l.p, plain(l.seg)); return; } if (e.target.closest('[data-n]') || e.target === p) { if (speaking) speaking.end(); sh.closePanel(); playing = true; } });
     };
 
     /* ---------- Điều khiển ---------- */
@@ -206,7 +214,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
       },
       pointerup(e) { if (e.pointerId === stick.id) { stick.id = null; stick.x = stick.y = 0; pad.classList.remove('live'); pad.style.left = pad.style.top = knob.style.transform = ''; } if (e.pointerId === drag.id) drag.id = null; },
     }; ptr.pointercancel = ptr.pointerup; Object.entries(ptr).forEach(([k, f]) => canvas.addEventListener(k, f));
-    sh.onDestroy = () => { token++; window.removeEventListener('keyup', up); window.removeEventListener('blur', clear); if (window.speechSynthesis) speechSynthesis.cancel(); scene.traverse((o) => { if (o.geometry) o.geometry.dispose(); }); };
+    sh.onDestroy = () => { token++; if (speaking) speaking.end(); window.removeEventListener('keyup', up); window.removeEventListener('blur', clear); if (window.speechSynthesis) speechSynthesis.cancel(); scene.traverse((o) => { if (o.geometry) o.geometry.dispose(); }); };
 
     /* ---------- Va chạm ---------- */
     const R = 0.3, shop = world.shop;
@@ -234,7 +242,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     }
     function animate(p, dt, t) {
       const y0 = p.yaw; if (p.want !== undefined) p.yaw += wrapA(p.want - p.yaw) * (1 - Math.exp(-9 * dt)); p.turn = p.pace > 0.05 ? 0 : wrapA(p.yaw - y0) / Math.max(dt, 0.001);
-      const sp = speaking && speaking.p === p && !speaking.wait ? speaking : null; let py = null, k = 0; if (sp) { const n = Math.floor(sp.t / sp.each) % Math.max(1, sp.syl.length), u = (sp.t / sp.each) % 1; k = 0.45 + 0.5 * Math.sin(u * PI); py = [read.get(sp.syl[n]) || 'a', u]; }
+      const sp = speaking && speaking.p === p && !speaking.wait ? speaking : null; let py = null, k = 0; if (sp && sp.line) { const q = sp.line.at(sp.t); if (q) { k = q[2]; if (k > 0.06) py = [read.get(q[0]) || 'a', q[1]]; } } else if (sp) { const n = Math.floor(sp.t / sp.each) % Math.max(1, sp.syl.length), u = (sp.t / sp.each) % 1; k = 0.45 + 0.5 * Math.sin(u * PI); py = [read.get(sp.syl[n]) || 'a', u]; }
       p.energy = damp(p.energy, sp ? 0.8 : 0, sp ? 9 : 4, dt); p.joy = damp(p.joy || 0, 0, 0.5, dt); const joy = clamp(p.joy, -1, 1), sm = joy < -0.2 ? 0 : 0.5 + Math.max(0, joy) * 0.4;
       p.face = { mouthSmileLeft: sm * (sp ? 0.6 : 1), mouthSmileRight: sm * (sp ? 0.55 : 0.95), cheekSquintLeft: sm * 0.6, cheekSquintRight: sm * 0.6, browInnerUp: joy < -0.2 ? 0.6 : 0.12 + k * 0.25, mouthFrownLeft: joy < -0.2 ? 0.4 : 0, mouthFrownRight: joy < -0.2 ? 0.4 : 0, browOuterUpLeft: k * 0.2, browOuterUpRight: k * 0.2 }; if (py) Object.assign(p.face, mouthOf(py[0], py[1], k));
       const g = p.gesture || (sp ? 'beat' : p.act || 'rest'), carry = held[p.id === 'player' ? 'me' : p.id], pair = /^(open|give|big|small|read)$/.test(g);
@@ -273,7 +281,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     sh.lowQuality = () => { world.sun.castShadow = false; world.sun.shadow.autoUpdate = false; };
     sh.canPause = () => running && playing;
     sh.reset = () => {
-      token++; running = true; playing = true; busy = false; mode = 'walk'; partner = null; speaking = null; cut = true; near = null; talk.hidden = true; liftGoal = lift = slideGoal = slide = 0; ui.hidden = false; ui.classList.remove('talking'); $('.g3-hud').hidden = false; api.acts.length = 0;
+      token++; if (speaking) speaking.end(); running = true; playing = true; busy = false; mode = 'walk'; partner = null; speaking = null; cut = true; near = null; talk.hidden = true; liftGoal = lift = slideGoal = slide = 0; ui.hidden = false; ui.classList.remove('talking'); $('.g3-hud').hidden = false; api.acts.length = 0;
       Object.keys(S).forEach((k) => delete S[k]); Object.assign(S, { money: 0, likes: 0, polite: 0, trans: 0, asked: new Set(), slips: [], log: [], minutes: 0, step: 0, start: EP.START, limit: EP.LIMIT });
       Object.values(props).forEach((o) => { o.visible = false; }); Object.keys(held).forEach((k) => delete held[k]);
       const [x, z, yaw] = EP.SPAWN; me.root.position.set(x, 0, z); me.yaw = me.want = yaw; me.goal = me.gesture = null; me.pace = 0; cam.yaw = yaw; cam.pitch = 0.16; vel.set(0, 0, 0);
@@ -284,7 +292,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
     sh.frame = (dt) => {
       clock += dt; if (running && !S.over) S.minutes += dt / EP.MINUTE;
       const min = EP.START + Math.floor(S.minutes), hm = `${Math.floor(min / 60)}:${String(min % 60).padStart(2, '0')}`; if (hm !== shown) { shown = hm; $('.tw-clock').textContent = hm; $('.tw-clock').classList.toggle('late', min >= EP.LIMIT - 5); }
-      if (speaking) { if (speaking.wait > 0) { speaking.wait -= dt; if (speaking.wait <= 0) { speaking.wait = 0; speaking.voice = null; } } else { speaking.t += dt; if (speaking.t > speaking.len) speaking.end(); } }
+      if (speaking) { if (speaking.wait > 0) { speaking.wait -= dt; if (speaking.wait <= 0) { speaking.wait = 0; speaking.voice = null; } } else { speaking.t += dt; if (speaking.line && sfx.ctx.state === 'running') speaking.t = Math.max(speaking.t, sfx.ctx.currentTime - speaking.line.t0); if (speaking.t > speaking.len) speaking.end(); } }
       movePlayer(dt); if (partner) me.lookAt.copy(partner.headPos(eye)); else me.lookAt.set(me.root.position.x + Math.sin(me.want) * 4, 1.45, me.root.position.z + Math.cos(me.want) * 4);
       me.left = true; animate(me, dt, clock); npcs(dt, clock); blob.position.set(me.root.position.x, 0.03, me.root.position.z); world.update(clock, me.root.position); fx.update(dt, 0);
       cameraStep(dt); const g = mode === 'walk' && S.goal; mark.visible = !!g; if (g) { const p = who[g]; if (p) p.headPos(mark.position).add(tmp.set(0, 0.5, 0)); else mark.position.copy(world.spots[g]).add(tmp.set(0, 0.6, 0)); mark.position.y += Math.sin(clock * 3) * 0.06; mark.rotation.y = clock * 2; if (tagFor) mark.visible = false; }
@@ -299,7 +307,7 @@ export function startTown3D({ hero = 'annie', pinyin = true, speak, voice = () =
         ${list.length ? `<div class="g3-miss"><h3>Từ bạn đã tra</h3>${list.map((w) => `<button type="button" data-say="${esc(w)}"><b>${esc(w)}</b><i>${esc(EP.WORDS[w][0])}</i><span>${esc(EP.WORDS[w][1])}</span></button>`).join('')}</div>` : ''}
         <div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-a="again">Chơi lại</button></div>`);
     }
-    if (window.__twDebug) window.__twDebug({ S, me, who, cam, api, world, scene, renderer, camera, converse, sh });
+    if (window.__twDebug) window.__twDebug({ S, me, who, cam, api, world, scene, renderer, camera, converse, sh, tape, get speaking() { return speaking; } });
   }
   return sh;
 }
