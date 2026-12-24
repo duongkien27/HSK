@@ -1,10 +1,10 @@
 /* Sân khấu hội thoại 3D: chạy theo đúng thẻ <audio> của bài khóa, nên bấm nghe ở đâu
    thì nhân vật cũng nói. Mọi hành động suy từ thời điểm của băng, tua tới đâu cũng đúng. */
 import * as T from '../assets/vendor/three-games.min.js';
-import { PAIR, Person, loadGlb } from './person.js';
-import { POSE_OF, makeProp, makeWear, putCoat } from './props.js';
+import { PAIR, Person, STRIDE } from './person.js';
+import { POSE_OF, makeProp } from './props.js';
 import { buildRoom } from './rooms.js';
-import { MODEL, SCALE, SCRIPTS } from './scripts.js';
+import { MODEL, SCRIPTS } from './scripts.js';
 import { direct } from './direct.js';
 import { envelope, mouthOf, pinyinTable, placeSyllables } from './speech.js';
 
@@ -55,15 +55,11 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(30, 1, 0.1, 60);
   const env = envelope(audioUrl), read = pinyinTable(pinyinUrl);
   const seats = cast.filter((c) => c.seat).map((c) => [c.x, c.z, c.yaw]);
-  const [places, ...people] = await Promise.all([buildRoom(scene, PEOPLE, VER, spec.r, { seats, table: spec.t, bags: spec.bags, sofa: spec.sofa, desk: spec.desk }),
-    ...cast.map(async (c) => new Person(await loadGlb(`${PEOPLE}${c.model}.glb${VER}`), { scale: SCALE[c.model] || 1, seat: c.seat }))]);
-  const COAT = { navy: 0x2f3b52, grey: 0x4d535c, cream: 0xe6d9c2, orange: 0xc06a35, green: 0x4a6350, rose: 0xb8606a, blue: 0x4f7ea3, black: 0x2a2c31 };
-  const worn = cast.map((c, i) => { // vd. 'cream long scarf': áo khoác dài màu kem và khăn
-    const w = ((spec.wear || {})[c.name] || '').split(' '), col = w.find((q) => COAT[q]); if (col) putCoat(people[i], COAT[col]);
-    const n = w.find((q) => /^(scarf|pack)/.test(q)); if (!n) return null; const o = makeWear(n, !!col); scene.add(o); return o;
-  });
+  const places = await buildRoom(scene, PEOPLE, VER, spec.r, { seats, table: spec.t, bags: spec.bags, sofa: spec.sofa, desk: spec.desk });
+  // wear, vd. 'cream scarf': áo khoác màu kem và khăn
+  const people = cast.map((c) => new Person(c.model, { wear: (spec.wear || {})[c.name], seat: c.seat }));
   // Người ở phía xa: không có lời thoại, chỉ làm một động tác lặp lại
-  const crowd = await Promise.all((spec.far || []).map(async ([m, x, z, yaw, act]) => { const p = new Person(await loadGlb(`${PEOPLE}${m}.glb${VER}`), { scale: SCALE[m] || 1 }); p.root.position.set(x, 0, z); p.yaw = yaw; p.seed = Math.abs(x * 7 + z * 3); p.act = act; p.lookAt.set(x + Math.sin(yaw) * 3, 1.4, z + Math.cos(yaw) * 3); scene.add(p.root); return p; }));
+  const crowd = (spec.far || []).map(([m, x, z, yaw, act]) => { const p = new Person(m); p.root.position.set(x, 0, z); p.yaw = yaw; p.seed = Math.abs(x * 7 + z * 3); p.act = act; p.lookAt.set(x + Math.sin(yaw) * 3, 1.4, z + Math.cos(yaw) * 3); scene.add(p.root); return p; });
   const loud = await env, table = await read;
   people.forEach((p, i) => { const c = cast[i]; p.root.position.set(c.x, 0, c.z); p.yaw = c.yaw; p.seed = i * 2.3 + 1; scene.add(p.root); });
   if (spec.enter) { const c = cast.find((q) => q.name === spec.enter); const first = lines.find((l) => l.names.includes(spec.enter) && l.start !== undefined); c.enter = { x: (c.side || -1) * 2.0, z: 1.25, from: 0.05, to: clamp((first ? first.start : 1) + 0.9, 1.9, 2.6) }; }
@@ -115,7 +111,7 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
   }
   const ro = new ResizeObserver(resize); ro.observe(el.querySelector('.s3-view')); resize();
 
-  const cam = { p: new T.Vector3(), l: new T.Vector3(), w: 0, name: '' };
+  const cam = { p: new T.Vector3(), l: new T.Vector3(), w: 0, h: 0, name: '' };
   const state = people.map(() => ({}));
   let stride = 0, walked = 0, last = performance.now(), prevT = -1, fired = 0, line = -2, raf = 0, dead = false, visible = true;
   const io = new IntersectionObserver((e) => { visible = e[0].isIntersecting; }); io.observe(el);
@@ -159,8 +155,8 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
   function shotOf(name) {
     if (name[0] === 'c' && cast[+name.slice(1)]) {
       const i = +name.slice(1), c = cast[i], y = top[i], k = c.phone ? 0.2 : c.side ? 0.95 : 0.3;
-      if (spec.walk) return { p: [c.x - (c.side || 1) * 0.7, y + 0.03, c.z + 2.7], l: [c.x * 0.72, y - 0.24, c.z], w: 1.62 }; // đi dạo: thấy cả người bên cạnh
-      return { p: [c.x - (c.side || 1) * k, y + 0.05, c.z + (c.seat ? 2.3 : 2.15)], l: [c.x - (c.side || 1) * 0.06, y - 0.12, c.z], w: 1.14 };
+      if (spec.walk) return { p: [c.x - (c.side || 1) * 0.7, y + 0.03, c.z + 2.7], l: [c.x * 0.72, y - 0.2, c.z], w: 1.62, h: 1.16 }; // đi dạo: thấy cả người bên cạnh
+      return { p: [c.x - (c.side || 1) * k, y + 0.05, c.z + (c.seat ? 2.3 : 2.15)], l: [c.x - (c.side || 1) * 0.1, y - 0.15, c.z], w: 1.36, h: 1.1 };
     }
     const w = name === 'mid' ? W0 * 0.84 : W0;
     return { p: [mid, avg - 0.02, Math.max(2.75, w * 1.3)], l: [mid, avg - 0.05 - w * 0.11, 0], w };
@@ -185,7 +181,7 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
     // Vừa đi vừa nói: người bước tại chỗ, con đường lùi lại đúng bằng quãng chân bước
     const go = spec.walk && live && t >= (typeof spec.walk === 'number' && spec.walk > 0 && lines[spec.walk] && lines[spec.walk].start !== undefined ? lines[spec.walk].start - 0.3 : 0) ? 1 : 0;
     stride = lerp(stride, go, 1 - Math.exp(-2.6 * dt)); if (stride < 0.004) stride = 0;
-    const step = stride * 0.92 * dt; walked += step; if (places.move) places.move(walked);
+    const step = stride * 0.8 * dt; walked += step; if (places.move) places.move(walked);
     crowd.forEach((p, i) => { const q = clock * 0.42 + i * 0.12, s = Math.sin(q); if (p.act === 'taichi') { p.hand('L', s > 0 ? 'big' : 'beat', 1.1); p.hand('R', s > 0 ? 'show' : 'big', 1.1); } else p.hand('R', p.act === 'wave' ? 'wave' : 'rest', 4); p.update(dt, clock + i * 1.3); });
 
     people.forEach((p, i) => {
@@ -196,18 +192,17 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
       const smile = (speaking ? 0.34 : 0.62) + (s.smile ? 0.2 : 0);
       p.face = { mouthSmileLeft: smile, mouthSmileRight: smile * 0.92, cheekSquintLeft: 0.35, cheekSquintRight: 0.35, browInnerUp: 0.12 + (speaking ? k * 0.35 : 0), browOuterUpLeft: speaking ? k * 0.25 : 0.05, browOuterUpRight: speaking ? k * 0.25 : 0.05 };
       if (speaking) { const q = l.syl.find((x) => t >= x.start && t < x.end); if (q && k > 0.05) Object.assign(p.face, mouthOf(q.py, (t - q.start) / (q.end - q.start), k)); }
-      let yaw = s.yaw * (1 - 0.72 * stride); const e = c.enter; p.pace = 0.82 * stride; if (stride) p.gait += step / (1.16 * 0.82) / Math.max(0.35, stride) + (p.gait ? 0 : i * 0.37);
+      let yaw = s.yaw * (1 - 0.72 * stride); const e = c.enter; p.pace = 0.82 * stride; if (stride) p.gait += step / (STRIDE * 0.82) / Math.max(0.35, stride) + (p.gait ? 0 : i * 0.37);
       if (e && t < e.to && (live || t > 0.05)) {
         // Bước vào phòng rồi quay sang người đối diện.
         const u = clamp((t - e.from) / (e.to - e.from), 0, 1), z = u * u * (3 - 2 * u);
         p.root.position.set(lerp(e.x, c.x, z), 0, lerp(e.z, c.z, z));
-        p.gait = (Math.hypot(e.x - c.x, e.z - c.z) * z) / 1.16; p.pace = smoothstep(u, 0, 0.18) * (1 - smoothstep(u, 0.76, 1));
+        p.gait = (Math.hypot(e.x - c.x, e.z - c.z) * z) / STRIDE; p.pace = smoothstep(u, 0, 0.18) * (1 - smoothstep(u, 0.76, 1));
         const go = Math.atan2(c.x - e.x, c.z - e.z), d = Math.atan2(Math.sin(go - yaw), Math.cos(go - yaw)); yaw += d * (1 - smoothstep(u, 0.62, 1));
         if (jump) p.yaw = yaw;
       } else p.root.position.set(c.x, 0, c.z);
       const y0 = p.yaw; p.yaw = lerp(p.yaw, yaw, 1 - Math.exp(-(p.pace ? 12 : 3.6) * dt)); p.turn = p.pace > 0.05 ? 0 : (p.yaw - y0) / Math.max(dt, 0.001);
       p.update(dt, clock + i * 1.7);
-      if (worn[i]) { const L = p.b.L_UpperArm.getWorldPosition(new T.Vector3()), R = p.b.R_UpperArm.getWorldPosition(new T.Vector3()); worn[i].position.copy(L).add(R).multiplyScalar(0.5); worn[i].position.y += 0.02; worn[i].rotation.y = Math.atan2(-(L.z - R.z), L.x - R.x); worn[i].scale.setScalar(p.scale); }
       Object.entries(props[i]).forEach(([n, o]) => {
         o.visible = s.prop === n; if (!o.visible) return; const arm = p.arms[c.near === 'L' ? 0 : 1];
         o.position.copy(arm.at); if (o.flat) { o.quaternion.copy(arm.grip); if (!c.phone) o.rotateY(Math.PI); } else o.quaternion.setFromAxisAngle(new T.Vector3(0, 1, 0), p.yaw * 0.6);
@@ -215,10 +210,10 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
     });
 
     const S = shotOf(shot), a = 1 - Math.exp(-(jump || !cam.name ? 1000 : 2.3) * dt);
-    cam.p.lerp(new T.Vector3(...S.p), a); cam.l.lerp(new T.Vector3(...S.l), a); cam.w = lerp(cam.w, S.w, a); cam.name = shot;
+    cam.p.lerp(new T.Vector3(...S.p), a); cam.l.lerp(new T.Vector3(...S.l), a); cam.w = lerp(cam.w, S.w, a); cam.h = lerp(cam.h, S.h || 1.3, a); cam.name = shot;
     camera.position.copy(cam.p); camera.position.x += Math.sin(clock * 0.23) * 0.035; camera.position.y += Math.sin(clock * 0.31) * 0.014;
     // Giữ bề ngang khung hình cần thấy dù khung vuông hay rộng.
-    const dist = cam.p.distanceTo(cam.l), hf = 2 * Math.atan(cam.w / 2 / dist), vf = 2 * Math.atan(Math.tan(hf / 2) / camera.aspect);
+    const dist = cam.p.distanceTo(cam.l), hf = 2 * Math.atan(cam.w / 2 / dist), vf = 2 * Math.atan(Math.max(Math.tan(hf / 2) / camera.aspect, cam.h / 2 / dist)); // khung ngang vẫn thấy trọn đầu
     camera.fov = clamp(T.MathUtils.radToDeg(vf), 20, 48); camera.lookAt(cam.l); camera.updateProjectionMatrix();
     renderer.render(scene, camera);
 
@@ -235,7 +230,7 @@ export async function createStage(host, { id, lines, audio, audioUrl, pinyinUrl,
   function destroy() {
     dead = true; cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); document.removeEventListener('keydown', onKey); document.documentElement.classList.remove('s3-lock');
     ['play', 'pause', 'ended'].forEach((n) => audio.removeEventListener(n, sync));
-    scene.traverse((o) => { if (o.geometry) o.geometry.dispose(); }); renderer.dispose(); renderer.forceContextLoss(); el.remove();
+    scene.traverse((o) => { if (o.geometry) o.geometry.dispose(); }); [...people, ...crowd].forEach((p) => p.head.face.tex.dispose()); renderer.dispose(); renderer.forceContextLoss(); el.remove();
   }
   sync(); step(0.016, 1); for (let i = 0; i < 40; i++) people.forEach((p) => p.update(0.05, 1 + i * 0.02));
   raf = requestAnimationFrame(frame);

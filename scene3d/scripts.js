@@ -120,4 +120,3 @@ export const MODEL = {
   售货员: 'clerk_f', 服务员: 'clerk_f', 店员: 'clerk_m', 小李: 'clerk_m',
 };
 /* Mẫu trẻ em cao khoảng 1,4 m; 刘小明 5 tuổi nên thu nhỏ. 李文 cao hơn 杨同乐 theo HSK3 bài 1. */
-export const SCALE = { liuxiaoming: 0.8, liuxiaoxue: 1.02, yangtongle: 0.965, liwen: 1.0, wangyixue: 0.99 };
