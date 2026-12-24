@@ -26,8 +26,8 @@
     src.setAttribute("srcset", name + "-mobile.webp");
     img.setAttribute("src", name + ".webp");
     var ch = hero.querySelectorAll(".home-char img");
-    ch[0].setAttribute("src", "assets/home/char-" + who + ".webp");
-    ch[1].setAttribute("src", "assets/home/blink-" + who + ".webp");
+    ch[0].setAttribute("src", "assets/home/char-" + (theme || "thu-sinh") + ".webp");
+    ch[1].setAttribute("src", "assets/home/blink-" + (theme || "thu-sinh") + ".webp");
   }
 
   function setHangers(hero, theme) {

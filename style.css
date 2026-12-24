@@ -1813,7 +1813,7 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .sf-about { max-width: 580px; font-size: 15px; line-height: 1.7; color: #c3d2d1; }
 .sf-inner .sf-copy { margin-top: 22px; font-size: 15px; }
 .sf-art { position: absolute; inset: 0 max(150px, calc(50% - 510px)) 0 auto; width: 300px; pointer-events: none; }
-.sf-char { position: absolute; inset: 34px 0 0; background: url(assets/home/char-main.webp) 50% 0 / 250px auto no-repeat; }
+.sf-char { position: absolute; inset: 34px 0 0; background: url(assets/home/char-thu-sinh.webp) 50% 0 / 250px auto no-repeat; }
 :root[data-theme="noel"] .sf-char { background-image: url(assets/home/char-noel.webp); } :root[data-theme="tet"] .sf-char { background-image: url(assets/home/char-tet.webp); }
 .sf-art img { position: absolute; bottom: -34px; left: -60px; width: 230px; } .sf-art img:last-child { left: auto; right: -70px; bottom: -44px; width: 250px; }
 .home:has(.site-footer) .home-main { padding-bottom: 76px; }
