@@ -177,8 +177,21 @@
     if (el) el.innerHTML = stats.renderSummaryHTML(map);
   }
 
+  // ---------- Báo cáo tuần ----------
+  var weekBack = null; // đang xem mấy tuần trước; mặc định là tuần mà chuông vừa nhắc
+  function renderWeek() {
+    var week = window.HSKWeek;
+    if (weekBack == null) weekBack = week.defaultBack();
+    week.render(document.getElementById("profileWeekBody"), weekBack, function (n) { weekBack = n; renderWeek(); });
+  }
+  function openWeekLink() { // bấm từ chuông: các thẻ phía trên vẽ xong mới biết đúng chỗ
+    if (location.hash === "#week") document.getElementById("week").scrollIntoView();
+  }
+  window.addEventListener("hashchange", openWeekLink);
+
   function renderAll() {
     renderGoalCard();
+    renderWeek();
     renderHeatmap();
   }
 
@@ -192,6 +205,7 @@
       renderAll();
       renderVocabChart();
       renderExamResults();
+      openWeekLink();
     }
     if (window.__hskReady) firstRender();
     else window.addEventListener("hsk:ready", firstRender, { once: true });

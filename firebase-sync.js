@@ -55,7 +55,10 @@
    7) srs (lịch ôn + sổ từ hay sai, xem srs.js): từng từ một field path riêng
       như known; giá trị là chuỗi "bậc,ngày,lúc,sai", hai bên khác nhau thì lấy
       bản có "lúc" lớn hơn. today (bài học hôm nay): ngày mới hơn thắng, cùng
-      ngày thì gộp các phần đã làm.
+      ngày thì gộp các phần đã làm. gram (lịch ôn ngữ pháp, xem grammar-quiz.js)
+      theo đúng cách của srs.
+
+   8) noticeSeen, 9) week: xem maxSeen() và week.js.
 
    KHÔNG BAO GIỜ đẩy lên khi chưa đọc xong cloud của đúng tài khoản này (xem
    syncedUid): dữ liệu trên máy lúc đó có thể cũ hoặc là của người khác. */
@@ -97,9 +100,11 @@ const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
 const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
 const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_best_v1"];
 const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
+const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
 const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất }
-const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
+const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
+const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
 // Trạng thái từng-từ (theo từng KNOWN_KEYS) mà thiết bị này biết chắc đã
 // khớp với Firestore tính đến lần đồng bộ (pull hoặc push) gần nhất. Dùng để
@@ -172,8 +177,10 @@ function collectLocalData() {
     mockExamResults: readLocal(MOCK_EXAM_RESULTS_KEY) || [],
     gameBest: Object.fromEntries(GAME_BEST_KEYS.map((k) => [k, Number(readLocal(k)) || 0])),
     srs: Object.fromEntries(SRS_KEYS.map((k) => [k, readLocal(k) || {}])),
+    gram: Object.fromEntries(GRAM_KEYS.map((k) => [k, readLocal(k) || {}])),
     today: Object.fromEntries(TODAY_KEYS.map((k) => [k, readLocal(k)])),
     noticeSeen: readLocal(NOTICE_SEEN_KEY),
+    week: readLocal(WEEK_KEY) || {},
   };
 }
 
@@ -429,12 +436,12 @@ function buildPush() {
     snap[field] = Object.assign({}, snap[field], { [k]: typeof value === "function" ? value((snap[field] || {})[k]) : value });
     writeOtherSynced(snap);
   });
-  SRS_KEYS.forEach((k) => {
-    const changed = newerSrs(local.srs[k], (synced.srs || {})[k]);
+  [["srs", SRS_KEYS], ["gram", GRAM_KEYS]].forEach(([field, keys]) => keys.forEach((k) => {
+    const changed = newerSrs(local[field][k], (synced[field] || {})[k]);
     if (!Object.keys(changed).length) return;
-    Object.keys(changed).forEach((w) => { payload[`srs.${k}.${w}`] = changed[w]; });
-    rememberIn("srs", k, (old) => Object.assign({}, old, changed));
-  });
+    Object.keys(changed).forEach((w) => { payload[`${field}.${k}.${w}`] = changed[w]; });
+    rememberIn(field, k, (old) => Object.assign({}, old, changed));
+  }));
   TODAY_KEYS.forEach((k) => {
     const base = (synced.today || {})[k] || null, value = mergeToday(local.today[k], base);
     if (stableStringify(value) === stableStringify(base)) return;
@@ -447,6 +454,14 @@ function buildPush() {
   if (stableStringify(seen) !== stableStringify(synced.noticeSeen || null)) {
     payload.noticeSeen = seen;
     remember("noticeSeen", seen);
+  }
+
+  // (9) Mốc đầu tuần của báo cáo tuần: máy nào ghi trước thì giữ.
+  const newWeeks = Object.keys(local.week).filter((w) => !(synced.week || {})[w]);
+  if (newWeeks.length) {
+    const sent = {};
+    newWeeks.forEach((w) => { sent[w] = payload[`week.${w}`] = local.week[w]; });
+    commits.push(() => writeOtherSynced(((snap) => Object.assign(snap, { week: Object.assign({}, sent, snap.week) }))(readOtherSynced())));
   }
 
   if (!Object.keys(payload).length) return null;
@@ -518,7 +533,7 @@ function resync(force) {
   Storage.prototype[name] = function (key, ...rest) {
     native.call(this, key, ...rest);
     if (this !== window.localStorage || applyingFromCloud || !currentUser || !SYNCED_DATA_KEYS.includes(key)) return;
-    scheduleCloudPush(key === STUDY_TIME_KEY ? STUDY_PUSH_DELAY_MS : SRS_KEYS.includes(key) ? SRS_PUSH_DELAY_MS : PUSH_DELAY_MS);
+    scheduleCloudPush(key === STUDY_TIME_KEY ? STUDY_PUSH_DELAY_MS : SRS_KEYS.includes(key) || GRAM_KEYS.includes(key) ? SRS_PUSH_DELAY_MS : PUSH_DELAY_MS);
   };
 });
 
@@ -676,11 +691,12 @@ async function runSync(uid) {
 
     // (7) Lịch ôn và bài học hôm nay.
     const cloudSrs = cloud.srs || {}, cloudToday = cloud.today || {};
-    SRS_KEYS.forEach((k) => {
-      const map = Object.assign({}, cloudSrs[k], fresh ? {} : newerSrs(before.srs[k], cloudSrs[k]));
+    const cloudGram = cloud.gram || {};
+    [[SRS_KEYS, before.srs, cloudSrs], [GRAM_KEYS, before.gram, cloudGram]].forEach(([keys, mine, theirs]) => keys.forEach((k) => {
+      const map = Object.assign({}, theirs[k], fresh ? {} : newerSrs(mine[k], theirs[k]));
       if (Object.keys(map).length) writeLocal(k, map);
       else removeLocal(k);
-    });
+    }));
     TODAY_KEYS.forEach((k) => {
       const value = mergeToday(fresh ? null : before.today[k], cloudToday[k]);
       if (value) writeLocal(k, value);
@@ -692,6 +708,11 @@ async function runSync(uid) {
     if (seen) writeLocal(NOTICE_SEEN_KEY, seen);
     else removeLocal(NOTICE_SEEN_KEY);
 
+    // (9) Mốc đầu tuần của báo cáo tuần.
+    const week = Object.assign({}, fresh ? {} : before.week, cloud.week);
+    if (Object.keys(week).length) writeLocal(WEEK_KEY, week);
+    else removeLocal(WEEK_KEY);
+
     // Ghi đúng những gì cloud ĐANG có; phần khác biệt sẽ do buildPush() gửi.
     writeOtherSynced({
       streak: cloud.streak || null,
@@ -699,6 +720,8 @@ async function runSync(uid) {
       mockExamResults: cloudMock,
       gameBest: cloudBest,
       srs: cloudSrs,
+      gram: cloudGram,
+      week: cloud.week || {},
       today: cloudToday,
       noticeSeen: cloud.noticeSeen || null,
     });

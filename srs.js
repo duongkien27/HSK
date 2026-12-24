@@ -98,7 +98,7 @@ function srsDictation(ops) {
 }
 window.addEventListener('hsk:word', (e) => { if (e.detail.key) srsGrade(e.detail.key, e.detail.ok); });
 
-/* ===== Bài học hôm nay: { d: ngày, n: [từ mới], x: 'bài/bài khoá', done: { r, m, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
+/* ===== Bài học hôm nay: { d: ngày, n: [từ mới], m: [điểm ngữ pháp], x: 'bài/bài khoá', done: { r, m, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
 const readToday = () => { const p = readJson(TODAY_KEY); return p && p.d === dayNo() ? p : { d: dayNo(), done: {} }; };
 function finishToday(step, how = 1) { const p = readToday(); p.done = { ...p.done, [step]: how }; writeJson(TODAY_KEY, p); }
 function todayStatus(p = readToday()) {
@@ -123,13 +123,14 @@ async function todayPlan() {
     const texts = l.texts.map((t, i) => i).filter((i) => l.texts[i].audio_dialogue);
     p.x = texts.length ? `${l.id}/${texts[p.d % texts.length]}` : '';
   }
+  if (!p.m) p.m = gramPicks();
   p.done = { ...readToday().done };
   writeJson(TODAY_KEY, p);
   return p;
 }
 const TODAY_STEPS = [
   ['r', 'Ôn từ đến hạn', () => { const n = dueKeys().length; return n ? `${Math.min(n, TODAY_REVIEW_MAX)} từ` : 'Không có từ nào'; }],
-  ['m', 'Ôn ngữ pháp', () => `${GRAMMAR_PER_DAY} điểm`],
+  ['m', 'Ôn ngữ pháp', (p) => `${(p.m || gramPicks()).length} điểm`],
   ['n', 'Học từ mới', (p) => { const n = p.n ? p.n.length : Math.min(TODAY_NEW, Math.max(0, totalVocabCount() - knownCount())); return n ? `${n} từ` : 'Đã học hết'; }],
   ['d', 'Nghe chép', () => '1 đoạn ngắn'],
   ['g', 'Chơi một ván', () => 'Với từ vừa ôn'],
@@ -302,7 +303,7 @@ function todayDone(panel, plan, done, again) {
     <h2>${none ? 'Hẹn bạn ngày mai' : 'Xong bài hôm nay'}</h2>
     <p>${learned ? `Bạn vừa học ${learned} từ mới. ` : ''}${left ? `Vẫn còn ${left} từ đến hạn, ôn nốt nếu có thời gian.` : tomorrow ? `Ngày mai có ${tomorrow} từ cần ôn.` : 'Ngày mai chưa có từ nào cần ôn.'}</p>
     <div class="td-row center">${left ? '<a class="td-cta" href="#/review">Ôn nốt</a>' : ''}<a class="${left ? 'td-link' : 'td-cta'}" href="#/home">Về trang chủ</a><button type="button" class="td-link" id="tdGrammar">Xem lại ngữ pháp</button></div>`;
-  document.getElementById('tdGrammar').addEventListener('click', () => todayGrammar(panel, p, again));
+  document.getElementById('tdGrammar').addEventListener('click', () => todayGrammar(panel, p, again, again, true));
 }
 
 /* ===== Phiên lật thẻ: từ nào quên thì quay lại ở cuối phiên cho tới khi nhớ, chỉ tính điểm lần đầu ===== */
@@ -350,54 +351,6 @@ function renderReview(main) {
       if (words.length) startReviewRun(words, () => { if (gen === routeGen) route(); }); else route();
     } catch (e) { btn.disabled = false; btn.textContent = 'Không tải được từ, bấm để thử lại'; }
   });
-}
-
-/* ===== 3 điểm ngữ pháp mỗi ngày (một phần của Bài học hôm nay) =====
-   Xáo cả cấp độ rồi mỗi ngày lấy 3 điểm kế tiếp, hết lượt thì xáo lại. Hạt giống là số thứ tự ngày
-   nên trong ngày mở lại vẫn đúng 3 điểm đó, máy nào cũng giống nhau mà không phải lưu gì. */
-const GRAMMAR_PER_DAY = 3;
-function dailyGrammar(day = dayNo()) {
-  const all = LESSONS.flatMap((l) => Array.from({ length: l.grammarCount }, (_, i) => ({ id: l.id, i })));
-  const round = Math.max(1, Math.floor(all.length / GRAMMAR_PER_DAY)), shuffled = (n) => {
-    const a = all.slice();
-    let s = Math.imul(n + 1, 0x9e3779b1);
-    for (let i = a.length - 1; i > 0; i--) {
-      s = (s + 0x6d2b79f5) | 0;
-      let t = Math.imul(s ^ (s >>> 15), 1 | s);
-      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-      const j = ((t ^ (t >>> 14)) >>> 0) % (i + 1);
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  };
-  const at = (day % round) * GRAMMAR_PER_DAY;
-  return shuffled(Math.floor(day / round)).slice(at, at + GRAMMAR_PER_DAY);
-}
-let grammarSeen = { d: 0, i: 0 }; // đang xem điểm thứ mấy, để đi đặt câu ở bài học rồi quay lại không phải xem từ đầu
-async function todayGrammar(panel, p, done) {
-  const picks = dailyGrammar();
-  if (grammarSeen.d !== dayNo()) grammarSeen = { d: dayNo(), i: 0 };
-  panel.innerHTML = '<div class="empty-state">Đang tải ngữ pháp…</div>';
-  let points;
-  try {
-    points = (await Promise.all(picks.map((x) => ensureLessonLoaded(x.id)))).map((l, k) => ({ id: l.id, g: l.grammar[picks[k].i] })).filter((x) => x.g);
-  } catch (e) { panel.innerHTML = '<p>Không tải được ngữ pháp. Kiểm tra mạng rồi mở lại trang này.</p>'; return; }
-  if (!panel.isConnected) return;
-  const show = () => {
-    const i = grammarSeen.i, x = points[i], last = i >= points.length - 1;
-    panel.innerHTML = `
-      <div class="td-count">Ngữ pháp ${i + 1}/${points.length}</div>
-      ${grammarCardHtml(x.g, `<a class="td-link" href="#/lesson/${x.id}/grammar">Đặt câu luyện tập ở bài ${x.id}</a>`)}
-      <div class="td-row">
-        ${i ? '<button type="button" class="btn btn-ghost" id="tdPrev">Điểm trước</button>' : '<span></span>'}
-        <button type="button" class="td-cta" id="tdNext">${last ? 'Đã hiểu cả ' + points.length : 'Điểm tiếp theo'}</button>
-      </div>`;
-    attachVocabRowEvents(panel);
-    const go = (n) => { grammarSeen.i = n; show(); document.getElementById('main').scrollTop = 0; };
-    if (i) document.getElementById('tdPrev').addEventListener('click', () => go(i - 1));
-    document.getElementById('tdNext').addEventListener('click', () => { if (last) { grammarSeen.i = 0; done(); } else go(i + 1); });
-  };
-  show();
 }
 
 /* ===== Trang Từ hay sai ===== */

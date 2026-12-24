@@ -41,6 +41,8 @@
     var open = begun.filter(function (x) { return !x[1].done.g; })[0]; // chơi một ván là phần cuối
     if (open) out.unshift({ title: "Bài hôm nay " + open[0][2] + " còn dở", text: "Làm nốt các phần còn lại.", href: href(open[0][0], "#/today") });
     else if (!begun.length) out.unshift({ title: active ? "Bài hôm nay " + current[2] + " đang chờ bạn" : "Bắt đầu bài học đầu tiên", text: "Khoảng 10 phút: từ vựng, ngữ pháp, nghe chép và một ván game.", href: href(current[0], "#/today") });
+    var week = window.HSKWeek && window.HSKWeek.notice();
+    if (week) out.push({ title: week.title, text: week.text, href: (here ? "../" : "") + "profile.html#week" });
     var goal = read("hsk_exam_goal_v1");
     if (goal && goal.examDate) {
       var p = goal.examDate.split("-").map(Number), left = Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 864e5) - day;

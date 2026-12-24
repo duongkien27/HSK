@@ -1119,9 +1119,10 @@ function grammarCardHtml(g, footer = '') {
 
 function renderGrammarTab(el, lesson) {
   if (!lesson.grammar.length) { el.innerHTML = `<div class="empty-state">Chưa có dữ liệu ngữ pháp.</div>`; return; }
-  el.innerHTML = lesson.grammar.map(g => grammarCardHtml(g, aiExerciseHtml('Luyện tập: đặt 1 câu áp dụng ngữ pháp này', 'Nhập câu Hán tự của bạn…'))).join('');
+  el.innerHTML = grammarQuizStartHtml(lesson) + lesson.grammar.map(g => grammarCardHtml(g, aiExerciseHtml('Luyện tập: đặt 1 câu áp dụng ngữ pháp này', 'Nhập câu Hán tự của bạn…'))).join('');
   attachVocabRowEvents(el);
   attachAiExerciseEvents(el, lesson.grammar, buildGrammarAiPrompt);
+  document.getElementById('gqStart').addEventListener('click', () => lessonGrammarQuiz(el, lesson));
 }
 
 function buildGrammarAiPrompt(g, answer) {
