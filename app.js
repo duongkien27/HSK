@@ -231,7 +231,16 @@ async function route() {
   if (parts[0] === 'games') { renderGamesHub(main); highlightNav('games'); return; }
   renderHome(main); highlightNav('home');
 }
-window.addEventListener('hashchange', route);
+/* #main là vùng cuộn dùng chung cho mọi màn nên phải tự đưa về đầu khi sang màn khác.
+   Đổi tab trong cùng một bài thì giữ nguyên chỗ, chỉ kéo lên nếu hàng tab đã trôi khỏi màn hình. */
+window.addEventListener('hashchange', (e) => {
+  const main = document.getElementById('main'), tabs = main.querySelector('.tabs');
+  const lesson = (url) => (url.match(/#\/lesson\/\d+/) || [])[0];
+  const same = tabs && lesson(e.newURL) && lesson(e.newURL) === lesson(e.oldURL);
+  const top = same ? main.scrollTop + tabs.getBoundingClientRect().top - main.getBoundingClientRect().top - 12 : 0;
+  if (main.scrollTop > top) main.scrollTop = top;
+  route();
+});
 
 function highlightNav(key) {
   document.querySelectorAll('.nav-item, .lesson-item').forEach(el => el.classList.remove('active'));
