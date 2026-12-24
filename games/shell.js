@@ -164,14 +164,13 @@ const ICONS = {
   sound: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
   muted: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.5l5 5M21 9.5l-5 5"/>',
 };
-export const svg = (d, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24">${d}</svg>`;
+const svg = (d, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24">${d}</svg>`;
 const HEART = '<path d="M12 21s-7.5-4.7-9.6-9.3C.9 8.2 2.8 4.5 6.5 4.5c2.3 0 4 1.2 5.5 3.2 1.5-2 3.2-3.2 5.5-3.2 3.7 0 5.6 3.7 4.1 7.2C19.5 16.3 12 21 12 21z"/>';
-export const STAR = '<path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/>';
+const STAR = '<path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/>';
 
-/* load(onProgress): thay cho models khi game tự tải dữ liệu riêng.
-   hooks: models, run(assets), reset(), canPause(), key(event) -> bool, resize(w, h),
+/* hooks: models, run(assets), reset(), canPause(), key(event) -> bool, resize(w, h),
    frame(dt), lowQuality(). Game gán các hàm này vào shell trong run(). */
-export function createShell({ theme, loadingText, bestKey, models, labels, speak, onExit, run, load }) {
+export function createShell({ theme, loadingText, bestKey, models, labels, speak, onExit, run }) {
   const root = document.createElement('div');
   root.className = `g3 ${theme}`;
   root.innerHTML = `
@@ -283,7 +282,7 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
   document.addEventListener('visibilitychange', onVis);
 
   Object.assign(sh, {
-    destroy, openPanel, closePanel,
+    destroy,
     fit: onResize,
     // Hẹn giờ theo thời gian trong game, để tạm dừng thì mọi thứ cùng dừng.
     later(sec, fn) { timers.add({ at: sh.time + sec, fn }); },
@@ -389,8 +388,7 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
     fail('Trình duyệt hoặc máy này không hỗ trợ đồ hoạ 3D (WebGL).');
     return sh;
   }
-  const onProgress = (p) => { const b = $('.g3-load i'); if (b) b.style.width = `${p * 100}%`; };
-  (load ? load(onProgress) : loadModels(models, onProgress))
+  loadModels(models, (p) => { const b = $('.g3-load i'); if (b) b.style.width = `${p * 100}%`; })
     .then((assets) => {
       if (dead) return;
       run(sh, assets);
