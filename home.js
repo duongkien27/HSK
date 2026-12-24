@@ -8,10 +8,19 @@
     try { return Object.keys(JSON.parse(localStorage.getItem(key)) || {}).length; } catch (e) { return 0; }
   }
 
+  // Số từ đến hạn ôn hôm nay (xem srs.js: "bậc,ngày,lúc,sai").
+  function readDue(key) {
+    var now = new Date(), today = Math.floor((now.getTime() - now.getTimezoneOffset() * 60000) / 864e5);
+    try {
+      var map = JSON.parse(localStorage.getItem(key.replace("known", "srs"))) || {};
+      return Object.keys(map).filter(function (k) { var d = Number(map[k].split(",")[1]); return d > 0 && d <= today; }).length;
+    } catch (e) { return 0; }
+  }
+
   function render() {
     var current = null;
     document.querySelectorAll(".level-card").forEach(function (card) {
-      var known = readKnown(card.dataset.key), total = totals[card.dataset.dir];
+      var known = readKnown(card.dataset.key), due = readDue(card.dataset.key), total = totals[card.dataset.dir];
       card.classList.remove("current");
       if (known) current = card; // cấp cao nhất đã có từ thuộc
       if (!total) return;
@@ -24,7 +33,7 @@
       }
       known = Math.min(known, total);
       box.querySelector("b").style.width = (known / total) * 100 + "%";
-      box.querySelector("span").textContent = known ? "Thuộc " + known + "/" + total + " từ" : total + " từ vựng";
+      box.querySelector("span").textContent = known ? "Thuộc " + known + "/" + total + " từ" + (due ? ", " + due + " từ cần ôn" : "") : total + " từ vựng";
     });
 
     var target = current || document.querySelector(".level-card");

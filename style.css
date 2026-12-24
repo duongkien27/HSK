@@ -1631,3 +1631,56 @@ body.mock-exam-live-page .back-to-top {
   .vocab-row .vwrite-text { display: none; }
   .vocab-row .vwrite { padding: 7px; }
 }
+
+/* ===== Bài hôm nay, Ôn tập, Từ hay sai (srs.js) ===== */
+.nav-item .nav-count { margin-left: auto; min-width: 24px; padding: 2px 7px; border-radius: 99px; background: var(--orange-light); color: color-mix(in srgb, var(--orange-dark) 72%, #000); font-size: 12.5px; font-weight: 800; text-align: center; }
+.nav-item.active .nav-count { background: var(--card); }
+.td-home { margin: 0 0 26px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+.td-home-head h2 { margin: 0; font-size: 23px; font-weight: 800; line-height: 1.3; text-wrap: balance; }
+.td-home-head h2 b { color: color-mix(in srgb, var(--orange-dark) 86%, #000); }
+.td-home-head p { margin: 4px 0 0; font-size: 15px; color: var(--muted); }
+.td-steps { list-style: none; margin: 18px 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.td-steps li { position: relative; display: flex; align-items: center; gap: 10px; min-width: 0; padding: 11px 12px; border-radius: 13px; background: var(--bg); }
+.td-steps i { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--card); box-shadow: inset 0 0 0 2px var(--line); font-style: normal; font-size: 14px; font-weight: 800; }
+.td-steps b { display: block; font-size: 14.5px; line-height: 1.3; } .td-steps small { display: block; margin-top: 1px; font-size: 13px; color: var(--muted); }
+.td-steps .done i { background: var(--green); box-shadow: none; color: #fff; } .td-steps .done svg { width: 17px; height: 17px; }
+.td-steps .skipped i { background: #a59c90; }
+.td-steps .now { background: var(--orange-light); } .td-steps .now i { background: color-mix(in srgb, var(--orange-dark) 82%, #000); box-shadow: none; color: #fff; }
+.td-home-go { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+.td-cta { display: inline-block; padding: 14px 24px; border: 0; border-radius: 13px; background: color-mix(in srgb, var(--orange-dark) 82%, #000); color: #fff; font: inherit; font-size: 16px; font-weight: 800; text-align: center; text-decoration: none; cursor: pointer; }
+.td-cta:hover { background: color-mix(in srgb, var(--orange-dark) 68%, #000); }
+.td-cta:disabled { background: #e4dccf; color: #6b6358; cursor: default; }
+.td-cta:focus-visible, .td-link:focus-visible, .td-skip:focus-visible, .ms-game:focus-visible { outline: 3px solid #2f7fd0; outline-offset: 2px; }
+.td-link { padding: 10px 0; color: var(--ink); font-size: 15px; font-weight: 650; text-underline-offset: 4px; }
+.td { padding-bottom: 72px; }
+.td-panel { padding: 28px 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+.td-panel h2 { margin: 0 0 6px; font-size: 22px; font-weight: 800; line-height: 1.3; }
+.td-panel > p { margin: 0 0 20px; max-width: 62ch; font-size: 15.5px; line-height: 1.55; color: #5f574d; }
+.td-skip { display: block; margin: 12px auto 0; padding: 10px 14px; border: 0; background: none; color: #6b6358; font: inherit; font-size: 14.5px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.td-count { font-size: 14px; font-weight: 700; color: #6b6358; }
+.td-word { text-align: center; } .td-word .example-row { text-align: left; }
+.td-hanzi { margin-top: 6px; font-size: clamp(52px, 11vw, 84px); font-weight: 700; line-height: 1.25; }
+.td-pinyin { font-size: 21px; font-weight: 600; color: color-mix(in srgb, var(--orange-dark) 82%, #000); } .td-vn { margin-top: 4px; font-size: 20px; font-weight: 650; text-wrap: balance; }
+.td-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 18px 0; } .td-tools .btn { display: inline-flex; align-items: center; gap: 6px; } .td-tools svg { width: 17px; height: 17px; }
+.td-row { display: flex; align-items: center; justify-content: space-between; gap: 14px 22px; margin-top: 20px; } .td-row.center { justify-content: flex-start; }
+.td-cover { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 13px; margin-bottom: 18px; }
+.td-week { margin-top: 26px; } .td-week h3 { margin: 0 0 12px; font-size: 17px; }
+.td-week ol { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin: 0; padding: 0; align-items: end; }
+.td-week li { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 13.5px; } .td-week i { width: 100%; max-width: 62px; border-radius: 7px 7px 3px 3px; background: color-mix(in srgb, var(--orange) 45%, #fff); }
+.td-week .now i { background: color-mix(in srgb, var(--orange-dark) 82%, #000); } .td-week .now span { font-weight: 800; } .td-week p { margin: 14px 0 0; font-size: 14.5px; color: var(--muted); }
+.ms-go { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.ms-game { display: inline-flex; align-items: center; gap: 10px; padding: 6px 16px 6px 6px; border: 1px solid var(--line); border-radius: 13px; background: var(--card); color: var(--ink); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.ms-game img { width: 64px; height: 40px; object-fit: cover; border-radius: 8px; } .ms-game:hover { background: var(--orange-light); } .ms-game:disabled { opacity: .5; cursor: default; }
+.ms-note { margin-top: -8px; }
+.gs-opts.four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1080px) { .td-steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .gs-opts.four { grid-template-columns: 1fr 1fr; }
+  .td-home { padding: 18px 16px; } .td-home-head h2 { font-size: 21px; } .td-home .td-cta { width: 100%; box-sizing: border-box; }
+  .td-steps { gap: 8px; margin: 14px 0; } .td-steps li { padding: 9px; gap: 8px; } .td-steps b { font-size: 13.5px; }
+  .td-panel { padding: 20px 16px; } .td-panel > .td-cta { width: 100%; box-sizing: border-box; }
+  .td-week ol { gap: 6px; }
+  .ms-go .td-cta { width: 100%; } .ms-game { flex: 1 1 100%; }
+}
+.btn[hidden] { display: none; }
+.vnote { margin-top: 3px; font-size: 13px; font-weight: 650; color: #b23a2c; }

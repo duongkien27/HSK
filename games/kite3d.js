@@ -497,7 +497,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       sh.say(q.word.hanzi);
       setCard(q.word.hanzi, q.word.pinyin || '', q.word.vn, ok ? 'yes' : 'miss');
       if (ok) {
-        right++; combo++; maxCombo = Math.max(maxCombo, combo);
+        sh.answered(q.word, true); right++; combo++; maxCombo = Math.max(maxCombo, combo);
         score += 100 + Math.round((left / q.time) * 100) + Math.min(combo - 1, 10) * 20;
         sh.setScore(score); sh.setCombo(combo);
         burst(kite.pos, CONFETTI, 70, 11);
@@ -507,7 +507,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
         else popup(pick(['中!', '好箭!', '神射!']), 'good');
         active.forEach((k) => { if (k !== kite) { k.state = 'out'; k.t = 0; } });
       } else {
-        lives--; combo = 0; missed.push(q.word);
+        lives--; combo = 0; missed.push(q.word); sh.answered(q.word, false);
         sh.setLives(lives); sh.setCombo(0);
         shake = reduce ? 0 : 0.35; sh.flash('#e2342b');
         sfx.play('hurt', { vol: 0.7 });

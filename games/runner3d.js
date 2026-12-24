@@ -288,7 +288,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       sh.markAnswers(q.answer, lane);
       gate.bays.forEach((b, i) => b.plaque.material.color.set(i === q.answer ? 0xb8ffb0 : 0x8a8a9a));
       if (ok) {
-        right++; combo++; maxCombo = Math.max(maxCombo, combo);
+        sh.answered(q.word, true); right++; combo++; maxCombo = Math.max(maxCombo, combo);
         const gain = 100 + Math.min(combo - 1, 10) * 20;
         score += gain;
         sh.setScore(score);
@@ -304,7 +304,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
         sh.setCombo(combo);
         if (right % 5 === 0) later(0.9, () => { sfx.season = (sfx.season + 1) % 4; sfx.play('gong'); });
       } else {
-        lives--; combo = 0; missed.push(q.word);
+        lives--; combo = 0; missed.push(q.word); sh.answered(q.word, false);
         sh.setLives(lives);
         sh.setCombo(0);
         shake = reduce ? 0 : 0.7; slow = 0.22; jumpT = -1;

@@ -302,6 +302,8 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
       ['3', '2', '1'].forEach((n, i) => sh.later(0.35 + i * 0.75, () => { sh.popup(n, 'cn'); sfx.play('count'); }));
       sh.later(2.6, go);
     },
+    // app (srs.js) nghe hai sự kiện này để ghi sổ từ hay sai và bài học hôm nay.
+    answered(word, ok) { window.dispatchEvent(new CustomEvent('hsk:word', { detail: { key: word.key, ok } })); },
     say(hanzi) { if (!sfx.muted) { speak(hanzi); sfx.duckFor(1.1); } },
     setLives(n) { $('.g3-lives').innerHTML = [0, 1, 2].map((i) => svg(HEART, i < n ? '' : 'off')).join(''); },
     setScore(v) {
@@ -346,6 +348,7 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
       return best;
     },
     results({ won, score, best, right, answered, maxCombo, missed }) {
+      window.dispatchEvent(new CustomEvent('hsk:game-end'));
       $('.g3-hud').hidden = true;
       const stars = won ? Math.max(1, 3 - missed.length) : 0;
       openPanel(`

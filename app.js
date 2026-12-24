@@ -101,13 +101,18 @@ function loadKnown() {
 }
 let knownMap = loadKnown();
 function isKnown(key) { return !!knownMap[key]; }
-function toggleKnown(key) {
-  const known = !knownMap[key];
+function setKnown(key, known) {
+  if (isKnown(key) === known) return;
   knownMap = loadKnown(); // tab khác hoặc lần đồng bộ vừa rồi có thể đã thêm từ
   if (known) knownMap[key] = true;
   else delete knownMap[key];
   localStorage.setItem(KNOWN_KEY, JSON.stringify(knownMap));
   paintLessonProgress();
+}
+function toggleKnown(key) {
+  const known = !isKnown(key);
+  setKnown(key, known);
+  srsStar(key, known);
 }
 // Dữ liệu từ đã thuộc đổi ở nơi khác (Firestore, tab khác, quay lại bằng nút Back).
 function refreshKnown() {
@@ -216,6 +221,9 @@ async function route() {
     renderVocabAll(main);
     return;
   }
+  if (parts[0] === 'today') { highlightNav('today'); renderToday(main); return; }
+  if (parts[0] === 'review') { highlightNav('review'); renderReview(main); return; }
+  if (parts[0] === 'mistakes') { highlightNav('mistakes'); renderMistakes(main); return; }
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
   if (parts[0] === 'mock-exam' && parts[1] === 'live') { renderMockExamLive(main); highlightNav('mock-exam'); return; }
   if (parts[0] === 'mock-exam') { renderMockExam(main); highlightNav('mock-exam'); return; }
@@ -240,7 +248,7 @@ function buildSidebar() {
       <span class="ltitle">${l.title_vn}</span>
     </a>
   `).join('');
-  const NAV_ICONS = { home: HOME_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG, games: GAME_ICON_SVG };
+  const NAV_ICONS = { home: HOME_ICON_SVG, today: TODAY_ICON_SVG, review: REVIEW_ICON_SVG, mistakes: MISTAKE_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG, games: GAME_ICON_SVG };
   document.querySelectorAll('.nav-item').forEach(el => {
     const r = el.getAttribute('data-route');
     if (r) el.setAttribute('data-nav', r);
@@ -462,6 +470,8 @@ function renderHome(main) {
   main.innerHTML = `
     <div class="main-inner level-home">
       ${homeSlidesHtml({ title: `Bài ${next.id}`, html: resume })}
+
+      ${homeTodayHtml()}
 
       <section class="level-prog" aria-label="Tiến độ ${APP_CONFIG.level}">
         <div class="level-prog-head"><p><strong id="homeKnownCount">${learned}</strong> / ${total} từ đã thuộc</p>
@@ -758,6 +768,7 @@ function vocabRowHtml(v, opts = {}) {
       <div class="vmid">
         <div class="vpinyin-row"><span class="vpinyin">${v.pinyin}</span>${v.pos ? `<span class="vpos" title="${v.pos}">${v.pos}</span>` : ''}</div>
         <div class="vvn">${v.vn}</div>
+        ${opts.note ? `<div class="vnote">${opts.note}</div>` : ''}
       </div>
       ${opts.showLesson ? `<div class="vlesson">Bài ${v.lessonId}</div>` : ''}
       <button class="vwrite" data-write="${encodeURIComponent(v.hanzi)}" data-pinyin="${encodeURIComponent(v.pinyin)}" data-vn="${encodeURIComponent(v.vn || '')}" title="Thứ tự viết nét chữ">${PENCIL_ICON_SVG}<span class="vwrite-text">Thứ tự viết nét chữ</span></button>
@@ -1010,6 +1021,7 @@ function renderQuizTab(el, lesson) {
         const picked = btn.getAttribute('data-key');
         const correct = picked === q.answer.key;
         if (correct) score++;
+        srsGrade(q.answer.key, correct);
         el.querySelectorAll('.quiz-option').forEach(b => {
           b.disabled = true;
           const k = b.getAttribute('data-key');
@@ -1324,7 +1336,7 @@ function renderDictationCheck(input, answer) {
     const cls = o.type === 'match' ? 'dict-correct' : o.type === 'extra' ? 'dict-extra' : 'dict-missing';
     return `<span class="${cls}">${escapeHtml(o.ch)}</span>`;
   }).join('');
-  return { allCorrect, html };
+  return { allCorrect, html, ops };
 }
 
 /* Bỏ dấu câu/khoảng trắng để so khớp nội dung giữa dòng thoại và dòng
@@ -1436,7 +1448,7 @@ function buildDictationBodyHtml(t, timestamps) {
 /* 1 <audio> dùng chung cho mọi câu trong thẻ bài khóa này - mỗi lần bấm
    nghe 1 câu khác phải gỡ listener timeupdate của câu trước, không thì
    nó vẫn áp mốc dừng cũ cho lần phát mới. */
-function wireDictationEvents(container, audioEl) {
+function wireDictationEvents(container, audioEl, onCheck) {
   if (!audioEl) return;
   function playSegment(start, end) {
     if (audioEl._dictationOnTime) {
@@ -1467,7 +1479,9 @@ function wireDictationEvents(container, audioEl) {
     function check() {
       const val = input.value.trim();
       if (!val) { input.focus(); return; }
-      const { allCorrect, html } = renderDictationCheck(val, answer);
+      const { allCorrect, html, ops } = renderDictationCheck(val, answer);
+      if (!line.dataset.checked) { line.dataset.checked = '1'; srsDictation(ops); } // sửa rồi kiểm tra lại thì không tính
+      if (onCheck) onCheck(line);
       result.innerHTML = `<div class="dictation-diff ${allCorrect ? 'dict-all-correct' : ''}">${html}</div>`;
     }
     line.querySelector('.dictation-check').addEventListener('click', check);
@@ -2051,7 +2065,7 @@ function renderGameSetup(main, id) {
         <div class="gs-body">
           <ul class="gs-how">${g.how.map(h => `<li>${h}</li>`).join('')}</ul>
           <fieldset><legend>Ôn từ nào?</legend>
-            <div class="gs-opts">${chips('scope', [['all', 'Tất cả', `${totalVocabCount()} từ`], ['unknown', 'Chưa thuộc', `${unknown} từ`], ['lesson', 'Theo bài', 'Chọn một bài']], pref.scope)}</div>
+            <div class="gs-opts four">${chips('scope', [['all', 'Tất cả', `${totalVocabCount()} từ`], ['unknown', 'Chưa thuộc', `${unknown} từ`], ['mistakes', 'Hay sai', `${mistakeKeys().length} từ`], ['lesson', 'Theo bài', 'Chọn một bài']], pref.scope)}</div>
             <select name="lesson" aria-label="Chọn bài">${LESSONS.map(l => `<option value="${l.id}" ${l.id === pref.lesson ? 'selected' : ''}>Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}</select>
           </fieldset>
           <fieldset><legend>Tốc độ <small>(thời gian cho mỗi từ)</small></legend>
@@ -2083,7 +2097,7 @@ function renderGameSetup(main, id) {
     try {
       if (opts.scope === 'lesson') await ensureLessonLoaded(lessonId);
       else await ensureAllLessonsLoaded();
-      const deck = ALL_VOCAB.filter(v => opts.scope === 'all' || (opts.scope === 'unknown' ? !isKnown(v.key) : v.lessonId === lessonId));
+      const deck = ALL_VOCAB.filter(v => opts.scope === 'all' || (opts.scope === 'unknown' ? !isKnown(v.key) : opts.scope === 'mistakes' ? srsGet(v.key).w > 0 : v.lessonId === lessonId));
       if (deck.length < g.minWords) { showError(`Phạm vi này chỉ còn ${deck.length} từ, cần ít nhất ${g.minWords} từ. Hãy chọn phạm vi khác.`); return; }
       await startGame(g, deck, opts);
     } catch (err) {
@@ -2112,7 +2126,7 @@ async function startGame(g, deck, opts) {
     diff: opts.diff,
     pinyin: opts.pinyin,
     speak,
-    onExit: () => { location.hash = '#/games'; },
+    onExit: opts.exit || (() => { location.hash = '#/games'; }),
   });
 }
 
@@ -2121,6 +2135,7 @@ let fcDeck = [];
 let fcIndex = 0;
 let fcMode = 'hanzi'; // front shown
 let fcScope = 'all';
+let fcRun = null; // phiên ôn theo lịch (srs.js); null là flashcard tự chọn
 
 function renderFlashcardSetup(main) {
   main.innerHTML = `
@@ -2131,6 +2146,7 @@ function renderFlashcardSetup(main) {
         <select id="fcScope">
           <option value="all">Toàn bộ ${LESSONS.length} bài (${totalVocabCount()} từ)</option>
           <option value="unknown">Chỉ từ chưa thuộc (${totalVocabCount() - knownCount()} từ)</option>
+          <option value="mistakes">Từ hay sai (${mistakeKeys().length} từ)</option>
           ${LESSONS.map(l => `<option value="lesson-${l.id}">Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}
         </select>
 
@@ -2160,7 +2176,7 @@ function renderFlashcardSetup(main) {
     btn.disabled = true;
     btn.textContent = 'Đang tải…';
     try {
-      if (scope === 'all' || scope === 'unknown') await ensureAllLessonsLoaded();
+      if (!scope.startsWith('lesson-')) await ensureAllLessonsLoaded();
       else await ensureLessonLoaded(parseInt(scope.replace('lesson-', ''), 10));
     } finally {
       btn.disabled = false;
@@ -2169,8 +2185,9 @@ function renderFlashcardSetup(main) {
     let deck;
     if (scope === 'all') deck = ALL_VOCAB.slice();
     else if (scope === 'unknown') deck = ALL_VOCAB.filter(v => !isKnown(v.key));
+    else if (scope === 'mistakes') deck = ALL_VOCAB.filter(v => srsGet(v.key).w > 0);
     else { const lid = parseInt(scope.replace('lesson-', ''), 10); deck = ALL_VOCAB.filter(v => v.lessonId === lid); }
-    if (!deck.length) { alert('Không có từ nào trong phạm vi này (có thể bạn đã thuộc hết!).'); return; }
+    if (!deck.length) { alert('Không có từ nào trong phạm vi này.'); return; }
     shuffle(deck);
     fcScope = scope;
     fcDeck = deck;
@@ -2201,6 +2218,10 @@ function unlockBodyScroll() {
 }
 
 function openFlashcardModal() {
+  const [no, yes] = fcRun ? ['Quên', 'Nhớ'] : ['Chưa thuộc', 'Đã thuộc'];
+  document.getElementById('fcWrong').textContent = document.getElementById('fcSwipeNo').textContent = `✗ ${no}`;
+  document.getElementById('fcCorrect').textContent = document.getElementById('fcSwipeYes').textContent = `✓ ${yes}`;
+  document.getElementById('fcPrev').hidden = !!fcRun;
   document.getElementById('flashcardModal').classList.add('show');
   lockBodyScroll();
   showFlashcard();
@@ -2208,6 +2229,9 @@ function openFlashcardModal() {
 function closeFlashcardModal() {
   document.getElementById('flashcardModal').classList.remove('show');
   unlockBodyScroll();
+  const run = fcRun;
+  fcRun = null;
+  if (run) run.done(run.passed.size === run.total);
 }
 
 function showFlashcard() {
@@ -2228,13 +2252,18 @@ function showFlashcard() {
   updateFcStats();
   const curCardForLesson = fcIndex < fcDeck.length ? fcDeck[fcIndex] : fcDeck[fcDeck.length - 1];
   const curLessonId = curCardForLesson ? curCardForLesson.lessonId : null;
-  document.getElementById('fcLessonLabel').textContent = curLessonId != null ? fcLessonLabel(curLessonId) : '';
+  document.getElementById('fcLessonLabel').textContent = fcRun ? fcRun.title : curLessonId != null ? fcLessonLabel(curLessonId) : '';
   const controls = document.querySelector('.flashcard-controls');
   if (fcIndex >= fcDeck.length) {
     const known = fcDeck.filter(v => isKnown(v.key)).length;
     const unknownCnt = fcDeck.length - known;
     const next = fcNextLessonTarget();
-    document.getElementById('fcFront').innerHTML = `
+    document.getElementById('fcFront').innerHTML = fcRun ? `
+      <div class="fc-complete">
+        <div style="font-size:20px;">Xong ${fcRun.total} từ!</div>
+        <div class="fc-hint">${fcRun.first === fcRun.total ? 'Bạn nhớ ngay tất cả.' : `Nhớ ngay ${fcRun.first} từ, ${fcRun.total - fcRun.first} từ phải nhắc lại.`}</div>
+        <div class="fc-complete-actions"><button class="btn btn-primary" id="fcRunDone">Xong</button></div>
+      </div>` : `
       <div class="fc-complete">
         <div style="font-size:20px; display:flex; align-items:center; justify-content:center; gap:8px;">Hoàn thành!</div>
         <div class="fc-hint">Bạn đã ôn qua ${fcDeck.length} thẻ.</div>
@@ -2249,9 +2278,10 @@ function showFlashcard() {
         </div>
       </div>`;
     document.getElementById('fcBack').innerHTML = '';
-    progress.textContent = `${fcDeck.length} / ${fcDeck.length}`;
+    progress.textContent = fcRun ? `${fcRun.total} / ${fcRun.total}` : `${fcDeck.length} / ${fcDeck.length}`;
     document.getElementById('fcAnswers').style.visibility = 'hidden';
     if (controls) controls.style.display = 'none';
+    if (fcRun) { document.getElementById('fcRunDone').addEventListener('click', closeFlashcardModal); return; }
     document.getElementById('fcRestartBtn').addEventListener('click', fcRestart);
     document.getElementById('fcNextLessonBtn').addEventListener('click', fcGoNext);
     return;
@@ -2277,9 +2307,9 @@ function showFlashcard() {
 }
 
 function updateFcStats() {
-  const known = fcDeck.filter(v => isKnown(v.key)).length;
+  const known = fcRun ? fcRun.passed.size : fcDeck.filter(v => isKnown(v.key)).length;
   document.getElementById('fcStats').innerHTML =
-    `<span class="fc-known">${known}</span><span class="fc-unknown">${fcDeck.length - known}</span>`;
+    `<span class="fc-known">${known}</span><span class="fc-unknown">${(fcRun ? fcRun.total : fcDeck.length) - known}</span>`;
 }
 
 function fcPrev() {
@@ -2290,9 +2320,16 @@ function fcPrev() {
 
 function fcNext(correct) {
   const v = fcDeck[fcIndex];
-  if (v) {
-    if (correct && !isKnown(v.key)) toggleKnown(v.key);
-    if (!correct && isKnown(v.key)) toggleKnown(v.key);
+  if (v && fcRun) {
+    const first = !fcRun.seen.has(v.key);
+    fcRun.seen.add(v.key);
+    if (correct) { fcRun.passed.add(v.key); if (first) fcRun.first++; }
+    else fcDeck.push(v);
+    fcRun.grade(v, correct, first);
+  } else if (v) {
+    // Từ chưa từng học mà bấm "Chưa thuộc" thì không phải là quên.
+    if (correct || srsGet(v.key).d > 0) srsGrade(v.key, correct, { strong: true });
+    setKnown(v.key, correct);
   }
   fcIndex++;
   showFlashcard();
@@ -2979,5 +3016,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   knownMap = loadKnown();
 
   buildSidebar();
+  reloadSrs();
   route();
 });

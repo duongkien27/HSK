@@ -52,6 +52,11 @@
 
    6) gameBest: điểm cao từng trò chơi — lấy số lớn nhất.
 
+   7) srs (lịch ôn + sổ từ hay sai, xem srs.js): từng từ một field path riêng
+      như known; giá trị là chuỗi "bậc,ngày,lúc,sai", hai bên khác nhau thì lấy
+      bản có "lúc" lớn hơn. today (bài học hôm nay): ngày mới hơn thắng, cùng
+      ngày thì gộp các phần đã làm.
+
    KHÔNG BAO GIỜ đẩy lên khi chưa đọc xong cloud của đúng tài khoản này (xem
    syncedUid): dữ liệu trên máy lúc đó có thể cũ hoặc là của người khác. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -91,7 +96,9 @@ const STUDY_TIME_KEY = "hsk_study_time_v1";
 const EXAM_GOAL_KEY = "hsk_exam_goal_v1";
 const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
 const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_best_v1"];
-const SYNCED_DATA_KEYS = [...KNOWN_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
+const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
+const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
+const SYNCED_DATA_KEYS = [...KNOWN_KEYS, ...SRS_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
 // Trạng thái từng-từ (theo từng KNOWN_KEYS) mà thiết bị này biết chắc đã
 // khớp với Firestore tính đến lần đồng bộ (pull hoặc push) gần nhất. Dùng để
@@ -120,6 +127,7 @@ const STUDY_TIME_SYNCED_KEY = "hsk_study_time_synced_v1";
 const SYNCED_FOR_UID_KEY = "hsk_synced_for_uid_v1";
 const PUSH_DELAY_MS = 1500;
 const STUDY_PUSH_DELAY_MS = 60000; // nhịp đếm giờ học 15s/lần: gom lại cho đỡ tốn lượt ghi
+const SRS_PUSH_DELAY_MS = 10000; // lật thẻ liên tục: gom nhiều từ vào một lượt ghi
 const RESYNC_AFTER_MS = 30000; // quay lại trang sau chừng này thì đọc lại cloud
 const RETRY_MS = 15000;
 
@@ -162,6 +170,8 @@ function collectLocalData() {
     examGoal: readLocal(EXAM_GOAL_KEY),
     mockExamResults: readLocal(MOCK_EXAM_RESULTS_KEY) || [],
     gameBest: Object.fromEntries(GAME_BEST_KEYS.map((k) => [k, Number(readLocal(k)) || 0])),
+    srs: Object.fromEntries(SRS_KEYS.map((k) => [k, readLocal(k) || {}])),
+    today: Object.fromEntries(TODAY_KEYS.map((k) => [k, readLocal(k)])),
   };
 }
 
@@ -181,6 +191,23 @@ function computeKnownWordDelta(currentMap, baselineMap) {
 
 function readKnownSynced() { return readLocal(KNOWN_SYNCED_KEY) || {}; }
 function writeKnownSynced(map) { writeLocal(KNOWN_SYNCED_KEY, map); }
+
+// ---------- (7) Lịch ôn và bài học hôm nay ----------
+const srsTime = (v) => (v ? Number(v.split(",")[2]) || 0 : -1);
+// Các từ mà bản "mine" mới hơn bản "theirs".
+function newerSrs(mine, theirs) {
+  const out = {};
+  Object.keys(mine || {}).forEach((w) => { if (srsTime(mine[w]) > srsTime((theirs || {})[w])) out[w] = mine[w]; });
+  return out;
+}
+function mergeToday(mine, cloud) {
+  if (!mine || !cloud) return mine || cloud || null;
+  if (mine.d !== cloud.d) return mine.d > cloud.d ? mine : cloud;
+  const done = Object.assign({}, cloud.done);
+  // 1 = đã làm, 2 = bỏ qua: máy nào đã làm thật thì tính là đã làm.
+  Object.keys(mine.done || {}).forEach((s) => { done[s] = done[s] ? Math.min(done[s], mine.done[s]) : mine.done[s]; });
+  return Object.assign({}, mine, cloud, { done });
+}
 
 // ---------- (2) Thời gian học: mỗi máy một ô ----------
 // Luôn làm tròn số nguyên (giây) — study-stats.js đã tự làm tròn khi ghi local,
@@ -388,6 +415,25 @@ function buildPush() {
     });
   });
 
+  // (7) Lịch ôn và bài học hôm nay.
+  const rememberIn = (field, k, value) => commits.push(() => {
+    const snap = readOtherSynced();
+    snap[field] = Object.assign({}, snap[field], { [k]: typeof value === "function" ? value((snap[field] || {})[k]) : value });
+    writeOtherSynced(snap);
+  });
+  SRS_KEYS.forEach((k) => {
+    const changed = newerSrs(local.srs[k], (synced.srs || {})[k]);
+    if (!Object.keys(changed).length) return;
+    Object.keys(changed).forEach((w) => { payload[`srs.${k}.${w}`] = changed[w]; });
+    rememberIn("srs", k, (old) => Object.assign({}, old, changed));
+  });
+  TODAY_KEYS.forEach((k) => {
+    const base = (synced.today || {})[k] || null, value = mergeToday(local.today[k], base);
+    if (stableStringify(value) === stableStringify(base)) return;
+    payload[`today.${k}`] = value;
+    rememberIn("today", k, value);
+  });
+
   if (!Object.keys(payload).length) return null;
   payload.updatedAt = Date.now();
   return { payload, commit: () => commits.forEach((f) => f()) };
@@ -457,7 +503,7 @@ function resync(force) {
   Storage.prototype[name] = function (key, ...rest) {
     native.call(this, key, ...rest);
     if (this !== window.localStorage || applyingFromCloud || !currentUser || !SYNCED_DATA_KEYS.includes(key)) return;
-    scheduleCloudPush(key === STUDY_TIME_KEY ? STUDY_PUSH_DELAY_MS : PUSH_DELAY_MS);
+    scheduleCloudPush(key === STUDY_TIME_KEY ? STUDY_PUSH_DELAY_MS : SRS_KEYS.includes(key) ? SRS_PUSH_DELAY_MS : PUSH_DELAY_MS);
   };
 });
 
@@ -613,12 +659,27 @@ async function runSync(uid) {
       else removeLocal(k);
     });
 
+    // (7) Lịch ôn và bài học hôm nay.
+    const cloudSrs = cloud.srs || {}, cloudToday = cloud.today || {};
+    SRS_KEYS.forEach((k) => {
+      const map = Object.assign({}, cloudSrs[k], fresh ? {} : newerSrs(before.srs[k], cloudSrs[k]));
+      if (Object.keys(map).length) writeLocal(k, map);
+      else removeLocal(k);
+    });
+    TODAY_KEYS.forEach((k) => {
+      const value = mergeToday(fresh ? null : before.today[k], cloudToday[k]);
+      if (value) writeLocal(k, value);
+      else removeLocal(k);
+    });
+
     // Ghi đúng những gì cloud ĐANG có; phần khác biệt sẽ do buildPush() gửi.
     writeOtherSynced({
       streak: cloud.streak || null,
       examGoal: goalPending ? oldSynced.examGoal : cloud.examGoal || null,
       mockExamResults: cloudMock,
       gameBest: cloudBest,
+      srs: cloudSrs,
+      today: cloudToday,
     });
     localStorage.setItem(SYNCED_FOR_UID_KEY, uid);
   } finally {

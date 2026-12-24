@@ -466,7 +466,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       explain(ok);
       if (!pinyin) sh.say(q.word.hanzi);
       if (ok) {
-        right++; combo++; maxCombo = Math.max(maxCombo, combo);
+        sh.answered(q.word, true); right++; combo++; maxCombo = Math.max(maxCombo, combo);
         // Trả lời càng sớm càng nhiều điểm.
         score += 100 + Math.round((1 - fallT / duration) * 100) + Math.min(combo - 1, 10) * 20;
         sh.setScore(score); sh.setCombo(combo);
@@ -476,7 +476,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
         sfx.play('right', { step: Math.min(combo - 1, 5) }); sfx.play('coin', { vol: 0.6 }); sfx.play('float');
         if (combo % 5 === 0) { popup(`<small>连击</small>×${combo}`, 'good'); [0.1, 0.4, 0.7].forEach(firework); }
       } else {
-        lives--; combo = 0; missed.push(q.word);
+        lives--; combo = 0; missed.push(q.word); sh.answered(q.word, false);
         sh.setLives(lives); sh.setCombo(0);
         shake = reduce ? 0 : 0.3;
         sh.flash('#e2342b');
