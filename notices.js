@@ -135,6 +135,7 @@
     head.lastChild.setAttribute("aria-label", "Đóng");
     if (mode === "send") { drawSend(admin); return; }
 
+    if (window.HSKReminder) body.appendChild(window.HSKReminder.section());
     var all = fromAdmin(), todo = reminders(), day = today(), isToday = function (n) { return dayOf(n.at) >= day; };
     var fresh = all.filter(isToday).map(function (n) { return ownRow(n, n.at > since.t); }).concat(todo.map(function (n) { return ownRow(n, since.d < day); }));
     section("Hôm nay", fresh);
@@ -148,7 +149,6 @@
       });
       body.appendChild(clear);
     }
-    if (window.HSKReminder) body.appendChild(window.HSKReminder.section());
     markSeen();
   }
 

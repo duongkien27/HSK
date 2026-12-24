@@ -1887,7 +1887,7 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 
 /* Bảng thông báo: tin của admin tiêu đề đỏ; phần bật nhắc học (reminder.js) */
 .notice.from-admin strong { color: #c8202b; }
-.remind { margin: 12px 0 0; padding: 14px 12px 4px; border-top: 1px solid var(--line); }
+.remind { margin: 0 0 14px; padding: 4px 8px 16px; border-bottom: 1px solid var(--line); }
 .remind-head { display: flex; align-items: center; gap: 14px; } .remind-head > div { flex: 1; min-width: 0; }
 .remind strong { font-size: 15px; } .remind-head p { margin: 2px 0 0; font-size: 14px; line-height: 1.5; color: #5f574d; }
 .remind .btn { flex: none; }
