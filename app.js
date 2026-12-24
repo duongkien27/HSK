@@ -429,7 +429,7 @@ function nextLesson(known) {
 const levelDir = () => location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p));
 // Ảnh bìa từng bài = tranh trong sách của bài khóa có câu tiêu đề (số thứ tự bài khóa, từ 1).
 // Bài khóa đó không có tranh thì lấy tranh gần nội dung tiêu đề nhất trong cùng bài.
-const LESSON_COVERS = { hsk1: '131311332222313', hsk2: '413212132231321', hsk3: '121224242322212312', hsk4: '3331214241', 'hsk4-2': '4342113121' };
+const LESSON_COVERS = { hsk1: '131311332222313', hsk2: '413212132231321', hsk3: '121224242322212312', hsk4: '3331214211', 'hsk4-2': '4342113121' };
 const lessonCover = (l) => textImageSrc(l, (LESSON_COVERS[levelDir()][LESSONS.indexOf(l)] || 1) - 1);
 // Ảnh có vật chính nằm thấp: dời khung cắt xuống.
 const coverPos = (l) => { const y = { 'hsk2/9': 74, 'hsk3/8': 72 }[`${levelDir()}/${l.id}`]; return y ? ` style="object-position:50% ${y}%"` : ''; };
