@@ -2045,7 +2045,8 @@ body:is(:has(.app), .profile-page) .feedback-panel { bottom: 18px; max-height: c
   .sidebar { bottom: var(--tabbar); } .sidebar-backdrop.show { bottom: var(--tabbar); }
   .main { --pb: 28px; }
   .back-to-top { bottom: calc(var(--tabbar) + 14px); }
-  body:is(:has(.app), .profile-page, .has-tabbar) .feedback-panel { bottom: calc(var(--tabbar) + 10px); }
+  body:not(:has(.tabbar)) { --tabbar: env(safe-area-inset-bottom, 0px); } /* trang chọn cấp */
+  .feedback-panel, body:is(:has(.app), .profile-page) .feedback-panel { bottom: calc(var(--tabbar) + 10px); }
   body.mock-exam-live-page .tabbar { display: none; }
 }
 @media (max-width: 560px) {

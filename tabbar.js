@@ -1,5 +1,5 @@
 /* Thanh điều hướng dưới cùng trên điện thoại và máy tính bảng nhỏ (ẩn hiện bằng CSS, cùng mốc 860px với menu ☰).
-   Trang của từng cấp: thanh nằm trong .app nên không che nội dung. Các trang ngoài: dính đáy màn hình, trỏ vào cấp đang học.
+   Trang của từng cấp: thanh nằm trong .app nên không che nội dung. Trang cá nhân, xếp hạng: dính đáy màn hình, trỏ vào cấp đang học.
    Cũng cho home.js hỏi HSKLevel.current(). Khách bấm vào mục cần đăng nhập thì auth-gate.js chặn như mọi liên kết khác. */
 (function () {
   var LEVELS = [["hsk1", "hsk1"], ["hsk2", "hsk2"], ["hsk3", "hsk3"], ["hsk4", "hsk4"], ["hsk4-2", "hsk4b"]]; // thư mục, tiền tố khóa lưu
@@ -28,6 +28,8 @@
   var here = (location.pathname.match(/\/(hsk1|hsk2|hsk3|hsk4-2|hsk4)\//) || [])[1];
   var page = (location.pathname.match(/([^/]*)$/) || [])[1].replace(/\.html$/, "") || "index";
 
+  if (page === "index" && !here) return; // trang chọn cấp không có thanh này
+
   function build() {
     var app = document.querySelector(".app"), bar = document.createElement("nav");
     bar.className = "tabbar" + (app ? "" : " tabbar-fixed");
@@ -43,7 +45,7 @@
     function links() {
       var from = (location.search.match(/[?&]from=(hsk[1-4](?:-2)?)(?:&|$)/) || [])[1];
       var base = here ? "" : (from || current() || "hsk1") + "/index.html";
-      tab("home").setAttribute("href", here ? "#/home" : page === "index" ? "index.html" : base);
+      tab("home").setAttribute("href", here ? "#/home" : base);
       tab("today").setAttribute("href", base + "#/today");
       tab("games").setAttribute("href", base + "#/games");
       if (!here) tab("lessons").setAttribute("href", base + "#/continue");
@@ -51,7 +53,7 @@
     }
     function mark() {
       var r = (location.hash.match(/^#\/([^/]*)/) || [])[1] || "home";
-      var on = here ? { home: "home", today: "today", lesson: "lessons", games: "games" }[r] : { index: "home", profile: "me" }[page];
+      var on = here ? { home: "home", today: "today", lesson: "lessons", games: "games" }[r] : { profile: "me" }[page];
       bar.querySelectorAll("[data-tab]").forEach(function (b) { if (b.dataset.tab === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     }
     links(); mark();
