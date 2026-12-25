@@ -267,12 +267,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       sh.say(q.word.hanzi);
     }
 
-    const label = document.createElement('div'); label.className = 'g3-scene'; $('.g3-hud').append(label);
-    function showScene() {
-      const [cn, py, vn] = sceneName(sceneAt(stage)); label.innerHTML = `<b>${cn}</b><i>${py}</i><span>${vn}</span>`;
-      label.getAnimations().forEach((a) => a.cancel());
-      label.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none', offset: 0.12 }, { opacity: 1, transform: 'none', offset: 0.8 }, { opacity: 0, transform: 'translateY(-8px)' }], { duration: 2800, easing: 'ease-out', fill: 'backwards' });
-    }
+    const showScene = () => sh.place(...sceneName(sceneAt(stage)));
 
     function burst(x, y, z, colors, n, power) {
       for (let i = 0; i < n; i++) {

@@ -1,8 +1,9 @@
-/* Rơi chữ — "Đèn trời" (Three.js/WebGL). Chữ Hán nằm trên đèn Khổng Minh đang
-   rơi xuống mặt hồ; chọn đúng nghĩa thì đèn bừng sáng bay lên trời, sai hoặc
+/* Rơi chữ — "Đèn trời" (Three.js/WebGL). Bối cảnh: phố cổ Hội An về đêm, bên sông Hoài.
+   Chữ Hán nằm trên đèn Khổng Minh đang rơi xuống mặt sông; chọn đúng nghĩa thì đèn bừng sáng bay lên trời, sai hoặc
    chậm thì đèn rơi xuống nước và tắt. Đèn đã cứu ở lại trên trời làm tiến độ. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
+import { hoian, toGroup } from './vietnam.js';
 import { Particles, canvasTexture, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
 
 const RUN_LENGTH = 20;
@@ -105,10 +106,11 @@ class Lantern {
   }
 }
 
-/* ---------- Khung cảnh hồ đêm ---------- */
+/* ---------- Phố cổ Hội An bên sông Hoài ---------- */
 class Lake {
   constructor(scene, models) {
     this.scene = scene;
+    this.glow = canvasTexture(64, 64, (c) => { const g = c.createRadialGradient(32, 32, 1, 32, 32, 32); [[0, 'rgba(255,255,255,1)'], [0.25, 'rgba(255,255,255,.45)'], [1, 'rgba(255,255,255,0)']].forEach(([o, k]) => g.addColorStop(o, k)); c.fillStyle = g; c.fillRect(0, 0, 64, 64); });
     this.ripples = Array.from({ length: 6 }, () => new T.Vector3(0, 0, -99));
     this.nextRipple = 0;
     scene.fog = new T.Fog(0x4a3f7c, 40, 150);
@@ -125,7 +127,7 @@ class Lake {
     mirrored.scale.y = -1;
     scene.add(mirrored);
     this.buildWater();
-    this.buildLotus();
+    this.buildFlowerLamps();
     this.buildFireflies();
   }
   buildSky() {
@@ -161,53 +163,39 @@ class Lake {
       m.position.z = z; g.add(m);
     });
 
-    const roof = lambert(0x2c6a78, { flatShading: true, side: T.DoubleSide }), wall = lambert(0x8e2f35, { side: T.DoubleSide }), stone = lambert(0x6d6a8d, { flatShading: true, side: T.DoubleSide });
-    const lit = new T.MeshBasicMaterial({ color: 0xffc766, side: T.DoubleSide }), gold = lambert(0xe9b24a, { side: T.DoubleSide });
-    const add = (geo, mat, x, y, z, parent) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, z); parent.add(m); return m; };
-
-    const pagoda = new T.Group();
-    add(new T.CylinderGeometry(3.5, 4.4, 0.9, 10), stone, 0, 0.2, 0, pagoda);
-    for (let i = 0; i < 5; i++) {
-      const r = 1.75 - i * 0.24, y = 0.65 + i * 1.95;
-      add(new T.CylinderGeometry(r, r, 1.35, 8), wall, 0, y + 0.67, 0, pagoda);
-      for (let k = 0; k < 8; k++) {
-        const a = (k + 0.5) * Math.PI / 4, w = add(new T.PlaneGeometry(r * 0.42, 0.72), lit, Math.sin(a) * (r * 0.94), y + 0.7, Math.cos(a) * (r * 0.94), pagoda);
-        w.rotation.y = a;
-      }
-      // Mái cong: 8 góc được nhấc lên.
-      const rg = new T.CylinderGeometry(r * 0.7, r + 0.95, 0.62, 32, 3, true), p = rg.attributes.position;
-      for (let v = 0; v < p.count; v++) {
-        const x = p.getX(v), z = p.getZ(v), d = Math.hypot(x, z), out = Math.max(0, (d - r * 0.9) / 0.95), corner = Math.pow(Math.abs(Math.cos(Math.atan2(x, z) * 4)), 6);
-        p.setY(v, p.getY(v) + out * out * (0.12 + corner * 0.42));
-      }
-      rg.computeVertexNormals();
-      add(rg, roof, 0, y + 1.62, 0, pagoda);
-      add(new T.CylinderGeometry(r * 0.72, r * 0.72, 0.1, 8), gold, 0, y + 1.94, 0, pagoda);
+    const V = hoian(), add = (parts, x, y, z, ry = 0) => { const o = toGroup(parts); o.position.set(x, y, z); o.rotation.y = ry; g.add(o); return o; };
+    const solid = (geo, mat, x, y, z) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, z); g.add(m); return m; };
+    // Dãy nhà cổ trên bờ kè
+    const HZ = -30;
+    solid(new T.BoxGeometry(150, 1.3, 14), V.M.stone, 0, 0.2, HZ - 1.5);
+    solid(new T.BoxGeometry(150, 0.18, 0.5), V.M.cream, 0, 0.9, HZ + 5.4);
+    add(V.row(-48, 48, 1.22), 0, 0.85, HZ);
+    const lamps = V.lamps.splice(0).map(([x, y, z, c]) => [x, y + 0.85, z + HZ, c]);
+    // Cây cau và tán cây sau dãy nhà
+    [[-33, 1.5], [-21, 1.2], [-8.6, 1.35], [-5.4, 1.12], [8.8, 1.4], [18, 1.2], [29, 1.45]].forEach(([x, k], i) => { add(V.palm(8), x, 0.6, HZ - 5 - (i % 2), i).scale.setScalar(k); });
+    const leafs = [lambert(0x2f6f75, { flatShading: true, side: T.DoubleSide }), lambert(0x285a6b, { flatShading: true, side: T.DoubleSide })], bark = lambert(0x4a3550, { side: T.DoubleSide });
+    for (let i = 0; i < 16; i++) {
+      const t = models[i % 2 ? 'tree_oak' : 'tree_fat'].scene.clone(true);
+      t.traverse((o) => { if (o.isMesh) { const hsl = o.material.color.getHSL({}); o.material = hsl.h > 0.3 && hsl.h < 0.56 ? leafs[i % 2] : bark; } });
+      t.position.set(-46 + i * 6.1 + rand(-1, 1), 0.6, HZ - 7); t.scale.setScalar(rand(4.6, 6.4)); t.rotation.y = rand(0, 6); g.add(t);
     }
-    add(new T.ConeGeometry(0.16, 1.7, 8), gold, 0, 11.2, 0, pagoda);
-    pagoda.position.set(9.5, 0, -40); pagoda.scale.setScalar(1.05);
-    this.pagoda = pagoda; g.add(pagoda);
-
-    // Cầu vòm đá.
-    const bridge = new T.Group();
-    const arch = new T.Shape();
-    arch.moveTo(-6, 0); arch.quadraticCurveTo(0, 5.2, 6, 0); arch.lineTo(3.1, 0); arch.absarc(0, 0, 1.9, 0, Math.PI, false); arch.lineTo(-6, 0);
-    add(new T.ExtrudeGeometry(arch, { depth: 1.8, bevelEnabled: false, curveSegments: 20 }), stone, 0, 0, 0, bridge);
-    for (let i = -5; i <= 5; i++) { const u = i / 6, y = 2.6 * (1 - u * u); add(new T.BoxGeometry(0.16, 0.75, 0.16), stone, i, y + 0.35, 1.75, bridge); }
-    bridge.position.set(-13, 0, -44); this.bridge = bridge; g.add(bridge);
-
-    const leafs = [lambert(0x2f6f75, { flatShading: true, side: T.DoubleSide }), lambert(0xc06a92, { flatShading: true, side: T.DoubleSide }), lambert(0x285a6b, { flatShading: true, side: T.DoubleSide })];
-    const bark = lambert(0x4a3550, { side: T.DoubleSide });
-    const tree = (name, x, z, s, leaf) => {
-      const t = models[name].scene.clone(true);
-      t.traverse((o) => { if (o.isMesh) { const hsl = o.material.color.getHSL({}); o.material = hsl.h > 0.3 && hsl.h < 0.56 ? leaf : bark; } });
-      t.position.set(x, 0.1, z); t.scale.setScalar(s); t.rotation.y = rand(0, 6); g.add(t);
-    };
-    const isle = (x, z, r) => { const m = add(new T.SphereGeometry(r, 20, 8, 0, 6.3, 0, 1.4), lambert(0x355a62, { side: T.DoubleSide }), x, -0.12, z, g); m.scale.y = 0.13; };
-    [[-19, -40, 7], [5.2, -41, 4], [14.5, -39, 5], [24, -46, 9], [-30, -50, 11]].forEach(([x, z, r]) => {
-      isle(x, z, r);
-      for (let i = 0; i < Math.round(r * 1.1); i++) { const a = rand(0, 6.28), d = Math.sqrt(Math.random()) * r * 0.75; tree(pick(['tree_oak', 'tree_fat', 'tree_pine', 'tree_pine_tall']), x + Math.cos(a) * d, z + Math.sin(a) * d * 0.6, rand(2, 3.6), pick(leafs)); }
-    });
+    // Dây đèn lồng dọc bờ sông
+    for (let i = -5; i < 5; i++) {
+      const x = i * 7.6 + 1.2, z = HZ + 5.2;
+      solid(new T.CylinderGeometry(0.07, 0.09, 4.6, 6), V.M.wood, x, 3.1, z);
+      add(V.garland([x, 5.3, z], [x + 7.6, 5.3, z], 6, 0.75, 0.27), 0, 0, 0);
+    }
+    lamps.push(...V.lamps.splice(0));
+    // Chùa Cầu
+    this.bridge = add(V.bridge(), 5, 0, -21.5, -0.3); this.bridge.scale.setScalar(0.84);
+    // Thuyền đậu bến
+    [[-6.2, -20, 0.5, 1], [-16, -19, -0.3, 1.1], [19, -17, 0.25, 1.2]].forEach(([x, z, r, k]) => { const b = buildBoat(); b.position.set(x, 0.1, z); b.rotation.y = r; b.scale.setScalar(k); g.add(b); });
+    // Quầng sáng của đèn
+    const geo = new T.BufferGeometry(), col = new T.Color();
+    geo.setAttribute('position', new T.Float32BufferAttribute(lamps.flatMap((l) => l.slice(0, 3)), 3));
+    geo.setAttribute('color', new T.Float32BufferAttribute(lamps.flatMap((l) => { col.set(l[3]).lerp(new T.Color(0xffa04a), 0.45); return [col.r, col.g, col.b]; }), 3));
+    const halo = new T.Points(geo, new T.PointsMaterial({ size: 2.3, map: this.glow, vertexColors: true, transparent: true, opacity: 0.5, depthWrite: false, blending: T.AdditiveBlending }));
+    halo.frustumCulled = false; g.add(halo);
   }
   buildWater() {
     this.waterMat = new T.ShaderMaterial({
@@ -243,31 +231,36 @@ class Lake {
   }
   place(obj, x) { obj.position.x = x; this.mirrored.children[this.world.children.indexOf(obj)].position.x = x; }
   ripple(x, z, t) { this.ripples[this.nextRipple].set(x, z, t); this.nextRipple = (this.nextRipple + 1) % this.ripples.length; }
-  buildLotus() {
-    this.lotus = new T.Group();
-    const pad = new T.CircleGeometry(0.55, 20, 0.25, 5.8); pad.rotateX(-Math.PI / 2);
-    const padM = lambert(0x2f8a68, { side: T.DoubleSide }), petal = new T.SphereGeometry(0.2, 8, 6);
-    petal.scale(0.5, 1.15, 0.22); petal.translate(0, 0.2, 0);
-    const pink = [lambert(0xff9fc0, { emissive: 0x4a1830 }), lambert(0xffc9da, { emissive: 0x40202a })];
-    const flower = (x, z, s) => {
-      const f = new T.Group();
-      [[8, 0.95, 0], [6, 0.5, 1]].forEach(([n, tilt, k]) => { for (let i = 0; i < n; i++) { const h = new T.Group(); h.rotation.y = (i / n) * 6.283 + k; const p = new T.Mesh(petal, pink[k]); p.rotation.x = tilt; h.add(p); f.add(h); } });
-      const core = new T.Mesh(new T.SphereGeometry(0.07, 8, 6), lambert(0xffd34d, { emissive: 0x6a4500 })); core.position.y = 0.14; f.add(core);
-      f.position.set(x, 0.05, z); f.scale.setScalar(s); this.lotus.add(f);
-    };
-    this.lotusSpots = [[-3.4, 4.2], [-4.6, 2.4], [3.5, 4.4], [4.6, 2.2], [2.9, 6.2], [-2.6, 6.4], [5.6, 4.6], [-6, 4.8], [7.6, 1.8], [-8, 1.4], [6.4, -3], [-9.5, -4]];
-    this.lotusSpots.forEach(([x, z], k) => {
-      for (let i = 0; i < 4; i++) { const m = new T.Mesh(pad, padM); m.position.set(x + rand(-1, 1), 0.03 + i * 0.004, z + rand(-0.7, 0.7)); m.rotation.y = rand(0, 6); m.scale.setScalar(rand(0.7, 1.25)); this.lotus.add(m); }
-      if (k % 2 === 0 || k > 5) flower(x + rand(-0.4, 0.4), z + rand(-0.3, 0.3), rand(1, 1.5));
+  /* Hoa đăng trôi trên sông */
+  buildFlowerLamps() {
+    this.flowers = [];
+    const petal = new T.CircleGeometry(0.27, 5, Math.PI * 0.1); petal.scale(0.8, 1, 1); petal.translate(0, 0.2, 0);
+    const base = new T.CylinderGeometry(0.26, 0.2, 0.07, 10), wick = new T.SphereGeometry(0.075, 8, 6); wick.scale(1, 1.7, 1);
+    const fire = new T.MeshBasicMaterial({ color: 0xfff0b0 }), wood = lambert(0x8a5a34);
+    const pool = new T.PlaneGeometry(3, 3); pool.rotateX(-Math.PI / 2);
+    [0xff7aa8, 0xffc24a, 0xff8a52, 0xd98aff, 0x7fd8b0].forEach((c, k) => {
+      const paper = new T.MeshBasicMaterial({ color: c, side: T.DoubleSide }), glow = new T.MeshBasicMaterial({ map: this.glow, color: new T.Color(c).lerp(new T.Color(0xff9a40), 0.5), transparent: true, opacity: 0.55, blending: T.AdditiveBlending, depthWrite: false });
+      for (let i = 0; i < 6; i++) {
+        const f = new T.Group();
+        f.add(new T.Mesh(base, wood));
+        for (let j = 0; j < 7; j++) { const h = new T.Group(); h.rotation.y = (j / 7) * 6.283; const p = new T.Mesh(petal, paper); p.position.z = 0.2; p.rotation.x = 0.5; h.add(p); f.add(h); }
+        const w = new T.Mesh(wick, fire); w.position.y = 0.2; f.add(w);
+        const l = new T.Mesh(pool, glow); l.position.y = 0.02; f.add(l);
+        f.traverse((m) => { m.renderOrder = m === l ? 3 : 4; });
+        const n = k * 6 + i, near = n % 3 === 0;
+        // Chừa khoảng trống trước thuyền; gần bờ này thưa, ra xa dày hơn.
+        f.userData = { x: ((n * 7.3) % 26) - 13, z: near ? 2.4 + (n % 5) * 0.8 : -5 - ((n * 3.7) % 13), v: 0.08 + (n % 4) * 0.035, p: n, near };
+        f.scale.setScalar(near ? 0.85 : 1.15);
+        this.scene.add(f); this.flowers.push(f);
+      }
     });
-    this.lotus.children.forEach((o) => { o.traverse((m) => { m.renderOrder = 3; }); });
-    this.scene.add(this.lotus);
   }
   buildFireflies() {
     this.flies = Array.from({ length: 26 }, () => ({ x: rand(-9, 9), y: rand(0.4, 3.4), z: rand(-10, 5), p: rand(0, 6) }));
   }
   update(t, dt, target, glow) {
     this.skyMat.uniforms.time.value = t;
+    this.flowers.forEach((f) => { const u = f.userData; f.position.set(((u.x + 13 + t * u.v) % 26) - 13, 0.06 + Math.sin(t * 1.3 + u.p) * 0.03, u.z); f.rotation.set(Math.sin(t + u.p) * 0.06, t * 0.1 + u.p, 0); });
     this.waterMat.uniforms.time.value = t;
     this.waterMat.uniforms.warm.value.set(target.x, 0, target.z, glow);
     this.warm.position.set(target.x, Math.max(0.8, target.y), target.z + 1.5);
@@ -298,7 +291,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
   const fallTime = FALL_TIME[diff] || FALL_TIME.normal;
   return createShell({
     theme: 'g3-lake', loadingText: 'Đang thắp đèn…', bestKey: 'hsk_lantern_best_v1',
-    models: ['scholar', 'tree_oak', 'tree_fat', 'tree_pine', 'tree_pine_tall'],
+    models: ['scholar', 'tree_oak', 'tree_fat'],
     labels: { win: 'Trời đầy đèn!', lose: 'Đèn tắt mất rồi!', again: 'Thả lại' }, speak, onExit, run,
   });
 
@@ -365,8 +358,8 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       boat.position.set(portrait ? -1.75 : -5.2, 0, portrait ? -3.2 : 0.4);
       boat.scale.setScalar(portrait ? 0.66 : 0.95);
       boat.rotation.y = portrait ? 0.35 : 0.3;
-      lake.place(lake.pagoda, portrait ? 6.2 : 14);
-      lake.place(lake.bridge, portrait ? -9 : -15);
+      lake.flowers.forEach((f) => { f.visible = !(portrait && f.userData.near); }); // màn dọc: ô đáp án nằm ở đây
+      lake.place(lake.bridge, portrait ? 5.2 : 11.5);
     };
     sh.canPause = () => mode === 'play' || mode === 'count';
 
@@ -374,7 +367,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
     const skySpot = (i) => {
       const a = i * 2.399, k = Math.sqrt((i + 0.6) / RUN_LENGTH);
       const spread = portrait ? 8.2 : 23;
-      return new T.Vector3(Math.cos(a) * k * spread, 14.5 + Math.sin(a) * k * 6.5, -34 - (i % 5) * 2.4);
+      return new T.Vector3(Math.cos(a) * k * spread, 16.5 + Math.sin(a) * k * 5.5, -34 - (i % 5) * 2.4);
     };
 
     sh.reset = () => {
@@ -384,6 +377,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       q = null; cur = null; resolved = true; cheer(false);
       mode = 'count'; zoom = 1;
       sfx.season = 3;
+      sh.place('会安', 'Huì’ān', 'Phố cổ Hội An', 4200);
       sh.countdown(() => {
         popup('放!', 'cn go'); sfx.play('go'); sfx.startMusic();
         mode = 'play';
@@ -585,7 +579,6 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       scholar.root.position.y = 0.4 + (cheering ? Math.abs(Math.sin(t * 7)) * 0.32 : 0);
       mixer.update(dt);
       scholar.update(dt, t, 3.2);
-      lake.lotus.position.y = Math.sin(t * 0.9) * 0.015;
       particles.update(dt, 0);
 
       /* Camera: mở màn sà từ trên trời xuống, kết thúc ngước lên ngắm đèn. */

@@ -1,11 +1,29 @@
-/* Nhân vật sĩ tử: lấy thân người có khung xương (CC0, Quaternius), đổi màu
-   thành áo thư sinh rồi gắn thêm mũ, dải lụa, vạt áo, tay áo và gùi sách. */
+/* Nhân vật thư sinh Việt: lấy thân người có khung xương (CC0, Quaternius), đổi màu rồi
+   gắn thêm khăn vấn, áo ngũ thân hoa văn chữ thọ, thắt lưng lụa và gùi sách. */
 import * as T from '../assets/vendor/three-games.min.js';
+import { canvasTexture } from './shell.js';
 
-const COLORS = { Hair: 0x1d1a24, Skin: 0xf6c79b, UnderShirt: 0x4b9fd1, Shirt: 0x4b9fd1, Pants: 0xf3efe4, Boots: 0x23243a, Detail: 0x25407a, Eye: 0x201a20, Pupil: 0x201a20, White: 0xffffff };
-const ROBE = 0x4b9fd1, TRIM = 0xfdf7e8, INK = 0x24243c, SASH = 0x25407a;
+const COLORS = { Hair: 0x1d1a24, Skin: 0xf6c79b, UnderShirt: 0x34549c, Shirt: 0x34549c, Pants: 0xf3efe4, Boots: 0x23243a, Detail: 0x2a4684, Eye: 0x201a20, Pupil: 0x201a20, White: 0xffffff };
+const ROBE = 0x34549c, TRIM = 0xfdf7e8, INK = 0x34303c, SASH = 0x2b7fe0;
 
 const mat = (color, extra) => new T.MeshLambertMaterial(Object.assign({ color }, extra));
+
+/* Gấm hoa tròn chữ thọ */
+let silkTex;
+const silk = () => silkTex || (silkTex = canvasTexture(256, 256, (c) => {
+  c.fillStyle = '#fff'; c.fillRect(0, 0, 256, 256);
+  const medal = (x, y, r) => {
+    c.save(); c.translate(x, y); c.strokeStyle = c.fillStyle = '#a9ccff'; c.globalCompositeOperation = 'source-over';
+    c.fillStyle = 'rgba(190,220,255,1)'; for (let i = 0; i < 14; i++) { const a = i * 0.4488; c.beginPath(); c.arc(Math.cos(a) * r * 0.86, Math.sin(a) * r * 0.86, r * 0.17, 0, 7); c.fill(); }
+    c.lineWidth = r * 0.09; c.strokeStyle = '#ffffff'; c.beginPath(); c.arc(0, 0, r * 0.6, 0, 7); c.stroke();
+    [-0.36, -0.12, 0.12, 0.36].forEach((k) => { const w = Math.sqrt(0.3 - k * k) * r * 0.86; c.beginPath(); c.moveTo(-w, k * r); c.lineTo(w, k * r); c.stroke(); });
+    c.beginPath(); c.moveTo(0, -r * 0.5); c.lineTo(0, r * 0.5); c.stroke(); c.restore();
+  };
+  // Nền nhân màu áo; hoạ tiết sáng hơn nền.
+  c.fillStyle = '#7f93bd'; c.fillRect(0, 0, 256, 256);
+  medal(76, 76, 58); medal(204, 204, 58);
+}));
+silk().wrapS = T.RepeatWrapping;
 
 export function buildScholar(gltf, { quiver = false } = {}) {
   const root = T.cloneSkinned(gltf.scene);
@@ -28,34 +46,34 @@ export function buildScholar(gltf, { quiver = false } = {}) {
     if (parent) parent.add(o);
     return o;
   };
-  const robe = mat(ROBE, { side: T.DoubleSide }), trim = mat(TRIM, { side: T.DoubleSide }), ink = mat(INK), sash = mat(SASH);
+  const robe = mat(ROBE, { side: T.DoubleSide }), brocade = mat(0x6f93e0, { side: T.DoubleSide, map: silk() }), trim = mat(TRIM, { side: T.DoubleSide }), ink = mat(INK), sash = mat(SASH);
   const gold = mat(0xf4be42, { emissive: 0x3a2600 }), bamboo = mat(0xd9ab5e), bambooDark = mat(0xa87636);
 
-  /* Mũ thư sinh */
-  const hat = new T.Group();
-  const cap = [[0.485, 2.47], [0.5, 2.56], [0.49, 2.74], [0.42, 2.86], [0.2, 2.93], [0, 2.94]].map(([r, y]) => new T.Vector2(r, y));
-  mesh(new T.LatheGeometry(cap, 28), ink, 0, 0, 0.02, hat);
-  const crown = mesh(new T.CylinderGeometry(0.25, 0.32, 0.36, 24), ink, 0, 3.02, -0.12, hat);
-  crown.scale.z = 0.72; crown.rotation.x = -0.12;
-  mesh(new T.TorusGeometry(0.494, 0.028, 8, 32), gold, 0, 2.55, 0.02, hat).rotation.x = Math.PI / 2;
-  const jade = mesh(new T.SphereGeometry(0.085, 14, 10), mat(0x5fd6a2, { emissive: 0x0c3a26 }), 0, 2.66, 0.5, hat);
-  jade.scale.set(0.9, 1.15, 0.45);
+  /* Khăn vấn: các nếp quấn chồng lên nhau, hơi ngả ra sau, chữ nhân trước trán */
+  const hat = new T.Group(), folds = [];
+  for (let i = 0; i < 5; i++) for (let k = 0; k <= 5; k++) folds.push(new T.Vector2(0.478 + [0, 0.024, 0.04, 0.034, 0.006][i] + Math.sin((k / 5) * Math.PI) * 0.016, i * 0.072 + (k / 5) * 0.072));
+  folds.push(new T.Vector2(0.44, 0.39), new T.Vector2(0.32, 0.42), new T.Vector2(0, 0.43));
+  const wrap = new T.LatheGeometry(folds, 44), wp = wrap.attributes.position;
+  for (let i = 0; i < wp.count; i++) { const x = wp.getX(i), z = wp.getZ(i), y = wp.getY(i); if (z > 0) wp.setY(i, y - Math.max(0, 1 - Math.abs(x) / 0.2) * 0.09 * (1 - y / 0.42)); }
+  wrap.computeVertexNormals();
+  const turban = mesh(wrap, ink, 0, 2.45, 0, hat); turban.rotation.x = -0.16; turban.scale.set(1, 1, 1.04);
   wear('Head', hat);
 
+  /* Dải thắt lưng buông bên hông */
   const SEG = 9;
   const ribbons = [-1, 1].map((s) => {
-    const r = mesh(new T.PlaneGeometry(0.17, 1.15, 1, SEG), mat(0xe2463c, { side: T.DoubleSide }));
-    r.position.set(s * 0.17, 2.72, -0.44);
+    const r = mesh(new T.PlaneGeometry(0.17, 1.15, 1, SEG), mat(SASH, { side: T.DoubleSide }));
+    r.position.set(0.35, 1.22, 0.06 + s * 0.06); r.rotation.y = 0.9;
     r.userData = { s };
-    return wear('Head', r);
+    return wear('Hips', r);
   });
 
-  /* Cổ áo chéo, đai lưng */
+  /* Cổ đứng, hàng khuy cài lệch bên phải, thắt lưng */
   const chest = new T.Group();
-  [-1, 1].forEach((s) => {
-    const c = mesh(new T.BoxGeometry(0.075, 0.52, 0.03), trim, s * 0.095, 1.66, 0.205, chest);
-    c.rotation.z = -s * 0.42; c.position.z += s * 0.006; c.rotation.x = -0.05;
-  });
+  const collar = mesh(new T.CylinderGeometry(0.17, 0.2, 0.13, 22, 1, true), robe, 0, 1.9, -0.02, chest);
+  collar.scale.z = 0.95;
+  mesh(new T.CylinderGeometry(0.163, 0.166, 0.03, 22, 1, true), trim, 0, 1.972, -0.02, chest);
+  [[0, 1.84, 0.2], [-0.085, 1.79, 0.215], [-0.165, 1.71, 0.2], [-0.215, 1.6, 0.17], [-0.235, 1.48, 0.15]].forEach(([x, y, z]) => mesh(new T.SphereGeometry(0.021, 8, 6), gold, x, y, z, chest));
   wear('Torso', chest);
   const belt = mesh(new T.CylinderGeometry(0.325, 0.345, 0.15, 24), sash, 0, 1.23, -0.02);
   belt.scale.z = 0.86;
@@ -82,7 +100,8 @@ export function buildScholar(gltf, { quiver = false } = {}) {
   /* Vạt áo: lưới mềm, mỗi khung hình được đẩy theo vị trí hai chân */
   const ROWS = 7, COLS = 32, TOP = 1.24, HEM = 0.36;
   const skirtGeo = new T.CylinderGeometry(1, 1, 1, COLS, ROWS, true);
-  const skirt = mesh(skirtGeo, robe);
+  const skirt = mesh(skirtGeo, brocade);
+  { const uv = skirtGeo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 3); }
   const hemGeo = new T.CylinderGeometry(1, 1, 1, COLS, 1, true);
   const hem = mesh(hemGeo, trim);
   const cloth = new T.Group();

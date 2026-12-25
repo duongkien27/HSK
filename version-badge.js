@@ -3,7 +3,7 @@
    Các trang khác (từng trang HSK1-4, trang cá nhân) vẫn còn thanh công cụ nên
    giữ cách cũ: hiện cạnh streak badge. */
 (function () {
-  var APP_VERSION = "v2.2.1";
+  var APP_VERSION = "v2.3.0";
 
   function init() {
     var featuresSlot = document.getElementById("featuresVersionSlot");

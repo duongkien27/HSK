@@ -336,6 +336,14 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
         { opacity: 0, transform: 'translate(-50%,-90%) scale(1.05)' },
       ], { duration: 950, easing: 'ease-out', fill: 'forwards' });
     },
+    /* Tên cảnh: chữ Hán, pinyin, tiếng Việt */
+    place(cn, py, vn, duration = 2800) {
+      let label = $('.g3-scene');
+      if (!label) { label = document.createElement('div'); label.className = 'g3-scene'; $('.g3-hud').append(label); }
+      label.innerHTML = `<b>${cn}</b><i>${py}</i><span>${vn}</span>`;
+      label.getAnimations().forEach((a) => a.cancel());
+      label.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none', offset: 0.12 }, { opacity: 1, transform: 'none', offset: 0.8 }, { opacity: 0, transform: 'translateY(-8px)' }], { duration, easing: 'ease-out', fill: 'backwards' });
+    },
     flash(color) {
       const f = $('.g3-flash');
       f.style.background = color;
