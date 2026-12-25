@@ -3026,14 +3026,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   ensureAiChatWidget();
 
-  // Góp ý: các trang học không còn nút nổi, vào từ menu (hoặc chân trang).
-  const report = document.createElement('button');
-  report.type = 'button';
-  report.className = 'nav-item report-item';
-  report.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6.5L7.6 20.7A1 1 0 0 1 6 19.9V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg> Báo lỗi, góp ý';
-  report.addEventListener('click', () => { closeMobileSidebar(); const fab = document.getElementById('feedbackFab'); if (fab) fab.click(); });
-  document.querySelector('#sidebar .sidebar-section').appendChild(report);
-
   // Phần phụ thuộc dữ liệu (manifest bài học, knownMap) tải/chờ riêng, KHÔNG
   // chặn phần gắn sự kiện UI phía trên — nếu không, mọi nút bấm (menu, tìm
   // kiếm, flashcard...) sẽ bị treo chờ chung cho tới khi tải xong/đồng bộ

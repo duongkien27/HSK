@@ -244,7 +244,7 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .sidebar-backdrop { display: none; }
 
 /* Main */
-.main { --pt: 22px; --px: 26px; --pb: 48px; flex: 1; overflow-y: auto; padding: var(--pt) var(--px) var(--pb); min-width: 0; }
+.main { --pt: 22px; --px: 26px; --pb: 104px; flex: 1; overflow-y: auto; padding: var(--pt) var(--px) var(--pb); min-width: 0; }
 .main-inner { max-width: 920px; margin: 0 auto; }
 
 /* Home */
@@ -591,7 +591,7 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .dlg-line.speaking .dlg-bubble { background: var(--orange-light); }
 .dlg-avatars.jump { cursor: pointer; }
 @media (max-width: 720px) {
-  .text-side { flex: none; width: 100%; max-width: none; order: -1; top: 0; z-index: 5; background: var(--card); padding-bottom: 4px; }
+  .text-side { flex: none; width: 100%; max-width: none; order: -1; position: static; }
   .text-side .text-illustration { max-height: 260px; } .text-side .text-illustration img { max-height: 260px; }
   .text-side .text-illustration.is-3d { aspect-ratio: 4 / 3; max-height: none; } .text-side .text-illustration.is-3d > img { max-height: none; }
 }
@@ -2027,15 +2027,21 @@ body:has(.fp) .back-to-top { display: none; }
 @media (max-width: 560px) { .profile-cover { height: 140px; } .profile-ava { width: 116px; height: 116px; margin-top: -64px; font-size: 46px; } .profile-who h1 { font-size: 23px; } }
 .profile-who h1 span { display: inline-block; max-width: 100%; }
 
-/* Nút nổi Góp ý, Donate: chỉ còn ở trang chọn cấp trên máy tính. Nơi khác vào từ menu và chân trang. */
-body:is(:has(.app), .profile-page) :is(.feedback-fab, .tip-fab) { display: none; }
-body:is(:has(.app), .profile-page) .feedback-panel { bottom: 18px; max-height: calc(100dvh - 90px); }
+/* Nút nổi Góp ý, Donate: bản nhỏ, nép sát mép phải. --pb của .main chừa đủ chỗ để cuộn hết trang thì không nút nào bị che. */
+.feedback-fab, .tip-fab { right: 14px; gap: 5px; padding: 7px 12px; font-size: 12.5px; box-shadow: 0 3px 10px rgba(0, 0, 0, .2); }
+.feedback-fab { bottom: 52px; } .tip-fab { bottom: 14px; }
+:is(.feedback-fab, .tip-fab) svg { width: 15px; height: 15px; }
+.feedback-panel { bottom: 18px; max-height: calc(100dvh - 90px); }
+@media (max-width: 1440px) {
+  .feedback-fab, .tip-fab { right: 7px; justify-content: center; width: 36px; height: 36px; padding: 0; } :is(.feedback-fab, .tip-fab) span { display: none; }
+  .feedback-fab { bottom: 58px; }
+}
 
 /* Thanh điều hướng dưới cùng (tabbar.js) */
 .tabbar { display: none; }
 @media (max-width: 860px) {
   :root { --tabbar: calc(58px + env(safe-area-inset-bottom, 0px)); }
-  .feedback-fab, .tip-fab { display: none; }
+  .tip-fab { bottom: calc(var(--tabbar) + 8px); } .feedback-fab { bottom: calc(var(--tabbar) + 52px); }
   .tabbar { flex: none; display: grid; grid-template-columns: repeat(5, 1fr); box-sizing: border-box; height: var(--tabbar); padding: 0 4px env(safe-area-inset-bottom, 0px); border-top: 1px solid var(--line); background: var(--card); }
   .tabbar-fixed { position: fixed; inset: auto 0 0; z-index: 50; } .has-tabbar::after { content: ""; display: block; flex: none; height: var(--tabbar); }
   .tabbar :is(a, button) { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; padding: 0; border: 0; background: none; color: #6b6358; font-family: inherit; font-size: 12px; font-weight: 600; line-height: 1.2; text-decoration: none; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -2043,11 +2049,12 @@ body:is(:has(.app), .profile-page) .feedback-panel { bottom: 18px; max-height: c
   .tabbar [aria-current] { color: color-mix(in srgb, var(--orange-dark) 78%, #000); font-weight: 750; } .tabbar [aria-current] svg { fill: color-mix(in srgb, var(--orange) 26%, transparent); }
   .tabbar :focus-visible { outline: 3px solid #2f7fd0; outline-offset: -4px; border-radius: 12px; }
   .sidebar { bottom: var(--tabbar); } .sidebar-backdrop.show { bottom: var(--tabbar); }
-  .main { --pb: 28px; }
+  .main { --pb: 104px; }
   .back-to-top { bottom: calc(var(--tabbar) + 14px); }
   body:not(:has(.tabbar)) { --tabbar: env(safe-area-inset-bottom, 0px); } /* trang chọn cấp */
-  .feedback-panel, body:is(:has(.app), .profile-page) .feedback-panel { bottom: calc(var(--tabbar) + 10px); }
+  .feedback-panel { bottom: calc(var(--tabbar) + 10px); }
   body.mock-exam-live-page .tabbar { display: none; }
+  body:has(.picking) :is(.feedback-fab, .tip-fab) { display: none; }
 }
 @media (max-width: 560px) {
   .lesson-head { padding: 12px 16px 8px; margin-bottom: 8px; } .lesson-head h2 { font-size: 18.5px; }

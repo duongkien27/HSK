@@ -1227,6 +1227,7 @@ function ensureFeedbackWidget() {
   fab.type = "button";
   fab.className = "feedback-fab";
   fab.id = "feedbackFab";
+  fab.setAttribute("aria-label", "Báo lỗi, góp ý");
   fab.innerHTML =
     '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 4V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>' +
     "<span>Góp ý</span>" +
@@ -1290,6 +1291,7 @@ function ensureTipWidget() {
   fab.type = "button";
   fab.className = "tip-fab";
   fab.id = "tipFab";
+  fab.setAttribute("aria-label", "Donate");
   fab.innerHTML =
     '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 21s-6.7-4.2-9.3-8.3C1 10 1.7 6.6 4.6 5.1c2.4-1.3 5-0.4 6.4 1.6l1 1.4 1-1.4c1.4-2 4-2.9 6.4-1.6 2.9 1.5 3.6 4.9 1.9 7.6C18.7 16.8 12 21 12 21Z"/></svg>' +
     "<span>Donate</span>";
