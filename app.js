@@ -434,12 +434,10 @@ function nextLesson(known) {
   return known[LESSONS[at].id] >= LESSONS[at].vocabCount ? LESSONS[at + 1] || LESSONS[at] : LESSONS[at];
 }
 const levelDir = () => location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p));
-// Ảnh bìa từng bài = tranh trong sách của bài khóa có câu tiêu đề (số thứ tự bài khóa, từ 1).
+// Ảnh bìa từng bài = tranh minh họa của bài khóa có câu tiêu đề (số thứ tự bài khóa, từ 1).
 // Bài khóa đó không có tranh thì lấy tranh gần nội dung tiêu đề nhất trong cùng bài.
-const LESSON_COVERS = { hsk1: '131311332222313', hsk2: '413212132231321', hsk3: '121224242322212312', hsk4: '3331214211', 'hsk4-2': '4342113121' };
+const LESSON_COVERS = { hsk1: '131311332222313', hsk2: '413212132231321', hsk3: '321224242322212311', hsk4: '3331214211', 'hsk4-2': '4342113121' };
 const lessonCover = (l) => textImageSrc(l, (LESSON_COVERS[levelDir()][LESSONS.indexOf(l)] || 1) - 1);
-// Ảnh có vật chính nằm thấp: dời khung cắt xuống.
-const coverPos = (l) => { const y = { 'hsk2/9': 74, 'hsk3/8': 72 }[`${levelDir()}/${l.id}`]; return y ? ` style="object-position:50% ${y}%"` : ''; };
 const DOWNLOAD_ICON_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M4 16.5h16V20a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" opacity="0.35"/><path d="M10.9 3h2.2v8.2h3.4L12 16.6l-4.5-5.4h3.4Z"/></svg>';
 
 function renderHome(main) {
@@ -454,7 +452,7 @@ function renderHome(main) {
   ];
   const lessonCard = (l) => `
     <a class="lesson-card${l === next ? ' is-next' : ''}" href="#/lesson/${l.id}/vocab">
-      <img src="${lessonCover(l)}" alt=""${coverPos(l)} loading="lazy" onerror="this.remove()">
+      <img src="${lessonCover(l)}" alt="" loading="lazy" onerror="this.remove()">
       <div class="lc-body">
         <div class="lc-no">Bài ${l.id}</div>
         <div class="lc-cn hanzi">${l.title_cn}</div>
@@ -477,7 +475,7 @@ function renderHome(main) {
         <a href="#/lesson/${next.id}/quiz">Quiz</a>
       </nav>
     </div>
-    <img class="resume-scene" src="${lessonCover(next)}" alt="Tranh minh họa bài ${next.id}"${coverPos(next)} onerror="this.remove()">`;
+    <img class="resume-scene" src="${lessonCover(next)}" alt="Tranh minh họa bài ${next.id}" onerror="this.remove()">`;
   main.innerHTML = `
     <div class="main-inner level-home">
       ${homeSlidesHtml({ title: `Bài ${next.id}`, html: resume })}
@@ -1192,7 +1190,7 @@ function resolveSpeakers(raw) {
   return tokens.map(tok => {
     const zhKey = CHAR_AVATAR[tok] ? tok : NAME_ALIAS[tok];
     if (zhKey && CHAR_AVATAR[zhKey]) {
-      return { label: zhKey, pinyin: NAME_PINYIN[zhKey] || '', avatar: AVATAR_DIR + CHAR_AVATAR[zhKey] + '.png' };
+      return { label: zhKey, pinyin: NAME_PINYIN[zhKey] || '', avatar: AVATAR_DIR + CHAR_AVATAR[zhKey] + '.png' + GAME_ASSET_VERSION };
     }
     return { label: tok, pinyin: '', avatar: null, initial: tok.charAt(0), color: fallbackColor(tok) };
   });

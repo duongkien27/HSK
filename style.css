@@ -329,7 +329,7 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .resume-cta:hover { background: var(--orange-light); }
 .resume-parts { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; }
 .resume-parts a { padding: 6px 0; color: #fff; font-size: 14.5px; font-weight: 600; text-underline-offset: 4px; text-decoration-color: rgba(255, 255, 255, .5); }
-.promo .resume-scene { position: absolute; right: 0; width: 50%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.promo .resume-scene { position: absolute; right: 0; width: 50%; height: 100%; object-fit: cover; object-position: 50% 15%; }
 .resume a:focus-visible { outline: 3px solid #ffd84d; outline-offset: 2px; }
 .level-prog { margin: 26px 0 24px; }
 .level-prog-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
@@ -366,7 +366,7 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .lesson-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: inherit; text-decoration: none; transition: border-color .15s; }
 .lesson-card:hover { border-color: var(--orange); }
 .lesson-card.is-next { border-color: var(--orange-dark); box-shadow: inset 0 0 0 1px var(--orange-dark); }
-.lesson-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
+.lesson-card > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 15%; }
 .lc-body { display: flex; flex-direction: column; flex: 1; min-width: 0; padding: 12px 14px 14px; }
 .lc-no { font-size: 12.5px; font-weight: 700; color: var(--orange-dark); }
 .lc-cn { margin: 2px 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
