@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  // Nếu trang được mở qua GitHub Pages (duongkien27.github.io/HSK/...) thay
+  // vì domain chính thức (qiuhonghsk.web.app) — chuyển hướng ngay sang domain
+  // chính, giữ nguyên đường dẫn/query/hash. Tránh 2 bản trùng nội dung tồn
+  // tại song song (trùng SEO, và đăng nhập Google/Firestore chỉ hoạt động
+  // đúng trên domain đã cấu hình trong Firebase Auth, không phải GitHub Pages).
+  if (location.hostname === "duongkien27.github.io") {
+    var path = location.pathname.replace(/^\/HSK/, "") || "/";
+    location.replace("https://qiuhonghsk.web.app" + path + location.search + location.hash);
+  }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Điều khoản sử dụng trang học tiếng Trung qiuhonghsk.">
+<title>Điều khoản sử dụng - qiuhonghsk</title>
+
+<link rel="icon" type="image/png" sizes="256x256" href="assets/icons/favicon-root.png?v=3">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg?v=3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/app-apple-180.png?v=3">
+<meta name="apple-mobile-web-app-title" content="qiuhonghsk">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css?v=2.19.0">
+</head>
+<body class="profile-page legal-page">
+
+<header class="topbar level-topbar profile-topbar">
+  <div class="topbar-left">
+    <a class="site-name" href="index.html" aria-label="qiuhonghsk, về trang chọn cấp độ" title="Về trang chọn cấp độ"><img class="brand-mark" src="assets/icons/favicon.svg?v=3" alt="" width="28" height="28"><span>qiuhong<span class="brand-hsk">hsk</span></span></a>
+  </div>
+  <div class="topbar-right">
+    <div class="streak-badge gray" id="streakBadge">
+      <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
+      <span class="streak-text"><span class="streak-count">0</span></span>
+    </div>
+  </div>
+</header>
+
+<main class="profile-main" data-open>
+  <article class="legal">
+    <h1>Điều khoản sử dụng</h1>
+    <p class="legal-date">Áp dụng từ ngày 26/12/2026</p>
+    <p>qiuhonghsk là trang ôn thi HSK miễn phí, do một cá nhân làm ra để học tập, không nhằm mục đích thương mại. Khi đăng nhập và sử dụng trang, bạn đồng ý với các điều khoản dưới đây.</p>
+    <h2>Tài khoản</h2>
+    <p>Bạn đăng nhập bằng tài khoản Google của mình. Hãy giữ an toàn cho tài khoản đó và đăng xuất khi dùng chung máy.</p>
+    <p>Nếu bạn dưới 16 tuổi, hãy hỏi ý kiến cha mẹ hoặc người giám hộ trước khi đăng nhập.</p>
+    <h2>Khi dùng trang, bạn không nên</h2>
+    <ul>
+      <li>Đăng bình luận hoặc đặt nickname xúc phạm, quảng cáo, lừa đảo, mạo danh hoặc trái pháp luật.</li>
+      <li>Đăng thông tin riêng tư của mình hay của người khác trong phần Comment, vì ai cũng đọc được.</li>
+      <li>Cố ý phá hoại, truy cập trái phép, gian lận giờ học hoặc dùng công cụ tự động gây quá tải.</li>
+    </ul>
+    <p>Người quản trị có thể gỡ bình luận, ẩn khỏi bảng xếp hạng hoặc khóa tài khoản vi phạm.</p>
+    <h2>Nội dung và bản quyền</h2>
+    <p>Bản quyền giáo trình 新HSK教程 thuộc về CTI. Trang chỉ dùng để ôn tập cá nhân và không thay thế sách. Bạn không nên sao chép hoặc phát hành lại nội dung giáo trình lấy từ trang.</p>
+    <p>Nếu bạn giữ bản quyền và thấy nội dung cần gỡ, hãy liên hệ qua <a href="https://www.facebook.com/kien0207/" target="_blank" rel="noopener">Facebook</a>.</p>
+    <p>Bình luận bạn viết vẫn là của bạn. Khi gửi, bạn đồng ý cho trang hiển thị công khai bình luận đó.</p>
+    <h2>Độ chính xác</h2>
+    <p>Lời giải, bản dịch, đề luyện tập và nhận xét của AI có thể có sai sót. Kết quả thi thử chỉ để tham khảo, không phải điểm HSK chính thức. Trang không thuộc và không đại diện cho đơn vị tổ chức thi HSK.</p>
+    <h2>Donate</h2>
+    <p>Trang miễn phí. Donate là tự nguyện, không mở thêm tính năng nào và không phải là mua dịch vụ. Nếu chuyển nhầm, hãy liên hệ sớm.</p>
+    <h2>Thay đổi và ngừng hoạt động</h2>
+    <p>Tính năng có thể thay đổi, gián đoạn hoặc ngừng hoạt động. Người làm trang cố gắng giữ dữ liệu học an toàn nhưng không thể bảo đảm trang luôn hoạt động hay dữ liệu không bao giờ mất.</p>
+    <p>Khi điều khoản thay đổi, ngày áp dụng ở đầu trang sẽ được cập nhật. Thay đổi quan trọng sẽ được báo trong mục thông báo.</p>
+    <h2>Liên hệ</h2>
+    <p>Mọi câu hỏi xin gửi qua <a href="https://www.facebook.com/kien0207/" target="_blank" rel="noopener">Facebook</a>.</p>
+    <p class="legal-other">Xem thêm: <a href="rieng-tu.html">Chính sách quyền riêng tư</a></p>
+  </article>
+</main>
+
+<script>
+(function(){
+  window.__hskReady = false;
+  var fired = false;
+  function fire(){ if (fired) return; fired = true; window.__hskReady = true; window.dispatchEvent(new CustomEvent('hsk:ready')); }
+  window.__hskMarkReady = fire;
+  setTimeout(fire, 2500);
+})();
+</script>
+<script src="auth-gate.js?v=2.19.0"></script>
+<script src="theme.js?v=2.19.0"></script>
+<script src="streak.js?v=2.19.0"></script>
+<script defer src="notices.js?v=2.19.0"></script>
+<script src="footer.js?v=2.19.0"></script>
+<script src="domain-notice.js?v=2.19.0"></script>
+<script src="back-to-top.js?v=2.19.0"></script>
+<script src="version-badge.js?v=2.19.0"></script>
+<script type="module" src="firebase-sync.js?v=2.19.0"></script>
+</body>
+</html>

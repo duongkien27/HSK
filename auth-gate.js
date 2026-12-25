@@ -67,8 +67,8 @@
   setTimeout(function () { if (state === "wait" && !synced()) resolve("out"); }, WAIT_MS);
 
   function login() {
-    var b = document.querySelector(".auth-login"), note = document.getElementById("loginGateNote");
-    if (b) { b.click(); return; }
+    var note = document.getElementById("loginGateNote");
+    if (window.__hskLogin) { window.__hskLogin(); return; } // firebase-sync.js
     note.textContent = "Chưa kết nối được máy chủ đăng nhập. Kiểm tra mạng rồi tải lại trang.";
     note.hidden = false;
   }
@@ -98,6 +98,8 @@
           '<p class="login-gate-note" id="loginGateNote"' + (inApp ? "" : " hidden") + ">Google không cho đăng nhập trong ứng dụng này. Hãy mở trang bằng Chrome hoặc Safari.</p>" +
           '<button type="button" class="btn btn-primary" data-login>Đăng nhập với Google</button>' +
           '<button type="button" class="btn btn-ghost" data-close>Để sau</button>' +
+          '<p class="login-gate-legal">Bằng cách tiếp tục, bạn đồng ý với <a href="' + root + 'dieu-khoan.html" target="_blank" rel="noopener">Điều khoản sử dụng</a> và <a href="' + root + 'rieng-tu.html" target="_blank" rel="noopener">Chính sách quyền riêng tư</a>.</p>' +
+          '<p class="login-gate-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Thông tin đăng nhập được mã hóa khi truyền</p>' +
         "</div>";
       m.addEventListener("click", function (e) {
         if (e.target.closest("[data-login]")) login();
@@ -111,7 +113,7 @@
 
   // Trang thống kê cá nhân: khách chỉ thấy lời mời đăng nhập.
   function lockProfile() {
-    var host = document.querySelector(".profile-main");
+    var host = document.querySelector(".profile-main:not([data-open])"); // data-open: trang ai cũng xem được
     if (!host || document.getElementById("profileLock")) return;
     var box = document.createElement("section");
     box.className = "profile-card profile-lock"; box.id = "profileLock";
@@ -125,5 +127,6 @@
     allowed: allowed,
     waiting: function () { return state === "wait"; },
     ask: ask,
+    open: function () { pending = null; show(); }, // nút Đăng nhập: qua popup để thấy điều khoản trước
   };
 })();

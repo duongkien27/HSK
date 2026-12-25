@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  // Nếu trang được mở qua GitHub Pages (duongkien27.github.io/HSK/...) thay
+  // vì domain chính thức (qiuhonghsk.web.app) — chuyển hướng ngay sang domain
+  // chính, giữ nguyên đường dẫn/query/hash. Tránh 2 bản trùng nội dung tồn
+  // tại song song (trùng SEO, và đăng nhập Google/Firestore chỉ hoạt động
+  // đúng trên domain đã cấu hình trong Firebase Auth, không phải GitHub Pages).
+  if (location.hostname === "duongkien27.github.io") {
+    var path = location.pathname.replace(/^\/HSK/, "") || "/";
+    location.replace("https://qiuhonghsk.web.app" + path + location.search + location.hash);
+  }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="qiuhonghsk lưu dữ liệu gì, dùng để làm gì và cách yêu cầu xóa.">
+<title>Chính sách quyền riêng tư - qiuhonghsk</title>
+
+<link rel="icon" type="image/png" sizes="256x256" href="assets/icons/favicon-root.png?v=3">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg?v=3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/app-apple-180.png?v=3">
+<meta name="apple-mobile-web-app-title" content="qiuhonghsk">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css?v=2.19.0">
+</head>
+<body class="profile-page legal-page">
+
+<header class="topbar level-topbar profile-topbar">
+  <div class="topbar-left">
+    <a class="site-name" href="index.html" aria-label="qiuhonghsk, về trang chọn cấp độ" title="Về trang chọn cấp độ"><img class="brand-mark" src="assets/icons/favicon.svg?v=3" alt="" width="28" height="28"><span>qiuhong<span class="brand-hsk">hsk</span></span></a>
+  </div>
+  <div class="topbar-right">
+    <div class="streak-badge gray" id="streakBadge">
+      <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
+      <span class="streak-text"><span class="streak-count">0</span></span>
+    </div>
+  </div>
+</header>
+
+<main class="profile-main" data-open>
+  <article class="legal">
+    <h1>Chính sách quyền riêng tư</h1>
+    <p class="legal-date">Áp dụng từ ngày 26/12/2026</p>
+    <p>Trang này cho biết qiuhonghsk lưu những gì về bạn, ai xem được và cách yêu cầu xóa. Dữ liệu của bạn không bị bán cho ai.</p>
+    <h2>Dữ liệu được lưu</h2>
+    <ul>
+      <li><b>Tài khoản Google:</b> tên, email, ảnh đại diện và mã tài khoản. Trang không nhận được mật khẩu Google của bạn.</li>
+      <li><b>Việc học:</b> từ đã thuộc, từ hay sai, lịch ôn, thời gian học, chuỗi ngày, kết quả thi thử, mục tiêu thi và huy hiệu.</li>
+      <li><b>Nickname và bình luận</b> bạn tự viết.</li>
+      <li><b>Nhắc học:</b> nếu bạn bật, trang lưu mã nhận thông báo của máy và khung giờ bạn chọn.</li>
+      <li><b>Thống kê truy cập:</b> Google Analytics ghi nhận trang đã xem, loại thiết bị, trình duyệt và khu vực gần đúng, có dùng cookie.</li>
+      <li><b>Trên máy của bạn:</b> trình duyệt giữ một bản dữ liệu học và tùy chọn để trang mở nhanh.</li>
+    </ul>
+    <h2>Dùng để làm gì</h2>
+    <p>Để đồng bộ tiến độ giữa các máy, gợi ý bài ôn, làm bảng xếp hạng, gửi thông báo, trả lời góp ý và cải thiện trang.</p>
+    <h2>Ai xem được</h2>
+    <ul>
+      <li><b>Mọi người:</b> bình luận của bạn, kèm email đã che bớt.</li>
+      <li><b>Người đã đăng nhập:</b> nickname (hoặc tên Google nếu bạn chưa đặt), ảnh đại diện và giờ học trên bảng xếp hạng. Bạn có thể đổi nickname hoặc rời bảng xếp hạng.</li>
+      <li><b>Người quản trị:</b> thông tin tài khoản và dữ liệu học, để vận hành trang và hỗ trợ bạn.</li>
+    </ul>
+    <h2>Hỏi AI và luyện phát âm</h2>
+    <p>Câu hỏi và bài viết bạn gửi cho AI được chuyển tới OpenRouter và đơn vị cung cấp mô hình AI để tạo câu trả lời. Các đơn vị này có thể lưu nội dung theo chính sách của họ, vì vậy đừng gửi thông tin riêng tư.</p>
+    <p>Khi luyện phát âm, thanh điệu được chấm ngay trên máy của bạn. Phần nhận dạng chữ dùng dịch vụ có sẵn của trình duyệt, nên giọng nói có thể được gửi tới Google hoặc Apple. Trang không lưu bản ghi âm.</p>
+    <h2>Nơi lưu và bảo mật</h2>
+    <p>Dữ liệu được lưu bằng Firebase của Google, máy chủ có thể đặt ngoài Việt Nam. Thông tin được mã hóa khi truyền. Không cách bảo vệ nào an toàn tuyệt đối, nên hãy bảo vệ tài khoản Google của bạn.</p>
+    <h2>Donate</h2>
+    <p>Bạn chuyển khoản bằng ứng dụng ngân hàng của mình. Trang không nhận hay lưu số thẻ hoặc thông tin đăng nhập ngân hàng. Người nhận vẫn thấy tên và nội dung chuyển khoản như mọi giao dịch khác.</p>
+    <h2>Lưu bao lâu và quyền của bạn</h2>
+    <p>Dữ liệu được giữ khi tài khoản của bạn còn dùng trang. Bạn có thể yêu cầu xem, sửa hoặc xóa dữ liệu, kể cả bình luận, bằng cách nhắn qua <a href="https://www.facebook.com/kien0207/" target="_blank" rel="noopener">Facebook</a>. Người làm trang sẽ xác nhận đúng chủ tài khoản rồi xử lý trong vòng 30 ngày.</p>
+    <p>Bạn có thể tắt nhắc học bất cứ lúc nào, và ngắt quyền của trang trong phần cài đặt tài khoản Google.</p>
+    <h2>Trẻ em</h2>
+    <p>Người dưới 16 tuổi nên có sự đồng ý của cha mẹ hoặc người giám hộ. Phụ huynh có thể liên hệ để yêu cầu xóa dữ liệu của con.</p>
+    <h2>Thay đổi</h2>
+    <p>Khi chính sách thay đổi, ngày áp dụng ở đầu trang sẽ được cập nhật. Thay đổi quan trọng sẽ được báo trong mục thông báo.</p>
+    <p class="legal-other">Xem thêm: <a href="dieu-khoan.html">Điều khoản sử dụng</a></p>
+  </article>
+</main>
+
+<script>
+(function(){
+  window.__hskReady = false;
+  var fired = false;
+  function fire(){ if (fired) return; fired = true; window.__hskReady = true; window.dispatchEvent(new CustomEvent('hsk:ready')); }
+  window.__hskMarkReady = fire;
+  setTimeout(fire, 2500);
+})();
+</script>
+<script src="auth-gate.js?v=2.19.0"></script>
+<script src="theme.js?v=2.19.0"></script>
+<script src="streak.js?v=2.19.0"></script>
+<script defer src="notices.js?v=2.19.0"></script>
+<script src="footer.js?v=2.19.0"></script>
+<script src="domain-notice.js?v=2.19.0"></script>
+<script src="back-to-top.js?v=2.19.0"></script>
+<script src="version-badge.js?v=2.19.0"></script>
+<script type="module" src="firebase-sync.js?v=2.19.0"></script>
+</body>
+</html>

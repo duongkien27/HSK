@@ -815,6 +815,13 @@ document.addEventListener("click", () => {
   document.querySelectorAll(".auth-dropdown.show").forEach((el) => el.classList.remove("show"));
 });
 
+// Popup đăng nhập (auth-gate.js) gọi hàm này; mọi nút đăng nhập khác chỉ mở popup đó.
+window.__hskLogin = () => signInWithPopup(auth, provider).catch((e) => {
+  console.warn("Đăng nhập Google thất bại:", e);
+  alert("Đăng nhập không thành công. Vui lòng thử lại.");
+});
+const openLogin = () => window.HSKGate.open();
+
 function renderAuthUI(user) {
   document.querySelectorAll(".auth-slot").forEach((el) => el.remove());
   // .auth-dropdown không còn nằm bên trong .auth-slot (xem lý do bên dưới),
@@ -879,12 +886,7 @@ function renderAuthUI(user) {
       slot.innerHTML = isHomePage
         ? `<button type="button" class="auth-login">Đăng nhập</button>`
         : `<button type="button" class="auth-login auth-login-icon" title="Đăng nhập" aria-label="Đăng nhập">${LOGIN_ICON_SVG}</button>`;
-      slot.querySelector(".auth-login").addEventListener("click", () => {
-        signInWithPopup(auth, provider).catch((e) => {
-          console.warn("Đăng nhập Google thất bại:", e);
-          alert("Đăng nhập không thành công. Vui lòng thử lại.");
-        });
-      });
+      slot.querySelector(".auth-login").addEventListener("click", openLogin);
     }
     host.appendChild(slot);
   });
@@ -1244,9 +1246,7 @@ function renderFeedbackCompose() {
         "<span>Đăng nhập để gửi bình luận</span>" +
         '<button type="button" class="feedback-login-btn" id="feedbackLoginBtn">Đăng nhập với Google</button>' +
       "</div>";
-    compose.querySelector("#feedbackLoginBtn").addEventListener("click", () => {
-      signInWithPopup(auth, provider).catch((e) => console.warn("Đăng nhập Google thất bại:", e));
-    });
+    compose.querySelector("#feedbackLoginBtn").addEventListener("click", openLogin);
   }
 }
 

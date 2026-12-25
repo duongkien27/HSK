@@ -36,6 +36,8 @@
           '<button type="button" data-sf="feedback">Comment, góp ý</button>' +
           '<button type="button" data-sf="donate">Donate</button>' +
           '<button type="button" data-sf="copyright">Bản quyền</button>' +
+          '<a href="' + root + 'dieu-khoan.html">Điều khoản</a>' +
+          '<a href="' + root + 'rieng-tu.html">Quyền riêng tư</a>' +
         "</nav>" +
         '<nav class="sf-levels" aria-label="Cấp độ">' + LEVELS.map(function (l) { return '<a href="' + root + l[0] + '/index.html">' + l[1] + "</a>"; }).join("") + "</nav>" +
         '<p class="sf-about">Web ôn HSK 1 đến HSK 4 theo giáo trình 新HSK教程 bản tiếng Việt: từ vựng, ngữ pháp, bài khóa có file nghe, thi thử và trò chơi. Làm ra để ôn tập cá nhân, miễn phí và phi thương mại. Bản quyền sách thuộc về CTI.</p>' +
