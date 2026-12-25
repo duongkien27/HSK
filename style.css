@@ -2123,7 +2123,8 @@ body:has(.fp) .back-to-top { display: none; }
 .gt-page .profile-main-inner { max-width: 880px; }
 .gt-head h1 { margin: 0 0 6px; font-size: 30px; font-weight: 850; } .gt-head p { max-width: 62ch; margin: 0 0 16px; font-size: 16px; line-height: 1.55; }
 .gt-head input { width: 100%; max-width: 380px; padding: 11px 14px; border: 1px solid #a89c8c; border-radius: 10px; background: var(--card); color: var(--ink); font: inherit; font-size: 16px; }
-.gt-group h2 { margin: 6px 0 12px; font-size: 19px; font-weight: 800; }
+.gt-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; } .gt-jump button { padding: 8px 13px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); color: var(--ink); font-size: 14px; font-weight: 600; cursor: pointer; } .gt-jump button:hover { border-color: var(--accent-ink); color: var(--accent-ink); }
+.gt-group { scroll-margin-top: 72px; } .gt-group h2 { margin: 6px 0 12px; font-size: 19px; font-weight: 800; }
 .gt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; } .gt-grid [hidden], .gt-group[hidden] { display: none; }
 .gt-grid a { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 0 6px; height: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; }
 .gt-grid a:hover { border-color: var(--accent-ink); } .gt-grid .gt-old { grid-column: 1 / -1; height: 84px; color: #8f2a1b; font-size: 84px; line-height: 84px; text-align: center; }
@@ -2145,6 +2146,7 @@ body:has(.fp) .back-to-top { display: none; }
 .home-book:focus-visible, .gt-page main :is(a, button, input):focus-visible { outline: 3px solid #1f6f9c; outline-offset: 2px; border-radius: 10px; }
 @media (max-width: 560px) {
   .home-book { gap: 16px; padding: 16px; align-items: flex-start; } .home-book-cover { width: 92px; height: 130px; padding: 12px 5px 9px 14px; } .home-book-cover b { font-size: 33px; } .home-book-cover i { font-size: 15px; letter-spacing: 2px; } .home-book-info strong { font-size: 18px; } .home-book-info > span { font-size: 14.5px; }
+  .gt-jump { flex-wrap: nowrap; margin-inline: -20px; padding-inline: 20px; overflow-x: auto; scrollbar-width: none; } .gt-jump button { flex: none; }
   .gt-grid { grid-template-columns: repeat(3, 1fr); gap: 9px; } .gt-grid a { padding: 9px; } .gt-grid small { font-size: 12.5px; }
   .gt-char { padding: 20px 16px 24px; } .gt-char header { flex-wrap: wrap; gap: 6px 16px; } .gt-char h1 { font-size: 76px; } .gt-kind { order: 3; width: 100%; margin: 0; }
   .gt-hook { margin: 16px 0; font-size: 19px; } .gt-steps { padding: 14px 2px; } .gt-steps span { height: 78px; font-size: 54px; line-height: 78px; } .gt-steps .gt-old { font-size: 76px; } .gt-steps .hanzi { font-size: 48px; } .gt-steps li + li::before { top: 28px; left: -7px; font-size: 15px; } .gt-steps b { font-size: 12.5px; } .gt-steps small { max-width: 60px; font-size: 12px; } .gt-text { font-size: 16px; }

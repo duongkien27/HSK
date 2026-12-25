@@ -17,7 +17,7 @@
   function drawList() {
     document.title = "qiuhonghsk - Giải tự";
     host.innerHTML = '<header class="gt-head"><h1>Giải tự</h1><p>Chữ Hán khởi đầu từ hình vẽ. Mỗi ô là một chữ như người xưa khắc trên mai rùa hơn ba nghìn năm trước, bấm vào để đọc chuyện của nó.</p>' +
-      '<input type="search" id="gtFind" placeholder="Tìm: 家, jia, gia, nhà" aria-label="Tìm chữ"></header>' +
+      '<input type="search" id="gtFind" placeholder="Tìm: 家, jia, gia, nhà" aria-label="Tìm chữ"><div class="gt-jump" role="group" aria-label="Tới chương">' + groups.map(function (g, k) { return '<button type="button" data-k="' + k + '">' + esc(g.name) + "</button>"; }).join("") + "</div></header>" +
       groups.map(function (g) {
         return '<section class="gt-group"><h2>' + esc(g.name) + '</h2><ul class="gt-grid">' + g.items.map(function (i) {
           return '<li data-c="' + i.c + '"><a href="#' + i.c + '"><span class="gt-old" aria-hidden="true">' + i.o + '</span><span class="hanzi">' + i.c + "</span><small>" + esc(i.vn) + "</small></a></li>";
@@ -33,6 +33,11 @@
       });
       host.querySelectorAll(".gt-group").forEach(function (g) { g.hidden = !g.querySelector("li:not([hidden])"); });
       document.getElementById("gtNone").hidden = hit > 0;
+    });
+    host.querySelector(".gt-jump").addEventListener("click", function (e) {
+      if (!e.target.dataset.k) return;
+      if (input.value) { input.value = ""; input.dispatchEvent(new Event("input")); }
+      host.querySelectorAll(".gt-group")[e.target.dataset.k].scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
     window.scrollTo(0, listAt);
   }
