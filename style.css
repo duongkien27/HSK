@@ -568,7 +568,6 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .text-side .text-illustration { position: relative; top: 0; max-width: none; width: 100%; }
 .text-side .text-illustration.is-3d { aspect-ratio: 1 / 1; background: #efdcb4; }
 .text-side .text-illustration.is-3d > img { position: absolute; inset: 0; }
-.text-side .text-illustration.is-toon.is-3d { aspect-ratio: auto; } .text-side .text-illustration.is-toon.is-3d > img { bottom: auto; }
 .s3-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin-top: 10px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--orange-dark); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .s3-toggle:hover { border-color: var(--orange); background: var(--orange-light); }
 .s3-toggle:disabled { color: var(--muted); background: none; cursor: default; }
@@ -589,19 +588,12 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .s3.big { position: fixed; z-index: 150; } .s3-lock { overflow: hidden; }
 .s3.big .s3-sub { left: 50%; right: auto; width: min(860px, 94vw); transform: translateX(-50%); bottom: 64px; font-size: clamp(19px, 2.4vw, 28px); }
 .s3.big .s3-bar { padding-bottom: 10px; }
-/* Hội thoại hoạt hình (scene2d/stage.js): phụ đề và nút nằm dưới tranh, không che nhân vật */
-.is-toon .s3 { position: relative; inset: auto; display: flex; flex-direction: column; background: #2a1d14; }
-.is-toon .s3-view { position: relative; inset: auto; aspect-ratio: 4 / 3; overflow: hidden; }
-.is-toon .s3-sub { position: static; display: flex; align-items: center; justify-content: center; min-height: calc(2.9em + 12px); border-radius: 0; background: none; transform: none; }
-.is-toon .s3-bar { position: static; padding: 0 6px 6px; background: none; }
-.is-toon .s3.big { position: fixed; inset: 0; } .is-toon .s3.big .s3-view { flex: 1; min-height: 0; aspect-ratio: auto; }
-.is-toon .s3.big .s3-sub { width: auto; transform: none; }
 .dlg-line.speaking .dlg-bubble { background: var(--orange-light); }
 .dlg-avatars.jump { cursor: pointer; }
 @media (max-width: 720px) {
   .text-side { flex: none; width: 100%; max-width: none; order: -1; top: 0; z-index: 5; background: var(--card); padding-bottom: 4px; }
   .text-side .text-illustration { max-height: 260px; } .text-side .text-illustration img { max-height: 260px; }
-  .text-side .text-illustration.is-3d { aspect-ratio: 4 / 3; max-height: none; } .text-side .text-illustration.is-toon.is-3d { aspect-ratio: auto; } .text-side .text-illustration.is-3d > img { max-height: none; }
+  .text-side .text-illustration.is-3d { aspect-ratio: 4 / 3; max-height: none; } .text-side .text-illustration.is-3d > img { max-height: none; }
 }
 
 /* Reading comprehension Q&A */
