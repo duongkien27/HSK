@@ -249,7 +249,7 @@ window.addEventListener('hashchange', (e) => {
   const main = document.getElementById('main'), tabs = main.querySelector('.tabs');
   const lesson = (url) => (url.match(/#\/lesson\/\d+/) || [])[0];
   const same = tabs && lesson(e.newURL) && lesson(e.newURL) === lesson(e.oldURL);
-  const top = same ? main.scrollTop + tabs.getBoundingClientRect().top - main.getBoundingClientRect().top - 12 : 0;
+  const top = same ? main.scrollTop + tabs.getBoundingClientRect().top - main.getBoundingClientRect().top - 12 - (parseFloat(getComputedStyle(main).scrollPaddingTop) || 0) : 0;
   if (main.scrollTop > top) main.scrollTop = top;
   route();
 });

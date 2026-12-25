@@ -30,6 +30,30 @@
 
   if (page === "index" && !here) return; // trang chọn cấp không có thanh này
 
+  /* Điện thoại: lướt xuống thì thanh trên và thanh dưới trượt đi, kéo ngược lên một chút là hiện lại (CSS ở body.bars-off).
+     Trang của từng cấp cuộn trong #main, các trang ngoài cuộn cả cửa sổ. */
+  function autoHide(app) {
+    var box = app && document.getElementById("main"), page = document.scrollingElement, last = 0, turn = 0, off = false;
+    function set(v) { if (v !== off) { off = v; document.body.classList.toggle("bars-off", v); } }
+    function top() { // iOS kéo quá đầu hoặc cuối trang rồi nảy lại: không tính là đổi chiều
+      var el = box || page;
+      return Math.max(0, Math.min(box ? el.scrollTop : window.scrollY, el.scrollHeight - (box ? el.clientHeight : window.innerHeight)));
+    }
+    function show() { last = turn = top(); set(false); }
+    (box || window).addEventListener("scroll", function () {
+      if (document.body.style.position === "fixed") return; // đang mở popup, trang bị khóa cuộn
+      var y = top();
+      if (Math.abs(y - last) > window.innerHeight / 2) last = turn = y; // nhảy tới chỗ cũ khi tải lại trang, không phải tay lướt
+      if ((y > last) !== (last > turn)) turn = last; // vừa đổi chiều
+      last = y;
+      if (y < 64) set(false);
+      else if (y - turn > 14) set(true);
+      else if (turn - y > 10) set(false);
+    }, { passive: true });
+    window.addEventListener("hashchange", function () { setTimeout(show, 0); });
+    document.addEventListener("focusin", function (e) { if (e.target.closest(".topbar, .tabbar")) set(false); });
+  }
+
   function build() {
     var app = document.querySelector(".app"), bar = document.createElement("nav");
     bar.className = "tabbar" + (app ? "" : " tabbar-fixed");
@@ -56,7 +80,7 @@
       var on = here ? { home: "home", today: "today", lesson: "lessons", games: "games" }[r] : { profile: "me" }[page];
       bar.querySelectorAll("[data-tab]").forEach(function (b) { if (b.dataset.tab === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     }
-    links(); mark();
+    links(); mark(); autoHide(app);
     window.addEventListener("hashchange", mark);
     if (!here) { window.addEventListener("hsk:cloud-synced", links); window.addEventListener("pageshow", links); return; }
 

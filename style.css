@@ -2150,3 +2150,16 @@ a.glyph:hover { border-color: var(--accent-ink); } a.glyph:focus-visible { outli
 .vocab-toolbar .btn svg, .td-write .btn svg { width: 17px; height: 17px; vertical-align: -3px; }
 @media (max-width: 640px) { .td-write { flex-direction: column; align-items: stretch; padding: 18px 16px; } .vocab-toolbar .btn { flex: 1 1 auto; } .vocab-toolbar select { flex: 1; } }
 @media (max-width: 360px) { .vocab-row .vlesson { display: none; } }
+
+/* Lướt xuống thì ẩn thanh trên, thanh dưới (tabbar.js). Hai thanh nằm đè lên nội dung nên khi trượt đi trang không bị giật. */
+@media (max-width: 860px) {
+  body { --bar-top: 56px; --bar-bottom: var(--tabbar); } body.bars-off { --bar-top: 0px; --bar-bottom: 0px; }
+  .app { position: relative; } .app > .topbar, .app > .tabbar { position: absolute; inset-inline: 0; } .app > .topbar { top: 0; } .app > .tabbar { bottom: 0; z-index: 20; }
+  .main { scroll-padding: 56px 0 var(--tabbar); } .main::before { content: ""; display: block; height: 56px; } .main::after { content: ""; display: block; height: var(--tabbar); }
+  body.mock-exam-live-page .main::after { display: none; }
+  .topbar, .tabbar, .feedback-fab, .tip-fab, .back-to-top { transition: translate .24s ease, opacity .2s, transform .2s; }
+  .bars-off :is(.app > .topbar, .profile-topbar) { translate: 0 calc(-100% - 12px); } .bars-off .tabbar { translate: 0 100%; }
+  .bars-off:has(.tabbar):not(.mock-exam-live-page) :is(.feedback-fab, .tip-fab, .back-to-top), .bars-off:has(.tabbar):not(.mock-exam-live-page) > :is(.feedback-fab, .tip-fab, .back-to-top) { translate: 0 58px; }
+  .me-audio-sticky { top: var(--bar-top); transition: top .24s ease; } .fp-work.picking { bottom: var(--bar-bottom); transition: bottom .24s ease; }
+}
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) { .topbar, .tabbar, .feedback-fab, .tip-fab, .back-to-top, .me-audio-sticky, .fp-work.picking { transition: none; } }
