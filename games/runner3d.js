@@ -1,4 +1,4 @@
-/* Đường đua từ vựng — game 3D (Three.js/WebGL). Sĩ tử chạy qua cổng tam
+/* Đường đua từ vựng — game 3D (Three.js/WebGL). Thư sinh chạy dọc Việt Nam qua cổng tam
    quan 3 cửa, mỗi cửa mang một nghĩa; app.js nạp file này bằng import() khi
    người chơi bấm bắt đầu nên không ảnh hưởng tốc độ tải các trang khác. */
 import * as T from '../assets/vendor/three-games.min.js';
@@ -139,7 +139,7 @@ class Gate {
   }
 }
 
-const MODELS = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'tree_pine', 'tree_pine_tall', 'bush_large', 'rock_small', 'rock_large', 'flower_red', 'mushroom_red', 'fence'];
+const MODELS = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'bush_large', 'flower_red'];
 
 /* ---------- Game ---------- */
 export function startRunner3D({ deck, pool, diff, speak, onExit }) {
@@ -166,7 +166,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
 
     const shared = {
       red: lambert(0xc62a24), redDark: lambert(0x9e1f1d), gold: lambert(0xf4be42, { emissive: 0x4a3000 }),
-      roof: lambert(0x1f8a72), stone: lambert(0xd8cfc0), tile: lambert(0x1d6fa8),
+      roof: lambert(0xc0582f), stone: lambert(0xd8cfc0), tile: lambert(0x1d6fa8),
       studGeo: new T.SphereGeometry(0.065, 8, 6), ringGeo: new T.TorusGeometry(0.11, 0.025, 8, 16),
     };
     const gates = [new Gate(shared), new Gate(shared)];

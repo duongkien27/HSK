@@ -1,7 +1,8 @@
-/* Bắn chữ — sĩ tử bắn cung hạ diều (Three.js/WebGL). Đề cho nghĩa tiếng Việt,
+/* Bắn chữ — thư sinh bắn cung hạ diều (Three.js/WebGL). Đề cho nghĩa tiếng Việt,
    bốn con diều mang chữ Hán bay lượn; chạm vào diều mang đúng chữ để bắn. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
+import { at, box, cities, cone, merge, tileRoof, toGroup } from './vietnam.js';
 import { Particles, canvasTexture, createShell, damp, lambert, makeHanziQuestion, brief, fitText, pick, rand, shuffled } from './shell.js';
 
 const RUN_LENGTH = 20;
@@ -130,16 +131,14 @@ class Kite {
   }
 }
 
-/* ---------- Núi thu và Trường Thành ---------- */
+/* ---------- Cố đô Huế: sông Hương, Ngọ Môn, Kỳ Đài ---------- */
 const bell = (v, c, w) => Math.exp(-Math.pow((v - c) / w, 2));
-function ridgeZ(x) { return -66 + 9 * Math.sin(x * 0.047 + 0.6) + 4 * Math.sin(x * 0.11); }
+const BANK = -6.4, RIVER_Z = -37;
 function height(x, z) {
-  const n = Math.sin(x * 0.21 + z * 0.13) * 0.9 + Math.sin(x * 0.09 - z * 0.17 + 2) * 1.5 + Math.sin(x * 0.47 + z * 0.39) * 0.35;
-  let h = -11 + n;
-  h += 11.5 * bell(z, ridgeZ(x), 15) * (0.86 + 0.3 * Math.sin(x * 0.075 + 1.2) + 0.12 * Math.sin(x * 0.19));
-  h += 21 * bell(z, -112, 24) * (0.72 + 0.32 * Math.sin(x * 0.05 + 4) + 0.12 * Math.sin(x * 0.13));
-  // Ruộng bậc thang ở sườn thấp.
-  if (h < -4) { const s = 1.1, q = Math.floor(h / s); const f = h / s - q; h = (q + T.MathUtils.smoothstep(f, 0.7, 1)) * s; }
+  const n = Math.sin(x * 0.21 + z * 0.13) * 0.5 + Math.sin(x * 0.09 - z * 0.17 + 2) * 0.5;
+  const flat = bell(z, -64, 17); // khu thành phẳng
+  let h = BANK + n * 0.5 * (1 - flat) - 3.6 * bell(z, RIVER_Z + 1.5 * Math.sin(x * 0.05), 8.5);
+  h += 17 * bell(z, -122, 21) * (0.62 + 0.42 * Math.sin(x * 0.052 + 4.4) + 0.16 * Math.sin(x * 0.13));
   return h;
 }
 
@@ -154,7 +153,7 @@ class Valley {
     Object.assign(this.sun.shadow.camera, { left: -11, right: 11, top: 11, bottom: -8, near: 1, far: 50 });
     this.sun.shadow.bias = -0.0008; this.sun.shadow.normalBias = 0.03;
     scene.add(this.sun, this.sun.target);
-    this.buildSky(); this.buildTerrain(); this.buildWall(); this.buildTrees(models); this.buildHill(models); this.buildAir();
+    this.buildSky(); this.buildTerrain(); this.buildCitadel(); this.buildTrees(models); this.buildHill(models); this.buildAir();
   }
   buildSky() {
     this.skyMat = new T.ShaderMaterial({
@@ -177,48 +176,55 @@ class Valley {
   buildTerrain() {
     const geo = new T.PlaneGeometry(300, 150, 110, 74); geo.rotateX(-Math.PI / 2); geo.translate(0, 0, -86);
     const p = geo.attributes.position, col = new Float32Array(p.count * 3), c = new T.Color();
-    const low = [0xe3b84a, 0xc9c25a, 0x9dbb5b, 0xe0a63e], mid = [0x7da055, 0xc98a3c, 0xb5a04a], high = [0x9c6a48, 0x84755f];
+    const low = [0x9cc35a, 0xb3c95c, 0x8ab653, 0xc6cf68], mid = [0x6f9f5a, 0x86ad5e, 0x5f9160], high = [0x7f95a0, 0x8aa0a4], mud = 0xc9ad78;
     for (let i = 0; i < p.count; i++) {
       const x = p.getX(i), z = p.getZ(i), h = height(x, z); p.setY(i, h);
-      const n = 0.5 + 0.5 * Math.sin(x * 0.33 + z * 0.27 + Math.sin(x * 0.12) * 3);
-      const set = h < -4 ? low : h < 5 ? mid : high;
-      c.set(h < -4 ? low[((Math.round(h / 1.1) % 4) + 4) % 4] : set[Math.floor(n * 0.999 * set.length)]);
-      c.toArray(col, i * 3);
+      const n = 0.5 + 0.5 * Math.sin(x * 0.33 + z * 0.27 + Math.sin(x * 0.12) * 3), set = h < BANK + 1.6 ? low : h < 2 ? mid : high;
+      c.set(h < BANK - 0.7 ? mud : set[Math.floor(n * 0.999 * set.length)]); c.toArray(col, i * 3);
     }
     geo.setAttribute('color', new T.BufferAttribute(col, 3));
     geo.computeVertexNormals();
     this.scene.add(new T.Mesh(geo, lambert(0xffffff, { vertexColors: true, flatShading: true })));
   }
-  buildWall() {
-    const stone = lambert(0xd6b58c, { flatShading: true }), dark = lambert(0xa9835f, { flatShading: true });
-    const segs = [], merl = [];
-    const M = new T.Object3D(), pt = (x) => new T.Vector3(x, height(x, ridgeZ(x)) + 0.3, ridgeZ(x));
-    for (let x = -120; x < 120; x += 1.9) {
-      const a = pt(x), b = pt(x + 1.9), len = a.distanceTo(b);
-      M.position.copy(a).lerp(b, 0.5); M.lookAt(b); M.scale.set(1, 1, len * 1.12); M.updateMatrix(); segs.push(M.matrix.clone());
-      [0.25, 0.75].forEach((u) => [-1, 1].forEach((s) => { M.position.copy(a).lerp(b, u); M.lookAt(b); M.translateX(s * 0.72); M.translateY(1.35); M.scale.set(1, 1, 1); M.updateMatrix(); merl.push(M.matrix.clone()); }));
-    }
-    const inst = (geo, mat, list) => { const m = new T.InstancedMesh(geo, mat, list.length); list.forEach((x, i) => m.setMatrixAt(i, x)); m.frustumCulled = false; this.scene.add(m); };
-    inst(new T.BoxGeometry(1.7, 2.4, 1), stone, segs);
-    inst(new T.BoxGeometry(0.24, 0.42, 0.5), dark, merl);
-    [-84, -52, -27, -4, 21, 48, 80].forEach((x) => {
-      const g = new T.Group(), q = pt(x);
-      const add = (geo, m, y) => { const o = new T.Mesh(geo, m); o.position.y = y; g.add(o); return o; };
-      add(new T.BoxGeometry(3.4, 4.6, 3.4), stone, 1.5); add(new T.BoxGeometry(3.9, 0.4, 3.9), dark, 3.9);
-      [-1.6, -0.55, 0.55, 1.6].forEach((a) => [-1.75, 1.75].forEach((b) => { const m1 = add(new T.BoxGeometry(0.6, 0.6, 0.35), stone, 4.4); m1.position.x = a; m1.position.z = b; const m2 = add(new T.BoxGeometry(0.35, 0.6, 0.6), stone, 4.4); m2.position.x = b; m2.position.z = a; }));
-      [-0.8, 0.8].forEach((a) => { const w = add(new T.PlaneGeometry(0.6, 0.95), new T.MeshBasicMaterial({ color: 0x5b3a2a }), 2.5); w.position.set(a, 2.5, 1.72); });
-      const roof = add(new T.ConeGeometry(2.3, 1.5, 4), lambert(0x9a3b2d, { flatShading: true }), 5.4); roof.rotation.y = Math.PI / 4;
-      g.position.copy(q); this.scene.add(g);
+  buildCitadel() {
+    const V = cities({ glow: 0.25 }), add = (parts, x, z, ry = 0, k = 1, y = BANK) => { const g = toGroup(parts); g.position.set(x, y, z); g.rotation.y = ry; g.scale.setScalar(k); this.scene.add(g); return g; };
+    this.gate = add(V.ngoMon(), 0, -62);
+    this.flag = add(V.kyDai(), 0, -54);
+    [-1, 1].forEach((s) => add(V.rampart(70), s * 47, -64, 0, 1.15));
+    // Điện Thái Hoà và các mái cung điện phía sau
+    [[-9, -84, 1.5], [15, -86, 1.35], [-31, -80, 1.1], [36, -82, 1.2]].forEach(([x, z, k]) => add(V.palace(), x, z, 0, k));
+    // Sông Hương
+    this.waterMat = new T.ShaderMaterial({
+      uniforms: { time: { value: 0 }, fogColor: { value: new T.Color(0xffd9ae) } },
+      vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
+      fragmentShader: `varying vec3 vW; uniform float time; uniform vec3 fogColor;
+        float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
+        float n(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
+        void main(){ float w = n(vW.xz * vec2(0.35, 1.7) + time * vec2(0.35, 0.2)) * 0.6 + n(vW.xz * vec2(0.9, 3.6) - time * vec2(0.3, 0.4)) * 0.4;
+          vec3 c = mix(vec3(0.10,0.36,0.46), vec3(0.32,0.60,0.62), w);
+          float path = exp(-pow((vW.x + 14.0) / 9.0, 2.0)); c += vec3(1.0,0.74,0.4) * smoothstep(0.58, 0.72, w) * (0.18 + path * 0.9);
+          gl_FragColor = vec4(mix(c, fogColor, 0.12), 1.0);
+          #include <colorspace_fragment>
+        }`,
+    });
+    const water = new T.Mesh(new T.PlaneGeometry(300, 26), this.waterMat); water.rotation.x = -Math.PI / 2; water.position.set(0, BANK - 1.25, RIVER_Z); this.scene.add(water);
+    // Thuyền rồng xuôi dòng
+    const hull = new T.BoxGeometry(7, 0.9, 1.9, 20, 1, 1), p = hull.attributes.position;
+    for (let i = 0; i < p.count; i++) { const u = p.getX(i) / 3.5; p.setZ(i, p.getZ(i) * (1 - Math.pow(Math.abs(u), 3) * 0.8)); p.setY(i, p.getY(i) + Math.pow(Math.abs(u), 3) * 0.7); }
+    hull.computeVertexNormals();
+    this.boats = [[-20, RIVER_Z + 2, 0.7], [16, RIVER_Z - 3, 0.55], [48, RIVER_Z + 1, 0.8]].map(([x, z, v]) => {
+      const b = add([[hull, V.M.wood], [merge([box(3.8, 1.15, 1.35, -0.2, 0.95)]), V.M.lit], [merge([-1, 1].flatMap((s) => [-2.1, -1.1, -0.1, 0.9, 1.7].map((q) => box(0.1, 1.2, 0.1, q, 0.95, s * 0.72)))), V.M.red], [tileRoof(4.7, 2.3, 0.55, 1.55, { ends: 0.25 }), V.M.yellow], [merge([cone(0.3, 1.3, 5, 3.5, 1.5, 0, 0, 0, -0.5), at(new T.SphereGeometry(0.38, 8, 6), 3.8, 2.1), cone(0.22, 1.1, 5, -3.5, 1.5, 0, 0, 0, 0.6)]), V.M.gold]], x, z, 0, 1, BANK - 1);
+      b.userData.v = v; return b;
     });
   }
   buildTrees(models) {
-    const leaf = [0xe8792b, 0xd8452e, 0xf2b134, 0x7d9b46].map((c) => lambert(c, { flatShading: true })), bark = lambert(0x6b432c), M = new T.Object3D();
+    const leaf = [0x5c9a4c, 0xe2452e, 0x7fb357, 0x4b8450].map((c) => lambert(c, { flatShading: true })), bark = lambert(0x6b432c), M = new T.Object3D();
     const lists = {};
     for (let i = 0; i < 520; i++) {
-      const x = rand(-105, 105), z = rand(-108, -30), h = height(x, z);
-      if (h < -5.5 && Math.random() < 0.75) continue;
-      if (Math.abs(z - ridgeZ(x)) < 3.2) continue;
-      const k = pick(['tree_oak', 'tree_fat', 'tree_pine', 'tree_pine_tall']) + '|' + Math.floor(Math.random() * 4);
+      const x = rand(-105, 105), z = rand(-118, -28), h = height(x, z);
+      if (h < BANK - 0.5) continue;
+      if (z > -94 && z < -46 && (Math.abs(x) < 26 || Math.random() < 0.6)) continue; // chừa khu Ngọ Môn
+      const far = z < -98, k = pick(far ? ['tree_pine', 'tree_pine_tall', 'tree_fat'] : ['tree_oak', 'tree_fat', 'tree_oak']) + '|' + (far ? pick([0, 3]) : pick([0, 1, 2, 3]));
       M.position.set(x, h - 0.1, z); M.rotation.set(0, rand(0, 6), 0); M.scale.setScalar(rand(1.5, 3)); M.updateMatrix();
       (lists[k] = lists[k] || []).push(M.matrix.clone());
     }
@@ -239,7 +245,7 @@ class Valley {
     const p = geo.attributes.position;
     for (let i = 0; i < p.count; i++) p.setY(i, p.getY(i) + Math.sin(p.getX(i) * 0.9) * 0.06 + Math.sin(p.getZ(i) * 1.3) * 0.05);
     geo.computeVertexNormals();
-    const hill = new T.Mesh(geo, lambert(0xc9a94a)); hill.position.set(0, -5.42, 1.5); hill.receiveShadow = true; this.scene.add(hill);
+    const hill = new T.Mesh(geo, lambert(0x9cba55)); hill.position.set(0, -5.42, 1.5); hill.receiveShadow = true; this.scene.add(hill);
     const surf = (x, z) => { const u = 1 - (x / 17) ** 2 - ((z - 1.5) / 10.54) ** 2; return u > 0 ? -5.42 + 5.44 * Math.sqrt(u) : -20; };
     const M = new T.Object3D(), blades = [], N = 1500;
     for (let i = 0; i < N; i++) {
@@ -249,7 +255,7 @@ class Valley {
     }
     const blade = new T.PlaneGeometry(0.07, 0.6, 1, 2); blade.translate(0, 0.3, 0);
     const bp = blade.attributes.position; for (let i = 0; i < bp.count; i++) if (bp.getY(i) > 0.5) bp.setX(i, 0);
-    this.grassMat = lambert(0xe0bd57, { side: T.DoubleSide });
+    this.grassMat = lambert(0xb9cf62, { side: T.DoubleSide });
     this.grassMat.onBeforeCompile = (sh) => {
       sh.uniforms.uT = this.wind = { value: 0 };
       sh.vertexShader = `uniform float uT;\n${sh.vertexShader}`.replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat gx = instanceMatrix[3][0] * 0.6 + instanceMatrix[3][2]; transformed.x += position.y * position.y * (0.35 + 0.35 * sin(uT * 2.6 - gx));');
@@ -264,7 +270,7 @@ class Valley {
     };
     const green = (h) => h.h > 0.3 && h.h < 0.56;
     this.side = [
-      place('tree_oak', -6.6, -1.2, 3.7, (h) => (green(h) ? this.leaf[0] : this.bark)), place('tree_oak', 7.4, -1.4, 4, (h) => (green(h) ? this.leaf[1] : this.bark)),
+      place('tree_oak', -6.6, -1.2, 3.7, (h) => (green(h) ? this.leaf[1] : this.bark)), place('tree_oak', 7.4, -1.4, 4, (h) => (green(h) ? this.leaf[2] : this.bark)),
       place('tree_fat', 11.4, -2.2, 3.6, (h) => (green(h) ? this.leaf[2] : this.bark)), place('tree_fat', -11.2, -2, 3.6, (h) => (green(h) ? this.leaf[2] : this.bark)),
     ];
     const rock = lambert(0xa89f90, { flatShading: true });
@@ -277,7 +283,7 @@ class Valley {
       const mist = i > 8, s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, opacity: mist ? 0.5 : 0.85, depthWrite: false, fog: false }));
       const k = mist ? rand(30, 55) : rand(26, 50);
       s.scale.set(k, k * (mist ? 0.22 : 0.42), 1);
-      s.position.set(rand(-110, 110), mist ? rand(-7, -3) : rand(28, 66), mist ? rand(-58, -36) : rand(-170, -130));
+      s.position.set(rand(-110, 110), mist ? rand(-5, -2) : rand(28, 66), mist ? rand(-104, -92) : rand(-170, -130));
       s.userData.v = mist ? rand(0.5, 1.2) : rand(0.8, 1.6);
       this.scene.add(s); return s;
     });
@@ -293,11 +299,13 @@ class Valley {
     this.geese.position.set(-70, 24, -95); this.scene.add(this.geese);
     const N = 70, lg = new T.CircleGeometry(0.11, 5); lg.scale(1, 0.6, 1);
     this.leaves = new T.InstancedMesh(lg, new T.MeshBasicMaterial({ side: T.DoubleSide }), N); this.leaves.frustumCulled = false;
-    this.leafData = Array.from({ length: N }, (_, i) => { this.leaves.setColorAt(i, new T.Color(pick([0xe8792b, 0xd8452e, 0xf2b134]))); return { x: rand(-13, 13), y: rand(-1, 11), z: rand(-15, 5), v: rand(0.5, 1.2), p: rand(0, 6) }; });
+    this.leafData = Array.from({ length: N }, (_, i) => { this.leaves.setColorAt(i, new T.Color(pick([0xe2452e, 0xff6a4a, 0xf7c64a]))); return { x: rand(-13, 13), y: rand(-1, 11), z: rand(-15, 5), v: rand(0.5, 1.2), p: rand(0, 6) }; });
     this.scene.add(this.leaves); this.M = new T.Object3D();
   }
   update(t, dt) {
     if (this.wind) this.wind.value = t;
+    this.waterMat.uniforms.time.value = t;
+    this.boats.forEach((b, i) => { b.position.x += dt * b.userData.v; if (b.position.x > 70) b.position.x = -70; b.rotation.z = Math.sin(t * 0.9 + i) * 0.02; });
     this.clouds.forEach((c) => { c.position.x += dt * c.userData.v; if (c.position.x > 125) c.position.x = -125; });
     this.geese.position.x += dt * 5; if (this.geese.position.x > 95) this.geese.position.set(-95, rand(18, 32), -95);
     this.birds.forEach((b) => { const a = Math.sin(t * 5 + b.userData.p) * 0.5; b.userData.r.rotation.z = a; b.userData.l.rotation.z = -a; });
@@ -361,7 +369,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
     const kites = Array.from({ length: 8 }, () => { const k = new Kite(shared); scene.add(k.root, k.line); return k; });
     let active = [];
 
-    /* Sĩ tử và cung */
+    /* Thư sinh và cung */
     const hero = new T.Group(); scene.add(hero);
     const scholar = buildScholar(assets.scholar, { quiver: true });
     scholar.root.scale.setScalar(0.8); hero.add(scholar.root);
@@ -385,6 +393,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       camera.fov = portrait ? 58 : 44; camera.updateProjectionMatrix();
       halfW = 24.5 * Math.tan((camera.fov / 2) * Math.PI / 180) * camera.aspect;
       particles.mat.uniforms.scale.value = h * sh.pixelRatio;
+      valley.gate.position.x = portrait ? 4.5 : 9; valley.flag.position.x = portrait ? -13 : -16;
       valley.side[0].position.x = portrait ? -4.7 : -9.8; valley.side[1].position.x = portrait ? 4.9 : 10.4;
       hero.position.x = portrait ? -1.15 : -3;
       active.forEach((k, i) => slotFor(k, i));
@@ -424,6 +433,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       sfx.season = 2;
       // Mở màn đứng gần cung thủ rồi lùi ra toàn cảnh.
       camPos.set(hero.position.x + 2.6, 2.1, 4.6); look.set(hero.position.x + 0.3, 1.5, 0);
+      sh.place('顺化', 'Shùnhuà', 'Cố đô Huế', 4200);
       sh.countdown(() => { popup('射!', 'cn go'); sfx.play('go'); sfx.startMusic(); mode = 'play'; later(0.45, nextQuestion); });
     };
 

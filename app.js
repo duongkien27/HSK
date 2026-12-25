@@ -2021,7 +2021,7 @@ const GAMES = {
   },
   runner: {
     title: 'Đường đua từ vựng', cover: 'runner', bestKey: 'hsk_runner_best_v1', script: 'runner3d.js', entry: 'startRunner3D',
-    desc: 'Đưa sĩ tử lên kinh ứng thí, chạy qua đúng cửa mang nghĩa của từ.',
+    desc: 'Chạy qua Hà Nội, Huế, Đà Nẵng, Hội An, TP Hồ Chí Minh, chọn đúng cửa mang nghĩa của từ.',
     how: ['Vuốt hoặc chạm để đổi làn, trên máy tính dùng phím ← →.', 'Chạy qua cửa ghi nghĩa đúng.', 'Tông nhầm cửa là mất 1 mạng.'],
     diffs: { easy: ['Dễ', '7 giây'], normal: ['Vừa', '5,4 giây'], hard: ['Khó', '4 giây'] },
     pinyin: false, minWords: 3, start: 'Bắt đầu chạy',

@@ -1,14 +1,22 @@
-/* Cảnh của game "Đường đua từ vựng": mỗi lần qua cửa sang một cảnh mới, ghép từ nơi chốn (6),
+/* Cảnh của game "Đường đua từ vựng": mỗi lần qua cửa sang một cảnh mới, ghép từ thành phố Việt Nam (5),
    mùa (4) và thời điểm trong ngày (4). Cảnh mới lan từ cửa ra xa như một làn sóng: shader so khoảng
    cách tới máy quay với uWave để biết chỗ nào đã đổi, chỗ nào còn là cảnh cũ. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { canvasTexture, lambert, pick, rand } from './shell.js';
+import { at, box, cities, cyl, hoian, merge } from './vietnam.js';
 
 export const LANE = 2.7;
 const CHUNK_LEN = 32, CHUNKS = 5, PI = Math.PI;
 
 /* ---------- Bảng cảnh ---------- */
-const PLACES = ['forest', 'bamboo', 'lake', 'village', 'wall', 'field'];
+const CITIES = {
+  hanoi: { cn: '河内', py: 'Hénèi', vn: 'Hà Nội', hill: 0.35 },
+  hue: { cn: '顺化', py: 'Shùnhuà', vn: 'Huế', hill: 0.9 },
+  danang: { cn: '岘港', py: 'Xiàngǎng', vn: 'Đà Nẵng', hill: 1 },
+  hoian: { cn: '会安', py: 'Huì’ān', vn: 'Hội An', hill: 0.4 },
+  saigon: { cn: '胡志明市', py: 'Húzhìmíng Shì', vn: 'TP Hồ Chí Minh', hill: 0 },
+};
+const PLACES = Object.keys(CITIES);
 const TIMES = [
   { cn: '早上', py: 'zǎoshang', vn: 'buổi sáng', sun: 0xffd2a4, sunI: 2.4, hemi: 1.5, glow: 0.6, star: 0, pos: [13, 9, 2], disc: [0.42, 0.13, -1], size: 0.9985, ray: 0xffd9a0 },
   { cn: '中午', py: 'zhōngwǔ', vn: 'buổi trưa', sun: 0xfff6e0, sunI: 2.9, hemi: 1.75, glow: 0.3, star: 0, pos: [-7, 19, 9], disc: [-0.34, 0.5, -1], size: 0.9988, ray: 0xfff2cc },
@@ -16,19 +24,19 @@ const TIMES = [
   { cn: '晚上', py: 'wǎnshang', vn: 'ban đêm', sun: 0xa9bcff, sunI: 1.5, hemi: 1.05, glow: 1.9, star: 1, pos: [-9, 17, 9], disc: [0.34, 0.27, -1], size: 0.9983, ray: 0xc4d2ff },
 ];
 const SEASONS = [
-  { cn: '春天', py: 'chūntiān', vn: 'mùa xuân', leaf: 0xf9a8c4, leaf2: 0x93cf74, bam: 0x8fc653, grass: 0x8fcf6a, crop: 0xf7d437, water: 0x5fb9c9, lotus: 0xf7b6cf, petal: 0xffc4d8, snow: 0,
+  { leaf: 0xf9a8c4, leaf2: 0x93cf74, grass: 0x8fcf6a, water: 0x5fb9c9, lotus: 0xf7b6cf, petal: 0xffc4d8, rain: 0,
     sky: [[0x7fa6e0, 0xffd3d0], [0x5fb4ee, 0xffe3ea], [0x7163c4, 0xffb09a], [0x141a52, 0x5a5aa8]] },
-  { cn: '夏天', py: 'xiàtiān', vn: 'mùa hè', leaf: 0x5cc26a, leaf2: 0x3fa765, bam: 0x63b04a, grass: 0x7ecb56, crop: 0x9a72dc, water: 0x3fa9d8, lotus: 0xf26d9c, petal: 0xe8ffd0, snow: 0,
+  { leaf: 0x5cc26a, leaf2: 0x3fa765, grass: 0x7ecb56, water: 0x3fa9d8, lotus: 0xf26d9c, petal: 0xe8ffd0, rain: 0,
     sky: [[0x5aa6dc, 0xffe6b8], [0x2f9be8, 0xd9f3ff], [0x4a5fc0, 0xff9a6a], [0x0a1a4a, 0x2f6a94]] },
-  { cn: '秋天', py: 'qiūtiān', vn: 'mùa thu', leaf: 0xf08a35, leaf2: 0xdc5a34, bam: 0xb9b04a, grass: 0xc3b152, crop: 0xe8a83a, water: 0x4f9bb0, lotus: 0xd98a4a, petal: 0xff8a3c, snow: 0,
+  { leaf: 0xf08a35, leaf2: 0xdc5a34, grass: 0xc3b152, water: 0x4f9bb0, lotus: 0xd98a4a, petal: 0xff8a3c, rain: 0,
     sky: [[0x8aa0cc, 0xffdcae], [0x4f9fd8, 0xffedcf], [0x7a5ab0, 0xffa050], [0x1a1440, 0x6a4a80]] },
-  { cn: '冬天', py: 'dōngtiān', vn: 'mùa đông', leaf: 0xb9cdd2, leaf2: 0x55877a, bam: 0x7fa870, grass: 0xe6eef4, crop: 0xdfe8ee, water: 0xb4dbec, lotus: 0xe9f3f8, petal: 0xffffff, snow: 1,
-    sky: [[0x8fb0dc, 0xffdfe2], [0x7fb8e4, 0xeaf4fc], [0x6f7fc0, 0xf6b8c0], [0x0c1a3e, 0x5a7ab0]] },
+  { leaf: 0x86a867, leaf2: 0x5f9068, grass: 0xa6bf7c, water: 0x6fa6b4, lotus: 0xd8c7a0, petal: 0xdcebf5, rain: 1,
+    sky: [[0x8fb0dc, 0xffe6dc], [0x86b4d8, 0xe6eef4], [0x6f7fc0, 0xf6b8a8], [0x0c1a3e, 0x4a5f92]] },
 ];
-const TINTS = ['leaf', 'leaf2', 'bam', 'grass', 'crop', 'water', 'lotus'];
+const TINTS = ['leaf', 'leaf2', 'grass', 'water', 'lotus'];
 /* Mỗi cửa đổi cả mùa, giờ và nơi chốn; 20 cửa liên tiếp không trùng cảnh nào. */
 export const sceneAt = (n) => ({ season: n % 4, time: (n + Math.floor((n % 16) / 4)) % 4, place: PLACES[n % PLACES.length] });
-export const sceneName = ({ season: s, time: t }) => [`${SEASONS[s].cn}的${TIMES[t].cn}`, `${SEASONS[s].py} de ${TIMES[t].py}`, `${TIMES[t].vn[0].toUpperCase()}${TIMES[t].vn.slice(1)} ${SEASONS[s].vn}`];
+export const sceneName = ({ place, time: t }) => { const c = CITIES[place]; return [`${c.cn}的${TIMES[t].cn}`, `${c.py} de ${TIMES[t].py}`, `${c.vn}, ${TIMES[t].vn}`]; };
 
 // Uốn cong mặt đất theo chiều sâu (kiểu Subway Surfers). Riêng depth pass của
 // bóng đổ phải giữ phép chiếu gốc, vì "chiều sâu" ở đó là của đèn.
@@ -41,17 +49,16 @@ T.ShaderLib.depth.vertexShader = T.ShaderLib.depth.vertexShader.replace('#includ
 
 
 /* ---------- Vật liệu theo mùa ---------- */
-const U = { uWave: { value: 999 }, uEdge: { value: 0 }, uSnow: { value: new T.Vector2() } };
+const U = { uWave: { value: 999 }, uEdge: { value: 0 } };
 TINTS.forEach((k) => { U[`a_${k}`] = { value: new T.Color() }; U[`b_${k}`] = { value: new T.Color() }; });
 const ALWAYS = { value: new T.Vector2(-1e4, 1e4) };
-/* tint: màu đổi theo mùa; snow: mức phủ tuyết ở mặt ngửa; show: khoảng cách mà nơi chốn này được hiện */
-function seasonal(m, { tint, snow = 1, show = ALWAYS } = {}) {
+/* tint: màu đổi theo mùa; show: khoảng cách mà nơi chốn này được hiện */
+function seasonal(m, { tint, show = ALWAYS } = {}) {
   m.onBeforeCompile = (sh) => {
-    Object.assign(sh.uniforms, { uWave: U.uWave, uEdge: U.uEdge, uSnow: U.uSnow, uShow: show, uSnowK: { value: snow }, uA: tint ? U[`a_${tint}`] : { value: new T.Color(1, 1, 1) }, uB: tint ? U[`b_${tint}`] : { value: new T.Color(1, 1, 1) } });
+    Object.assign(sh.uniforms, { uWave: U.uWave, uEdge: U.uEdge, uShow: show, uA: tint ? U[`a_${tint}`] : { value: new T.Color(1, 1, 1) }, uB: tint ? U[`b_${tint}`] : { value: new T.Color(1, 1, 1) } });
     sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying float vFar;').replace('#include <project_vertex>', '#include <project_vertex>\nvFar = -mvPosition.z;');
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vFar; uniform float uWave, uEdge, uSnowK; uniform vec2 uSnow, uShow; uniform vec3 uA, uB;')
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vFar; uniform float uWave, uEdge; uniform vec2 uShow; uniform vec3 uA, uB;')
       .replace('#include <color_fragment>', '#include <color_fragment>\nif (vFar < uShow.x || vFar > uShow.y) discard;\nfloat isNew = step(vFar, uWave); diffuseColor.rgb *= mix(uA, uB, isNew);')
-      .replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nfloat up = dot(normal, normalize((viewMatrix * vec4(0.0, 1.0, 0.0, 0.0)).xyz));\ndiffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.93, 0.96, 1.0), smoothstep(0.25, 0.6, up) * mix(uSnow.x, uSnow.y, isNew) * uSnowK);')
       .replace('#include <opaque_fragment>', 'outgoingLight += vec3(1.0, 0.86, 0.55) * uEdge * smoothstep(7.0, 0.0, abs(vFar - uWave));\n#include <opaque_fragment>');
   };
   m.customProgramCacheKey = () => 'seasonal';
@@ -59,45 +66,28 @@ function seasonal(m, { tint, snow = 1, show = ALWAYS } = {}) {
 }
 
 /* ---------- Khối dựng bằng code: [hình, vật liệu] ---------- */
-const at = (geo, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) => { const o = new T.Object3D(); o.position.set(x, y, z); o.rotation.set(rx, ry, rz); o.updateMatrix(); return geo.applyMatrix4(o.matrix); };
 const flat = (c, x) => lambert(c, Object.assign({ flatShading: true }, x));
 const tinted = (key) => { const m = flat(0xffffff); m.userData.tint = key; return m; };
-const box = (w, h, d, ...p) => at(new T.BoxGeometry(w, h, d), ...p), cyl = (a, b, h, n, ...p) => at(new T.CylinderGeometry(a, b, h, n), ...p), cone = (r, h, n, ...p) => at(new T.ConeGeometry(r, h, n), ...p);
-function merge(list) { // gộp các khối cùng vật liệu thành một lưới
-  const P = [], N = [], V = []; list.forEach((g) => { const q = g.index ? g.toNonIndexed() : g; P.push(...q.attributes.position.array); N.push(...q.attributes.normal.array); V.push(...q.attributes.uv.array); });
-  const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(P, 3)); g.setAttribute('normal', new T.Float32BufferAttribute(N, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(V, 2)); return g;
-}
-/* Mái ngói cong hai đầu */
-function curvedRoof(w, d, rise, y, thick = 0.2) {
-  const geo = new T.BoxGeometry(w, thick, d, 14, 1, 8), p = geo.attributes.position;
-  for (let i = 0; i < p.count; i++) { const u = p.getX(i) / (w / 2), v = p.getZ(i) / (d / 2), a = 1 - Math.abs(v); p.setY(i, p.getY(i) + y + 0.45 * Math.pow(Math.abs(u), 3) + rise * a * (0.55 + 0.45 * a)); }
-  geo.computeVertexNormals(); return geo;
-}
 function kits(windowMat) {
-  const wood = flat(0x7a4a30), red = flat(0xb8312a), white = flat(0xf1e8d8), tile = flat(0x4f6270), teal = flat(0x2b8a78), gold = flat(0xf0b93a), stone = flat(0xb9aa8e), stone2 = flat(0x9c8d73), dark = flat(0x4a3f36), straw = flat(0xd9b765);
-  const ring = (n, f) => Array.from({ length: n }, (_, i) => f((i / n) * PI * 2, i)), K = {};
-  // Bụi trúc: thân có đốt, lá thành chùm nhọn
-  { const st = [], lv = []; [[0, 0, 0.04, 8.2], [0.55, 0.25, -0.07, 7.2], [-0.4, 0.45, 0.09, 7.7], [0.15, -0.5, 0.02, 6.4]].forEach(([x, z, r, h], k) => { const s = [], n = 7; for (let i = 0; i < n; i++) { s.push(cyl(0.075, 0.085, h / n - 0.05, 6, 0, (i + 0.5) * (h / n)), cyl(0.1, 0.1, 0.05, 6, 0, (i + 1) * (h / n))); } st.push(at(merge(s), x, 0, z, 0, 0, r)); for (let i = 0; i < 9; i++) { const y = h * (0.46 + i * 0.062), a = i * 2.4 + k, q = 0.75 - i * 0.03; const c = new T.ConeGeometry(0.34, 1.7, 4); c.scale(1, 1, 0.35); lv.push(at(c, x - r * y + Math.cos(a) * q, y - 0.1, z + Math.sin(a) * q, 0, -a, -1.95)); } });
-    K.bamboo = [[merge(st), tinted('bam')], [merge(lv), tinted('leaf2')]]; K.bamboo[1][1] = tinted('bam'); K.bamboo[1][1].color.set(0xd8f0b8); }
-  // Đình hóng mát sáu mái
-  K.pavilion = [[merge([cyl(2.5, 2.7, 0.4, 6, 0, 0.2), cyl(2.2, 2.4, 0.2, 6, 0, 0.5)]), stone], [merge(ring(6, (a) => cyl(0.13, 0.15, 2.9, 8, Math.cos(a) * 1.8, 2, Math.sin(a) * 1.8))), red], [(() => { const g = new T.ConeGeometry(3.1, 1.9, 6, 6), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const t = (0.95 - p.getY(i)) / 1.9; p.setY(i, p.getY(i) - Math.sin(t * PI) * 0.42 + Math.pow(t, 6) * 0.25); } g.computeVertexNormals(); return at(g, 0, 4.3, 0, 0, PI / 6); })(), teal], [merge([cyl(0.12, 0.2, 0.4, 8, 0, 5.35), at(new T.SphereGeometry(0.22, 10, 8), 0, 5.65), ...ring(6, (a) => box(0.08, 0.25, 1.75, Math.cos(a + PI / 6) * 1.55, 3.35, Math.sin(a + PI / 6) * 1.55, 0, -a - PI / 6))]), gold]];
+  const wood = flat(0x7a4a30), stone = flat(0xb9aa8e), straw = flat(0xd9b765);
+  const ring = (n, f) => Array.from({ length: n }, (_, i) => f((i / n) * PI * 2, i)), K = {}, C = cities(), H = hoian();
+  const lit = (parts) => parts.map(([g, m]) => [g, m === C.M.lit || m === H.M.lit ? windowMat : m]); // cửa sáng đèn khi trời tối
   K.water = [[at(new T.PlaneGeometry(56, CHUNK_LEN + 0.02, 2, 24), 34.2, 0.035, 0, -PI / 2), tinted('water')]]; K.water[0][1].userData.water = true;
   K.bank = [[merge(Array.from({ length: 16 }, (_, i) => box(0.7 + (i % 3) * 0.14, 0.3 + (i % 4) * 0.06, 1.9, (i % 2) * 0.16, 0.06, -i * 2, 0, (i % 5) * 0.05))), stone]];
   K.lotus = [[merge([[0, 0, 0.62], [0.95, 0.4, 0.45], [-0.55, 0.8, 0.5], [0.4, -0.9, 0.4]].map(([x, z, r]) => at(new T.CylinderGeometry(r, r * 0.9, 0.05, 11, 1, false, 0.25, 5.8), x, 0.08, z))), tinted('leaf2')], [merge([[0.2, 0.25, 0.34], [-0.7, 0.5, 0.26]].flatMap(([x, z, s]) => [...ring(7, (a) => { const g = new T.ConeGeometry(0.16, 1, 4); g.scale(s, s, s * 0.5); return at(g, x + Math.cos(a) * s * 0.42, 0.4, z + Math.sin(a) * s * 0.42, 0, -a, -0.62); }), cyl(0.025, 0.025, 0.4, 5, x, 0.2, z)])), tinted('lotus')]];
   K.boat = [[merge([(() => { const g = new T.BoxGeometry(1.1, 0.4, 4.2, 2, 1, 10), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const v = Math.abs(p.getZ(i) / 2.1); p.setX(i, p.getX(i) * (1 - 0.65 * v * v)); p.setY(i, p.getY(i) + 0.22 + v * v * v * 0.45); } g.computeVertexNormals(); return g; })()]), wood], [at(new T.CylinderGeometry(0.62, 0.62, 1.7, 12, 1, true, -PI / 2, PI), 0, 0.45, 0, PI / 2, 0, 0), straw]]; K.boat[1][1].side = T.DoubleSide;
-  // Nhà cổ, cửa sổ sáng đèn khi trời tối
-  const house = (w, h, d, two) => [[merge([box(w, h, d, 0, h / 2), ...(two ? [box(w * 0.78, 2.1, d * 0.75, 0, h + 1.9)] : [])]), white], [merge([box(w + 0.1, 0.5, d + 0.1, 0, 0.25), ...[-1, -0.34, 0.34, 1].map((q) => box(0.18, h, 0.18, q * (w / 2 - 0.05), h / 2, d / 2)), box(1.15, 1.9, 0.1, 0, 1.2, d / 2 + 0.03), box(w, 0.18, 0.16, 0, h - 0.15, d / 2)]), wood], [merge([curvedRoof(w + 1.3, d + 1.5, 1.35, h), ...(two ? [curvedRoof(w * 0.78 + 1.2, d * 0.75 + 1.2, 1.15, h + 2.9)] : [])]), tile], [merge([box(w * 0.7, 0.2, 0.24, 0, h + 1.5), ...(two ? [box(w * 0.6, 0.2, 0.24, 0, h + 4.2)] : [])]), stone2], [merge([[-w * 0.33, 1.65], [w * 0.33, 1.65], ...(two ? [[-w * 0.2, h + 1.9], [w * 0.2, h + 1.9]] : [])].map(([x, y]) => box(w * 0.2, 1.0, 0.06, x, y, (y > h ? d * 0.375 : d / 2) + 0.05))), windowMat], [merge([[-w * 0.33, 1.65], [w * 0.33, 1.65]].flatMap(([x, y]) => [box(0.05, 1.05, 0.05, x, y, d / 2 + 0.1), box(w * 0.2, 0.05, 0.05, x, y, d / 2 + 0.1)])), wood]];
-  K.house = house(5.4, 2.9, 3.8, false); K.tall = house(5.8, 3.1, 4.2, true);
-  // Trường Thành: đoạn tường dài bằng một khúc đường, có lỗ châu mai và vọng lâu
-  K.wall = [[merge([at(new T.BoxGeometry(2.2, 3, CHUNK_LEN, 1, 1, 20), 0, 1.5, -CHUNK_LEN / 2), ...Array.from({ length: 20 }, (_, i) => [-1, 1].map((s) => box(0.36, 0.7, 0.95, s * 0.92, 3.6, -0.8 - i * 1.6))).flat()]), stone], [merge([at(new T.BoxGeometry(2.45, 0.2, CHUNK_LEN, 1, 1, 20), 0, 3.12, -CHUNK_LEN / 2), at(new T.BoxGeometry(2.5, 0.45, CHUNK_LEN, 1, 1, 20), 0, 0.22, -CHUNK_LEN / 2)]), stone2]];
-  K.tower = [[merge([box(4.4, 6, 4.6, 0, 3), ...[-1, 1].flatMap((s) => [-1, 0, 1].flatMap((q) => [box(0.8, 0.75, 0.4, q * 1.75, 6.55, s * 2.2), box(0.4, 0.75, 0.8, s * 2.05, 6.55, q * 1.75)]))]), stone], [merge([box(4.8, 0.3, 5, 0, 6.1), box(4.6, 0.25, 4.8, 0, 3.6)]), stone2], [merge([-1, 1].flatMap((s) => [-1.2, 0, 1.2].flatMap((q) => [box(0.06, 0.9, 0.6, s * 2.21, 4.7, q), at(new T.CylinderGeometry(0.3, 0.3, 0.06, 12), s * 2.21, 5.15, q, 0, 0, PI / 2), box(0.6, 0.9, 0.06, q, 4.7, s * 2.31)]))), dark]];
-  K.flag = [[cyl(0.05, 0.05, 3, 6, 0, 1.5), wood], [(() => { const g = new T.PlaneGeometry(1.5, 0.95, 8, 1), p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin((p.getX(i) + 0.75) * 4) * 0.12); g.computeVertexNormals(); return at(g, 0.78, 2.45); })(), flat(0xd8392e, { side: T.DoubleSide })]];
   K.hill = [[(() => { const g = new T.SphereGeometry(1, 11, 7, 0, PI * 2, 0, PI / 2), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const k = 1 + Math.sin(p.getX(i) * 7 + p.getZ(i) * 5) * 0.08; p.setXYZ(i, p.getX(i) * k, p.getY(i) * k, p.getZ(i) * k); } g.computeVertexNormals(); return g; })(), tinted('grass')]];
-  // Luống hoa / lúa: mỗi khóm vài bông, trải thành hàng
-  K.crop = [[merge([[0, 0, 0.62], [0.34, 0.2, 0.5], [-0.3, 0.28, 0.56], [0.1, -0.34, 0.52]].map(([x, z, h]) => cone(0.17, h, 5, x, 0.3 + h / 2, z))), tinted('crop')], [merge([[0, 0], [0.34, 0.2], [-0.3, 0.28], [0.1, -0.34]].map(([x, z]) => cone(0.16, 0.6, 4, x, 0.28, z))), tinted('grass')]]; K.crop[1][1].color.set(0xc4d8a8);
-  K.hut = [[merge([box(3.2, 1.9, 2.8, 0, 0.95)]), white], [merge([box(0.9, 1.5, 0.08, 0, 0.75, 1.42), ...[-1, 1].flatMap((s) => [-1, 1].map((q) => box(0.16, 2, 0.16, s * 1.6, 1, q * 1.4)))]), wood], [curvedRoof(4.5, 4.2, 1.6, 1.9, 0.34), straw]];
-  K.hay = [[merge([cyl(0.75, 0.95, 1.1, 10, 0, 0.55), cone(0.95, 0.9, 10, 0, 1.5)]), straw]];
-  K.stall = [[merge([box(2.4, 0.8, 1, 0, 0.4), ...[-1, 1].map((q) => cyl(0.05, 0.05, 2.4, 6, q * 1.15, 1.2, 0.45))]), wood], [merge(Array.from({ length: 4 }, (_, i) => box(0.35, 0.06, 1.7, -1.05 + i * 0.7, 2.4, 0.1, 0.22))), red], [merge(Array.from({ length: 4 }, (_, i) => box(0.35, 0.06, 1.7, -0.7 + i * 0.7, 2.4, 0.1, 0.22))), white], [merge(Array.from({ length: 9 }, (_, i) => at(new T.SphereGeometry(0.13, 7, 5), -0.95 + (i % 5) * 0.46, 0.92, i > 4 ? 0.25 : -0.15))), flat(0xf08a2c)]];
+  // Hà Nội
+  K.thapRua = lit(C.thapRua()); K.theHuc = C.theHuc(); K.khueVan = lit(C.khueVan()); K.street = C.street(-CHUNK_LEN / 2, CHUNK_LEN / 2); K.street2 = C.street(-CHUNK_LEN / 2, CHUNK_LEN / 2, 5);
+  // Huế
+  K.ngoMon = lit(C.ngoMon()); K.kyDai = C.kyDai(); K.rampart = C.rampart(CHUNK_LEN); K.palace = lit(C.palace()); K.urn = C.urn();
+  // Đà Nẵng
+  ['head', 'body', 'tail', 'none'].forEach((p) => { K[`dragon_${p}`] = C.dragon(CHUNK_LEN, p); }); K.beach = C.beach(CHUNK_LEN); [0, 1, 2].forEach((i) => { K[`parasol${i}`] = C.parasol(i); }); K.basket = C.basket(); K.coconut = C.coconut();
+  // Hội An
+  const fit = (parts) => { const xs = parts.map(([g]) => { g.computeBoundingBox(); return [g.boundingBox.min.x, g.boundingBox.max.x]; }), a = Math.min(...xs.map((x) => x[0])), z = Math.max(...xs.map((x) => x[1])); parts.forEach(([g]) => { g.translate(-(a + z) / 2, 0, 0); g.scale(CHUNK_LEN / (z - a), 1, 1); }); return parts; };
+  K.oldTown = fit(H.row(0, 30)); K.chuaCau = lit(H.bridge()); K.areca = H.palm(7); K.garland = H.garland([-7.4, 9.6, 0], [7.4, 9.6, 0], 7, 1, 0.3);
+  // TP Hồ Chí Minh
+  K.benThanh = lit(C.benThanh()); K.notreDame = lit(C.notreDame()); K.landmark = C.landmark(); K.bitexco = C.bitexco(); [14, 20, 27].forEach((h, i) => { K[`block${i}`] = C.block(h, 5 + i * 0.6); }); K.scooter = C.scooter();
   return K;
 }
 
@@ -106,7 +96,7 @@ export class World {
   constructor(scene, models) {
     this.scene = scene; this.scroll = 0; this.eye = 8; this.wave = 999;
     this.cur = Object.fromEntries(['top', 'low', 'sun', 'petal', 'ray'].map((k) => [k, new T.Color()]));
-    Object.assign(this.cur, { sunI: 1, hemi: 1, star: 0, glow: 0, size: 0.998, snow: 0, pos: new T.Vector3(), disc: new T.Vector3() });
+    Object.assign(this.cur, { sunI: 1, hemi: 1, star: 0, glow: 0, size: 0.998, rain: 0, hill: 1, pos: new T.Vector3(), disc: new T.Vector3() });
     scene.fog = new T.Fog(0xffffff, 42, 118);
     this.hemi = new T.HemisphereLight(0xffffff, 0x9bbf7a, 1);
     this.sun = new T.DirectionalLight(0xffffff, 1);
@@ -129,10 +119,9 @@ export class World {
   go(next, now = false) {
     const from = this.at || next; this.settle(); this.at = next; this.night = next.time === 3;
     TINTS.forEach((k) => { U[`a_${k}`].value.set(SEASONS[from.season][k]); U[`b_${k}`].value.set(SEASONS[next.season][k]); });
-    U.uSnow.value.set(SEASONS[from.season].snow, SEASONS[next.season].snow);
     this.leaving = from.place !== next.place && !now ? this.places[from.place] : null;
     Object.values(this.places).forEach((p) => { p.root.visible = p === this.places[next.place] || p === this.leaving; });
-    const S = SEASONS[next.season], M = TIMES[next.time]; this.goal = { top: S.sky[next.time][0], low: S.sky[next.time][1], sun: M.sun, petal: this.night && next.season === 1 ? 0xffe66a : S.petal, ray: M.ray, sunI: M.sunI, hemi: M.hemi, star: M.star, glow: M.glow, size: M.size, snow: S.snow, pos: M.pos, disc: M.disc };
+    const S = SEASONS[next.season], M = TIMES[next.time]; this.goal = { top: S.sky[next.time][0], low: S.sky[next.time][1], sun: M.sun, petal: this.night && next.season === 1 ? 0xffe66a : S.petal, ray: M.ray, sunI: M.sunI, hemi: M.hemi, star: M.star, glow: M.glow, size: M.size, rain: S.rain, hill: CITIES[next.place].hill, pos: M.pos, disc: M.disc };
     this.wave = now ? 999 : 4; if (now) this.blend(1); this.ranges();
   }
   /* Vẽ thử một lần mọi nơi chốn để lúc qua cửa không bị khựng */
@@ -147,7 +136,7 @@ export class World {
   }
   blend(k) {
     const c = this.cur, g = this.goal, t = this.tmp || (this.tmp = new T.Color());
-    ['top', 'low', 'sun', 'petal', 'ray'].forEach((n) => c[n].lerp(t.set(g[n]), k)); ['sunI', 'hemi', 'star', 'glow', 'size', 'snow'].forEach((n) => { c[n] += (g[n] - c[n]) * k; });
+    ['top', 'low', 'sun', 'petal', 'ray'].forEach((n) => c[n].lerp(t.set(g[n]), k)); ['sunI', 'hemi', 'star', 'glow', 'size', 'rain', 'hill'].forEach((n) => { c[n] += (g[n] - c[n]) * k; });
     ['pos', 'disc'].forEach((n) => { c[n].x += (g[n][0] - c[n].x) * k; c[n].y += (g[n][1] - c[n].y) * k; c[n].z += (g[n][2] - c[n].z) * k; });
   }
   buildSky() {
@@ -172,7 +161,7 @@ export class World {
     this.sky.renderOrder = -10;
     this.scene.add(this.sky);
 
-    // Núi xa kiểu tranh thuỷ mặc: 3 lớp, càng xa càng nhạt về màu chân trời.
+    // Núi xa: 3 lớp, càng xa càng nhạt về màu chân trời.
     this.mountains = [0.28, 0.5, 0.72].map((mix, layer) => {
       const shape = new T.Shape();
       const W = 420;
@@ -218,7 +207,7 @@ export class World {
     grassTex.wrapS = grassTex.wrapT = T.RepeatWrapping;
     grassTex.repeat.set(20, 20);
     this.grassTex = grassTex;
-    this.grassMat = seasonal(lambert(0xffffff, { map: grassTex, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 3000 }), { tint: 'grass', snow: 0.55 });
+    this.grassMat = seasonal(lambert(0xffffff, { map: grassTex, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 3000 }), { tint: 'grass' });
     const grass = new T.Mesh(new T.PlaneGeometry(160, 160, 8, 60), this.grassMat);
     grass.rotation.x = -Math.PI / 2; grass.position.set(0, -0.02, -60); grass.receiveShadow = true;
     this.scene.add(grass);
@@ -243,7 +232,7 @@ export class World {
     pathTex.repeat.set(1, 18);
     this.pathTex = pathTex;
     const width = LANE * 3 + 1.1;
-    const path = new T.Mesh(new T.PlaneGeometry(width, 150, 1, 60), seasonal(lambert(0xffffff, { map: pathTex }), { snow: 0.42 }));
+    const path = new T.Mesh(new T.PlaneGeometry(width, 150, 1, 60), seasonal(lambert(0xffffff, { map: pathTex })));
     path.rotation.x = -Math.PI / 2; path.position.set(0, 0.01, -58); path.receiveShadow = true;
     this.scene.add(path);
     [-1, 1].forEach((s) => {
@@ -275,27 +264,72 @@ export class World {
     const ID = new T.Matrix4(); Object.entries(kits(this.window)).forEach(([name, parts]) => { prims[name] = parts.map(([geo, mat]) => ({ geo, mat, m: ID })); });
 
     /* Mỗi nơi chốn có bộ vật liệu riêng (cùng một chương trình shader) để ẩn, hiện theo làn sóng */
-    const M = new T.Object3D(), sides = [-1, 1], len = CHUNK_LEN, tree = ['tree_oak', 'tree_fat', 'tree_autumn', 'tree_oak'], pines = ['tree_pine', 'tree_pine_tall'];
+    const M = new T.Object3D(), sides = [-1, 1], len = CHUNK_LEN, tree = ['tree_oak', 'tree_fat', 'tree_autumn', 'tree_oak'];
+    /* face(s): góc quay để mặt tiền nhìn ra đường */
+    const face = (s) => -s * PI / 2;
+    const greens = (add, s, n, x0, x1, k0 = 3, k1 = 4.4) => { for (let i = 0; i < n; i++) add(pick(tree), s * rand(x0, x1), -(i + rand(0.1, 0.9)) * (len / n), rand(k0, k1)); };
+    const low = (add, s, n) => { for (let i = 0; i < n; i++) add('bush_large', s * rand(6, 7), -rand(0, len), rand(1.2, 1.9)); for (let i = 0; i < n; i++) add('flower_red', s * rand(5.6, 6.8), -rand(0, len), rand(1.6, 2.4)); };
+    // Đường chân trời đứng yên ở cuối đường
+    const SKYLINE = { saigon: [['landmark', 13, -96, 1.05, 0.3], ['bitexco', -15, -92, 1.05, 0.4], ['block2', -27, -98, 1.3, 0], ['block1', 25, -92, 1.35, 0], ['block0', -7, -100, 1.5, 0], ['block2', 5, -104, 1.1, 0]] };
     const LAYOUT = {
-      forest(add) { sides.forEach((s) => { for (let i = 0; i < 5; i++) add(pick(tree), s * rand(8.2, 11), -i * (len / 5) - rand(0, 4), rand(2.9, 4.1), undefined, rand(0.92, 1.12)); for (let i = 0; i < 9; i++) add(pick([...pines, 'tree_fat', 'tree_oak']), s * rand(13, 34), -rand(0, len), rand(3.6, 6.2)); for (let i = 0; i < 6; i++) add('bush_large', s * rand(5.9, 8.5), -rand(0, len), rand(1.8, 3)); for (let i = 0; i < 9; i++) add(pick(['flower_red', 'flower_red', 'mushroom_red']), s * rand(5.5, 9), -rand(0, len), rand(1.6, 2.4)); for (let i = 0; i < 2; i++) add(pick(['rock_small', 'rock_large']), s * rand(6.2, 13), -rand(0, len), rand(1.8, 3.4)); for (let i = 0; i < len / 2; i++) add('fence', s * 5.35, -i * 2, 2, PI / 2); }); },
-      bamboo(add) { sides.forEach((s) => { for (let i = 0; i < 13; i++) add('bamboo', s * rand(6.9, 9.4), -i * (len / 13) - rand(0, 1.5), rand(0.85, 1.15)); for (let i = 0; i < 22; i++) add('bamboo', s * rand(10, 27), -rand(0, len), rand(1, 1.45)); for (let i = 0; i < 5; i++) add('rock_small', s * rand(5.7, 7), -rand(0, len), rand(1.5, 2.6)); for (let i = 0; i < 4; i++) add('bush_large', s * rand(5.8, 7.4), -rand(0, len), rand(1.5, 2.3)); }); },
-      lake(add, n) { sides.forEach((s) => { add('water', 0, -len / 2, 1, s > 0 ? 0 : PI); add('bank', s * 6.1, -0.9, 1, 0); for (let i = 0; i < 17; i++) add('lotus', s * rand(7.4, 20), -rand(0, len), rand(0.8, 1.5)); for (let i = 0; i < 4; i++) add('rock_large', s * rand(8, 30), -rand(0, len), rand(1.6, 4)); for (let i = 0; i < 6; i++) add(pick(pines.concat('tree_oak')), s * rand(38, 50), -rand(0, len), rand(4.5, 7)); add('hill', s * 47, -rand(6, 26), 14, undefined, 0.3); add('boat', s * rand(10.5, 13), -rand(18, 27), 1, rand(-0.7, 0.7)); }); if (n % 2) add('pavilion', 11.5, -9, 1.05); else add('pavilion', -12, -10, 1.05); },
-      village(add) { sides.forEach((s) => { const y = -s * PI / 2; add('tall', s * 10.4, -5, 1, y); add('house', s * 10, -12.2, 1, y); add('house', s * 10.6, -19, 1.05, y); add('tall', s * 10.2, -27, 0.95, y); for (let i = 0; i < 4; i++) add(pick(['house', 'tall']), s * rand(19, 32), -i * 8 - rand(0, 3), rand(1, 1.25), y + rand(-0.2, 0.2)); add('stall', s * 6.9, -rand(7.5, 9), 0.95, y); add('stall', s * 6.9, -23, 0.95, y); for (let i = 0; i < 3; i++) add('tree_oak', s * rand(13.8, 16.5), -i * 11 - rand(1, 5), rand(3.4, 4.4)); [-1.2, -15.6, -30.5].forEach((z) => add('bush_large', s * 7.3, z, 2)); }); },
-      wall(add) { sides.forEach((s) => { add('wall', s * 8.2, 0, 1, 0); add('tower', s * 8.6, s > 0 ? -8 : -24, 1, 0); add('flag', s * 8.6, s > 0 ? -8 : -24, 1.1, 0, 1, 6.1); [-3, -16, -29].forEach((z) => add('flag', s * 7.6, z + s * 2, 0.8, 0, 1, 3.2)); add('hill', s * 31, -rand(4, 12), rand(15, 18), undefined, 0.85); add('hill', s * 27, -rand(18, 28), rand(11, 14), undefined, 0.75); for (let i = 0; i < 9; i++) add(pick(pines), s * rand(12, 18), -rand(0, len), rand(3.4, 5.6)); for (let i = 0; i < 3; i++) add('rock_large', s * rand(5.7, 6.5), -rand(0, len), rand(1.2, 2)); for (let i = 0; i < 4; i++) add('bush_large', s * rand(5.6, 6.4), -rand(0, len), rand(1.2, 1.8)); }); },
-      field(add) { sides.forEach((s) => { for (let r = 0; r < 13; r++) for (let i = 0; i < 27; i++) add('crop', s * (6.6 + r * 1.75), -i * (len / 27) - rand(0, 0.3), rand(0.95, 1.3)); add('hut', s * 15, -rand(6, 24), 1.25, -s * PI / 2.6); for (let i = 0; i < 2; i++) add('hay', s * rand(8, 20), -rand(0, len), rand(0.9, 1.3)); for (let i = 0; i < 5; i++) add(pick(['tree_fat', 'tree_oak', 'tree_autumn']), s * rand(30, 40), -rand(0, len), rand(4, 6)); for (let i = 0; i < len / 2; i++) add('fence', s * 5.35, -i * 2, 2, PI / 2); }); },
+      // Một bên Hồ Gươm, một bên phố cổ và Khuê Văn Các
+      hanoi(add, n) {
+        add('water', 0, -len / 2, 1, 0); add('bank', 6.1, -0.9, 1, 0);
+        for (let i = 0; i < 9; i++) add('lotus', rand(7.4, 12), -rand(0, len), rand(0.8, 1.4));
+        if (n % 2 === 0) add('thapRua', 17, -17, 1.15, -0.5); else add('theHuc', 15.5, -14, 1.25, 0.35);
+        for (let i = 0; i < 6; i++) add(pick(['tree_oak', 'tree_fat']), rand(38, 48), -rand(0, len), rand(5, 7.5));
+        for (let i = 0; i < 3; i++) add('tree_oak', 5.9, -4 - i * 11 - rand(0, 3), rand(2.6, 3.2));
+        if (n % 2) { add('khueVan', -12.5, -16, 1.15, PI / 2); greens(add, -1, 5, 17, 24, 4, 5.6); [-4, -28].forEach((z) => { for (let i = 0; i < 3; i++) add('tree_fat', -rand(8.5, 14), z + rand(-2, 2), rand(3, 4)); }); } else { add(n % 4 ? 'street' : 'street2', -11, -len / 2, 1, PI / 2); add('scooter', -6.7, -6, 1.1, 2); add('scooter', -6.7, -7.2, 1.1, 2.1); add('scooter', -6.7, -20, 1.1, 1.9); }
+        low(add, -1, 5);
+      },
+      // Kinh thành: tường gạch, Ngọ Môn, Kỳ Đài, điện và Cửu Đỉnh
+      hue(add, n) {
+        sides.forEach((s) => {
+          const big = (n + (s > 0 ? 0 : 1)) % 3;
+          if (big === 0) add('ngoMon', s * 21, -16, 0.92, face(s));
+          else if (big === 1) { add('kyDai', s * 14.5, -9, 0.95, 0); add('palace', s * 15, -24, 1, face(s)); }
+          else { add('rampart', s * 19, -len / 2, 1.25, face(s)); add('palace', s * 12.6, -9, 0.95, face(s)); add('palace', s * 12.6, -23, 0.95, face(s)); }
+          greens(add, s, 6, 27, 38, 4, 6); for (let i = 0; i < 3; i++) add('urn', s * 6.9, -4 - i * 11, 0.85, 0); for (let i = 0; i < 2; i++) add('tree_oak', s * rand(7.6, 8.4), -9.5 - i * 11, rand(2.4, 3)); low(add, s, 5);
+        });
+      },
+      // Bên phải biển Mỹ Khê, bên trái sông Hàn và Cầu Rồng
+      danang(add, n) {
+        add('water', 13, -len / 2, 1, 0); add('beach', 0, 0, 1, 0);
+        for (let i = 0; i < 3; i++) { add(`parasol${(i + n) % 3}`, rand(10, 15.5), -4 - i * 10 - rand(0, 4), 1.15, rand(-0.5, 0.5)); add('coconut', rand(7, 8.4), -2 - i * 11 - rand(0, 4), rand(0.95, 1.25)); }
+        add('basket', rand(12, 16), -rand(6, 26), 1.1); add('basket', rand(22, 27), -rand(6, 26), 1.1); add('boat', rand(26, 34), -rand(4, 28), 1.3);
+        add('water', 0, -len / 2, 1, PI); add('bank', -6.1, -0.9, 1, 0); add(`dragon_${['head', 'body', 'body', 'tail', 'none'][n]}`, -14, 0, 1, 0);
+        for (let i = 0; i < 4; i++) add(`block${(i + n) % 3}`, -rand(36, 48), -i * 8 - rand(0, 3), rand(0.8, 1.2), 0); for (let i = 0; i < 2; i++) add('coconut', -6.6, -6 - i * 16, rand(0.8, 0.95));
+      },
+      // Phố cổ hai bên, đèn lồng giăng ngang đường, Chùa Cầu bên lạch nước
+      hoian(add, n) {
+        sides.forEach((s) => {
+          if (n % 4 === (s > 0 ? 1 : 3)) { add('water', 0, -len / 2, 1, s > 0 ? 0 : PI); add('bank', s * 6.1, -0.9, 1, 0); add('chuaCau', s * 12, -16, 1, face(s)); for (let i = 0; i < 8; i++) add('lotus', s * rand(7.2, 9), -rand(0, len), rand(0.7, 1.2)); add('oldTown', s * 27, -len / 2, 1.05, face(s)); } else { add('oldTown', s * 11.4, -len / 2, 1.1, face(s)); low(add, s, 3); }
+          for (let i = 0; i < 3; i++) add('areca', s * rand(17, 21), -i * 11 - rand(0, 6), rand(1.2, 1.6)); greens(add, s, 4, 32, 38, 5, 7);
+        });
+        [-9, -25].forEach((z) => add('garland', 0, z, 1, 0));
+      },
+      // Bến Thành, nhà thờ Đức Bà, dãy phố và đường chân trời cao tầng
+      saigon(add, n) {
+        sides.forEach((s) => {
+          const big = (n + (s > 0 ? 0 : 2)) % 4;
+          if (big === 0) { add('benThanh', s * 13.5, -16, 1.25, face(s)); greens(add, s, 3, 19, 22, 4, 5); } else if (big === 1) { add('notreDame', s * 12.5, -16, 1.2, face(s)); [-3, -28].forEach((z) => { for (let i = 0; i < 3; i++) add('tree_oak', s * rand(9, 16), z + rand(-2, 2), rand(3.2, 4.4)); }); } else add(big === 2 ? 'street' : 'street2', s * 11, -len / 2, 1.05, face(s));
+          for (let i = 0; i < 4; i++) add(`block${(i + n + (s > 0 ? 1 : 0)) % 3}`, s * rand(24, 34), -i * 8 - rand(0, 3), rand(0.9, 1.25), 0);
+          for (let i = 0; i < 3; i++) add('scooter', s * rand(6.5, 6.9), -4 - i * 1.3 - (n % 2) * 14, 1.1, face(s) + 0.2); add('coconut', s * 6.7, -13, 0.95); add('tree_oak', s * 6.8, -25, 2.8); low(add, s, 2);
+        });
+      },
     };
     this.places = {}; this.chunks = [];
     PLACES.forEach((name) => {
       const root = new T.Group(), show = { value: new T.Vector2(-1e4, 1e4) }, mats = new Map(); root.visible = false; this.scene.add(root); this.places[name] = { root, show };
-      const own = (m) => { if (!mats.has(m)) { const c = m.clone(); mats.set(m, m === this.window ? this.windowIn(show) : seasonal(c, { tint: m.userData.tint, snow: m.userData.water ? 0.5 : 1, show })); } return mats.get(m); };
-      for (let ci = 0; ci < CHUNKS; ci++) {
-        const g = new T.Group(), place = {};
-        LAYOUT[name]((what, x, z, scale, ry = rand(0, 6.28), sy = 1, y = 0) => { M.position.set(x, y, z); M.rotation.set(0, ry, 0); M.scale.set(scale, scale * sy, scale); M.updateMatrix(); (place[what] = place[what] || []).push(M.matrix.clone()); }, ci);
+      const own = (m) => { if (!mats.has(m)) { const c = m.clone(); if (m.emissive && m.emissive.getHex()) (this.nightMats = this.nightMats || []).push(c); mats.set(m, m === this.window ? this.windowIn(show) : seasonal(c, { tint: m.userData.tint, show })); } return mats.get(m); };
+      for (let ci = 0; ci <= CHUNKS; ci++) {
+        const g = new T.Group(), place = {}, still = ci === CHUNKS, put = still ? (add) => (SKYLINE[name] || []).forEach((q) => add(...q)) : LAYOUT[name];
+        put((what, x, z, scale, ry = rand(0, 6.28), sy = 1, y = 0) => { M.position.set(x, y, z); M.rotation.set(0, ry, 0); M.scale.set(scale, scale * sy, scale); M.updateMatrix(); (place[what] = place[what] || []).push(M.matrix.clone()); }, ci);
         Object.entries(place).forEach(([what, list]) => prims[what].forEach((p) => {
           const im = new T.InstancedMesh(p.geo, own(p.mat), list.length); list.forEach((mm, i) => im.setMatrixAt(i, mm.clone().multiply(p.m)));
-          im.castShadow = !/flower|mushroom|water|crop|hill/.test(what); im.receiveShadow = true; im.frustumCulled = false; g.add(im);
+          im.castShadow = !/flower|water|hill|landmark|bitexco|block|garland|beach/.test(what); im.receiveShadow = true; im.frustumCulled = false; g.add(im);
         }));
-        g.position.z = 14 - ci * len; root.add(g); this.chunks.push(g);
+        root.add(g); if (!still) { g.position.z = 14 - ci * len; this.chunks.push(g); }
       }
     });
     this.buildLamps();
@@ -356,15 +390,15 @@ export class World {
       if (c.position.z > 14 + CHUNK_LEN) c.position.z -= CHUNK_LEN * CHUNKS;
     });
     if (this.wave < 400) { this.wave += dt * (45 + this.wave * 1.6); if (this.wave > 170) this.settle(); this.ranges(); }
-    this.blend(1 - Math.exp(-3.4 * dt)); const c = this.cur, snow = c.snow, fly = this.night && this.at.season === 1; // đêm hè: đom đóm
+    this.blend(1 - Math.exp(-3.4 * dt)); const c = this.cur, rain = c.rain, fly = this.night && this.at.season === 1; // đêm hè: đom đóm
     this.petalData.forEach((p, i) => {
-      p.y -= p.v * dt * (fly ? 0 : 1 + snow * 0.9); p.z += dz * 0.75; p.x += Math.sin(t * (1.4 - snow * 0.7) + p.p) * dt * 0.9; if (fly) p.y += Math.sin(t * 1.7 + p.p * 3) * dt * 0.6;
+      p.y -= p.v * dt * (fly ? 0 : 1 + rain * 7); p.z += dz * 0.75; p.x += Math.sin(t * 1.4 + p.p) * dt * 0.9 * (1 - rain); if (fly) p.y += Math.sin(t * 1.7 + p.p * 3) * dt * 0.6;
       if (p.y < 0) p.y += 11;
       if (p.z > 9) p.z -= 55;
       this.pm.position.set(p.x, p.y, p.z);
       this.pm.rotation.set(t * p.v * 2 + p.p, t * p.v + p.p, p.p);
-      if (snow > 0.5 || fly) this.pm.rotation.set(0, 0, 0);
-      const s = p.s * (fly ? 0.5 + 0.45 * Math.sin(t * 3 + p.p * 5) : 1 - snow * 0.25); this.pm.scale.set(s, s * (1 + Math.max(snow, fly ? 1 : 0) * 0.6), s); this.pm.updateMatrix();
+      if (rain > 0.5 || fly) this.pm.rotation.set(0, 0, 0);
+      const s = p.s * (fly ? 0.5 + 0.45 * Math.sin(t * 3 + p.p * 5) : 1); this.pm.scale.set(s * (1 - rain * 0.82), s * (1 + (fly ? 0.6 : rain * 3.2)), s); this.pm.updateMatrix();
       this.petals.setMatrixAt(i, this.pm.matrix);
     });
     this.petals.instanceMatrix.needsUpdate = true;
@@ -377,6 +411,7 @@ export class World {
     this.glowMat.opacity = Math.min(1, c.glow * 0.6);
     this.lantern.color.setRGB(0.76 + c.glow * 0.14, 0.05 + c.glow * 0.09, 0.03 + c.glow * 0.02);
     const w = Math.min(1, Math.max(0, (c.glow - 0.4) / 1.1)); (this.windows || []).forEach((m) => m.color.setRGB(0.12 + w * 0.88, 0.09 + w * 0.5, 0.07 + w * 0.13));
-    this.mountains.forEach((m) => m.material.color.copy(c.top).lerp(c.low, m.userData.mix));
+    this.mountains.forEach((m) => { m.material.color.copy(c.top).lerp(c.low, m.userData.mix); m.position.y = -22 - (1 - c.hill) * 30; });
+    (this.nightMats || []).forEach((m) => { m.emissiveIntensity = w; });
   }
 }

@@ -572,7 +572,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
         particles.emit({ x: f.x + Math.sin(t * 0.5 + f.p) * 1.6, y: f.y + Math.sin(t * 0.8 + f.p * 2) * 0.6, z: f.z, vx: 0, vy: 0.1, vz: 0, life: 0.7, size: 0.085, color: 0xd9ff8a, alpha: 0.8 });
       });
 
-      /* Thuyền và sĩ tử */
+      /* Thuyền và thư sinh */
       boat.position.y = 0.12 + Math.sin(t * 1.15) * 0.05;
       boat.rotation.z = Math.sin(t * 0.9) * 0.025;
       boat.rotation.x = Math.sin(t * 1.25) * 0.025;
