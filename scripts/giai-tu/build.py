@@ -1,7 +1,7 @@
 """Tạo assets/giai-tu/data.json và hai phông chữ cổ rút gọn từ chu.txt.
 Chạy: python build.py <CWJiaGu.otf> <全字庫說文解字.ttf>   (cần fonttools, brotli)
 Phông gốc: npm @banagiouhc/cw-universal (giáp cốt văn), npm @fontpkg/ebas (tiểu triện). Giấy phép: assets/giai-tu/NGUON.txt"""
-import glob, json, os, re, sys, unicodedata
+import glob, hashlib, json, os, re, sys, unicodedata
 from fontTools import subset
 from fontTools.ttLib import TTFont
 
@@ -40,4 +40,8 @@ for src, chars, name in ((oracle, o_chars, "giap-cot"), (seal, s_chars, "tieu-tr
             w = f["hmtx"][g][0]; dx = round(w / 2 - (gl.xMin + gl.xMax) / 2)
             gl.coordinates.translate((dx, 0)); gl.recalcBounds(f["glyf"]); f["hmtx"][g] = (w, gl.xMin)
     subset.save_font(f, f"{OUT}/{name}.woff2", opt)
+    # Trình duyệt giữ phông cũ tới một giờ: gắn mã theo nội dung vào style.css để đổi phông là tải lại ngay.
+    v = hashlib.md5(open(f"{OUT}/{name}.woff2", "rb").read()).hexdigest()[:8]; p = f"{ROOT}/style.css"; css = open(p, encoding="utf-8").read()
+    css, n = re.subn(rf'(giai-tu/{name}\.woff2)(\?v=\w+)?"', rf'\1?v={v}"', css); assert n == 1
+    open(p, "w", encoding="utf-8").write(css)
 print(sum(len(g["items"]) for g in groups), "chữ; thiếu giáp cốt:", [i["c"] for g in groups for i in g["items"] if not i["o"]], "thiếu triện:", [i["c"] for g in groups for i in g["items"] if not i["s"]])
