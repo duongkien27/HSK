@@ -10,16 +10,16 @@
     "<p>Trang web này được xây dựng với mục đích ôn tập cá nhân, phi thương mại.</p>" +
     "<p>Bản quyền sách thuộc về CTI. Hãy mua sách từ nhà xuất bản chính thức để có trải nghiệm tốt nhất.</p>";
   var LOGIN =
-    '<div class="domain-notice-login"><h4>Đăng nhập để giữ tiến độ</h4>' +
-    "<p>Từ đã thuộc và streak hiện chỉ lưu trên trình duyệt này. Đăng nhập Google để đồng bộ lên tài khoản, không lo mất khi đổi máy.</p></div>";
+    '<div class="domain-notice-login"><h4>Đăng nhập để bắt đầu học</h4>' +
+    "<p>Bạn cần đăng nhập Google để dùng các tính năng của trang. Miễn phí, tiến độ học được lưu vào tài khoản của bạn.</p></div>";
 
   var EVENTS = ["hsk:notices", "hsk:cloud-synced"], NEWS_WAIT_MS = 15000;
-  var settled = false; // đã biết chắc người dùng xem tới đâu: khách, hoặc đã đọc xong database
+  var settled = false; // đã biết chắc người dùng xem tới đâu: đã đọc xong database (khách không xem được thông báo)
   var shown = false, startedAt = Date.now();
 
   // Chỉ hiện lúc vừa mở web; đang học dở mà có tin thì để chuông báo.
   function maybeNews() {
-    if (shown || !settled || Date.now() - startedAt > NEWS_WAIT_MS || !window.HSKNotices || !(window.__hskNotices || {}).loaded || !window.HSKNotices.due()) return;
+    if (shown || !settled || !window.__hskAuthUser || Date.now() - startedAt > NEWS_WAIT_MS || !window.HSKNotices || !(window.__hskNotices || {}).loaded || !window.HSKNotices.due()) return;
     if (/^#\/mock-exam\/live/.test(location.hash) || document.querySelector(".modal-overlay.show, .notice-panel, .g3")) return; // đang thi, đang chơi
     shown = true;
     showNotice({ newsOnly: true });
@@ -56,7 +56,7 @@
 
     // Tin từ database về sau khi popup đã hiện thì điền thêm vào.
     function paintNews() {
-      var api = window.HSKNotices, box = document.getElementById("domainNoticeNews"), n = !opts.pdf && settled && api ? api.count() : 0;
+      var api = window.HSKNotices, box = document.getElementById("domainNoticeNews"), n = !opts.pdf && !opts.login && settled && api ? api.count() : 0;
       box.hidden = !n;
       box.textContent = "";
       if (!n) return;
@@ -90,7 +90,7 @@
 
   // firebase-sync.js phát sự kiện này khi đã biết chắc có đăng nhập hay không.
   window.addEventListener("hsk:auth-changed", function (e) {
-    settled = !e.detail.user;
+    settled = false;
     try {
       if (localStorage.getItem(STORAGE_KEY) === "1") { maybeNews(); return; }
       localStorage.setItem(STORAGE_KEY, "1");

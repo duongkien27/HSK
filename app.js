@@ -189,9 +189,18 @@ let routeGen = 0;
 
 async function route() {
   const myGen = ++routeGen;
-  const parts = parseRoute();
+  let parts = parseRoute();
   const main = document.getElementById('main');
   closeMobileSidebar();
+
+  // Chưa đăng nhập chỉ xem được trang chủ cấp độ (auth-gate.js).
+  if (parts.length && parts[0] !== 'home' && !HSKGate.allowed()) {
+    if (HSKGate.waiting()) { main.innerHTML = '<div class="main-inner"><div class="empty-state">Đang kiểm tra đăng nhập…</div></div>'; return; } // hsk:gate sẽ gọi lại
+    const wanted = location.hash;
+    HSKGate.ask(() => { location.hash = wanted; });
+    history.replaceState(null, '', '#/home');
+    parts = [];
+  }
 
   // Khi đang làm bài thi thử, thanh "Nộp bài" cố định cuối màn hình che mất
   // nút nổi Hỏi AI / Góp ý (cả 2 cũng cố định cuối màn hình) — đánh dấu ở
@@ -243,6 +252,8 @@ window.addEventListener('hashchange', (e) => {
   if (main.scrollTop > top) main.scrollTop = top;
   route();
 });
+
+window.addEventListener('hsk:gate', () => { if (LESSONS.length && document.querySelector('.lesson-item') && !/^#?\/?(home)?$/.test(location.hash)) route(); });
 
 function highlightNav(key) {
   document.querySelectorAll('.nav-item, .lesson-item').forEach(el => el.classList.remove('active'));

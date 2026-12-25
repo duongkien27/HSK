@@ -1830,6 +1830,16 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
   .sf-levels { margin: 6px 0 12px; gap: 0 20px; }
 }
 
+/* Popup yêu cầu đăng nhập (auth-gate.js) */
+.login-gate { background: var(--card); border-radius: 16px; width: 92%; display: flex; flex-direction: column; gap: 12px; max-width: 380px; padding: 0 22px 20px; overflow: hidden; text-align: center; }
+.login-gate-art { height: 168px; margin: 0 -22px 4px; background: linear-gradient(#ffe6b8, #fff3dc); overflow: hidden; }
+.login-gate-art img { display: block; width: 190px; margin: 12px auto 0; }
+.login-gate h3 { margin: 0; font-size: 20px; color: var(--ink); } .login-gate p { margin: 0 0 4px; font-size: 15px; line-height: 1.55; color: var(--ink); }
+.login-gate .login-gate-note { padding: 10px 12px; border-radius: 10px; background: var(--orange-light); font-size: 14px; } .login-gate-note[hidden] { display: none; }
+.login-gate .btn { width: 100%; min-height: 46px; justify-content: center; }
+.is-guest .profile-main-inner { display: none; }
+.profile-lock { max-width: 460px; margin: 40px auto; text-align: center; } .profile-lock p { margin: 8px 0 16px; line-height: 1.55; }
+
 /* Tin mới trong popup lúc mở web (domain-notice.js) */
 .domain-notice-news { padding: 14px 16px; border-radius: 12px; background: var(--orange-light); } .domain-notice-news[hidden] { display: none; }
 .domain-notice-news h3, .domain-notice-news h4 { margin: 0; font-size: 16.5px; color: var(--ink); }
