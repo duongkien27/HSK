@@ -2088,9 +2088,17 @@ body:has(.fp) .back-to-top { display: none; }
 .badge-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; } .badge-title span { color: var(--muted); font-size: 14px; font-weight: 650; }
 .badge-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 10px; margin: 0; padding: 0; list-style: none; text-align: center; }
 .badge-grid li { display: flex; flex-direction: column; align-items: center; min-width: 0; }
-.badge-pic { position: relative; width: 68px; margin-bottom: 8px; color: #fff; } .badge-pic svg { display: block; width: 100%; } .badge-pic .disc { fill: var(--btn); } .badge-grid .gold .disc { fill: #a86a00; }
+.badge-pic { position: relative; width: 88px; margin-bottom: 8px; color: #fff; } .badge-pic svg { display: block; width: 100%; }
+.badge-grid li { --m1: #f3c49a; --m2: #c57f45; --m3: #8a4d20; --face: #9a5526; --r1: #e0483a; --r2: #a92c21; --rs: #ffe3c2; }
+.badge-grid .silver { --m1: #f7f9fb; --m2: #b4bfca; --m3: #7b8896; --face: #5a6b7d; --r1: #2f7fc4; --r2: #1d568a; --rs: #e6f1fa; }
+.badge-grid .gold { --m1: #fff0b0; --m2: #f0b429; --m3: #b87503; --face: #c0392b; --r1: #e0483a; --r2: #a92c21; --rs: #ffd873; }
+.badge-grid .top { --face: #a66a00; --r1: #2c8a4a; --r2: #1b5f31; --rs: #ffd873; }
+.badge-grid .off { --m1: #f1ede8; --m2: #ddd7cf; --m3: #c9c2b8; --face: #cfc8bf; --r1: #e4dfd8; --r2: #d5cfc6; --rs: #f0ece7; }
+.badge-pic .m1 { stop-color: var(--m1); } .badge-pic .m2 { stop-color: var(--m2); } .badge-pic .m3 { stop-color: var(--m3); }
+.badge-pic .r1 { fill: var(--r1); } .badge-pic .r2 { fill: var(--r2); } .badge-pic .rs { fill: var(--rs); opacity: .85; } .badge-pic .face { fill: var(--face); } .badge-pic .shine { fill: #fff; opacity: .13; }
+.badge-grid .off .badge-pic { color: #857c71; }
 .badge-pic text { font-weight: 800; text-anchor: middle; }
-.badge-pic b { position: absolute; right: -8px; bottom: -2px; padding: 1px 7px; border: 2px solid #fff; border-radius: 99px; background: var(--ink); color: #fff; font-size: 12.5px; }
+.badge-pic b { position: absolute; right: -4px; bottom: 0; padding: 1px 7px; border: 2px solid #fff; border-radius: 99px; background: var(--ink); color: #fff; font-size: 12.5px; }
 .badge-grid strong { font-size: 14px; line-height: 1.3; text-wrap: balance; } .badge-grid li > span { margin-top: 2px; color: var(--muted); font-size: 12.5px; line-height: 1.35; text-wrap: balance; }
-.badge-grid .off .badge-pic { color: #8d857b; } .badge-grid .off .disc, .badge-grid .off.gold .disc { fill: #ece7e0; } .badge-grid .off strong { color: var(--muted); }
-@media (max-width: 560px) { .badge-grid { gap: 18px 4px; } .badge-pic { width: 56px; } .badge-grid strong { font-size: 12.5px; } .badge-grid li > span { font-size: 12px; } }
+.badge-grid .off strong { color: var(--muted); }
+@media (max-width: 560px) { .badge-grid { gap: 18px 4px; } .badge-pic { width: 68px; } .badge-grid strong { font-size: 12.5px; } .badge-grid li > span { font-size: 12px; } }
