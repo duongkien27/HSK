@@ -8,7 +8,7 @@ service cloud.firestore {
         && request.auth.token.email == "duongkien.hust@gmail.com";
     }
 
-    // Báo lỗi / Góp ý: bình luận công khai, ai cũng xem được (kể cả chưa
+    // Góc giao lưu: bình luận công khai, ai cũng xem được (kể cả chưa
     // đăng nhập), chỉ người đã đăng nhập mới được tạo mới, không ai được
     // sửa/xoá bình luận của người khác (kể cả của chính mình, giữ nguyên
     // lịch sử). Email đã bị ẩn bớt ở phía client trước khi hiển thị, nhưng
@@ -20,7 +20,10 @@ service cloud.firestore {
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.text is string
         && request.resource.data.text.size() > 0
-        && request.resource.data.text.size() <= 1000;
+        && request.resource.data.text.size() <= 1000
+        && request.resource.data.createdAt == request.time
+        // admin: true làm bình luận được đóng khung nổi bật, chỉ admin được ghi.
+        && (!('admin' in request.resource.data) || request.auth.token.email == "duongkien.hust@gmail.com");
       allow update, delete: if false;
     }
 

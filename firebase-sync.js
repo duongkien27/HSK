@@ -76,7 +76,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import {
   getFirestore, doc, getDoc, setDoc, updateDoc, deleteField,
-  arrayUnion, runTransaction, collection, addDoc, query, orderBy, limit, onSnapshot,
+  arrayUnion, runTransaction, collection, addDoc, query, where, orderBy, limit, onSnapshot,
   serverTimestamp, getCountFromServer, getDocs
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 import { initReminder } from "./reminder.js";
@@ -112,7 +112,7 @@ const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
 const FILL_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "fill")); // chỉ HSK4 dùng, xem fill-passage.js
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
-const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup, h: thông báo đã xoá }
+const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup, c: bình luận mới nhất đã xem ở Góc giao lưu, h: thông báo đã xoá }
 const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
 const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...FILL_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
@@ -234,6 +234,7 @@ function mergeToday(mine, cloud) {
 function maxSeen(a, b) {
   if (!a || !b) return a || b || null;
   const out = { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0), q: Math.max(a.q || 0, b.q || 0) };
+  if (a.c || b.c) out.c = Math.max(a.c || 0, b.c || 0);
   // h: thông báo người dùng đã xoá, gộp của cả hai máy. Bỏ mục quá cũ vì thông báo đó cũng đã tự ẩn (notices.js).
   const h = {}, oldest = Math.floor(Date.now() / 864e5) - 9;
   for (const from of [a.h || {}, b.h || {}]) for (const k in from) if (from[k] > oldest) h[k] = Math.max(h[k] || 0, from[k]);
@@ -471,7 +472,7 @@ function buildPush() {
   if (stableStringify(seen) !== stableStringify(synced.noticeSeen || null)) {
     // Ghi từng mục, không ghi đè cả cụm: máy khác vừa xoá thông báo khác thì phần đó vẫn còn.
     const had = synced.noticeSeen || {}, hid = seen.h || {}, hadHid = had.h || {};
-    ["t", "d", "p", "q"].forEach((k) => { if (seen[k] !== had[k]) payload[`noticeSeen.${k}`] = seen[k]; });
+    ["t", "d", "p", "q", "c"].forEach((k) => { if (seen[k] !== had[k]) payload[`noticeSeen.${k}`] = seen[k]; });
     Object.keys(hid).forEach((k) => { if (hid[k] !== hadHid[k]) payload[`noticeSeen.h.${k}`] = hid[k]; });
     Object.keys(hadHid).forEach((k) => { if (!(k in hid)) payload[`noticeSeen.h.${k}`] = deleteField(); });
     remember("noticeSeen", seen);
@@ -768,6 +769,7 @@ async function runSync(uid) {
 
   // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
   window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
+  watchNewComments();
   reminder.onCloud(uid, cloud.push);
   saveWho(ref, cloud.who);
   publishRank(true);
@@ -1077,7 +1079,7 @@ function watchNotices(user) {
     (snap) => {
       boxes.feedback = snap.docs.map((d) => ({ id: "fb-" + d.id, ...d.data() }))
         .filter((f) => f.createdAt && f.uid !== user.uid)
-        .map((f) => ({ id: f.id, feedback: true, title: "Góp ý mới từ " + maskEmail(f.email), text: String(f.text || ""), page: String(f.page || ""), at: f.createdAt.toMillis() }));
+        .map((f) => ({ id: f.id, feedback: true, title: "Bình luận mới từ " + maskEmail(f.email), text: String(f.text || ""), page: String(f.page || ""), at: f.createdAt.toMillis() }));
       waiting.delete("feedback"); emit();
     },
     (err) => { console.warn("Không đọc được góp ý:", err); waiting.delete("feedback"); emit(); }
@@ -1123,7 +1125,7 @@ onSnapshot(
   (err) => console.warn("Không đọc được theme:", err)
 );
 
-/* ===== Báo lỗi / Góp ý — bình luận công khai lưu thẳng vào Firestore
+/* ===== Góc giao lưu (trước là "Báo lỗi / Góp ý") — bình luận công khai lưu thẳng vào Firestore
    (collection "feedback"), thay cho Google Form nhúng iframe trước đây. Ai
    cũng xem được danh sách (kể cả chưa đăng nhập), chỉ cần đăng nhập mới gửi
    được. Hiện dưới dạng 1 nút tròn/pill góc dưới bên phải, bấm vào mở ra 1
@@ -1171,7 +1173,7 @@ function refreshFeedbackCount() {
   getCountFromServer(collection(db, "feedback"))
     .then((snap) => {
       const count = snap.data().count;
-      if (titleEl) titleEl.textContent = "Báo lỗi / Góp ý (" + count + ")";
+      if (titleEl) titleEl.textContent = "Góc giao lưu (" + count + ")";
       if (fabCountEl) fabCountEl.textContent = "(" + count + ")";
     })
     .catch(() => {});
@@ -1181,16 +1183,16 @@ function renderFeedbackList(docs) {
   const list = document.getElementById("feedbackList");
   if (!list) return;
   if (!docs.length) {
-    list.innerHTML = '<div class="feedback-empty">Chưa có bình luận nào. Hãy là người đầu tiên góp ý!</div>';
+    list.innerHTML = '<div class="feedback-empty">Chưa có bình luận nào. Hãy mở đầu câu chuyện nhé!</div>';
     return;
   }
   list.innerHTML = docs.map((d) => {
     const data = d.data();
     const when = data.createdAt && data.createdAt.toDate ? feedbackTimeAgo(data.createdAt.toDate()) : "";
-    const label = maskEmail(data.email || "");
+    const label = data.admin ? "qiuhonghsk" : maskEmail(data.email || "");
     return (
-      '<div class="feedback-item">' +
-        '<div class="feedback-item-head"><span class="feedback-item-name">' + escapeHtmlFb(label) + '</span><span class="feedback-item-time">' + when + "</span></div>" +
+      '<div class="feedback-item' + (data.admin ? " from-admin" : "") + '">' +
+        '<div class="feedback-item-head"><span class="feedback-item-name">' + escapeHtmlFb(label) + "</span>" + (data.admin ? '<b class="feedback-item-admin">Admin</b>' : "") + '<span class="feedback-item-time">' + when + "</span></div>" +
         '<div class="feedback-item-text">' + escapeHtmlFb(data.text || "") + "</div>" +
       "</div>"
     );
@@ -1203,7 +1205,7 @@ function renderFeedbackCompose() {
   if (!compose) return;
   if (currentUser) {
     compose.innerHTML =
-      '<textarea id="feedbackInput" placeholder="Mô tả lỗi hoặc góp ý của bạn…" rows="2" maxlength="1000"></textarea>' +
+      '<textarea id="feedbackInput" placeholder="Trò chuyện, góp ý hoặc báo lỗi…" aria-label="Bình luận của bạn" rows="2" maxlength="1000"></textarea>' +
       '<button type="button" class="feedback-send-btn" id="feedbackSend">Gửi</button>';
     const input = compose.querySelector("#feedbackInput");
     const send = compose.querySelector("#feedbackSend");
@@ -1217,6 +1219,7 @@ function renderFeedbackCompose() {
         email: maskEmail(currentUser.email), // bình luận công khai: không lưu email thật
         page: location.pathname,
         createdAt: serverTimestamp(),
+        ...(currentUser.email === ADMIN_EMAIL ? { admin: true } : {}), // firestore.rules chỉ cho đúng tài khoản admin ghi field này
       }).then(() => {
         input.value = "";
         refreshFeedbackCount();
@@ -1247,6 +1250,52 @@ function renderFeedbackCompose() {
   }
 }
 
+/* Số đỏ trên nút Giao lưu: bình luận mới của người khác kể từ lần mở gần nhất (c trong NOTICE_SEEN_KEY,
+   đồng bộ theo tài khoản). Chỉ hỏi những bình luận sau mốc đó nên không có gì mới thì tốn một lượt đọc. */
+const NEW_COMMENTS_MAX = 20;
+let commentUnsub = null, commentFrom = 0;
+const newComments = {
+  newest: 0,
+  isOpen: () => !!document.querySelector(".feedback-panel.show"),
+  paint(n) {
+    const fab = document.getElementById("feedbackFab"), badge = document.getElementById("feedbackFabNew");
+    if (!fab) return;
+    badge.textContent = n > 9 ? "9+" : n || "";
+    badge.hidden = !n;
+    fab.setAttribute("aria-label", n ? "Góc giao lưu, " + n + " bình luận mới" : "Góc giao lưu");
+  },
+  latest(d) {
+    const at = d && d.data().createdAt;
+    if (at) this.newest = Math.max(this.newest, at.toMillis());
+    if (this.isOpen()) this.see();
+  },
+  see() {
+    this.paint(0);
+    const seen = readLocal(NOTICE_SEEN_KEY) || {};
+    if (!currentUser || syncedUid !== currentUser.uid || this.newest <= (seen.c || 0)) return;
+    writeLocal(NOTICE_SEEN_KEY, { ...seen, c: this.newest });
+    watchNewComments();
+  },
+};
+function watchNewComments() {
+  const stop = () => { if (commentUnsub) commentUnsub(); commentUnsub = null; commentFrom = 0; };
+  if (!currentUser || syncedUid !== currentUser.uid) { stop(); newComments.paint(0); return; }
+  const uid = currentUser.uid, seen = readLocal(NOTICE_SEEN_KEY) || {};
+  if (!seen.c) { seen.c = Date.now(); writeLocal(NOTICE_SEEN_KEY, seen); } // lần đầu có tính năng này: tính từ bây giờ
+  if (commentUnsub && commentFrom === seen.c) return;
+  stop();
+  commentFrom = seen.c;
+  // createdAt chính xác tới micro giây, c chỉ tới mili giây: cộng 1 để không đếm lại bình luận vừa xem.
+  commentUnsub = onSnapshot(
+    query(collection(db, "feedback"), where("createdAt", ">", new Date(seen.c + 1)), orderBy("createdAt", "desc"), limit(NEW_COMMENTS_MAX)),
+    (snap) => {
+      newComments.latest(snap.docs[0]);
+      if (!newComments.isOpen()) newComments.paint(snap.docs.filter((d) => d.data().uid !== uid).length);
+    },
+    (e) => console.warn("Không đếm được bình luận mới:", e)
+  );
+}
+
 function ensureFeedbackWidget() {
   if (document.getElementById("feedbackFab")) return;
 
@@ -1254,17 +1303,17 @@ function ensureFeedbackWidget() {
   fab.type = "button";
   fab.className = "feedback-fab";
   fab.id = "feedbackFab";
-  fab.setAttribute("aria-label", "Báo lỗi, góp ý");
+  fab.setAttribute("aria-label", "Góc giao lưu");
   fab.innerHTML =
     '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 4V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>' +
-    "<span>Góp ý</span>" +
-    '<span class="feedback-fab-count" id="feedbackFabCount"></span>';
+    "<span>Giao lưu</span>" +
+    '<span class="feedback-fab-count" id="feedbackFabCount"></span><b class="notice-count" id="feedbackFabNew" hidden></b>';
 
   const panel = document.createElement("div");
   panel.className = "feedback-panel";
   panel.id = "feedbackPanel";
   panel.innerHTML =
-    '<div class="feedback-panel-header"><span id="feedbackPanelTitle">Báo lỗi / Góp ý</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
+    '<div class="feedback-panel-header"><span id="feedbackPanelTitle">Góc giao lưu</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
     '<div class="feedback-list" id="feedbackList"><div class="feedback-empty">Đang tải…</div></div>' +
     '<div class="feedback-compose" id="feedbackCompose"></div>';
 
@@ -1277,12 +1326,13 @@ function ensureFeedbackWidget() {
   function openPanel() {
     panel.classList.add("show");
     fab.classList.add("active");
+    newComments.see();
     refreshFeedbackCount();
     if (!feedbackUnsub) {
       const q = query(collection(db, "feedback"), orderBy("createdAt", "desc"), limit(50));
       feedbackUnsub = onSnapshot(
         q,
-        (snap) => renderFeedbackList([...snap.docs].reverse()),
+        (snap) => { renderFeedbackList([...snap.docs].reverse()); newComments.latest(snap.docs[0]); },
         (err) => {
           console.warn("Không tải được danh sách phản hồi:", err);
           const list = document.getElementById("feedbackList");
@@ -1355,4 +1405,4 @@ if (document.readyState === "loading") {
   ensureTipWidget();
 }
 
-window.addEventListener("hsk:auth-changed", renderFeedbackCompose);
+window.addEventListener("hsk:auth-changed", () => { renderFeedbackCompose(); watchNewComments(); });

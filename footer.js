@@ -33,7 +33,7 @@
         '<nav class="sf-links" aria-label="Chân trang">' +
           (document.getElementById("featuresModal") ? '<button type="button" data-sf="features">Các chức năng</button>' : "") +
           '<a href="' + root + 'profile.html">Thống kê của tôi</a>' +
-          '<button type="button" data-sf="feedback">Báo lỗi, góp ý</button>' +
+          '<button type="button" data-sf="feedback">Giao lưu, góp ý</button>' +
           '<button type="button" data-sf="donate">Donate</button>' +
           '<button type="button" data-sf="copyright">Bản quyền</button>' +
         "</nav>" +

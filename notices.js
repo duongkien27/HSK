@@ -1,7 +1,7 @@
 /* Chuông thông báo cạnh streak và avatar, dùng chung cho mọi trang.
    - Nhắc việc hôm nay (từ cần ôn, bài hôm nay, từ hay sai, ngày thi): tính tại chỗ từ dữ liệu học.
    - Thông báo của admin: firebase-sync.js đọc từ Firestore rồi đưa qua window.__hskNotices.
-   - Góp ý của người dùng: chỉ tài khoản admin nhận, đi cùng đường với thông báo của admin (n.feedback).
+   - Bình luận ở Góc giao lưu: chỉ tài khoản admin nhận, đi cùng đường với thông báo của admin (n.feedback).
    Người dùng xoá thông báo nào thì chỉ ẩn ở tài khoản của họ (h trong hsk_notice_seen_v1: { mã: ngày });
    nhắc việc bị xoá chỉ ẩn hết hôm đó. "Đã xem tới đâu" lưu ở hsk_notice_seen_v1 và được đồng bộ theo tài khoản. */
 (function () {
@@ -68,8 +68,8 @@
   function newest(from) { return fromAdmin().reduce(function (m, x) { return Math.max(m, x.at); }, from); }
   function markSeen() { save({ t: newest(seen().t), d: today() }); }
   function save(change) {
-    var s = seen(), next = { t: Math.max(s.t, change.t || 0), d: Math.max(s.d, change.d || 0), p: Math.max(s.p, change.p || 0), q: Math.max(s.q, change.q || 0) }, hide = Object.assign({}, s.h, change.h);
-    if (Object.keys(hide).length) next.h = hide;
+    var s = seen(), next = Object.assign({}, s, { t: Math.max(s.t, change.t || 0), d: Math.max(s.d, change.d || 0), p: Math.max(s.p, change.p || 0), q: Math.max(s.q, change.q || 0) }), hide = Object.assign({}, s.h, change.h);
+    if (Object.keys(hide).length) next.h = hide; else delete next.h;
     if (next.t !== s.t || next.d !== s.d || next.p !== s.p || next.q !== s.q || change.h) try { localStorage.setItem(SEEN_KEY, JSON.stringify(next)); } catch (e) { /* hết chỗ lưu */ }
     paintCount();
   }
@@ -102,7 +102,7 @@
     if (n.feedback) box.appendChild(el("p", "", n.text.length > 200 ? n.text.slice(0, 200) + "…" : n.text)); // chữ người dùng gõ: không biến thành link
     else if (n.text) box.appendChild(n.at ? richText(n.text) : el("p", "", n.text));
     if (n.at) box.appendChild(el("small", "", (n.mine ? "Gửi riêng cho bạn, " : "") + when(n.at) + (n.page ? ", trang " + n.page.replace(/index\.html$/, "") : "")));
-    if (n.feedback) box.appendChild(button("notice-link", "Mở góp ý", function () {
+    if (n.feedback) box.appendChild(button("notice-link", "Mở Góc giao lưu", function () {
       close();
       if (!document.querySelector(".feedback-panel.show")) document.getElementById("feedbackFab").click();
     }));
