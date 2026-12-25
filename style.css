@@ -89,22 +89,8 @@ html, body {
   :root[data-theme="tet"] .promo::after { height: 92px; background-image: url("assets/home/hang-tet-1.webp"), linear-gradient(#a3262b, #a3262b); }
 }
 @media (prefers-reduced-motion: reduce) { .promo::after { animation: none !important; } }
-/* QUAN TRỌNG: dùng grid (không phải flex) cho 3 cột — flex:1 ở hai bên chỉ
-   quyết định khoảng co giãn, không phải giới hạn cứng; khi nội dung một bên
-   (vd nút "Đăng nhập" lúc chưa đăng nhập) rộng hơn phần được chia, nó TRÀN
-   NGƯỢC đè lên tên web ở giữa thay vì chỉ tràn ra lề. Grid 2 cột minmax(0,1fr)
-   ở ngoài rìa đảm bảo mỗi cột là một track riêng, không bao giờ chồng lên
-   cột giữa — nội dung quá rộng sẽ tự cắt gọn trong chính cột đó (overflow:
-   hidden) thay vì đè lên chữ giữa.
-   .topbar-3col chỉ áp dụng ở các trang HSK1-4 — profile.html vẫn dùng
-   .topbar dạng flex cũ (không có 3 cột), không bị ảnh hưởng. */
-.topbar.topbar-3col { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; }
 .topbar-left, .topbar-right { display: flex; align-items: center; gap: 10px; min-width: 0; overflow: hidden; }
 .topbar-right { justify-content: flex-end; }
-.topbar-center {
-  flex-shrink: 0; font-size: 15px; font-weight: 800; letter-spacing: .2px; opacity: 0.96;
-  white-space: nowrap; text-align: center;
-}
 .topbar-right .streak-badge { padding: 6px 11px; background: #fff; color: var(--accent-ink); }
 /* Ở các trang HSK, nút đăng nhập luôn là icon (không phải text dài "Đăng
    nhập" như trang chủ), nên auth-slot không cần co lại — co sẽ làm avatar
@@ -117,9 +103,6 @@ html, body {
 .topbar-right .auth-slot { flex-shrink: 0; margin-left: 0; }
 .topbar-right .auth-login { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-/* Màn hình hẹp: chỉ còn hình logo, bỏ chữ, để streak và đăng nhập đủ chỗ. */
-a.topbar-center { color: inherit; text-decoration: none; }
-@media (max-width: 560px) { .topbar-center > span { display: none; } .topbar-center .brand-mark { margin: 0; } }
 
 /* Thanh đầu trang nền sáng. */
 :root .topbar {
@@ -132,8 +115,6 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .topbar .icon-btn:hover, .topbar .auth-login-icon:hover { background: var(--tb-soft-on); }
 :root .topbar .streak-badge { background: var(--orange-light); color: var(--tb-strong); }
 :root .topbar .auth-avatar { border-color: var(--line); }
-:root .topbar .app-version-badge { color: var(--muted); }
-:root .profile-topbar-back { color: var(--tb-strong); }
 .level-topbar .auth-avatar { width: 34px; height: 34px; }
 .site-name { color: inherit; font-size: 17px; font-weight: 800; text-decoration: none; margin: 0 4px; }
 .level-pick {
@@ -1453,28 +1434,6 @@ a.topbar-center { color: inherit; text-decoration: none; }
   .exam-results-row { grid-template-columns: 1fr 1fr; row-gap: 2px; }
 }
 
-.profile-topbar-back {
-  color: #fff; opacity: .9; text-decoration: none; font-size: 13px; font-weight: 700;
-  flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px;
-}
-.profile-topbar-back:hover { opacity: 1; text-decoration: underline; }
-.profile-topbar-back-arrow { font-size: 22px; line-height: 1; font-weight: 700; }
-
-/* Màn hình hẹp: thanh công cụ trang cá nhân dễ tràn (back-link + badge +
-   streak đầy đủ chữ + version + avatar/nút đăng nhập cộng lại quá rộng) —
-   rút gọn dần để không bị đẩy ra ngoài màn hình. */
-@media (max-width: 480px) {
-  .profile-topbar-back-text { display: none; }
-  .profile-topbar .streak-suffix { display: none; }
-  .profile-topbar .app-version-badge { display: none; }
-}
-
-.app-version-badge {
-  font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 16px;
-  white-space: nowrap; flex-shrink: 0;
-}
-.topbar .app-version-badge { color: #fff; opacity: .85; }
-
 /* Đăng nhập Google (đồng bộ dữ liệu) */
 .auth-slot { display: inline-flex; align-items: center; margin-left: 8px; flex-shrink: 0; }
 .auth-login {
@@ -1894,7 +1853,6 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .brand-mark { display: block; flex: none; }
 .brand-hsk { color: #c02d1d; }
 .sf-brand .brand-hsk, :root[data-theme="noel"] .home-brand .brand-hsk { color: #ff9a84; }
-.topbar-center .brand-mark { display: inline-block; vertical-align: -8px; margin-right: 9px; }
 @media (max-width: 560px) { .site-name .brand-mark { width: 34px; height: 34px; } }
 @media (max-width: 400px) {
   .level-topbar { gap: 6px; padding-inline: 10px; } .level-topbar .topbar-left, .level-topbar .topbar-right { gap: 6px; }
@@ -1908,8 +1866,8 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
   .level-topbar { padding-inline: 7px; } .level-topbar .streak-flame-wrap { display: none; } .level-pick { padding: 0 7px; }
   .level-topbar .icon-btn, .level-topbar .ai-chat-fab { width: 34px; }
 }
-/* Trang cá nhân trên điện thoại: logo đứng cạnh nút quay lại. */
-@media (max-width: 560px) { .topbar.profile-topbar { grid-template-columns: auto auto minmax(0, 1fr); } }
+/* Trang cá nhân, xếp hạng, giải tự: không có nút cấp độ nên điện thoại đủ chỗ cho cả tên web. */
+@media (max-width: 560px) { .profile-topbar .site-name > span { display: inline; } }
 
 /* Bảng thông báo: tin của admin tiêu đề đỏ; phần bật nhắc học (reminder.js) */
 .notice.from-admin strong { color: #c8202b; }

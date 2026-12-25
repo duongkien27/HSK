@@ -146,8 +146,4 @@
   window.addEventListener("hsk:cloud-synced", function () { if (host || document.getElementById("rankHome")) load(); });
   window.addEventListener("hsk:nick", function () { if (host || document.getElementById("rankHome")) load(); });
   window.addEventListener("hsk:auth-changed", function () { if (!api()) { all = null; drawHome(); } });
-  if (host) {
-    var from = (location.search.match(/[?&]from=(hsk[1-4](?:-2)?)(?:&|$)/) || [])[1], back = document.getElementById("profileBackLink");
-    if (from && back) back.href = from + "/index.html";
-  }
 })();

@@ -24,34 +24,21 @@
 <link rel="apple-touch-icon" href="assets/icons/app-apple-180.png?v=3">
 <meta name="apple-mobile-web-app-title" content="qiuhonghsk">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="style.css?v=2.16.0">
+<link rel="stylesheet" href="style.css?v=2.16.1">
 </head>
 <body class="profile-page">
 
-<header class="topbar topbar-3col profile-topbar">
+<header class="topbar level-topbar profile-topbar">
   <div class="topbar-left">
-    <a class="profile-topbar-back" href="index.html" id="profileBackLink"><span class="profile-topbar-back-arrow">←</span> <span class="profile-topbar-back-text">Trang chủ</span></a>
+    <a class="site-name" href="index.html" aria-label="qiuhonghsk, về trang chọn cấp độ" title="Về trang chọn cấp độ"><img class="brand-mark" src="assets/icons/favicon.svg?v=3" alt="" width="28" height="28"><span>qiuhong<span class="brand-hsk">hsk</span></span></a>
   </div>
-  <a class="topbar-center" href="index.html" aria-label="qiuhonghsk, về trang chọn cấp độ" title="Về trang chọn cấp độ"><img class="brand-mark" src="assets/icons/favicon.svg?v=3" alt="" width="28" height="28"><span>qiuhong<span class="brand-hsk">hsk</span></span></a>
   <div class="topbar-right">
     <div class="streak-badge gray" id="streakBadge">
       <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
-      <span class="streak-text"><span class="streak-count">0</span> <span class="streak-suffix">ngày liên tiếp</span></span>
+      <span class="streak-text"><span class="streak-count">0</span></span>
     </div>
   </div>
 </header>
-<script>
-(function () {
-  // Nút back phải quay lại đúng trang đã mở trang cá nhân (vd vào từ hsk4
-  // thì back về hsk4), không phải luôn về trang chủ — "from" được các trang
-  // HSK1-4 gắn kèm khi tạo link sang đây (xem firebase-sync.js/study-stats.js).
-  var allowed = ["hsk1", "hsk2", "hsk3", "hsk4", "hsk4-2"];
-  var from = new URLSearchParams(location.search).get("from");
-  if (from && allowed.indexOf(from) !== -1) {
-    document.getElementById("profileBackLink").setAttribute("href", from + "/index.html");
-  }
-})();
-</script>
 
 <div class="profile-main">
   <div class="profile-main-inner">
@@ -99,23 +86,23 @@
   setTimeout(fire, 2500);
 })();
 </script>
-<script src="auth-gate.js?v=2.16.0"></script>
-<script src="theme.js?v=2.16.0"></script>
-<script src="streak.js?v=2.16.0"></script>
-<script defer src="week.js?v=2.16.0"></script>
-<script defer src="notices.js?v=2.16.0"></script>
-<script defer src="idioms.js?v=2.16.0"></script>
-<script defer src="idiom.js?v=2.16.0"></script>
-<script src="tabbar.js?v=2.16.0"></script>
-<script src="footer.js?v=2.16.0"></script>
-<script src="install.js?v=2.16.0"></script>
-<script src="domain-notice.js?v=2.16.0"></script>
-<script src="nickname.js?v=2.16.0"></script>
-<script src="back-to-top.js?v=2.16.0"></script>
-<script src="version-badge.js?v=2.16.0"></script>
-<script src="badges.js?v=2.16.0"></script>
-<script src="study-stats.js?v=2.16.0"></script>
-<script src="profile.js?v=2.16.0"></script>
-<script type="module" src="firebase-sync.js?v=2.16.0"></script>
+<script src="auth-gate.js?v=2.16.1"></script>
+<script src="theme.js?v=2.16.1"></script>
+<script src="streak.js?v=2.16.1"></script>
+<script defer src="week.js?v=2.16.1"></script>
+<script defer src="notices.js?v=2.16.1"></script>
+<script defer src="idioms.js?v=2.16.1"></script>
+<script defer src="idiom.js?v=2.16.1"></script>
+<script src="tabbar.js?v=2.16.1"></script>
+<script src="footer.js?v=2.16.1"></script>
+<script src="install.js?v=2.16.1"></script>
+<script src="domain-notice.js?v=2.16.1"></script>
+<script src="nickname.js?v=2.16.1"></script>
+<script src="back-to-top.js?v=2.16.1"></script>
+<script src="version-badge.js?v=2.16.1"></script>
+<script src="badges.js?v=2.16.1"></script>
+<script src="study-stats.js?v=2.16.1"></script>
+<script src="profile.js?v=2.16.1"></script>
+<script type="module" src="firebase-sync.js?v=2.16.1"></script>
 </body>
 </html>
