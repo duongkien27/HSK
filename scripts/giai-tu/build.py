@@ -25,7 +25,7 @@ for line in open(os.path.join(HERE, "chu.txt"), encoding="utf-8").read().splitli
     o = next((x for x in (c, trad) if x and ord(x) in cm[0]), ""); s = next((x for x in (trad, c) if x and ord(x) in cm[1]), "")
     if o: o_chars.add(o)
     if s: s_chars.add(s)
-    pic = os.path.exists(f"{OUT}/tranh/{ord(c):x}.webp")
+    f = f"{OUT}/tranh/{ord(c):x}.webp"; pic = hashlib.md5(open(f, "rb").read()).hexdigest()[:6] if os.path.exists(f) else 0 # mã theo nội dung để đổi tranh là tải lại
     ws = sorted(words.get(c, {}).values(), key=lambda w: (len(w[0]) == 1, w[0].index(c)))[:4] # sort ổn định: giữ thứ tự cấp độ
     groups[-1]["items"].append({"c": c, "t": trad, "py": py, "hv": hv, "vn": vn, "kind": kind, "hook": hook, "text": text, "o": o, "s": s, "pic": pic, "w": ws})
 

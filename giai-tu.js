@@ -45,6 +45,7 @@
   function drawChar(i) {
     var at = all.indexOf(i), prev = all[at - 1], next = all[at + 1];
     document.title = i.c + " " + i.hv + " - Giải tự";
+    var pic = i.pic ? '<img src="assets/giai-tu/tranh/' + i.c.codePointAt(0).toString(16) + '.webp?v=' + i.pic + '" width="400" height="400" alt="">' : "";
     var steps = [["gt-old", i.o, "Giáp cốt văn", "khoảng 1200 TCN"], ["gt-seal", i.s, "Tiểu triện", "khoảng 200 TCN"]];
     if (i.t) steps.push(["hanzi", i.t, "Phồn thể", ""]);
     steps.push(["hanzi", i.c, i.t ? "Giản thể" : "Ngày nay", ""]);
@@ -53,7 +54,7 @@
         '<header><h1 class="hanzi">' + i.c + '</h1><div><p class="gt-py"><b>' + i.py + '</b><button type="button" class="gt-say" aria-label="Nghe đọc chữ ' + i.c + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5ZM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></p>' +
           '<p>Hán Việt: <b>' + esc(i.hv) + "</b></p><p>" + esc(i.vn) + '</p></div><span class="gt-kind">' + esc(i.kind) + "</span></header>" +
         '<p class="gt-hook">' + mix(i.hook) + "</p>" +
-        '<ol class="gt-steps">' + steps.map(function (s) { return '<li><span class="' + s[0] + '">' + s[1] + "</span><b>" + s[2] + "</b><small>" + s[3] + "</small></li>"; }).join("") + "</ol>" +
+        '<div class="gt-story">' + pic + '<ol class="gt-steps">' + steps.map(function (s) { return '<li><span class="' + s[0] + '">' + s[1] + "</span><b>" + s[2] + "</b><small>" + s[3] + "</small></li>"; }).join("") + "</ol></div>" +
         '<p class="gt-text">' + mix(i.text) + "</p>" +
         (i.w.length ? '<h2>Từ có chữ này</h2><ul class="gt-words">' + i.w.map(function (w) {
           return '<li><a href="' + w[4] + "/index.html#/lesson/" + w[5] + '/vocab"><span class="hanzi">' + w[0].replace(new RegExp(i.c, "g"), "<mark>" + i.c + "</mark>") + "</span><span><b>" + esc(w[1]) + "</b> " + esc(w[2]) + "</span><small>" + w[3] + ", bài " + w[5] + "</small></a></li>";
