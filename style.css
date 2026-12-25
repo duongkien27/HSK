@@ -2153,9 +2153,9 @@ a.glyph:hover { border-color: var(--accent-ink); } a.glyph:focus-visible { outli
 
 /* Lướt xuống thì ẩn thanh trên, thanh dưới (tabbar.js). Hai thanh nằm đè lên nội dung nên khi trượt đi trang không bị giật. */
 @media (max-width: 860px) {
-  body { --bar-top: 56px; --bar-bottom: var(--tabbar); } body.bars-off { --bar-top: 0px; --bar-bottom: 0px; }
+  body { --bar-top: calc(56px + var(--sat)); --bar-bottom: var(--tabbar); } body.bars-off { --bar-top: var(--sat); --bar-bottom: 0px; }
   .app { position: relative; } .app > .topbar, .app > .tabbar { position: absolute; inset-inline: 0; } .app > .topbar { top: 0; } .app > .tabbar { bottom: 0; z-index: 20; }
-  .main { scroll-padding: 56px 0 var(--tabbar); } .main::before { content: ""; display: block; height: 56px; } .main::after { content: ""; display: block; height: var(--tabbar); }
+  .main { scroll-padding: calc(56px + var(--sat)) 0 var(--tabbar); } .main::before { content: ""; display: block; height: calc(56px + var(--sat)); } .main::after { content: ""; display: block; height: var(--tabbar); }
   body.mock-exam-live-page .main::after { display: none; }
   .topbar, .tabbar, .feedback-fab, .tip-fab, .back-to-top { transition: translate .24s ease, opacity .2s, transform .2s; }
   .bars-off :is(.app > .topbar, .profile-topbar) { translate: 0 calc(-100% - 12px); } .bars-off .tabbar { translate: 0 100%; }
@@ -2163,3 +2163,14 @@ a.glyph:hover { border-color: var(--accent-ink); } a.glyph:focus-visible { outli
   .me-audio-sticky { top: var(--bar-top); transition: top .24s ease; } .fp-work.picking { bottom: var(--bar-bottom); transition: bottom .24s ease; }
 }
 @media (max-width: 860px) and (prefers-reduced-motion: reduce) { .topbar, .tabbar, .feedback-fab, .tip-fab, .back-to-top, .me-audio-sticky, .fp-work.picking { transition: none; } }
+
+/* Tai thỏ, Dynamic Island: mở như ứng dụng thì trang tràn lên tận mép trên màn hình, nên thanh trên chừa một dải --sat dưới đồng hồ và pin.
+   Khi thanh trên trượt đi, dải này vẫn ở lại để chữ không chui dưới đồng hồ. Máy không có tai thỏ thì --sat bằng 0. */
+:root { --sat: env(safe-area-inset-top, 0px); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; z-index: 46; height: var(--sat); background: var(--card); pointer-events: none; }
+body:has(> .home)::before { background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.level-topbar { height: calc(56px + var(--sat)); padding-top: var(--sat); } .home-hero-topline { margin-top: var(--sat); }
+.modal-overlay { padding-top: calc(16px + var(--sat)); padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+.modal-overlay > :is(.write-modal, .login-gate, .idiom-modal, .tip-modal, .pr) { max-height: 100%; } .intro-box { max-height: min(100%, calc((100vw - 24px) * 16 / 9)); }
+.ai-chat-panel { top: calc(64px + var(--sat)); max-height: calc(100dvh - 80px - var(--sat)); }
+@media (max-width: 860px) { .sidebar { top: calc(56px + var(--sat)); } .sidebar-backdrop.show { top: calc(56px + var(--sat)); } }
