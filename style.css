@@ -228,7 +228,7 @@ a.topbar-center { color: inherit; text-decoration: none; }
   padding: 10px 12px; border-radius: 8px;
   text-decoration: none; color: var(--ink); font-size: 14px;
   cursor: pointer; margin-bottom: 2px; font-weight: 500;
-  border: none; background: none; width: 100%; text-align: left;
+  border: none; background: none; width: 100%; text-align: left; font-family: inherit;
 }
 .nav-item:hover, .lesson-item:hover { background: var(--bg); }
 .nav-item.active, .lesson-item.active { background: var(--orange-light); color: color-mix(in srgb, var(--orange-dark) 72%, #000); font-weight: 700; }
@@ -244,8 +244,7 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .sidebar-backdrop { display: none; }
 
 /* Main */
-/* --pb: chừa chỗ cho 2 nút nổi góc phải (cao tới 112px) để cuộn hết trang thì không nút nào bị che. */
-.main { --pt: 22px; --px: 26px; --pb: 132px; flex: 1; overflow-y: auto; padding: var(--pt) var(--px) var(--pb); min-width: 0; }
+.main { --pt: 22px; --px: 26px; --pb: 48px; flex: 1; overflow-y: auto; padding: var(--pt) var(--px) var(--pb); min-width: 0; }
 .main-inner { max-width: 920px; margin: 0 auto; }
 
 /* Home */
@@ -396,18 +395,19 @@ a.topbar-center { color: inherit; text-decoration: none; }
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 18px 20px; margin-bottom: 16px;
 }
-.lesson-head .tag { display: inline-block; background: var(--orange); color: white; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 7px; margin-bottom: 8px; }
-.lesson-head h2 { margin: 0 0 2px; font-size: 20px; }
+.lesson-title { display: flex; align-items: center; gap: 10px; margin-bottom: 3px; }
+.lesson-head .tag { flex: none; background: color-mix(in srgb, var(--orange-dark) 82%, #000); color: white; font-size: 12.5px; font-weight: 800; padding: 3px 10px; border-radius: 7px; }
+.lesson-head h2 { margin: 0; font-size: 20px; line-height: 1.35; }
 .lesson-head .pinyin-line { color: var(--orange-dark); font-size: 13.5px; margin-bottom: 2px; }
 .lesson-head .vn-line { color: var(--muted); font-size: 14px; }
-.goals { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.goals { margin-top: 6px; } .goals summary { width: max-content; padding: 6px 0; color: var(--ink); font-size: 14px; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; list-style: none; } .goals summary::-webkit-details-marker { display: none; } .goals summary::after { content: " ▾"; display: inline-block; margin-left: 4px; } .goals[open] summary::after { content: " ▴"; }
 .goals ul { margin: 6px 0 0; padding-left: 20px; font-size: 13.5px; color: var(--ink); }
 .goals li { margin-bottom: 4px; }
 
 /* Tabs */
 .tabs { display: flex; gap: 6px; margin-bottom: 16px; border-bottom: 2px solid var(--line); }
 .tab-btn {
-  background: none; border: none; padding: 10px 16px; font-size: 14px; font-weight: 600;
+  background: none; border: none; padding: 10px 16px; font-family: inherit; font-size: 14.5px; font-weight: 600; line-height: 1.3; white-space: nowrap;
   color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px;
   display: inline-flex; align-items: center; gap: 6px;
 }
@@ -1942,7 +1942,6 @@ mark.fp-gap { cursor: auto; } .fp-gap.ok { background: #dff1e2; color: #17532a; 
 body:has(.fp) .back-to-top { display: none; }
 @media (max-width: 600px) {
   .fp > .fp-text { font-size: 19px; line-height: 2; } .fp-opts span { font-size: 17.5px; } .fp-work > .td-cta { width: 100%; box-sizing: border-box; }
-  body:has(.picking) :is(.feedback-fab, .tip-fab) { display: none; }
   .main:has(.picking) { --pb: 0px; } .main:has(.picking) .td { padding-bottom: 0; }
   .fp-work.picking { position: sticky; bottom: 0; margin: 0 -16px -20px; padding: 12px 16px 14px; border-top: 1px solid var(--line); border-radius: 0 0 17px 17px; background: var(--card); box-shadow: 0 -10px 18px -14px rgb(60 40 20 / .4); }
   .picking .fp-hint { margin-bottom: 8px; } .picking .fp-opts { gap: 7px; margin: 0; } .picking .fp-opts button { min-height: 44px; padding: 7px 13px; }
@@ -2027,3 +2026,29 @@ body:has(.fp) .back-to-top { display: none; }
 .profile-who h1 { max-width: 100%; margin: 12px 0 0; font-size: 28px; line-height: 1.25; color: var(--ink); overflow-wrap: anywhere; text-wrap: balance; } .profile-who p { max-width: 100%; margin: 4px 0 16px; font-size: 15px; color: #6b6358; overflow-wrap: anywhere; }
 @media (max-width: 560px) { .profile-cover { height: 140px; } .profile-ava { width: 116px; height: 116px; margin-top: -64px; font-size: 46px; } .profile-who h1 { font-size: 23px; } }
 .profile-who h1 span { display: inline-block; max-width: 100%; }
+
+/* Nút nổi Góp ý, Donate: chỉ còn ở trang chọn cấp trên máy tính. Nơi khác vào từ menu và chân trang. */
+body:is(:has(.app), .profile-page) :is(.feedback-fab, .tip-fab) { display: none; }
+body:is(:has(.app), .profile-page) .feedback-panel { bottom: 18px; max-height: calc(100dvh - 90px); }
+
+/* Thanh điều hướng dưới cùng (tabbar.js) */
+.tabbar { display: none; }
+@media (max-width: 860px) {
+  :root { --tabbar: calc(58px + env(safe-area-inset-bottom, 0px)); }
+  .feedback-fab, .tip-fab { display: none; }
+  .tabbar { flex: none; display: grid; grid-template-columns: repeat(5, 1fr); box-sizing: border-box; height: var(--tabbar); padding: 0 4px env(safe-area-inset-bottom, 0px); border-top: 1px solid var(--line); background: var(--card); }
+  .tabbar-fixed { position: fixed; inset: auto 0 0; z-index: 50; } .has-tabbar::after { content: ""; display: block; flex: none; height: var(--tabbar); }
+  .tabbar :is(a, button) { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; padding: 0; border: 0; background: none; color: #6b6358; font-family: inherit; font-size: 12px; font-weight: 600; line-height: 1.2; text-decoration: none; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .tabbar svg { width: 24px; height: 24px; }
+  .tabbar [aria-current] { color: color-mix(in srgb, var(--orange-dark) 78%, #000); font-weight: 750; } .tabbar [aria-current] svg { fill: color-mix(in srgb, var(--orange) 26%, transparent); }
+  .tabbar :focus-visible { outline: 3px solid #2f7fd0; outline-offset: -4px; border-radius: 12px; }
+  .sidebar { bottom: var(--tabbar); } .sidebar-backdrop.show { bottom: var(--tabbar); }
+  .main { --pb: 28px; }
+  .back-to-top { bottom: calc(var(--tabbar) + 14px); }
+  body:is(:has(.app), .profile-page, .has-tabbar) .feedback-panel { bottom: calc(var(--tabbar) + 10px); }
+  body.mock-exam-live-page .tabbar { display: none; }
+}
+@media (max-width: 560px) {
+  .lesson-head { padding: 12px 16px 8px; margin-bottom: 8px; } .lesson-head h2 { font-size: 18.5px; }
+  .tabs { gap: 0; } .tab-btn { flex: 1 0 auto; font-size: 15px; justify-content: center; padding: 12px 4px; } .tab-btn span { display: none; }
+}

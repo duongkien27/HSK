@@ -2,7 +2,7 @@
    tiếp, trò chơi, thi thử…) vào cấp độ người dùng đang học. "Đang học" suy ra
    từ dữ liệu từ đã thuộc (đã đồng bộ Firestore), không lưu thêm gì trên máy. */
 (function () {
-  var totals = {}; // dir -> số từ của cấp độ, đọc từ manifest
+  var totals = {}, lessons = {}; // dir -> số từ và danh sách bài của cấp độ, đọc từ manifest
 
   function readKnown(key) {
     try { return Object.keys(JSON.parse(localStorage.getItem(key)) || {}).length; } catch (e) { return 0; }
@@ -18,11 +18,10 @@
   }
 
   function render() {
-    var current = null;
+    var dir = window.HSKLevel.current(), current = dir && document.querySelector('.level-card[data-dir="' + dir + '"]');
     document.querySelectorAll(".level-card").forEach(function (card) {
       var known = readKnown(card.dataset.key), due = readDue(card.dataset.key), total = totals[card.dataset.dir];
       card.classList.remove("current");
-      if (known) current = card; // cấp cao nhất đã có từ thuộc
       if (!total) return;
       var box = card.querySelector(".level-progress");
       if (!box) {
@@ -39,10 +38,21 @@
     var target = current || document.querySelector(".level-card");
     if (current) current.classList.add("current");
     var start = document.getElementById("homeStart");
-    start.href = target.getAttribute("href");
-    start.textContent = (current ? "Học tiếp " : "Bắt đầu từ ") + target.dataset.name;
+    var next = current && nextLesson(target);
+    start.href = target.getAttribute("href") + (next ? "#/lesson/" + next.id + "/vocab" : "");
+    start.textContent = (current ? "Học tiếp " : "Bắt đầu từ ") + target.dataset.name + (next ? ", bài " + next.id : "");
     document.querySelectorAll(".home-level-name").forEach(function (el) { el.textContent = target.dataset.name; });
     document.querySelectorAll("[data-route]").forEach(function (a) { a.href = target.getAttribute("href") + a.dataset.route; });
+  }
+
+  // Bài nên học tiếp, tính như nextLesson() trong app.js.
+  function nextLesson(card) {
+    var list = lessons[card.dataset.dir], n = {}, at = -1;
+    if (!list) return null;
+    try { Object.keys(JSON.parse(localStorage.getItem(card.dataset.key)) || {}).forEach(function (k) { var id = parseInt(k, 10); n[id] = (n[id] || 0) + 1; }); } catch (e) { /* coi như chưa thuộc từ nào */ }
+    list.forEach(function (l, i) { if (n[l.id]) at = i; });
+    if (at < 0) return list[0];
+    return n[list[at].id] >= list[at].vocabCount ? list[at + 1] || list[at] : list[at];
   }
 
   function init() {
@@ -51,6 +61,7 @@
       fetch(card.dataset.dir + "/data/manifest.json")
         .then(function (r) { return r.json(); })
         .then(function (m) {
+          lessons[card.dataset.dir] = m.lessons;
           totals[card.dataset.dir] = m.lessons.reduce(function (n, l) { return n + l.vocabCount; }, 0);
           render();
         })

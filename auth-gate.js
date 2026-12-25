@@ -8,7 +8,7 @@
 (function () {
   var UID_KEY = "hsk_synced_for_uid_v1", WAIT_MS = 8000, SYNC_MS = 5000;
   var OPEN = [
-    ".auth-login", "#menuToggle", "#levelPick", "#levelMenu", "#introBtn", "#introModal", "#featuresModal", "#loginGate", "#domainNoticeModal",
+    ".auth-login", "#menuToggle", ".tabbar button", "#levelPick", "#levelMenu", "#introBtn", "#introModal", "#featuresModal", "#loginGate", "#domainNoticeModal",
     ".promo-arrow", ".promo-dots", ".pdf-off", "summary", "[data-install]", ".install-item", "#installModal", "#tipFab", "#tipModalOverlay",
     "[data-sf]:not([data-sf=feedback])", "#backToTopBtn",
   ].join(",");

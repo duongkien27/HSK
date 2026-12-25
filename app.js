@@ -222,6 +222,7 @@ async function route() {
       return;
     }
   }
+  if (parts[0] === 'continue') { location.replace(`#/lesson/${nextLesson(knownByLesson()).id}/vocab`); return; } // thanh dưới cùng ở các trang ngoài (tabbar.js)
   if (parts[0] === 'vocab-all') {
     highlightNav('vocab-all');
     main.innerHTML = `<div class="main-inner"><div class="empty-state">Đang tải toàn bộ từ vựng…</div></div>`;
@@ -905,21 +906,20 @@ function renderLesson(main, lesson, tab) {
   main.innerHTML = `
     <div class="main-inner">
       <div class="lesson-head">
-        <span class="tag">Bài ${lesson.id}</span>
-        <h2 class="hanzi">${lesson.title_cn}</h2>
+        <div class="lesson-title"><span class="tag">Bài ${lesson.id}</span><h2 class="hanzi">${lesson.title_cn}</h2></div>
         <div class="pinyin-line">${lesson.title_pinyin}</div>
         <div class="vn-line">${lesson.title_vn}</div>
         ${lesson.goals && lesson.goals.length ? `
-        <div class="goals">
-          <strong style="font-size:13px;">Mục tiêu bài học</strong>
+        <details class="goals">
+          <summary>Mục tiêu bài học</summary>
           <ul>${lesson.goals.map(g => `<li>${g}</li>`).join('')}</ul>
-        </div>` : ''}
+        </details>` : ''}
       </div>
 
       <div class="tabs">
-        <button class="tab-btn" data-tab="vocab">Từ vựng (${lesson.vocab.length})</button>
-        <button class="tab-btn" data-tab="grammar">Ngữ pháp (${lesson.grammar.length})</button>
-        <button class="tab-btn" data-tab="texts">Bài khóa (${lesson.texts.length})</button>
+        <button class="tab-btn" data-tab="vocab">Từ vựng <span>(${lesson.vocab.length})</span></button>
+        <button class="tab-btn" data-tab="grammar">Ngữ pháp <span>(${lesson.grammar.length})</span></button>
+        <button class="tab-btn" data-tab="texts">Bài khóa <span>(${lesson.texts.length})</span></button>
         <button class="tab-btn" data-tab="quiz">Quiz</button>
       </div>
       <div id="tabContent"></div>
@@ -3025,6 +3025,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   ensureAiChatWidget();
+
+  // Góp ý: các trang học không còn nút nổi, vào từ menu (hoặc chân trang).
+  const report = document.createElement('button');
+  report.type = 'button';
+  report.className = 'nav-item report-item';
+  report.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" class="icon-nav" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-6.5L7.6 20.7A1 1 0 0 1 6 19.9V17H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg> Báo lỗi, góp ý';
+  report.addEventListener('click', () => { closeMobileSidebar(); const fab = document.getElementById('feedbackFab'); if (fab) fab.click(); });
+  document.querySelector('#sidebar .sidebar-section').appendChild(report);
 
   // Phần phụ thuộc dữ liệu (manifest bài học, knownMap) tải/chờ riêng, KHÔNG
   // chặn phần gắn sự kiện UI phía trên — nếu không, mọi nút bấm (menu, tìm
