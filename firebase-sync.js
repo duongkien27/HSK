@@ -1174,7 +1174,7 @@ function refreshFeedbackCount() {
     .then((snap) => {
       const count = snap.data().count;
       if (titleEl) titleEl.textContent = "Góc giao lưu (" + count + ")";
-      if (fabCountEl) fabCountEl.textContent = "(" + count + ")";
+      if (fabCountEl) fabCountEl.textContent = count;
     })
     .catch(() => {});
 }

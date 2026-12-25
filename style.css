@@ -825,7 +825,6 @@ a.topbar-center { color: inherit; text-decoration: none; }
 }
 .feedback-fab:hover { filter: brightness(1.05); }
 .feedback-fab.active { box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-.feedback-fab-count { opacity: 0.85; font-weight: 700; }
 .feedback-panel {
   position: fixed; right: 18px; bottom: 130px; z-index: 56;
   width: 320px; max-width: calc(100vw - 24px);
@@ -869,8 +868,6 @@ a.topbar-center { color: inherit; text-decoration: none; }
 .feedback-login-btn:hover { background: var(--btn-hover); }
 @media (max-width: 480px) {
   .feedback-panel { right: 10px; left: 10px; width: auto; bottom: 130px; height: 60vh; }
-  .feedback-fab span { display: none; }
-  .feedback-fab { padding: 12px; }
 }
 
 /* "Mua trà đá" — xếp ngay DƯỚI Góp ý (cùng góc dưới bên phải, gần cạnh màn
@@ -885,10 +882,6 @@ a.topbar-center { color: inherit; text-decoration: none; }
   box-shadow: 0 6px 18px rgba(0,0,0,0.25);
 }
 .tip-fab:hover { filter: brightness(1.05); }
-@media (max-width: 480px) {
-  .tip-fab span { display: none; }
-  .tip-fab { padding: 12px; }
-}
 .tip-modal {
   background: var(--card); border-radius: 14px; width: 100%; max-width: 360px;
   /* 100vh trên Safari di động tính theo chiều cao MÀN HÌNH ĐẦY ĐỦ (coi như
@@ -2053,13 +2046,19 @@ body:has(.fp) .back-to-top { display: none; }
 .profile-who h1 span { display: inline-block; max-width: 100%; }
 
 /* Nút nổi Góp ý, Donate: bản nhỏ, nép sát mép phải. --pb của .main chừa đủ chỗ để cuộn hết trang thì không nút nào bị che. */
-.feedback-fab, .tip-fab { right: 14px; gap: 5px; padding: 7px 12px; font-size: 12.5px; box-shadow: 0 3px 10px rgba(0, 0, 0, .2); }
-.feedback-fab { bottom: 52px; } .tip-fab { bottom: 14px; }
-:is(.feedback-fab, .tip-fab) svg { width: 15px; height: 15px; }
+.feedback-fab, .tip-fab { right: 14px; justify-content: center; gap: 0; min-width: 36px; height: 36px; padding: 0 10px; font-size: 13px; white-space: nowrap; box-shadow: 0 3px 10px rgba(0, 0, 0, .2); }
+.feedback-fab { bottom: 58px; } .tip-fab { bottom: 14px; }
+:is(.feedback-fab, .tip-fab) svg { flex: none; width: 16px; height: 16px; }
+/* Bình thường chỉ có hình và số bình luận, rê chuột hoặc Tab tới mới hiện chữ. Điện thoại không rê được nên chỉ còn hình cho đỡ che bài. */
+:is(.feedback-fab, .tip-fab) span { max-width: 0; overflow: hidden; opacity: 0; line-height: 1.5; transition: max-width .22s ease, margin .22s ease, opacity .16s; }
+:is(.feedback-fab, .tip-fab):focus-visible span { max-width: 90px; margin-left: 6px; opacity: 1; }
+@media (hover: hover) {
+  :is(.feedback-fab, .tip-fab):hover span, .feedback-fab .feedback-fab-count:not(:empty) { max-width: 90px; margin-left: 6px; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { :is(.feedback-fab, .tip-fab) span { transition: none; } }
 .feedback-panel { bottom: 18px; max-height: calc(100dvh - 90px); }
 @media (max-width: 1440px) {
-  .feedback-fab, .tip-fab { right: 7px; justify-content: center; width: 36px; height: 36px; padding: 0; } :is(.feedback-fab, .tip-fab) span { display: none; }
-  .feedback-fab { bottom: 58px; }
+  .feedback-fab, .tip-fab { right: 7px; }
 }
 
 /* Thanh điều hướng dưới cùng (tabbar.js) */
