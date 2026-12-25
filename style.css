@@ -17,6 +17,8 @@
 }
 
 * { box-sizing: border-box; }
+/* Mặc định của trình duyệt là Arial; trên Windows chữ đậm 800 thành Arial Black, thiếu ư, ơ và các chữ có dấu. */
+button, input, select, textarea { font-family: inherit; }
 
 html, body {
   margin: 0;
