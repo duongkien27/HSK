@@ -64,13 +64,24 @@
   function drawWho() {
     var box = document.getElementById("profileWho"), user = window.__hskAuthUser;
     if (!box || !user || !api()) return;
-    var nick = api().value(), text = document.createElement("div"), h = document.createElement("h1"), p = document.createElement("p"), b = document.createElement("button");
-    h.textContent = api().real() + (nick ? " (" + nick + ")" : "");
+    var nick = api().value(), h = document.createElement("h1"), p = document.createElement("p"), b = document.createElement("button"), cover = document.createElement("div"), ava = document.createElement("span");
+    [api().real(), nick && "(" + nick + ")"].filter(Boolean).forEach(function (t, i) { var part = document.createElement("span"); part.textContent = t; h.append(i ? " " : "", part); });
     p.textContent = "Tên trên bảng xếp hạng: " + (nick || api().real());
     b.type = "button"; b.className = "btn btn-ghost"; b.textContent = nick ? "Đổi nickname" : "Đặt nickname";
     b.onclick = function () { open(false); };
-    text.append(h, p);
-    box.replaceChildren(text, b);
+    cover.className = "profile-cover";
+    ava.className = "profile-ava";
+    ava.textContent = Array.from(api().real())[0].toUpperCase();
+    if (user.photoURL) {
+      var img = document.createElement("img");
+      img.alt = ""; img.referrerPolicy = "no-referrer";
+      img.onerror = function () { // bản to không tải được thì dùng bản gốc, vẫn không được thì còn chữ cái
+        if (img.src !== user.photoURL) img.src = user.photoURL; else img.remove();
+      };
+      img.src = user.photoURL.replace(/=s\d+(-c)?$/, "=s320-c"); // ảnh Google mặc định chỉ 96px
+      ava.appendChild(img);
+    }
+    box.replaceChildren(cover, ava, h, p, b);
     box.hidden = false;
   }
 
