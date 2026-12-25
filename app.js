@@ -227,6 +227,7 @@ async function route() {
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
   if (parts[0] === 'mock-exam' && parts[1] === 'live') { renderMockExamLive(main); highlightNav('mock-exam'); return; }
   if (parts[0] === 'mock-exam' && parts[1] === 'fill' && typeof renderFill === 'function') { highlightNav('mock-exam'); renderFill(main, parts[2]); return; } // fill-passage.js, chỉ HSK4
+  if (parts[0] === 'mock-exam' && parts[1] === 'essay' && typeof renderEssays === 'function') { highlightNav('mock-exam'); renderEssays(main, parts[2]); return; } // essays.js, chỉ HSK4
   if (parts[0] === 'mock-exam') { renderMockExam(main); highlightNav('mock-exam'); return; }
   if (parts[0] === 'games' && GAMES[parts[1]]) { renderGameSetup(main, parts[1]); highlightNav('games'); return; }
   if (parts[0] === 'games') { renderGamesHub(main); highlightNav('games'); return; }
@@ -541,6 +542,7 @@ function renderMockExam(main) {
         </div>
       </div>
       ${typeof fillCardHtml === 'function' ? fillCardHtml() : ''}
+      ${typeof essayCardHtml === 'function' ? essayCardHtml() : ''}
       <div class="mock-exam-source">
         Nguồn: Đề thi mẫu chính thức được công bố công khai tại
         <a href="https://www.chinesetest.cn" target="_blank" rel="noopener">www.chinesetest.cn</a>
