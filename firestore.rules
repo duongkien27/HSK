@@ -8,7 +8,7 @@ service cloud.firestore {
         && request.auth.token.email == "duongkien.hust@gmail.com";
     }
 
-    // Góc giao lưu: bình luận công khai, ai cũng xem được (kể cả chưa
+    // Comment: bình luận công khai, ai cũng xem được (kể cả chưa
     // đăng nhập), chỉ người đã đăng nhập mới được tạo mới, không ai được
     // sửa/xoá bình luận của người khác (kể cả của chính mình, giữ nguyên
     // lịch sử). Email đã bị ẩn bớt ở phía client trước khi hiển thị, nhưng

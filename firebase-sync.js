@@ -112,7 +112,7 @@ const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
 const FILL_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "fill")); // chỉ HSK4 dùng, xem fill-passage.js
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
-const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup, c: bình luận mới nhất đã xem ở Góc giao lưu, h: thông báo đã xoá }
+const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup, c: bình luận mới nhất đã xem ở Comment, h: thông báo đã xoá }
 const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
 const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...FILL_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
@@ -1125,7 +1125,7 @@ onSnapshot(
   (err) => console.warn("Không đọc được theme:", err)
 );
 
-/* ===== Góc giao lưu (trước là "Báo lỗi / Góp ý") — bình luận công khai lưu thẳng vào Firestore
+/* ===== Comment (trước là "Báo lỗi / Góp ý") — bình luận công khai lưu thẳng vào Firestore
    (collection "feedback"), thay cho Google Form nhúng iframe trước đây. Ai
    cũng xem được danh sách (kể cả chưa đăng nhập), chỉ cần đăng nhập mới gửi
    được. Hiện dưới dạng 1 nút tròn/pill góc dưới bên phải, bấm vào mở ra 1
@@ -1173,7 +1173,7 @@ function refreshFeedbackCount() {
   getCountFromServer(collection(db, "feedback"))
     .then((snap) => {
       const count = snap.data().count;
-      if (titleEl) titleEl.textContent = "Góc giao lưu (" + count + ")";
+      if (titleEl) titleEl.textContent = "Comment (" + count + ")";
       if (fabCountEl) fabCountEl.textContent = count;
     })
     .catch(() => {});
@@ -1250,7 +1250,7 @@ function renderFeedbackCompose() {
   }
 }
 
-/* Số đỏ trên nút Giao lưu: bình luận mới của người khác kể từ lần mở gần nhất (c trong NOTICE_SEEN_KEY,
+/* Số đỏ trên nút Comment: bình luận mới của người khác kể từ lần mở gần nhất (c trong NOTICE_SEEN_KEY,
    đồng bộ theo tài khoản). Chỉ hỏi những bình luận sau mốc đó nên không có gì mới thì tốn một lượt đọc. */
 const NEW_COMMENTS_MAX = 20;
 let commentUnsub = null, commentFrom = 0;
@@ -1262,7 +1262,7 @@ const newComments = {
     if (!fab) return;
     badge.textContent = n > 9 ? "9+" : n || "";
     badge.hidden = !n;
-    fab.setAttribute("aria-label", n ? "Góc giao lưu, " + n + " bình luận mới" : "Góc giao lưu");
+    fab.setAttribute("aria-label", n ? "Comment, " + n + " bình luận mới" : "Comment");
   },
   latest(d) {
     const at = d && d.data().createdAt;
@@ -1303,17 +1303,17 @@ function ensureFeedbackWidget() {
   fab.type = "button";
   fab.className = "feedback-fab";
   fab.id = "feedbackFab";
-  fab.setAttribute("aria-label", "Góc giao lưu");
+  fab.setAttribute("aria-label", "Comment");
   fab.innerHTML =
     '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 4V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>' +
-    "<span>Giao lưu</span>" +
+    "<span>Comment</span>" +
     '<span class="feedback-fab-count" id="feedbackFabCount"></span><b class="notice-count" id="feedbackFabNew" hidden></b>';
 
   const panel = document.createElement("div");
   panel.className = "feedback-panel";
   panel.id = "feedbackPanel";
   panel.innerHTML =
-    '<div class="feedback-panel-header"><span id="feedbackPanelTitle">Góc giao lưu</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
+    '<div class="feedback-panel-header"><span id="feedbackPanelTitle">Comment</span><button type="button" class="icon-btn" id="feedbackPanelClose" title="Đóng">✕</button></div>' +
     '<div class="feedback-list" id="feedbackList"><div class="feedback-empty">Đang tải…</div></div>' +
     '<div class="feedback-compose" id="feedbackCompose"></div>';
 
