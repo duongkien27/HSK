@@ -56,7 +56,8 @@
       như known; giá trị là chuỗi "bậc,ngày,lúc,sai", hai bên khác nhau thì lấy
       bản có "lúc" lớn hơn. today (bài học hôm nay): ngày mới hơn thắng, cùng
       ngày thì gộp các phần đã làm. gram (lịch ôn ngữ pháp, xem grammar-quiz.js)
-      theo đúng cách của srs.
+      và fill (kết quả điền câu vào đoạn văn, xem fill-passage.js) theo đúng
+      cách của srs.
 
    8) noticeSeen, 9) week: xem maxSeen() và week.js.
 
@@ -105,10 +106,11 @@ const MOCK_EXAM_RESULTS_KEY = "hsk_mock_exam_results_v1";
 const GAME_BEST_KEYS = ["hsk_lantern_best_v1", "hsk_runner_best_v1", "hsk_kite_best_v1"];
 const SRS_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "srs"));
 const GRAM_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "gram"));
+const FILL_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "fill")); // chỉ HSK4 dùng, xem fill-passage.js
 const TODAY_KEYS = KNOWN_KEYS.map((k) => k.replace("known", "today"));
 const NOTICE_SEEN_KEY = "hsk_notice_seen_v1"; // { t: thông báo mới nhất đã xem, d: ngày mở chuông gần nhất, p, q: tin mới nhất và ngày gần nhất đã báo bằng popup, h: thông báo đã xoá }
 const WEEK_KEY = "hsk_week_v1"; // { ngày thứ Hai: [tổng từ đã thuộc, ngày ghi] }, xem week.js
-const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
+const SYNCED_DATA_KEYS = [NOTICE_SEEN_KEY, WEEK_KEY, ...KNOWN_KEYS, ...SRS_KEYS, ...GRAM_KEYS, ...FILL_KEYS, ...TODAY_KEYS, STREAK_KEY, STUDY_TIME_KEY, EXAM_GOAL_KEY, MOCK_EXAM_RESULTS_KEY, ...GAME_BEST_KEYS];
 
 // Trạng thái từng-từ (theo từng KNOWN_KEYS) mà thiết bị này biết chắc đã
 // khớp với Firestore tính đến lần đồng bộ (pull hoặc push) gần nhất. Dùng để
@@ -183,6 +185,7 @@ function collectLocalData() {
     gameBest: Object.fromEntries(GAME_BEST_KEYS.map((k) => [k, Number(readLocal(k)) || 0])),
     srs: Object.fromEntries(SRS_KEYS.map((k) => [k, readLocal(k) || {}])),
     gram: Object.fromEntries(GRAM_KEYS.map((k) => [k, readLocal(k) || {}])),
+    fill: Object.fromEntries(FILL_KEYS.map((k) => [k, readLocal(k) || {}])),
     today: Object.fromEntries(TODAY_KEYS.map((k) => [k, readLocal(k)])),
     noticeSeen: readLocal(NOTICE_SEEN_KEY),
     week: readLocal(WEEK_KEY) || {},
@@ -446,7 +449,7 @@ function buildPush() {
     snap[field] = Object.assign({}, snap[field], { [k]: typeof value === "function" ? value((snap[field] || {})[k]) : value });
     writeOtherSynced(snap);
   });
-  [["srs", SRS_KEYS], ["gram", GRAM_KEYS]].forEach(([field, keys]) => keys.forEach((k) => {
+  [["srs", SRS_KEYS], ["gram", GRAM_KEYS], ["fill", FILL_KEYS]].forEach(([field, keys]) => keys.forEach((k) => {
     const changed = newerSrs(local[field][k], (synced[field] || {})[k]);
     if (!Object.keys(changed).length) return;
     Object.keys(changed).forEach((w) => { payload[`${field}.${k}.${w}`] = changed[w]; });
@@ -710,8 +713,8 @@ async function runSync(uid) {
 
     // (7) Lịch ôn và bài học hôm nay.
     const cloudSrs = cloud.srs || {}, cloudToday = cloud.today || {};
-    const cloudGram = cloud.gram || {};
-    [[SRS_KEYS, before.srs, cloudSrs], [GRAM_KEYS, before.gram, cloudGram]].forEach(([keys, mine, theirs]) => keys.forEach((k) => {
+    const cloudGram = cloud.gram || {}, cloudFill = cloud.fill || {};
+    [[SRS_KEYS, before.srs, cloudSrs], [GRAM_KEYS, before.gram, cloudGram], [FILL_KEYS, before.fill, cloudFill]].forEach(([keys, mine, theirs]) => keys.forEach((k) => {
       const map = Object.assign({}, theirs[k], fresh ? {} : newerSrs(mine[k], theirs[k]));
       if (Object.keys(map).length) writeLocal(k, map);
       else removeLocal(k);
@@ -740,6 +743,7 @@ async function runSync(uid) {
       gameBest: cloudBest,
       srs: cloudSrs,
       gram: cloudGram,
+      fill: cloudFill,
       week: cloud.week || {},
       today: cloudToday,
       noticeSeen: cloud.noticeSeen || null,
