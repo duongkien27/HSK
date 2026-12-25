@@ -39,7 +39,7 @@ MOVE = {c: k for k, v in {"mo": "新美高长困力公正明", "cx": "名因", "
 rows, key = [], ""
 for line in open(os.path.join(HERE, "chu.txt"), encoding="utf-8").read().splitlines()[1:]:
     if line.startswith("# "): key = OLD[line[2:]]
-    elif line: rows.append([MOVE.get(line[0], key), *line.split("|"), None])
+    elif line: rows.append([MOVE.get(line[0], key), *(line.split("|") + [None])[:9]]) # cột 9 (nếu có): công thức tranh thay cho ghep.py
 for line in open(os.path.join(HERE, "mo-rong.txt"), encoding="utf-8").read().splitlines()[1:]: rows.append(line.split("|"))
 assert len({r[1] for r in rows}) == len(rows)
 

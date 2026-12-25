@@ -1,25 +1,25 @@
 # Các chữ thêm theo mục lục sách (viết lời riêng). Mỗi dòng: chương|chữ|phồn thể|pinyin|Hán Việt|nghĩa|cách tạo chữ|câu gợi nhớ|giải thích|công thức ghép tranh (ghep2.py)
-cx|爱|愛|ài|ái|yêu|Hình thanh|Yêu là để ai đó ở trong lòng.|Chữ phồn thể 愛 có trái tim 心 nằm ngay chính giữa. Chữ giản thể thay phần dưới bằng 友 (bạn bè), vẫn kể được một ý đẹp: yêu thương bắt đầu từ sự thân thiết.|tayngang/tim
+cx|爱|愛|ài|ái|yêu|Hội ý|Nâng trái tim mình bằng hai tay mà trao đi.|Dạng xưa của chữ vẽ một người há miệng, hai tay nâng trái tim, như đang nói ra nỗi lòng. Chữ phồn thể 愛 còn giữ 心 (tim) ở giữa, bản giản thể thì bỏ mất. Yêu ở đây gồm cả tình thân và tình bạn: 爱人, 可爱, 爱好 (sở thích).|namdung tim
 tn|澳||ào|áo|vũng, vịnh biển|Hình thanh|Nơi nước ăn vào bờ, thuyền đậu yên.|Bên trái là nước 氵, bên phải 奥 gợi âm đọc và ý "sâu kín". Vịnh sâu khuất gió là chỗ thuyền trú. Nay hay gặp trong tên riêng: 澳门 (Macau), 澳大利亚 (Úc).|thuyenbuom/song
-hd|拔||bá|bạt|nhổ, rút lên|Hình thanh|Nắm chặt rồi kéo bật lên.|扌 là bàn tay, phần bên phải gợi âm đọc. Nghĩa gốc là nhổ cây cỏ, rút vật ra, về sau chỉ cả sự vượt lên cao hơn xung quanh: 海拔 (độ cao so với mặt biển).|nam/rau
-hd|把||bǎ|bả|nắm; cầm (lượng từ)|Hình thanh|Bàn tay nắm lấy cái cán.|扌 là tay, 巴 gợi âm. Từ "nắm trong tay", chữ thành lượng từ cho vật có cán: 一把刀 (một con dao), rồi thành từ đưa tân ngữ lên trước động từ trong câu chữ 把.|nam dao
-mo|白||bái|bạch|trắng|Tượng hình|Màu của ánh sáng lúc trời vừa rạng.|Hình cổ của 白 còn nhiều cách hiểu: hạt gạo, ngón tay cái, hay ngọn lửa đèn. Điều chắc chắn là chữ được dùng cho màu trắng từ rất sớm, rồi mở rộng thành "rõ ràng": 明白.|den
-cay|柏||bǎi|bách|cây bách|Hình thanh|Loài cây xanh suốt bốn mùa.|Cây 木 ở bên trái cho biết đây là tên cây, 白 bên phải gợi âm đọc. Cây bách sống rất lâu, lá xanh cả mùa đông, nên người xưa trồng bên đền miếu.|cay/tuyet
-hd|摆|擺|bǎi|bài|bày ra; lắc|Hình thanh|Bàn tay xếp đồ ra cho ngay ngắn.|扌 là bàn tay, 罢 gợi âm. Nghĩa thường gặp là bày biện, sắp đặt: 摆放. Vật treo đung đưa qua lại cũng dùng chữ này: 摇摆 (lắc lư).|tayngang ban
-chien|败|敗|bài|bại|thua, hỏng|Hội ý|Tay cầm gậy đập vỡ vỏ ốc quý.|Bên trái là vỏ ốc 贝, thứ người xưa dùng làm của cải. Bên phải là bàn tay cầm gậy 攵. Đồ quý bị đánh vỡ là "hỏng", rồi thành "thua trận": 失败 (thất bại).|voc gay
-te|拜||bài|bái|vái lạy, thăm|Hội ý|Hai tay chắp lại, cúi mình.|Chữ xưa có hình bàn tay bên cạnh cành lúa hay cành cây, thường hiểu là dâng lễ vật. Từ lễ bái, chữ mở rộng thành thăm hỏi lịch sự: 拜访, và 拜年 là chúc Tết.|namquy hai_tay
+hd|拔||bá|bạt|nhổ, rút lên|Hội ý, hình thanh|Hai tay nắm cây, nhổ bật cả rễ.|Giáp cốt văn vẽ hai bàn tay nắm lấy một cái cây mà nhổ lên. Về sau viết thành 扌 thêm phần gợi âm. Rút ra khỏi đám đông nên có 选拔 (tuyển chọn), 拔牙 là nhổ răng.|tay-/cay
+hd|把||bǎ|bả|nắm; cầm (lượng từ)|Hình thanh|Bắt rắn thì phải nắm chặt lấy đầu.|扌 là bàn tay, 巴 gợi âm và vốn giống hình con rắn đầu to. Nắm rắn phải nắm thật chắc, nên chữ có nghĩa cầm, giữ. Sau thành lượng từ 一把刀 và từ mở đầu câu chữ 把.|nam ran
+mo|白||bái|bạch|trắng|Tượng hình|Ngọn nến cháy, bóng tối thành sáng rõ.|Có cách giải coi chữ này là ngọn nến đang cháy: giữa là tim nến, quanh là quầng lửa. Từ sáng thành trắng, rồi thành rõ ràng: 明白 (hiểu rõ). Nguồn gốc hình này các nhà nghiên cứu còn bàn cãi.|den
+cay|柏||bǎi|bách|cây bách|Hình thanh|Loài cây xanh suốt bốn mùa.|Giáp cốt văn vẽ cây 木 đội một quả bách tròn nhọn, về sau phần quả viết thành 白 và gợi âm. Cây xanh suốt bốn mùa, Khổng Tử từng mượn tùng bách để nói về người giữ khí tiết. Người xưa hay trồng bách bên mộ.|cay/tuyet
+hd|摆|擺|bǎi|bài|bày ra; lắc|Hình thanh|Bàn tay xếp đồ ra cho ngay ngắn.|扌 là bàn tay, 罢 gợi âm. Nghĩa gốc là gạt ra, đẩy ra: 摆脱 (thoát khỏi). Sau thành bày biện 摆放, đung đưa 摇摆 và thao túng người khác 摆布.|tayngang ban
+chien|败|敗|bài|bại|thua, hỏng|Hội ý|Cầm gậy đập hỏng chiếc đỉnh quý.|Giáp cốt văn vẽ bàn tay cầm gậy đập vào chiếc đỉnh đồng, về sau đỉnh viết thành vỏ ốc 贝. Đồ quý bị đập vỡ là hỏng, rồi thành thua: 失败 (thất bại).|dinh gay
+te|拜||bài|bái|vái lạy, thăm|Hội ý|Nâng tay lên ngang đầu rồi cúi xuống.|Có dạng chữ xưa vẽ bàn tay bên cạnh cái đầu, có dạng vẽ hai bàn tay: chắp tay đưa lên trán rồi cúi lạy. Từ đó có nghĩa thăm hỏi, cảm tạ: 拜访 (đến thăm), 拜年 (chúc Tết).|namquy hai_tay
 so|班||bān|ban|lớp, ca|Hội ý|Lấy dao chia viên ngọc làm hai.|Hai bên là hai viên ngọc 玉, ở giữa là con dao 刀. Người xưa chẻ ngọc làm tín vật, mỗi bên giữ một nửa. Từ nghĩa "chia ra", chữ chỉ từng nhóm người: 上班, 班级.|ngoc dao ngoc
-so|般||bān|ban|loại, kiểu, như|Hội ý|Tay cầm sào đẩy cho thuyền quay.|Bên trái là thuyền 舟, bên phải là bàn tay cầm sào. Nghĩa đầu tiên là chèo cho thuyền xoay. Nay chủ yếu gặp trong 一般 (bình thường, nói chung).|thuyen gay
+so|般||bān|ban|loại, kiểu, như|Hội ý|Tay cầm muôi lấy thức ăn trong đĩa.|Theo một cách giải, chữ này là gốc của 盘 (cái đĩa): bàn tay cầm muôi múc thức ăn. Hình cái đĩa về sau viết lẫn thành 舟 (thuyền). Nay nghĩa là "loại, kiểu": 一般 (bình thường).|muong daubat
 so|半||bàn|bán|một nửa|Hội ý|Xẻ đôi con bò là được một nửa.|Phần trên là 八, hai nét tách ra hai phía, phần dưới là 牛 (bò). Con bò to, muốn chia thì xẻ dọc làm hai. Vì thế có 一半 (một nửa), 半天 (nửa ngày).|daubo dao
-chien|邦||bāng|bang|nước, bang|Hình thanh|Trồng cây làm mốc, vạch ra bờ cõi.|Bên phải 阝 là 邑, nơi người ta ở. Hình cổ có cây trồng trên ruộng, vì xưa hay trồng cây đánh dấu ranh giới. Nay gặp trong 联邦 (liên bang).|cay thanh
+chien|邦||bāng|bang|nước, bang|Hình thanh|Trồng cây làm mốc, vạch ra bờ cõi.|Hình xưa vẽ cây 木 trồng trên ruộng làm mốc chia đất, về sau ruộng đổi thành 阝 (邑, nơi dân ở). Vùng đất có bờ cõi riêng là một 邦. Nay gặp trong 联邦 (liên bang), 邦交 (bang giao).|cay ruong
 hd|包||bāo|bao|gói, bọc; túi|Hội ý|Em bé cuộn tròn trong bụng mẹ.|Vòng ngoài 勹 ôm lấy bên trong là 巳, thường được hiểu là thai nhi. Được bọc kín từ mọi phía, thế là "bao". Từ đó có 面包 (bánh mì), 书包 (cặp sách).|tron(be)
 tn|雹||báo|bạc|mưa đá|Hình thanh|Mưa rơi xuống thành từng cục.|Trên là mưa 雨, dưới là 包 gợi âm và gợi hình viên tròn được bọc lại. Hình cổ vẽ hẳn những cục tròn rơi từ mây xuống.|may/(bang- bang- bang-)
 nghe|宝|寶|bǎo|bảo|quý báu; báu vật|Hội ý|Trong nhà cất ngọc là nhà có của quý.|Mái nhà 宀 che lấy viên ngọc 玉. Chữ phồn thể 寶 còn kể thêm vỏ ốc và vò gốm, tức là cả kho báu. 宝宝 là tiếng gọi em bé: cục cưng quý như ngọc.|nha(ngoc)
 cx|报|報|bào|báo|báo tin; tờ báo|Hội ý|Bắt được phạm nhân rồi báo lên trên.|Chữ phồn thể 報 có cái cùm tay 幸, bên phải là bàn tay giữ một người quỳ. Nghĩa gốc là xét tội theo luật, sau thành "báo lại": 报告, 报纸.|xich namquy
-hd|抱||bào|bão|ôm, bế|Hình thanh|Hai cánh tay vòng lại, có người ở giữa.|扌 là tay, 包 vừa gợi âm vừa gợi nghĩa "bọc lấy". Ôm là dùng tay bọc lấy ai đó: 抱孩子 (bế con), 拥抱 (ôm nhau).|nuquy be-
+hd|抱||bào|bão|ôm, bế|Hình thanh|Hai cánh tay vòng lại, có người ở giữa.|扌 là tay, 包 (bọc) gợi âm và gợi nghĩa. Vòng tay quanh ai đó là ôm: 抱孩子 (bế con). Ôm ấp trong lòng thì thành hoài bão: 抱负.|nuquy be-
 vat|豹||bào|báo|con báo|Hình thanh|Con thú có đốm, chạy nhanh như gió.|Bên trái 豸 là hình con thú dữ lưng dài, dùng cho nhiều loài săn mồi. Bên phải 勺 gợi âm. Giáp cốt văn từng vẽ hẳn con báo với những đốm tròn trên mình.|bao
 mo|暴||bào|bạo|dữ dội|Hội ý|Trời nắng gắt, đem thóc ra phơi.|Chữ xưa có mặt trời 日, hai bàn tay và gạo 米: bưng thóc ra phơi nắng. Nắng gắt thì dữ, nên chữ chuyển sang nghĩa "mạnh, dữ": 暴雨 (mưa to), 粗暴 (thô bạo).|matroi/luami
-mo|卑||bēi|ti|thấp kém|Hội ý|Người hầu cầm đồ đứng phục dịch.|Hình cổ có một bàn tay cầm một vật, thường hiểu là người làm việc hầu hạ, nên mang nghĩa địa vị thấp. Ngày nay hay gặp trong 自卑 (tự ti).|nam quat
+mo|卑||bēi|ti|thấp kém|Hội ý|Nâng chén rượu mời người trên.|Hình cổ có vật đựng rượu ở trên, bàn tay ở dưới: người cầm rượu hầu người khác. Vì thế thành nghĩa địa vị thấp. 自卑 là tự ti, 谦卑 là khiêm nhường.|tuoc/tay-
 nghe|贝|貝|bèi|bối|vỏ sò ốc|Tượng hình|Vỏ ốc quý, tiền của người xưa.|Chữ cổ vẽ vỏ ốc có đường xẻ ở giữa. Thời chưa đúc tiền, vỏ ốc được dùng để trao đổi, nên hầu hết chữ có 贝 đều dính tới tiền: 贵, 购, 费.|voc
 vat|狈|狽|bèi|bái|con bái (thú trong truyện)|Hình thanh|Con thú chân ngắn, phải dựa vào sói.|Bộ 犭 chỉ loài thú, 贝 gợi âm. Tương truyền con bái chân trước rất ngắn nên phải vịn vào con sói mới đi được, từ đó có thành ngữ 狼狈为奸 và từ 狼狈 (thảm hại).|cao cho
 chien|备|備|bèi|bị|chuẩn bị, đủ|Hội ý|Tên đã nằm sẵn trong bao.|Hình cổ của chữ phồn thể 備 vẽ một ống đựng tên, về sau thêm hình người. Có sẵn tên thì không lo bị bất ngờ: đó là "chuẩn bị" 准备.|ro/ten
@@ -27,13 +27,13 @@ hd|奔||bēn|bôn|chạy nhanh|Hội ý|Một người chạy, ba bàn chân bê
 cay|本||běn|bản|gốc; quyển|Chỉ sự|Đánh dấu vào gốc cây.|Lấy chữ 木 (cây) rồi thêm một nét ở phần rễ để chỉ vào gốc. Từ "gốc cây" thành "điều căn bản" 基本, "vốn dĩ" 本来, và lượng từ cho sách: 一本书.|re
 mo|笨||bèn|bổn|ngốc, vụng|Hình thanh|Vốn là lớp màng trong ống tre.|Trên là tre 竹, dưới là 本 gợi âm. Nghĩa đầu tiên là lớp trắng bên trong thân tre, chẳng liên quan tới trí khôn. Nghĩa "ngốc" là do mượn âm: 笨蛋, 笨手笨脚.|tre matnguoi
 hd|逼||bī|bức|ép, dồn sát|Hình thanh|Bước tới sát tận nơi, hết đường lui.|辶 là bước đi, 畐 gợi âm và vốn là hình cái vò đầy. Đi tới gần đến mức không còn khoảng trống là "ép": 逼迫 (ép buộc).|namdung muiten da
-an|匕||bǐ|chủy|muôi, thìa; dao găm|Tượng hình|Cái thìa cán dài.|Theo lối hiểu quen thuộc, 匕 là chiếc thìa múc thức ăn, về sau còn chỉ dao găm ngắn 匕首 vì hình dáng tương tự. Trong 老, 北, phần 匕 lại có nguồn khác.|muong
+an|匕||bǐ|chủy|muôi, thìa; dao găm|Tượng hình|Hình người nghiêng, cũng là cái thìa.|Hình cổ giống một người đứng nghiêng, gần như một nửa chữ 比. Chữ còn dùng chỉ cái thìa múc thức ăn. Dao găm ngắn 匕首 có đầu giống thìa nên lấy tên ấy.|namdung muong
 mo|鄙||bǐ|bỉ|thô lậu, xa xôi|Hình thanh|Nơi xa kinh thành, có kho thóc giữa đồng.|Phần 啚 vẽ kho thóc ở vùng quê, 阝 chỉ nơi có người ở. Vùng xa kinh đô bị coi là quê mùa, nên chữ có nghĩa "thô, coi khinh": 鄙视.|kho ruong
-cx|必||bì|tất|ắt phải|Giả tá|Nét phẩy đi qua, nhất định không đổi.|Chữ này không phải trái tim 心 thêm một nét. Hình cổ vẽ cán của vật như cái gáo hay binh khí, rồi được mượn âm để ghi nghĩa "nhất định": 必须, 必要.|muong muiten
+cx|必||bì|tất|ắt phải|Giả tá|Chiếc gáo cán dài còn nhỏ nước.|Hình cổ vẽ cái gáo cán dài có mấy giọt nước rơi, không phải trái tim 心 thêm một nét. Âm được mượn để nói "nhất định": 必须 (phải), 必要 (cần thiết).|muong giot3
 hd|毕|畢|bì|tất|xong, trọn|Tượng hình|Chiếc vợt lưới bắt chim thú.|Chữ phồn thể 畢 vẽ cái lưới nhỏ có cán dài dùng đi săn. Lưới úp xuống là bắt gọn, nên có nghĩa "hết, xong": 毕业 (tốt nghiệp).|(luoi- chim-)
 hd|闭|閉|bì|bế|đóng, khép|Hội ý|Then cài ngang sau cánh cửa.|Khung ngoài là cửa 门, bên trong là thanh gỗ chống cửa. Cài then vào là cửa đóng: 关闭 (đóng), 闭眼 (nhắm mắt).|cua
-chien|辟||pì|tịch|mở mang; hình phạt|Hội ý|Lưỡi dao hành hình bên người quỳ.|Bên phải 辛 là con dao dùng để trừng phạt, bên trái là người quỳ. Nghĩa gốc là luật và hình phạt. Ngày nay hay gặp với nghĩa mở ra: 开辟 (khai phá).|namquy cham
-hd|避||bì|tị|tránh, né|Hình thanh|Bước vòng ra chỗ khác cho khỏi gặp.|辶 cho biết đây là chuyện đi đứng, 辟 gợi âm. Thấy nguy hiểm thì rẽ lối khác: 避免 (tránh), 避雨 (trú mưa).|chay da
+chien|辟||pì|tịch|mở mang; hình phạt|Hội ý|Đẩy cửa bằng hai tay, mở ra lối mới.|Nghĩa "mở ra" có hình cổ là hai bàn tay đẩy cánh cửa: 开辟 (khai phá). Còn phần 辟 đứng riêng vẽ người quỳ bên lưỡi dao hình phạt, vốn nói về luật lệ. Hai chữ nay viết chung.|cua/hai_tay-
+hd|避||bì|tị|tránh, né|Hình thanh|Tội nhân bỏ trốn để tránh hình phạt.|辶 là đường đi, bên trong có hình người và con dao hình phạt 辛: người có tội tìm đường trốn. 辟 cũng gợi âm. Nay là tránh né: 避免 (tránh), 避雨 (trú mưa).|chay cham
 vat|彪||biāo|bưu|vằn hổ; vạm vỡ|Hội ý|Con hổ với những vệt vằn rực rỡ.|Bên trái là hổ 虎, bên phải ba nét 彡 tả đường vân. Nghĩa gốc là vằn trên mình hổ, sau dùng khen người to khỏe: 彪形大汉.|ho
 do|表||biǎo|biểu|bề ngoài; bảng; đồng hồ|Hội ý|Lông thú lộ ra ngoài áo.|Chữ xưa ghép áo 衣 với lông 毛. Áo da thuở đó mặc lông quay ra ngoài, nên lớp áo ngoài gọi là 表. Từ đó có 表面 (bề mặt), 表示 (tỏ ra), và 手表 (đồng hồ đeo tay).|ao_long
 ng|宾|賓|bīn|tân|khách|Hội ý|Khách tới nhà, mang theo quà.|Mái nhà 宀 ở trên, chữ phồn thể 賓 có vỏ ốc quý 貝 bên dưới là lễ vật. Khách quý thì gọi là 宾客, nơi đón khách là 宾馆.|nha(namdung) voc-
@@ -41,47 +41,47 @@ tn|冰||bīng|băng|nước đá|Hội ý|Nước gặp lạnh thì đông lại
 chien|兵||bīng|binh|lính; vũ khí|Hội ý|Hai tay nâng cây rìu.|Phần trên là 斤, cái rìu, phần dưới là hai bàn tay. Nghĩa đầu tiên là "vũ khí", rồi chỉ người cầm vũ khí: 士兵 (binh sĩ).|riu/hai_tay
 so|并||bìng|tịnh|gộp lại, cùng|Hội ý|Hai người đứng cạnh nhau, chân nối liền.|Hình cổ vẽ hai người đứng sát, có nét ngang nối hai người. Gộp lại là một: 合并 (sáp nhập), 并且 (hơn nữa).|namdung namdung
 benh|病||bìng|bệnh|ốm, bệnh|Hình thanh|Người nằm trên giường vì ốm.|疒 vốn là hình người nằm trên giường, dùng cho mọi chữ về bệnh. 丙 bên trong gợi âm. Từ này theo ta suốt: 生病 (bị ốm), 病人 (bệnh nhân).|nam_benh
-cay|播||bō|bá|gieo; phát đi|Hình thanh|Vung tay rải hạt xuống ruộng.|扌 là bàn tay, 番 gợi âm và cũng là dấu chân trên ruộng. Gieo hạt là rải đi khắp nơi, nên phát sóng cũng gọi là 播: 广播, 播放.|tayngang/hat3 ruong
-co|脖||bó|bột|cổ|Hình thanh|Phần nối cái đầu với thân mình.|Bộ 月 ở đây là 肉, chỉ bộ phận cơ thể. 孛 bên phải gợi âm. Nói hằng ngày là 脖子.|matnguoi
-cx|驳|駁|bó|bác|bác bỏ; loang lổ|Hình thanh|Con ngựa lông đốm nhiều màu.|Bộ 马 cho biết nghĩa gốc là ngựa có lông pha tạp. Màu sắc không thống nhất, rồi thành "ý kiến trái ngược": 反驳 (phản bác).|ngua
-hd|搏||bó|bác|vật lộn, đánh|Hình thanh|Hai bên giằng nhau bằng tay không.|扌 là tay, 尃 gợi âm. Nghĩa là bắt lấy, đấu sức: 搏斗 (vật lộn). Tim đập từng nhịp mạnh mẽ cũng gọi là 脉搏 (mạch đập).|chay chay~
+cay|播||bō|bá|gieo; phát đi|Hình thanh|Vung tay rải hạt xuống ruộng.|扌 là bàn tay, 番 gợi âm và vốn vẽ dấu chân thú trên ruộng. Vung hạt ra khắp nơi là gieo: 播种. Tin tức cũng được "gieo" đi như thế: 广播 (phát thanh), 传播.|tayngang/hat3 ruong
+co|脖||bó|bột|cổ|Hình thanh|Phần nối cái đầu với thân mình.|月 (肉) chỉ thân thể, 孛 gợi âm. Nghĩa xưa nhất là cái rốn, từ đời Nguyên mới dùng cho cái cổ. Nói hằng ngày là 脖子.|matnguoi
+cx|驳|駁|bó|bác|bác bỏ; loang lổ|Hình thanh|Con ngựa có vằn bắt chéo nhau.|Giáp cốt văn vẽ con ngựa và hai dấu chéo 爻, tức những vệt lông đan nhau. Màu lông chống chọi nhau nên thành cãi lại: 反驳 (phản bác). Loang lổ là 斑驳.|ngua cheo-
+hd|搏||bó|bác|vật lộn, đánh|Hình thanh|Hai bên giằng nhau bằng tay không.|Dạng xưa có bộ chỉ vũ khí, về sau đổi thành 扌: đánh nhau bằng tay. Phần phải gợi âm. 搏斗 là vật lộn, 拼搏 là phấn đấu hết sức, 脉搏 là mạch đập.|chay chay~
 te|卜||bǔ|bốc|bói|Tượng hình|Vết nứt trên mai rùa.|Người thời Thương hơ nóng mai rùa cho nứt ra rồi nhìn vết nứt mà đoán lành dữ. Chữ 卜 vẽ đúng vết nứt ấy, âm đọc có lẽ cũng bắt chước tiếng nứt.|mairua
 hd|捕||bǔ|bổ|bắt|Hình thanh|Đưa tay ra tóm cho được.|扌 là tay, 甫 gợi âm. Mèo bắt chuột, người bắt cá hay cảnh sát bắt trộm đều dùng chữ này: 捕鱼, 逮捕.|tayngang chuot
-cx|不||bù|bất|không|Giả tá|Đài hoa được mượn để nói "không".|Nhiều học giả cho rằng hình cổ vẽ đài hoa hoặc rễ cây dưới mặt đất. Âm đọc giống từ phủ định nên chữ bị mượn hẳn, nghĩa gốc không còn dùng nữa.|re
+cx|不||bù|bất|không|Giả tá|Mầm chưa nhú mà rễ đã đâm xuống.|Nét ngang là mặt đất, bên dưới là rễ của hạt giống đang nảy mầm. Theo cách giải này 不 là gốc của 胚 (phôi). Âm bị mượn để nói "không" nên nghĩa cũ mất hẳn.|re
 mo|才||cái|tài|tài năng; vừa mới|Tượng hình|Mầm cây vừa đội đất nhú lên.|Chữ cổ vẽ một mầm non mới ló khỏi mặt đất. Vừa mới mọc nên có nghĩa "vừa mới" (刚才), và sức sống tiềm ẩn ấy thành "tài năng" (人才).|mam
 nghe|财|財|cái|tài|của cải|Hình thanh|Có vỏ ốc quý là có tiền.|Bên trái là vỏ ốc 贝, thứ tiền đầu tiên. Bên phải 才 gợi âm. Từ này ghép thành 财产 (tài sản), 发财 (phát tài).|voc tien
 an|菜||cài|thái|rau; món ăn|Hình thanh|Đưa tay hái ngọn rau xanh.|Trên là cỏ 艹, dưới là 采 vừa gợi âm vừa mang nghĩa "hái". Rau hái về nấu thành món, nên 菜 cũng là món ăn: 做菜, 中国菜.|rau
 tn|参|參|cān|tham|tham gia|Hội ý|Ba ngôi sao trên đầu người.|Hình cổ vẽ một người, phía trên có ba ngôi sao sáng, tức chòm sao Sâm (Orion). Đọc shēn là tên sao và nhân sâm 人参, đọc cān là góp mặt: 参加.|sao/namdung
-chien|残|殘|cán|tàn|hư hại, còn sót|Hình thanh|Xương vụn sót lại sau binh đao.|Bên trái 歹 là mảnh xương vỡ, bên phải là phần gợi âm vốn gồm hai cây qua 戈. Đánh nhau xong thì chỉ còn đổ nát: 残疾 (tàn tật), 残忍 (tàn nhẫn).|xuong qua
+chien|残|殘|cán|tàn|hư hại, còn sót|Hình thanh|Xương vụn sót lại sau binh đao.|歹 là mảnh xương vỡ, phần phải vốn là hai cây qua 戈 chồng lên nhau, vừa gợi âm vừa gợi cảnh dùng vũ khí hại người. Nay có 残疾 (tàn tật), 残忍 (tàn nhẫn), 残缺 (thiếu khuyết).|xuong qua
 vat|蚕|蠶|cán|tàm|con tằm|Hình thanh|Con sâu trời cho để dệt lụa.|Chữ giản thể ghép 天 (trời) với 虫 (sâu), dễ nhớ thành "con sâu của trời". Giáp cốt văn thì vẽ hẳn con tằm mình nhiều đốt.|tam
-do|仓|倉|cāng|thương|kho|Tượng hình|Kho thóc có mái và cửa.|Chữ phồn thể 倉 còn thấy rõ mái che ở trên, cánh cửa ở giữa và nền ở dưới. Ngày nay là 仓库 (nhà kho). Kho phải cất vội trước mưa nên có 仓促 (vội vàng).|kho
-ng|曹||cáo|tào|bọn, lũ; họ Tào|Hội ý|Hai bên đứng trước chỗ xử án.|Chữ xưa có hai cái túi 東 đặt song song, bên dưới là chỗ nói năng, thường hiểu là hai bên nguyên và bị. Nay chủ yếu là họ, nổi tiếng nhất là Tào Tháo 曹操.|tui tui
+do|仓|倉|cāng|thương|kho|Tượng hình|Kho thóc có mái và cửa.|Hình cổ vẽ mái che ở trên, cánh cửa ở giữa, bậc đá ở dưới: kho thóc có cửa ra vào. Ngày nay là 仓库 (nhà kho). Vội vàng là 仓促.|kho
+ng|曹||cáo|tào|bọn, lũ; họ Tào|Hội ý|Hai bên đứng trước chỗ xử án.|Chữ xưa có hai chữ 東, tức hai cái bao đầy đồ, nghĩa gốc là một đôi. Từ đôi thành nhóm, bọn: 尔曹 (bọn ngươi). Nay chủ yếu là họ, nổi tiếng nhất là Tào Tháo 曹操.|tui tui
 cay|草||cǎo|thảo|cỏ|Hình thanh|Hai ngọn cỏ trên mặt đất.|Ban đầu chỉ cần vẽ hai ngọn cỏ 艸, nay thành bộ 艹. Phần 早 thêm vào sau để gợi âm. Viết nhanh như cỏ mọc lộn xộn là 草书 (chữ thảo).|co
 hd|插||chā|sáp|cắm, chen vào|Hình thanh|Cầm vật nhọn cắm vào giữa.|扌 là tay, phần bên phải có hình cái chày cắm xuống cối 臼. Cắm hoa là 插花, phích cắm điện là 插头, và chen hàng là 插队.|tayngang coi
 an|茶||chá|trà|trà, chè|Hình thanh|Người đứng giữa cỏ và cây.|Tách chữ ra thấy 艹 (cỏ), 人 (người), 木 (cây): cách nhớ rất hay về người hái chè. Về lịch sử, chữ này bớt một nét từ 荼, tên một loại cây đắng.|(co-/namdung) cay
 hd|拆||chāi|sách|tháo, dỡ|Hình thanh|Bàn tay gỡ từng mảnh ra.|扌 là tay, 斥 gợi âm và ý "đẩy ra". Mở thư là 拆信, còn chữ 拆 viết to trên tường nghĩa là ngôi nhà sắp bị phá dỡ.|tayngang nha
 hd|掺|摻|chān|sam|pha lẫn|Hình thanh|Tay trộn thứ này vào thứ kia.|扌 là tay, 参 gợi âm và ý "góp vào". Pha nước vào rượu, trộn cát vào gạo đều gọi là 掺.|tayngang bat
-mo|孱||chán|sàn|yếu ớt|Hội ý|Ba đứa trẻ núp dưới mái che.|Phần ngoài 尸 giống mái nhà, bên trong là ba chữ 子 (trẻ con). Lũ trẻ chen nhau thì còn non yếu. Chữ ít gặp, thường trong 孱弱 (yếu đuối).|nha(be)
-vat|蝉|蟬|chán|thiền|con ve sầu|Hình thanh|Tiếng ve gọi mùa hè.|虫 bên trái chỉ côn trùng, 单 bên phải gợi âm. Ve lột xác bay lên nên người xưa coi là biểu tượng của tái sinh và thanh cao.|cay muoi
-do|厂|廠|chǎng|xưởng|nhà máy|Hình thanh|Mái che lớn dựa vào vách núi.|Bản thân nét 厂 là hình vách đá nhô ra làm mái che. Chữ phồn thể 廠 còn phần gợi âm 敞 (rộng thoáng). Ngày nay là 工厂 (công xưởng).|da
-hd|抄||chāo|sao|chép|Hình thanh|Tay chép từng chữ nhỏ.|扌 là tay, 少 gợi âm. Nghĩa quen thuộc là 抄写 (chép lại). Chép bài bạn thì là 抄作业, còn đi tắt là 抄近路.|but sachvo
+mo|孱||chán|sàn|yếu ớt|Hội ý|Người lớn hung dữ, ba đứa trẻ sợ co rúm.|Phần ngoài là dáng một người lớn, bên trong là ba đứa trẻ 子. Bọn trẻ sợ hãi nép vào nhau, nên thành nghĩa yếu đuối. Chữ ít gặp, thường trong 孱弱 (gầy yếu, bạc nhược).|namdung be- be- be-
+vat|蝉|蟬|chán|thiền|con ve sầu|Hình thanh|Tiếng ve gọi mùa hè.|Giáp cốt văn vẽ hẳn con ve có đầu, thân và đôi cánh. Về sau đổi thành 虫 (côn trùng) với 单 gợi âm. Thành ngữ 金蝉脱壳 (ve vàng lột xác) chỉ kế thoát thân khéo léo.|cay muoi
+do|厂|廠|chǎng|xưởng|nhà máy|Hình thanh|Hang đá bên vách núi, chỗ ở thô sơ.|Hình cổ vẽ vách đá nhô ra như mái che: chỗ trú không có tường. Chữ phồn thể 廠 thêm 敞 gợi âm. Ngày nay chỉ nhà máy: 工厂 (công xưởng).|da
+hd|抄||chāo|sao|chép|Hình thanh|Tay chép từng chữ nhỏ.|扌 là tay, 少 gợi âm. Nghĩa xưa là xúc lấy, rồi thành cướp lấy, tịch thu: 抄家. Nay quen nhất là chép: 抄写 (chép lại), 抄袭 (đạo văn).|but sachvo
 vat|巢||cháo|sào|tổ chim|Tượng hình|Ba chú chim trong tổ trên cây.|Phần dưới là cây 木, phần giữa là cái tổ, ba nét phía trên là đầu chim ló ra. Hình vẽ rất sinh động này còn nguyên trong chữ ngày nay.|cay/tochim
-troi|朝||zhāo|triêu|buổi sáng|Hội ý|Mặt trời mọc giữa cỏ, trăng chưa lặn.|Bên trái là mặt trời 日 giữa đám cỏ, bên phải là trăng 月 còn sót lại. Đó là lúc rạng đông, đọc zhāo. Sáng sớm các quan vào chầu vua, nên đọc cháo là triều đình, hướng về.|(matroi/co) mattrang
+troi|朝||zhāo|triêu|buổi sáng|Hội ý|Nắng lên trên cỏ, sông dâng nước sớm.|Bên trái là mặt trời 日 giữa hai lớp cỏ. Bên phải ở giáp cốt là vầng trăng chưa lặn, ở kim văn lại là dòng nước dâng. Cách nào cũng là buổi sớm, đọc zhāo. Sáng sớm vua họp triều, nên đọc cháo là 朝廷, 朝代.|(matroi/co) mattrang
 cx|吵||chǎo|sao|ồn ào, cãi nhau|Hình thanh|Nhiều cái miệng cùng nói một lúc.|口 là miệng, 少 gợi âm. Tiếng ồn làm phiền là 吵, hai người cãi nhau là 吵架.|mieng mieng~
-an|炒||chǎo|sao|xào, rang|Hình thanh|Lửa to, chảo nóng, đảo nhanh tay.|火 là lửa, 少 gợi âm. Cách nấu tiêu biểu của món Trung Quốc: 炒饭 (cơm rang), 炒菜 (xào rau).|noi/lua
-hd|彻|徹|chè|triệt|thấu suốt|Hội ý|Đi tới tận cùng mới thôi.|Hình cổ có cái đỉnh nấu ăn và bàn tay, nghĩa là ăn xong dọn hết. Dọn hết là trọn vẹn, nên thành "thấu suốt": 彻底 (triệt để), 彻夜 (suốt đêm).|tayngang dinh
-tn|尘|塵|chén|trần|bụi|Hội ý|Hạt đất nhỏ xíu là bụi.|Chữ giản thể ghép 小 (nhỏ) với 土 (đất), nhìn là hiểu. Chữ phồn thể 塵 vẽ đàn hươu 鹿 chạy tung bụi đất, cũng là một cảnh rất đẹp.|huou suong
-ng|臣||chén|thần|bề tôi|Tượng hình|Con mắt dựng đứng khi cúi đầu.|Chữ cổ vẽ con mắt dựng dọc. Khi cúi đầu trước vua mà ngước nhìn thì mắt nghiêng đi như thế. Vì vậy chữ chỉ kẻ bề tôi: 大臣 (đại thần).|mat vuamu
-troi|辰||chén|thần|giờ Thìn; thời gian|Tượng hình|Vỏ trai lớn dùng làm lưỡi cuốc.|Hình cổ thường được hiểu là con trai, vỏ của nó mài làm dụng cụ nhổ cỏ. Sau mượn làm chi thứ năm (Thìn) và chỉ thời khắc: 时辰, 诞辰 (ngày sinh).|voc co
-nghe|称|稱|chēng|xưng|cân; gọi là|Hình thanh|Nhấc bó lúa lên xem nặng nhẹ.|Bên trái 禾 là cây lúa. Phần phải của chữ phồn thể 稱 có bàn tay nhấc vật lên. Cân đo rồi mới gọi tên cho đúng: 称呼 (xưng hô), 名称.|luami canbang
-hd|成||chéng|thành|xong, trở thành|Hình thanh|Vũ khí trong tay, việc lớn xong.|Phần ngoài là 戊, một loại rìu trận, bên trong 丁 gợi âm. Nghĩa gốc là hoàn tất, thường gắn với thề ước hay chiến trận. Nay có 成功 (thành công), 完成.|rieulon co
+an|炒||chǎo|sao|xào, rang|Hình thanh|Lửa to, chảo nóng, đảo nhanh tay.|火 là lửa, 少 gợi âm và cũng gợi "ít thời gian": lửa to, đảo nhanh. 炒饭 là cơm rang, 炒菜 là xào rau. Nghĩa bóng có 炒股 (chơi cổ phiếu), 炒鱿鱼 (đuổi việc).|noi/lua
+hd|彻|徹|chè|triệt|thấu suốt|Hội ý|Ăn xong thì dọn mâm đi.|Hình cổ có đồ đựng thức ăn và bàn tay đang bưng đi: ăn xong, dọn sạch. Dọn hết sạch nên thành "tận cùng": 彻底 (triệt để), 彻夜 (suốt đêm).|tayngang dinh
+tn|尘|塵|chén|trần|bụi|Hội ý|Hạt đất nhỏ xíu là bụi.|Dạng cổ vẽ cả đàn ba con hươu chạy, đất bay mù mịt. Chữ phồn thể 塵 còn một con hươu 鹿 trên 土. Giản thể đổi thành 小 (nhỏ) và 土 (đất): hạt đất nhỏ là bụi. 灰尘.|huou suong
+ng|臣||chén|thần|bề tôi|Tượng hình|Con mắt dựng đứng khi cúi đầu.|Hình cổ là con mắt dựng đứng. Khi cúi đầu, mắt nhìn nghiêng như thế, nên chữ chỉ kẻ phục tùng, nghĩa đầu tiên là nô lệ. Sau mới thành bề tôi của vua: 大臣 (đại thần).|mat namquy
+troi|辰||chén|thần|giờ Thìn; thời gian|Tượng hình|Vỏ trai lớn dùng làm lưỡi cuốc.|Hình cổ vẽ con trai, vỏ mài làm nông cụ. Mượn làm chi thứ năm (Thìn) để ghi năm, tháng, giờ. Từ đó có nghĩa ngày giờ: 时辰, 诞辰 (ngày sinh), 良辰 (giờ lành).|voc co
+nghe|称|稱|chēng|xưng|cân; gọi là|Hình thanh|Xách con cá lên ước xem nặng nhẹ.|Phần phải của chữ phồn thể 稱 vẽ bàn tay xách con cá để ước cân nặng, sau thêm 禾 là lúa. Đọc chēng là cân và gọi tên: 称呼. Đọc chèn là vừa ý: 称心.|tay-/ca-
+hd|成||chéng|thành|xong, trở thành|Hình thanh|Cầm rìu trận đánh tới khi xong việc.|Phần ngoài 戊 là rìu trận, bên trong 丁 gợi âm. Nghĩa gốc gắn với việc dẹp yên giặc giã, việc xong là "thành". Nay có 成功 (thành công), 完成 (hoàn thành).|rieulon namdung
 hd|承||chéng|thừa|đỡ, nhận lấy|Hội ý|Nhiều bàn tay nâng một người lên.|Hình cổ vẽ một người quỳ được hai bàn tay phía dưới nâng lên. Từ "nâng đỡ" thành "gánh lấy": 承认 (thừa nhận), 承担 (gánh vác).|namquy/hai_tay
-do|城||chéng|thành|tường thành; thành phố|Hình thanh|Đất đắp cao lên để giữ người bên trong.|土 là đất, 成 gợi âm. Thành xưa đắp bằng đất nện, nên 长城 là bức tường dài, còn 城市 là nơi có thành và có chợ.|thanh
+do|城||chéng|thành|tường thành; thành phố|Hình thanh|Tường cao vây quanh, vũ khí đứng canh.|Giáp cốt văn vẽ hai lầu canh đối nhau và một cây rìu: có thành thì phải giữ. Nay là 土 (đất) với 成 gợi âm. 长城 là Trường Thành, 城市 là thành phố.|thanh rieulon
 hd|乘||chéng|thừa|cưỡi, đi (xe); nhân|Hội ý|Một người leo lên ngọn cây.|Giáp cốt văn vẽ một người dang chân đứng trên ngọn cây. Ở trên một vật mà đi thì thành "cưỡi, đáp": 乘车, 乘客. Phép nhân cũng dùng chữ này.|dangtay-/cay
 co|齿|齒|chǐ|xỉ|răng|Tượng hình|Hàm răng lộ ra trong miệng.|Giáp cốt văn vẽ cái miệng với mấy chiếc răng. Về sau thêm 止 ở trên để gợi âm. Nay hay dùng 牙齿, còn bánh răng máy là 齿轮.|rang
-mo|赤||chì|xích|đỏ; trần trụi|Hội ý|Người đứng trên ngọn lửa hồng.|Hình cổ có người 大 ở trên, lửa 火 ở dưới, ánh lửa hắt lên đỏ rực. Trẻ mới sinh da đỏ hồng nên có 赤子, đi chân đất là 赤脚.|dangtay-/lua
-cx|宠|寵|chǒng|sủng|chiều chuộng|Hình thanh|Con rồng được nuôi trong nhà.|Mái nhà 宀 che con rồng 龙, vừa gợi âm vừa gợi sự tôn quý. Được yêu chiều quá mức là 宠. Thú cưng trong nhà gọi là 宠物.|nha(rong)
-troi|丑||chǒu|sửu|giờ Sửu; xấu|Tượng hình|Bàn tay co ngón như móng vuốt.|Hình cổ vẽ bàn tay với các ngón cong lại. Mượn làm chi thứ hai, ứng với con trâu. Nghĩa "xấu" vốn viết là 醜, giản thể gộp vào 丑.|nam
+mo|赤||chì|xích|đỏ; trần trụi|Hội ý|Người đứng trên ngọn lửa hồng.|Người 大 đứng trên lửa 火, ánh lửa hắt đỏ rực. Từ màu đỏ có nghĩa "trơ trụi": 赤脚 (chân đất), 赤手空拳 (tay không). Và nghĩa trung thực: 赤诚 (chân thành).|dangtay-/lua
+cx|宠|寵|chǒng|sủng|chiều chuộng|Hình thanh|Con rồng được nuôi trong nhà.|Mái nhà 宀 che con rồng 龙: chỗ ở của rồng thì tôn quý, nên nghĩa gốc là tôn sùng. Từ đó thành yêu chiều: 宠爱. Thú cưng trong nhà gọi là 宠物.|nha(rong)
+troi|丑||chǒu|sửu|giờ Sửu; xấu|Tượng hình|Bàn tay co ngón như móng vuốt.|Hình cổ vẽ bàn tay với các ngón cong, có móng. Mượn làm chi thứ hai (Sửu). Nghĩa "xấu xí" vốn là chữ khác 醜, có hình quỷ 鬼 vì người xưa cho quỷ là xấu nhất. Giản thể gộp làm một.|nam
 co|臭||chòu|xú|hôi, thối|Hội ý|Con chó và cái mũi thính.|Phần trên 自 là cái mũi, phần dưới 犬 là con chó. Chó đánh hơi giỏi nhất, nên nghĩa gốc là "ngửi mùi" (đọc xiù), sau chỉ riêng mùi khó chịu.|mui cho
 hd|处|處|chǔ|xử|ở; xử lý|Hội ý|Chân đi tới thì ngồi xuống ghế nghỉ.|Hình cổ có bàn chân và cái ghế tựa: dừng lại một nơi. Đọc chǔ là ở, đối xử (相处), đọc chù là nơi chốn (到处, 好处).|banchan ban
 hd|触|觸|chù|xúc|chạm vào|Hình thanh|Con vật húc sừng vào.|角 là cái sừng, bên phải là phần gợi âm rút gọn. Nghĩa gốc là húc bằng sừng, rồi thành chạm: 接触 (tiếp xúc), 触摸 (sờ).|daubo da
@@ -92,7 +92,7 @@ hd|创|創|chuàng|sáng|tạo ra; vết thương|Hình thanh|Nhát dao đầu t
 co|吹||chuī|xuy|thổi|Hội ý|Há miệng phả hơi ra.|口 là cái miệng, 欠 là hình người há miệng lấy hơi. Hai hình gộp lại là thổi: 吹风, 吹牛 (nói khoác, đen là thổi bò).|mieng gio
 cay|垂||chuí|thùy|rủ xuống|Tượng hình|Cành lá trĩu xuống sát đất.|Chữ cổ vẽ cây có cành lá rủ hai bên, phía dưới là mặt đất. Tóc buông, liễu rủ đều là 垂. Câu cá cũng gọi là 垂钓.|luami tre
 troi|此||cǐ|thử|này, đây|Hội ý|Bàn chân dừng lại đúng chỗ này.|Bên trái 止 là bàn chân dừng, bên phải là một người. Nơi người đứng lại là "chỗ này". Hay gặp trong 因此 (vì thế), 此外 (ngoài ra).|banchan namdung
-mo|匆||cōng|thông|vội vã|Hình thanh|Trong lòng gấp gáp, chân bước vội.|Chữ này đi từ 悤, có trái tim 心 với một dấu chấm, tả lòng nôn nao. Nay luôn đi đôi: 匆匆, 匆忙 (vội vàng).|chay
+mo|匆||cōng|thông|vội vã|Hình thanh|Trong lòng gấp gáp, chân bước vội.|Chữ gốc 悤 có 囱 (ống khói) ở trên và trái tim 心 ở dưới: khói tuôn không ngớt, lòng cũng nóng như lửa đốt. Nay luôn đi đôi: 匆匆, 匆忙 (vội vàng).|chay
 cay|葱|蔥|cōng|thông|hành lá|Hình thanh|Cây rau lá ống, ruột rỗng.|艹 chỉ cây cỏ, 匆 ở dưới gợi âm. Hành lá có ruột rỗng, màu xanh mướt nên còn có 郁郁葱葱 (xanh tốt um tùm).|co
 mo|猝||cù|thốt|đột ngột|Hình thanh|Con chó bất ngờ lao ra.|犭 là con chó, 卒 gợi âm. Nghĩa gốc là chó từ trong bụi xông ra đuổi người. Nay gặp trong 猝不及防 (không kịp trở tay).|cho chay
 so|寸||cùn|thốn|tấc|Chỉ sự|Chỗ bắt mạch, cách bàn tay một tấc.|Lấy bàn tay 又 rồi thêm một chấm ở cổ tay để đánh dấu chỗ thầy thuốc bắt mạch. Khoảng cách ấy là một tấc, chừng ba phân. 尺寸 là kích thước.|tay thuoc
@@ -101,11 +101,11 @@ do|带|帶|dài|đới|dây đai; mang theo|Tượng hình|Dải thắt lưng c�
 mo|丹||dān|đan|đỏ son; viên thuốc|Chỉ sự|Quặng đỏ nằm trong lòng giếng mỏ.|Khung ngoài là miệng giếng mỏ, dấu chấm bên trong là viên chu sa màu đỏ. Người xưa luyện chu sa làm thuốc nên có 丹药, và hoa 牡丹 (mẫu đơn).|gieng(da-)
 hd|打||dǎ|đả|đánh; làm|Hình thanh|Tay cầm búa đóng cây đinh.|扌 là tay, 丁 vốn là hình cây đinh. Từ động tác gõ đập, chữ dùng cho rất nhiều việc: 打电话 (gọi điện), 打球 (chơi bóng), 打开 (mở ra).|bua nam
 mo|歹||dǎi|đãi|xấu, ác|Tượng hình|Mẩu xương tàn còn lại.|Hình cổ vẽ mảnh xương vỡ sau khi thịt đã rữa hết. Vì vậy chữ có bộ 歹 thường dính tới cái chết: 死, 残. Đứng một mình nghĩa là xấu: 歹徒 (kẻ xấu).|xuong
-so|单|單|dān|đơn|đơn, lẻ; tờ đơn|Giả tá|Cái ná hai chạc, sau mượn chỉ "một mình".|Giáp cốt văn vẽ một dụng cụ có hai chạc, dùng để săn bắn. Nghĩa "đơn lẻ" là do mượn âm: 单独 (một mình), 简单, 菜单 (thực đơn).|gay
+so|单|單|dān|đơn|đơn, lẻ; tờ đơn|Giả tá|Chạc cây buộc đá, vũ khí thuở đầu.|Giáp cốt văn vẽ cái chạc hình chữ Y, hai đầu buộc đá: thứ vũ khí rất thô sơ, xưa còn dùng thay cho 战 (đánh trận). Nghĩa "đơn, mỏng" là về sau: 单独 (một mình), 简单 (đơn giản), 菜单 (thực đơn).|gay
 hd|担|擔|dān|đảm|gánh vác|Hình thanh|Tay đỡ đòn gánh trên vai.|扌 là tay, 旦 gợi âm. Gánh hàng trên vai rồi gánh trách nhiệm trong lòng: 担任 (đảm nhiệm), 担心 (lo lắng).|namdung canbang
 troi|旦||dàn|đán|buổi sớm|Chỉ sự|Mặt trời vừa nhô khỏi đường chân trời.|日 là mặt trời, nét ngang bên dưới là mặt đất. Ngày đầu năm gọi là 元旦. Hình ảnh rất đẹp để nhớ: một nét là cả chân trời.|matroi-/mucnuoc
-chien|弹|彈|tán|đàn|bật, gảy; viên đạn|Hình thanh|Kéo dây cung rồi buông cho bật.|弓 là cây cung, 单 gợi âm. Đọc tán là gảy, bật (弹钢琴 chơi đàn), đọc dàn là viên đạn bắn ra (子弹).|cung bang-
-hd|导|導|dǎo|đạo|dẫn dắt|Hình thanh|Nắm tay đưa đi đúng đường.|Chữ phồn thể 導 có 道 (đường) ở trên và bàn tay 寸 ở dưới: cầm tay dắt đi. Từ đó có 导游 (hướng dẫn viên), 领导 (lãnh đạo).|namdung duong
+chien|弹|彈|tán|đàn|bật, gảy; viên đạn|Hình thanh|Kéo dây cung rồi buông cho bật.|Giáp cốt văn vẽ cây cung có viên tròn trên dây, chính là viên đạn. Về sau viết 弓 với 单 gợi âm. Đọc dàn là viên đạn: 子弹. Đọc tán là bật, gảy: 弹钢琴 (chơi đàn piano).|cung bang-
+hd|导|導|dǎo|đạo|dẫn dắt|Hình thanh|Nắm tay đưa đi đúng đường.|Hình cổ vẽ ngã tư đường với đầu và bàn chân người: tới ngã tư thì cần người dẫn lối. Chữ phồn thể 導 thêm bàn tay 寸 ở dưới. Nay có 导游 (hướng dẫn viên), 领导 (lãnh đạo).|namdung duong
 tn|岛|島|dǎo|đảo|hòn đảo|Hình thanh|Chim biển đậu trên ngọn núi giữa nước.|Phần trên là con chim 鸟 rút gọn, dưới là núi 山. Ngọn núi nhô lên giữa biển là nơi chim dừng cánh.|chim-/nui/mucnuoc
 hd|到||dào|đáo|đến nơi|Hình thanh|Mũi tên bay tới, cắm xuống đất.|Bên trái 至 vẽ mũi tên chạm đất, bên phải vốn là hình người, về sau viết thành 刂 để gợi âm. Tới đích rồi: 到达, 迟到 (đến muộn).|ten banchan
 hd|盗|盜|dào|đạo|trộm cướp|Hội ý|Nhìn chậu thức ăn mà nhỏ dãi.|Phần trên vốn là người há miệng chảy nước miếng, phần dưới là cái đĩa 皿. Thèm của người khác thì sinh lòng trộm: 盗窃, 盗版 (bản lậu).|namquy daubat
@@ -126,10 +126,10 @@ an|豆||dòu|đậu|hạt đậu; bát chân cao|Giả tá|Chiếc bát có châ
 cx|读|讀|dú|độc|đọc|Hình thanh|Miệng đọc thành tiếng theo sách.|讠 là lời nói, 卖 gợi âm (rút từ phần phải của chữ phồn thể 讀). Ngày xưa đọc sách là đọc to: 读书, 阅读.|sachvo loi
 co|肚||dù|đỗ|bụng|Hình thanh|Phần thịt mềm phía trước thân.|月 ở đây là 肉, chỉ cơ thể, 土 gợi âm. Từ hằng ngày là 肚子, 拉肚子 là đau bụng tiêu chảy.|bau
 ng|队|隊|duì|đội|hàng, đội|Hội ý|Người nối người bên sườn đất.|Chữ giản thể ghép 阝 với 人. Hình cổ vẽ người rơi từ sườn đồi, nghĩa là "rơi", về sau mượn cho "đội ngũ": 排队 (xếp hàng), 球队.|namdung- namdung- namdung-
-mo|对|對|duì|đối|đúng; đối diện|Hội ý|Tay cầm vật, hai bên hướng vào nhau.|Chữ phồn thể 對 vẽ bàn tay cầm một vật có răng, thường hiểu là giá treo nhạc khí. Từ "đối nhau" thành "khớp nhau, đúng": 对不起, 不对.|namdung namdung~
-nghe|兑|兌|duì|đoái|đổi (tiền)|Hội ý|Người há miệng cười, hơi tỏa ra.|兄 là người có cái miệng lớn, 八 ở trên như hơi tỏa ra. Nghĩa gốc là vui vẻ. Mượn cho "đổi": 兑换 (đổi tiền). Thêm 忄 thành 悦 (vui).|toa-/matnguoi
+mo|对|對|duì|đối|đúng; đối diện|Hội ý|Tay giơ ngọn nến soi về phía trước.|Bên phải chữ phồn thể 對 là bàn tay. Bên trái có người giải là ngọn nến cháy trên đế, có người giải là giá nhạc khí. Tay hướng vật ấy về phía trước nên có nghĩa "đối mặt", rồi "đáp lại" và "khớp, đúng": 对面, 对话, 对不起.|tay-/den
+nghe|兑|兌|duì|đoái|đổi (tiền)|Hội ý|Người há miệng cười, hơi tỏa ra.|Phần dưới 兄 là người với cái miệng to, hai nét trên cùng là nếp nhăn nơi khóe miệng khi cười. Nghĩa gốc là vui vẻ, nay viết 悦. Mượn cho "đổi": 兑换 (đổi tiền), 兑现 (giữ lời).|toa-/matnguoi
 chien|盾||dùn|thuẫn|cái khiên|Tượng hình|Tấm khiên che trước mắt.|Chữ có con mắt 目 nấp sau tấm chắn. Khiên đi với giáo thành 矛盾 (mâu thuẫn): giáo đâm gì cũng thủng gặp khiên đỡ gì cũng được.|khien
-hd|夺|奪|duó|đoạt|cướp, giành|Hội ý|Con chim vuột khỏi tay người.|Chữ phồn thể 奪 có con chim 隹 ở giữa và bàn tay 寸 ở dưới. Vừa buột tay là mất, nên thành "giành lấy": 夺取, 争夺.|chim/tayngang-
+hd|夺|奪|duó|đoạt|cướp, giành|Hội ý|Con chim vuột khỏi tay người.|Chữ phồn thể 奪 có áo 衣 (nay thành 大), con chim 隹 và bàn tay 寸: chim bọc trong áo vuột khỏi tay bay mất. Nghĩa gốc là để mất, sau thành giành lấy: 夺取, 夺冠 (đoạt quán quân).|chim/tayngang-
 cay|朵||duǒ|đóa|bông (hoa)|Tượng hình|Bông hoa rủ trên ngọn cây.|木 là cây, phần trên là chùm hoa lá cong xuống. Dùng làm lượng từ: 一朵花, 一朵云. 耳朵 là cái tai, nhìn cũng giống một đóa.|hoa
 cx|而||ér|nhi|mà, và|Giả tá|Chòm râu dưới cằm.|Hình cổ vẽ bộ râu rủ xuống. Âm giống từ nối nên bị mượn hẳn: 而且 (hơn nữa), 然而 (thế nhưng). Nghĩa "râu" không còn dùng.|cugia
 cx|尔|爾|ěr|nhĩ|ngươi; như thế|Giả tá|Chữ mượn để gọi người đối diện.|Hình cổ vẽ một vật có nhiều tua, thường đoán là guồng tơ. Chữ được mượn để nói "ngươi", nay còn trong 偶尔 (thỉnh thoảng) và phiên âm 首尔 (Seoul).|to
@@ -141,7 +141,7 @@ so|凡||fán|phàm|mọi; tầm thường|Tượng hình|Chiếc khay nhìn nghi
 hd|反||fǎn|phản|ngược, lật|Hội ý|Bàn tay bám vào vách đá leo lên.|厂 là vách đá, 又 là bàn tay. Nghĩa gốc là leo hoặc lật lên. Từ "lật" thành "ngược lại": 相反, 反对 (phản đối).|da nam
 an|饭|飯|fàn|phạn|cơm; bữa ăn|Hình thanh|Bát cơm nóng trên bàn.|饣 chỉ đồ ăn, 反 gợi âm. Ăn cơm là 吃饭, và câu hỏi 吃饭了吗 còn là lời chào thân mật.|bat batcom
 mo|范|範|fàn|phạm|khuôn mẫu|Hình thanh|Cái khuôn đúc, làm theo là đúng.|Nghĩa "khuôn đúc" vốn viết 範, có 竹 vì khuôn làm bằng tre. Giản thể gộp vào 范. Nay có 范围 (phạm vi), 示范 (làm mẫu).|tre hop
-mo|方||fāng|phương|vuông; phương hướng|Giả tá|Hình cái cày, mượn chỉ phương hướng.|Có người thấy ở hình cổ một lưỡi cày, có người thấy người đeo gông. Nghĩa vuông và phương hướng là do mượn âm: 方向, 地方, 方便.|cay2
+mo|方||fāng|phương|vuông; phương hướng|Giả tá|Hình cái cày, mượn chỉ phương hướng.|Nguồn gốc còn tranh luận: có người thấy cán dao được đánh dấu bằng một nét, có người thấy lưỡi cày. Nghĩa vuông và phương hướng là về sau: 方向, 地方, 方便.|cay2
 do|房||fáng|phòng|phòng, nhà|Hình thanh|Cánh cửa mở vào căn buồng nhỏ.|户 là cánh cửa một cánh, 方 gợi âm. Vốn là buồng hai bên nhà chính, nay là nhà ở nói chung: 房子, 厨房 (bếp).|cuamot nha
 cx|非||fēi|phi|không phải|Tượng hình|Hai cánh quay lưng về nhau.|Hình cổ vẽ đôi cánh chim xòe ra hai phía ngược nhau. Ngược nhau nên thành "trái, không phải": 非常 (phi thường, rất), 是非.|canh
 co|肥||féi|phì|béo, màu mỡ|Hội ý|Thịt nhiều, ngồi thành từng ngấn.|月 là thịt 肉, bên phải vốn vẽ một người. Người nhiều thịt là béo. Dùng cho đồ vật, đất đai: 肥肉, 肥料 (phân bón). Chê người thì nói 胖.|heo
@@ -155,8 +155,8 @@ hd|逢||féng|phùng|gặp|Hình thanh|Đi đường thì gặp nhau.|辶 là b�
 vat|凤|鳳|fèng|phượng|chim phượng|Hình thanh|Con chim đẹp có mào và đuôi dài.|Giáp cốt văn vẽ con chim đội mào, đuôi có những đốm tròn. Chữ phồn thể 鳳 có 鸟, bên ngoài 凡 gợi âm. Chữ này từng được mượn để ghi "gió".|ga
 hd|奉||fèng|phụng|dâng lên|Hội ý|Hai tay nâng vật quý.|Hình cổ có hai bàn tay nâng một cành cây hay lễ vật. Thái độ cung kính ấy còn trong 奉献 (cống hiến).|hopnap/hai_tay
 do|缶||fǒu|phẫu|vò gốm|Tượng hình|Cái vò miệng nhỏ có nắp.|Chữ vẽ chiếc vò đất với cái chày nện đất ở trên. Người nước Tần từng gõ vò làm nhạc. Bộ này có trong 罐 (lọ), 缺 (thiếu, mẻ).|binh
-cx|弗||fú|phất|chẳng|Giả tá|Lấy dây bó mấy thanh cong cho thẳng.|Hình cổ vẽ dây quấn quanh hai thanh gỗ. Bị mượn để nói "không" trong văn cổ. Nay thường gặp ở phiên âm: 弗兰克 (Frank).|tre day
-hd|伏||fú|phục|nằm phục|Hội ý|Con chó nằm rạp bên người.|亻 là người, 犬 là con chó, rình im bên chủ. Từ đó có 埋伏 (mai phục), và 三伏天 là những ngày nóng nhất năm.|namdung cho
+cx|弗||fú|phất|chẳng|Giả tá|Buộc hai thanh gỗ cong cho thẳng lại.|Hình cổ vẽ dây quấn quanh hai thanh gỗ cong để nắn cho thẳng, nghĩa gốc là uốn nắn. Bị mượn để nói "không" trong văn cổ. Nay thường gặp ở phiên âm: 弗兰克 (Frank).|tre day
+hd|伏||fú|phục|nằm phục|Hội ý|Con chó nằm rạp bên người.|亻 là người, 犬 là con chó ở phía sau. Sách cổ văn tự giải là chó vồ người ngã xuống, cách khác giải là chó nằm rình bên chủ. Đều ra ý nằm rạp: 埋伏 (mai phục), 起伏. 三伏天 là những ngày nóng nhất năm.|namdung cho
 hd|孚||fú|phu|tin; ấp ủ|Hội ý|Bàn tay đặt trên đầu đứa trẻ.|Trên là bàn tay 爫, dưới là đứa trẻ 子. Nghĩa gốc liên quan tới bắt giữ, sau thành "được tin cậy": 深孚众望. Thêm 氵 thành 浮 (nổi).|tay-/be
 hd|扶||fú|phù|dìu, đỡ|Hình thanh|Đưa tay đỡ người khỏi ngã.|扌 là tay, 夫 gợi âm. Đỡ cụ già qua đường là 扶, giúp người nghèo là 扶贫, thang cuốn là 扶梯.|namdung cugia
 do|服||fú|phục|quần áo; phục tùng|Hội ý|Bàn tay ấn người quỳ xuống.|Bên phải là bàn tay đặt sau lưng một người quỳ, nghĩa gốc là khiến phải phục: 服从. Rồi chỉ thứ khoác lên người: 衣服.|namquy ao
@@ -179,7 +179,7 @@ do|革||gé|cách|da thuộc; thay đổi|Tượng hình|Tấm da thú căng ra 
 so|各||gè|các|mỗi, các|Hội ý|Từng bàn chân bước tới cửa hang.|Trên 夂 là bàn chân đi xuống, dưới 口 là chỗ ở. Nghĩa gốc là "tới", sau mượn cho "từng cái một": 各种, 各位.|banchan/mieng-
 cay|根||gēn|căn|rễ, gốc|Hình thanh|Phần giấu dưới đất nuôi cả cây.|木 là cây, 艮 gợi âm. Nghĩa bóng là căn nguyên: 根本, 根据 (căn cứ). Dùng đếm vật dài mảnh: 一根筷子.|re
 hd|更||gèng|canh|càng; thay đổi|Hình thanh|Đêm đổi canh, tay gõ kẻng.|Hình cổ có bàn tay cầm gậy ở dưới, phần trên gợi âm. Đọc gēng là thay (更换) và canh đêm, đọc gèng là "càng": 更好.|nhackhi gay
-nghe|工||gōng|công|công việc; thợ|Tượng hình|Cây thước của người thợ.|Hình cổ vẽ một dụng cụ của thợ, thường hiểu là thước vuông hoặc cái đầm đất. Cầm dụng cụ là làm việc: 工作, 工人.|thuoc
+nghe|工||gōng|công|công việc; thợ|Tượng hình|Cây thước của người thợ.|Hình cổ vẽ một dụng cụ của thợ. Có người thấy cây rìu dựng đứng, lưỡi cong ở dưới, có người thấy cây thước vuông. Cầm dụng cụ là làm việc: 工作, 工人, 工具.|thuoc
 chien|攻||gōng|công|tấn công|Hình thanh|Tay cầm vũ khí đánh tới.|攵 là tay cầm gậy đánh, 工 gợi âm. 进攻 là tấn công, 攻读 là miệt mài học lấy bằng.|gay thanh
 do|宫|宮|gōng|cung|cung điện|Tượng hình|Mái nhà che nhiều gian phòng.|宀 là mái, hai ô bên dưới là những gian phòng nối nhau. Xưa nhà ai cũng gọi được, sau chỉ dành cho vua: 故宫 (Cố Cung).|tuong lau
 hd|共||gòng|cộng|cùng nhau|Hội ý|Hai bàn tay cùng nâng một vật.|Hình cổ vẽ hai tay cùng bưng một đồ vật. Cùng góp sức: 一共 (tổng cộng), 公共汽车 (xe buýt).|hopnap/hai_tay-
@@ -194,7 +194,7 @@ hd|剐|剮|guǎ|quả|róc thịt; cào rách|Hội ý|Dao tách thịt khỏi x
 mo|寡||guǎ|quả|ít; góa|Hội ý|Một người lẻ loi trong nhà.|宀 là mái nhà, bên dưới chỉ có một người với cái đầu to, gợi sự cô đơn. Vua xưa khiêm xưng 寡人. Nay có 寡妇, 多寡.|nha(namquy)
 hd|关|關|guān|quan|đóng; liên quan|Tượng hình|Then cài chốt chặt hai cánh cửa.|Chữ phồn thể 關 có khung cửa 門 và then khóa bên trong. Đóng cửa là 关门. Cửa ải nối hai vùng nên có 关系 (quan hệ).|cua
 co|观|觀|guān|quan|nhìn, xem|Hình thanh|Con cú mở to mắt nhìn.|见 là nhìn. Phần trái của chữ phồn thể 觀 là con chim mắt to, vừa gợi âm vừa gợi cái nhìn chăm chú. 参观, 观众.|chim mat
-ng|官||guān|quan|quan chức|Hội ý|Chỗ ở của người coi quân.|宀 là mái nhà, bên dưới 𠂤 vốn chỉ quân đội. Nhà của người chỉ huy, rồi thành chính người ấy. Thêm 饣 thành 馆, nơi có ăn có ở.|nha(namdung)
+ng|官||guān|quan|quan chức|Hội ý|Chỗ ở của người coi quân.|宀 là mái nhà. Bên trong có người giải là cây cung treo lên, dấu hiệu của quyền lực, có người giải là ký hiệu chỉ quân đội. Nghĩa gốc là nơi làm việc của quan, rồi thành chính người làm quan: 官员. Thêm 饣 thành 馆.|nha(namdung)
 mo|广|廣|guǎng|quảng|rộng|Hình thanh|Ngôi nhà lớn, mái trùm rộng.|广 vốn là mái nhà dựa vách. Chữ phồn thể 廣 có thêm 黄 gợi âm. 广场 là quảng trường, 广告 là "báo rộng ra", tức quảng cáo.|mai_nha
 hd|逛||guàng|cuống|dạo chơi|Hình thanh|Thả bước không cần đích.|辶 là bước đi, 狂 gợi âm. Đi ngắm cho vui: 逛街 (dạo phố), 逛超市.|namdung duong
 te|鬼||guǐ|quỷ|ma quỷ|Tượng hình|Người mang cái đầu kỳ dị.|Hình cổ vẽ một người với cái đầu to khác thường, có lẽ là người đeo mặt nạ khi làm lễ. Nay có 魔鬼, và gọi đùa trẻ con là 小鬼.|so/namquy-
@@ -237,11 +237,11 @@ tn|汇|匯|huì|hối|tụ lại; chuyển tiền|Hình thanh|Các dòng chảy 
 hd|会|會|huì|hội|họp; biết làm|Tượng hình|Cái nắp đậy khớp lên vật chứa.|Chữ phồn thể 會 vẽ nắp ở trên, vật đựng ở dưới, hai thứ gặp nhau. Gặp nhau là 开会, còn biết làm gì đó là 我会.|mai_nha-/hop-
 nghe|贿|賄|huì|hối|hối lộ|Hình thanh|Của cải nhét vào tay người.|贝 là tiền của, 有 gợi âm và cũng có hình bàn tay cầm thịt. 贿赂 là hối lộ.|tien tayngang~
 do|彗||huì|tuệ|chổi; sao chổi|Hội ý|Bàn tay cầm hai cây chổi.|Trên là hai nhánh chổi, dưới là bàn tay. 彗星 là ngôi sao kéo vệt sáng như cái chổi, tiếng Việt cũng gọi là sao chổi.|choi sao
-cx|惠||huì|huệ|ơn, ưu đãi|Hình thanh|Tấm lòng tốt dành cho người khác.|心 là tấm lòng, phần trên vốn là con quay sợi, gợi âm. Mua hàng được ưu đãi là 优惠, thực dụng là 实惠.|to/tim
-troi|昏||hūn|hôn|hoàng hôn; mê man|Hội ý|Mặt trời xuống thấp dưới chân người.|Phần trên vốn là hình người, dưới là mặt trời 日. Trời tối nhập nhoạng là 黄昏. Đầu óc mờ mịt là 昏迷. Xưa cưới lúc chiều tối nên có 婚.|nui/matroi-
+cx|惠||huì|huệ|ơn, ưu đãi|Hình thanh|Tấm lòng tốt dành cho người khác.|心 là tấm lòng, phần trên vốn là con quay sợi, gợi sự chuyên tâm. Từ hết lòng thành lòng tốt, ơn huệ: 优惠 (ưu đãi), 实惠 (thiết thực).|to/tim
+troi|昏||hūn|hôn|hoàng hôn; mê man|Hội ý|Mặt trời xuống thấp, với tay là chạm.|Phần dưới là mặt trời 日, phần trên có người giải là hình người hoặc cánh tay: mặt trời đã thấp ngang người, tức chiều tối 黄昏. Từ tối thành mờ mịt: 昏迷 (hôn mê). Xưa cưới vào buổi tối nên có chữ 婚.|namdung matroi
 hd|获|獲|huò|hoạch|bắt được, thu được|Hội ý|Con chó giúp bắt được chim.|Chữ cổ vẽ bàn tay nắm con chim. Chữ giản thể có 艹 và hai con chó 犬. Săn được là 猎获, được giải là 获奖, thu hoạch là 收获.|chim tayngang~
 tn|霍||huò|hoắc|vụt nhanh; họ Hoắc|Hội ý|Đàn chim vội bay khi mưa trút xuống.|雨 là mưa, 隹 là chim. Chim vỗ cánh loạt soạt tránh mưa, rất nhanh. 霍然 là đột ngột, và là họ của võ sư 霍元甲.|mua/chim-
-do|基||jī|cơ|nền móng|Hình thanh|Đất đắp dưới chân nhà.|土 là đất, 其 gợi âm. Nền chắc thì nhà vững: 基础 (cơ sở), 基本 (cơ bản).|nha/buc-
+do|基||jī|cơ|nền móng|Hình thanh|Đất đắp dưới chân nhà.|土 là đất, 其 gợi âm và vốn vẽ cái sọt tre. Xúc đất vào sọt để đắp nền nhà. Nền chắc thì nhà vững: 基础 (cơ sở), 基本 (cơ bản).|gio/buc
 hd|缉|緝|jī|tập|truy bắt; khâu nối|Hình thanh|Sợi chỉ nối hết mũi này tới mũi kia.|纟 là sợi tơ, phần phải gợi âm. Từ se sợi nối dài thành lần theo dấu mà bắt: 通缉 (truy nã), 编辑 thì viết 辑.|to
 tn|激||jī|kích|dội mạnh; khích|Hình thanh|Nước va vào đá bắn tung lên.|氵 là nước, phần phải gợi âm. Nước bị chặn thì dâng trào, lòng người cũng vậy: 激动 (xúc động), 刺激.|song/da-
 so|几||jǐ|kỷ|mấy; cái bàn nhỏ|Tượng hình|Chiếc bàn thấp để tựa tay.|Chữ vẽ cái bàn nhỏ có hai chân (茶几 là bàn trà). Giản thể gộp thêm 幾, dùng để hỏi "mấy": 几个, 几点.|ban
@@ -257,7 +257,7 @@ co|脊||jǐ|tích|xương sống|Tượng hình|Cột sống với hai hàng xư
 troi|既||jì|ký|đã; đã... lại|Hội ý|Ăn xong rồi, ngoảnh mặt đi.|Bên trái là bát cơm, bên phải là người quay đầu đi vì đã no. So với 即 (quay mặt vào, sắp ăn) thì vừa khéo thành một cặp. 既然, 既...又.|batcom namquy
 hd|继|繼|jì|kế|nối tiếp|Hội ý|Lấy sợi tơ nối chỗ bị đứt.|纟 là tơ, phần phải của chữ phồn thể 繼 vẽ các sợi tơ. Nối lại cho liền: 继续 (tiếp tục), 继承.|to to
 te|祭||jì|tế|cúng tế|Hội ý|Tay dâng miếng thịt lên bàn thờ.|Góc trên trái là miếng thịt 月, bên phải là bàn tay 又, dưới là bàn thờ 示. Từng nét đều kể chuyện: 祭祀, 祭祖.|(thit- tay-)/bantho-
-hd|夹|夾|jiā|giáp|kẹp|Hội ý|Hai người kẹp một người ở giữa.|Chữ phồn thể 夾 vẽ người lớn 大 ở giữa, mỗi nách một người nhỏ. 夹克 là áo khoác jacket, 夹菜 là gắp thức ăn.|be dangtay be
+hd|夹|夾|jiā|giáp|kẹp|Hội ý|Hai người kẹp một người ở giữa.|Chữ phồn thể 夾 vẽ người lớn 大 ở giữa, hai người nhỏ đỡ hai bên, nghĩa gốc là giúp đỡ, phò tá. Từ "hai bên ép vào" thành kẹp: 夹菜 (gắp thức ăn), 夹克 là áo khoác.|be dangtay be
 do|枷||jiā|gia|cái gông|Hình thanh|Khung gỗ khóa cổ phạm nhân.|木 là gỗ, 加 gợi âm. 枷锁 là gông xiềng, nay hay dùng theo nghĩa bóng.|matnguoi/xich-
 do|甲||jiǎ|giáp|áo giáp; thứ nhất|Tượng hình|Vết nứt trên vỏ hạt nảy mầm.|Hình cổ chỉ là một dấu chữ thập, có khi nằm trong khung. Hay được hiểu là vỏ hạt hoặc mảnh giáp. Đứng đầu mười can nên là "số một". 指甲 là móng tay.|mairua mam
 hd|驾|駕|jià|giá|lái (xe); đánh xe|Hình thanh|Đóng ngựa vào xe mà đi.|马 là ngựa, 加 gợi âm và ý "chồng thêm", tức đặt ách lên ngựa. 驾驶 là lái, 驾照 là bằng lái.|ngua xe
@@ -270,9 +270,9 @@ vat|茧|繭|jiǎn|kiển|cái kén|Hội ý|Con tằm nằm trong lớp tơ.|艹
 chien|剑|劍|jiàn|kiếm|thanh kiếm|Hình thanh|Lưỡi dài sắc hai bên.|刂 là dao, phần trái gợi âm. 刀 sắc một bên, 剑 sắc hai bên. 剑客 là kiếm khách.|kiem
 hd|荐|薦|jiàn|tiến|tiến cử; chiếu cỏ|Hình thanh|Trải cỏ mời khách ngồi.|艹 là cỏ, nghĩa gốc là chiếu cỏ hay cỏ cho thú ăn. Dâng lên, đưa lên thành "giới thiệu": 推荐 (đề cử).|co chieu
 hd|践|踐|jiàn|tiễn|giẫm; thực hiện|Hình thanh|Bàn chân đặt xuống mặt đất.|足 là chân, phần phải gợi âm. Nói rồi làm, tức đặt chân thật xuống: 实践 (thực tiễn).|chan
-an|姜||jiāng|khương|gừng; họ Khương|Hình thanh|Dòng họ cổ của những người chăn cừu.|Họ Khương ghép 羊 và 女, một họ rất cổ. Giản thể dùng luôn cho gừng (vốn viết 薑): 生姜, 姜茶.|re noi
-ng|将|將|jiāng|tương|sẽ; tướng|Hình thanh|Tay dâng thịt trước lễ.|Chữ phồn thể 將 có thịt, có tay 寸 và 爿 gợi âm. Đọc jiāng là sẽ (将来 tương lai), đọc jiàng là tướng: 将军.|linh
-an|浆|漿|jiāng|tương|nước cốt|Hình thanh|Thứ nước sánh đặc.|水 là nước, phần trên gợi âm. Sữa đậu nành là 豆浆, hồ dán cũng là một thứ 浆.|bat/song-
+an|姜||jiāng|khương|gừng; họ Khương|Hình thanh|Cô gái đẹp, đầu đội sừng dê.|Hình cổ vẽ cô gái ngồi, trên đầu có sừng dê 羊, phần này cũng gợi âm. Là một họ rất cổ. Giản thể dùng luôn cho gừng (vốn viết 薑): 生姜, 姜茶.|re noi
+ng|将|將|jiāng|tương|sẽ; tướng|Hội ý, hình thanh|Đặt miếng thịt lên bàn dâng cúng.|Hình cổ vẽ cái bàn dựng đứng 爿 và miếng thịt, sau thêm bàn tay 寸: tay đặt thịt lên bàn. Mượn để nói việc sắp tới, đọc jiāng: 将来 (tương lai). Đọc jiàng là tướng: 将军.|tay-/(thit- ban)
+an|浆|漿|jiāng|tương|nước cốt|Hình thanh|Thứ nước sánh đặc.|Hình cổ có cái bàn, miếng thịt và những giọt bắn ra khi thái, nghĩa gốc là huyết tương. Sau chỉ chất lỏng sánh nói chung: 豆浆 (sữa đậu nành), 泥浆 (bùn loãng).|bat/song-
 tn|疆||jiāng|cương|biên giới|Hội ý|Hai thửa ruộng, ba đường ranh.|Phần phải 畺 vẽ hai thửa ruộng 田 với ba vạch phân chia. Phần trái có cây cung để đo đất. 新疆 là vùng "biên cương mới".|ruong/ruong cung
 cx|讲|講|jiǎng|giảng|nói, giảng|Hình thanh|Lời nói mở lối cho người nghe.|讠 là lời nói. Phần phải của chữ phồn thể 講 vẽ khung gỗ bắc nối nhau, gợi âm. 讲故事 là kể chuyện, 讲课 là giảng bài.|thay loi
 ng|匠||jiàng|tượng|thợ lành nghề|Hội ý|Cây rìu nằm trong hòm đồ nghề.|匚 là cái hòm, 斤 là rìu. Người có hòm đồ nghề là thợ: 木匠 (thợ mộc), 工匠.|hop(riu-)
@@ -288,10 +288,10 @@ ng|介||jiè|giới|ở giữa|Tượng hình|Người mặc áo giáp ghép m�
 hd|戒||jiè|giới|phòng bị; bỏ (thói quen)|Hội ý|Hai tay nắm chặt cây qua.|戈 là vũ khí, dưới là hai bàn tay. Cầm sẵn để đề phòng: 警戒. Kiêng, bỏ là 戒烟 (bỏ thuốc). Nhẫn là 戒指.|qua nam
 tn|界||jiè|giới|ranh giới|Hình thanh|Bờ ngăn giữa hai thửa ruộng.|田 là ruộng, 介 (ở giữa) vừa gợi âm vừa gợi nghĩa. 世界 là thế giới, 边界 là biên giới.|ruong da ruong
 do|巾||jīn|cân|khăn|Tượng hình|Chiếc khăn treo rủ xuống.|Chữ vẽ tấm vải vắt trên dây. 毛巾 là khăn mặt, 围巾 là khăn quàng. Làm bộ thì chỉ đồ vải: 帽, 布, 帐.|khan
-troi|今||jīn|kim|nay|Giả tá|Nắp đậy hay cái miệng ngậm lại.|Hình cổ thường được hiểu là cái miệng lật ngược đang ngậm vật gì. Mượn âm để chỉ lúc này: 今天, 今年, 如今.|matroi
+troi|今||jīn|kim|nay|Giả tá|Miệng ngậm lại, giữ lời trong khoảnh khắc này.|Sách cổ văn tự giải đây là chữ gốc của 吟, vẽ cái miệng úp xuống ngậm lại không nói. Âm được mượn để chỉ lúc này nên nghĩa cũ mất: 今天, 今年, 如今.|matroi
 do|斤||jīn|cân|cân (nửa kí)|Tượng hình|Cây rìu lưỡi cong.|Nghĩa gốc là cái rìu, còn thấy trong 新, 斧, 断. Mượn làm đơn vị nặng: 一斤 ở Trung Quốc bằng nửa kí.|riu
-nghe|金||jīn|kim|vàng; kim loại|Hội ý|Những hạt kim loại nằm trong đất.|Phía dưới có 土 (đất) và hai chấm là hạt quặng, phía trên gợi âm. Mọi kim loại đều mang bộ 钅: 银, 铁, 钟.|vang
-mo|劲|勁|jìn|kình|sức lực|Hình thanh|Gân căng lên đầy lực.|力 là sức, phần trái gợi âm. Có sức là 有劲, dùng sức là 使劲, còn chán ngắt là 没劲.|nam
+nghe|金||jīn|kim|vàng; kim loại|Hội ý|Quặng trong đất đúc nên mũi tên, lưỡi rìu.|Kim văn có hai chấm là hạt quặng. Phần còn lại có người giải là mũi tên và cây rìu, những thứ đúc từ kim loại, có người giải là đất 土 với phần gợi âm. Mọi kim loại đều mang bộ 钅: 银, 铁, 钟.|vang
+mo|劲|勁|jìn|kình|sức lực|Hình thanh|Gân căng lên đầy lực.|力 là sức, phần trái gợi âm. Nghĩa gốc là cây cung cứng, phải khỏe mới giương nổi. Có sức là 有劲, dùng sức là 使劲, còn chán ngắt là 没劲.|nam
 mo|近||jìn|cận|gần|Hình thanh|Vài bước chân là tới.|辶 là bước đi, 斤 gợi âm. Gần nhà là 离家近, gần đây là 最近, 附近.|banchan nha
 do|经|經|jīng|kinh|sợi dọc; trải qua|Hình thanh|Sợi dọc căng sẵn trên khung dệt.|纟 là tơ, phần phải của chữ phồn thể 經 vẽ các sợi căng trên khung. Sợi dọc cố định nên chỉ sách kinh: 经典. Trải qua là 经过, 已经.|khung_det
 tn|晶||jīng|tinh|trong sáng|Hội ý|Ba ngôi sao lấp lánh.|Ba chữ 日 ở đây vốn là ba ngôi sao, không phải ba mặt trời. Sáng trong là 晶莹, thủy tinh là 水晶.|sao
@@ -305,11 +305,11 @@ tn|囧||jiǒng|quýnh|sáng; méo mặt|Tượng hình|Ô cửa sổ có chấn 
 hd|纠|糾|jiū|củ|quấn; sửa sai|Hình thanh|Mấy sợi dây xoắn vào nhau.|纟 là sợi, 丩 vẽ hai dây xoắn. Rối thì phải gỡ: 纠正 (sửa cho đúng), 纠纷 (tranh chấp).|day vong
 mo|旧|舊|jiù|cựu|cũ|Hình thanh|Trải bao ngày nên đã cũ.|Chữ giản thể nhìn như một vạch với 日: một ngày đã qua. Chữ phồn thể 舊 vốn là tên một loài cú, mượn âm. 旧书 là sách cũ.|giay
 do|臼||jiù|cữu|cối giã|Tượng hình|Cái cối có gạo bên trong.|Chữ vẽ cái cối, mấy nét ngắn là hạt gạo hay vách cối nhám. 脱臼 là trật khớp, vì xương tuột khỏi "cối".|coi
-hd|举|舉|jǔ|cử|giơ lên|Hội ý|Nhiều bàn tay cùng nâng lên cao.|Chữ phồn thể 舉 có mấy bàn tay hợp lực. 举手 là giơ tay, 举行 là tổ chức, 举例 là nêu ví dụ.|dangtay tay
+hd|举|舉|jǔ|cử|giơ lên|Hội ý|Người lớn nâng em bé lên cao.|Hình cổ vẽ người lớn đưa hai tay nhấc bổng đứa trẻ, về sau thêm nhiều bàn tay nữa. 举手 là giơ tay, 举行 là tổ chức, 举例 là nêu ví dụ.|dangtay tay
 cx|句||jù|cú|câu|Hình thanh|Lời nói có chỗ ngắt.|口 là miệng, phần ngoài là nét móc cong. Đọc tới chỗ móc thì dừng, thế là một câu: 句子.|mieng loi
 mo|巨||jù|cự|to lớn|Tượng hình|Người cầm cây thước vuông lớn.|Hình cổ vẽ thước thợ có tay cầm, nay viết 矩. Mượn để nói "rất lớn": 巨大, 巨人 (người khổng lồ).|dangtay thuoc
 do|具||jù|cụ|dụng cụ; có đủ|Hội ý|Hai tay bưng cái đỉnh.|Phần trên vốn là cái đỉnh đựng thức ăn, phần dưới là hai bàn tay. Bày đủ đồ ra: 工具, 家具, 具体.|dinh/hai_tay-
-do|炬||jù|cự|ngọn đuốc|Hình thanh|Bó lửa lớn cầm trên tay.|火 là lửa, 巨 (lớn) gợi âm và gợi nghĩa. 火炬 là đuốc, như đuốc Olympic.|lua/gay-
+do|炬||jù|cự|ngọn đuốc|Hình thanh|Người quỳ giơ cao ngọn đuốc.|Giáp cốt văn vẽ hẳn người quỳ, tay giơ ngọn đuốc. Nay viết 火 (lửa) với 巨 (lớn) gợi âm. 火炬 là đuốc, như đuốc Olympic.|namquy (lua-/gay-)
 hd|捐||juān|quyên|quyên góp|Hình thanh|Tay đưa của mình cho người khác.|扌 là tay, phần phải gợi âm. 捐款 là quyên tiền, 捐血 là hiến máu.|tayngang/tien-
 hd|绝|絕|jué|tuyệt|đứt; tuyệt đối|Hội ý|Lưỡi dao cắt đứt sợi tơ.|纟 là tơ, 刀 (viết thành 色) là dao, thêm một người quỳ gợi âm. Đứt hẳn là 断绝, từ chối là 拒绝, chắc chắn là 绝对.|to dao
 do|爵||jué|tước|chén rượu; tước vị|Tượng hình|Chén đồng ba chân có vòi rót.|Giáp cốt văn vẽ chiếc chén có vòi, có quai và ba chân. Vua ban chén theo thứ bậc nên thành tước vị: 爵位.|tuoc
@@ -318,14 +318,14 @@ ng|君||jūn|quân|vua; quân tử|Hội ý|Tay cầm gậy, miệng ra lệnh.|
 hd|开|開|kāi|khai|mở|Hội ý|Hai tay nhấc then cửa.|Chữ phồn thể 開 có cửa 門, then ngang và hai bàn tay. Giản thể chỉ giữ then và tay. 开门, 开始, 开车.|cua/hai_tay-
 tn|坎||kǎn|khảm|hố, gờ đất|Hình thanh|Chỗ đất khuyết khiến người hụt chân.|土 là đất, 欠 gợi âm và ý "thiếu". Đường gập ghềnh là 坎坷, nói về đời người lận đận cũng dùng từ này.|namdung go
 co|看||kàn|khán|nhìn, xem|Hội ý|Đưa tay lên trán che nắng mà nhìn.|Phần trên là bàn tay 手, phần dưới là con mắt 目. Một động tác ai cũng làm khi nhìn xa. 看书, 看见, 看病.|tay-/mat
-mo|康||kāng|khang|khỏe mạnh|Hội ý|Hai tay giã thóc, trấu rơi lả tả.|Hình cổ có vật như cái chày hoặc nhạc khí với hai bàn tay, dưới là những hạt nhỏ. No đủ thì khỏe: 健康, 小康.|coi/hat3
+mo|康||kāng|khang|khỏe mạnh|Hội ý|Hai tay giã thóc, trấu rơi lả tả.|Hình cổ có dụng cụ giã lúa ở giữa, bên dưới là vỏ trấu rơi ra: chữ gốc của 糠 (cám). Có lúa để giã là no đủ, mà no đủ thì khỏe: 健康, 小康 (khá giả).|coi/hat3
 hd|扛||káng|giang|vác|Hình thanh|Vật nặng đè trên vai.|扌 là tay, 工 gợi âm. Vác bao gạo, vác súng, và cả cố chịu đựng: 扛得住 (chịu được).|namdung bo_cui-
 hd|考||kǎo|khảo|thi; xem xét|Hình thanh|Cụ già tóc dài chống gậy.|Cùng gốc với 老: đều vẽ cụ già. 考 vốn là "người cha đã khuất", sau mượn cho "xét hỏi": 考试 (thi), 参考.|cugia sachvo
-hd|克||kè|khắc|vượt qua; gam|Giả tá|Người đội mũ trận.|Hình cổ có nhiều cách hiểu, thường là người mang vật nặng hoặc đội mũ giáp. Thắng được là 克服 (khắc phục). Mượn làm đơn vị gam: 一克.|linh
+hd|克||kè|khắc|vượt qua; gam|Giả tá|Rìu đá bổ thẳng vào miệng thú dữ.|Hình cổ có nhiều cách hiểu. Có người thấy cây rìu đá giáng xuống con thú đang há miệng, có người thấy người đội mũ giáp. Đều ra ý thắng được: 克服 (khắc phục). Nay còn là gam.|linh
 chien|寇||kòu|khấu|giặc cướp|Hội ý|Cầm gậy xông vào nhà đánh người.|宀 là nhà, 元 là người với cái đầu, 攴 là tay cầm gậy. Cả vụ cướp nằm gọn trong một chữ: 倭寇, 敌寇.|nha(namdung) gay
 cx|哭||kū|khốc|khóc|Hội ý|Hai cái miệng cùng òa lên.|Trên là hai chữ 口, dưới là 犬. Có thuyết cho là tiếng tru của chó, có thuyết cho là người xõa tóc khóc. Dễ nhớ hơn: hai chữ 口 như đôi mắt, dấu chấm là giọt lệ.|khoc
 cx|夸||kuā|khoa|khen; khoe|Hình thanh|Dang tay nói quá lên.|大 là to, 亏 gợi âm. Nói cho to hơn sự thật là 夸张, còn khen người là 夸奖.|dangtay loi
-tn|块|塊|kuài|khối|cục, miếng; đồng|Hình thanh|Cục đất cầm vừa tay.|土 là đất. Nghĩa gốc là hòn đất, rồi chỉ mọi vật thành miếng: 一块蛋糕. Đồng bạc xưa cũng là một miếng: 十块钱.|da da-
+tn|块|塊|kuài|khối|cục, miếng; đồng|Hình thanh|Cục đất cầm vừa tay.|土 là đất. Hình cổ nhất vẽ cục đất nằm trong cái sọt, rồi chỉ mọi vật thành miếng: 一块蛋糕. Đồng bạc xưa cũng là một miếng nên có 十块钱 (mười tệ).|da da-
 mo|快||kuài|khoái|nhanh; vui|Hình thanh|Lòng vui thì chân cũng nhanh.|忄 là trái tim, 夬 gợi âm. Nghĩa gốc là vui: 快乐. Sau mới có nghĩa nhanh: 快点儿, 很快.|tim chay
 an|筷||kuài|khoái|đũa|Hình thanh|Hai que tre để gắp cho nhanh.|⺮ là tre, 快 (nhanh) gợi âm. Tên cũ của đũa là 箸, đọc giống "dừng lại", dân thuyền kiêng nên đổi sang "nhanh". 筷子.|dua bat
 mo|懒|懶|lǎn|lãn|lười|Hình thanh|Trong lòng không muốn động đậy.|忄 là trái tim, 赖 gợi âm. Lười là từ trong bụng mà ra. 懒得做 là lười làm, ngủ nướng là 睡懒觉.|ngu
@@ -333,16 +333,16 @@ vat|狼||láng|lang|chó sói|Hình thanh|Con thú giống chó, sống theo b�
 do|牢||láo|lao|chuồng; nhà tù; chắc|Hội ý|Con bò nhốt trong chuồng.|宀 là chuồng có mái, 牛 là bò. Chuồng nhốt người là 牢房. Chuồng phải chắc nên có 牢固, 记牢 (nhớ kỹ).|nha(daubo)
 tn|雷||léi|lôi|sấm|Tượng hình|Tiếng ầm ầm lăn trong mưa.|雨 là mưa. Phần dưới xưa là những vòng tròn như bánh xe hay mặt trống lăn quanh tia chớp. 打雷 là sấm đánh.|set trong
 tn|冷||lěng|lãnh|lạnh|Hình thanh|Hơi băng buốt da.|冫 là băng, 令 gợi âm. 很冷 là lạnh lắm, 冷静 là bình tĩnh, còn 冷门 là thứ ít ai để ý.|bang tuyet
-hd|离|離|lí|ly|rời xa|Giả tá|Con chim mắc lưới, tìm cách bay đi.|Hình cổ vẽ cái vợt có chim. Nghĩa rời xa là do mượn âm. 离开 là rời đi, 离婚 là ly hôn, 离这儿远 là cách đây xa.|luoi- chim
+hd|离|離|lí|ly|rời xa|Hội ý|Giơ vợt lưới chụp con chim.|Hình cổ vẽ con chim phía trên cái vợt lưới, nghĩa gốc là bắt chim. Nghĩa rời xa là về sau: 离开 (rời đi), 离婚 (ly hôn), 离这儿远 (cách đây xa).|chim-/luoi-
 do|里||lǐ|lý|bên trong; dặm|Hội ý|Có ruộng, có đất thì thành làng.|田 là ruộng, 土 là đất. Nghĩa gốc là làng xóm, rồi thành đơn vị dặm. Giản thể gộp thêm 裏 (bên trong): 家里, 公里.|ruong/nha-
-troi|历|歷|lì|lịch|trải qua; lịch|Hình thanh|Chân bước qua từng cánh đồng lúa.|厂 là phần ngoài, 力 gợi âm. Chữ xưa vẽ bàn chân đi giữa hai hàng lúa. Trải qua ngày tháng thành 历史, 日历, 经历.|(luami- luami-)/banchan-
+troi|历|歷|lì|lịch|trải qua; lịch|Hình thanh|Chân bước qua từng cánh đồng lúa.|Chữ xưa vẽ dấu chân 止 đi qua dưới hai cái cây, sau đổi thành hai cây lúa: có người đã đi qua đây. Nghĩa gốc là trải qua. Chữ ngày nay dùng 力 gợi âm: 历史, 日历, 经历.|(luami- luami-)/banchan-
 ng|吏||lì|lại|quan nhỏ|Hội ý|Tay cầm cờ hiệu đi làm việc công.|Cùng gốc với 史 và 事: đều vẽ bàn tay cầm vật ghi chép hay cờ hiệu. 官吏 là quan lại.|tay cophuong
 mo|丽|麗|lì|lệ|đẹp|Tượng hình|Con hươu có cặp sừng đẹp.|Chữ phồn thể 麗 vẽ con hươu, trên đầu là đôi sừng cân xứng. Đẹp vì có đôi có cặp: 美丽.|huou huou~
 nghe|利||lì|lợi|sắc; lợi ích|Hội ý|Lưỡi dao cắt ngọt cây lúa.|禾 là lúa, 刂 là dao. Dao sắc mới gặt được, gặt được thì có lợi: 锋利, 利用, 顺利.|luami dao
 cay|栗||lì|lật|hạt dẻ|Tượng hình|Cây trĩu quả đầy gai.|Hình cổ vẽ cây có mấy quả tua tủa gai. Nay phần trên viết thành 西. 栗子 là hạt dẻ, món rang bán mùa đông.|caytrai
 cay|莲|蓮|lián|liên|hoa sen|Hình thanh|Ngó sen gãy mà tơ còn liền.|艹 là cây cỏ, 连 (nối liền) gợi âm và rất khéo với những sợi tơ sen. 莲花, 莲子 (hạt sen).|sen
 cx|恋|戀|liàn|luyến|yêu, quyến luyến|Hình thanh|Lòng còn vấn vương.|心 là trái tim, phần trên gợi âm; chữ phồn thể 戀 có tơ 絲, gợi sự vương vấn. 恋爱 là yêu đương, 初恋 là mối tình đầu.|to tim
-mo|良||liáng|lương|tốt|Tượng hình|Lối đi thông suốt trong nhà.|Hình cổ có lẽ vẽ hành lang nối các gian, nên có chữ 廊. Mượn cho "tốt": 良好, 善良 (hiền lành).|tuong duong
+mo|良||liáng|lương|tốt|Tượng hình|Bát cơm nóng bốc mùi thơm.|Có người giải hình cổ là bát đồ ăn có hơi thơm bay lên, có người giải là hành lang nối các gian nhà (chữ gốc của 廊). Cách nào thì nay cũng nghĩa là tốt lành: 良好, 善良 (hiền lành).|bat/hoi
 benh|疗|療|liáo|liệu|chữa bệnh|Hình thanh|Người ốm được chăm sóc.|疒 là người nằm trên giường bệnh, 了 gợi âm và ý "xong", tức khỏi bệnh. 治疗, 医疗.|nam_benh/noi-
 cx|聊||liáo|liêu|tán gẫu|Hình thanh|Vểnh tai nghe chuyện.|耳 là cái tai, 卯 gợi âm. Nghĩa gốc là ù tai, sau thành trò chuyện: 聊天. Không có ai để tán thì 无聊 (chán).|tai loi
 tn|燎||liáo|liệu|đốt cháy lan|Hình thanh|Củi chất thành đống, lửa bốc cao.|Hình cổ vẽ gỗ xếp chồng đang cháy, tia lửa bắn ra, vốn là lễ đốt củi tế trời. 星火燎原: đốm lửa cháy lan cả đồng.|bo_cui-/lua
@@ -350,32 +350,32 @@ do|料||liào|liệu|vật liệu; đoán|Hội ý|Lấy đấu đong gạo.|米
 so|列||liè|liệt|hàng, dãy|Hình thanh|Dao xẻ ra, xếp thành hàng.|刂 là dao, phần trái gợi âm. Nghĩa gốc là chia cắt, nay viết 裂. Xếp hàng: 排列, 列车 là đoàn tàu.|xe- xe- xe-
 hd|猎|獵|liè|liệp|săn bắn|Hình thanh|Dắt chó vào rừng săn.|犭 là con chó săn, phần phải gợi âm. 打猎 là đi săn, 猎人 là thợ săn.|cung_ten cho
 tn|霖||lín|lâm|mưa dầm|Hình thanh|Mưa mãi trên cánh rừng.|雨 là mưa, 林 (rừng) gợi âm và làm bức tranh thêm đẹp. 甘霖 là trận mưa quý sau hạn.|mua/(cay- cay-)
-tn|陵||líng|lăng|gò cao; lăng mộ|Hình thanh|Leo từng bậc lên gò đất.|阝 là sườn đất, phần phải vẽ chân người bước lên. Mộ vua đắp to như quả đồi nên gọi là 陵墓.|doi mo-
+tn|陵||líng|lăng|gò cao; lăng mộ|Hình thanh|Người leo lên sườn núi.|阝 là sườn đất, bên kia hình cổ vẽ một người đang bước lên: nghĩa gốc là leo núi. Sau chỉ gò cao: 丘陵 (đồi gò). Mộ vua đắp cao như quả đồi nên gọi là 陵墓.|doi mo-
 ng|令||lìng|lệnh|lệnh|Hội ý|Người quỳ dưới, nghe lời truyền xuống.|Phần trên là cái miệng hoặc mái nhà lớn, phần dưới là người quỳ. 命令 là mệnh lệnh, 令人高兴 là khiến người ta vui.|loi namquy
 benh|聋|聾|lóng|lung|điếc|Hình thanh|Rồng gầm cũng chẳng nghe thấy.|耳 là tai, 龙 gợi âm. Tương truyền rồng nghe bằng sừng, không nghe bằng tai. 聋人 là người điếc.|rong-/tai
 mo|隆||lóng|long|cao, thịnh|Hình thanh|Gò đất nhô cao mãi lên.|Phần 生 bên trong gợi sự sinh sôi, phần còn lại gợi âm và ý cao dần. 隆重 là long trọng, 兴隆 là buôn may bán đắt.|go/mam-
 an|卤|鹵|lǔ|lỗ|muối; kho|Tượng hình|Túi vải đựng hạt muối.|Hình cổ vẽ cái bao hay ruộng muối có những hạt nhỏ bên trong. Món kho nước tương là 卤肉, 卤蛋.|tui hat3
 mo|鲁|魯|lǔ|lỗ|thô vụng; nước Lỗ|Hội ý|Con cá ngon trong miệng.|鱼 là cá, phần dưới vốn là miệng 口, nghĩa gốc là ngon. Sau mượn để nói thô vụng: 粗鲁. 鲁 còn là tên tắt của Sơn Đông.|ca/mieng-
 tn|陆|陸|lù|lục|đất liền|Hình thanh|Gò đất cao ráo hiện ra khỏi mặt nước.|阝 là sườn đất, phần phải gợi âm. 大陆 là lục địa, 陆地 là đất liền. Đọc liù là số sáu viết kép.|go/song-
-nghe|禄|祿|lù|lộc|bổng lộc; phúc|Hình thanh|Phúc lộc trời ban.|礻 là bàn thờ, 录 gợi âm. Lương của quan xưa là 俸禄. Bộ ba 福禄寿 là Phúc Lộc Thọ.|bantho tien
+nghe|禄|祿|lù|lộc|bổng lộc; phúc|Hình thanh|Phúc lộc trời ban.|Phần 录 hình cổ vẽ cái túi buộc miệng đựng đồ ướt, nước nhỏ tí tách, ở đây gợi âm. Thêm 礻 thành phúc phần trời ban. Lương của quan xưa là 俸禄. Bộ ba 福禄寿 là Phúc Lộc Thọ.|bantho tien
 tn|麓||lù|lộc|chân núi|Hình thanh|Đàn hươu trong rừng dưới chân núi.|林 là rừng, 鹿 (hươu) gợi âm mà cũng rất hợp cảnh. 山麓 là chân núi.|nui/(cay- huou-)
 co|吕|呂|lǚ|lữ|xương sống; họ Lữ|Tượng hình|Hai đốt xương nối nhau.|Hai ô vuông thường được hiểu là hai đốt sống, có thuyết cho là hai thỏi đồng. Nay chủ yếu là họ: 吕布.|xuong xuong~
 hd|旅||lǚ|lữ|đi xa|Hội ý|Đoàn người theo sau lá cờ.|Phần ngoài là lá cờ bay, bên trong là hai người. Nghĩa gốc là đội quân 500 người, sau thành đi xa: 旅行, 旅游.|cophuong namdung- namdung-
-hd|率||lǜ|suất|tỉ lệ; dẫn đầu|Tượng hình|Sợi dây thừng tơi ra xơ.|Hình cổ vẽ sợi dây với những sợi xơ hai bên. Dây kéo đi trước nên đọc shuài là dẫn dắt: 率领. Đọc lǜ là tỉ lệ: 效率.|day namdung
+hd|率||lǜ|suất|tỉ lệ; dẫn đầu|Tượng hình|Kéo lưới lên, nước nhỏ hai bên.|Hình cổ vẽ tấm lưới hay sợi dây ở giữa, hai bên là nước hoặc xơ sợi bắn ra. Kéo đi trước nên đọc shuài là dẫn dắt: 率领. Đọc lǜ là tỉ lệ: 效率 (hiệu suất).|day namdung
 mo|乱|亂|luàn|loạn|rối, lộn xộn|Hội ý|Hai bàn tay gỡ cuộn tơ rối.|Phần trái của chữ phồn thể 亂 vẽ hai tay với cuộn tơ. Rối thì phải gỡ. 乱七八糟 là lung tung cả lên.|vong day
 do|罗|羅|luó|la|cái lưới; họ La|Hội ý|Lưới giăng bắt chim.|Chữ phồn thể 羅 có lưới 罒, dây 糸 và con chim 隹. Bày ra khắp nơi như lưới là 罗列.|luoi chim
 cay|麻||má|ma|cây gai; tê|Hội ý|Bó gai phơi dưới mái nhà.|广 là mái che, bên trong là những sợi gai tước ra. Vải gai là 麻布. Tê tê đầu lưỡi như 麻辣. Phiền là 麻烦.|mai_nha-/(mam- mam-)
 cx|骂|罵|mà|mạ|mắng chửi|Hình thanh|Hai cái miệng quát tháo.|Trên là hai chữ 口, dưới 马 gợi âm. Một miệng chưa đủ thì dùng hai. 骂人 là chửi người.|mieng/loi-
-hd|埋||mái|mai|chôn, vùi|Hình thanh|Vùi vào lòng đất.|土 là đất, 里 gợi âm và ý "bên trong". 埋葬 là mai táng. Trách móc là 埋怨 (đọc mányuàn).|xeng go
+hd|埋||mái|mai|chôn, vùi|Hình thanh|Đào hố, thả con bò xuống, lấp đất.|Giáp cốt văn vẽ con bò nằm trong hố, quanh là những hạt đất: chôn vật tế. Nay viết 土 với 里 gợi âm và ý "bên trong". 埋葬 là mai táng. Trách móc là 埋怨 (đọc mányuàn).|xeng go
 hd|迈|邁|mài|mại|sải bước|Hình thanh|Bước dài về phía trước.|辶 là bước đi, 万 gợi âm. 迈步 là cất bước. Cao tuổi là 年迈: đã bước qua nhiều năm.|chay muiten
 cay|麦|麥|mài|mạch|lúa mì|Tượng hình|Cây lúa mì rễ dài.|Hình cổ có bông lúa ở trên, phần dưới như bàn chân hay bộ rễ. 小麦 là lúa mì. Tên McDonald's là 麦当劳.|luami luami
 cay|莽||mǎng|mãng|cỏ rậm; lỗ mãng|Hội ý|Con chó chạy lẫn trong cỏ rậm.|Trên dưới đều là cỏ, giữa là con chó 犬. Cỏ um tùm che khuất tất cả. 鲁莽 là lỗ mãng.|co-/cho
 co|毛||máo|mao|lông|Tượng hình|Sợi lông có tua hai bên.|Chữ vẽ một chiếc lông với những nhánh nhỏ. 羊毛 là lông cừu, 毛笔 là bút lông, 毛病 là tật xấu.|long1
 chien|矛||máo|mâu|cây giáo|Tượng hình|Mũi nhọn gắn trên cán dài.|Chữ vẽ cây giáo có tua. Ghép với cái khiên thành 矛盾 (mâu thuẫn), chuyện người bán vừa khoe giáo vừa khoe khiên.|mau
-troi|卯||mǎo|mão|giờ Mão|Tượng hình|Hai vật tách đều hai bên.|Hình cổ như vật bị chẻ đôi hoặc hai cánh cửa mở. Chi thứ tư, 5 đến 7 giờ sáng. Người Trung Quốc ứng với con thỏ, người Việt ứng với con mèo.|tho matroi-
+troi|卯||mǎo|mão|giờ Mão|Tượng hình|Hai vật tách đều hai bên.|Hình cổ có người thấy hai lưỡi dao dựng đối nhau, nghĩa gốc là giết vật tế, có người thấy hai cánh cửa mở. Mượn làm chi thứ tư, 5 đến 7 giờ sáng. Người Trung Quốc ứng với con thỏ, người Việt là mèo.|tho matroi-
 cay|茂||mào|mậu|tươi tốt|Hình thanh|Cỏ cây mọc um tùm.|艹 là cây cỏ, 戊 gợi âm. 茂盛 là xanh tốt, 茂密 là rậm rạp.|(cay- cay-)/co-
 do|帽||mào|mạo|cái mũ|Hình thanh|Vật che trên đôi mắt.|巾 là đồ vải, 冒 vẽ cái mũ trùm trên mắt 目 và gợi âm. 帽子 là mũ. Đội mũ là 戴帽子.|mu/matnguoi-
-so|枚||méi|mai|chiếc (huy chương, đồng xu)|Hội ý|Tay cầm cành cây nhỏ.|木 là cây, 攵 là tay cầm que. Que dùng để đếm nên thành lượng từ cho vật nhỏ dẹt: 一枚硬币, 一枚金牌.|nam tien
+so|枚||méi|mai|chiếc (huy chương, đồng xu)|Hội ý|Tay cầm cành cây nhỏ.|木 là cây, 攵 là tay cầm dụng cụ: chặt lấy thân cây làm que. Que dùng để đếm nên thành lượng từ cho vật nhỏ dẹt: 一枚硬币 (một đồng xu), 一枚金牌.|nam tien
 cay|玫||méi|mai|(hoa) hồng|Hình thanh|Vốn là tên một thứ ngọc đỏ.|王 bên trái là ngọc, phần phải gợi âm. 玫瑰 ban đầu là một loại ngọc, sau chỉ hoa hồng vì màu đẹp như ngọc.|hoa ngoc
 co|眉||méi|mi|lông mày|Tượng hình|Hàng lông trên con mắt.|Dưới là mắt 目, trên là mấy sợi lông mày. Hình vẽ rất sát. 眉毛 là lông mày, 眉头 là đầu mày.|mam-/mat
 cay|梅||méi|mai|cây mơ, hoa mai|Hình thanh|Loài hoa nở giữa tuyết.|木 là cây, 每 gợi âm. Mai nở lúc lạnh nhất nên tượng trưng cho nghị lực. 梅花, 梅子 (quả mơ).|hoa tuyet
@@ -385,7 +385,7 @@ mo|媚||mèi|mị|quyến rũ; nịnh|Hình thanh|Người con gái có hàng m�
 te|魅||mèi|mị|yêu quái; sức hút|Hình thanh|Loài yêu tinh biết mê hoặc người.|鬼 là ma quỷ, 未 gợi âm. Sức cuốn hút khó cưỡng là 魅力. Bóng ma trong nhà hát là 魅影.|so toa
 cx|闷|悶|mèn|muộn|buồn bực; ngột ngạt|Hình thanh|Trái tim bị nhốt sau cánh cửa.|门 là cửa, vừa gợi âm vừa gợi cảnh đóng kín, 心 nằm bên trong. Buồn mà không nói ra là 闷. Đọc mēn là oi bức.|cua(tim-)
 hd|蒙||méng|mông|che phủ; Mông Cổ|Hình thanh|Tấm khăn trùm kín đầu.|Phần trên là cỏ và vật che, phần dưới vốn là con thú nhỏ bị trùm. 蒙住眼睛 là bịt mắt, 启蒙 là vỡ lòng, 蒙古 là Mông Cổ.|khan/heo-
-ng|孟||mèng|mạnh|cả, đứng đầu; họ Mạnh|Hình thanh|Đứa con đầu lòng.|子 là đứa trẻ, 皿 gợi âm. Thứ tự anh em xưa là 孟, 仲, 叔, 季. Mạnh Tử là 孟子.|be/bat-
+ng|孟||mèng|mạnh|cả, đứng đầu; họ Mạnh|Hình thanh|Em bé chào đời, đặt vào chậu tắm.|子 là đứa trẻ, 皿 là cái chậu và gợi âm: tắm cho em bé vừa sinh. Con đầu lòng nên có nghĩa "đầu tiên". Thứ tự anh em xưa là 孟, 仲, 叔, 季. Mạnh Tử là 孟子.|be-/bat
 troi|梦|夢|mèng|mộng|giấc mơ|Hội ý|Đêm xuống, mắt nhắm mà vẫn thấy.|Phần dưới 夕 là buổi tối. Giáp cốt văn vẽ người nằm trên giường, mắt mở to. 做梦 là nằm mơ, 梦想 là ước mơ.|ngu mattrang-
 mo|秘|祕|mì|bí|bí mật|Hình thanh|Điều cất kín không nói.|Vốn viết 祕 với bộ 示 (thần linh), về sau viết thành 禾. 必 gợi âm. 秘密 là bí mật, 秘书 là thư ký.|hop hang
 an|蜜||mì|mật|mật ong|Hình thanh|Thứ ngọt trong tổ ong.|虫 là con ong, phần trên 宓 gợi âm. 蜂蜜 là mật ong, trăng mật là 蜜月, y như tiếng Việt.|ong binh
@@ -411,7 +411,7 @@ do|幕||mù|mạc|màn che|Hình thanh|Tấm vải buông xuống che kín.|巾 
 cx|慕||mù|mộ|ngưỡng mộ|Hình thanh|Lòng hướng về ai đó.|Phần dưới ⺗ là trái tim, 莫 gợi âm. 羡慕 là ngưỡng mộ, hâm mộ, 爱慕 là yêu mến.|tim matnguoi
 tn|内|內|nèi|nội|bên trong|Hội ý|Bước vào trong căn nhà.|冂 là khung nhà, bên trong là 人 (chữ xưa là 入, đi vào). 国内 là trong nước, 内容 là nội dung.|nha(namdung)
 cx|乃||nǎi|nãi|là; bèn|Giả tá|Đường cong được mượn làm từ nối.|Hình cổ chỉ là một nét uốn, có thuyết cho là bầu ngực nhìn nghiêng, nên có chữ 奶 (sữa). Trong văn viết, 乃 nghĩa là "chính là, bèn".|nuquy
-do|囊||náng|nang|cái túi|Hình thanh|Bao vải buộc hai đầu.|Phần ngoài vẽ cái bao thắt miệng, bên trong gợi âm. 胶囊 là viên con nhộng, 囊括 là gom hết.|tui tui-
+do|囊||náng|nang|cái túi|Hình thanh|Bao vải buộc hai đầu.|Hình cổ vẽ cái bao buộc miệng, bên trong đựng vỏ ốc và củi. Về sau phần trong viết lại để gợi âm. 胶囊 là viên con nhộng, 囊括 là gom hết.|tui tui-
 vat|能||néng|năng|có thể|Giả tá|Con gấu to khỏe.|Hình cổ vẽ con gấu với cái miệng và những bàn chân vuốt. Gấu khỏe nên mượn thành "có sức, có thể"; con gấu thì viết 熊.|khi nam
 ng|尼||ní|ni|ni cô|Hội ý|Hai người áp sát nhau.|Phần trên là một người, phần dưới cũng là người. Nghĩa gốc là gần gũi. Mượn phiên âm tiếng Phạn thành 尼姑 (ni cô).|namquy namquy
 tn|泥||ní|nê|bùn|Hình thanh|Đất trộn nước dính tay.|氵 là nước, 尼 (dính sát) gợi âm và nghĩa. 泥土 là đất bùn, 水泥 là xi măng.|go/song-
@@ -420,7 +420,7 @@ hd|匿||nì|nặc|giấu, ẩn|Hình thanh|Nấp trong chỗ kín.|匚 là chỗ
 tn|溺||nì|nịch|chết đuối; nuông chiều|Hình thanh|Chìm trong nước, không còn sức.|氵 là nước, 弱 (yếu) gợi âm và nghĩa. 溺水 là đuối nước, 溺爱 là yêu chiều quá mức.|matnguoi-/song
 so|廿||niàn|nhập|hai mươi|Chỉ sự|Hai chữ mười đứng liền nhau.|Lấy hai chữ 十 nối chân lại là hai mươi. Nay còn gặp trên lịch âm. Ba chữ mười liền nhau là 卅 (ba mươi).|tay- tay- banchan- banchan~-
 co|尿||niào|niệu|nước tiểu|Hội ý|Nước chảy ra phía sau người.|尸 là thân người, 水 là nước. Vẽ khá thẳng thắn. 尿布 là tã, 撒尿 là đi tiểu.|be song-
-mo|宁|寧|níng|ninh|yên ổn|Hội ý|Trong nhà có bát cơm, lòng yên.|Chữ phồn thể 寧 có mái nhà, trái tim và cái bát. Đủ ăn, đủ ở, lòng không lo. 安宁, 宁静. Đọc nìng là thà rằng.|nha(batcom)
+mo|宁|寧|níng|ninh|yên ổn|Hội ý|Trong nhà có bát cơm, lòng yên.|Hình cổ có mái nhà, cái bát và chiếc bàn, về sau chữ phồn thể 寧 thêm trái tim: đủ ăn, đủ ở, lòng không lo. 安宁 (yên ổn), 宁静 (tĩnh lặng). Đọc nìng là thà rằng.|nha(batcom)
 ng|农|農|nóng|nông|nghề nông|Hội ý|Ra ruộng với cái cuốc bằng vỏ trai.|Chữ phồn thể 農 có ruộng ở trên, 辰 (vỏ trai làm cuốc) bên dưới. 农民 là nông dân, 农村 là nông thôn.|namdung cay2 ruong-
 hd|弄||nòng|lộng|nghịch, làm|Hội ý|Hai tay mân mê viên ngọc.|王 là ngọc 玉, dưới là hai bàn tay. Từ mân mê thành làm đủ thứ việc: 弄坏 (làm hỏng), 弄清楚.|ngoc-/hai_tay-
 ng|奴||nú|nô|nô lệ|Hội ý|Bàn tay nắm lấy người phụ nữ.|女 là nữ, 又 là bàn tay. Dấu vết của thời chiến tranh bắt người. 奴隶 là nô lệ. Vui thì có 猫奴, người "hầu" mèo.|nuquy tayngang~
@@ -430,8 +430,8 @@ cay|藕||ǒu|ngẫu|ngó sen|Hình thanh|Khúc ngó sen nhiều lỗ dưới bù
 hd|拍||pāi|phách|vỗ; chụp (ảnh)|Hình thanh|Bàn tay đập xuống nghe bốp.|扌 là tay, 白 gợi âm và cũng giống tiếng vỗ. 拍手 là vỗ tay, 拍照 là chụp ảnh.|tay tay~
 mo|庞|龐|páng|bàng|khổng lồ|Hình thanh|Ngôi nhà lớn chứa vừa con rồng.|广 là nhà lớn, 龙 gợi âm. 庞大 là to lớn. 脸庞 là khuôn mặt.|mai_nha/rong
 tn|旁||páng|bàng|bên cạnh|Hình thanh|Tỏa ra bốn bên.|Phần dưới 方 gợi âm và ý phương hướng. 旁边 là bên cạnh, 旁观 là đứng ngoài xem.|namdung da
-co|胖||pàng|bàn|béo|Hình thanh|Thêm một nửa phần thịt.|月 là thịt, 半 gợi âm. Khen em bé 胖乎乎 (mũm mĩm) thì được, còn chê người lớn thì nên tránh. 减肥 mới là giảm cân.|be bat
-hd|跑||pǎo|bào|chạy|Hình thanh|Hai chân thay nhau lao đi.|足 là chân, 包 gợi âm. 跑步 là chạy bộ, 跑题 là lạc đề (bài văn chạy mất).|chay
+co|胖||pàng|bàn|béo|Hình thanh|Thêm một nửa phần thịt.|月 là thịt, 半 (nửa) gợi âm và gợi nghĩa: xưa chỉ nửa con vật dâng cúng, chọn con béo tốt. Nay là béo: 胖乎乎 (mũm mĩm) thì dễ thương, còn chê người lớn thì nên tránh.|be bat
+hd|跑||pǎo|bào|chạy|Hình thanh|Hai chân thay nhau lao đi.|足 là chân, 包 gợi âm. Nghĩa xưa đọc páo là con vật dùng chân trước cào đất: 虎跑泉 ở Hàng Châu là "suối hổ cào". Sau thay chữ 走 để chỉ việc chạy: 跑步 (chạy bộ), 跑题 (lạc đề).|chay
 hd|配||pèi|phối|kết đôi; phối hợp|Hội ý|Người ngồi bên vò rượu.|酉 là vò rượu, bên phải vốn là một người quỳ. Pha rượu, rồi thành ghép cho hợp: 配合, 搭配 (phối đồ).|binh namquy~
 ng|朋||péng|bằng|bạn bè|Tượng hình|Hai xâu vỏ ốc quý.|Không phải hai mặt trăng: hình cổ vẽ hai chuỗi vỏ ốc treo cạnh nhau. Luôn có đôi nên chỉ bạn bè: 朋友.|ngoc ngoc
 do|彭||péng|bành|tiếng trống; họ Bành|Hội ý|Tiếng trống dội ra từng hồi.|壴 là cái trống, ba nét 彡 là âm thanh vang ra. Đọc péng nghe cũng giống tiếng trống. Nay chủ yếu là họ.|trong toa
@@ -455,7 +455,7 @@ tn|汽||qì|khí|hơi nước|Hình thanh|Nước sôi bốc thành hơi.|氵 l�
 hd|契||qì|khế|khế ước; khắc|Hội ý|Dao khắc những vạch lên thẻ gỗ.|Phần trên là những vạch khắc và con dao, tức cách ghi nợ thời chưa có giấy. Hai bên giữ hai nửa khớp nhau: 契约, 默契 (ăn ý).|dao sach
 do|器||qì|khí|đồ dùng|Hội ý|Con chó canh giữa đống đồ đựng.|Bốn chữ 口 là bốn món đồ, ở giữa là con chó 犬 trông coi. Đồ phải quý mới cần canh. 机器 là máy móc, 乐器 là nhạc cụ.|(hopnap-/binh-) cho (binh-/hopnap-)
 troi|前||qián|tiền|trước|Hội ý|Bàn chân đứng trên thuyền, thuyền lướt tới.|Hình cổ có bàn chân 止 trên con thuyền 舟: đứng yên mà vẫn tiến. 前面 là phía trước, 以前 là trước đây.|banchan-/thuyen
-cx|虔||qián|kiền|thành kính|Hình thanh|Dáng đi oai nghiêm như hổ.|虍 là vằn đầu hổ, 文 là vân. Từ dáng bước trang nghiêm thành lòng thành kính: 虔诚.|ho-/namquy-
+cx|虔||qián|kiền|thành kính|Hình thanh|Dáng đi oai nghiêm như hổ.|虍 là đầu hổ, 文 là vằn trên mình. Đứng trước hổ thì sợ mà giữ ý, nghĩa gốc là kính sợ. Từ đó thành lòng thành kính: 虔诚 (thành tâm).|ho-/namquy-
 nghe|钱|錢|qián|tiền|tiền|Hình thanh|Vốn là cái xẻng nhỏ bằng đồng.|钅 là kim loại, phần phải gợi âm. Tiền xưa từng đúc theo hình cái xẻng nông cụ, nên lấy tên ấy. 多少钱 là bao nhiêu tiền.|tien xeng
 co|欠||qiàn|khiếm|ngáp; thiếu|Tượng hình|Người há miệng ngáp dài.|Hình cổ vẽ người quỳ há to miệng. Ngáp là thiếu hơi, nên thành "thiếu, nợ": 欠钱, 哈欠 (cái ngáp), 抱歉 thì có 歉.|namquy gio
 ng|羌||qiāng|khương|người Khương|Hội ý|Người đội mũ sừng cừu.|Trên là sừng cừu 羊, dưới là người 儿. Đó là bộ tộc chăn cừu phía tây. Nay vẫn có dân tộc Khương 羌族 ở Tứ Xuyên.|daucuu-/namdung-
@@ -463,23 +463,23 @@ mo|强|強|qiáng|cường|mạnh|Hình thanh|Cây cung cứng, khó giương.|�
 hd|抢|搶|qiǎng|thưởng|cướp, giành|Hình thanh|Tay chộp lấy trước người khác.|扌 là tay, 仓 gợi âm và ý vội (仓促). 抢劫 là cướp, 抢票 là tranh mua vé.|tayngang tui tayngang~
 hd|敲||qiāo|xao|gõ|Hình thanh|Tay cầm que gõ vào cửa.|攴 là tay cầm que, 高 gợi âm. 敲门 là gõ cửa. Chuyện nhà thơ Giả Đảo phân vân giữa "đẩy" và "gõ" sinh ra từ 推敲.|gay cuamot
 mo|乔|喬|qiáo|kiều|cao; giả trang|Hội ý|Người đứng trên lầu cao.|Hình cổ là 高 thêm nét cong ở đỉnh. Cây thân gỗ cao là 乔木, còn 乔装 là cải trang. Cũng là một họ.|lauchong cay
-cay|茄||qié|gia|quả cà|Hình thanh|Quả cà tím bóng.|艹 là cây cỏ, 加 gợi âm (đọc jiā trong 雪茄 là xì gà). 茄子 là cà tím; chụp ảnh thì cùng hô 茄子!|dua_leo co
+cay|茄||qié|gia|quả cà|Hình thanh|Quả cà tím bóng.|艹 là cây cỏ, 加 gợi âm. Nghĩa xưa đọc jiā là cuống lá sen, nay âm này còn trong 雪茄 (xì gà). Đọc qié là quả cà: 茄子 (cà tím), 番茄 (cà chua). Chụp ảnh người Trung Quốc cũng hô 茄子.|dua_leo co
 cx|且||qiě|thả|và lại; tạm|Giả tá|Hình bài vị hoặc cái thớt.|Nghĩa gốc thường được hiểu là bài vị tổ tiên, nay viết 祖. Mượn làm từ nối: 而且 (hơn nữa), 并且.|than
-chien|侵||qīn|xâm|xâm lấn|Hội ý|Cầm chổi quét lấn dần tới.|Hình cổ có người, có chổi và bàn tay: quét từng chút một, tiến dần. 侵略 là xâm lược, 入侵 là xâm nhập.|namdung choi
+chien|侵||qīn|xâm|xâm lấn|Hội ý|Cầm chổi quét, từng bước lấn tới.|Hình cổ nhất vẽ con bò và bàn tay cầm chổi phủi đất cho nó, về sau đổi thành người. Quét từng chút một nên có nghĩa lấn dần: 侵略 (xâm lược), 入侵 (xâm nhập).|daubo choi
 cay|芹||qín|cần|rau cần|Hình thanh|Loại rau thơm mọc chỗ nước.|艹 là rau cỏ, 斤 gợi âm. 芹菜 là rau cần. Món quà mọn thì khiêm tốn gọi là 芹献.|co nuoc
 ng|秦||qín|tần|nước Tần|Hội ý|Hai tay cầm chày giã lúa.|Phần trên là chày với hai tay, phần dưới 禾 là lúa. Vùng đất nhiều lúa ấy về sau thống nhất Trung Hoa. 秦始皇 là Tần Thủy Hoàng.|coi luami
 vat|禽||qín|cầm|loài chim|Hình thanh|Cái vợt chụp chim thú.|Hình cổ vẽ cái vợt có cán, nghĩa là bắt được, nay viết 擒. Rồi chỉ chính thứ bắt được: 家禽 là gia cầm.|chim luoi
 mo|勤||qín|cần|siêng năng|Hình thanh|Dồn sức mà làm.|力 là sức, phần trái gợi âm. 勤劳 là cần cù. Lời khuyên cũ: 书山有路勤为径, núi sách có đường, siêng năng là lối.|cay2 nam
-hd|寝|寢|qǐn|tẩm|ngủ; phòng ngủ|Hội ý|Mái nhà, chiếc giường, cây chổi.|宀 là nhà, 爿 là giường, phần còn lại có chổi 帚. Quét dọn xong thì nghỉ. 寝室 là phòng ngủ ký túc xá. 废寝忘食 là quên ăn quên ngủ.|nha(giuong-) choi-
+hd|寝|寢|qǐn|tẩm|ngủ; phòng ngủ|Hội ý|Mái nhà, chiếc giường, cây chổi.|Trong nhà 宀 có cái giường 爿 và cây chổi 帚: phòng quét tước sạch sẽ rồi mới ngả lưng. 寝室 là phòng ngủ ký túc xá. 废寝忘食 là quên ăn quên ngủ.|nha(giuong-) choi-
 mo|清||qīng|thanh|trong; rõ|Hình thanh|Nước trong thấy cả đáy.|氵 là nước, 青 (xanh) gợi âm và màu nước trong. 清楚 là rõ ràng, 清水 là nước trong.|ca/song-
-te|庆|慶|qìng|khánh|mừng|Hội ý|Mang tấm da hươu tới chúc mừng.|Chữ phồn thể 慶 có hươu 鹿, trái tim 心 và bàn chân đi tới. Đem quà quý với tấm lòng là mừng: 庆祝, 国庆节.|huou tim
+te|庆|慶|qìng|khánh|mừng|Hội ý|Mang tặng tấm da hươu có vằn đẹp.|Hình cổ vẽ con hươu có hoa văn trên mình, thứ quà quý ngày xưa. Chữ phồn thể 慶 giữ hươu 鹿, thêm trái tim 心 và bàn chân đi tới: đem quà với tấm lòng là mừng. 庆祝 (chúc mừng), 国庆节 (Quốc khánh).|huou tim
 tn|丘||qiū|khâu|gò, đồi|Tượng hình|Hai mỏm đất nhô lên.|Hình cổ vẽ hai đỉnh nhỏ, còn 山 có ba đỉnh. Khổng Tử tên là 孔丘 vì tương truyền đầu ông lõm như cái gò.|go
 ng|囚||qiú|tù|giam; tù nhân|Hội ý|Người bị nhốt trong bốn bức tường.|囗 là vòng vây, 人 là người. Không cần giải thích thêm. 囚犯 là tù nhân.|tamchieu(namquy-)
 hd|求||qiú|cầu|xin, tìm|Giả tá|Tấm áo lông có tua.|Hình cổ vẽ áo da lông thú, nay viết 裘. Mượn để nói tìm và xin: 要求 (yêu cầu), 求你 (xin bạn đấy).|namquy vuamu
 an|酋||qiú|tù|rượu lâu năm; thủ lĩnh|Hội ý|Hơi rượu bay lên từ vò.|酉 là vò rượu, hai chấm trên là hơi thơm. Người giữ rượu cúng có quyền, nên thành tù trưởng: 酋长.|gio-/binh
 do|区|區|qū|khu|khu vực|Hội ý|Đồ vật cất gọn trong kho.|Chữ phồn thể 區 có ba món đồ 品 đặt trong khung 匚. Chia chỗ mà cất, nên thành khu: 地区, 小区 (khu chung cư).|hop(hopnap-)
 hd|驱|驅|qū|khu|đuổi, thúc|Hình thanh|Thúc ngựa chạy lên trước.|马 là ngựa, 区 gợi âm. 驱赶 là xua đuổi, 驱动 là thúc đẩy (ổ đĩa, driver).|ngua gay
-mo|曲||qū|khúc|cong; bài hát|Tượng hình|Vật uốn cong như thước thợ hay cái giỏ.|Hình cổ vẽ vật đan bị uốn góc. Đọc qū là cong: 弯曲. Đọc qǔ là khúc nhạc lên bổng xuống trầm: 歌曲.|vong
+mo|曲||qū|khúc|cong; bài hát|Tượng hình|Vật uốn cong như thước thợ hay cái giỏ.|Hình cổ vẽ vật bị uốn góc như cây thước thợ hoặc cái giỏ đan. Đọc qū là cong: 弯曲. Đọc qǔ là khúc nhạc lên bổng xuống trầm: 歌曲 (bài hát).|vong
 tn|泉||quán|tuyền|suối|Tượng hình|Nước trào ra từ miệng hang.|Hình cổ vẽ khe đá với dòng nước chảy ra. 温泉 là suối nước nóng, 泉水 là nước suối.|suoi
 vat|犬||quǎn|khuyển|con chó|Tượng hình|Con chó đuôi cong.|Hình cổ vẽ con chó dựng đứng, bụng thon, đuôi cong lên. Dấu chấm nay vốn là cái tai. Văn nói dùng 狗, văn viết dùng 犬: 警犬 (chó nghiệp vụ).|cho
 vat|雀||què|tước|chim sẻ|Hội ý|Con chim nhỏ.|小 là nhỏ, 隹 là chim đuôi ngắn. Ghép lại ra ngay chim sẻ 麻雀, cũng là tên mạt chược ở nhiều vùng. 孔雀 là con công.|chim-
@@ -490,13 +490,13 @@ cx|仁||rén|nhân|lòng nhân|Hội ý|Hai người thương lấy nhau.|亻 l�
 chien|刃||rèn|nhận|lưỡi dao|Chỉ sự|Một chấm chỉ đúng chỗ sắc.|Lấy 刀 thêm một dấu chấm vào lưỡi. Muốn nói phần nào thì chấm vào phần ấy. 刀刃 là lưỡi dao.|dao cham1--
 hd|扔||rēng|nhưng|ném, vứt|Hình thanh|Vung tay ném đi.|扌 là tay, 乃 gợi âm. 扔垃圾 là vứt rác, 扔球 là ném bóng.|tayngang da-
 chien|戎||róng|nhung|binh khí; quân đội|Hội ý|Cây qua đứng cạnh tấm giáp.|戈 là vũ khí tấn công, phần còn lại vốn là 甲 (giáp) hay cái khiên. Đủ công đủ thủ. 戎装 là quân phục.|qua khien
-mo|荣|榮|róng|vinh|vinh quang; tươi tốt|Hình thanh|Cây nở hoa sáng như đuốc.|木 là cây. Phần trên của chữ phồn thể 榮 là hai ngọn lửa, gợi hoa rực rỡ. 光荣 là vinh quang, 繁荣 là phồn vinh.|hoa toa
+mo|荣|榮|róng|vinh|vinh quang; tươi tốt|Hình thanh|Cây nở hoa sáng như đuốc.|木 là cây, phần trên của chữ phồn thể 榮 như hai cành hoa nở sáng rực. Nghĩa gốc là cây cỏ đơm hoa. Từ hoa nở rộ thành vẻ vang: 光荣 (vinh quang), 繁荣 (phồn vinh).|hoa toa
 cx|如||rú|như|như, nếu|Hình thanh|Lời nói và làm theo.|口 là miệng, 女 vừa gợi âm vừa gợi việc nghe lời (nếp nghĩ xưa). Theo đúng như thế nên thành "như": 如果, 不如, 比如.|mieng nuquy
 an|乳||rǔ|nhũ|sữa; cho bú|Hội ý|Người mẹ ôm con cho bú.|Trên trái là bàn tay 爫, dưới là đứa trẻ 子, bên phải là thân mẹ. Giáp cốt văn vẽ rất dịu dàng. 牛乳 là sữa bò.|nuquy be
 hd|入||rù|nhập|vào|Tượng hình|Mũi nhọn cắm vào trong.|Hình cổ như cái mũi nhọn hoặc lối vào hình chóp. 入口 là lối vào, 进入 là đi vào. Khác 人 ở nét phải trùm lên.|nha muiten~
-cx|若||ruò|nhược|nếu; như|Giả tá|Người quỳ, hai tay vuốt mái tóc.|Hình cổ vẽ người quỳ, tóc xõa, đưa hai tay vuốt cho thuận. Nghĩa gốc là thuận theo, mượn cho "nếu": 若是, 倘若.|nuquy co
+cx|若||ruò|nhược|nếu; như|Giả tá|Người quỳ, hai tay vuốt mái tóc.|Hình cổ vẽ người quỳ, hai tay vuốt mái tóc xõa cho xuôi. Nghĩa gốc là thuận theo, nên có chữ 诺 (vâng lời). Mượn cho "nếu" và "giống như": 若是, 倘若, 若无其事 (như không có gì).|nuquy co
 hd|塞||sāi|tắc|nhét, bịt|Hội ý|Hai tay chèn gạch kín lỗ hổng.|宀 là nhà, giữa là những vật xếp chồng và hai tay, dưới 土 là đất. Đọc sāi là nhét (塞车 tắc đường), đọc sài là cửa ải (塞外).|nha(da-) tayngang~
-te|丧|喪|sāng|tang|tang; mất|Hội ý|Tiếng khóc quanh cây dâu.|Hình cổ có cây dâu 桑 gợi âm và nhiều cái miệng khóc. 丧事 là việc tang (sāng), 丧失 là đánh mất (sàng).|khoc mo
+te|丧|喪|sāng|tang|tang; mất|Hội ý|Tiếng khóc quanh cây dâu.|Hình cổ vẽ cây dâu 桑 vừa gợi âm vừa gợi nghĩa: xưa hay dùng gỗ dâu làm bài vị, quanh cây là những cái miệng khóc. 丧事 là việc tang (sāng), 丧失 là đánh mất (sàng).|khoc mo
 hd|扫|掃|sǎo|tảo|quét|Hội ý|Tay cầm cây chổi.|扌 là tay, phần phải 彐 rút từ 帚 là cái chổi. 打扫 là quét dọn, 扫码 là quét mã.|tayngang choi
 ng|嫂||sǎo|tẩu|chị dâu|Hình thanh|Người chị lớn trong nhà.|女 là nữ, 叟 (người già) gợi âm và ý bậc trên. 嫂子 là chị dâu.|nuquy- namdung-
 mo|色||sè|sắc|màu; vẻ mặt|Hội ý|Một người cúi xuống bên một người.|Hình cổ có hai người. Nghĩa gốc là vẻ mặt, rồi thành màu: 颜色, 白色, 脸色 (sắc mặt).|matnguoi cauvong
@@ -508,11 +508,11 @@ troi|晒|曬|shài|sái|phơi nắng|Hình thanh|Nắng hong khô mọi thứ.|�
 hd|删|刪|shān|san|xóa|Hội ý|Lưỡi dao cạo chữ trên thẻ tre.|册 là quyển sách bằng thẻ tre, 刂 là dao. Viết sai thì cạo đi. Ngày nay nút Delete là 删除.|sach dao
 benh|伤|傷|shāng|thương|bị thương|Hình thanh|Vết thương trên mình người.|亻 là người, phần còn lại gợi âm. 受伤 là bị thương, 伤心 là đau lòng.|namquy ten~
 nghe|商||shāng|thương|buôn bán; nhà Thương|Giả tá|Tên một thành, một triều đại.|Hình cổ là tên đất của người Thương. Khi nhà Thương mất, nhiều người đi buôn nên người buôn gọi là 商人. 商店 là cửa hàng.|tien voc
-mo|尚||shàng|thượng|chuộng; còn|Hình thanh|Hơi khói bay lên cao.|Phần trên 八 gợi hơi tỏa ra, 向 gợi âm. Hướng lên cao nên thành coi trọng: 高尚, 时尚 (thời trang).|nha gio
+mo|尚||shàng|thượng|chuộng; còn|Hình thanh|Khói bếp bay lên khỏi cửa sổ.|Phần dưới 向 là ngôi nhà có cửa sổ, hai nét trên cùng là khói bay lên. Hướng lên cao nên thành coi trọng: 高尚 (cao thượng), 时尚 (thời trang).|nha gio
 co|舌||shé|thiệt|cái lưỡi|Tượng hình|Lưỡi thè ra khỏi miệng.|口 là miệng, phần trên là cái lưỡi (hình cổ chẻ đầu như lưỡi rắn). 舌头 là lưỡi. Chữ 话 có 舌 vì nói nhờ lưỡi.|luoi_mieng
 vat|蛇||shé|xà|con rắn|Hình thanh|Con vật dài thè lưỡi.|虫 vốn là hình con rắn, 它 cũng vậy, sau 它 bị mượn thành "nó" nên thêm 虫. 画蛇添足 là vẽ rắn thêm chân.|ran
 do|舍||shè|xá|nhà trọ; bỏ|Tượng hình|Căn lều có cột đỡ.|Hình cổ vẽ mái, cột và nền. Đọc shè là nhà: 宿舍 (ký túc xá). Đọc shě là bỏ, vốn viết 捨: 舍不得 (không nỡ).|lau
-hd|设|設|shè|thiết|bày ra, đặt|Hội ý|Nói lời chỉ dẫn, tay sắp đặt.|讠 là lời nói, 殳 là tay cầm dụng cụ. 设计 là thiết kế, 设备 là thiết bị.|loi bua
+hd|设|設|shè|thiết|bày ra, đặt|Hội ý|Nói lời chỉ dẫn, tay sắp đặt.|讠 là lời nói, 殳 là tay cầm dụng cụ. Có người giải là thắng trận về thì bày đồ lễ ra khấn, nghĩa gốc là bày đặt. 设计 là thiết kế, 设备 là thiết bị.|loi bua
 chien|射||shè|xạ|bắn|Hội ý|Giương cung lắp tên.|Phần trái nay viết 身 nhưng hình cổ là cây cung có mũi tên, bên phải là bàn tay 寸. 射箭 là bắn cung, 发射 là phóng.|cung_ten tayngang~
 tn|涉||shè|thiệp|lội nước|Hội ý|Hai bàn chân ở hai bên dòng nước.|氵 là nước, 步 là hai bước chân. Giáp cốt văn vẽ dòng nước ở giữa, mỗi bên một bàn chân. 涉及 là liên quan đến.|banchan-/song-/banchan-
 tn|申||shēn|thân|trình bày; giờ Thân|Tượng hình|Tia chớp uốn lượn.|Hình cổ chính là tia sét, gốc của 电 và 神. Mượn làm chi thứ chín, ứng với con khỉ. 申请 là xin, nộp đơn.|set khi
@@ -520,18 +520,18 @@ mo|深||shēn|thâm|sâu|Hình thanh|Mò xuống đáy nước sâu.|氵 là nư
 tn|沈||shěn|thẩm|họ Thẩm; chìm|Hội ý|Con bò chìm giữa dòng.|Hình cổ vẽ con bò giữa sông, tức lễ thả vật xuống nước tế thần. Nghĩa chìm nay viết 沉, còn 沈 dùng làm họ và tên thành phố 沈阳.|daubo-/song
 hd|升||shēng|thăng|lên; lít|Tượng hình|Cái gáo múc đầy.|Hình cổ vẽ cái gáo đong với vài giọt rơi. Làm đơn vị là lít. Mượn cho "đi lên": 上升, 升级 (nâng cấp).|muong muiten_len
 cx|声|聲|shēng|thanh|âm thanh|Hội ý|Tai nghe tiếng khánh đá.|Chữ phồn thể 聲 có chiếc khánh treo, tay cầm dùi và cái tai 耳. Một buổi hòa nhạc trong một chữ. 声音, 大声.|nhackhi tai
-te|牲||shēng|sinh|con vật tế|Hình thanh|Con bò còn sống dâng làm lễ.|牛 là bò, 生 (sống) gợi âm và nghĩa. 牲口 là gia súc, 牺牲 là hy sinh.|daubo bantho
+te|牲||shēng|sinh|con vật tế|Hình thanh|Con bò còn sống dâng làm lễ.|Giáp cốt văn vẽ con cừu, về sau đổi thành con bò 牛, 生 (sống) gợi âm. Nghĩa gốc là con vật nuôi để cúng tế. 牲口 là gia súc, 牺牲 là hy sinh.|daubo bantho
 co|省||shěng|tỉnh|tiết kiệm; tỉnh|Hội ý|Mắt nhìn kỹ ngọn cỏ non.|Phần trên vốn là mầm cây, phần dưới là mắt 目. Nhìn kỹ nên thành tự xét (xǐng), rồi bớt đi: 省钱. Đơn vị tỉnh là 省.|mam-/mat
-ng|圣|聖|shèng|thánh|thánh|Hội ý|Người có đôi tai lắng nghe.|Chữ phồn thể 聖 có tai 耳, miệng 口 và người đứng. Nghe nhiều, hiểu rộng là bậc thánh. 圣人. Lễ Giáng sinh là 圣诞节.|tai namdung
+ng|圣|聖|shèng|thánh|thánh|Hội ý|Người có đôi tai lắng nghe.|Chữ phồn thể 聖 có tai 耳, miệng 口 và một người đứng: biết lắng nghe, biết nói đúng thì hiểu lẽ đời. 圣人 là bậc thánh, 圣诞节 là lễ Giáng sinh.|tai namdung
 co|尸||shī|thi|thi thể|Tượng hình|Người ngồi co chân.|Xưa khi cúng tế có người ngồi thay cho tổ tiên, gọi là 尸. Về sau chỉ xác chết: 尸体. Làm bộ thì thường chỉ thân người hay mái nhà.|namquy
 hd|失||shī|thất|mất|Hình thanh|Vật tuột khỏi bàn tay.|Hình tiểu triện có bàn tay 手 và nét trượt ra ngoài. 失去 là mất đi, 失望 là thất vọng, 失眠 là mất ngủ.|tay/muiten_xuong-
-tn|湿|濕|shī|thấp|ướt|Hình thanh|Sợi tơ bị nước làm ướt.|氵 là nước. Phần phải của chữ phồn thể 濕 có tơ phơi dưới mặt trời. 潮湿 là ẩm ướt, 湿巾 là khăn ướt.|khan mua
+tn|湿|濕|shī|thấp|ướt|Hình thanh|Sợi tơ bị nước làm ướt.|氵 là nước. Phần phải của chữ phồn thể 濕 có những sợi tơ: nước ngấm ướt cả tơ. 潮湿 là ẩm ướt, 湿巾 là khăn ướt, 湿淋淋 là ướt sũng.|khan mua
 troi|时|時|shí|thời|giờ, thời gian|Hình thanh|Mặt trời dời từng tấc.|日 là mặt trời, 寸 là tấc: đo bóng nắng mà biết giờ. Chữ phồn thể 時 dùng 寺 gợi âm. 时间, 小时.|matroi thuoc
 mo|实|實|shí|thực|thật; đầy|Hội ý|Trong nhà đầy xâu tiền.|Chữ phồn thể 實 có mái nhà và xâu vỏ ốc 貫. Nhà đầy của là có thực. 真实, 其实, 老实 (thật thà).|nha(voc)
 ng|史||shǐ|sử|lịch sử|Hội ý|Tay cầm vật ghi chép.|Hình cổ có bàn tay cầm một vật, thường hiểu là ống đựng thẻ hay bút. Người chép sử cũng gọi là 史. 历史 là lịch sử.|tay sach
 co|屎||shǐ|thỉ|phân, cứt|Hội ý|Thứ rơi ra phía sau người.|尸 là thân người, 米 (gạo) là thứ đã ăn vào. Ăn gạo rồi thì ra. Người xưa rất thẳng thắn. 眼屎 là ghèn mắt.|namquy hat3
-ng|士||shì|sĩ|kẻ sĩ; chiến sĩ|Tượng hình|Lưỡi rìu dựng, biểu tượng người đàn ông.|Hình cổ thường được hiểu là lưỡi rìu đặt dựng, dấu hiệu của người có thân phận. 士兵 là lính, 博士 là tiến sĩ, 护士 là y tá. Nét trên dài hơn nét dưới, ngược với 土.|rieulon namdung
-troi|世||shì|thế|đời; thế giới|Chỉ sự|Ba chữ mười nối liền là ba mươi năm.|Hình cổ như ba chữ 十 nối nhau, hoặc cành có lá. Ba mươi năm là một đời. 世界, 世纪 (thế kỷ).|cugia namdung be
+ng|士||shì|sĩ|kẻ sĩ; chiến sĩ|Tượng hình|Lưỡi rìu dựng, biểu tượng người đàn ông.|Nguồn gốc còn bàn cãi: có người thấy lưỡi rìu dựng đứng, dấu hiệu của người có thân phận, có người thấy cây mạ cắm trên đất. 士兵 là lính, 博士 là tiến sĩ.|rieulon namdung
+troi|世||shì|thế|đời; thế giới|Chỉ sự|Ba chữ mười nối liền là ba mươi năm.|Hình cổ là ba nhánh có chấm nối liền, tức ba lần mười. Ba mươi năm là một đời người. Từ đó có 世界 (thế giới), 世纪 (thế kỷ).|cugia namdung be
 te|示||shì|thị|bày tỏ|Tượng hình|Bàn thờ đặt đồ cúng.|Nét ngang ngắn trên cùng là lễ vật, phần dưới là bệ thờ. Thần linh tỏ điềm lành dữ ở đó. 表示, 显示. Làm bộ thì viết 礻.|bantho
 co|视|視|shì|thị|nhìn|Hình thanh|Mắt nhìn vào điều hiện ra.|见 là nhìn, 礻 (bày ra) gợi âm. 电视 là tivi, 近视 là cận thị, 重视 là coi trọng.|mat bantho
 cx|誓||shì|thệ|thề|Hình thanh|Bẻ mũi tên mà hứa.|言 là lời nói, 折 (bẻ gãy) gợi âm và cũng gợi cảnh bẻ tên thề. 发誓 là thề, 誓言 là lời thề.|ten loi
@@ -539,30 +539,30 @@ co|手||shǒu|thủ|tay|Tượng hình|Bàn tay xòe năm ngón.|Nét dọc là 
 hd|守||shǒu|thủ|giữ|Hội ý|Bàn tay canh dưới mái nhà.|宀 là nhà, 寸 là bàn tay. Đứng đó mà giữ. 守门员 là thủ môn, 遵守 là tuân thủ.|nha(khien)
 co|首||shǒu|thủ|đầu|Tượng hình|Cái đầu có tóc và mắt.|Hình cổ vẽ đầu với con mắt và mấy sợi tóc. Đứng đầu là 首都 (thủ đô), 首先 (trước tiên). Bài hát, bài thơ đếm bằng 首.|matnguoi
 troi|寿|壽|shòu|thọ|sống lâu|Hình thanh|Cụ già tóc bạc da mồi.|Chữ phồn thể 壽 có phần trên rút từ 老 (già), phần còn lại gợi âm. 长寿 là sống lâu, 寿司 là sushi.|cugia rua
-vat|兽|獸|shòu|thú|thú|Hội ý|Dụng cụ săn và con chó săn.|Chữ phồn thể 獸 có cái ná hai chạc và con chó 犬. Nghĩa gốc là đi săn, rồi chỉ thứ săn được: 野兽.|cho gay
+vat|兽|獸|shòu|thú|thú|Hội ý|Dụng cụ săn và con chó săn.|Chữ phồn thể 獸 có cái chạc săn thú và con chó 犬. Nghĩa gốc là đi săn, về sau chỉ chính con vật bị săn, còn đi săn viết 狩. 野兽 là thú dữ.|cho gay
 do|书|書|shū|thư|sách; viết|Hội ý|Tay cầm bút viết chữ.|Chữ phồn thể 書 có 聿 (tay cầm bút) ở trên. Giản thể lấy từ lối viết thảo. 看书, 书法 (thư pháp), 图书馆.|sachvo but
-ng|叔||shū|thúc|chú|Giả tá|Bàn tay nhặt đậu rơi.|又 là bàn tay, phần trái vẽ cây đậu với mấy hạt rơi. Nghĩa gốc là nhặt. Mượn để gọi chú: 叔叔.|namdung be
-an|熟||shú|thục|chín; quen|Hội ý|Dâng món nấu chín bên ngọn lửa.|灬 là lửa, phần trên vốn là đền thờ và người dâng lễ. Chín rồi thì mềm, gặp mãi thì quen: 熟人, 成熟.|noi/lua-
+ng|叔||shū|thúc|chú|Giả tá|Bàn tay nhặt đậu rơi.|又 là bàn tay, nghĩa gốc là nhặt lấy. Hình cổ nhất có người thấy mũi tên buộc dây với cây cung, có người thấy cây đậu rơi hạt. Mượn để gọi em trai của bố: 叔叔 (chú).|namdung be
+an|熟||shú|thục|chín; quen|Hội ý|Dâng món nấu chín bên ngọn lửa.|Bên trái vốn là ngôi miếu, bên phải là người dâng đồ cúng, sau thêm lửa 灬 ở dưới: đồ cúng đã nấu chín. Gặp mãi thì quen: 熟人, 成熟 (trưởng thành).|noi/lua-
 hd|束||shù|thúc|bó, buộc|Hội ý|Sợi dây quấn quanh bó củi.|木 là cây, vòng ở giữa là dây buộc. 一束花 là một bó hoa, 结束 là kết thúc.|bo_cui
 mo|衰||shuāi|suy|suy yếu|Tượng hình|Tấm áo tơi xơ xác.|Hình cổ vẽ áo tơi bằng cỏ, nay viết 蓑. Mượn cho yếu dần: 衰老 là già yếu, 衰退 là suy thoái.|ao_long cugia
 so|双|雙|shuāng|song|đôi|Hội ý|Hai thứ giống nhau đi thành cặp.|Chữ phồn thể 雙 vẽ bàn tay cầm hai con chim. Giản thể là hai chữ 又, tức hai bàn tay. 一双鞋, 双胞胎 (sinh đôi).|chim chim~
-mo|爽||shuǎng|sảng|sảng khoái|Hội ý|Người có ánh sáng ở hai bên.|大 là người, hai bên là những dấu thoáng sáng. 凉爽 là mát mẻ, 爽快 là thẳng thắn. Khoái chí thì người ta kêu 爽!|dangtay toa
+mo|爽||shuǎng|sảng|sảng khoái|Hội ý|Người có ánh sáng ở hai bên.|大 là người dang tay, hai bên là đống củi cháy sáng. Nghĩa gốc là sáng sủa, rồi thành thoáng đãng: 凉爽 (mát mẻ), 爽快 (thẳng thắn). Khoái chí thì người ta kêu 爽!|dangtay toa
 do|丝|絲|sī|ti|tơ lụa|Tượng hình|Hai cuộn tơ cạnh nhau.|Chữ phồn thể 絲 vẽ hai con tơ xoắn. 丝绸之路 là con đường tơ lụa. Sợi mảnh nào cũng gọi là 丝: 土豆丝.|to to
-ng|司||sī|ty|quản lý; công ty|Hội ý|Miệng ra lệnh, tay chỉ việc.|口 là miệng, phần ngoài vốn như bàn tay hay người xoay lưng với 后. 公司 là công ty, 司机 là tài xế.|thay loi
+ng|司||sī|ty|quản lý; công ty|Hội ý|Người giơ tay lên, há miệng ra lệnh.|Hình cổ vẽ một người đứng nghiêng, tay giơ về phía trước, miệng 口 há to phát lệnh. Nghĩa gốc là trông coi, điều hành: 公司 (công ty), 司机 (tài xế).|thay loi
 mo|私||sī|tư|riêng tư|Hình thanh|Phần lúa giữ cho riêng mình.|禾 là lúa, 厶 vốn là hình khép vòng quanh mình. Đối với 公 là chung. 私人 là tư nhân, 自私 là ích kỷ.|luami hop
-te|死||sǐ|tử|chết|Hội ý|Người cúi bên nắm xương tàn.|歹 là xương vụn, 匕 vốn là một người quỳ viếng. 死亡 là cái chết. Nói quá thì 累死了, mệt chết đi được.|namquy xuong
+te|死||sǐ|tử|chết|Hội ý|Người cúi bên nắm xương tàn.|歹 là xương vụn của người đã khuất, 匕 vốn là một người quỳ viếng bên cạnh. 死亡 là cái chết. Nói quá thì 累死了, mệt chết đi được.|namquy xuong
 te|祀||sì|tự|cúng tế|Hình thanh|Trẻ quỳ trước bàn thờ.|礻 là bàn thờ, 巳 gợi âm và vốn là hình đứa trẻ. 祭祀 là cúng tế.|be bantho
 cay|松||sōng|tùng|cây thông; lỏng|Hình thanh|Loài cây đứng thẳng giữa gió.|木 là cây, 公 gợi âm. Giản thể gộp thêm nghĩa lỏng, xốp (鬆): 松树, 轻松, 放松 (thư giãn).|cay nui
 tn|嵩||sōng|tung|núi Tung; cao|Hội ý|Ngọn núi cao vút.|山 là núi, 高 là cao. Tung Sơn 嵩山 là một trong Ngũ Nhạc, có chùa Thiếu Lâm ở đó.|nui/lau-
 ng|宋||sòng|tống|nhà Tống; họ Tống|Hội ý|Cây gỗ dựng nên ngôi nhà.|宀 là mái, 木 là cây. Vốn là tên đất rồi thành tên nước, tên triều. 宋朝 là nhà Tống.|nha(cay)
 hd|搜||sōu|sưu|lục tìm|Hình thanh|Tay cầm đuốc soi trong nhà.|扌 là tay, 叟 gợi âm và vốn vẽ tay cầm đuốc dưới mái nhà. 搜索 là tìm kiếm, từ bạn gặp mỗi ngày trên mạng.|tayngang den
-troi|夙||sù|túc|sớm tinh mơ|Hội ý|Người quỳ làm việc khi trăng còn treo.|Hình cổ có trăng và người quỳ chìa hai tay. Dậy từ khi chưa sáng. 夙愿 là ước nguyện ấp ủ từ lâu.|namquy mattrang
-mo|素||sù|tố|mộc mạc; chay|Hội ý|Lụa mới dệt còn chưa nhuộm.|糸 là tơ, phần trên là sợi rủ. Lụa trắng trơn nên thành giản dị: 朴素. Ăn chay là 吃素, tố chất là 素质.|to khan
+troi|夙||sù|túc|sớm tinh mơ|Hội ý|Người quỳ làm việc khi trăng còn treo.|Hình cổ có vầng trăng còn trên trời và một người đã quỳ xuống làm lụng: dậy từ khi chưa sáng. Nghĩa gốc là sớm. 夙愿 là ước nguyện ấp ủ từ lâu.|namquy mattrang
+mo|素||sù|tố|mộc mạc; chay|Hội ý|Lụa mới dệt còn chưa nhuộm.|糸 là tơ, hình cổ có hai bàn tay nâng tấm lụa. Lụa mộc chưa nhuộm nên thành giản dị: 朴素. Ăn chay là 吃素, tố chất là 素质.|to khan
 mo|速||sù|tốc|nhanh|Hình thanh|Chân bước gấp như bó tên bay.|辶 là bước đi, 束 gợi âm. 速度 là tốc độ, 高速 là cao tốc, 快速 là nhanh chóng.|chay toa
 hd|宿||sù|túc|nghỉ đêm|Hội ý|Người nằm trên chiếu dưới mái nhà.|宀 là nhà, 亻 là người, 百 vốn là hình chiếc chiếu. 宿舍 là ký túc xá, 住宿 là ở trọ.|nha(ngu-)
 cay|粟||sù|túc|hạt kê|Hội ý|Hạt nhỏ trên bông kê.|米 là hạt, phần trên vốn là chùm hạt rủ. Kê từng là lương thực chính miền bắc. 沧海一粟: một hạt kê giữa biển.|luami hat3
 cay|蒜||suàn|toán|tỏi|Hình thanh|Củ có nhiều tép xếp quanh.|艹 là cây cỏ, phần dưới 祘 gợi âm. 大蒜 là tỏi. Làm bộ không biết là 装蒜, giả làm củ tỏi.|re mam
-troi|岁|歲|suì|tuế|tuổi; năm|Hội ý|Lưỡi rìu gặt xong một mùa.|Hình cổ vẽ cây rìu lớn cùng dấu chân, liên quan tới mùa gặt và tế lễ hằng năm. Mỗi mùa gặt là thêm một tuổi: 几岁, 岁月.|rieulon luami
+troi|岁|歲|suì|tuế|tuổi; năm|Hội ý|Lưỡi rìu gặt xong một mùa.|Hình cổ vẽ cây rìu lớn, trên lưỡi có hai chấm về sau viết thành hai bàn chân. Nghĩa gốc là cắt, gặt. Mỗi mùa gặt là thêm một tuổi: 三岁, 岁月 (năm tháng).|rieulon luami
 ng|孙|孫|sūn|tôn|cháu|Hội ý|Con nối con như sợi tơ dài.|子 là con, chữ phồn thể 孫 có thêm 系 (sợi nối). Con cháu nối mãi. Giản thể là con 子 nhỏ 小, cũng dễ nhớ. 孙子, 孙悟空.|be be-
 tn|所||suǒ|sở|nơi chốn; mà|Hình thanh|Tiếng rìu đẽo gỗ sau cánh cửa.|斤 là rìu, 户 gợi âm. Nghĩa gốc là tiếng chặt cây. Mượn cho "nơi": 厕所, 所以, 所有.|cuamot riu
 do|索||suǒ|tác|dây thừng; tìm|Hội ý|Hai tay bện sợi thành dây.|Phần dưới 糸 là sợi, hình cổ có hai bàn tay đang xoắn. Lần theo dây là tìm: 搜索, 线索 (manh mối).|day hai_tay
@@ -571,15 +571,15 @@ hd|探||tàn|thám|thăm dò|Hình thanh|Thò tay vào hang sâu.|扌 là tay, p
 an|汤|湯|tāng|thang|canh; nước nóng|Hình thanh|Bát canh bốc hơi.|氵 là nước, phần phải gợi âm, có gốc là mặt trời tỏa nắng. Nghĩa gốc là nước nóng. 鸡汤 là canh gà, 喝汤 là húp canh.|gio-/bat
 hd|逃||táo|đào|chạy trốn|Hình thanh|Chân chạy, đầu ngoái lại.|辶 là bước đi, 兆 gợi âm. 逃跑 là bỏ trốn, 逃课 là trốn học.|chay cua
 hd|提||tí|đề|xách; nêu ra|Hình thanh|Tay xách quai túi lên.|扌 là tay, 是 gợi âm. Xách đồ, rồi nêu vấn đề: 提高 (nâng cao), 提问 (đặt câu hỏi).|tui/nam-
-cx|惕||tì|dịch|cảnh giác|Hình thanh|Lòng luôn đề phòng.|忄 là trái tim, 易 gợi âm. Gần như chỉ gặp trong 警惕 là cảnh giác.|tim khien
+cx|惕||tì|dịch|cảnh giác|Hình thanh|Lòng luôn đề phòng.|忄 là trái tim, 易 gợi âm và vốn giống hình con thằn lằn. Sợ bị cắn nên lòng luôn dè chừng. Gần như chỉ gặp trong 警惕 (cảnh giác).|tim khien
 hd|挑||tiāo|khiêu|chọn; gánh; khều|Hình thanh|Đòn gánh trên vai, hai đầu hai thúng.|扌 là tay, 兆 gợi âm. Đọc tiāo là gánh và chọn: 挑选. Đọc tiǎo là khêu lên: 挑战 (thách thức).|canbang namdung
 hd|跳||tiào|khiêu|nhảy|Hình thanh|Chân bật khỏi mặt đất.|足 là chân, 兆 gợi âm. 跳舞 là khiêu vũ, 跳高 là nhảy cao, 心跳 là nhịp tim.|chay muiten_len
-do|亭||tíng|đình|đình nghỉ chân|Hình thanh|Ngôi đình nhỏ bên đường.|Phần trên rút từ 高, vẽ mái nhà cao, 丁 gợi âm. 亭子 là đình hóng mát. Thêm 亻 thành 停: người dừng lại ở đình.|lau duong
+do|亭||tíng|đình|đình nghỉ chân|Hình thanh|Chòi canh cao, nhìn được bốn phía.|Hình cổ giống cái chòi canh có mái, dùng để quan sát quân địch. Nay phần trên rút từ 高 (cao), 丁 gợi âm. 亭子 là đình hóng mát. Thêm 亻 thành 停: người dừng lại ở đình.|lauchong
 so|同||tóng|đồng|cùng, giống|Hội ý|Mọi miệng nói chung một lời.|口 là miệng, phần trên 凡 vốn là vật dùng chung. 同学 là bạn học, 同意 là đồng ý, 相同.|mieng mieng
 ng|童||tóng|đồng|trẻ em|Hình thanh|Đứa trẻ tóc để chỏm.|Hình cổ vẽ người hầu bị phạt, có vật nhọn trên đầu, về sau nghĩa đổi thành trẻ em. 儿童 là nhi đồng, 童话 là truyện cổ tích.|be mam
 cx|偷||tōu|thâu|ăn trộm|Hình thanh|Người lén lút lấy đồ.|亻 là người, 俞 gợi âm. 小偷 là kẻ trộm, 偷偷 là lén lút, 偷懒 là lười trốn việc.|namdung tui
 co|头|頭|tóu|đầu|đầu|Hình thanh|Phần cao nhất của thân người.|Chữ phồn thể 頭 có 頁 vẽ người với cái đầu to, 豆 gợi âm. Giản thể lấy từ lối viết thảo. 头发, 头疼, 石头.|matnguoi
-hd|投||tóu|đầu|ném; bỏ vào|Hội ý|Tay cầm vật phóng đi.|扌 là tay, 殳 là tay cầm binh khí. 投篮 là ném rổ, 投票 là bỏ phiếu, 投资 là đầu tư.|tayngang mau
+hd|投||tóu|đầu|ném; bỏ vào|Hội ý|Tay cầm vật phóng đi.|扌 là tay, 殳 là tay cầm binh khí. Nghĩa xưa nhất là đánh, gõ, nay là ném tới đích: 投篮 (ném rổ), 投票 (bỏ phiếu), 投资 (đầu tư).|tayngang mau
 mo|突||tū|đột|đột ngột|Hội ý|Con chó vọt ra khỏi hang.|穴 là cái hang, 犬 là con chó. Đang yên thì nó lao ra: 突然 (đột nhiên), 突出 (nổi bật).|hang cho
 ng|徒||tú|đồ|học trò; đi bộ|Hình thanh|Bàn chân bước trên mặt đất.|彳 là đường, 走 có bàn chân, 土 gợi âm. Đi bộ là 徒步. Người đi theo thầy là 徒弟.|namdung duong
 tn|土||tǔ|thổ|đất|Tượng hình|Mô đất nhô trên mặt đất.|Hình cổ vẽ một cục đất đặt trên nét ngang là mặt đất. 土地 là đất đai, 土豆 là khoai tây. Quê mùa cũng gọi là 土.|go
@@ -597,7 +597,7 @@ mo|威||wēi|uy|oai|Hội ý|Lưỡi rìu lớn kề bên người phụ nữ.|�
 hd|为|為|wéi|vi|làm; vì|Hội ý|Bàn tay dắt con voi đi làm việc.|Chữ phồn thể 為, xưa vẽ bàn tay dắt vòi voi: vùng Trung Nguyên từng có voi. Đọc wéi là làm: 认为. Đọc wèi là vì: 为什么.|tayngang voi
 do|韦|韋|wéi|vi|da thuộc; họ Vi|Hội ý|Những bàn chân đi quanh bức thành.|Chữ phồn thể 韋 vẽ hai bàn chân ở hai phía một khoảng vây. Nghĩa gốc là đi vòng, nay viết 围. Mượn chỉ da thuộc.|banchan-/hop-/banchan~-
 co|尾||wěi|vĩ|đuôi|Hội ý|Người đeo cái đuôi lông.|尸 là người, 毛 là lông. Người xưa đeo đuôi thú khi múa hóa trang. 尾巴 là đuôi, 结尾 là đoạn kết.|duoi
-hd|委||wěi|ủy|giao cho|Hội ý|Bông lúa rủ mềm bên người con gái.|禾 là lúa, 女 là nữ: dáng mềm, thuận theo. Theo rồi thì gửi gắm: 委托 (ủy thác), 委屈 (ấm ức).|luami nuquy
+hd|委||wěi|ủy|giao cho|Hội ý|Cây lúa héo rũ, cô gái quỳ bên cạnh.|Hình cổ vẽ cây lúa 禾 gục ngọn và người con gái 女 quỳ trước nó. Nghĩa gốc là héo rũ, nay viết 萎. Từ dáng rũ xuống thành thuận theo, gửi gắm: 委托 (ủy thác), 委屈 (ấm ức).|luami nuquy
 chien|卫|衛|wèi|vệ|bảo vệ|Hội ý|Bước chân đi tuần quanh thành.|Chữ phồn thể 衛 có đường 行 và những bàn chân đi quanh. 保卫 là bảo vệ, 卫生 là vệ sinh, 卫星 là vệ tinh.|linh thanh
 cay|未||wèi|vị|chưa|Giả tá|Cây rậm cành, quả chưa chín.|Hình cổ vẽ cây 木 thêm một lớp cành. Mượn cho "chưa": 未来 là tương lai (chưa tới). Cũng là giờ Mùi. Khác 末 ở nét trên ngắn.|cay
 cx|畏||wèi|úy|sợ|Hội ý|Con quỷ cầm gậy đứng đó.|Hình cổ vẽ hình quỷ đầu to tay cầm gậy. Ai thấy mà chẳng sợ. 无畏 là không sợ, 畏惧 là e sợ.|so gay
@@ -617,13 +617,13 @@ ng|吴|吳|wú|ngô|nước Ngô; họ Ngô|Hội ý|Người nghiêng đầu n�
 troi|午||wǔ|ngọ|giờ Ngọ, trưa|Giả tá|Cái chày giã gạo.|Hình cổ vẽ cái chày hoặc cuộn dây. Mượn làm chi thứ bảy, ứng với con ngựa, 11 đến 13 giờ. 中午 là buổi trưa, 下午 là buổi chiều.|matroi ngua
 chien|武||wǔ|võ|võ, quân sự|Hội ý|Bàn chân bước tới dưới cây qua.|止 là bàn chân, 戈 là vũ khí: vác giáo hành quân. Người đời sau lại đọc là "dừng 止 can qua 戈 mới là võ", nghe rất hay. 武术 là võ thuật.|qua banchan
 hd|捂||wǔ|ngộ|bịt, che kín|Hình thanh|Bàn tay úp kín lại.|扌 là tay, 吾 gợi âm. 捂嘴 là bịt miệng, 捂着肚子 là ôm bụng.|matnguoi tay
-cx|勿||wù|vật|đừng|Giả tá|Lưỡi dao vương mấy giọt.|Hình cổ như dao cắt với những giọt bắn ra, hoặc cờ có tua. Mượn cho lời cấm: 请勿吸烟 là xin đừng hút thuốc.|cheo
-tn|雾|霧|wù|vụ|sương mù|Hình thanh|Hơi nước giăng mờ lối.|雨 là mưa, 务 gợi âm. 大雾 là sương dày, 雾霾 là khói bụi mù.|suong nui
+cx|勿||wù|vật|đừng|Giả tá|Lưỡi dao vương mấy giọt.|Hình cổ có người thấy dây cung đang rung, có người thấy lưỡi dao cắt với những mảnh bắn ra. Mượn âm cho lời cấm: 请勿吸烟 là xin đừng hút thuốc.|cheo
+tn|雾|霧|wù|vụ|sương mù|Hình thanh|Hơi nước giăng mờ lối.|雨 là mưa, 务 gợi âm. Giáp cốt văn vẽ trời mù phía trên con chim: chim kêu mà không thấy đâu. 大雾 là sương dày, 雾霾 là khói bụi mù.|suong nui
 troi|昔||xī|tích|xưa kia|Hội ý|Những ngày nước lũ mênh mông.|Hình cổ có mặt trời 日 và những làn nước. Thường hiểu là nhớ về thời hồng thủy. 往昔 là thuở trước, 今昔 là xưa và nay.|matroi-/song-
 hd|析||xī|tích|chẻ; phân tích|Hội ý|Rìu bổ đôi thân gỗ.|木 là cây, 斤 là rìu. Chẻ nhỏ ra mới thấy bên trong: 分析 là phân tích.|cay riu
 ng|奚||xī|hề|người hầu; họ Hề|Hội ý|Bàn tay nắm sợi dây buộc người.|Hình cổ có tay, dây và một người. Dấu vết của tù binh bị bắt làm nô lệ. 奚落 là chế giễu.|day namquy
 cx|嬉||xī|hi|vui đùa|Hình thanh|Cô bé cười đùa bên tiếng trống.|女 là nữ, 喜 (vui) gợi âm và nghĩa. 嬉戏 là nô đùa, 嬉皮笑脸 là cười cợt nhăn nhở.|nuquy trong
-tn|熏||xūn|huân|xông khói|Hội ý|Khói từ bếp ám đen túi hương.|Phần dưới là lửa 灬, phía trên là khói bốc qua vật chứa. 烟熏 là hun khói, 熏香 là đốt hương.|(gio- gio-)/lua-
+tn|熹||xī|hi|sáng, nắng sớm|Hội ý, hình thanh|Lửa nhỏ hơ khô mặt trống.|Trên là cái trống 喜, vừa gợi âm vừa gợi nghĩa, dưới là lửa 灬. Trống bọc da xong phải hơ lửa nhỏ cho khô căng, nghĩa gốc là hơ nóng. Ánh lửa ấm thành ánh nắng sớm: 晨熹. Hay gặp trong tên người, như nhà Nho 朱熹 (Chu Hi).|trong/lua-
 chien|袭|襲|xí|tập|đánh úp; nối theo|Hình thanh|Khoác lớp áo nữa lên người.|衣 là áo, 龙 gợi âm. Nghĩa gốc là áo mặc chồng, sau thành đánh bất ngờ: 袭击, 空袭 là không kích.|rong-/ao-
 hd|洗||xǐ|tẩy|rửa|Hình thanh|Nước chảy qua bàn chân.|氵 là nước, 先 vốn vẽ bàn chân, gợi âm. Nghĩa gốc là rửa chân. 洗手 là rửa tay, 洗澡 là tắm.|banchan-/song-
 so|系||xì|hệ|nối, buộc; hệ|Hội ý|Bàn tay cầm mấy cuộn tơ.|Phần trên là bàn tay, phần dưới 糸 là tơ. Nối nhau thành hệ: 关系, 联系, 系统. Thắt (dây giày) thì đọc jì.|tay-/(to- to-)
@@ -632,9 +632,9 @@ vat|虾|蝦|xiā|hà|con tôm|Hình thanh|Con vật lưng cong nhiều chân.|�
 benh|瞎||xiā|hạt|mù; bừa|Hình thanh|Mắt có mà không thấy.|目 là mắt, 害 gợi âm. Không nhìn mà làm là làm bừa: 瞎说 là nói bừa, 瞎猜 là đoán mò.|cheo-/mat
 troi|夏||xià|hạ|mùa hè|Tượng hình|Người đứng dưới nắng gắt.|Hình cổ vẽ một người to lớn có đầu, tay, chân, có dạng kèm mặt trời. Hè làm lộ cả tay chân. 夏天 là mùa hè. Cũng là tên triều Hạ.|matroi dangtay
 an|鲜|鮮|xiān|tiên|tươi ngon|Hội ý|Cá với cừu, hai vị ngon nhất.|鱼 là cá, 羊 là cừu. Món nào cũng phải tươi mới ngon. 新鲜 là tươi, 海鲜 là hải sản.|ca daucuu
-mo|闲|閑|xián|nhàn|rảnh rỗi|Hội ý|Thanh gỗ chắn cửa, chẳng ai vào.|门 là cửa, 木 là gỗ. Cửa đã cài thì không có khách, tha hồ rảnh. 休闲 là thư giãn, 闲聊 là tán gẫu.|cua(cay-)
-an|咸||xián|hàm|mặn; đều|Giả tá|Cây rìu trận và cái miệng.|Hình cổ có vũ khí 戌 và 口, nghĩa gốc là "đều, hết". Giản thể mượn cho vị mặn (vốn viết 鹹). 太咸了 là mặn quá.|rieulon mieng
-mo|显|顯|xiǎn|hiển|lộ rõ|Hội ý|Sợi tơ hiện ra dưới nắng.|日 là mặt trời. Chữ phồn thể 顯 có tơ dưới nắng và cái đầu 頁 đang nhìn. 明显 là rõ ràng, 显示 là hiển thị.|matroi-/(to- to-)
+mo|闲|閑|xián|nhàn|rảnh rỗi|Hội ý|Cổng có thanh gỗ chắn, ngựa ở bên trong.|门 là cửa, 木 là thanh gỗ chắn ngang. Nghĩa gốc là chuồng ngựa. Ngựa vào chuồng thì được nghỉ, nên hợp với nghĩa rảnh rỗi: 休闲 (thư giãn), 闲聊 (tán gẫu).|cua(cay-)
+an|咸||xián|hàm|mặn; đều|Giả tá|Vung rìu lớn đập vỡ cái vò.|Hình cổ có cây rìu 戌 và 口, có người giải 口 là cái vò, có người giải là đầu người. Nghĩa gốc là "đều, hết". Giản thể mượn cho vị mặn (vốn viết 鹹): 太咸了 là mặn quá.|rieulon binh-
+mo|显|顯|xiǎn|hiển|lộ rõ|Hội ý|Phơi tơ dưới nắng, từng sợi hiện rõ.|日 là mặt trời. Chữ phồn thể 顯 có những sợi tơ dưới nắng, bên cạnh là người ngó nhìn 頁. Dưới nắng thì sợi nào cũng thấy: 明显 (rõ ràng), 显示 (hiển thị).|matroi-/(to- to-)
 hd|限||xiàn|hạn|giới hạn|Hình thanh|Bức tường đất chặn trước mắt.|阝 là sườn đất, 艮 vốn vẽ con mắt nhìn lại, gợi âm. Nhìn tới đó là hết. 限制 là hạn chế, 无限 là vô hạn.|mat da
 hd|陷||xiàn|hãm|sụp, rơi vào|Hội ý|Người rơi xuống hố.|阝 là đất, bên phải là người 人 rơi vào hố 臼. 陷阱 là cạm bẫy, 缺陷 là khiếm khuyết.|namdung-/gieng-
 te|献|獻|xiàn|hiến|dâng|Hình thanh|Dâng con vật trong đỉnh cúng.|犬 là con chó làm lễ vật, phần trái của chữ phồn thể 獻 có đồ nấu. 贡献 là cống hiến, 文献 là tài liệu.|dinh cho
@@ -654,8 +654,8 @@ mo|辛||xīn|tân|cay; vất vả|Tượng hình|Lưỡi dao dùng để xăm m�
 cx|信||xìn|tín|tin; thư|Hội ý|Lời của người đáng để tin.|亻 là người, 言 là lời nói. Nói phải giữ lời. 相信 là tin, 信用卡 là thẻ tín dụng, 写信 là viết thư, 微信 là WeChat.|namdung loi
 mo|兴|興|xīng|hưng|hưng thịnh; hứng thú|Hội ý|Bốn bàn tay cùng nhấc vật nặng lên.|Chữ phồn thể 興 vẽ các bàn tay cùng nâng: dậy nào! Đọc xīng là dấy lên (兴奋), đọc xìng là hứng: 高兴, 兴趣.|hopnap/(hai_tay-)
 tn|星||xīng|tinh|ngôi sao|Hình thanh|Những đốm sáng sinh ra trên trời đêm.|日 vốn là hình ngôi sao, 生 gợi âm. 星星 là ngôi sao, 星期 là tuần, 明星 là ngôi sao nổi tiếng.|sao
-an|腥||xīng|tinh|tanh|Hình thanh|Mùi thịt sống, cá tươi.|月 là thịt, 星 gợi âm. 鱼腥味 là mùi tanh của cá.|ca thit
-chien|刑||xíng|hình|hình phạt|Hình thanh|Lưỡi dao của luật.|刂 là dao, phần trái gợi âm (vốn là 井). 刑法 là luật hình sự, 死刑 là án tử hình.|dao xich
+an|腥||xīng|tinh|tanh|Hình thanh|Mũi ghé vào con cá, mùi xộc lên.|Giáp cốt văn vẽ cái mũi 自 ở trên con cá 鱼. Nay viết 月 (thịt) với 星 gợi âm. 鱼腥味 là mùi tanh của cá.|mui/ca
+chien|刑||xíng|hình|hình phạt|Hình thanh|Người bị nhốt trong khung gỗ.|Hình cổ vẽ một người nằm trong khung chữ 井, chân tay không cựa được. Về sau khung viết lệch đi, thêm con dao 刂. 刑法 là luật hình sự, 死刑 là án tử hình.|gieng(namdung-)
 cx|幸||xìng|hạnh|may mắn|Giả tá|Hình cái cùm tay, nay lại là "may".|Hình cổ của phần này là cái cùm. Tiểu triện lại có dạng khác mang ý "thoát chết yểu". Thoát được cùm thì đúng là may: 幸福, 幸运.|xich dangtay
 mo|凶||xiōng|hung|dữ|Chỉ sự|Cái hố có dấu X nguy hiểm.|凵 là cái hố, dấu chéo là chỗ hiểm hay vật nhọn dưới đáy. 凶手 là hung thủ, 很凶 là dữ dằn.|gieng(cheo-)
 cx|羞||xiū|tu|xấu hổ|Hội ý|Tay dâng con cừu.|羊 là cừu, phần dưới 丑 vốn là bàn tay. Nghĩa gốc là dâng món ngon. Mượn cho e thẹn: 害羞 là xấu hổ.|daucuu-/tay-
@@ -663,9 +663,9 @@ mo|秀||xiù|tú|đẹp; trổ bông|Hội ý|Bông lúa trổ đòng.|禾 là l
 co|须|須|xū|tu|râu; phải|Tượng hình|Mấy sợi râu trên khuôn mặt.|页 là khuôn mặt, 彡 là sợi râu. 胡须 là râu. Mượn cho "phải": 必须.|cugia
 hd|需||xū|nhu|cần|Hội ý|Người đứng chờ mưa tạnh.|雨 là mưa, phần dưới vốn là hình người 大 (nay viết 而). Kẹt mưa nên phải đợi, phải cần. 需要 là cần, 需求 là nhu cầu.|mua/namdung-
 cx|许|許|xǔ|hứa|cho phép; có lẽ|Hình thanh|Nghe lời rồi gật đầu.|讠 là lời nói, 午 gợi âm. 允许 là cho phép, 许愿 là ước nguyện, 也许 là có lẽ.|namdung loi namdung~
-vat|畜||chù|súc|gia súc|Hội ý|Con vật được giữ lại nuôi.|Phần trên là sợi dây buộc, phần dưới 田 là ruộng, chuồng. Đọc chù là gia súc: 牲畜. Đọc xù là chăn nuôi: 畜牧.|day daubo ruong-
+vat|畜||chù|súc|gia súc|Hội ý|Tơ cất trên, thóc dưới ruộng, để dành.|Phần trên là bó tơ, phần dưới 田 là ruộng: của làm ra trong năm đem cất trữ, nay viết 蓄. Đọc xù là chăn nuôi: 畜牧. Đọc chù là gia súc: 牲畜.|day daubo ruong-
 cx|宣||xuān|tuyên|công bố|Hình thanh|Lời vua truyền từ cung điện rộng.|宀 là cung điện, 亘 gợi âm và vốn là đường xoáy lan ra. 宣布 là tuyên bố, 宣传 là tuyên truyền.|nha(vuamu) loi
-cx|悬|懸|xuán|huyền|treo; lo lắng|Hình thanh|Lòng như treo lơ lửng.|心 là trái tim, 县 (vốn là vật treo ngược) gợi âm và nghĩa. 悬挂 là treo, 悬念 là hồi hộp chờ kết cục.|day/tim-
+cx|悬|懸|xuán|huyền|treo; lo lắng|Hình thanh|Đầu treo trên cây, sợi dây đung đưa.|Hình cổ vẽ một cái cây, bên cạnh là sợi dây treo thủ cấp, tức 县 ngày nay. Về sau thêm trái tim 心 vì lòng cũng thấp thỏm theo. 悬挂 là treo, 悬念 là hồi hộp chờ kết cục.|day/tim-
 hd|旋||xuán|toàn|xoay|Hội ý|Lá cờ phất, bước chân quay vòng.|Phần ngoài là lá cờ, phần trong là bàn chân. Theo cờ mà xoay: 旋转 là xoay tròn, 凯旋 là thắng trận trở về.|cophuong vong
 do|穴||xué|huyệt|hang; huyệt|Tượng hình|Cửa hang có hai vách.|Hình cổ vẽ nhà đào vào đất. Người xưa ở hang. 洞穴 là hang động, 穴位 là huyệt châm cứu. Làm bộ có trong 空, 穿, 窗.|hang
 tn|雪||xuě|tuyết|tuyết|Hình thanh|Mưa đông lại, tay hứng được.|雨 là mưa, phần dưới 彐 là bàn tay (xưa là cái chổi hay lông vũ). Mưa mà cầm được trên tay thì là tuyết. 下雪, 滑雪 (trượt tuyết).|tuyet
@@ -673,27 +673,27 @@ co|血||xuè|huyết|máu|Chỉ sự|Giọt máu trong bát cúng.|皿 là cái 
 hd|巡||xún|tuần|đi tuần|Hình thanh|Đi quanh như dòng nước chảy.|辶 là bước đi, 巛 là dòng sông, gợi âm và ý vòng quanh. 巡逻 là tuần tra, 巡演 là lưu diễn.|linh song
 troi|旬||xún|tuần|mười ngày|Chỉ sự|Một vòng cong khép lại mười ngày.|Hình cổ là đường cuộn, thêm 日 cho rõ nghĩa ngày. Một tháng ba tuần: 上旬, 中旬, 下旬. Đừng nhầm với 星期 bảy ngày.|vong matroi
 cx|讯|訊|xùn|tấn|hỏi; tin tức|Hội ý|Hỏi cung người bị trói tay.|Hình cổ có cái miệng và người quỳ hai tay bị trói. 审讯 là thẩm vấn, 通讯 là thông tin liên lạc.|loi namquy
-mo|迅||xùn|tấn|nhanh|Hình thanh|Bay vút như chim lao.|辶 là bước đi, 卂 gợi âm và vẽ cánh chim bay nhanh. 迅速 là nhanh chóng. 鲁迅 là bút danh nhà văn Lỗ Tấn.|chim gio
+mo|迅||xùn|tấn|nhanh|Hình thanh|Bay vút như chim lao.|辶 là bước đi, 卂 gợi âm và vẽ cánh chim bay vụt. 迅速 là nhanh chóng. 鲁迅 là bút danh nhà văn Lỗ Tấn.|chim gio
 vat|鸭|鴨|yā|áp|con vịt|Hình thanh|Con chim kêu cạp cạp.|鸟 là chim, 甲 gợi âm, nghe cũng giống tiếng vịt. 北京烤鸭 là vịt quay Bắc Kinh.|vit
 co|牙||yá|nha|răng|Tượng hình|Hai chiếc răng cắn khớp nhau.|Hình cổ vẽ răng hàm trên dưới móc vào nhau. 牙齿 là răng, 刷牙 là đánh răng, 牙膏 là kem đánh răng.|rang1
 tn|涯||yá|nhai|bờ, bến|Hình thanh|Nơi mặt nước gặp vách đá.|氵 là nước, 厓 (vách đá) gợi âm và nghĩa. 天涯 là chân trời, 生涯 là sự nghiệp cả đời.|da song
 so|亚|亞|yà|á|thứ hai; châu Á|Tượng hình|Mặt bằng khu mộ hình chữ thập.|Hình cổ như bản vẽ của ngôi mộ lớn có bốn lối. Mượn cho "đứng nhì": 亚军 là á quân. 亚洲 là châu Á.|chieu mo
-tn|烟||yān|yên|khói; thuốc lá|Hình thanh|Từ lửa mà bay ra.|火 là lửa, 因 gợi âm. Không có lửa sao có khói. 抽烟 là hút thuốc, 烟花 là pháo hoa.|gio-/lua-
+tn|烟||yān|yên|khói; thuốc lá|Hình thanh|Tay giữ bếp lửa, khói len ra cửa sổ.|Hình cổ có bàn tay giữ lửa trong nhà, khói bay ra theo cửa sổ. Nay viết 火 (lửa) với 因 gợi âm. Không có lửa sao có khói. 抽烟 là hút thuốc, 烟花 là pháo hoa.|gio-/cuaso
 tn|炎||yán|viêm|nóng; viêm|Hội ý|Lửa chồng lên lửa.|Hai chữ 火. Trời nóng là 炎热. Cơ thể nóng đỏ lên là 发炎 (viêm), 肺炎 là viêm phổi. Người Hoa tự gọi 炎黄子孙.|lua-/lua-
 co|颜|顏|yán|nhan|mặt; màu|Hình thanh|Vầng trán của khuôn mặt.|页 là đầu mặt, phần trái gợi âm. Nghĩa gốc là khoảng giữa hai mày. 颜色 là màu sắc, 容颜 là dung nhan.|matnguoi
 tn|衍||yǎn|diễn|lan ra; sinh sôi|Hội ý|Dòng nước chảy tràn khắp ngả.|Giữa là nước 氵, hai bên là 行 (con đường). Nước đi thành đường. 繁衍 là sinh sôi, 敷衍 là làm qua loa.|duong song
 vat|燕||yàn|yến|chim én|Tượng hình|Con én xòe cánh, đuôi xẻ đôi.|Đầu ở trên, hai cánh hai bên, bốn chấm dưới là đuôi (không phải lửa). 燕子 là chim én. Đọc Yān là tên cũ của vùng Bắc Kinh.|chim gio
-troi|央||yāng|ương|chính giữa|Hội ý|Người đứng ngay giữa khung cửa.|大 là người, nét ngang trên là đòn hay gông trên cổ. Người ở chính giữa: 中央 là trung ương. 央求 là nài xin.|cua(namdung-)
+troi|央||yāng|ương|chính giữa|Hội ý|Người gánh củi, đứng giữa hai đầu đòn.|大 là người, nét ngang trên vai có người giải là đòn gánh với hai bó củi hai đầu, có người giải là cái gông. Người luôn ở chính giữa: 中央 là trung ương. 央求 là nài xin.|bo_cui- namdung bo_cui-
 benh|殃||yāng|ương|tai họa|Hình thanh|Điều xấu kéo tới.|歹 là xương tàn, gợi điều dữ, 央 gợi âm. 遭殃 là gặp họa.|xuong lua
-hd|扬|揚|yáng|dương|giơ lên; bay|Hình thanh|Tay đưa vật lên đón nắng.|扌 là tay, phần phải vốn là mặt trời tỏa sáng, gợi âm. 表扬 là khen ngợi, 飘扬 là bay phấp phới.|cophuong gio
+hd|扬|揚|yáng|dương|giơ lên; bay|Hình thanh|Tay đưa vật lên đón nắng.|扌 là tay, phần phải vẽ mặt trời đã lên trên bệ cao, vừa gợi âm vừa gợi ý đưa lên. 表扬 là khen ngợi, 飘扬 là bay phấp phới, 扬名 là nổi danh.|cophuong gio
 hd|养|養|yǎng|dưỡng|nuôi|Hội ý|Cầm roi chăn đàn cừu.|Chữ phồn thể 養 có 羊 (cừu) và 食 (ăn); giáp cốt văn vẽ tay cầm roi lùa cừu. 养狗 là nuôi chó, 营养 là dinh dưỡng.|daucuu tayngang~
 te|夭||yāo|yểu|chết trẻ|Tượng hình|Người vung tay, đầu nghiêng.|Hình cổ vẽ người đang chạy hay múa, đầu ngả. Cây non mơn mởn cũng gọi là 夭夭. 夭折 là chết yểu.|chay mam-
-cx|谣|謠|yáo|dao|ca dao; lời đồn|Hình thanh|Câu hát truyền miệng.|讠 là lời nói, phần phải gợi âm. 歌谣 là ca dao, 谣言 là tin đồn. Hát hay đồn thì đều lan từ miệng này sang miệng khác.|mieng loi
+cx|谣|謠|yáo|dao|ca dao; lời đồn|Hình thanh|Câu hát truyền miệng.|讠 là lời nói, phần phải gợi âm. Kim văn có hình con cáo cạnh lời nói: lời của cáo thì không tin được. 谣言 là tin đồn, 歌谣 là ca dao, đều lan từ miệng này sang miệng khác.|mieng loi
 hd|舀||yǎo|yểu|múc|Hội ý|Bàn tay thò vào cối.|Trên là bàn tay 爫, dưới là cái cối 臼. 舀水 là múc nước, 舀汤 là múc canh.|muong/coi-
 benh|药|藥|yào|dược|thuốc|Hình thanh|Cây cỏ chữa cho người khỏe lại.|艹 là cây cỏ, vì thuốc xưa phần lớn là thảo dược. Chữ phồn thể 藥 có 樂 (vui) gợi âm: khỏi bệnh là vui. 吃药, 药店.|co coi
 hd|要||yào|yếu|muốn, cần|Tượng hình|Người chống hai tay lên eo.|Hình cổ vẽ người phụ nữ với hai tay đặt ở eo, nay viết 腰. Mượn cho "cần, muốn": 我要, 重要, 需要.|nuquy hai_tay
 cx|也||yě|dã|cũng|Giả tá|Chữ mượn làm trợ từ.|Hình cổ còn tranh luận: cái vòi rửa tay, con rắn, hay cái miệng có hơi. Nay chỉ nghĩa "cũng": 我也是 (tôi cũng vậy), 也许.|binh
-do|冶||yě|dã|luyện kim|Hình thanh|Kim loại chảy ra như băng tan.|冫 là băng, 台 gợi âm. Nung kim loại cho tan như băng. 冶炼 là luyện kim, 陶冶 là hun đúc tâm hồn.|noi/lua-
+do|冶||yě|dã|luyện kim|Hình thanh|Kim loại chảy trong lửa, rèn thành dao.|Kim văn vẽ hai thỏi kim loại, ngọn lửa và con dao: nung chảy rồi đúc. Hai thỏi về sau viết thành 冫, phần phải gợi âm. 冶炼 là luyện kim, 陶冶 là hun đúc tâm hồn.|(vang/lua-) dao
 tn|野||yě|dã|đồng hoang; hoang dã|Hình thanh|Vùng đất xa ngoài làng.|里 là làng, 予 gợi âm. Chữ xưa 埜 vẽ rừng 林 trên đất 土. 野生 là hoang dã, 野餐 là đi picnic.|(cay- cay-)/ruong-
 nghe|业|業|yè|nghiệp|nghề nghiệp|Tượng hình|Cái giá treo chuông.|Chữ phồn thể 業 vẽ tấm gỗ có răng để treo nhạc khí. 作业 là bài tập, 毕业 là tốt nghiệp, 工业 là công nghiệp.|nhackhi nhackhi
 cay|叶|葉|yè|diệp|lá|Tượng hình|Chiếc lá trên cành.|Chữ phồn thể 葉 vẽ cây có lá ở ngọn, thêm 艹. Giản thể mượn 叶. 树叶 là lá cây, 茶叶 là lá trà.|la
@@ -705,10 +705,10 @@ mo|宜||yí|nghi|thích hợp|Hội ý|Miếng thịt đặt trên thớt.|Hình
 hd|遗|遺|yí|di|để lại, rơi mất|Hình thanh|Vật quý rơi lại trên đường.|辶 là đi, 贵 (quý) gợi âm và nghĩa. 遗憾 là tiếc nuối, 遗产 là di sản, 遗失 là đánh rơi.|namdung voc-
 cx|疑||yí|nghi|ngờ|Hội ý|Người chống gậy ngó nghiêng, không biết rẽ đâu.|Hình cổ vẽ người đứng giữa đường, ngoảnh đầu do dự. 怀疑 là nghi ngờ, 疑问 là câu hỏi.|cugia ngatu
 te|彝||yí|di|đồ tế; người Di|Hội ý|Hai tay dâng con gà trói.|Hình cổ vẽ hai tay nâng con gà để cúng. Sau chỉ đồ đồng tế lễ. 彝族 là dân tộc Di (Lô Lô).|ga/hai_tay-
-mo|义|義|yì|nghĩa|lẽ phải; ý nghĩa|Hội ý|Dáng uy nghi, đội mũ lông cừu cầm vũ khí.|Chữ phồn thể 義 có 羊 (cừu, điều tốt đẹp) và 我 (vũ khí). 意义 là ý nghĩa, 正义 là chính nghĩa.|daucuu-/qua-
+mo|义|義|yì|nghĩa|lẽ phải; ý nghĩa|Hội ý|Đầu dê treo trên cây giáo, nghiêm trang.|Chữ phồn thể 義 có 羊 (đầu dê) đặt trên 我, vốn là thứ vũ khí có răng. Nghi trượng ấy tỏ vẻ uy nghiêm, nghĩa gốc là uy nghi, nay viết 仪. Sau thành lẽ phải: 正义 (chính nghĩa), 意义 (ý nghĩa).|daucuu-/qua-
 cay|艺|藝|yì|nghệ|nghề, nghệ thuật|Hình thanh|Người quỳ trồng cái cây non.|艹 là cây cỏ, 乙 gợi âm. Giáp cốt văn vẽ người hai tay cầm cây con: trồng trọt là nghề đầu tiên. 艺术, 手艺.|namquy mam
 co|亦||yì|diệc|cũng|Chỉ sự|Hai chấm chỉ vào hai bên nách.|Hình cổ là người 大 với hai chấm dưới cánh tay, nghĩa gốc là nách, nay viết 腋. Mượn cho "cũng" trong văn viết.|dangtay
-mo|异|異|yì|dị|khác lạ|Tượng hình|Người đeo mặt nạ, giơ hai tay.|Chữ phồn thể 異 vẽ người đội vật kỳ lạ trên đầu. Khác thường: 异常, 奇异, 异国 (nước lạ).|so/dangtay-
+mo|异|異|yì|dị|khác lạ|Tượng hình|Người đeo mặt nạ quỷ, giơ hai tay.|Chữ phồn thể 異 vẽ một người có đủ tay chân, trên đầu là chiếc mặt nạ kỳ quái, chắc là lúc làm lễ. Trông khác hẳn người thường: 异常 (khác thường), 奇异, 异国 (nước lạ).|so/dangtay-
 do|邑||yì|ấp|thành ấp|Hội ý|Người quỳ dưới bức thành.|囗 là tường thành, dưới là người. Nơi có người ở. Đứng bên phải chữ khác thì viết 阝: 都, 郊, 邦.|thanh/namquy-
 mo|易||yì|dịch|dễ; thay đổi|Giả tá|Rót từ chén này sang chén kia.|Hình cổ xưa nhất vẽ đồ đựng đang rót, sau rút gọn. Có thuyết khác cho là con thằn lằn đổi màu. 容易 là dễ, 交易 là giao dịch.|chen giot3 chen
 mo|益||yì|ích|có ích; thêm|Hội ý|Nước đầy tràn miệng chậu.|Phần trên là nước nằm ngang, dưới là chậu 皿. Nghĩa gốc là tràn, nay viết 溢. Thêm vào nên có lợi: 利益, 有益.|song-/bat
@@ -716,7 +716,7 @@ mo|逸||yì|dật|thoát; nhàn nhã|Hội ý|Con thỏ vụt chạy mất.|兔 
 ng|裔||yì|duệ|con cháu đời sau|Hội ý|Tà áo dài buông phía sau.|衣 là áo. Phần đuôi áo kéo dài như đời sau nối đời trước. 后裔 là hậu duệ, 华裔 là người gốc Hoa.|ao be
 vat|翼||yì|dực|cánh|Hình thanh|Đôi cánh dang rộng.|羽 là lông cánh, 异 gợi âm. 机翼 là cánh máy bay, 小心翼翼 là hết sức cẩn thận.|canh
 tn|阴|陰|yīn|âm|râm; âm|Hình thanh|Mặt núi khuất nắng.|阝 là sườn núi, 月 là trăng. Chữ phồn thể 陰 có mây 云. 阴天 là trời râm, 阴阳 là âm dương.|nui may
-ng|殷||yīn|ân|dồi dào; nhà Ân|Hội ý|Tay cầm dụng cụ chạm vào thân người.|Phần trái là thân người, 殳 là tay cầm vật, có thuyết cho là chữa bệnh. Kinh đô cuối của nhà Thương tên là 殷, nơi đào được giáp cốt.|mairua thanh
+ng|殷||yīn|ân|dồi dào; nhà Ân|Hội ý|Tay cầm dụng cụ chạm vào thân người.|Trái là thân người, phải 殳 là tay cầm vật: có người giải là bị đánh, có người giải là chữa bệnh. Kinh đô cuối của nhà Thương tên là 殷, nơi tìm thấy giáp cốt văn. 殷勤 là ân cần.|mairua thanh
 nghe|银|銀|yín|ngân|bạc|Hình thanh|Kim loại trắng đứng sau vàng.|钅 là kim loại, 艮 gợi âm. 银色 là màu bạc, 银行 là ngân hàng, nơi cất bạc.|vang tien
 hd|引||yǐn|dẫn|kéo; dẫn|Chỉ sự|Kéo dây cho cung căng ra.|弓 là cung, nét dọc chỉ dây đang được kéo. Kéo về phía mình: 吸引 là thu hút, 引导 là dẫn dắt.|cung muiten~
 an|饮|飲|yǐn|ẩm|uống|Hội ý|Người cúi, thè lưỡi vào vò rượu.|Hình cổ vẽ người cúi trên vò rượu 酉, lưỡi thè ra. Nay là 饣 và 欠 (há miệng). 饮料 là đồ uống.|binh namquy~
@@ -726,12 +726,12 @@ ng|婴|嬰|yīng|anh|em bé|Hội ý|Cô bé đeo chuỗi vỏ ốc trên cổ.|
 cay|樱|櫻|yīng|anh|anh đào|Hình thanh|Cây hoa nở như chuỗi ngọc.|木 là cây, 婴 gợi âm. 樱花 là hoa anh đào, 樱桃 là quả cherry.|cay hoa
 vat|鹰|鷹|yīng|ưng|chim ưng|Hình thanh|Con chim oai dũng trên cao.|鸟 là chim, phần trên gợi âm. 老鹰 là đại bàng, diều hâu, 猫头鹰 là con cú (chim ưng đầu mèo).|chim nui
 hd|拥|擁|yōng|ủng|ôm; ủng hộ|Hình thanh|Dang tay ôm trọn vào lòng.|扌 là tay, 用 gợi âm. 拥抱 là ôm, 拥挤 là chen chúc, 拥有 là có được.|dangtay tim
-mo|庸||yōng|dung|tầm thường|Hình thanh|Dùng mãi nên thành xoàng.|Hình cổ có 庚 và 用 (dùng). Nghĩa gốc là dùng, sau thành bình thường: 平庸 là tầm thường, 中庸 là đạo trung dung.|nhackhi gay
+mo|庸||yōng|dung|tầm thường|Hình thanh|Dùng mãi nên thành xoàng.|Hình cổ có người thấy tường thành với hai lầu canh đối nhau, nghĩa gốc là bức tường thành, nay viết 墉. Về sau mượn cho nghĩa dùng, rồi thành bình thường: 平庸 (tầm thường), 中庸 (đạo trung dung).|nhackhi gay
 mo|雍||yōng|ung|hòa thuận|Hội ý|Chim đậu yên bên cung có nước bao quanh.|隹 là chim, hình cổ có nước và cung điện. Cảnh yên ả nên thành hòa mục. 雍容 là ung dung, sang trọng.|chim nha song-
 troi|永||yǒng|vĩnh|mãi mãi|Tượng hình|Dòng sông dài chảy không dứt.|Hình cổ vẽ dòng nước có nhánh, hay người bơi trong sông, nay viết 泳. Chữ này có đủ tám nét cơ bản nên dùng để tập viết. 永远.|song
 mo|勇||yǒng|dũng|dũng cảm|Hình thanh|Sức mạnh dâng lên tràn đầy.|力 là sức, 甬 gợi âm. 勇敢 là dũng cảm, 勇气 là lòng can đảm.|namdung kiem
-hd|用||yòng|dụng|dùng|Tượng hình|Cái thùng có đai.|Hình cổ thường được hiểu là cái thùng gỗ, vật dùng hằng ngày. 用手机 là dùng điện thoại, 不用 là không cần, 有用 là có ích.|ro
-cx|忧|憂|yōu|ưu|lo buồn|Hình thanh|Trái tim nặng trĩu.|忄 là trái tim, 尤 gợi âm. 忧愁 là ưu sầu, 担忧 là lo lắng, 忧郁 là u uất.|matnguoi tim
+hd|用||yòng|dụng|dùng|Tượng hình|Cái thùng có đai.|Nguồn gốc còn bàn cãi: có người thấy quả chuông có quai treo, có người thấy cái thùng gỗ. Đều là vật đem ra dùng: 用手机 (dùng điện thoại), 不用 (không cần), 有用 (có ích).|ro
+cx|忧|憂|yōu|ưu|lo buồn|Hình thanh|Trái tim nặng trĩu.|Hình cổ vẽ một người đưa tay ôm đầu, dáng đang lo nghĩ. Nay viết 忄 (trái tim) với 尤 gợi âm. 忧愁 là ưu sầu, 担忧 là lo lắng, 忧郁 là u uất.|matnguoi tim
 mo|幽||yōu|u|tối, yên tĩnh|Hội ý|Hai sợi tơ mảnh trong ánh lửa mờ.|Phần dưới xưa là lửa 火, sau viết lẫn thành 山. Tơ nhỏ phải soi đèn mới thấy. 幽静 là thanh vắng, 幽默 là hài hước (phiên âm).|(to- to-)/lua-
 mo|尤||yóu|vưu|đặc biệt; oán trách|Chỉ sự|Bàn tay có vết thương.|Hình cổ là bàn tay thêm một vạch, thường hiểu là chỗ vướng, chỗ lỗi. Khác lạ nên thành nổi bật: 尤其 là đặc biệt là.|tay cham1--
 hd|游||yóu|du|bơi; đi chơi|Hình thanh|Đứa trẻ cầm cờ, dải cờ bay như nước.|Hình cổ là đứa trẻ dưới lá cờ, thêm 氵 thành dòng nước. 游泳 là bơi, 旅游 là du lịch, 游戏 là trò chơi.|cophuong be nuoc-
@@ -745,7 +745,7 @@ do|宇||yǔ|vũ|mái hiên; vũ trụ|Hình thanh|Mái nhà che cả trời đ�
 vat|羽||yǔ|vũ|lông vũ|Tượng hình|Hai chiếc lông cánh.|Chữ vẽ đôi lông chim song song. 羽毛 là lông vũ, 羽毛球 là cầu lông, 羽绒服 là áo lông vũ.|long1 long1
 nghe|玉||yù|ngọc|ngọc|Tượng hình|Ba miếng ngọc xâu trên sợi dây.|Hình cổ là ba nét ngang (ngọc) và nét dọc (dây). Thêm dấu chấm để khỏi lẫn với 王. Làm bộ thì bỏ chấm: 玩, 珠, 球. 玉米 là ngô.|ngoc
 hd|聿||yù|duật|cây bút|Hội ý|Bàn tay cầm bút lông.|Chữ cổ của "bút". Thêm tre 竹 thành 筆 (笔). Còn thấy trong 書 (viết), 畫 (vẽ), 律 (luật).|but tay
-mo|郁||yù|úc|u uất; ngào ngạt|Hình thanh|Rừng rậm che kín ánh trời.|阝 là đất ấp, 有 gợi âm. Giản thể gộp thêm 鬱 (rậm rạp, u uất). 忧郁 là buồn rầu, 浓郁 là đậm đà.|(cay- cay-)/namquy-
+mo|郁||yù|úc|u uất; ngào ngạt|Hình thanh|Rừng rậm che kín ánh trời.|阝 là đất ấp, 有 gợi âm. Giản thể gộp thêm chữ 鬱, hình cổ vẽ người trong rừng cây rậm bị người khác giẫm lên, nên có nghĩa bức bối. 忧郁 là buồn rầu, 浓郁 là đậm đà.|(cay- cay-)/namquy-
 chien|狱|獄|yù|ngục|nhà tù|Hội ý|Hai con chó canh, ở giữa là lời cãi.|Hai bên 犭 và 犬 là hai con chó, giữa là 讠 (lời nói). Kiện cáo rồi giam giữ. 监狱 là nhà tù, 地狱 là địa ngục.|cho tamchieu(namquy-) cho~
 hd|浴||yù|dục|tắm|Hình thanh|Người đứng trong bồn, nước rơi quanh.|氵 là nước, 谷 gợi âm; giáp cốt văn vẽ hẳn người trong chậu tắm. 浴室 là phòng tắm, 沐浴 là tắm gội.|mua/namquy-/bat-
 do|寓||yù|ngụ|ở; ngụ ý|Hình thanh|Nơi trú chân dưới mái nhà.|宀 là nhà, 禺 gợi âm. 公寓 là căn hộ. Ý gửi trong câu chuyện là 寓言 (ngụ ngôn).|nha(khi)
@@ -777,7 +777,7 @@ te|葬||zàng|táng|chôn cất|Hội ý|Người mất nằm giữa cỏ.|Trên
 troi|早||zǎo|tảo|sớm|Hội ý|Mặt trời vừa lên khỏi ngọn cỏ.|日 là mặt trời, phần dưới như cọng cỏ hay cái chuông. 早上 là buổi sáng, 早安 là chào buổi sáng.|matroi/co-
 cay|枣|棗|zǎo|táo|quả táo tàu|Hội ý|Cây đầy gai.|Chữ phồn thể 棗 chồng hai chữ 朿 (gai): cây táo vừa cao vừa nhiều gai. 红枣 là táo đỏ, hay tặng cô dâu vì đồng âm với "sớm" 早.|caytrai mam-
 hd|澡||zǎo|tảo|tắm|Hình thanh|Nước dội lên người.|氵 là nước, phần phải gợi âm. Chữ xưa là rửa tay, nay là tắm: 洗澡, 澡堂 là nhà tắm.|mua/be-
-hd|造||zào|tạo|làm ra|Hình thanh|Dựng nên từ hai bàn tay.|辶 là bước tới, 告 gợi âm. 制造 là chế tạo, 造句 là đặt câu, 人造 là nhân tạo.|bua nha
+hd|造||zào|tạo|làm ra|Hình thanh|Trong xưởng, con thuyền đang được đóng.|Kim văn vẽ con thuyền 舟 nằm dưới mái nhà, bên cạnh là 告 gợi âm. Nghĩa gốc là đóng thuyền, sau rộng ra thành làm ra: 制造 (chế tạo), 造句 (đặt câu), 人造 (nhân tạo).|nha(thuyen)
 mo|噪||zào|táo|ồn|Hình thanh|Bầy chim kêu ríu rít trên cây.|口 là miệng. Phần phải là ba cái miệng 品 trên cây 木: chim kêu loạn cả cây. 噪音 là tiếng ồn.|(chim- loi-)/cay-
 hd|则|則|zé|tắc|quy tắc; thì|Hội ý|Dao khắc luật lên đỉnh đồng.|贝 ở đây vốn là cái đỉnh 鼎, 刂 là dao. Luật khắc trên đỉnh thì ai cũng phải theo: 规则, 原则, 否则 (nếu không thì).|dinh dao
 cx|责|責|zé|trách|trách nhiệm|Hình thanh|Món nợ phải đòi, phải trả.|贝 là tiền của, phần trên vốn là 朿 gợi âm. Nghĩa gốc là đòi nợ. 责任 là trách nhiệm, 负责 là phụ trách.|tien namquy
@@ -787,31 +787,31 @@ mo|乍||zhà|sạ|đột nhiên; mới|Giả tá|Đường may vá trên áo.|H�
 do|宅||zhái|trạch|nhà ở|Hình thanh|Nơi gửi thân dưới mái nhà.|宀 là mái nhà, 乇 gợi âm. 住宅 là nhà ở. Người chỉ thích ở nhà là 宅男, 宅女.|nha
 te|占||zhān|chiêm|bói; chiếm|Hội ý|Miệng đọc điều vết nứt báo.|卜 là vết nứt trên mai rùa, 口 là miệng nói lời đoán. Đọc zhān là bói: 占卜. Đọc zhàn là chiếm: 占领.|mairua loi
 chien|斩|斬|zhǎn|trảm|chém|Hội ý|Rìu và cỗ xe hành hình.|车 là xe, 斤 là rìu. Hình phạt dữ thời xưa. 斩断 là chặt đứt, 快刀斩乱麻 là dao sắc chặt gai rối, làm gọn một nhát.|xe riu
-cx|章||zhāng|chương|chương; con dấu|Hội ý|Khúc nhạc trọn một đoạn.|Thuyết văn giải là 音 (nhạc) và 十 (trọn số): hết mười là xong một chương. Hình cổ thì vẽ dao khắc hoa văn. 文章, 印章.|nhackhi dau_an
+cx|章||zhāng|chương|chương; con dấu|Hội ý|Khúc nhạc trọn một đoạn.|Kim văn có con dao khắc 辛 với phần dưới như vết khắc. Có người giải là khắc hoa văn, có người giải là phép tắc răn điều sai. Thuyết văn lại tách thành 音 (nhạc) và 十: hết một đoạn nhạc. 文章 là bài văn, 第一章 là chương một.|nhackhi dau_an
 nghe|账|賬|zhàng|trướng|sổ sách, nợ|Hình thanh|Ghi từng khoản tiền ra vào.|贝 là tiền, 长 gợi âm. 账号 là tài khoản, 结账 là tính tiền, 算账 là tính sổ.|sachvo tien
 cx|召||zhào|triệu|gọi đến|Hình thanh|Cất tiếng gọi người lại.|口 là miệng, 刀 gợi âm (hình cổ có dạng vẽ thìa và vò rượu). 召开 là triệu tập, 号召 là kêu gọi.|loi~ namquy~
 te|兆||zhào|triệu|điềm; triệu (số)|Tượng hình|Những vết nứt trên mai rùa.|Hình vẽ các đường nứt sau khi hơ lửa. Nhìn đó đoán chuyện sắp tới: 预兆 là điềm báo. Số thì 兆 là một triệu (mega).|mairua lua
 hd|折||zhé|chiết|bẻ gãy; gấp|Hội ý|Rìu chặt cây gãy làm đôi.|Phần trái nay là 扌 nhưng hình cổ là cái cây đứt hai khúc, bên phải 斤 là rìu. 打折 là giảm giá, 折纸 là gấp giấy.|re riu
 mo|哲||zhé|triết|thông thái|Hình thanh|Lời nói sáng suốt.|口 là miệng, 折 gợi âm. Chữ xưa có trái tim 心 ở dưới: nghĩ sáng rồi mới nói. 哲学 là triết học.|cugia sachvo-
-ng|者||zhě|giả|người (làm gì)|Giả tá|Chữ mượn để chỉ "kẻ, người".|Hình cổ có lẽ vẽ nồi nấu hay củi cháy, gốc của 煮 (nấu). Mượn làm hậu tố chỉ người: 记者 là nhà báo, 读者 là độc giả.|namdung noi
+ng|者||zhě|giả|người (làm gì)|Giả tá|Chữ mượn để chỉ "kẻ, người".|Hình cổ còn bàn cãi: có người thấy cái cây trĩu quả, có người thấy nồi đang nấu trên củi, gốc của 煮. Mượn làm hậu tố chỉ người: 记者 là nhà báo, 读者 là độc giả.|namdung noi
 te|贞|貞|zhēn|trinh|trung trinh; bói|Hội ý|Dùng đỉnh mà hỏi quẻ.|Trên là 卜 (bói), dưới vốn là cái đỉnh 鼎. Chữ này xuất hiện dày đặc trên giáp cốt vì nghĩa là "hỏi quẻ". Sau là lòng chung thủy: 坚贞.|mairua-/dinh-
 nghe|珍||zhēn|trân|quý báu|Hình thanh|Viên ngọc hiếm.|王 là ngọc, phần phải gợi âm. 珍珠 là ngọc trai (và trân châu trong trà sữa), 珍惜 là trân trọng.|ngoc voc
-mo|真||zhēn|chân|thật|Giả tá|Nguồn gốc còn mờ, nghĩa thì rất rõ.|Kim văn có hình cái thìa và cái đỉnh, có lẽ là món ngon thật sự. 真的 là thật đấy, 认真 là nghiêm túc, 真好 là tốt thật.|dinh muong
+mo|真||zhēn|chân|thật|Giả tá|Nguồn gốc còn mờ, nghĩa thì rất rõ.|Kim văn có hình cái thìa và cái đỉnh nấu, nguồn gốc chưa rõ, có thuyết cho nghĩa gốc là quý hiếm, nay viết 珍. Đồ quý thì phải là đồ thật: 真的 là thật đấy, 认真 là nghiêm túc.|dinh muong
 hd|振||zhèn|chấn|rung; phấn chấn|Hình thanh|Tay lay cho động đậy.|扌 là tay, 辰 gợi âm. 振动 là rung, 振奋 là phấn chấn. Khác 震 là rung vì sấm, vì động đất.|nam nhackhi
 tn|震||zhèn|chấn|rung chuyển|Hình thanh|Sấm nổ làm rung đất trời.|雨 là mưa giông, 辰 gợi âm. 地震 là động đất, 震惊 là chấn động.|set/nui-
 hd|争|爭|zhēng|tranh|giành|Hội ý|Hai bàn tay kéo một vật.|Chữ phồn thể 爭 có tay ở trên, tay ở dưới, giữa là vật bị giằng. 竞争, 争论 (tranh luận), 战争.|hai_tay
-cx|之||zhī|chi|của; nó|Giả tá|Bàn chân bước đi khỏi vạch.|Hình cổ có bàn chân 止 trên vạch xuất phát, nghĩa là "đi tới". Mượn làm trợ từ của văn cổ: 之前, 之后, 三分之一.|banchan muiten
+cx|之||zhī|chi|của; nó|Giả tá|Bàn chân rời vạch, lên đường.|Hình cổ có bàn chân 止 trên vạch xuất phát, nghĩa là đi tới. Thuyết văn thì thấy mầm cây trồi lên khỏi đất. Nay làm trợ từ của văn cổ: 之前, 之后, 三分之一 (một phần ba).|banchan muiten
 hd|支||zhī|chi|chống đỡ; cành|Hội ý|Tay cầm cành tre.|Hình tiểu triện vẽ bàn tay 又 cầm nửa cành tre. Nhánh cây nay viết 枝. 支持 là ủng hộ. Bút đếm bằng 支.|tre tay
 hd|织|織|zhī|chức|dệt|Hình thanh|Sợi ngang sợi dọc trên khung.|纟 là tơ, phần phải gợi âm. 织布 là dệt vải, 组织 là tổ chức. Ả Chức là 织女.|khung_det
 hd|执|執|zhí|chấp|cầm, giữ|Hội ý|Người quỳ hai tay trong cùm.|Chữ phồn thể 執 có cái cùm 幸 và người chìa tay. Nghĩa gốc là bắt giữ. 执行 là thi hành, 执着 là kiên trì theo đuổi.|namquy xich-
 mo|直||zhí|trực|thẳng|Chỉ sự|Đường nhìn thẳng từ con mắt.|Hình cổ là mắt 目 với một nét thẳng phía trên: ngắm cho thẳng. 直接 là trực tiếp, 一直 là suốt, 直播 là livestream.|mat muiten
 hd|止||zhǐ|chỉ|dừng|Tượng hình|Dấu bàn chân.|Hình cổ vẽ bàn chân với ngón. Chân đứng yên là dừng: 停止, 禁止 (cấm). Có mặt trong mọi chữ về bước đi: 步, 走, 正.|banchan
 cx|志||zhì|chí|ý chí|Hình thanh|Điều lòng mình hướng tới.|心 là trái tim, phần trên vốn là 之 (đi tới), nay viết 士. Lòng đi về đâu là chí ở đó. 志愿者 là tình nguyện viên, 杂志 là tạp chí.|tim muiten_len
-mo|智||zhì|trí|trí tuệ|Hình thanh|Biết rồi nói ra sáng như mặt trời.|知 là biết, gợi âm và nghĩa, 日 ở dưới vốn là miệng nói. 智慧 là trí tuệ, 智能手机 là điện thoại thông minh.|sachvo matroi-
-hd|置||zhì|trí|đặt, để|Hình thanh|Đặt cái lưới cho ngay.|罒 là lưới, 直 (thẳng) gợi âm. 位置 là vị trí, 设置 là cài đặt, 布置 là bày biện.|luoi ban
+mo|智||zhì|trí|trí tuệ|Hình thanh|Biết rồi nói ra sáng như mặt trời.|知 (biết) gợi âm và nghĩa, có mũi tên 矢 và cái miệng 口: biết thì nói trúng như tên bắn. Phần dưới 日 vốn cũng là miệng. 智慧 là trí tuệ, 智能手机 là điện thoại thông minh.|sachvo matroi-
+hd|置||zhì|trí|đặt, để|Hình thanh|Lưới mở thẳng ra, người được thả.|罒 là lưới, 直 (thẳng) gợi âm. Thuyết văn giải là người mắc lưới mà ngay thẳng thì được tha. Nghĩa gốc là thả ra, sau thành đặt xuống: 位置 (vị trí), 设置 (cài đặt), 布置 (bày biện).|luoi ban
 cx|忠||zhōng|trung|trung thành|Hình thanh|Lòng đặt ở chính giữa, không nghiêng.|心 là trái tim, 中 (giữa) gợi âm và nghĩa. 忠诚 là trung thành, 忠告 là lời khuyên thật lòng.|namquy tim
 do|钟|鐘|zhōng|chung|chuông; giờ|Hình thanh|Kim loại đúc rỗng, gõ vang.|钅 là kim loại, 中 gợi âm. Chuông báo giờ nên 三点钟 là ba giờ, 分钟 là phút, 闹钟 là đồng hồ báo thức.|nhackhi
-mo|重||zhòng|trọng|nặng; quan trọng|Hình thanh|Người đeo cái túi to trên lưng.|Hình cổ vẽ người với cái bao 東, gợi âm và nghĩa. Đọc zhòng là nặng: 重要. Đọc chóng là lặp lại: 重新.|namquy bo_cui-
+mo|重||zhòng|trọng|nặng; quan trọng|Hình thanh|Lưng cõng bao hàng to hơn người.|Hình cổ vẽ một người với cái bao 東 trên lưng, 東 cũng gợi âm. Đọc zhòng là nặng: 重要 (quan trọng). Đọc chóng là lặp lại: 重新 (làm lại).|namquy bo_cui-
 so|周||zhōu|chu|vòng quanh; tuần|Tượng hình|Thửa ruộng trồng kín.|Hình cổ vẽ ruộng chia ô có chấm là cây mầm. Kín khắp nên thành "vòng quanh": 周围. Một tuần: 周末, 下周. Cũng là nhà Chu.|ruong mam
 an|粥||zhōu|chúc|cháo|Hội ý|Gạo nấu, hơi bay cong hai bên.|Giữa là gạo 米, hai bên 弓 là hơi nước chứ không phải cung. 喝粥 là ăn cháo (người Trung nói "uống").|noi hat3
 do|帚||zhǒu|chửu|cái chổi|Tượng hình|Cây chổi dựng ngược.|Hình cổ vẽ chổi bện từ cành cây. 扫帚 là cái chổi. Nằm trong 扫 (quét), 妇 (phụ nữ).|choi
@@ -821,7 +821,7 @@ mo|朱||zhū|chu|đỏ son|Chỉ sự|Đánh dấu vào giữa thân cây có l�
 hd|逐||zhú|trục|đuổi; dần dần|Hội ý|Bàn chân đuổi theo con heo rừng.|豕 là con heo, 辶 là chạy. Cảnh săn bắn. 追逐 là rượt đuổi, 逐渐 là dần dần.|heo chay~
 ng|主||zhǔ|chủ|chủ; chính|Tượng hình|Ngọn lửa trên cây đèn.|Dấu chấm trên là ngọn lửa, bên dưới là chân đèn, nay viết 炷. Lửa ở giữa nhà nên thành trung tâm: 主人, 主要, 主意.|den
 hd|助||zhù|trợ|giúp|Hình thanh|Góp thêm sức cho người.|力 là sức, 且 gợi âm. 帮助 là giúp đỡ, 助手 là trợ thủ, 自助餐 là tiệc tự chọn.|namdung hai_tay
-nghe|贮|貯|zhù|trữ|cất giữ|Hội ý|Vỏ ốc quý nằm trong hộp.|贝 là của cải, phần phải vốn là cái tủ đựng. Hình cổ vẽ vỏ ốc trong hộp. 贮存 là cất trữ.|hop(voc)
+nghe|贮|貯|zhù|trữ|cất giữ|Hội ý|Vỏ ốc quý nằm trong hộp.|Hình cổ vẽ vỏ ốc quý 贝 nằm trong cái hòm: tiền của đem cất đi. Nay hòm viết thành phần bên phải, cũng gợi âm. 贮存 là cất trữ.|hop(voc)
 do|铸|鑄|zhù|chú|đúc|Hình thanh|Rót đồng chảy vào khuôn.|钅 là kim loại, 寿 gợi âm. Hình cổ vẽ hai tay cầm nồi rót xuống khuôn trên lửa. 铸造 là đúc.|noi/lua- dinh-
 hd|抓||zhuā|trảo|tóm, bắt|Hình thanh|Những ngón tay quặp lại.|扌 là tay, 爪 (móng vuốt) gợi âm và nghĩa. 抓住 là nắm chặt, 抓紧时间 là tranh thủ.|nam chuot
 co|爪||zhuǎ|trảo|móng vuốt|Tượng hình|Bàn tay úp xuống, ngón quặp.|Hình cổ vẽ bàn tay úp. Nằm trên đầu chữ khác thì viết 爫: 采, 爱, 受. 爪子 là móng vuốt con vật.|banchan tay
@@ -830,13 +830,13 @@ hd|妆|妝|zhuāng|trang|trang điểm|Hình thanh|Cô gái ngồi soi gương.|
 mo|壮|壯|zhuàng|tráng|khỏe mạnh|Hình thanh|Chàng trai vạm vỡ.|士 là người đàn ông, 丬 gợi âm. 强壮 là cường tráng, 壮观 là hùng vĩ. 壮族 là dân tộc Choang.|dangtay
 vat|隹||zhuī|chuy|chim đuôi ngắn|Tượng hình|Con chim có đầu, cánh và chân.|Hình cổ vẽ con chim nhìn nghiêng. Ít dùng một mình nhưng có trong 雀, 集, 雁, 难. Đừng nhầm với 佳 (tốt).|chim
 hd|追||zhuī|truy|đuổi theo|Hình thanh|Quân lính đuổi theo dấu chân.|辶 là bước đi, 𠂤 chỉ quân đội. 追 vốn là đuổi người, 逐 là đuổi thú. 追求 là theo đuổi, 追星 là đu idol.|chay linh
-mo|卓||zhuó|trác|nổi bật|Hội ý|Cao hơn hẳn xung quanh.|Trên là hình người, dưới như 早. Đứng cao mà thấy rõ. 卓越 là xuất sắc. Android là 安卓, cũng viết chữ này.|namdung-/nui
+mo|卓||zhuó|trác|nổi bật|Hội ý|Đứa trẻ đội dấu hiệu cao trên đầu.|Kim văn có người thấy đứa trẻ, trên đầu là một vật đánh dấu nhô cao. Cao hơn hẳn nên thành nổi trội: 卓越 là xuất sắc. Android tiếng Trung là 安卓, cũng viết chữ này.|namdung-/nui
 tn|浊|濁|zhuó|trọc|đục|Hình thanh|Nước lẫn bùn không thấy đáy.|氵 là nước, phần phải gợi âm. 浑浊 là đục ngầu. Trái với 清 là trong.|suong song
 cx|兹|茲|zī|tư|này; đây|Giả tá|Hai cuộn tơ cạnh nhau.|Hình cổ vẽ hai con tơ, mượn cho "cái này" trong văn viết trang trọng. 兹有 là "nay có", mở đầu nhiều giấy giới thiệu.|to- to-
 mo|姿||zī|tư|dáng vẻ|Hình thanh|Dáng người con gái.|女 là nữ, 次 gợi âm. 姿势 là tư thế, 舞姿 là dáng múa.|muanhay
 nghe|资|資|zī|tư|tiền vốn, của cải|Hình thanh|Tiền để dành làm việc.|贝 là tiền, 次 gợi âm. 工资 là lương, 投资 là đầu tư, 资料 là tài liệu.|tien tui
 tn|滋||zī|tư|nuôi dưỡng; sinh ra|Hình thanh|Nước tưới cho cây lớn.|氵 là nước, 兹 gợi âm và ý sinh sôi. 滋味 là mùi vị, 滋润 là tươi nhuận.|mua/mam-
-mo|仔||zǐ|tử|nhỏ; kỹ lưỡng|Hội ý|Người cõng đứa bé trên lưng.|亻 là người, 子 là trẻ. 仔细 là cẩn thận tỉ mỉ. Đọc zǎi là con non, và 牛仔裤 là quần bò.|namdung be-
+mo|仔||zǐ|tử|nhỏ; kỹ lưỡng|Hội ý|Mẹ ngồi bên đứa con mới sinh.|Hình cổ có người lớn bên cạnh đứa trẻ 子: con còn bé bỏng. Đọc zǎi là con non, và 牛仔裤 là quần bò. Đọc zǐ trong 仔细 là cẩn thận, tỉ mỉ như chăm trẻ.|namdung be-
 do|字||zì|tự|chữ|Hội ý|Đứa trẻ sinh ra dưới mái nhà.|宀 là nhà, 子 là con. Nghĩa gốc là sinh con. Chữ này ghép với chữ kia đẻ ra chữ mới, nên gọi là 字: 汉字, 名字.|nha(be)
 te|宗||zōng|tông|tổ tông|Hội ý|Bàn thờ đặt trong nhà.|宀 là nhà, 示 là bàn thờ. Nơi cúng ông bà. 祖宗 là tổ tiên, 宗教 là tôn giáo.|nha(bantho)
 co|踪|蹤|zōng|tung|dấu vết|Hình thanh|Dấu chân để lại trên đường.|足 là chân, 宗 gợi âm. 跟踪 là theo dõi, 失踪 là mất tích.|banchan-/banchan~-
@@ -844,6 +844,6 @@ ng|卒||zú|tốt|lính; xong|Chỉ sự|Tấm áo có đánh dấu.|Hình cổ 
 ng|族||zú|tộc|họ, dân tộc|Hội ý|Mũi tên tụ dưới lá cờ.|Phần ngoài là cờ, bên trong 矢 là mũi tên. Người cùng họ cùng chiến đấu dưới một lá cờ. 家族, 民族.|cophuong ten
 hd|组|組|zǔ|tổ|nhóm; ghép lại|Hình thanh|Nhiều sợi bện thành một dải.|纟 là sợi, 且 gợi âm. 小组 là nhóm nhỏ, 组成 là hợp thành, 组织 là tổ chức.|(to- to- to-)
 te|祖||zǔ|tổ|ông bà, tổ tiên|Hình thanh|Bài vị đặt trên bàn thờ.|礻 là bàn thờ, 且 vốn là hình bài vị, gợi âm và nghĩa. 祖父 là ông nội, 祖国 là tổ quốc.|than bantho
-chien|罪||zuì|tội|tội|Hội ý|Lưới pháp luật chụp lấy điều sai.|罒 là lưới, 非 là điều trái. Chữ xưa viết 辠, Tần Thủy Hoàng thấy giống chữ 皇 nên cho đổi. 犯罪 là phạm tội.|luoi/namquy-
+chien|罪||zuì|tội|tội|Hội ý|Lưới pháp luật chụp lấy điều sai.|罒 là lưới, 非 là điều trái. Chữ xưa viết 辠, có cái mũi 自 và con dao 辛 vì tội nhân bị xẻo mũi. Tần Thủy Hoàng thấy nó giống chữ 皇 nên cho đổi. 犯罪 là phạm tội.|luoi/namquy-
 te|尊||zūn|tôn|tôn kính|Hội ý|Hai tay dâng vò rượu.|酋 là vò rượu, 寸 là bàn tay. Dâng rượu cho người mình kính trọng. 尊重 là tôn trọng, 尊敬 là tôn kính.|binh-/hai_tay-
-troi|左||zuǒ|tả|trái|Hội ý|Bàn tay trái cầm dụng cụ.|Nét trên là bàn tay trái, 工 là dụng cụ: tay trái giữ thước cho tay phải làm. 左边 là bên trái, 左右 là khoảng chừng.|tay~ thuoc
+troi|左||zuǒ|tả|trái|Hội ý|Bàn tay trái cầm dụng cụ.|Nét trên là bàn tay trái, 工 là dụng cụ. Nghĩa gốc là giúp đỡ, nay viết 佐: tay trái giữ thước cho tay phải làm. 左边 là bên trái, 左右 là khoảng chừng.|tay~ thuoc

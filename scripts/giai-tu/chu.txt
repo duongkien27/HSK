@@ -22,7 +22,7 @@
 步||bù|bộ|bước chân|Hội ý|Hai dấu chân, một trước một sau.|Nửa trên là 止, vốn là hình bàn chân. Nửa dưới là bàn chân còn lại bị lật ngược nên trông khác đi. Chân trái rồi chân phải: đó là một bước.
 走||zǒu|tẩu|đi; (xưa) chạy|Hội ý|Người vung tay chạy, bên dưới là bàn chân.|Giáp cốt văn chỉ vẽ một người vung tay chạy. Về sau người ta thêm bàn chân 止 ở dưới. Ngày xưa 走 nghĩa là "chạy", tiếng Hán Việt "tẩu" còn giữ nghĩa ấy (tẩu thoát), nay tiếng Trung dùng 跑 cho "chạy" và 走 cho "đi bộ".
 休||xiū|hưu|nghỉ|Hội ý|Người dựa gốc cây nghỉ mệt.|Ghép người 亻 với cây 木. Đi đường hay làm đồng mệt thì tìm bóng cây ngồi nghỉ, hình ảnh này từ giáp cốt văn tới nay hầu như không đổi.
-立||lì|lập|đứng; dựng nên|Chỉ sự|Một người đứng vững trên mặt đất.|Phần trên là người dang tay 大, nét ngang dưới cùng là mặt đất. Từ "đứng" nghĩa mở rộng thành "dựng lên", "thành lập".
+立||lì|lập|đứng; dựng nên|Chỉ sự|Một người đứng vững trên mặt đất.|Người dang chân 大 đứng vững, nét ngang dưới cùng là mặt đất. Từ "đứng" nghĩa mở rộng thành "dựng lên, lập nên": 立场 (lập trường), 成立 (thành lập).
 见|見|jiàn|kiến|nhìn thấy, gặp|Hội ý|Người có con mắt mở thật to.|Chữ cổ vẽ một người mà phần đầu là một con mắt lớn, để nhấn vào việc nhìn thấy. Chữ phồn thể 見 còn thấy rõ 目 ở trên. 看 là hành động nhìn, còn 见 là kết quả: đã thấy.
 北||běi|bắc|phía bắc|Hội ý, giả tá|Hai người đứng quay lưng vào nhau.|Nghĩa gốc là "lưng", "quay lưng lại". Nhà cổ thường quay mặt về nam đón nắng, lưng ở phía bắc, nên chữ được dùng cho hướng bắc. Nghĩa "lưng" chuyển sang chữ 背, trong đó vẫn có 北.
 # Thiên nhiên
@@ -67,13 +67,13 @@
 # Việc làm hằng ngày
 出||chū|xuất|ra, đi ra|Hội ý|Bàn chân bước ra khỏi hang.|Nhìn qua tưởng hai ngọn núi 山 chồng lên nhau, nhưng thật ra phần trên là bàn chân 止, phần dưới là cửa hang hoặc hố. Người xưa sống trong nhà đào nửa chìm, bước ra ngoài là 出.
 来|來|lái|lai|đến|Tượng hình, giả tá|Cây lúa mì được mượn để viết chữ "đến".|來 vẽ cây lúa mì có bông rủ và rễ. Từ "đến" đọc gần giống nhưng khó vẽ, nên người ta mượn chữ này. Lúa mì sau đó có chữ riêng là 麥 (麦).
-去||qù|khứ|đi, rời đi|Hội ý|Người rời khỏi cửa hang.|Chữ cổ ở trên là một người 大, ở dưới là hình cửa hang hay miệng hố: người quay lưng rời nơi ở. Về sau phần người viết thành 土, phần dưới thành 厶.
+去||qù|khứ|đi, rời đi|Hội ý|Người rời khỏi cửa hang.|Trên là một người 大, dưới 口 là miệng hang, nơi người xưa sinh sống. Người quay lưng rời chỗ ở, nghĩa gốc là rời đi. Nay là đi tới: 去学校, và chỉ thời gian đã qua: 去年 (năm ngoái).
 听|聽|tīng|thính|nghe|Hội ý|Đôi tai hướng về cái miệng đang nói.|Giáp cốt văn chỉ gồm tai 耳 và miệng 口: có người nói, có tai nghe. Chữ phồn thể 聽 thêm nhiều bộ phận khác. Chữ giản thể 听 mượn một chữ có sẵn, nên không còn thấy cái tai nữa.
-学|學|xué|học|học|Hội ý, hình thanh|Đứa trẻ tập đếm que trong nhà học.|Chữ cổ có hai bàn tay, các que tính xếp chéo 爻 và một mái nhà. Về sau thêm đứa trẻ 子 ở dưới. Que tính vừa gợi việc học đếm, vừa gợi âm đọc.
+学|學|xué|học|học|Hội ý, hình thanh|Đứa trẻ tập đếm que trong nhà học.|Hình cổ có hai bàn tay, những que chéo 爻 và một mái nhà. Có người giải que chéo là que tính, có người giải là đan lưới, lợp nhà: việc gì cũng phải học. Về sau thêm đứa trẻ 子: 学习, 学生, 大学.
 教||jiào|giáo|dạy|Hội ý, hình thanh|Thầy cầm que chỉ, dạy đứa trẻ.|Bên phải là bàn tay cầm que 攵, bên trái là 子 với các que tính 爻 ở trên. Trong động từ "dạy" dùng một mình, chữ này đọc jiāo (教汉语); trong 教室, 教育 thì đọc jiào.
 得||dé|đắc|được, có được|Hội ý|Nhặt được vỏ ốc quý trên đường.|Vỏ ốc 贝 từng được dùng làm tiền. Chữ cổ vẽ bàn tay cầm vỏ ốc, bên trái là 彳 chỉ con đường: đi đường mà nhặt được của quý. Vỏ ốc về sau biến dạng thành phần trên bên phải.
 取||qǔ|thủ|lấy|Hội ý|Bàn tay nắm lấy cái tai.|Bên trái là tai 耳, bên phải là bàn tay 又. Thời cổ, tai được dùng làm bằng chứng khi tính công săn bắn, đánh trận, nên hình này mang nghĩa "lấy được". Nay dùng cho việc lấy đồ, rút tiền: 取钱.
-采|採|cǎi|thái|hái|Hội ý|Bàn tay hái trên ngọn cây.|Phần trên 爫 là bàn tay úp xuống với các ngón, phần dưới 木 là cây. Từ "hái" nghĩa mở rộng thành "thu thập", như 采访 (phỏng vấn, lấy tin).
+采|採|cǎi|thái|hái|Hội ý|Bàn tay hái trên ngọn cây.|Phần trên 爫 là bàn tay úp xuống, phần dưới 木 là cây: tay hái quả trên cành. Từ "hái" thành thu thập, chọn lấy: 采访 (phỏng vấn), 采用. Còn mang nghĩa thần thái: 精彩 thì viết 彩.
 问|問|wèn|vấn|hỏi|Hình thanh|Cất tiếng hỏi trước cửa nhà.|口 (miệng) cho nghĩa, 门 cho âm đọc: mén và wèn xưa đọc gần nhau. Dễ nhớ bằng cảnh một người đứng trước cửa cất tiếng hỏi.
 新||xīn|tân|mới|Hình thanh|Rìu bổ củi, để lộ thớ gỗ mới.|Bên phải là cái rìu 斤, bên trái là gỗ cùng phần gợi âm 辛. Nghĩa đầu tiên là "đốn củi", chữ 薪 (củi) giữ lại nghĩa ấy. Còn 新 được dùng cho "mới".
 名||míng|danh|tên|Hội ý|Trời tối, phải gọi tên mới biết là ai.|Ghép 夕 (buổi tối, hình trăng khuyết) với 口 (miệng). Ban đêm không thấy mặt nhau nên người ta xưng tên. Cách giải này có từ sách Thuyết văn giải tự đời Hán.
@@ -85,10 +85,10 @@
 五||wǔ|ngũ|năm|Chỉ sự, giả tá|Năm vạch thì khó đếm, đành đổi ký hiệu.|Có thời người xưa cứ vẽ đủ năm vạch như hình khắc ở đây. Nhìn thoáng qua dễ nhầm với bốn vạch, nên họ dùng ký hiệu riêng: hai nét bắt chéo giữa vạch trên và vạch dưới, như trong tiểu triện. Nét chéo ấy nắn thẳng dần thành 五.
 六||liù|lục|sáu|Giả tá|Hình mái lều được mượn để ghi số sáu.|Chữ cổ trông như một căn lều có mái và hai vách. Nhiều người cho rằng chữ này vốn chỉ chỗ ở, sau mượn âm để ghi số sáu.
 七||qī|thất|bảy|Giả tá|Một nhát cắt ngang qua vạch dọc.|Chữ cổ là hai nét cắt nhau như chữ 十 ngày nay, vốn mang nghĩa "cắt". Khi số mười cũng viết thành 十, người ta bẻ cong chân số bảy để khỏi lẫn. Nghĩa "cắt" được giữ trong chữ 切.
-八||bā|bát|tám|Giả tá|Hai nét tách ra hai phía.|Hai nét quay lưng vào nhau, nghĩa gốc là "chia ra". Chữ được mượn để ghi số tám, còn ý "chia" vẫn thấy trong chữ 分.
+八||bā|bát|tám|Giả tá|Hai nét tách ra hai phía.|Hai nét tách ra hai phía, nghĩa gốc là chia đôi, tách rời. Âm được mượn cho số tám. Nghĩa "chia" vẫn còn trong 分, 半, 公. Ngày nay người Trung Quốc thích số 8 vì đọc gần giống 发 trong 发财 (phát tài).
 九||jiǔ|cửu|chín|Giả tá|Khúc cong được mượn để ghi số chín.|Hình cổ là một nét cong gập, có người giải là khuỷu tay, có người giải là con vật đuôi cong. Chín là số lớn nhất có một chữ số, lại đồng âm với 久 (lâu dài), nên được ưa dùng trong ngày cưới.
 十||shí|thập|mười|Chỉ sự|Một vạch dọc là mười.|Người xưa đặt que tính nằm là một, dựng đứng là mười. Về sau giữa vạch dọc thêm một chấm tròn, chấm kéo dài thành nét ngang, ra chữ 十.
-百||bǎi|bách|một trăm|Hình thanh|Chữ 白 thêm một vạch thành trăm.|Phần dưới 白 cho âm đọc (bái và bǎi), nét ngang ở trên là số một. "Một trăm" cũng là cách nói "rất nhiều": 百货 là đủ loại hàng.
+百||bǎi|bách|một trăm|Hình thanh|Chữ 白 thêm một vạch thành trăm.|Trên chữ 白 (gợi âm) thêm một nét ngang làm dấu, thành số một trăm: mười lần mười. Vì là số lớn nên còn có nghĩa "rất nhiều": 百姓 là dân thường, 老百姓 là bà con.
 千||qiān|thiên|một nghìn|Hình thanh|Một người mang một vạch: một nghìn.|Hình cổ là chữ 人 có một vạch ngang ở phần chân. 人 gợi âm đọc, vạch ngang là số một. Người xưa còn viết hai nghìn, ba nghìn bằng cách thêm hai, ba vạch vào chân người.
 万|萬|wàn|vạn|mười nghìn|Giả tá|Con bọ cạp được mượn để ghi số vạn.|Giáp cốt văn vẽ con bọ cạp có hai càng và đuôi cong. Chữ được mượn âm để ghi số mười nghìn. Tiếng Trung đếm theo vạn: 十万 là một trăm nghìn.
 # Gia đình và con người
@@ -99,9 +99,9 @@
 兄||xiōng|huynh|anh trai|Hội ý|Người đứng ra cất lời thay cả nhà.|Trên là cái miệng 口, dưới là một người. Thường được giải là người anh lớn thay mặt gia đình khấn trước bàn thờ. Đặt thêm bàn thờ 示 bên cạnh thì thành 祝 (khấn, chúc).
 妻||qī|thê|vợ|Hội ý|Bàn tay bên mái tóc người phụ nữ.|Chữ cổ gồm người phụ nữ 女 tóc dài và một bàn tay chạm vào tóc. Có người giải là cảnh chải tóc, búi tóc khi lấy chồng, cũng có người cho rằng nó gợi tục cướp vợ thời xưa.
 夫||fū|phu|chồng; đàn ông|Chỉ sự|Người đàn ông đã cài trâm.|Lấy hình người đứng 大, thêm một vạch trên đầu là cây trâm. Con trai đến tuổi trưởng thành thì búi tóc cài trâm, có thể lập gia đình. Từ đó có 丈夫 (chồng), 夫妻 (vợ chồng).
-比||bǐ|tỉ|so với|Hội ý|Hai người đứng sát bên nhau.|Hai người cùng quay một hướng, đứng sát để xem ai hơn ai. Hình này rất giống 从, chỉ khác hướng quay. Đây là chữ dùng trong câu so sánh: 我比他高.
+比||bǐ|tỉ|so với|Hội ý|Hai người đứng sát bên nhau.|Hai người đứng sát nhau, cùng quay một hướng, nghĩa gốc là kề bên: 比邻 (láng giềng). Đứng cạnh nhau thì dễ so hơn kém, nên thành so sánh: 我比他高. Hình rất giống 从, chỉ khác hướng quay.
 化||huà|hóa|biến đổi|Hội ý|Một người đứng, một người lộn ngược.|Bên trái là người đứng thẳng, bên phải là người lộn đầu xuống. Hai tư thế trái ngược gợi sự biến đổi. Có mặt trong 变化 (thay đổi), 文化 (văn hóa).
-保||bǎo|bảo|giữ gìn, bảo vệ|Hội ý|Người lớn cõng em bé trên lưng.|Chữ cổ vẽ một người với đứa trẻ ở phía sau. Cõng con là che chở cho con, từ đó có 保护 (bảo vệ), 保证 (bảo đảm). Phần 呆 bên phải ngày nay chính là em bé.
+保||bǎo|bảo|giữ gìn, bảo vệ|Hội ý|Người lớn cõng em bé trên lưng.|Chữ cổ vẽ một người ẵm hoặc cõng đứa bé, nghĩa gốc là nuôi nấng. Chăm con là che chở cho con, từ đó có 保护 (bảo vệ), 保证 (bảo đảm). Phần 呆 bên phải ngày nay chính là em bé.
 育||yù|dục|nuôi dạy; sinh đẻ|Hội ý|Em bé chào đời, đầu ra trước.|Chữ cổ vẽ người mẹ và đứa bé lộn đầu xuống lúc sinh. Phần trên của 育 là chữ 子 lật ngược, phần dưới 月 là chữ 肉 (thịt) viết gọn. Sinh ra rồi nuôi dạy: 教育, 体育.
 美||měi|mỹ|đẹp|Hội ý|Người đội đồ trang sức trên đầu.|Chữ cổ vẽ một người đứng 大, trên đầu có vật trang trí như lông chim hoặc sừng cừu. Sách xưa lại giải là "cừu lớn thì ngon". Cách nào cũng dẫn tới ý "tốt đẹp".
 # Trời đất và phương hướng
@@ -140,11 +140,11 @@
 舞||wǔ|vũ|múa, nhảy|Tượng hình|Người múa, hai tay cầm vật trang trí.|Chữ cổ vẽ một người dang tay, mỗi tay cầm một chùm giống đuôi bò hoặc cành lá. Về sau thêm hai bàn chân 舛 ở dưới để nhấn vào điệu nhảy: 跳舞.
 受||shòu|thụ|nhận, chịu|Hội ý|Tay này trao, tay kia nhận.|Hai bàn tay ở hai đầu, giữa là món đồ hình chiếc thuyền hoặc cái khay. Ban đầu dùng cho cả "trao" lẫn "nhận". Sau thêm một bàn tay 扌 thành 授 để chỉ riêng việc trao.
 祝||zhù|chúc|chúc|Hội ý|Người quỳ khấn trước bàn thờ.|Bên trái là bàn thờ 示, bên phải là người quỳ có cái miệng to đang cầu khấn. Lời khấn điều lành trở thành lời chúc: 祝你生日快乐.
-登||dēng|đăng|leo lên|Hội ý|Hai bàn chân bước lên cao.|Phần trên là hai bàn chân cùng bước lên, phần dưới là vật đứng có chân đế. Có 登山 (leo núi), 登机 (lên máy bay) và cả 登录 (đăng nhập).
+登||dēng|đăng|leo lên|Hội ý|Hai bàn chân bước lên cao.|Trên cùng là hai bàn chân, giữa là bát cúng 豆, hình cổ còn có hai bàn tay bưng ở dưới: bưng đồ lễ bước lên đàn tế. Nay là lên cao: 登山 (leo núi), 登机 (lên máy bay).
 降||jiàng|giáng|xuống, giảm|Hội ý|Hai bàn chân đi xuống dốc.|Bên trái là sườn dốc 阝, bên phải là hai bàn chân quay mũi xuống. Từ "đi xuống" thành "giảm": 降低, 降价. Trong nghĩa "đầu hàng", chữ đọc là xiáng.
 生||shēng|sinh|sinh ra; sống|Hội ý|Mầm cây nhú lên khỏi mặt đất.|Nét ngang dưới cùng là mặt đất, bên trên là mầm cây có lá. Cây mọc lên là sự sống ra đời: 出生 (chào đời), 生日 (sinh nhật), 生活 (cuộc sống).
 及||jí|cập|kịp, tới|Hội ý|Bàn tay với tới người phía trước.|Chữ cổ vẽ một người, phía sau có bàn tay túm được chân người ấy. Đuổi tới nơi là "kịp": 来得及 (còn kịp), 及时 (kịp thời).
-按||àn|án|ấn, nhấn; theo, dựa theo|Hình thanh|Bàn tay ấn xuống cho yên.|Bên trái là 扌, tức bàn tay, cho biết đây là một động tác của tay. Bên phải là 安, vừa gợi âm đọc (ān, àn) vừa dễ nhớ: ấn tay xuống thì mọi thứ nằm yên. Từ "ấn giữ", nghĩa mở rộng thành bám sát một điều đã định mà làm: 按时 là đúng giờ, 按照 là dựa theo.
+按||àn|án|ấn, nhấn; theo, dựa theo|Hình thanh|Bàn tay ấn xuống cho yên.|扌 là bàn tay, 安 vừa gợi âm vừa cho cảm giác "yên xuống". Nghĩa gốc là ấn tay xuống, rồi thành kìm nén: 按不住 (không nén được). Làm giới từ thì nghĩa là "theo": 按时 (đúng giờ), 按照 (dựa theo).
 # Nhiều ít, trước sau
 多||duō|đa|nhiều|Hội ý|Hai miếng thịt chồng lên nhau.|Tuy ngày nay viết như hai chữ 夕, hình cổ thường được hiểu là hai miếng thịt. Chia phần mà được hai miếng là nhiều.
 小||xiǎo|tiểu|nhỏ|Chỉ sự|Ba hạt bé xíu.|Ba chấm nhỏ như ba hạt cát hoặc hạt gạo, dùng để gợi ý "bé". Về sau nét giữa kéo dài và có móc, thành 小.
@@ -160,7 +160,7 @@
 至||zhì|chí|đến, tới|Chỉ sự|Mũi tên cắm xuống đất.|Mũi tên từ trên bay xuống, nét ngang dưới cùng là mặt đất. Tên đã chạm đất là "đã tới". Chữ này nằm trong 到 (đến) và 室 (phòng).
 # Cảm xúc và lời nói
 言||yán|ngôn|lời nói|Chỉ sự|Lời từ miệng nói ra.|Dưới là cái miệng 口, phần trên vẽ cái lưỡi thò ra với một dấu ở trên. Khi đứng bên trái, chữ giản thể viết thành 讠: 说, 话, 语, 读.
-告||gào|cáo|báo cho biết|Hội ý|Cái miệng báo tin.|Dưới là 口. Phần trên thường được viết và giải là con bò 牛: dâng bò rồi khấn báo với thần linh. Nay 告诉 là nói cho biết, 广告 là quảng cáo.
+告||gào|cáo|báo cho biết|Hội ý|Cái miệng báo tin.|Trên là con bò 牛, dưới là 口. Có người giải 口 là máng ăn: bò hay húc nên chuồng có thanh gỗ chắn để báo người ta tránh xa. Có người giải là dâng bò rồi khấn báo với thần. Nay là báo cho biết: 告诉, 广告.
 品||pǐn|phẩm|đồ vật; nếm, đánh giá|Hội ý|Ba cái miệng cùng nếm.|Lặp ba lần để nói "nhiều". Nhiều món đồ là "vật phẩm": 食品, 产品. Nhiều cái miệng cùng nếm thì gợi ý thưởng thức, đánh giá: 品尝.
 喜||xǐ|hỉ|vui mừng|Hội ý|Đánh trống mừng, miệng cười vui.|Phần trên 壴 là cái trống dựng trên giá, phần dưới là miệng 口. Có trống là có hội. Hai chữ 喜 ghép đôi thành 囍, dán trong đám cưới.
 乐|樂|lè|lạc, nhạc|vui; âm nhạc|Tượng hình|Dây đàn căng trên giá gỗ.|Trên là những sợi tơ, dưới là gỗ 木, thường được hiểu là cây đàn. Nghĩa "âm nhạc" đọc yuè (音乐), nghĩa "vui" đọc lè (快乐): có nhạc thì vui.
