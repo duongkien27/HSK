@@ -1,7 +1,7 @@
-"""Tạo từ chu.txt: assets/giai-tu/data.json, ba phông chữ rút gọn, tranh/ (hình tự vẽ, xem ghep.py) và le/ (chữ lệ thư).
+"""Tạo từ chu.txt và mo-rong.txt: assets/giai-tu/data.json (danh sách), loi/<chương>.json (lời giải), ba phông chữ rút gọn, tranh/ (hình tự vẽ, xem ghep.py) và le/ (chữ lệ thư).
 Chạy: python build.py <CWJiaGu.otf> <全字庫說文解字.ttf> <MoeLI.ttf> <ma-shan-zheng-chinese-simplified.woff2>   (cần fonttools, brotli, svgelements, numpy)
 Phông gốc: npm @banagiouhc/cw-universal (giáp cốt văn), npm @fontpkg/ebas (tiểu triện). Giấy phép: assets/giai-tu/NGUON.txt"""
-import glob, hashlib, json, os, re, sys, unicodedata
+import glob, hashlib, json, os, re, sys, tempfile
 from fontTools import subset
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -9,7 +9,7 @@ from fontTools.ttLib import TTFont
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); OUT = os.path.join(ROOT, "assets", "giai-tu")
 sys.path.insert(0, HERE)
-import ghep
+import ghep, ghep2
 oracle, seal, li, kai = sys.argv[1:5]
 cm = [set(TTFont(f).getBestCmap()) for f in (oracle, seal)]
 
@@ -30,33 +30,59 @@ def put(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True); open(path, "w", encoding="utf-8").write(text)
     return hashlib.md5(text.encode()).hexdigest()[:6] # mã theo nội dung để đổi tranh là tải lại
 
-groups, o_chars, s_chars, k_chars = [], set(), set("解字"), set() # 解字: bìa sách ở trang chọn cấp
+NAMES = {"ng": "Con người", "co": "Cơ thể", "cx": "Cảm xúc và lời nói", "hd": "Hành động", "vat": "Con vật", "cay": "Cây cỏ", "tn": "Thiên nhiên", "troi": "Trời đất và thời gian", "do": "Nhà cửa và đồ vật",
+         "an": "Ăn uống", "so": "Số và lượng", "mo": "Tính chất", "nghe": "Của cải và nghề nghiệp", "chien": "Chiến trận và luật lệ", "te": "Cúng tế và tín ngưỡng", "benh": "Bệnh và thuốc"}
+# chương cũ của chu.txt gộp vào chương chung
+OLD = {"Con người": "ng", "Gia đình và con người": "ng", "Cơ thể và động tác": "co", "Thiên nhiên": "tn", "Con vật": "vat", "Nhà cửa và đồ vật": "do", "Quanh ta": "do", "Việc làm hằng ngày": "hd", "Hành động": "hd",
+       "Số đếm": "so", "Nhiều ít, trước sau": "so", "Trời đất và phương hướng": "troi", "Cảm xúc và lời nói": "cx"}
+MOVE = {c: k for k, v in {"mo": "新美高长困力公正明", "cx": "名因", "co": "足", "hd": "有习行至走步休立比化保育", "troi": "年向先后初北春", "te": "福祝", "tn": "州风气田光", "vat": "鸡鼠", "an": "肉米酒", "cay": "竹", "so": "品", "chien": "弓"}.items() for c in v}
+rows, key = [], ""
 for line in open(os.path.join(HERE, "chu.txt"), encoding="utf-8").read().splitlines()[1:]:
-    if line.startswith("# "): groups.append({"name": line[2:], "items": []}); continue
-    if not line: continue
-    c, trad, py, hv, vn, kind, hook, text = line.split("|")
-    o = next((x for x in (c, trad) if x and ord(x) in cm[0]), ""); s = next((x for x in (trad, c) if x and ord(x) in cm[1]), "")
-    if o: o_chars.add(o)
-    if s: s_chars.add(s)
-    pic = put(f"{OUT}/tranh/{ord(c):x}.svg", ghep.svg(c)) if c in ghep.T else 0
+    if line.startswith("# "): key = OLD[line[2:]]
+    elif line: rows.append([MOVE.get(line[0], key), *line.split("|"), None])
+for line in open(os.path.join(HERE, "mo-rong.txt"), encoding="utf-8").read().splitlines()[1:]: rows.append(line.split("|"))
+assert len({r[1] for r in rows}) == len(rows)
+
+# dạng cổ hoặc dị thể cùng một chữ, dùng khi phông không có chính chữ đó
+ALT = {"启": "啟", "寝": "寑", "暖": "煖", "岳": "嶽", "霍": "靃", "其": "箕", "求": "裘", "艺": "蓺", "间": "閒", "扫": "埽", "雍": "雝", "抄": "鈔", "烟": "煙", "悬": "縣", "渔": "𩼪", "享": "亯", "妆": "妝"}
+by = {k: {"name": n, "items": []} for k, n in NAMES.items()}; detail = {k: {} for k in NAMES}
+use, miss = {k: (set(), set(), set()) for k in NAMES}, {k: "" for k in ("giáp cốt", "triện", "lệ", "khải", "tranh")}
+for key, c, trad, py, hv, vn, kind, hook, text, pic in rows:
+    o = next((x for x in (c, trad, ALT.get(c)) if x and ord(x) in cm[0]), ""); s = next((x for x in (trad, c, ALT.get(c)) if x and ord(x) in cm[1]), "")
+    pic = put(f"{OUT}/tranh/{ord(c):x}.svg", ghep2.svg(pic) if pic else ghep.svg(c))
     lc = next((x for x in (trad, c) if x and ord(x) in li_map), ""); le = put(f"{OUT}/le/{ord(c):x}.svg", glyph(lc)) if lc else 0
-    if ord(c) in kai_map: k_chars.add(c)
+    k = ord(c) in kai_map
+    for f, x in zip(use[key], (o, s, c if k else "")): f |= set(x)
+    for n, v in zip(miss, (o, s, le, k, pic)): miss[n] += "" if v else c
     ws = sorted(words.get(c, {}).values(), key=lambda w: (len(w[0]) == 1, w[0].index(c)))[:4] # sort ổn định: giữ thứ tự cấp độ
-    groups[-1]["items"].append({"c": c, "t": trad, "py": py, "hv": hv, "vn": vn, "kind": kind, "hook": hook, "text": text, "o": o, "s": s, "pic": pic, "le": le, "k": ord(c) in kai_map, "w": ws})
+    by[key]["items"].append({"c": c, "t": trad, "py": py, "hv": hv, "vn": vn, "o": o, "s": s})
+    detail[key][c] = {"kind": kind, "hook": hook, "text": text, "pic": pic, "le": le, "k": k, "w": ws}
+groups = [{"name": g["name"], "id": k, "v": put(f"{OUT}/loi/{k}.json", json.dumps(detail[k], ensure_ascii=False, separators=(",", ":"))), "items": g["items"]} for k, g in by.items()]
 
 json.dump(groups, open(f"{OUT}/data.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-for src, chars, name in ((oracle, o_chars, "giap-cot"), (seal, s_chars, "tieu-trien"), (kai, k_chars, "khai-thu")):
+# rút mỗi phông gốc còn đúng các chữ cần rồi mới cắt mảnh cho nhanh
+tmp, small = tempfile.mkdtemp(), {}
+for n, src in enumerate((oracle, seal, kai)):
+    opt = subset.Options(); opt.layout_features = []; opt.name_IDs = ["*"]; f = subset.load_font(src, opt); sub = subset.Subsetter(opt)
+    sub.populate(text="".join("".join(u[n]) for u in use.values()) + "日月山水解字"); sub.subset(f); small[src] = f"{tmp}/{n}.ttf"; subset.save_font(f, small[src], opt)
+def font(src, chars, name):
     opt = subset.Options(); opt.flavor = "woff2"; opt.layout_features = []; opt.name_IDs = ["*"]
-    f = subset.load_font(src, opt); sub = subset.Subsetter(opt); sub.populate(text="".join(chars)); sub.subset(f)
-    if name == "tieu-trien": # phông triện có vài chữ lệch hẳn khỏi ô: dời ngang vào giữa
+    f = subset.load_font(small[src], opt); sub = subset.Subsetter(opt); sub.populate(text="".join(chars)); sub.subset(f)
+    if src == seal: # phông triện có vài chữ lệch hẳn khỏi ô: dời ngang vào giữa
         for g in f.getGlyphOrder():
             gl = f["glyf"][g]
             if gl.numberOfContours <= 0: continue
             w = f["hmtx"][g][0]; dx = round(w / 2 - (gl.xMin + gl.xMax) / 2)
             gl.coordinates.translate((dx, 0)); gl.recalcBounds(f["glyf"]); f["hmtx"][g] = (w, gl.xMin)
-    subset.save_font(f, f"{OUT}/{name}.woff2", opt)
-    # Trình duyệt giữ phông cũ tới một giờ: gắn mã theo nội dung vào style.css để đổi phông là tải lại ngay.
-    v = hashlib.md5(open(f"{OUT}/{name}.woff2", "rb").read()).hexdigest()[:8]; p = f"{ROOT}/style.css"; css = open(p, encoding="utf-8").read()
-    css, n = re.subn(rf'(giai-tu/{name}\.woff2)(\?v=\w+)?"', rf'\1?v={v}"', css); assert n == 1
-    open(p, "w", encoding="utf-8").write(css)
-print(sum(len(g["items"]) for g in groups), "chữ; thiếu giáp cốt:", [i["c"] for g in groups for i in g["items"] if not i["o"]], "thiếu tranh:", [i["c"] for g in groups for i in g["items"] if not i["pic"]], "thiếu lệ:", [i["c"] for g in groups for i in g["items"] if not i["le"]], "thiếu khải:", [i["c"] for g in groups for i in g["items"] if not i["k"]], "thiếu triện:", [i["c"] for g in groups for i in g["items"] if not i["s"]])
+    os.makedirs(f"{OUT}/phong", exist_ok=True); subset.save_font(f, f"{OUT}/phong/{name}.woff2", opt)
+    return f"phong/{name}.woff2?v=" + hashlib.md5(open(f"{OUT}/phong/{name}.woff2", "rb").read()).hexdigest()[:8] # đổi phông là tải lại ngay
+# Mỗi chương một mảnh phông, trình duyệt chỉ tải mảnh có chữ đang hiện (unicode-range).
+css = "/* build.py tạo ra, đừng sửa tay */\n"
+for n, (src, fam, short) in enumerate(((oracle, "Giap Cot", "giap"), (seal, "Tieu Trien", "trien"), (kai, "Khai Thu", "khai"))):
+    done = set()
+    for k in NAMES:
+        ch = use[k][n] - done; done |= ch
+        if ch: css += f'@font-face {{ font-family: "{fam}"; src: url("{font(src, ch, short + "-" + k)}") format("woff2"); font-display: block; unicode-range: {",".join(f"U+{ord(x):X}" for x in sorted(ch))}; }}\n'
+open(f"{OUT}/phong.css", "w", encoding="utf-8").write(css)
+print("bìa sách (style.css):", font(oracle, "日月山水", "bia-giap"), font(seal, "解字", "bia-trien"))
+print(len(rows), "chữ;", {g["name"]: len(g["items"]) for g in groups}, "thiếu:", miss)

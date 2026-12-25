@@ -1,15 +1,15 @@
 Nguồn phông chữ cổ trong thư mục này (đã rút gọn, chỉ giữ các chữ được dùng)
 
-giap-cot.woff2: rút gọn từ CWJiaGu, gói npm @banagiouhc/cw-universal 1.6.2.
+phong/giap-*.woff2 (cắt theo chương): rút gọn từ CWJiaGu, gói npm @banagiouhc/cw-universal 1.6.2.
   Hình chữ từ dự án "Ancient Chinese characters" trên Wikimedia Commons, bộ mô phỏng của zdic.net (CC0)
   và JGW dataset của Li Qing-sheng, Bian Yu-lin (CC BY 4.0, DOI 10.5281/zenodo.22467946).
   Giấy phép: SIL Open Font License 1.1, toàn văn bên dưới.
-tieu-trien.woff2: rút gọn từ 全字庫說文解字 (CNS11643 全字庫, Đài Loan), gói npm @fontpkg/ebas 1.0.0.
-khai-thu.woff2: rút gọn từ Ma Shan Zheng, Copyright 2018 The Ma Shan Zheng Project Authors, SIL Open Font License 1.1.
+phong/trien-*.woff2: rút gọn từ 全字庫說文解字 (CNS11643 全字庫, Đài Loan), gói npm @fontpkg/ebas 1.0.0.
+phong/khai-*.woff2: rút gọn từ Ma Shan Zheng, Copyright 2018 The Ma Shan Zheng Project Authors, SIL Open Font License 1.1.
 le/: chữ lệ giữ nguyên nét từ 教育部隸書 (TW-MOE-Li 3.00), 中華民國教育部, giấy phép CC BY-ND 3.0 Đài Loan
   (https://creativecommons.org/licenses/by-nd/3.0/tw/).
 tranh/: hình minh họa tự vẽ cho web này.
-data.json: lời giải tự viết cho web này.
+data.json và loi/*.json: lời giải tự viết cho web này.
 
 ----------------------------------------------------------------
 Copyright 2026 chine-culture.com (https://chine-culture.com),

@@ -1,6 +1,6 @@
 /* Số phiên bản: trong popup "Các chức năng chính" của trang chủ (#featuresVersionSlot) và ở dòng cuối chân trang (footer.js). */
 (function () {
-  var APP_VERSION = "v2.17.0";
+  var APP_VERSION = "v2.18.0";
   function init() {
     var slot = document.getElementById("featuresVersionSlot"), copy = document.querySelector(".sf-copy");
     if (slot) slot.textContent = APP_VERSION;
