@@ -2110,3 +2110,7 @@ body:has(.fp) .back-to-top { display: none; }
   .gt-hook { margin: 16px 0; font-size: 19px; } .gt-steps { padding: 14px 2px; } .gt-steps span { height: 78px; font-size: 54px; line-height: 78px; } .gt-steps .gt-old { font-size: 76px; } .gt-steps .hanzi { font-size: 48px; } .gt-steps li + li::before { top: 28px; left: -7px; font-size: 15px; } .gt-steps b { font-size: 12.5px; } .gt-steps small { max-width: 60px; font-size: 12px; } .gt-text { font-size: 16px; }
   .gt-words a { grid-template-columns: 74px 1fr; gap: 0 10px; } .gt-words small { grid-column: 2; }
 }
+/* Trang cá nhân, xếp hạng, giải tự cuộn cả trang: giữ thanh trên cùng đứng yên như các trang HSK.
+   body phải cao theo nội dung, không thì thanh chỉ bám được trong màn hình đầu. */
+.profile-page { height: auto; min-height: 100%; } .profile-topbar { position: sticky; top: 0; z-index: 45; }
+.profile-page main [id] { scroll-margin-top: 72px; }
