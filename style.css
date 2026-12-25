@@ -1761,7 +1761,7 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .wk-note { margin: 8px 0 0; text-align: center; font-size: 13.5px; color: #6b6358; }
 #week h3 { margin: 22px 0 8px; font-size: 15.5px; } #profileWeekBody > p:not(.wk-note) { margin: 0; font-size: 15px; line-height: 1.55; }
 .wk-words { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; } .wk-words a { display: block; padding: 7px 14px; border-radius: 11px; background: var(--orange-light); color: var(--ink); font-size: 19px; font-weight: 600; text-decoration: none; } .wk-words a:hover { text-decoration: underline; }
-#week { scroll-margin-top: 16px; }
+#week { scroll-margin-top: 72px; }
 @media (max-width: 640px) {
   .gq-start { flex-direction: column; align-items: stretch; text-align: left; } .gq-start .td-cta, .gq-body > .td-cta, .gq-fb .td-cta { width: 100%; box-sizing: border-box; }
   .gq-opts .quiz-option { padding: 13px 6px; } .gq-opts .hanzi { font-size: 19px; }
@@ -2113,4 +2113,3 @@ body:has(.fp) .back-to-top { display: none; }
 /* Trang cá nhân, xếp hạng, giải tự cuộn cả trang: giữ thanh trên cùng đứng yên như các trang HSK.
    body phải cao theo nội dung, không thì thanh chỉ bám được trong màn hình đầu. */
 .profile-page { height: auto; min-height: 100%; } .profile-topbar { position: sticky; top: 0; z-index: 45; }
-.profile-page main [id] { scroll-margin-top: 72px; }
