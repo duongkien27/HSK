@@ -108,7 +108,7 @@
       if (at >= MAX_ROWS) ol.appendChild(row(list[at], at, list[0].secs));
       if (ol.children.length) card.appendChild(ol);
     }
-    var note = el("p", "rank-note", list.length + " người có học. Người đã đăng nhập nhìn thấy tên, ảnh Google và giờ học của nhau. "), off = api().isOff();
+    var note = el("p", "rank-note", list.length + " người có học. Người đã đăng nhập nhìn thấy nickname (hoặc tên thật), ảnh Google và giờ học của nhau. Đổi nickname ở Trang cá nhân. "), off = api().isOff();
     note.append(link(off ? "Hiện lại tên tôi" : "Ẩn tôi khỏi bảng", function () { return api().setOff(!off); }));
     host.appendChild(note);
     if (api().admin) Object.keys(all).filter(function (id) { return all[id].x; }).forEach(function (id) {
@@ -144,6 +144,7 @@
   }
   window.HSKRank = { home: home };
   window.addEventListener("hsk:cloud-synced", function () { if (host || document.getElementById("rankHome")) load(); });
+  window.addEventListener("hsk:nick", function () { if (host || document.getElementById("rankHome")) load(); });
   window.addEventListener("hsk:auth-changed", function () { if (!api()) { all = null; drawHome(); } });
   if (host) {
     var from = (location.search.match(/[?&]from=(hsk[1-4](?:-2)?)(?:&|$)/) || [])[1], back = document.getElementById("profileBackLink");

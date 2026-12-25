@@ -62,6 +62,7 @@
    8) noticeSeen, 9) week: xem maxSeen() và week.js.
 
    11) who { n: tên, p: ảnh } của tài khoản Google: để hiện trong bảng xếp hạng, xem saveWho().
+      nick: nickname người này đặt, "" là dùng tên thật, chưa có là chưa hỏi (nickname.js).
       rankOff: người này không muốn có tên trong bảng. Bảng nằm ở document boards/study, xem publishRank().
 
    10) push (nhắc học qua thông báo của máy): không đi qua localStorage, mỗi máy
@@ -761,11 +762,13 @@ async function runSync(uid) {
   lastSyncAt = Date.now();
   if (buildPush()) scheduleCloudPush();
 
+  rankOff = !!cloud.rankOff;
+  if (typeof cloud.nick === "string") nick = cloud.nick;
+
   // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
   window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
   reminder.onCloud(uid, cloud.push);
   saveWho(ref, cloud.who);
-  rankOff = !!cloud.rankOff;
   publishRank(true);
 }
 
@@ -900,6 +903,7 @@ onAuthStateChanged(auth, (user) => {
   reminder.setUser(user ? user.uid : null);
   watchNotices(user);
   window.__hskAuthUser = user;
+  window.__hskNick = user ? nickApi : null;
   window.__hskRank = user ? Object.assign({ admin: user.email === ADMIN_EMAIL ? rankAdmin : null }, rankApi) : null;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
   if (user) {
@@ -921,6 +925,7 @@ onAuthStateChanged(auth, (user) => {
 const RANK_EVERY_MS = 5 * 60000, RANK_MAX_DAY = 57600; // tính nhiều nhất 16 giờ mỗi ngày
 const rankRef = doc(db, "boards", "study");
 let rankOff = false, rankSent = "", rankAt = 0;
+let nick; // undefined: chưa hỏi
 
 const isoDay = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 function rankPeriod() {
@@ -937,11 +942,11 @@ function rankEntry(name, photo, days) {
   });
   return e;
 }
-const myRankEntry = () => rankEntry(currentUser.displayName, currentUser.photoURL, readLocal(STUDY_TIME_KEY));
+const myRankEntry = () => rankEntry(nick || currentUser.displayName, currentUser.photoURL, readLocal(STUDY_TIME_KEY));
 
-// Đưa giờ học của người này lên bảng: mỗi lần tải trang, rồi nhiều nhất 5 phút một lần.
+// Đưa giờ học của người này lên bảng (sau khi đã được hỏi nickname): mỗi lần tải trang, rồi nhiều nhất 5 phút một lần.
 function publishRank(now) {
-  if (!canPush() || rankOff || (!now && Date.now() - rankAt < RANK_EVERY_MS)) return;
+  if (!canPush() || rankOff || nick === undefined || (!now && Date.now() - rankAt < RANK_EVERY_MS)) return;
   const uid = currentUser.uid, entry = myRankEntry(), key = uid + JSON.stringify(entry);
   if (key === rankSent || !(entry.ws || entry.ms)) return;
   rankAt = Date.now();
@@ -970,16 +975,26 @@ const rankApi = {
     else publishRank(true);
   },
 };
+const nickApi = {
+  value: () => nick,
+  real: () => currentUser.displayName || String(currentUser.email || "").split("@")[0],
+  async save(value) {
+    await updateUser(doc(db, "users", currentUser.uid), { nick: value });
+    nick = value;
+    publishRank(true);
+    window.dispatchEvent(new CustomEvent("hsk:nick"));
+  },
+};
 const rankAdmin = {
   hide: (uid, on) => setDoc(rankRef, { [uid]: { x: on ? 1 : deleteField() } }, { merge: true }),
   // Người chưa mở web từ lúc có bảng thì chưa có tên trong bảng: admin mở trang là thêm giúp từ
-  // giờ học đã lưu, và bỏ những dòng của tháng trước. Tốn một lượt đọc cho mỗi người dùng.
+  // giờ học đã lưu (chưa được hỏi nickname thì để trống tên và ảnh), và bỏ những dòng của tháng trước. Tốn một lượt đọc cho mỗi người dùng.
   async fill(all) {
     const { w, m } = rankPeriod(), patch = {};
     (await getDocs(collection(db, "users"))).docs.forEach((d) => {
-      const u = d.data(), who = u.who || {}, old = all[d.id] || {};
+      const u = d.data(), who = u.who || {}, old = all[d.id] || {}, known = typeof u.nick === "string";
       if (d.id === currentUser.uid || u.rankOff) return;
-      const e = rankEntry(who.n || old.n, who.p || old.p, sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})]));
+      const e = rankEntry(known ? u.nick || who.n : "", known ? who.p : "", sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})]));
       if (e.ws > (old.w === w ? old.ws : 0) || e.ms > (old.m === m ? old.ms : 0)) patch[d.id] = e;
     });
     const drop = Object.keys(all).filter((id) => !patch[id] && !all[id].x && all[id].w !== w && all[id].m !== m);
