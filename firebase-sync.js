@@ -953,10 +953,24 @@ function publishRank(now) {
   setDoc(rankRef, { [uid]: entry }, { merge: true }).then(() => { rankSent = key; }, (e) => console.warn("Không cập nhật được bảng xếp hạng:", e));
 }
 
+// Đọc bảng trong lúc publishRank() đang ghi thì getDoc() (cả getDocFromServer()) trả về bản
+// tạm chỉ có dòng của mình. Đợi tới bản từ máy chủ và không còn gì đang ghi.
+function readRankBoard() {
+  return new Promise((resolve, reject) => {
+    let stop = null, over = false;
+    const end = (fn, value) => { if (over) return; over = true; clearTimeout(timer); if (stop) stop(); fn(value); };
+    const timer = setTimeout(() => end(reject, new Error("Đọc bảng xếp hạng quá lâu")), 10000);
+    stop = onSnapshot(rankRef, { includeMetadataChanges: true }, (snap) => {
+      if (!snap.metadata.fromCache && !snap.metadata.hasPendingWrites) end(resolve, snap);
+    }, (e) => end(reject, e));
+    if (over) stop();
+  });
+}
+
 const rankApi = {
   // { uid: field }. Phần của chính mình lấy theo số mới nhất trên máy.
   async load() {
-    const snap = await getDoc(rankRef), all = (snap.exists() && snap.data()) || {};
+    const snap = await readRankBoard(), all = (snap.exists() && snap.data()) || {};
     if (canPush()) {
       const uid = currentUser.uid, hidden = (all[uid] || {}).x;
       if (rankOff) delete all[uid];

@@ -84,7 +84,6 @@
     if (back && back.isConnected) back.focus({ preventScroll: true });
   }
   function show() {
-    // Popup bản quyền lần đầu đã kèm lời mời đăng nhập, không chồng thêm popup nữa.
     setTimeout(function () {
       if (state !== "out" || document.getElementById("loginGate") || document.getElementById("domainNoticeModal")) return;
       var root = /\/hsk[^/]*\//.test(location.pathname) ? "../" : "", inApp = /FBAN|FBAV|Instagram|Zalo|Line\/|MicroMessenger|TikTok/i.test(navigator.userAgent);
