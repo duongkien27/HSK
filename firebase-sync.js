@@ -901,14 +901,17 @@ onAuthStateChanged(auth, (user) => {
    Mỗi người nhận là một "hộp" trong collection "notices": hộp "all" cho mọi
    người (kể cả chưa đăng nhập), hộp tên là email (chữ thường) cho riêng một
    tài khoản. Trong hộp là mảng items { id, title, text, at }. Đọc theo tên hộp
-   nên mỗi lần mở trang chỉ tốn 2 lượt đọc. Phần hiển thị nằm ở notices.js. */
+   nên mỗi lần mở trang chỉ tốn 2 lượt đọc. Phần hiển thị nằm ở notices.js.
+   Riêng admin còn thấy góp ý mới của người dùng (collection "feedback") ngay trong chuông. */
+const FEEDBACK_WATCH = 20; // số góp ý gần nhất theo dõi cho chuông của admin
 const NOTICE_KEEP = 30; // mỗi hộp giữ chừng này thông báo gần nhất
 let noticeUnsubs = [];
 function watchNotices(user) {
   noticeUnsubs.forEach((stop) => stop());
-  const boxes = { all: [], mine: [] }, waiting = new Set(user && user.email ? ["all", "mine"] : ["all"]);
+  const isAdmin = !!user && user.email === ADMIN_EMAIL;
+  const boxes = { all: [], mine: [], feedback: [] }, waiting = new Set(user && user.email ? ["all", "mine"] : ["all"]);
   const emit = () => {
-    window.__hskNotices = { items: [...boxes.all, ...boxes.mine], loaded: !waiting.size, admin: user && user.email === ADMIN_EMAIL ? noticeAdmin : null };
+    window.__hskNotices = { items: [...boxes.all, ...boxes.mine, ...boxes.feedback], loaded: !waiting.size, admin: isAdmin ? noticeAdmin : null };
     window.dispatchEvent(new CustomEvent("hsk:notices"));
   };
   emit();
@@ -919,6 +922,18 @@ function watchNotices(user) {
   );
   noticeUnsubs = [watch("all", "all")];
   if (user && user.email) noticeUnsubs.push(watch("mine", user.email.toLowerCase()));
+  if (!isAdmin) return;
+  waiting.add("feedback");
+  noticeUnsubs.push(onSnapshot(
+    query(collection(db, "feedback"), orderBy("createdAt", "desc"), limit(FEEDBACK_WATCH)),
+    (snap) => {
+      boxes.feedback = snap.docs.map((d) => ({ id: "fb-" + d.id, ...d.data() }))
+        .filter((f) => f.createdAt && f.uid !== user.uid)
+        .map((f) => ({ id: f.id, feedback: true, title: "Góp ý mới từ " + maskEmail(f.email), text: String(f.text || ""), page: String(f.page || ""), at: f.createdAt.toMillis() }));
+      waiting.delete("feedback"); emit();
+    },
+    (err) => { console.warn("Không đọc được góp ý:", err); waiting.delete("feedback"); emit(); }
+  ));
 }
 function editNoticeBox(name, change) {
   const ref = doc(db, "notices", name);

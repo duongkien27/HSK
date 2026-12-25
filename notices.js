@@ -1,6 +1,7 @@
 /* Chuông thông báo cạnh streak và avatar, dùng chung cho mọi trang.
    - Nhắc việc hôm nay (từ cần ôn, bài hôm nay, từ hay sai, ngày thi): tính tại chỗ từ dữ liệu học.
    - Thông báo của admin: firebase-sync.js đọc từ Firestore rồi đưa qua window.__hskNotices.
+   - Góp ý của người dùng: chỉ tài khoản admin nhận, đi cùng đường với thông báo của admin (n.feedback).
    Người dùng xoá thông báo nào thì chỉ ẩn ở tài khoản của họ (h trong hsk_notice_seen_v1: { mã: ngày });
    nhắc việc bị xoá chỉ ẩn hết hôm đó. "Đã xem tới đâu" lưu ở hsk_notice_seen_v1 và được đồng bộ theo tài khoản. */
 (function () {
@@ -98,8 +99,13 @@
     var li = el("li", "notice" + (isNew ? " new" : "") + (n.at ? " from-admin" : "")), box = el(n.href ? "a" : "div", "notice-body");
     if (n.href) { box.href = n.href; box.addEventListener("click", close); }
     box.appendChild(el("strong", "", n.title));
-    if (n.text) box.appendChild(n.at ? richText(n.text) : el("p", "", n.text));
-    if (n.at) box.appendChild(el("small", "", (n.mine ? "Gửi riêng cho bạn, " : "") + when(n.at)));
+    if (n.feedback) box.appendChild(el("p", "", n.text.length > 200 ? n.text.slice(0, 200) + "…" : n.text)); // chữ người dùng gõ: không biến thành link
+    else if (n.text) box.appendChild(n.at ? richText(n.text) : el("p", "", n.text));
+    if (n.at) box.appendChild(el("small", "", (n.mine ? "Gửi riêng cho bạn, " : "") + when(n.at) + (n.page ? ", trang " + n.page.replace(/index\.html$/, "") : "")));
+    if (n.feedback) box.appendChild(button("notice-link", "Mở góp ý", function () {
+      close();
+      if (!document.querySelector(".feedback-panel.show")) document.getElementById("feedbackFab").click();
+    }));
     li.appendChild(box);
     return li;
   }
