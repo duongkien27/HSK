@@ -125,7 +125,7 @@ async function runGrammarQuiz(el, points, { end, done }) {
       fb.innerHTML = `
         <strong>${ok ? 'Đúng rồi' : 'Chưa đúng'}</strong>
         <div class="gq-full"><span class="hanzi">${esc(full)}</span><button type="button" class="quiz-prompt-speak" data-speak="${encodeURIComponent(full)}" aria-label="Nghe câu này">${SPEAKER_ICON_SVG}</button></div>
-        <details${ok ? '' : ' open'}><summary>${x.g.title}</summary><div class="explain">${x.g.explanation_vn}</div></details>
+        <details${ok ? '' : ' open'}><summary>${x.g.title}</summary>${grammarExplainHtml(x.g.explanation_vn).top}${grammarExplainHtml(x.g.explanation_vn).more}</details>
         <button type="button" class="td-cta" id="gqNext">${queue.length ? 'Câu tiếp theo' : 'Xem kết quả'}</button>`;
       fb.querySelector('[data-speak]').addEventListener('click', () => speak(full));
       const next = document.getElementById('gqNext');

@@ -542,7 +542,7 @@ function renderMockExam(main) {
       <div class="mock-exam-card">
         <div class="mock-exam-audio">
           <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} File nghe (phần Nghe)</div>
-          <audio controls preload="none" src="${base}nghe.mp3"></audio>
+          <audio controls preload="none" data-label="File nghe" src="${base}nghe.mp3"></audio>
         </div>
         <div class="mock-exam-actions">
           <a href="#/mock-exam/live"><button class="btn btn-primary">Làm bài thi trực tiếp trên web</button></a>
@@ -563,6 +563,7 @@ function renderMockExam(main) {
       </div>
     </div>
   `;
+  setupAudio(main);
   const toggleBtn = document.getElementById('mockExamToggleAnswer');
   const answerWrap = document.getElementById('mockExamAnswerWrap');
   toggleBtn.addEventListener('click', () => {
@@ -640,7 +641,7 @@ function renderMockExamLive(main) {
         </div>
         <div class="me-audio-sticky">
           <div class="mock-exam-audio-label">${HEADPHONE_ICON_SVG} Audio phần Nghe</div>
-          <audio controls preload="none" id="meAudio" src="${base}${exam.audio}"></audio>
+          <audio controls preload="none" data-label="Phần Nghe" id="meAudio" src="${base}${exam.audio}"></audio>
         </div>
         ${sectionsHtml}
         <div class="me-result" id="meResult" style="display:none;"></div>
@@ -659,6 +660,7 @@ function renderMockExamLive(main) {
       </div>
     `;
 
+    setupAudio(main);
     const allQuestions = [];
     exam.sections.forEach(s => s.parts.forEach(p => p.questions.forEach(q => allQuestions.push({ ...q, sectionKey: s.key }))));
 
@@ -1123,7 +1125,7 @@ function qaSectionHtml(questions) {
 function exampleRowHtml(ex) {
   return `
     <div class="example-row info-wrap">
-      <div class="ex-cn hanzi">${ex.cn} <button class="vspeak vspeak-sm" data-speak="${encodeURIComponent(ex.cn)}" title="Phát âm">${SPEAKER_ICON_SVG}</button> ${infoToggleBtnHtml()}</div>
+      <div class="ex-cn hanzi"><span>${ex.cn}</span> <button class="vspeak vspeak-sm" data-speak="${encodeURIComponent(ex.cn)}" title="Phát âm">${SPEAKER_ICON_SVG}</button> ${infoToggleBtnHtml()}</div>
       <div class="ex-info info-body hide-content">
         ${ex.pinyin ? `<div class="ex-pinyin">${ex.pinyin}</div>` : ''}
         ${ex.vn ? `<div class="ex-vn">${ex.vn}</div>` : ''}
@@ -1133,11 +1135,14 @@ function exampleRowHtml(ex) {
 }
 
 function grammarCardHtml(g, footer = '') {
+  const explain = grammarExplainHtml(g.explanation_vn), seen = new Set(); // vài câu ví dụ trong data bị lặp
+  const examples = (g.examples || []).filter(e => !seen.has(e.cn) && seen.add(e.cn));
   return `
     <div class="grammar-card">
       <h3 class="hanzi">${g.title}</h3>
-      <div class="explain">${g.explanation_vn}</div>
-      ${(g.examples || []).map(exampleRowHtml).join('')}
+      ${explain.top}
+      ${examples.length ? `<h4 class="gv-h">Ví dụ</h4>${examples.map(exampleRowHtml).join('')}` : ''}
+      ${explain.more}
       ${footer}
     </div>`;
 }
@@ -1599,13 +1604,11 @@ function renderTextsTab(el, lesson) {
       <div class="audio-row">
         ${t.audio_dialogue ? `
           <div class="audio-block">
-            <span class="audio-label">Băng nghe bài khóa</span>
-            <audio controls preload="none" src="${audioSrc(t.audio_dialogue)}"></audio>
+            <audio controls preload="none" data-label="Nghe bài khóa" src="${audioSrc(t.audio_dialogue)}"></audio>
           </div>` : ''}
         ${t.audio_vocab ? `
           <div class="audio-block">
-            <span class="audio-label">Băng nghe từ mới</span>
-            <audio controls preload="none" src="${audioSrc(t.audio_vocab)}"></audio>
+            <audio controls preload="none" data-label="Nghe từ mới" src="${audioSrc(t.audio_vocab)}"></audio>
           </div>` : ''}
       </div>
       <div class="text-scene">
@@ -1649,6 +1652,7 @@ function renderTextsTab(el, lesson) {
     </div>
   `;
   }).join('');
+  setupAudio(el);
 
   el.querySelectorAll('.toggle-chip').forEach(chip => {
     chip.addEventListener('click', () => {
