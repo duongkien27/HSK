@@ -16,7 +16,7 @@
 
   function cell(i) {
     var old = i.o ? '<span class="gt-old" aria-hidden="true">' + i.o : i.s ? '<span class="gt-old gt-seal" aria-hidden="true">' + i.s : '<span class="gt-old gt-kai" aria-hidden="true">' + i.c;
-    return '<li data-c="' + i.c + '"><a href="#' + i.c + '">' + old + '</span><span class="hanzi">' + i.c + "</span><small>" + esc(i.vn) + "</small></a></li>";
+    return '<li data-c="' + i.c + '"><a href="#' + i.c + '">' + old + '</span><span class="hanzi">' + i.c + "</span><small><b>" + esc(i.py) + "</b>" + esc(i.vn) + "</small></a></li>";
   }
   function match(i, q) {
     return i.c === q || i.t === q || [i.py, i.hv, i.vn].some(function (x) { return plain(x).split(/[\s,;()]+/).some(function (w) { return w.indexOf(q) === 0; }) || plain(x).indexOf(q) === 0; });
