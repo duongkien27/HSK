@@ -33,7 +33,8 @@
   /* Điện thoại: lướt xuống thì thanh trên và thanh dưới trượt đi, kéo ngược lên một chút là hiện lại (CSS ở body.bars-off).
      Trang của từng cấp cuộn trong #main, các trang ngoài cuộn cả cửa sổ. */
   function autoHide(app) {
-    var box = app && document.getElementById("main"), page = document.scrollingElement, last = 0, turn = 0, off = false;
+    var box = app && document.getElementById("main"), page = document.scrollingElement, last = 0, turn = 0, hand = 0, off = false;
+    ["touchmove", "wheel", "keydown"].forEach(function (e) { window.addEventListener(e, function () { hand = Date.now(); }, { passive: true }); });
     function set(v) { if (v !== off) { off = v; document.body.classList.toggle("bars-off", v); } }
     function top() { // iOS kéo quá đầu hoặc cuối trang rồi nảy lại: không tính là đổi chiều
       var el = box || page;
@@ -43,7 +44,7 @@
     (box || window).addEventListener("scroll", function () {
       if (document.body.style.position === "fixed") return; // đang mở popup, trang bị khóa cuộn
       var y = top();
-      if (Math.abs(y - last) > window.innerHeight / 2) last = turn = y; // nhảy tới chỗ cũ khi tải lại trang, không phải tay lướt
+      if (y > last && Date.now() - hand > 1500) last = turn = y; // trang tự nhảy (tải lại, mở chỗ cũ), không phải tay lướt
       if ((y > last) !== (last > turn)) turn = last; // vừa đổi chiều
       last = y;
       if (y < 64) set(false);
