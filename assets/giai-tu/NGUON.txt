@@ -5,6 +5,10 @@ giap-cot.woff2: rút gọn từ CWJiaGu, gói npm @banagiouhc/cw-universal 1.6.2
   và JGW dataset của Li Qing-sheng, Bian Yu-lin (CC BY 4.0, DOI 10.5281/zenodo.22467946).
   Giấy phép: SIL Open Font License 1.1, toàn văn bên dưới.
 tieu-trien.woff2: rút gọn từ 全字庫說文解字 (CNS11643 全字庫, Đài Loan), gói npm @fontpkg/ebas 1.0.0.
+khai-thu.woff2: rút gọn từ Ma Shan Zheng, Copyright 2018 The Ma Shan Zheng Project Authors, SIL Open Font License 1.1.
+le/: chữ lệ giữ nguyên nét từ 教育部隸書 (TW-MOE-Li 3.00), 中華民國教育部, giấy phép CC BY-ND 3.0 Đài Loan
+  (https://creativecommons.org/licenses/by-nd/3.0/tw/).
+tranh/: hình minh họa tự vẽ cho web này.
 data.json: lời giải tự viết cho web này.
 
 ----------------------------------------------------------------
@@ -102,4 +106,3 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
-Tranh minh họa trong thư mục tranh/: vẽ riêng cho qiuhonghsk bằng công cụ tạo ảnh của Canva.
