@@ -1505,8 +1505,8 @@ function wireDictationEvents(container, audioEl, onCheck) {
   });
 }
 
-/* ===== Hội thoại 3D (scene3d/) — nút phát thêm dưới tranh trong sách ===== */
-// Mọi bài hội thoại có băng nghe đều có cảnh 3D.
+/* ===== Hội thoại có hình — nút phát thêm dưới tranh bài khóa ===== */
+// Bài đã có đủ tranh nền và nhân vật thì dùng hoạt hình (scene2d/), còn lại dùng cảnh 3D (scene3d/).
 const scene3dId = (lesson, ti) => {
   const t = lesson.texts[ti];
   return t.type === 'dialogue' && t.audio_dialogue ? `${levelDir()}/${lesson.id}/${ti}` : '';
@@ -1528,7 +1528,7 @@ function mountScene3d(card, lesson, t, ti) {
     if (noBook) { book.hidden = true; return; }
     noBook = true; label(); book.src = `../assets/people/posters/${id.replace(/\//g, '-')}.webp${GAME_ASSET_VERSION}`;
   };
-  const label = () => { btn.innerHTML = box.classList.contains('is-3d') ? (noBook ? 'Đóng hội thoại 3D' : 'Xem tranh trong sách') : `${S3_PLAY_ICON} Xem hội thoại 3D`; };
+  const label = () => { btn.innerHTML = box.classList.contains('is-3d') ? (noBook ? 'Đóng hội thoại' : 'Xem lại tranh') : `${S3_PLAY_ICON} Xem hội thoại`; };
   label();
   book.addEventListener('error', lostBook);
   if (book.complete && !book.naturalWidth) lostBook();
@@ -1539,12 +1539,14 @@ function mountScene3d(card, lesson, t, ti) {
     const undo = [];
     btn.disabled = true; btn.textContent = 'Đang dựng cảnh…';
     try {
-      const mod = await import(`./scene3d/stage.js${GAME_ASSET_VERSION}`);
+      const who = t.lines.flatMap(l => resolveSpeakers(l.speaker).map(s => s.label));
+      const toon = await import(`./scene2d/scenes.js${GAME_ASSET_VERSION}`).then(m => m.ready(id, who));
+      const mod = await import(`./${toon ? 'scene2d' : 'scene3d'}/stage.js${GAME_ASSET_VERSION}`);
       const marks = alignLinesToTimestamps(t.lines, await fetchDictationTimestamps(t.audio_dialogue));
       if (!box.isConnected) return; // đã rời trang trong lúc chờ tải
       const lines = t.lines.map((l, i) => ({ cn: l.cn, names: resolveSpeakers(l.speaker).map(s => s.label), ...(marks[i] || {}) }));
       if (closeScene3d) closeScene3d();
-      box.classList.add('is-3d');
+      box.classList.add('is-3d'); box.classList.toggle('is-toon', toon);
       const stage = await mod.createStage(box, {
         id, lines, audio, audioUrl: audio.src, pinyinUrl: `../pronounce/pinyin.json${GAME_ASSET_VERSION}`,
         onLine: (i) => rows.forEach((r, k) => r.classList.toggle('speaking', k === i)),
@@ -1569,7 +1571,7 @@ function mountScene3d(card, lesson, t, ti) {
       audio.play().catch(() => {});
     } catch (e) {
       console.warn(e);
-      box.classList.remove('is-3d'); btn.textContent = 'Máy này chưa hiện được cảnh 3D';
+      box.classList.remove('is-3d'); btn.textContent = 'Máy này chưa hiện được hội thoại';
     }
   });
 }
