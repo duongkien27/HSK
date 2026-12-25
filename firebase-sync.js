@@ -1266,7 +1266,7 @@ const newComments = {
   },
   latest(d) {
     const at = d && d.data().createdAt;
-    if (at) this.newest = Math.max(this.newest, at.toMillis());
+    if (at && at.toMillis() > this.newest) { this.newest = at.toMillis(); refreshFeedbackCount(); } // tổng số nảy cùng lúc với số đỏ
     if (this.isOpen()) this.see();
   },
   see() {
