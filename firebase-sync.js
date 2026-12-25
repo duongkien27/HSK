@@ -763,6 +763,7 @@ async function runSync(uid) {
   if (buildPush()) scheduleCloudPush();
 
   rankOff = !!cloud.rankOff;
+  tops = cloud.tops || {};
   if (typeof cloud.nick === "string") nick = cloud.nick;
 
   // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
@@ -770,6 +771,7 @@ async function runSync(uid) {
   reminder.onCloud(uid, cloud.push);
   saveWho(ref, cloud.who);
   publishRank(true);
+  settleWeek().catch((e) => console.warn("Chưa chốt được hạng tuần trước:", e));
 }
 
 // Tên và ảnh nằm trong tài khoản Google chứ không có trong database: ghi một lần, đổi thì ghi lại.
@@ -921,6 +923,7 @@ onAuthStateChanged(auth, (user) => {
    chỉ tốn một lượt đọc dù có bao nhiêu người. Ai đã đăng nhập cũng đọc được bảng, vì vậy ở đây
    chỉ có tên, ảnh và tổng giờ; dữ liệu học trong users/{uid} vẫn riêng tư.
    Mỗi field: n tên, p ảnh, w thứ Hai đầu tuần, ws giây và wd số ngày học trong tuần đó,
+   pw và pws: thứ Hai và số giây của tuần liền trước (để chốt hạng khi người khác đã sang tuần mới),
    m tháng, ms và md tương tự, x = 1 khi admin ẩn (firestore.rules không cho tự bỏ). */
 const RANK_EVERY_MS = 5 * 60000, RANK_MAX_DAY = 57600; // tính nhiều nhất 16 giờ mỗi ngày
 const rankRef = doc(db, "boards", "study");
@@ -930,14 +933,15 @@ let nick; // undefined: chưa hỏi
 const isoDay = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 function rankPeriod() {
   const t = new Date();
-  return { w: isoDay(new Date(t.getFullYear(), t.getMonth(), t.getDate() - (t.getDay() + 6) % 7)), m: isoDay(t).slice(0, 7), last: isoDay(new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1)) };
+  const monday = (back) => isoDay(new Date(t.getFullYear(), t.getMonth(), t.getDate() - (t.getDay() + 6) % 7 - back));
+  return { w: monday(0), pw: monday(7), m: isoDay(t).slice(0, 7), last: isoDay(new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1)) };
 }
 function rankEntry(name, photo, days) {
-  const { w, m, last } = rankPeriod(), e = { n: String(name || "").slice(0, 60), p: String(photo || "").slice(0, 300), w, ws: 0, wd: 0, m, ms: 0, md: 0 };
+  const { w, pw, m, last } = rankPeriod(), e = { n: String(name || "").slice(0, 60), p: String(photo || "").slice(0, 300), w, ws: 0, wd: 0, pw, pws: 0, m, ms: 0, md: 0 };
   Object.keys(days || {}).forEach((d) => {
     const s = Math.round(Math.min(RANK_MAX_DAY, Number(days[d]) || 0));
     if (s <= 0 || d > last) return; // máy ở múi giờ khác có thể đã sang ngày mai
-    if (d >= w) { e.ws += s; e.wd++; }
+    if (d >= w) { e.ws += s; e.wd++; } else if (d >= pw) e.pws += s;
     if (d.slice(0, 7) === m) { e.ms += s; e.md++; }
   });
   return e;
@@ -948,9 +952,13 @@ const myRankEntry = () => rankEntry(nick || currentUser.displayName, currentUser
 function publishRank(now) {
   if (!canPush() || rankOff || nick === undefined || (!now && Date.now() - rankAt < RANK_EVERY_MS)) return;
   const uid = currentUser.uid, entry = myRankEntry(), key = uid + JSON.stringify(entry);
-  if (key === rankSent || !(entry.ws || entry.ms)) return;
+  if (key === rankSent || !(entry.ws || entry.ms || entry.pws)) return;
   rankAt = Date.now();
-  setDoc(rankRef, { [uid]: entry }, { merge: true }).then(() => { rankSent = key; }, (e) => console.warn("Không cập nhật được bảng xếp hạng:", e));
+  const send = (row) => setDoc(rankRef, { [uid]: row }, { merge: true });
+  send(entry).catch((e) => {
+    if (!e || e.code !== "permission-denied") throw e;
+    return send({ ...entry, pw: deleteField(), pws: deleteField() }); // firestore.rules trên máy chủ còn là bản cũ, chưa cho hai field này
+  }).then(() => { rankSent = key; }, (e) => console.warn("Không cập nhật được bảng xếp hạng:", e));
 }
 
 // Đọc bảng trong lúc publishRank() đang ghi thì getDoc() (cả getDocFromServer()) trả về bản
@@ -967,7 +975,26 @@ function readRankBoard() {
   });
 }
 
+/* Chốt hạng tuần trước, mỗi tuần một lần, ghi vào users/{uid}.tops = { "thứ Hai": hạng, 0 là ngoài top 3 }.
+   Người chưa mở web tuần này thì dòng của họ vẫn là tuần trước (w), ai mở rồi thì nằm ở pw. */
+const TOP_MIN = 5; // tuần có ít người hơn thì không tính hạng
+let tops = {};
+async function settleWeek() {
+  const { pw } = rankPeriod();
+  if (!canPush() || rankOff || nick === undefined || pw in tops || !myRankEntry().pws) return;
+  const uid = currentUser.uid, rows = Object.entries(await rankApi.load());
+  if (!canPush() || currentUser.uid !== uid) return;
+  if (rows.some(([, v]) => v.w > pw && v.pw === undefined && !v.x)) return; // dòng ghi bằng bản web cũ: chưa biết đủ, để lần sau
+  const list = rows.filter(([, v]) => !v.x).map(([id, v]) => [id, v.w === pw ? v.ws : v.pw === pw ? v.pws : 0]).filter((r) => r[1] > 0)
+    .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
+  const at = list.findIndex((r) => r[0] === uid) + 1, rank = list.length >= TOP_MIN && at <= 3 ? at : 0;
+  await updateUser(doc(db, "users", uid), { ["tops." + pw]: rank });
+  tops = { ...tops, [pw]: rank };
+  window.dispatchEvent(new CustomEvent("hsk:tops"));
+}
+
 const rankApi = {
+  tops: () => tops,
   // { uid: field }. Phần của chính mình lấy theo số mới nhất trên máy.
   async load() {
     const snap = await readRankBoard(), all = (snap.exists() && snap.data()) || {};
@@ -1004,14 +1031,14 @@ const rankAdmin = {
   // Người chưa mở web từ lúc có bảng thì chưa có tên trong bảng: admin mở trang là thêm giúp từ
   // giờ học đã lưu (chưa được hỏi nickname thì để trống tên và ảnh), và bỏ những dòng của tháng trước. Tốn một lượt đọc cho mỗi người dùng.
   async fill(all) {
-    const { w, m } = rankPeriod(), patch = {};
+    const { w, pw, m } = rankPeriod(), patch = {};
     (await getDocs(collection(db, "users"))).docs.forEach((d) => {
       const u = d.data(), who = u.who || {}, old = all[d.id] || {}, known = typeof u.nick === "string";
       if (d.id === currentUser.uid || u.rankOff) return;
       const e = rankEntry(known ? u.nick || who.n : "", known ? who.p : "", sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})]));
-      if (e.ws > (old.w === w ? old.ws : 0) || e.ms > (old.m === m ? old.ms : 0)) patch[d.id] = e;
+      if (e.ws > (old.w === w ? old.ws : 0) || e.ms > (old.m === m ? old.ms : 0) || e.pws > (old.w === pw ? old.ws : old.pw === pw ? old.pws : 0) || (old.w === w && old.pw === undefined)) patch[d.id] = e;
     });
-    const drop = Object.keys(all).filter((id) => !patch[id] && !all[id].x && all[id].w !== w && all[id].m !== m);
+    const drop = Object.keys(all).filter((id) => !patch[id] && !all[id].x && all[id].w !== w && all[id].w !== pw && all[id].m !== m);
     if (!drop.length && !Object.keys(patch).length) return all;
     await setDoc(rankRef, Object.assign({}, patch, Object.fromEntries(drop.map((id) => [id, deleteField()]))), { merge: true });
     return rankApi.load();

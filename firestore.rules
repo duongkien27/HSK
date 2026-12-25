@@ -50,13 +50,15 @@ service cloud.firestore {
           && request.auth.token.email == "duongkien.hust@gmail.com";
       }
       function okRow(v) {
-        return v.keys().hasOnly(['n', 'p', 'w', 'ws', 'wd', 'm', 'ms', 'md', 'x'])
+        return v.keys().hasOnly(['n', 'p', 'w', 'ws', 'wd', 'pw', 'pws', 'm', 'ms', 'md', 'x'])
           && v.n is string && v.n.size() <= 60
           && v.p is string && v.p.size() <= 300
           && v.w is string && v.w.size() == 10
           && v.m is string && v.m.size() == 7
           && v.ws is int && v.ws >= 0 && v.ws <= 460800
           && v.ms is int && v.ms >= 0 && v.ms <= 1843200
+          && v.get('pw', '2000-01-01') is string && v.get('pw', '2000-01-01').size() == 10
+          && v.get('pws', 0) is int && v.get('pws', 0) >= 0 && v.get('pws', 0) <= 460800
           && v.wd is int && v.wd >= 0 && v.wd <= 8
           && v.md is int && v.md >= 0 && v.md <= 31;
       }
