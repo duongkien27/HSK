@@ -3,7 +3,7 @@ service cloud.firestore {
   match /databases/{database}/documents {
     match /users/{userId} {
       allow read, write: if request.auth != null && request.auth.uid == userId;
-      // Admin chỉ được xem, để lập bảng xếp hạng giờ học (xep-hang.html).
+      // Admin chỉ được xem, để thêm người chưa có tên vào bảng xếp hạng.
       allow read: if request.auth != null
         && request.auth.token.email == "duongkien.hust@gmail.com";
     }
@@ -39,6 +39,37 @@ service cloud.firestore {
         && request.resource.data.items is list
         && request.resource.data.items.size() <= 30;
       allow delete: if isAdmin();
+    }
+
+    // Bảng xếp hạng giờ học: một document, mỗi người một field theo uid. Người
+    // đã đăng nhập xem được cả bảng nhưng chỉ sửa được dòng của mình. Dòng bị
+    // admin ẩn (x) thì chủ dòng không tự bỏ ẩn hay xoá được.
+    match /boards/study {
+      function isAdmin() {
+        return request.auth != null
+          && request.auth.token.email == "duongkien.hust@gmail.com";
+      }
+      function okRow(v) {
+        return v.keys().hasOnly(['n', 'p', 'w', 'ws', 'wd', 'm', 'ms', 'md', 'x'])
+          && v.n is string && v.n.size() <= 60
+          && v.p is string && v.p.size() <= 300
+          && v.w is string && v.w.size() == 10
+          && v.m is string && v.m.size() == 7
+          && v.ws is int && v.ws >= 0 && v.ws <= 460800
+          && v.ms is int && v.ms >= 0 && v.ms <= 1843200
+          && v.wd is int && v.wd >= 0 && v.wd <= 8
+          && v.md is int && v.md >= 0 && v.md <= 31;
+      }
+      function okMine(before, after) {
+        return after.diff(before).affectedKeys().hasOnly([request.auth.uid])
+          && (!(request.auth.uid in after) || okRow(after[request.auth.uid]))
+          && before.get([request.auth.uid, 'x'], 0) == after.get([request.auth.uid, 'x'], 0);
+      }
+      allow get: if request.auth != null;
+      allow create: if isAdmin()
+        || (request.auth != null && okMine({}, request.resource.data));
+      allow update: if isAdmin()
+        || (request.auth != null && okMine(resource.data, request.resource.data));
     }
 
     // Theme toàn site (mặc định/noel/tết...) — ai cũng đọc được (kể cả

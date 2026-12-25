@@ -61,7 +61,8 @@
 
    8) noticeSeen, 9) week: xem maxSeen() và week.js.
 
-   11) who { n: tên, p: ảnh } của tài khoản Google: chỉ để hiện trong bảng xếp hạng (rank.js), xem saveWho().
+   11) who { n: tên, p: ảnh } của tài khoản Google: để hiện trong bảng xếp hạng, xem saveWho().
+      rankOff: người này không muốn có tên trong bảng. Bảng nằm ở document boards/study, xem publishRank().
 
    10) push (nhắc học qua thông báo của máy): không đi qua localStorage, mỗi máy
       ghi thẳng ô của mình, xem reminder.js.
@@ -518,6 +519,7 @@ async function pushNow() {
   // Trong lúc chờ mạng có thể đã đổi tài khoản: baseline trên máy không còn là của uid này.
   if (!canPush() || currentUser.uid !== uid) return true;
   push.commit();
+  publishRank();
   // Người dùng có thể đã đổi tiếp trong lúc chờ (vd. bỏ dấu đúng từ vừa gửi).
   if (buildPush()) scheduleCloudPush();
   return true;
@@ -763,6 +765,8 @@ async function runSync(uid) {
   window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
   reminder.onCloud(uid, cloud.push);
   saveWho(ref, cloud.who);
+  rankOff = !!cloud.rankOff;
+  publishRank(true);
 }
 
 // Tên và ảnh nằm trong tài khoản Google chứ không có trong database: ghi một lần, đổi thì ghi lại.
@@ -825,8 +829,7 @@ function renderAuthUI(user) {
       const dropdown = document.createElement("div");
       dropdown.className = "auth-dropdown";
       const themeItemsHtml = user.email === ADMIN_EMAIL
-        ? `<a class="auth-dropdown-item" href="${profileHref().replace(/profile\.html.*/, "xep-hang.html")}">🏆 Xếp hạng giờ học (thử)</a>
-           <div class="auth-dropdown-sep"></div>
+        ? `<div class="auth-dropdown-sep"></div>
            <div class="auth-dropdown-label">Đổi theme (admin)</div>
            ${THEME_OPTIONS.map((t) => `<button type="button" class="auth-dropdown-item" data-theme-opt="${t.id}">${t.label}</button>`).join("")}`
         : "";
@@ -897,6 +900,7 @@ onAuthStateChanged(auth, (user) => {
   reminder.setUser(user ? user.uid : null);
   watchNotices(user);
   window.__hskAuthUser = user;
+  window.__hskRank = user ? Object.assign({ admin: user.email === ADMIN_EMAIL ? rankAdmin : null }, rankApi) : null;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
   if (user) {
     // Luôn đọc lại database mỗi lần tải trang khi đã đăng nhập (không còn
@@ -907,6 +911,83 @@ onAuthStateChanged(auth, (user) => {
     markReady();
   }
 });
+
+/* ===== Bảng xếp hạng giờ học (giao diện ở rank.js) =====
+   Cả bảng nằm trong MỘT document boards/study, mỗi người một field theo uid, nên xem bảng
+   chỉ tốn một lượt đọc dù có bao nhiêu người. Ai đã đăng nhập cũng đọc được bảng, vì vậy ở đây
+   chỉ có tên, ảnh và tổng giờ; dữ liệu học trong users/{uid} vẫn riêng tư.
+   Mỗi field: n tên, p ảnh, w thứ Hai đầu tuần, ws giây và wd số ngày học trong tuần đó,
+   m tháng, ms và md tương tự, x = 1 khi admin ẩn (firestore.rules không cho tự bỏ). */
+const RANK_EVERY_MS = 5 * 60000, RANK_MAX_DAY = 57600; // tính nhiều nhất 16 giờ mỗi ngày
+const rankRef = doc(db, "boards", "study");
+let rankOff = false, rankSent = "", rankAt = 0;
+
+const isoDay = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+function rankPeriod() {
+  const t = new Date();
+  return { w: isoDay(new Date(t.getFullYear(), t.getMonth(), t.getDate() - (t.getDay() + 6) % 7)), m: isoDay(t).slice(0, 7), last: isoDay(new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1)) };
+}
+function rankEntry(name, photo, days) {
+  const { w, m, last } = rankPeriod(), e = { n: String(name || "").slice(0, 60), p: String(photo || "").slice(0, 300), w, ws: 0, wd: 0, m, ms: 0, md: 0 };
+  Object.keys(days || {}).forEach((d) => {
+    const s = Math.round(Math.min(RANK_MAX_DAY, Number(days[d]) || 0));
+    if (s <= 0 || d > last) return; // máy ở múi giờ khác có thể đã sang ngày mai
+    if (d >= w) { e.ws += s; e.wd++; }
+    if (d.slice(0, 7) === m) { e.ms += s; e.md++; }
+  });
+  return e;
+}
+const myRankEntry = () => rankEntry(currentUser.displayName, currentUser.photoURL, readLocal(STUDY_TIME_KEY));
+
+// Đưa giờ học của người này lên bảng: mỗi lần tải trang, rồi nhiều nhất 5 phút một lần.
+function publishRank(now) {
+  if (!canPush() || rankOff || (!now && Date.now() - rankAt < RANK_EVERY_MS)) return;
+  const uid = currentUser.uid, entry = myRankEntry(), key = uid + JSON.stringify(entry);
+  if (key === rankSent || !(entry.ws || entry.ms)) return;
+  rankAt = Date.now();
+  setDoc(rankRef, { [uid]: entry }, { merge: true }).then(() => { rankSent = key; }, (e) => console.warn("Không cập nhật được bảng xếp hạng:", e));
+}
+
+const rankApi = {
+  // { uid: field }. Phần của chính mình lấy theo số mới nhất trên máy.
+  async load() {
+    const snap = await getDoc(rankRef), all = (snap.exists() && snap.data()) || {};
+    if (canPush()) {
+      const uid = currentUser.uid, hidden = (all[uid] || {}).x;
+      if (rankOff) delete all[uid];
+      else all[uid] = Object.assign(myRankEntry(), hidden ? { x: 1 } : {});
+    }
+    return all;
+  },
+  period: rankPeriod,
+  isOff: () => rankOff,
+  async setOff(off) {
+    const uid = currentUser.uid;
+    await updateUser(doc(db, "users", uid), { rankOff: off });
+    rankOff = off;
+    rankSent = "";
+    if (off) await setDoc(rankRef, { [uid]: deleteField() }, { merge: true });
+    else publishRank(true);
+  },
+};
+const rankAdmin = {
+  hide: (uid, on) => setDoc(rankRef, { [uid]: { x: on ? 1 : deleteField() } }, { merge: true }),
+  // Người chưa mở web từ lúc có bảng thì chưa có tên trong bảng: admin mở trang là thêm giúp từ
+  // giờ học đã lưu, và bỏ những dòng của tháng trước. Tốn một lượt đọc cho mỗi người dùng.
+  async fill(all) {
+    const { w, m } = rankPeriod(), patch = {};
+    (await getDocs(collection(db, "users"))).docs.forEach((d) => {
+      const u = d.data(), who = u.who || {}, old = all[d.id] || {};
+      if (d.id === currentUser.uid || u.rankOff) return;
+      const e = rankEntry(who.n || old.n, who.p || old.p, sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})]));
+      if (e.ws > (old.w === w ? old.ws : 0) || e.ms > (old.m === m ? old.ms : 0)) patch[d.id] = e;
+    });
+    const drop = Object.keys(all).filter((id) => !patch[id] && !all[id].x && all[id].w !== w && all[id].m !== m);
+    if (!drop.length && !Object.keys(patch).length) return all;
+    await setDoc(rankRef, Object.assign({}, patch, Object.fromEntries(drop.map((id) => [id, deleteField()]))), { merge: true });
+    return rankApi.load();
+  },
+};
 
 /* ===== Thông báo từ admin =====
    Mỗi người nhận là một "hộp" trong collection "notices": hộp "all" cho mọi
@@ -954,13 +1035,6 @@ function editNoticeBox(name, change) {
   });
 }
 const noticeAdmin = {
-  // Giờ học của mọi người cho bảng xếp hạng: [{ id, name, photo, days: { "2026-12-25": giây } }]. Tốn một lượt đọc cho mỗi người.
-  async studyDays() {
-    return (await getDocs(collection(db, "users"))).docs.map((d) => {
-      const u = d.data(), who = u.who || {};
-      return { id: d.id, name: String(who.n || ""), photo: String(who.p || ""), days: sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})]) };
-    });
-  },
   // boxes: ["all"] hoặc danh sách email. Trả về các hộp gửi không được.
   async send(boxes, title, text) {
     const at = Date.now(), item = { id: at.toString(36) + Math.random().toString(36).slice(2, 6), title, text, at };

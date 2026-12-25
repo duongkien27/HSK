@@ -116,7 +116,7 @@
     if (!host || document.getElementById("profileLock")) return;
     var box = document.createElement("section");
     box.className = "profile-card profile-lock"; box.id = "profileLock";
-    box.innerHTML = "<h2>Thống kê của bạn</h2><p>Đăng nhập để xem thời gian học, từ đã thuộc và kết quả thi thử.</p>" +
+    box.innerHTML = (document.getElementById("rank") ? "<h2>Xếp hạng giờ học</h2><p>Đăng nhập để xem tuần này bạn đứng thứ mấy.</p>" : "<h2>Thống kê của bạn</h2><p>Đăng nhập để xem thời gian học, từ đã thuộc và kết quả thi thử.</p>") +
       '<button type="button" class="btn btn-primary">Đăng nhập</button>';
     host.prepend(box); // nút trong thẻ này không có trong OPEN nên bấm vào là hiện popup
     show();

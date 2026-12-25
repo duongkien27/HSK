@@ -492,6 +492,7 @@ function renderHome(main) {
       ${homeSlidesHtml({ title: `Bài ${next.id}`, html: resume })}
 
       ${homeTodayHtml()}
+      <div id="rankHome"></div>
 
       <section class="level-prog" aria-label="Tiến độ ${APP_CONFIG.level}">
         <div class="level-prog-head"><p><strong id="homeKnownCount">${learned}</strong> / ${total} từ đã thuộc</p>
@@ -522,6 +523,7 @@ function renderHome(main) {
       </details>
     </div>
   `;
+  if (window.HSKRank) HSKRank.home();
   window.addSiteFooter(main);
   startHomeSlides(main.querySelector('.promo'));
 }
