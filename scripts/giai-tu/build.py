@@ -1,4 +1,4 @@
-"""Tạo từ chu.txt và mo-rong.txt: assets/giai-tu/data.json (danh sách), loi/<chương>.json (lời giải), ba phông chữ rút gọn, tranh/ (hình tự vẽ, xem ghep.py) và le/ (chữ lệ thư).
+"""Tạo từ chu.txt và mo-rong.txt: assets/giai-tu/data.json (danh sách), loi/<chương>.json (lời giải), goi-nho.json (câu gợi nhớ và tranh cho trang từ vựng, flashcard), ba phông chữ rút gọn, tranh/ (hình tự vẽ, xem ghep.py) và le/ (chữ lệ thư).
 Chạy: python build.py <CWJiaGu.otf> <全字庫說文解字.ttf> <MoeLI.ttf> <ma-shan-zheng-chinese-simplified.woff2>   (cần fonttools, brotli, svgelements, numpy)
 Phông gốc: npm @banagiouhc/cw-universal (giáp cốt văn), npm @fontpkg/ebas (tiểu triện). Giấy phép: assets/giai-tu/NGUON.txt"""
 import glob, hashlib, json, os, re, sys, tempfile
@@ -59,6 +59,7 @@ for key, c, trad, py, hv, vn, kind, hook, text, pic in rows:
     detail[key][c] = {"kind": kind, "hook": hook, "text": text, "pic": pic, "le": le, "k": k, "w": ws}
 groups = [{"name": g["name"], "id": k, "v": put(f"{OUT}/loi/{k}.json", json.dumps(detail[k], ensure_ascii=False, separators=(",", ":"))), "items": g["items"]} for k, g in by.items()]
 
+json.dump({r[1]: [r[7], detail[r[0]][r[1]]["pic"]] for r in rows}, open(f"{OUT}/goi-nho.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(groups, open(f"{OUT}/data.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 # rút mỗi phông gốc còn đúng các chữ cần rồi mới cắt mảnh cho nhanh
 tmp, small = tempfile.mkdtemp(), {}

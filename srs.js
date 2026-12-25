@@ -1,10 +1,11 @@
 /* Ôn tập ngắt quãng, sổ từ hay sai và bài học hôm nay. Nạp sau app.js, dùng chung các hàm của file đó.
 
-   Mỗi từ có một dòng "bậc,ngày,lúc,sai" trong localStorage (đồng bộ từng từ qua firebase-sync.js):
+   Mỗi từ có một dòng "bậc,ngày,lúc,sai,bậc viết,ngày viết" trong localStorage (đồng bộ từng từ qua firebase-sync.js):
    - bậc:  0..6, khoảng cách ôn lấy theo SRS_GAPS
    - ngày: số thứ tự ngày cần ôn lại (0: chưa vào lịch, -1: từ không còn trong giáo trình)
    - lúc:  giây của lần sửa cuối, hai máy sửa cùng một từ thì lấy bản mới hơn
-   - sai:  còn cần trả lời đúng bao nhiêu lần nữa mới ra khỏi sổ từ hay sai */
+   - sai:  còn cần trả lời đúng bao nhiêu lần nữa mới ra khỏi sổ từ hay sai
+   - bậc viết, ngày viết: như bậc và ngày nhưng cho tập viết (write.js); chưa viết lần nào thì không có */
 const SRS_KEY = KNOWN_KEY.replace('known', 'srs');
 const TODAY_KEY = KNOWN_KEY.replace('known', 'today');
 const SRS_GAPS = [1, 1, 3, 7, 16, 35, 90];
@@ -19,8 +20,8 @@ const dayNo = () => { const n = new Date(); return Math.floor((n.getTime() - n.g
 const readJson = (key) => { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } };
 const writeJson = (key, v) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } };
 let srsMap = readJson(SRS_KEY) || {};
-const srsGet = (key) => { const [s, d, t, w] = (srsMap[key] || '0,0,0,0').split(',').map(Number); return { s, d, t, w }; };
-const srsPut = (key, r) => { srsMap[key] = [r.s, r.d, r.t, r.w].join(','); };
+const srsGet = (key) => { const [s, d, t, w, v = 0, e = 0] = (srsMap[key] || '0,0,0,0').split(',').map(Number); return { s, d, t, w, v, e }; };
+const srsPut = (key, r) => { srsMap[key] = [r.s, r.d, r.t, r.w, ...(r.e ? [r.v, r.e] : [])].join(','); };
 function srsEdit(changes) { // [[khoá, bản ghi]]; đọc lại trước khi ghi vì tab khác có thể vừa đổi
   srsMap = readJson(SRS_KEY) || {};
   const now = Math.floor(Date.now() / 1000);
@@ -41,6 +42,14 @@ function srsGrade(key, ok, { strong = false, miss = true } = {}) {
     if (strong) { r.s = 0; r.d = today + 1; } else if (r.d > 0) { r.s = Math.max(0, r.s - 1); r.d = Math.min(r.d, today + 1); }
   }
   if (`${r.s},${r.d},${r.w}` !== before) srsEdit([[key, r]]);
+}
+/* Tự viết từ trí nhớ: có lịch riêng, không đụng tới lịch nhớ nghĩa. Viết đúng khi chưa tới hạn thì giữ nguyên lịch. */
+function srsWrite(key, ok) {
+  srsMap = readJson(SRS_KEY) || {};
+  const r = srsGet(key), today = dayNo();
+  if (ok && r.e > today) return;
+  const v = ok ? Math.min(r.v + 1, SRS_GAPS.length - 1) : 0;
+  srsEdit([[key, { ...r, v, e: today + SRS_GAPS[v] }]]);
 }
 /* Bấm ngôi sao: thuộc thì mai hỏi lại, bỏ thuộc thì rút khỏi lịch. */
 function srsStar(key, known) {
@@ -129,7 +138,7 @@ async function todayPlan() {
   return p;
 }
 const TODAY_STEPS = [
-  ['r', 'Ôn từ đến hạn', () => { const n = dueKeys().length; return n ? `${Math.min(n, TODAY_REVIEW_MAX)} từ` : 'Không có từ nào'; }],
+  ['r', 'Ôn từ đến hạn', () => { const n = dueKeys().length; return n ? `${Math.min(n, TODAY_REVIEW_MAX)} từ, rồi viết` : 'Không có từ nào'; }],
   ['m', 'Ôn ngữ pháp', (p) => `${(p.m || gramPicks()).length} điểm`],
   ['n', 'Học từ mới', (p) => { const n = p.n ? p.n.length : Math.min(TODAY_NEW, Math.max(0, totalVocabCount() - knownCount())); return n ? `${n} từ` : 'Đã học hết'; }],
   ['d', 'Nghe chép', () => '1 đoạn ngắn'],
@@ -182,7 +191,7 @@ async function renderToday(main) {
 function todayReview(panel, p, done, again) {
   const n = dueKeys().length;
   panel.innerHTML = `<h2>${n > TODAY_REVIEW_MAX ? `Ôn ${TODAY_REVIEW_MAX} trong ${n} từ đến hạn` : `Ôn ${n} từ đến hạn`}</h2>
-    <p>Nhìn chữ, tự nhớ nghĩa rồi lật thẻ. Nhớ thì vuốt phải, quên thì vuốt trái.</p>
+    <p>Nhìn chữ, tự nhớ nghĩa rồi lật thẻ. Nhớ thì vuốt phải, quên thì vuốt trái. Cuối phần này viết lại vài từ từ trí nhớ.</p>
     <button type="button" class="td-cta">Bắt đầu ôn</button>`;
   panel.querySelector('.td-cta').addEventListener('click', async (e) => {
     e.target.disabled = true;
@@ -208,6 +217,7 @@ function todayNew(panel, p, done, again) {
             ${canPronounce(v) ? `<button type="button" class="btn btn-ghost" id="tdSay">${MIC_ICON_SVG} Luyện đọc</button>` : ''}
             <button type="button" class="btn btn-ghost" id="tdWrite">${PENCIL_ICON_SVG} Nét chữ</button>
           </div>
+          <div class="glyphs" id="tdGlyph"></div>
           ${(v.examples || []).slice(0, 2).map(exampleRowHtml).join('')}
         </div>
         <div class="td-row">
@@ -215,6 +225,7 @@ function todayNew(panel, p, done, again) {
           <button type="button" class="td-cta" id="tdNext">${last ? 'Thử nhớ lại' : 'Từ tiếp theo'}</button>
         </div>`;
       attachVocabRowEvents(panel);
+      fillGlyphs(document.getElementById('tdGlyph'), hanziOf(v));
       const say = document.getElementById('tdSay'), prev = document.getElementById('tdPrev');
       if (say) say.addEventListener('click', () => openPronounceModal(v));
       if (prev) prev.addEventListener('click', () => { i--; show(); });
@@ -308,14 +319,20 @@ function todayDone(panel, plan, done, again) {
 }
 
 /* ===== Phiên lật thẻ: từ nào quên thì quay lại ở cuối phiên cho tới khi nhớ, chỉ tính điểm lần đầu ===== */
-function startCardRun(words, { title, grade, done }) {
-  fcRun = { title, grade, done, total: words.length, seen: new Set(), passed: new Set(), first: 0 };
+function startCardRun(words, { title, grade, done, then }) { // then: nhãn nút đi tiếp sau khi xong thẻ, bấm vào thì done nhận thêm goOn = true
+  fcRun = { title, grade, done, then, total: words.length, seen: new Set(), passed: new Set(), first: 0 };
   fcDeck = words; fcIndex = 0; fcScope = 'run'; fcMode = 'hanzi';
   openFlashcardModal();
 }
-function startReviewRun(words, done) {
+async function startReviewRun(words, done) {
+  const gen = routeGen;
+  let write = [];
+  try { write = await writeWords(words.map((v) => v.key)); } catch (e) { /* không tải được thì chỉ ôn thẻ */ }
+  if (gen !== routeGen) return;
   startCardRun(words, {
-    title: 'Ôn tập', done,
+    title: 'Ôn tập',
+    then: write.length && `Viết ${write.length} từ`,
+    done: (finished, goOn) => { if (goOn) startWriteRun(write, { test: true, done: () => done(finished) }); else done(finished); },
     grade: (v, ok, first) => {
       if (first) srsGrade(v.key, ok, { strong: true });
       if (ok) setKnown(v.key, true);
@@ -328,22 +345,36 @@ function renderReview(main) {
   const today = dayNo(), due = dueKeys().length, all = srsKeys((r) => r.d > 0);
   const days = Array.from({ length: 7 }, (_, i) => (i ? srsKeys((r) => r.d === today + i).length : due)), top = Math.max(...days, 1);
   const name = (i) => (i === 0 ? 'Nay' : i === 1 ? 'Mai' : ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'][(new Date().getDay() + i) % 7]);
-  const size = Math.min(due, REVIEW_MAX);
+  const size = Math.min(due, REVIEW_MAX), writeDue = writeDueKeys().length, toWrite = writeDue || srsKeys((r) => r.d > 0 && !r.e).length;
   main.innerHTML = `
     <div class="main-inner td">
       <div class="section-title">${REVIEW_ICON_SVG} Ôn tập</div>
       <section class="td-panel">
         <h2>${due ? `Hôm nay có ${due} từ cần ôn` : 'Hôm nay không còn từ nào cần ôn'}</h2>
         <p>${all.length ? 'Nhớ thì lần sau hỏi lại sau 1, 3, 7, 16 ngày rồi xa hơn. Quên thì mai hỏi lại ngay.' : 'Bạn chưa có từ nào trong lịch. Học từ mới hoặc đánh dấu từ đã thuộc, web sẽ tự hẹn ngày ôn.'}</p>
+        ${due ? '<p>Ôn xong thẻ thì viết lại vài từ từ trí nhớ.</p>' : ''}
         ${due ? `<button type="button" class="td-cta" id="rvStart">${due > size ? `Ôn ${size} từ đầu tiên` : `Ôn ${due} từ`}</button>` : Object.values(todayStatus()).every(Boolean) ? '' : '<a class="td-cta" href="#/today">Làm bài hôm nay</a>'}
       </section>
+      ${toWrite ? `<section class="td-panel td-write">
+        <div><h2>${writeDue ? `${writeDue} từ cần viết lại` : 'Bạn còn viết được không?'}</h2>
+        <p>Nhìn pinyin và nghĩa rồi tự viết chữ, web chấm từng nét.</p></div>
+        <button type="button" class="btn btn-ghost" id="rvWrite">${PENCIL_ICON_SVG} Kiểm tra viết</button>
+      </section>` : ''}
       ${all.length ? `<section class="td-week" aria-label="Số từ cần ôn 7 ngày tới">
         <h3>7 ngày tới</h3>
         <ol>${days.map((n, i) => `<li${i ? '' : ' class="now"'}><b>${n}</b><i style="height:${n ? Math.max(6, (n / top) * 84) : 2}px"></i><span>${name(i)}</span></li>`).join('')}</ol>
         <p>${all.length} từ đang nằm trong lịch ôn.</p>
       </section>` : ''}
     </div>`;
-  const btn = document.getElementById('rvStart'), gen = routeGen;
+  const btn = document.getElementById('rvStart'), gen = routeGen, writeBtn = document.getElementById('rvWrite');
+  if (writeBtn) writeBtn.addEventListener('click', async () => {
+    writeBtn.disabled = true;
+    try {
+      const keys = srsKeys((r) => r.d > 0 && !r.e).sort((a, b) => srsGet(b).s - srsGet(a).s), words = await writeWords(keys);
+      if (gen !== routeGen) return;
+      if (words.length) startWriteRun(words, { test: true, done: () => { if (gen === routeGen) route(); } }); else route();
+    } catch (e) { writeBtn.disabled = false; writeBtn.textContent = 'Không tải được từ, bấm để thử lại'; }
+  });
   if (btn) btn.addEventListener('click', async () => {
     btn.disabled = true;
     try {

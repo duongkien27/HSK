@@ -53,7 +53,7 @@
    6) gameBest: điểm cao từng trò chơi — lấy số lớn nhất.
 
    7) srs (lịch ôn + sổ từ hay sai, xem srs.js): từng từ một field path riêng
-      như known; giá trị là chuỗi "bậc,ngày,lúc,sai", hai bên khác nhau thì lấy
+      như known; giá trị là chuỗi "bậc,ngày,lúc,sai" (kèm lịch viết), hai bên khác nhau thì lấy
       bản có "lúc" lớn hơn. today (bài học hôm nay): ngày mới hơn thắng, cùng
       ngày thì gộp các phần đã làm. gram (lịch ôn ngữ pháp, xem grammar-quiz.js)
       và fill (kết quả điền câu vào đoạn văn, xem fill-passage.js) theo đúng

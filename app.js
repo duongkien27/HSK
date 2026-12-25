@@ -460,7 +460,7 @@ function renderHome(main) {
     ['#/flashcard', CARDS_ICON_SVG, 'Flashcard', 'Lật thẻ ôn từ'],
     ['#/games', GAME_ICON_SVG, 'Trò chơi', 'Vừa chơi vừa nhớ từ'],
     ['#/mock-exam', EXAM_ICON_SVG, 'Thi thử', 'Đề mẫu chính thức'],
-    ['#/vocab-all', BOOK_ICON_SVG, 'Vở tập viết', 'In ra để luyện chữ'],
+    ['#/vocab-all', PENCIL_ICON_SVG, 'Tập viết', 'Viết tay hoặc in vở'],
   ];
   const lessonCard = (l) => `
     <a class="lesson-card${l === next ? ' is-next' : ''}" href="#/lesson/${l.id}/vocab">
@@ -854,14 +854,16 @@ function attachVocabRowEvents(container) {
 function renderVocabAll(main) {
   main.innerHTML = `
     <div class="main-inner">
-      <div class="section-title">Toàn bộ từ vựng (${ALL_VOCAB.length} từ)</div>
+      <div class="section-title">Tập viết</div>
+      <p class="page-desc">Chọn bài rồi viết ngay trên màn hình, hoặc tạo vở để in ra giấy. Danh sách bên dưới có đủ ${ALL_VOCAB.length} từ của cấp này.</p>
       <div class="vocab-toolbar">
         <input type="search" id="vocabAllSearch" placeholder="Lọc theo Hán tự / pinyin / nghĩa…" value="${escapeHtml(state.searchQuery)}">
         <select id="vocabAllLesson">
           <option value="">Tất cả bài</option>
           ${LESSONS.map(l => `<option value="${l.id}">Bài ${l.id}</option>`).join('')}
         </select>
-        <button class="btn btn-primary" id="createWorkbookBtn" disabled title="Chọn một bài để tạo vở tập viết">✎ Tạo vở tập viết</button>
+        <button class="btn btn-primary" id="writeStartBtn">${PENCIL_ICON_SVG} Tập viết</button>
+        <button class="btn btn-ghost" id="createWorkbookBtn" disabled title="Chọn một bài để tạo vở tập viết">${BOOK_ICON_SVG} Tạo vở tập viết</button>
       </div>
       <div class="vocab-card-list" id="vocabAllList"></div>
     </div>
@@ -876,6 +878,13 @@ function renderVocabAll(main) {
     if (!lessonSel.value) return;
     openWritingWorkbook(parseInt(lessonSel.value, 10));
   });
+  // Viết 10 từ trong danh sách đang lọc: từ chưa viết lần nào trước, rồi tới từ hẹn viết lại sớm nhất.
+  const writeBtn = document.getElementById('writeStartBtn');
+  let shown = [];
+  writeBtn.addEventListener('click', () => {
+    const deck = shown.filter(canWrite).sort((a, b) => srsGet(a.key).e - srsGet(b.key).e).slice(0, WRITE_PRACTICE);
+    if (deck.length) startWriteRun(deck);
+  });
   function renderList() {
     const q = search.value.trim().toLowerCase();
     const lid = lessonSel.value;
@@ -884,6 +893,8 @@ function renderVocabAll(main) {
     if (q) items = items.filter(v =>
       v.hanzi.includes(q) || v.pinyin.toLowerCase().includes(q) || (v.vn || '').toLowerCase().includes(q)
     );
+    shown = items;
+    writeBtn.disabled = !items.some(canWrite);
     const listEl = document.getElementById('vocabAllList');
     if (!items.length) {
       listEl.innerHTML = `<div class="empty-state">Không tìm thấy từ nào khớp.</div>`;
@@ -2259,12 +2270,12 @@ function openFlashcardModal() {
   lockBodyScroll();
   showFlashcard();
 }
-function closeFlashcardModal() {
+function closeFlashcardModal(goOn = false) {
   document.getElementById('flashcardModal').classList.remove('show');
   unlockBodyScroll();
   const run = fcRun;
   fcRun = null;
-  if (run) run.done(run.passed.size === run.total);
+  if (run) run.done(run.passed.size === run.total, goOn);
 }
 
 function showFlashcard() {
@@ -2295,7 +2306,7 @@ function showFlashcard() {
       <div class="fc-complete">
         <div style="font-size:20px;">Xong ${fcRun.total} từ!</div>
         <div class="fc-hint">${fcRun.first === fcRun.total ? 'Bạn nhớ ngay tất cả.' : `Nhớ ngay ${fcRun.first} từ, ${fcRun.total - fcRun.first} từ phải nhắc lại.`}</div>
-        <div class="fc-complete-actions"><button class="btn btn-primary" id="fcRunDone">Xong</button></div>
+        <div class="fc-complete-actions">${fcRun.then ? '<button class="btn btn-ghost" id="fcRunDone">Để sau</button><button class="btn btn-primary" id="fcRunThen">' + fcRun.then + '</button>' : '<button class="btn btn-primary" id="fcRunDone">Xong</button>'}</div>
       </div>` : `
       <div class="fc-complete">
         <div style="font-size:20px; display:flex; align-items:center; justify-content:center; gap:8px;">Hoàn thành!</div>
@@ -2314,7 +2325,11 @@ function showFlashcard() {
     progress.textContent = fcRun ? `${fcRun.total} / ${fcRun.total}` : `${fcDeck.length} / ${fcDeck.length}`;
     document.getElementById('fcAnswers').style.visibility = 'hidden';
     if (controls) controls.style.display = 'none';
-    if (fcRun) { document.getElementById('fcRunDone').addEventListener('click', closeFlashcardModal); return; }
+    if (fcRun) {
+      document.getElementById('fcRunDone').addEventListener('click', () => closeFlashcardModal());
+      if (fcRun.then) document.getElementById('fcRunThen').addEventListener('click', () => closeFlashcardModal(true));
+      return;
+    }
     document.getElementById('fcRestartBtn').addEventListener('click', fcRestart);
     document.getElementById('fcNextLessonBtn').addEventListener('click', fcGoNext);
     return;
@@ -2330,12 +2345,13 @@ function showFlashcard() {
     ? `<div class="fc-examples">${v.examples.map(exampleRowHtml).join('')}</div>` : '';
   if (fcMode === 'hanzi') {
     front.innerHTML = `<div class="fc-hanzi hanzi">${v.hanzi}</div><div class="fc-hint">Chạm để lật thẻ</div>`;
-    back.innerHTML = `<div class="fc-pinyin">${v.pinyin}</div><div class="fc-pos">${v.pos || ''}</div><div class="fc-vn">${v.vn}</div>${examplesHtml}`;
+    back.innerHTML = `<div class="fc-pinyin">${v.pinyin}</div><div class="fc-pos">${v.pos || ''}</div><div class="fc-vn">${v.vn}</div><div class="glyphs"></div>${examplesHtml}`;
   } else {
     front.innerHTML = `<div class="fc-vn">${v.vn}</div><div class="fc-hint">Chạm để lật thẻ</div>`;
-    back.innerHTML = `<div class="fc-hanzi hanzi">${v.hanzi}</div><div class="fc-pinyin">${v.pinyin}</div><div class="fc-pos">${v.pos || ''}</div>${examplesHtml}`;
+    back.innerHTML = `<div class="fc-hanzi hanzi">${v.hanzi}</div><div class="fc-pinyin">${v.pinyin}</div><div class="fc-pos">${v.pos || ''}</div><div class="glyphs"></div>${examplesHtml}`;
   }
   front.scrollTop = back.scrollTop = 0;
+  fillGlyphs(back.querySelector('.glyphs'), hanziOf(v));
   attachVocabRowEvents(back);
 }
 
@@ -2963,6 +2979,9 @@ function openWordModal(v) {
   document.getElementById('wordPos').textContent = v.pos || '';
   document.getElementById('wordVn').textContent = v.vn || '';
   document.getElementById('wordPronounce').hidden = !canPronounce(v);
+  let glyphEl = document.getElementById('wordGlyphs');
+  if (!glyphEl) { glyphEl = document.createElement('div'); glyphEl.id = 'wordGlyphs'; glyphEl.className = 'glyphs'; document.querySelector('#wordModal .word-examples-title').before(glyphEl); }
+  fillGlyphs(glyphEl, hanziOf(v), true);
   const exEl = document.getElementById('wordExamples');
   exEl.innerHTML = v.examples && v.examples.length ? v.examples.map(exampleRowHtml).join('') : '<div class="empty-state">Chưa có ví dụ.</div>';
   attachVocabRowEvents(exEl);
@@ -2991,7 +3010,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
   document.getElementById('sidebarBackdrop').addEventListener('click', closeMobileSidebar);
 
-  document.getElementById('fcClose').addEventListener('click', closeFlashcardModal);
+  document.getElementById('fcClose').addEventListener('click', () => closeFlashcardModal());
   setupFlashcardSwipe();
   document.getElementById('fcFlip').addEventListener('click', () => {
     document.getElementById('flashcard').classList.toggle('flipped');
