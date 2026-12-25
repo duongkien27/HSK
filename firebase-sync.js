@@ -61,6 +61,8 @@
 
    8) noticeSeen, 9) week: xem maxSeen() và week.js.
 
+   11) who { n: tên, p: ảnh } của tài khoản Google: chỉ để hiện trong bảng xếp hạng (rank.js), xem saveWho().
+
    10) push (nhắc học qua thông báo của máy): không đi qua localStorage, mỗi máy
       ghi thẳng ô của mình, xem reminder.js.
 
@@ -760,6 +762,14 @@ async function runSync(uid) {
   // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
   window.dispatchEvent(new CustomEvent("hsk:cloud-synced"));
   reminder.onCloud(uid, cloud.push);
+  saveWho(ref, cloud.who);
+}
+
+// Tên và ảnh nằm trong tài khoản Google chứ không có trong database: ghi một lần, đổi thì ghi lại.
+function saveWho(ref, old) {
+  const who = { n: String(currentUser.displayName || "").slice(0, 60), p: currentUser.photoURL || "" };
+  if (old && old.n === who.n && old.p === who.p) return;
+  updateUser(ref, { who }).catch((e) => console.warn("Không lưu được tên hiển thị:", e));
 }
 
 // arrayUnion() chỉ thêm nên mảng dài dần; thỉnh thoảng cắt bớt trong transaction
@@ -815,7 +825,8 @@ function renderAuthUI(user) {
       const dropdown = document.createElement("div");
       dropdown.className = "auth-dropdown";
       const themeItemsHtml = user.email === ADMIN_EMAIL
-        ? `<div class="auth-dropdown-sep"></div>
+        ? `<a class="auth-dropdown-item" href="${profileHref().replace(/profile\.html.*/, "xep-hang.html")}">🏆 Xếp hạng giờ học (thử)</a>
+           <div class="auth-dropdown-sep"></div>
            <div class="auth-dropdown-label">Đổi theme (admin)</div>
            ${THEME_OPTIONS.map((t) => `<button type="button" class="auth-dropdown-item" data-theme-opt="${t.id}">${t.label}</button>`).join("")}`
         : "";
@@ -943,6 +954,13 @@ function editNoticeBox(name, change) {
   });
 }
 const noticeAdmin = {
+  // Giờ học của mọi người cho bảng xếp hạng: [{ id, name, photo, days: { "2026-12-25": giây } }]. Tốn một lượt đọc cho mỗi người.
+  async studyDays() {
+    return (await getDocs(collection(db, "users"))).docs.map((d) => {
+      const u = d.data(), who = u.who || {};
+      return { id: d.id, name: String(who.n || ""), photo: String(who.p || ""), days: sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})]) };
+    });
+  },
   // boxes: ["all"] hoặc danh sách email. Trả về các hộp gửi không được.
   async send(boxes, title, text) {
     const at = Date.now(), item = { id: at.toString(36) + Math.random().toString(36).slice(2, 6), title, text, at };

@@ -3,6 +3,9 @@ service cloud.firestore {
   match /databases/{database}/documents {
     match /users/{userId} {
       allow read, write: if request.auth != null && request.auth.uid == userId;
+      // Admin chỉ được xem, để lập bảng xếp hạng giờ học (xep-hang.html).
+      allow read: if request.auth != null
+        && request.auth.token.email == "duongkien.hust@gmail.com";
     }
 
     // Báo lỗi / Góp ý: bình luận công khai, ai cũng xem được (kể cả chưa

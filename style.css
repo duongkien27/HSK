@@ -1975,3 +1975,32 @@ body:has(.fp) .back-to-top { display: none; }
   .es h2 { font-size: 22px; } .es-plan { grid-template-columns: 1fr; } .es-plan li { display: grid; grid-template-columns: 44px 1fr; }
   .es-text { font-size: 20px; } .es-play { margin-left: 0; } .es .td-row .td-cta { width: 100%; box-sizing: border-box; }
 }
+
+/* Bảng xếp hạng giờ học (rank.js) */
+.rank-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .rank-head h1 { margin: 0; font-size: 26px; color: var(--ink); }
+.rank-tabs { display: flex; gap: 4px; padding: 4px; border-radius: 13px; background: var(--line); }
+.rank-tabs button { flex: 1; min-height: 42px; padding: 6px 4px; border: 0; border-radius: 10px; background: none; color: var(--ink); font: inherit; font-size: 14.5px; font-weight: 650; cursor: pointer; }
+.rank-tabs button[aria-pressed=true] { background: var(--card); color: var(--orange-dark); box-shadow: 0 1px 4px rgba(60, 30, 0, .14); }
+.rank-card { padding: 0; overflow: hidden; }
+.rank-podium, .rank-list { margin: 0; padding: 0; list-style: none; }
+.rank-podium { display: flex; align-items: flex-end; justify-content: center; gap: 10px; padding: 34px 16px 0; background: radial-gradient(circle at 50% 30%, #fff6df, #ffdf9e); color: #3a2410; }
+.rank-podium li { flex: 1; min-width: 0; max-width: 190px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.rank-podium .p1 { order: 2; } .rank-podium .p2 { order: 1; } .rank-podium .p3 { order: 3; }
+.rank-podium strong { max-width: 100%; margin-top: 10px; font-size: 15px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.rank-podium .rank-time { margin: 3px 0 10px; font-size: 14px; }
+.rank-step { align-self: stretch; display: grid; place-items: center; border-radius: 12px 12px 0 0; font-size: 34px; color: #fff; }
+.p1 .rank-step { height: 104px; background: linear-gradient(#f2ab1d, #d98b00); } .p2 .rank-step { height: 74px; background: linear-gradient(#9fb0c0, #7d90a3); } .p3 .rank-step { height: 54px; background: linear-gradient(#cf8d5b, #b06d3c); }
+.rank-ava { position: relative; flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--orange-light); color: var(--orange-dark); font-weight: 800; }
+.rank-ava img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.rank-podium .rank-ava { width: 64px; height: 64px; background: #fff; font-size: 24px; box-shadow: 0 0 0 4px #fff, 0 4px 14px rgba(120, 70, 0, .28); } .rank-podium .p1 .rank-ava { width: 84px; height: 84px; font-size: 32px; }
+.rank-ava svg { position: absolute; left: 50%; bottom: calc(100% - 6px); width: 42px; transform: translateX(-50%); }
+.rank-list { padding: 8px; } .rank-list li { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; } .rank-list .me { background: var(--orange-light); }
+.rank-no { flex: none; width: 26px; text-align: center; font-weight: 750; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rank-who { flex: 1; min-width: 0; } .rank-who strong { display: block; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rank-bar { display: block; height: 6px; margin-top: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--orange) var(--w), var(--line) var(--w)); }
+.rank-num { flex: none; text-align: right; } .rank-num small { display: block; color: var(--muted); font-size: 12.5px; } .rank-time { font-weight: 700; font-variant-numeric: tabular-nums; } .rank-num .rank-time { font-size: 14.5px; }
+.rank-note { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--muted); } .rank-msg { margin: 0; padding: 36px 20px; text-align: center; color: var(--ink); }
+@media (max-width: 560px) {
+  .rank-tabs button { font-size: 13.5px; white-space: nowrap; } .rank-podium { gap: 6px; padding-inline: 8px; } .rank-podium .rank-time { font-size: 13px; white-space: nowrap; }
+  .rank-list { padding: 8px 4px; } .rank-list li { gap: 9px; padding-inline: 8px; } .rank-who strong { white-space: normal; line-height: 1.3; }
+}

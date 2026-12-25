@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script>
+(function () {
+  // Nếu trang được mở qua GitHub Pages (duongkien27.github.io/HSK/...) thay
+  // vì domain chính thức (qiuhonghsk.web.app) — chuyển hướng ngay sang domain
+  // chính, giữ nguyên đường dẫn/query/hash. Tránh 2 bản trùng nội dung tồn
+  // tại song song (trùng SEO, và đăng nhập Google/Firestore chỉ hoạt động
+  // đúng trên domain đã cấu hình trong Firebase Auth, không phải GitHub Pages).
+  if (location.hostname === "duongkien27.github.io") {
+    var path = location.pathname.replace(/^\/HSK/, "") || "/";
+    location.replace("https://qiuhonghsk.web.app" + path + location.search + location.hash);
+  }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>qiuhonghsk - Xếp hạng giờ học</title>
+
+<link rel="icon" type="image/png" sizes="256x256" href="assets/icons/favicon-root.png?v=3">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg?v=3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/app-apple-180.png?v=3">
+<meta name="apple-mobile-web-app-title" content="qiuhonghsk">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css?v=2.8.0">
+</head>
+<body class="profile-page rank-page">
+
+<header class="topbar topbar-3col profile-topbar">
+  <div class="topbar-left">
+    <a class="profile-topbar-back" href="index.html" id="profileBackLink"><span class="profile-topbar-back-arrow">←</span> <span class="profile-topbar-back-text">Trang chủ</span></a>
+  </div>
+  <a class="topbar-center" href="index.html" aria-label="qiuhonghsk, về trang chọn cấp độ" title="Về trang chọn cấp độ"><img class="brand-mark" src="assets/icons/favicon.svg?v=3" alt="" width="28" height="28"><span>qiuhong<span class="brand-hsk">hsk</span></span></a>
+  <div class="topbar-right">
+    <div class="streak-badge gray" id="streakBadge">
+      <span class="streak-flame-wrap"><span class="streak-flame">🔥</span></span>
+      <span class="streak-text"><span class="streak-count">0</span> <span class="streak-suffix">ngày liên tiếp</span></span>
+    </div>
+  </div>
+</header>
+
+<main class="profile-main">
+  <div class="profile-main-inner" id="rank"><p class="rank-msg">Đang tải…</p></div>
+</main>
+
+<script>
+(function(){
+  window.__hskReady = false;
+  var fired = false;
+  function fire(){ if (fired) return; fired = true; window.__hskReady = true; window.dispatchEvent(new CustomEvent('hsk:ready')); }
+  window.__hskMarkReady = fire;
+  setTimeout(fire, 2500);
+})();
+</script>
+<script src="auth-gate.js?v=2.8.0"></script>
+<script src="theme.js?v=2.8.0"></script>
+<script src="streak.js?v=2.8.0"></script>
+<script defer src="notices.js?v=2.8.0"></script>
+<script src="footer.js?v=2.8.0"></script>
+<script src="install.js?v=2.8.0"></script>
+<script src="domain-notice.js?v=2.8.0"></script>
+<script src="back-to-top.js?v=2.8.0"></script>
+<script src="version-badge.js?v=2.8.0"></script>
+<script src="rank.js?v=2.8.0"></script>
+<script type="module" src="firebase-sync.js?v=2.8.0"></script>
+</body>
+</html>
