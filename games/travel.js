@@ -25,7 +25,7 @@ const CITIES = {
     key: 'hsk_travel_best_v1', close: 16 * 60 + 30, low: 60, from: 'Hà Nội', mate: 'Bác ngồi cạnh đang học tiếng Việt, dịch đúng một từ',
     intro: (t) => `Bạn có ${PURSE} tệ và phải gặp <b lang="zh">小雨</b> ở Cố Cung trước ${t}. Đi bằng gì?`,
     rides: {
-      train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 13 * 60 + 50, path: 'M72 412Q118 392 150 352T196 250T197 128' },
+      train: { cn: '坐高铁去北京。', py: 'Zuò gāotiě qù Běijīng.', vn: 'Đi tàu cao tốc đến Bắc Kinh.', name: '高铁', label: 'Tàu cao tốc', cost: 150, at: 13 * 60 + 50, path: 'M72 412Q118 392 150 352T196 250T197 128' },
       plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', cost: 250, at: 13 * 60 + 10, path: 'M72 412Q70 220 197 128' },
     },
     late: { street: 14 * 60 + 10, shop: 15 * 60 + 10, gate: 15 * 60 + 35, find: 15 * 60 + 45 }, need: { street: 0, shop: 200, gate: 60, find: 0 },
@@ -35,7 +35,7 @@ const CITIES = {
     key: 'hsk_travel_xian_best_v1', file: './travel-xian.js', close: 19 * 60, low: 40, from: 'Bắc Kinh', mate: '小雨 đố bạn từ vựng, đúng một từ',
     intro: (t) => `Cùng <b lang="zh">小雨</b> chụp tượng binh mã, dạo tường thành, ăn chợ đêm rồi kịp chuyến tàu ${t}. Đi bằng gì?`,
     rides: {
-      train: { cn: '坐火车去西安。', py: 'Zuò huǒchē qù Xī’ān.', vn: 'Đi tàu hỏa đến Tây An.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 15 * 60 + 50, path: 'M197 128Q186 178 152 190T110 208' },
+      train: { cn: '坐高铁去西安。', py: 'Zuò gāotiě qù Xī’ān.', vn: 'Đi tàu cao tốc đến Tây An.', name: '高铁', label: 'Tàu cao tốc', cost: 150, at: 15 * 60 + 50, path: 'M197 128Q186 178 152 190T110 208' },
       plane: { cn: '坐飞机去西安。', py: 'Zuò fēijī qù Xī’ān.', vn: 'Đi máy bay đến Tây An.', name: '飞机', label: 'Máy bay', cost: 240, at: 15 * 60 + 10, path: 'M197 128Q116 122 110 208' },
     },
     late: { army: 16 * 60 + 40, wall: 17 * 60 + 25, market: 18 * 60 }, need: { army: 280, wall: 200, market: 160 },
@@ -45,11 +45,21 @@ const CITIES = {
     key: 'hsk_travel_chengdu_best_v1', file: './travel-chengdu.js', close: 18 * 60 + 30, low: 20, from: 'Tây An', mate: '小雨 đố bạn từ vựng, đúng một từ',
     intro: (t) => `Cùng <b lang="zh">小雨</b> đi tìm gấu trúc, xem đổi mặt nạ, ăn lẩu rồi kịp chuyến tàu ${t}. Đi bằng gì?`,
     rides: {
-      train: { cn: '坐火车去成都。', py: 'Zuò huǒchē qù Chéngdū.', vn: 'Đi tàu hỏa đến Thành Đô.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 15 * 60 + 10, path: 'M110 208Q104 246 78 246T46 272' },
+      train: { cn: '坐高铁去成都。', py: 'Zuò gāotiě qù Chéngdū.', vn: 'Đi tàu cao tốc đến Thành Đô.', name: '高铁', label: 'Tàu cao tốc', cost: 150, at: 15 * 60 + 10, path: 'M110 208Q104 246 78 246T46 272' },
       plane: { cn: '坐飞机去成都。', py: 'Zuò fēijī qù Chéngdū.', vn: 'Đi máy bay đến Thành Đô.', name: '飞机', label: 'Máy bay', cost: 230, at: 14 * 60 + 30, path: 'M110 208Q52 204 46 272' },
     },
     late: { panda: 16 * 60, opera: 16 * 60 + 50, hotpot: 17 * 60 + 25 }, need: { panda: 250, opera: 190, hotpot: 130 },
     won: 'Kịp chuyến tàu rồi!', goal: 'Lên tàu đúng giờ', extra: 'Nhúng lẩu đúng ngay lần đầu', card: ['我们在成都', 'Wǒmen zài Chéngdū  Hai đứa mình ở Thành Đô', 'lau-n', 'buu-thiep-thanh-do'],
+  },
+  guilin: {
+    key: 'hsk_travel_guilin_best_v1', file: './travel-guilin.js', close: 20 * 60, low: 20, from: 'Thành Đô', mate: '小雨 đố bạn từ vựng, đúng một từ',
+    intro: (t) => `Cùng <b lang="zh">小雨</b> đi bè trên sông Li, vào hang tối, nghe hát đối rồi kịp chuyến tàu ${t}. Đi bằng gì?`,
+    rides: {
+      train: { cn: '坐高铁去桂林。', py: 'Zuò gāotiě qù Guìlín.', vn: 'Đi tàu cao tốc đến Quế Lâm.', name: '高铁', label: 'Tàu cao tốc', cost: 150, at: 15 * 60 + 20, path: 'M46 272Q62 316 98 312T150 338' },
+      plane: { cn: '坐飞机去桂林。', py: 'Zuò fēijī qù Guìlín.', vn: 'Đi máy bay đến Quế Lâm.', name: '飞机', label: 'Máy bay', cost: 230, at: 14 * 60 + 40, path: 'M46 272Q112 262 150 338' },
+    },
+    late: { river: 16 * 60 + 10, cave: 16 * 60 + 40, song: 17 * 60 + 5 }, need: { river: 250, cave: 160, song: 100 },
+    won: 'Kịp chuyến tàu đêm!', goal: 'Lên tàu đúng giờ', extra: 'Lái bè không mắc cạn lần nào', card: ['我们在桂林', 'Wǒmen zài Guìlín  Hai đứa mình ở Quế Lâm', 'guilin', 'buu-thiep-que-lam'],
   },
 };
 const IDS = ['beijing', 'xian', 'chengdu', 'guilin', 'shanghai', 'haerbin'];
@@ -177,7 +187,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
 
   /* ---------- Hỏi đáp ---------- */
   const book = LEVELS[level] || LEVELS[1];
-  let line = null, mode = 'map', onPick = null, tap = null, nextCard = null, trip = null, keys = [], solution = null;
+  let tick = null, line = null, mode = 'map', onPick = null, tap = null, nextCard = null, trip = null, keys = [], solution = null;
   let clock = 0, purse = PURSE, points = 0, slips = 0, missed = [], gift = null, want = 'tea', target = 0, stage_ = '', saved = null;
   const hear = () => { if (line) say(line[0]); };
   const words = (t) => `<b>${esc(t[0])}</b><i>${esc(t[1])}</i><span>${esc(t[2])}</span>`;
@@ -378,7 +388,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
   const kit = {
     g, book, compose, reply, showAsk, hideAsk, setPad, pay, answer, wait, scene, sight, checkout, flash, say, hear, sfx, pad, choose, options, note,
     pick: (v) => onPick && onPick(v), tap: (fn, first) => { tap = fn; tap.first = first; }, density: (n) => { density = n; }, play: () => { hud.hidden = false; setPurse(); density = 0; },
-    preload: (list) => seen(list.map((n) => `${n}-${v()}`)), load: seen, art, clean: (fn) => { if (cleanup) cleanup(); cleanup = fn; }, also: (fn) => { const old = cleanup; cleanup = () => { if (old) old(); fn(); }; }, met: () => { stage_ = 'met'; points += 200; setPurse(); },
+    preload: (list) => seen(list.map((n) => `${n}-${v()}`)), load: seen, art, later, loop: (fn) => { tick = fn; }, img: (n) => { const i = new Image(); i.src = art(n); return i; }, clean: (fn) => { if (cleanup) cleanup(); cleanup = fn; }, also: (fn) => { const old = cleanup; cleanup = () => { if (old) old(); fn(); }; }, met: () => { stage_ = 'met'; points += 200; setPurse(); },
     // Đặt vùng chạm lên cảnh, giữ đúng chỗ khi xoay máy
     spots(p, map, ids, cls, label) {
       p.insertAdjacentHTML('beforeend', ids.map((k) => `<button type="button" class="spot ${cls}" data-v="${k}" aria-label="${label ? label(k) : `Số ${+k + 1}`}">${label ? '<em></em>' : ''}</button>`).join(''));
@@ -451,7 +461,7 @@ const { late, need } = city, s = saved; run++; timers.clear(); closePanel(); sfx
   window.addEventListener('keydown', onKey); window.addEventListener('hashchange', destroy); window.addEventListener('resize', fit); document.addEventListener('visibilitychange', onVis);
   function frame(now) {
     if (dead) return; raf = requestAnimationFrame(frame); const dt = Math.min(0.05, (now - prev) / 1000 || 0); prev = now; if (paused) return; time += dt; sfx.pump();
-    timers.forEach((q) => { if (time >= q.at && timers.delete(q)) q.fn(); }); if (trip) drive(dt); drawAir(dt);
+    timers.forEach((q) => { if (time >= q.at && timers.delete(q)) q.fn(); }); if (trip) drive(dt); if (tick) tick(dt); drawAir(dt);
   }
   sfx.season = 2; muteIcon(); reset(); raf = requestAnimationFrame(frame);
   return { destroy, debug: { get state() { return { mode, trip: !!trip, stage: stage_, clock, purse, points, slips, gift, want, target, line, keys, solution, here, extra }; }, set clock(x) { clock = x; setPurse(); }, set purse(x) { purse = x; setPurse(); }, pick: (v) => onPick && onPick(v) } };

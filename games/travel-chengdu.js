@@ -31,7 +31,7 @@ const TEXT = {
     cook: [['先吃{X}，再吃{Y}。', 'Xiān chī {X}, zài chī {Y}.', 'Ăn {X} trước, rồi ăn {Y}.'], ['先吃{X}，再吃{Y}，{Z}最后吃。', 'Xiān chī {X}, zài chī {Y}, {Z} zuìhòu chī.', 'Ăn {X} trước, rồi {Y}, {Z} ăn sau cùng.']],
     drink: say(['我', '想', '喝', '水'], 'Wǒ xiǎng hē shuǐ.', 'Tôi muốn uống nước.', ['吃']),
     end: [['我们明天去桂林，好吗？', 'Wǒmen míngtiān qù Guìlín, hǎo ma?', 'Ngày mai mình đi Quế Lâm nhé?'], say(['好，', '我们', '一起', '去'], 'Hǎo, wǒmen yìqǐ qù.', 'Được, chúng ta cùng đi.', ['在'])],
-    late: ['火车开了，我们明天去桂林吧。', 'Huǒchē kāi le, wǒmen míngtiān qù Guìlín ba.', 'Tàu chạy rồi, mai mình đi Quế Lâm vậy.'],
+    late: ['高铁开了，我们明天去桂林吧。', 'Gāotiě kāi le, wǒmen míngtiān qù Guìlín ba.', 'Tàu chạy rồi, mai mình đi Quế Lâm vậy.'],
   },
   2: {
     ticket: say(['我', '想', '买', '两', '张', '票'], 'Wǒ xiǎng mǎi liǎng zhāng piào.', 'Tôi muốn mua hai vé.', ['从']),
@@ -47,7 +47,7 @@ const TEXT = {
     cook: [['先放{X}，再放{Y}，然后放{Z}。', 'Xiān fàng {X}, zài fàng {Y}, ránhòu fàng {Z}.', 'Bỏ {X} trước, rồi {Y}, sau đó bỏ {Z}.'], ['{Z}最后放。先放{X}，再放{Y}。', '{Z} zuìhòu fàng. Xiān fàng {X}, zài fàng {Y}.', '{Z} bỏ sau cùng. Bỏ {X} trước, rồi {Y}.']],
     drink: say(['服务员，', '请', '给', '我', '一', '杯', '水'], 'Fúwùyuán, qǐng gěi wǒ yì bēi shuǐ.', 'Phục vụ ơi, cho tôi một cốc nước.', ['让']),
     end: [['桂林的山和水非常漂亮，你想怎么玩儿？', 'Guìlín de shān hé shuǐ fēicháng piàoliang, nǐ xiǎng zěnme wánr?', 'Núi non sông nước Quế Lâm rất đẹp, bạn muốn chơi thế nào?'], say(['我', '想', '坐', '船', '看', '山'], 'Wǒ xiǎng zuò chuán kàn shān.', 'Tôi muốn đi thuyền ngắm núi.', ['骑'])],
-    late: ['我们来晚了，去桂林的火车已经开走了。', 'Wǒmen lái wǎn le, qù Guìlín de huǒchē yǐjīng kāi zǒu le.', 'Mình tới muộn, tàu đi Quế Lâm chạy mất rồi.'],
+    late: ['我们来晚了，去桂林的高铁已经开走了。', 'Wǒmen lái wǎn le, qù Guìlín de gāotiě yǐjīng kāi zǒu le.', 'Mình tới muộn, tàu đi Quế Lâm chạy mất rồi.'],
   },
   3: {
     ticket: say(['请', '给', '我们', '两', '张', '学生', '票'], 'Qǐng gěi wǒmen liǎng zhāng xuéshēng piào.', 'Cho chúng tôi hai vé học sinh.', ['把']),
@@ -63,7 +63,7 @@ const TEXT = {
     cook: [['放{Y}以前先放{X}，最后再放{Z}。', 'Fàng {Y} yǐqián xiān fàng {X}, zuìhòu zài fàng {Z}.', 'Trước khi bỏ {Y} thì bỏ {X}, cuối cùng mới bỏ {Z}.'], ['先把{X}放进去，然后放{Y}。{W}最后放，放{W}以前别忘了{Z}。', 'Xiān bǎ {X} fàng jìnqu, ránhòu fàng {Y}. {W} zuìhòu fàng, fàng {W} yǐqián bié wàng le {Z}.', 'Bỏ {X} vào trước, sau đó bỏ {Y}. {W} bỏ sau cùng, trước khi bỏ {W} đừng quên {Z}.']],
     drink: say(['太', '辣', '了，', '请', '再', '拿', '两', '瓶', '水'], 'Tài là le, qǐng zài ná liǎng píng shuǐ.', 'Cay quá, cho thêm hai chai nước.', ['又']),
     end: [['到了桂林，我们可以坐船，也可以爬山，你觉得呢？', 'Dào le Guìlín, wǒmen kěyǐ zuò chuán, yě kěyǐ páshān, nǐ juéde ne?', 'Tới Quế Lâm mình có thể đi thuyền, cũng có thể leo núi, bạn thấy sao?'], say(['我', '觉得', '坐船', '比', '爬山', '舒服'], 'Wǒ juéde zuò chuán bǐ páshān shūfu.', 'Tôi thấy đi thuyền dễ chịu hơn leo núi.', ['最'])],
-    late: ['我们迟到了，去桂林的火车刚刚开走。', 'Wǒmen chídào le, qù Guìlín de huǒchē gānggāng kāi zǒu.', 'Mình đến muộn, tàu đi Quế Lâm vừa chạy.'],
+    late: ['我们迟到了，去桂林的高铁刚刚开走。', 'Wǒmen chídào le, qù Guìlín de gāotiě gānggāng kāi zǒu.', 'Mình đến muộn, tàu đi Quế Lâm vừa chạy.'],
   },
   4: {
     ticket: say(['麻烦您，', '我们', '要', '两', '张', '成人票'], 'Máfan nín, wǒmen yào liǎng zhāng chéngrén piào.', 'Phiền chị, chúng tôi lấy hai vé người lớn.', ['条']),
@@ -79,7 +79,7 @@ const TEXT = {
     cook: [['{Z}别着急放。先放{X}，接着放{Y}，剩下的最后放。', '{Z} bié zháojí fàng. Xiān fàng {X}, jiēzhe fàng {Y}, shèngxia de zuìhòu fàng.', '{Z} đừng vội bỏ. Bỏ {X} trước, tiếp theo là {Y}, thứ còn lại bỏ sau cùng.'], ['{X}要第一个放，{W}得留到最后，中间先放{Y}，再放{Z}。', '{X} yào dì yī ge fàng, {W} děi liú dào zuìhòu, zhōngjiān xiān fàng {Y}, zài fàng {Z}.', '{X} phải bỏ đầu tiên, {W} để đến cuối, ở giữa bỏ {Y} trước rồi tới {Z}.']],
     drink: say(['除了', '水', '以外，', '请', '再', '来', '两', '碗', '米饭'], 'Chúle shuǐ yǐwài, qǐng zài lái liǎng wǎn mǐfàn.', 'Ngoài nước ra, cho thêm hai bát cơm.', ['无论']),
     end: [['大家都说桂林的风景是中国最美的，你相信吗？', 'Dàjiā dōu shuō Guìlín de fēngjǐng shì Zhōngguó zuì měi de, nǐ xiāngxìn ma?', 'Mọi người đều nói phong cảnh Quế Lâm đẹp nhất Trung Quốc, bạn tin không?'], say(['只有', '亲眼', '看到，', '我', '才', '相信'], 'Zhǐyǒu qīnyǎn kàndào, wǒ cái xiāngxìn.', 'Chỉ khi tận mắt nhìn thấy tôi mới tin.', ['就'])],
-    late: ['去桂林的火车准时出发了，咱们只好改签明天的票。', 'Qù Guìlín de huǒchē zhǔnshí chūfā le, zánmen zhǐhǎo gǎiqiān míngtiān de piào.', 'Tàu đi Quế Lâm xuất phát đúng giờ, mình đành đổi vé sang mai.'],
+    late: ['去桂林的高铁准时出发了，咱们只好改签明天的票。', 'Qù Guìlín de gāotiě zhǔnshí chūfā le, zánmen zhǐhǎo gǎiqiān míngtiān de piào.', 'Tàu đi Quế Lâm xuất phát đúng giờ, mình đành đổi vé sang mai.'],
   },
 };
 

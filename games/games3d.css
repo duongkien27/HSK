@@ -538,3 +538,37 @@
   .g3-tour .ask.seen:has(+ .pad.solo) .txt { flex: 1 1 calc(100% - 80px) !important; }
 }
 .g3-tour.tall .ask:has(+ .pad.serve.mid):not(.yes) { max-height: calc(48vh - 68px); }
+/* Quế Lâm: sông Li, hang tối, đèn hoa */
+.g3-tour .river { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+.g3-tour .pad.steer { pointer-events: none; }
+.g3-tour .pad.steer, .g3-tour:not(.tall) .pad.steer { left: 14px; right: 14px; width: auto; max-width: 900px; margin: 0 auto; }
+.g3-tour .steer .shoot { justify-content: space-between; }
+.g3-tour .steer .turn { width: 66px; height: 66px; font-size: 42px; }
+.g3-tour .plate.dark { touch-action: none; cursor: none; }
+.g3-tour .plate.dark img { filter: brightness(.13) saturate(.7); pointer-events: none; transition: filter 1.4s; }
+.g3-tour .plate.bright img { filter: none; }
+.g3-tour .lit { position: absolute; inset: 0; background-size: 100% 100%; pointer-events: none; }
+.g3-tour .pad.torch { display: grid; gap: 8px; pointer-events: none; }
+.g3-tour .pad.torch button { pointer-events: auto; }
+.g3-tour .tipline { pointer-events: none !important; margin: 0; text-align: center; font-size: 14.5px; font-weight: 600; color: #fff3d8; text-shadow: 0 1px 6px #000; }
+.g3-tour .flow { position: absolute; left: 0; right: 0; top: 47%; bottom: 13%; overflow: hidden; }
+.g3-tour .lamp { position: absolute; left: 0; top: 0; aspect-ratio: 1.42; padding: 0; border: 0; background: url(../assets/games/travel/v-den.webp) center / contain no-repeat; color: #fff; }
+.g3-tour .lamp b { position: absolute; left: 50%; bottom: 14%; translate: -50% 0; padding: 3px 9px 4px; border-radius: 8px; background: rgba(44, 14, 8, .82); font: 700 20px/1.2 var(--han); white-space: nowrap; }
+.g3-tour .lamp i { position: absolute; left: 50%; bottom: -7%; translate: -50% 0; font: 600 13px/1.2 system-ui, sans-serif; color: #ffe2ae; white-space: nowrap; text-shadow: 0 1px 4px #000; }
+.g3-tour .lamp.good, .g3-tour .lamp.bad, .g3-tour .lamp.off { transition: opacity .9s, filter .5s; opacity: 0 !important; pointer-events: none; }
+.g3-tour .lamp.good { filter: brightness(1.7); } .g3-tour .lamp.bad { filter: grayscale(1) brightness(.5); }
+.g3-tour .caught { display: flex; justify-content: center; gap: 10px; margin: 0; }
+.g3-tour .caught b { min-width: 74px; min-height: 40px; padding: 7px 12px; box-sizing: border-box; border: 1.5px dashed rgba(255, 243, 216, .55); border-radius: 12px; background: rgba(24, 12, 6, .6); font: 700 19px/1.3 var(--han); text-align: center; color: #fff3d8; }
+.g3-tour .caught b.on { border-style: solid; border-color: #ffd36b; color: #ffd36b; }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .pad.torch { left: auto; right: 12px; top: 58px; bottom: auto; width: 178px; }
+  .g3-tour .torch .tipline { display: none; }
+  .g3-tour .flow { top: 42%; bottom: 0; }
+  .g3-tour .pad.song { left: auto; right: 12px; top: 58px; bottom: auto; width: max-content; }
+  .g3-tour .caught { gap: 6px; } .g3-tour .caught b { min-width: 58px; min-height: 34px; padding: 5px 8px; font-size: 16px; }
+}
+.g3-tour .ask:has(+ .pad.torch):not(.yes) { max-height: calc(33vh - 8px); }
+.g3-tour.tall .ask:has(+ .pad.torch):not(.yes) { max-height: calc(38vh - 66px); }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .pad:is(.song, .torch) { max-width: none; } .g3-tour .caught b { white-space: nowrap; } .g3-tour .torch button { white-space: nowrap; padding: 0 12px; font-size: 14.5px; }
+}

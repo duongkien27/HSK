@@ -41,12 +41,12 @@ const TEXT = {
     time: [
       () => { const t = H(5, pick([10, 20, 30, 40])); return [fill(['我们{T}回这儿来。', 'Wǒmen {T} huí zhèr lái.', 'Chúng ta quay lại đây lúc {T}.'], { T: timeText(t) }), t]; },
       () => { const t = H(6, pick([0, 10, 20, 30])); return [fill(['我们{T}去吃饭。', 'Wǒmen {T} qù chī fàn.', 'Chúng ta đi ăn lúc {T}.'], { T: timeText(t) }), t]; },
-      () => { const t = H(6, pick([35, 40, 45, 50])); return [fill(['我们晚上{T}去坐火车。', 'Wǒmen wǎnshang {T} qù zuò huǒchē.', 'Buổi tối {T} chúng ta đi tàu hỏa.'], { T: timeText(t) }), t]; },
+      () => { const t = H(6, pick([35, 40, 45, 50])); return [fill(['我们晚上{T}去坐高铁。', 'Wǒmen wǎnshang {T} qù zuò gāotiě.', 'Buổi tối {T} chúng ta đi tàu cao tốc.'], { T: timeText(t) }), t]; },
     ],
     order: [['我要{X}，还要{Y}。我不要{Z}。', 'Wǒ yào {X}, hái yào {Y}. Wǒ bú yào {Z}.', 'Mình muốn {X}, còn muốn {Y} nữa. Mình không muốn {Z}.'], ['我们喝茶、吃水果吧！{X}，{Y}。', 'Wǒmen hē chá, chī shuǐguǒ ba! {X}, {Y}.', 'Mình uống trà, ăn hoa quả đi! {X}, {Y}.']],
     out: [['对不起，没有{A}了。{B}好吗？', 'Duìbuqǐ, méiyǒu {A} le. {B} hǎo ma?', 'Xin lỗi, hết {A} rồi. {B} được không?'], say(['好，', '我', '要', '{B}'], 'Hǎo, wǒ yào {B}.', 'Được, tôi muốn {B}.', ['是'])],
     end: [['我们去成都吧！你喜欢大熊猫吗？', 'Wǒmen qù Chéngdū ba! Nǐ xǐhuan dàxióngmāo ma?', 'Chúng ta đi Thành Đô đi! Bạn có thích gấu trúc không?'], say(['我', '很', '喜欢', '大熊猫'], 'Wǒ hěn xǐhuan dàxióngmāo.', 'Tôi rất thích gấu trúc.', ['吗'])],
-    late: ['火车开了，我们明天去吧。', 'Huǒchē kāi le, wǒmen míngtiān qù ba.', 'Tàu chạy rồi, mai chúng ta đi vậy.'],
+    late: ['高铁开了，我们明天去吧。', 'Gāotiě kāi le, wǒmen míngtiān qù ba.', 'Tàu chạy rồi, mai chúng ta đi vậy.'],
   },
   2: {
     ticket: say(['请', '给', '我', '两', '张', '票'], 'Qǐng gěi wǒ liǎng zhāng piào.', 'Cho tôi hai vé.', ['从']),
@@ -56,12 +56,12 @@ const TEXT = {
     time: [
       () => { const t = H(5, pick([15, 40, 50, 55])); return [fill(['别忘了，我们{T}以前要回到这里。', 'Bié wàng le, wǒmen {T} yǐqián yào huí dào zhèlǐ.', 'Đừng quên, trước {T} chúng ta phải về đây.'], { T: timeText(t, true) }), t]; },
       () => { const t = H(6, pick([10, 15, 20, 30])); return [fill(['五点半吃饭太早了，{T}怎么样？', 'Wǔ diǎn bàn chī fàn tài zǎo le, {T} zěnmeyàng?', '5 rưỡi ăn thì sớm quá, {T} thế nào?'], { T: timeText(t, true) }), t]; },
-      () => { const t = H(6, pick([35, 45, 50, 55])); return [fill(['火车七点开，我们早一点儿，{T}就到火车站。', 'Huǒchē qī diǎn kāi, wǒmen zǎo yìdiǎnr, {T} jiù dào huǒchēzhàn.', 'Tàu chạy lúc 7 giờ, mình đi sớm chút, {T} tới ga.'], { T: timeText(t, true) }), t]; },
+      () => { const t = H(6, pick([35, 45, 50, 55])); return [fill(['高铁七点开，我们早一点儿，{T}就到火车站。', 'Gāotiě qī diǎn kāi, wǒmen zǎo yìdiǎnr, {T} jiù dào huǒchēzhàn.', 'Tàu chạy lúc 7 giờ, mình đi sớm chút, {T} tới ga.'], { T: timeText(t, true) }), t]; },
     ],
-    order: [['我想吃{X}，再要{Y}。{Z}太多了，别要了。', 'Wǒ xiǎng chī {X}, zài yào {Y}. {Z} tài duō le, bié yào le.', 'Mình muốn ăn {X}, thêm {Y} nữa. {Z} nhiều quá, đừng gọi.'], ['我还想要{X}和{Y}，在火车上吃。', 'Wǒ hái xiǎng yào {X} hé {Y}, zài huǒchē shang chī.', 'Mình còn muốn {X} và {Y}, để ăn trên tàu.']],
+    order: [['我想吃{X}，再要{Y}。{Z}太多了，别要了。', 'Wǒ xiǎng chī {X}, zài yào {Y}. {Z} tài duō le, bié yào le.', 'Mình muốn ăn {X}, thêm {Y} nữa. {Z} nhiều quá, đừng gọi.'], ['我还想要{X}和{Y}，在高铁上吃。', 'Wǒ hái xiǎng yào {X} hé {Y}, zài gāotiě shang chī.', 'Mình còn muốn {X} và {Y}, để ăn trên tàu.']],
     out: [['真对不起，{A}卖完了。要不要{B}？', 'Zhēn duìbuqǐ, {A} mài wán le. Yào bu yào {B}?', 'Thật xin lỗi, {A} bán hết rồi. Có lấy {B} không?'], say(['可以，', '那', '就', '要', '{B}', '吧'], 'Kěyǐ, nà jiù yào {B} ba.', 'Được, vậy thì lấy {B} đi.', ['还'])],
     end: [['下一个地方是成都，你最想看什么？', 'Xià yí ge dìfang shì Chéngdū, nǐ zuì xiǎng kàn shénme?', 'Nơi tiếp theo là Thành Đô, bạn muốn xem gì nhất?'], say(['我', '最', '想', '看', '大熊猫'], 'Wǒ zuì xiǎng kàn dàxióngmāo.', 'Tôi muốn xem gấu trúc nhất.', ['比'])],
-    late: ['我们来晚了，火车已经开走了。', 'Wǒmen lái wǎn le, huǒchē yǐjīng kāi zǒu le.', 'Mình tới muộn, tàu chạy mất rồi.'],
+    late: ['我们来晚了，高铁已经开走了。', 'Wǒmen lái wǎn le, gāotiě yǐjīng kāi zǒu le.', 'Mình tới muộn, tàu chạy mất rồi.'],
   },
   3: {
     ticket: say(['我', '想', '买', '两', '张', '今天', '的', '门票'], 'Wǒ xiǎng mǎi liǎng zhāng jīntiān de ménpiào.', 'Tôi muốn mua hai vé vào cửa hôm nay.', ['条'], ['今天我想买两张的门票']),
@@ -71,12 +71,12 @@ const TEXT = {
     time: [
       () => { const a = H(5, pick([0, 5, 10])), d = pick([15, 20, 30, 40]); return [fill(['现在是{A}，我们骑{D}就回来。', 'Xiànzài shì {A}, wǒmen qí {D} jiù huílai.', 'Bây giờ là {A}, chúng ta đạp {D} rồi về.'], { A: timeText(a), D: LAST[d] }), a + d]; },
       () => { const a = H(6, pick([0, 10])), d = pick([10, 15, 20]); return [fill(['饭馆{A}开门，那时候人最多，我们晚{D}再去吧。', 'Fànguǎn {A} kāimén, nà shíhou rén zuì duō, wǒmen wǎn {D} zài qù ba.', 'Quán {A} mở cửa, lúc đó đông nhất, mình đi muộn {D} nhé.'], { A: timeText(a), D: LAST[d] }), a + d]; },
-      () => { const d = pick([10, 15, 20, 30]); return [fill(['火车七点开，我们最好提前{D}到火车站。', 'Huǒchē qī diǎn kāi, wǒmen zuìhǎo tíqián {D} dào huǒchēzhàn.', 'Tàu chạy lúc 7 giờ, tốt nhất mình tới ga trước {D}.'], { D: LAST[d] }), H(7) - d]; },
+      () => { const d = pick([10, 15, 20, 30]); return [fill(['高铁七点开，我们最好提前{D}到火车站。', 'Gāotiě qī diǎn kāi, wǒmen zuìhǎo tíqián {D} dào huǒchēzhàn.', 'Tàu chạy lúc 7 giờ, tốt nhất mình tới ga trước {D}.'], { D: LAST[d] }), H(7) - d]; },
     ],
-    order: [['给我来{X}和{Y}吧。其实我也想吃{Z}，但是一定吃不完。', 'Gěi wǒ lái {X} hé {Y} ba. Qíshí wǒ yě xiǎng chī {Z}, dànshì yídìng chī bu wán.', 'Cho mình {X} và {Y} nhé. Thật ra mình cũng muốn ăn {Z}, nhưng chắc chắn ăn không hết.'], ['我有点儿渴，再点{X}。对了，{Y}也要，带到火车上吃。', 'Wǒ yǒudiǎnr kě, zài diǎn {X}. Duì le, {Y} yě yào, dài dào huǒchē shang chī.', 'Mình hơi khát, gọi thêm {X}. À, lấy cả {Y} nữa, mang lên tàu ăn.']],
+    order: [['给我来{X}和{Y}吧。其实我也想吃{Z}，但是一定吃不完。', 'Gěi wǒ lái {X} hé {Y} ba. Qíshí wǒ yě xiǎng chī {Z}, dànshì yídìng chī bu wán.', 'Cho mình {X} và {Y} nhé. Thật ra mình cũng muốn ăn {Z}, nhưng chắc chắn ăn không hết.'], ['我有点儿渴，再点{X}。对了，{Y}也要，带到高铁上吃。', 'Wǒ yǒudiǎnr kě, zài diǎn {X}. Duì le, {Y} yě yào, dài dào gāotiě shang chī.', 'Mình hơi khát, gọi thêm {X}. À, lấy cả {Y} nữa, mang lên tàu ăn.']],
     out: [['不好意思，{A}刚刚卖完，您要不要换成{B}？', 'Bù hǎoyìsi, {A} gānggāng mài wán, nín yào bu yào huàn chéng {B}?', 'Xin lỗi, {A} vừa bán hết, quý khách đổi sang {B} không?'], say(['没关系，', '那', '就', '换成', '{B}', '吧'], 'Méi guānxi, nà jiù huàn chéng {B} ba.', 'Không sao, vậy đổi sang {B} đi.', ['被'])],
     end: [['我们马上就去成都了，到了以后你打算做什么？', 'Wǒmen mǎshàng jiù qù Chéngdū le, dào le yǐhòu nǐ dǎsuàn zuò shénme?', 'Chúng ta sắp đi Thành Đô rồi, tới nơi bạn định làm gì?'], say(['我', '打算', '先', '看', '大熊猫，', '然后', '吃', '火锅'], 'Wǒ dǎsuàn xiān kàn dàxióngmāo, ránhòu chī huǒguō.', 'Tôi định xem gấu trúc trước, sau đó ăn lẩu.', ['虽然'], ['我打算先吃火锅然后看大熊猫'])],
-    late: ['我们迟到了，火车刚刚开走，只能等明天了。', 'Wǒmen chídào le, huǒchē gānggāng kāi zǒu, zhǐ néng děng míngtiān le.', 'Mình đến muộn, tàu vừa chạy, đành đợi mai thôi.'],
+    late: ['我们迟到了，高铁刚刚开走，只能等明天了。', 'Wǒmen chídào le, gāotiě gānggāng kāi zǒu, zhǐ néng děng míngtiān le.', 'Mình đến muộn, tàu vừa chạy, đành đợi mai thôi.'],
   },
   4: {
     ticket: say(['麻烦', '您', '给', '我', '两', '张', '门票'], 'Máfan nín gěi wǒ liǎng zhāng ménpiào.', 'Phiền chị cho tôi hai vé vào cửa.', ['替']),
@@ -86,12 +86,12 @@ const TEXT = {
     time: [
       () => { const a = H(4, pick([20, 30, 40, 50])); return [fill(['咱们是{A}租的车，按规定只能骑一个小时，千万别超过时间。', 'Zánmen shì {A} zū de chē, àn guīdìng zhǐ néng qí yí ge xiǎoshí, qiānwàn bié chāoguò shíjiān.', 'Mình thuê xe lúc {A}, theo quy định chỉ được đi một tiếng, nhớ đừng quá giờ.'], { A: timeText(a) }), a + 60]; },
       () => { const a = H(5, pick([40, 50])), d = pick([15, 20, 30]); return [fill(['本来打算{A}吃饭，可是现在排队的人太多，只好推迟{D}。', 'Běnlái dǎsuàn {A} chī fàn, kěshì xiànzài páiduì de rén tài duō, zhǐhǎo tuīchí {D}.', 'Vốn định ăn lúc {A}, nhưng giờ người xếp hàng đông quá, đành lùi lại {D}.'], { A: timeText(a), D: LAST[d] }), a + d]; },
-      () => { const d = pick([15, 20, 30]); return [fill(['火车七点准时出发，路上大约需要{D}，还得留出十分钟检票。算算咱们几点得走？', 'Huǒchē qī diǎn zhǔnshí chūfā, lùshang dàyuē xūyào {D}, hái děi liú chū shí fēnzhōng jiǎn piào. Suànsuan zánmen jǐ diǎn děi zǒu?', 'Tàu chạy đúng 7 giờ, đi đường mất khoảng {D}, còn phải chừa 10 phút soát vé. Tính xem mấy giờ mình phải đi?'], { D: LAST[d] }), H(7) - d - 10]; },
+      () => { const d = pick([15, 20, 30]); return [fill(['高铁七点准时出发，路上大约需要{D}，还得留出十分钟检票。算算咱们几点得走？', 'Gāotiě qī diǎn zhǔnshí chūfā, lùshang dàyuē xūyào {D}, hái děi liú chū shí fēnzhōng jiǎn piào. Suànsuan zánmen jǐ diǎn děi zǒu?', 'Tàu chạy đúng 7 giờ, đi đường mất khoảng {D}, còn phải chừa 10 phút soát vé. Tính xem mấy giờ mình phải đi?'], { D: LAST[d] }), H(7) - d - 10]; },
     ],
     order: [['我来{X}，再加{Y}。{Z}就算了，上次吃完肚子不太舒服。', 'Wǒ lái {X}, zài jiā {Y}. {Z} jiù suàn le, shàng cì chī wán dùzi bú tài shūfu.', 'Cho mình {X}, thêm {Y}. {Z} thì thôi, lần trước ăn xong bụng không ổn lắm.'], ['吃得有点儿咸，再点{X}解解渴吧。顺便买{Y}，省得路上饿。', 'Chī de yǒudiǎnr xián, zài diǎn {X} jiějie kě ba. Shùnbiàn mǎi {Y}, shěngde lùshang è.', 'Ăn hơi mặn, gọi thêm {X} cho đỡ khát đi. Tiện mua {Y}, đỡ đói dọc đường.']],
     out: [['实在抱歉，{A}刚卖光了，给您换成{B}行吗？', 'Shízài bàoqiàn, {A} gāng mài guāng le, gěi nín huàn chéng {B} xíng ma?', 'Thật sự xin lỗi, {A} vừa hết sạch, đổi cho quý khách {B} được không?'], say(['既然', '卖光', '了，', '那', '换成', '{B}', '也行'], 'Jìrán mài guāng le, nà huàn chéng {B} yě xíng.', 'Đã hết rồi thì đổi sang {B} cũng được.', ['尽管'])],
     end: [['成都值得去的地方太多了，你有什么计划？', 'Chéngdū zhíde qù de dìfang tài duō le, nǐ yǒu shénme jìhuà?', 'Thành Đô có quá nhiều chỗ đáng đi, bạn có kế hoạch gì?'], say(['不管', '去', '哪儿，', '我', '都', '要', '先', '看', '大熊猫'], 'Bùguǎn qù nǎr, wǒ dōu yào xiān kàn dàxióngmāo.', 'Dù đi đâu, tôi cũng phải xem gấu trúc trước.', ['即使'])],
-    late: ['火车准时出发了，咱们没赶上，只好改签明天的票。', 'Huǒchē zhǔnshí chūfā le, zánmen méi gǎnshàng, zhǐhǎo gǎiqiān míngtiān de piào.', 'Tàu xuất phát đúng giờ, mình không kịp, đành đổi vé sang mai.'],
+    late: ['高铁准时出发了，咱们没赶上，只好改签明天的票。', 'Gāotiě zhǔnshí chūfā le, zánmen méi gǎnshàng, zhǐhǎo gǎiqiān míngtiān de piào.', 'Tàu xuất phát đúng giờ, mình không kịp, đành đổi vé sang mai.'],
   },
 };
 
