@@ -82,7 +82,7 @@
     var back = document.activeElement, m = document.createElement("div");
     m.className = "modal-overlay show intro-overlay"; m.id = "introModal";
     m.innerHTML = '<div class="intro-box" role="dialog" aria-modal="true" aria-label="Video giới thiệu các chức năng">' +
-      '<video src="assets/video/gioi-thieu.mp4?v=4" poster="assets/video/gioi-thieu.webp?v=3" width="720" height="1280" controls autoplay playsinline></video>' +
+      '<video src="assets/video/gioi-thieu.mp4?v=5" poster="assets/video/gioi-thieu.webp?v=4" width="720" height="1280" controls autoplay playsinline></video>' +
       '<button type="button" class="intro-close" aria-label="Đóng video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>';
     var video = m.querySelector("video");
     function key(e) { if (e.key === "Escape") close(); }
