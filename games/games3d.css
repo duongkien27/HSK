@@ -362,3 +362,5 @@
 .g3-tour .learn b { min-width: 76px; font-size: 21px; }
 .g3-tour .title { top: 26%; }
 }
+.g3-tour .pad.tip { pointer-events: none; }
+@media (max-height: 420px) { .g3-tour .pad.tip { left: auto; right: 14px; bottom: 10px; width: auto; max-width: 170px; } }

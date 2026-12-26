@@ -97,7 +97,7 @@ export class World {
     this.scene = scene; this.scroll = 0; this.eye = 8; this.wave = 999;
     this.cur = Object.fromEntries(['top', 'low', 'sun', 'petal', 'ray'].map((k) => [k, new T.Color()]));
     Object.assign(this.cur, { sunI: 1, hemi: 1, star: 0, glow: 0, size: 0.998, rain: 0, hill: 1, pos: new T.Vector3(), disc: new T.Vector3() });
-    scene.fog = new T.Fog(0xffffff, 42, 118);
+    scene.fog = new T.Fog(0xffffff, 30, 112);
     this.hemi = new T.HemisphereLight(0xffffff, 0x9bbf7a, 1);
     this.sun = new T.DirectionalLight(0xffffff, 1);
     this.sun.target.position.set(0, 0, -7);

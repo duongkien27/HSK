@@ -16,120 +16,107 @@ const DIFFS = {
   hard: { time: 4.0, speed: 18 },
 };
 
-/* ---------- Cổng tam quan ---------- */
-const GATE_TEX = { w: 640, h: 300 };
+/* ---------- Cổng tam quan ----------
+   Hình dựng sẵn (assets/games/gate/): cong.webp là mặt trước, cong.bin là độ sâu từng điểm,
+   ghép lại thành phù điêu 3D; cua.webp là một cánh cửa. */
+const GATE = { dir: new URL('../assets/games/gate/', import.meta.url).href, nx: 147, ny: 113, w: 11, h: 8.4, y: -0.1 };
+const PLAQUE = { w: 880, h: 400, mw: 2.2, mh: 1 };
+const FONT = 'Georgia, "Noto Serif", "Times New Roman", serif';
 
-function drawPlaque(ctx, w, h, text) {
+function loadGate() {
+  const v = new URL(import.meta.url).search;
+  const image = (n) => new Promise((ok, no) => {
+    const im = new Image(); im.crossOrigin = 'anonymous';
+    im.onload = () => { const t = new T.CanvasTexture(im); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; ok(t); };
+    im.onerror = () => no(new Error(`Không tải được ${n}`)); im.src = GATE.dir + n + v;
+  });
+  return Promise.all([image('cong.webp'), image('cua.webp'), fetch(`${GATE.dir}cong.bin${v}`).then((r) => { if (!r.ok) throw new Error('Không tải được cổng'); return r.arrayBuffer(); })])
+    .then(([front, door, depth]) => ({ front, door, geo: reliefGeometry(new Uint8Array(depth)) }));
+}
+
+function reliefGeometry(src) {
+  const { nx, ny, w, h, y } = GATE, at = (i, j) => (i < 0 || j < 0 || i >= nx || j >= ny ? 0 : src[j * nx + i]);
+  const pos = new Float32Array(nx * ny * 3), nor = new Float32Array(nx * ny * 3), uv = new Float32Array(nx * ny * 2), idx = [];
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+    const k = j * nx + i; let d = src[k];
+    if (!d) for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) d = Math.max(d, at(i + a, j + b)); // nới viền để không hụt mép
+    pos.set([(i / (nx - 1) - 0.5) * w, y + (j / (ny - 1)) * h, d ? d / 110 - 1 : 0], k * 3);
+    nor.set([0, 0.42, 0.9], k * 3); uv.set([i / (nx - 1), j / (ny - 1)], k * 2);
+    if (i < nx - 1 && j < ny - 1 && (src[k] || src[k + 1] || src[k + nx] || src[k + nx + 1])) idx.push(k, k + 1, k + nx, k + 1, k + nx + 1, k + nx);
+  }
+  const g = new T.BufferGeometry();
+  g.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new T.Float32BufferAttribute(nor, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2));
+  g.setIndex(idx); g.computeBoundingSphere();
+  return g;
+}
+
+/* Chữ thếp vàng trên hoành phi; mark: 1 đúng, -1 không phải đáp án */
+function drawPlaque(ctx, text, mark = 0) {
+  const { w, h } = PLAQUE;
   ctx.clearRect(0, 0, w, h);
-  const g = ctx.createLinearGradient(0, 0, 0, h);
-  g.addColorStop(0, '#1f4f8f'); g.addColorStop(1, '#12315f');
-  ctx.fillStyle = '#f3c14b';
-  ctx.beginPath(); ctx.roundRect(4, 4, w - 8, h - 8, 34); ctx.fill();
-  ctx.fillStyle = g;
-  ctx.beginPath(); ctx.roundRect(20, 20, w - 40, h - 40, 24); ctx.fill();
-  ctx.fillStyle = '#fffaf0';
+  if (mark > 0) { const g = ctx.createRadialGradient(w / 2, h / 2, 20, w / 2, h / 2, w * 0.6); g.addColorStop(0, '#2f9a5c'); g.addColorStop(1, '#135a34'); ctx.fillStyle = g; ctx.fillRect(26, 26, w - 52, h - 52); }
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  let size = 104, lines;
+  let size = 214, lines;
   const wrap = () => {
-    ctx.font = `800 ${size}px "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif`;
+    ctx.font = `700 ${size}px ${FONT}`;
     const out = [''];
     text.split(/\s+/).forEach((word) => {
-      const last = out[out.length - 1];
-      const trial = last ? `${last} ${word}` : word;
+      const last = out[out.length - 1], trial = last ? `${last} ${word}` : word;
       if (ctx.measureText(trial).width > w - 80 && last) out.push(word); else out[out.length - 1] = trial;
     });
     return out;
   };
   for (;;) {
     lines = wrap();
-    const fits = lines.length * size * 1.12 <= h - 56 && lines.every((l) => ctx.measureText(l).width <= w - 70);
-    if (fits || size <= 26) break;
+    if (size <= 34 || (lines.length * size * 1.16 <= h - 64 && lines.every((l) => ctx.measureText(l).width <= w - 76))) break;
     size -= 6;
   }
-  lines.forEach((l, i) => ctx.fillText(l, w / 2, h / 2 + (i - (lines.length - 1) / 2) * size * 1.12 + size * 0.04));
-}
-
-function roofGeometry(width) {
-  // Mái cong: mặt cắt hình chữ nhật được nhấc 2 đầu lên theo hàm bậc 4.
-  const geo = new T.BoxGeometry(width, 0.22, 1.7, 24, 1, 6);
-  const p = geo.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    const u = p.getX(i) / (width / 2);
-    const v = p.getZ(i) / 0.85;
-    p.setY(i, p.getY(i) + 0.42 * Math.pow(Math.abs(u), 3.2) + 0.5 * (1 - Math.abs(v)) - 0.25);
-  }
-  geo.computeVertexNormals();
-  return geo;
+  const gold = ctx.createLinearGradient(0, h * 0.2, 0, h * 0.8);
+  if (mark < 0) { gold.addColorStop(0, '#8d7a5c'); gold.addColorStop(1, '#6f5d42'); } else { gold.addColorStop(0, '#fff6d8'); gold.addColorStop(0.55, '#ffe08e'); gold.addColorStop(1, '#f2b84a'); }
+  lines.forEach((l, i) => {
+    const y = h / 2 + (i - (lines.length - 1) / 2) * size * 1.16 + size * 0.04;
+    ctx.fillStyle = 'rgba(10,2,0,.75)'; ctx.fillText(l, w / 2 + 3, y + 6);
+    ctx.fillStyle = gold; ctx.fillText(l, w / 2, y);
+  });
 }
 
 class Gate {
-  constructor(shared) {
+  constructor({ front, door, geo }, shared) {
     this.root = new T.Group();
-    this.bays = [];
-    const { red, redDark, gold, roof, stone, tile } = shared;
-    const box = (w, h, d, mat, x, y, z, parent = this.root) => {
-      const m = new T.Mesh(new T.BoxGeometry(w, h, d), mat);
-      m.position.set(x, y, z); m.castShadow = true; parent.add(m); return m;
-    };
-    [-1.5, -0.5, 0.5, 1.5].forEach((i) => {
-      const x = i * LANE, inner = Math.abs(i) < 1, h = inner ? 5.9 : 5.1;
-      const col = new T.Mesh(new T.CylinderGeometry(0.2, 0.23, h, 16), red);
-      col.position.set(x, h / 2, 0); col.castShadow = true; this.root.add(col);
-      const base = new T.Mesh(new T.CylinderGeometry(0.34, 0.42, 0.5, 16), stone);
-      base.position.set(x, 0.25, 0); this.root.add(base);
-      [0.75, h - 0.35].forEach((y) => {
-        const ring = new T.Mesh(new T.CylinderGeometry(0.245, 0.245, 0.14, 16), gold);
-        ring.position.set(x, y, 0); this.root.add(ring);
-      });
-    });
-    [-1, 0, 1].forEach((lane, idx) => {
-      const x = lane * LANE, up = lane === 0 ? 0.8 : 0;
-      box(LANE - 0.4, 0.26, 0.34, red, x, 3.22, 0);
-      box(LANE - 0.4, 0.07, 0.38, gold, x, 3.05, 0);
-      box(LANE + 0.1, 0.3, 0.42, tile, x, 4.72 + up, 0);
-      box(LANE + 0.1, 0.07, 0.46, gold, x, 4.9 + up, 0);
-      for (let k = -2; k <= 2; k++) box(0.16, 0.2, 0.7, k % 2 ? tile : gold, x + k * 0.52, 5.05 + up, 0);
-      const r = new T.Mesh(roofGeometry(LANE + 0.75), roof);
-      r.position.set(x, 5.42 + up, 0); r.castShadow = true; this.root.add(r);
-      const ridge = box(LANE - 0.3, 0.18, 0.2, gold, x, 5.78 + up, 0);
-      ridge.castShadow = false;
-      box(LANE - 0.3, up + 1.3, 0.1, red, x, 3.3 + (up + 1.3) / 2, 0).castShadow = false;
-      const cv = document.createElement('canvas');
-      cv.width = GATE_TEX.w; cv.height = GATE_TEX.h;
-      const tex = new T.CanvasTexture(cv);
-      tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8;
-      const plaque = new T.Mesh(new T.PlaneGeometry(LANE - 0.3, (LANE - 0.3) * GATE_TEX.h / GATE_TEX.w), new T.MeshBasicMaterial({ map: tex, transparent: true }));
-      plaque.position.set(x, 3.98, 0.3); this.root.add(plaque);
-
+    const add = (g, m, x, y, z, parent = this.root) => { const o = new T.Mesh(g, m); o.position.set(x, y, z); parent.add(o); return o; };
+    const box = (w, h, d, ...p) => add(new T.BoxGeometry(w, h, d), shared.wood, ...p);
+    add(geo, lambert(0xffffff, { map: front, alphaTest: 0.5, side: T.DoubleSide, emissive: 0x3a3a3a, emissiveMap: front }), 0, 0, 0);
+    // Phần thân phía sau: cho bề dày khi chạy qua cửa và để đổ bóng
+    [-1.5, -0.5, 0.5, 1.5].forEach((i) => { const inner = Math.abs(i) < 1, h = inner ? 5.6 : 5; add(new T.CylinderGeometry(0.18, 0.18, h, 14), shared.wood, i * LANE, h / 2, -0.03).castShadow = true; });
+    const doorMat = lambert(0xffffff, { map: door, emissive: 0x333333, emissiveMap: door });
+    this.bays = [-1, 0, 1].map((lane) => {
+      const x = lane * LANE, up = lane ? 0 : 0.8;
+      box(LANE - 0.4, 0.3, 0.42, x, 3.18, -0.12).castShadow = true;
+      box(LANE - 0.4, 1.9 + up, 0.2, x, 4.3 + up / 2, -0.16);
+      box(LANE + 0.3, 0.2, 0.9, x + lane * 0.2, 5.36 + up, -0.05).castShadow = true;
+      const cv = document.createElement('canvas'); cv.width = PLAQUE.w; cv.height = PLAQUE.h;
+      const tex = new T.CanvasTexture(cv); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8;
+      add(new T.PlaneGeometry(PLAQUE.mw, PLAQUE.mh), new T.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false }), x, 3.98, 0.3);
+      const w = LANE / 2 - 0.21, leaf = new T.PlaneGeometry(w, 3), slab = new T.BoxGeometry(w, 2.98, 0.1);
       const doors = [-1, 1].map((side) => {
-        const hinge = new T.Group();
-        hinge.position.set(x + side * (LANE / 2 - 0.22), 0, 0);
-        const w = LANE / 2 - 0.24;
-        const panel = box(w, 2.85, 0.13, redDark, -side * w / 2, 1.52, 0, hinge);
-        for (let r2 = 0; r2 < 4; r2++) for (let c = 0; c < 3; c++) {
-          const stud = new T.Mesh(shared.studGeo, gold);
-          stud.position.set(-side * (0.24 + c * 0.32), 0.6 + r2 * 0.62, 0.08);
-          hinge.add(stud);
-        }
-        const knock = new T.Mesh(shared.ringGeo, gold);
-        knock.position.set(-side * (w - 0.14), 1.45, 0.12); hinge.add(knock);
+        const hinge = new T.Group(); hinge.position.set(x + side * (LANE / 2 - 0.2), 0, -0.04);
+        const m = add(slab, shared.wood, (-side * w) / 2, 1.53, 0, hinge); m.castShadow = true;
+        const face = add(leaf, doorMat, (-side * w) / 2, 1.53, 0.06, hinge); if (side > 0) face.scale.x = -1;
+        const back = add(leaf, doorMat, (-side * w) / 2, 1.53, -0.06, hinge); back.rotation.y = Math.PI; if (side < 0) back.scale.x = -1;
         this.root.add(hinge);
-        return { hinge, panel, side };
+        return { hinge, side };
       });
-      this.bays[idx] = { x, cv, tex, plaque, doors, open: 0, target: 0, speed: 7 };
+      return { x, cv, tex, doors, open: 0, target: 0, speed: 7 };
     });
     this.root.visible = false;
   }
   setup(z, options) {
-    this.root.position.z = z;
-    this.root.visible = true;
-    this.bays.forEach((b, i) => {
-      drawPlaque(b.cv.getContext('2d'), GATE_TEX.w, GATE_TEX.h, options[i]);
-      b.tex.needsUpdate = true;
-      b.plaque.material.color.set(0xffffff);
-      b.plaque.scale.setScalar(1);
-      b.open = b.target = 0; b.speed = 7;
-    });
+    this.root.position.z = z; this.root.visible = true; this.options = options;
+    this.bays.forEach((b) => { b.open = b.target = 0; b.speed = 7; });
+    this.mark(-1);
+  }
+  mark(answer) {
+    this.bays.forEach((b, i) => { drawPlaque(b.cv.getContext('2d'), this.options[i], answer < 0 ? 0 : i === answer ? 1 : -1); b.tex.needsUpdate = true; });
   }
   update(dt) {
     this.bays.forEach((b) => {
@@ -147,8 +134,9 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
   // Chunk này dùng chung cho mọi vật liệu của thư viện, nên chỉ uốn cong khi
   // game này đang mở để không ảnh hưởng game khác.
   T.ShaderChunk.project_vertex = BENT_PROJECT;
+  let gateArt;
   const shell = createShell({
-    theme: 'g3-run', loadingText: 'Đang dựng đường đua…', bestKey: BEST_KEY, models: MODELS,
+    theme: 'g3-run', loadingText: 'Đang dựng đường đua…', bestKey: BEST_KEY, models: MODELS, ready: loadGate().then((g) => { gateArt = g; }),
     labels: { win: 'Về đích!', lose: 'Hết lượt!', again: 'Chạy lại' }, speak, onExit, run,
   });
   shell.onDestroy = () => { T.ShaderChunk.project_vertex = BASE_PROJECT; };
@@ -157,6 +145,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     const { root, $, sfx, renderer, later, popup } = sh;
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = T.PCFShadowMap;
+    renderer.toneMapping = 4; renderer.toneMappingExposure = 1.12; // ACES: vùng sáng dịu, vùng tối đậm như phim
     const scene = new T.Scene();
     const camera = new T.PerspectiveCamera(55, 1, 0.1, 700);
     const trees = {};
@@ -164,12 +153,8 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     const world = new World(scene, trees);
     const particles = new Particles(scene, 420, 0.0021);
 
-    const shared = {
-      red: lambert(0xc62a24), redDark: lambert(0x9e1f1d), gold: lambert(0xf4be42, { emissive: 0x4a3000 }),
-      roof: lambert(0xc0582f), stone: lambert(0xd8cfc0), tile: lambert(0x1d6fa8),
-      studGeo: new T.SphereGeometry(0.065, 8, 6), ringGeo: new T.TorusGeometry(0.11, 0.025, 8, 16),
-    };
-    const gates = [new Gate(shared), new Gate(shared)];
+    const shared = { gold: lambert(0xf4be42, { emissive: 0x4a3000 }), wood: lambert(0x7a1c14, { emissive: 0x1a0503 }) };
+    const gates = [new Gate(gateArt, shared), new Gate(gateArt, shared)];
     gates.forEach((g) => scene.add(g.root));
     let gateIdx = 0, gate = null;
 
@@ -281,7 +266,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
       const ok = lane === q.answer;
       const x = (lane - 1) * LANE;
       sh.markAnswers(q.answer, lane);
-      gate.bays.forEach((b, i) => b.plaque.material.color.set(i === q.answer ? 0xb8ffb0 : 0x8a8a9a));
+      gate.mark(q.answer);
       if (ok) {
         sh.answered(q.word, true); right++; combo++; maxCombo = Math.max(maxCombo, combo);
         const gain = 100 + Math.min(combo - 1, 10) * 20;
