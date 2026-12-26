@@ -55,8 +55,9 @@
     left.append(h, el("p", "", text), a);
     var ol = el("ol", "rank-near"), first = Math.max(0, Math.min(at - 1, list.length - 3));
     list.slice(first, first + 3).forEach(function (r, i) {
-      var li = el("li", isMe(r) ? "me" : "");
-      li.append(el("span", "rank-no", first + i + 1), avatar(r), el("span", "rank-name", label(r)), el("span", "rank-time", duration(r.secs)));
+      var no = first + i + 1, li = el("li", (isMe(r) ? "me" : "") + (no < 4 ? " top top" + no : "")), ava = avatar(r);
+      if (no === 1) ava.insertAdjacentHTML("beforeend", CROWN);
+      li.append(el("span", "rank-no", no), ava, el("span", "rank-name", label(r)), el("span", "rank-time", duration(r.secs)));
       ol.appendChild(li);
     });
     card.append(left, ol);
