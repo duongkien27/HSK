@@ -4,6 +4,20 @@
   var RECENT = 10, people = null, limit = 180000, stop = null;
   if (!card) return;
 
+  // Thu nhỏ còn dòng tiêu đề có số người. Nhớ theo từng máy: điện thoại thu, máy tính vẫn mở được.
+  var MIN_KEY = "hsk_online_min_v1", toggle = document.getElementById("onlineToggle");
+  function fold(min) {
+    toggle.setAttribute("aria-expanded", String(!min));
+    toggle.title = min ? "Mở bảng" : "Thu nhỏ bảng";
+    body.hidden = min;
+  }
+  toggle.onclick = function () {
+    var min = !body.hidden;
+    fold(min);
+    try { localStorage.setItem(MIN_KEY, min ? "1" : "0"); } catch (e) { /* trình duyệt chặn lưu */ }
+  };
+  try { fold(localStorage.getItem(MIN_KEY) === "1"); } catch (e) { fold(false); }
+
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function ago(at) {
     var m = Math.max(1, Math.round((Date.now() - at) / 60000));
