@@ -1,7 +1,9 @@
 /* Du lịch Trung Quốc, chặng Bắc Kinh: phim tương tác.
    Mọi cảnh là ảnh và phim dựng sẵn (thư mục assets/games/travel), nên không cần thư viện 3D.
-   Trên cảnh có máy quay trôi nhẹ, lá rơi, chữ kiểu phụ đề và phần trả lời ở dưới. */
+   Cốt truyện: tìm 小雨, người bạn chưa gặp mặt, trước giờ Cố Cung đóng cửa. Mỗi việc tốn phút hoặc tốn tiền.
+   Lời thoại từng cấp HSK ở travel-data.js. Trên cảnh có máy quay trôi nhẹ, lá rơi, chữ kiểu phụ đề và phần trả lời ở dưới. */
 import { GameAudio } from './audio.js';
+import { LEVELS, GIFTS, COLOR, ITEM, CROWD, money, fill } from './travel-data.js';
 
 const BEST_KEY = 'hsk_travel_best_v1';
 const ART = new URL('../assets/games/travel/', import.meta.url).href;
@@ -19,52 +21,28 @@ const STOPS = [
 ];
 const HOME = [72, 412];
 const RIDES = {
-  train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', path: 'M72 412Q118 392 150 352T196 250T197 128' },
-  plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', path: 'M72 412Q70 220 197 128' },
+  train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 13 * 60 + 50, path: 'M72 412Q118 392 150 352T196 250T197 128' },
+  plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', cost: 250, at: 13 * 60 + 10, path: 'M72 412Q70 220 197 128' },
 };
 /* Giới thiệu địa danh, số liệu là kiến thức phổ thông */
 const SIGHTS = {
   beijing: { cn: '北京', py: 'Běijīng', vn: 'Bắc Kinh', line: ['北京很大，人也很多。', 'Běijīng hěn dà, rén yě hěn duō.', 'Bắc Kinh rất lớn, người cũng rất đông.'], info: 'Thủ đô của Trung Quốc. Trong tranh là Thiên Đàn, khởi dựng năm 1420, nơi vua tế trời cầu được mùa.' },
   gugong: { cn: '故宫', py: 'Gùgōng', vn: 'Cố Cung', line: ['这是故宫，里面很大。', 'Zhè shì Gùgōng, lǐmiàn hěn dà.', 'Đây là Cố Cung, bên trong rất rộng.'], info: 'Còn gọi là Tử Cấm Thành, xây xong năm 1420. Có 24 đời vua nhà Minh và nhà Thanh từng sống ở đây.' },
   taihe: { cn: '太和殿', py: 'Tàihé Diàn', vn: 'Điện Thái Hòa', line: ['太和殿真漂亮！', 'Tàihé Diàn zhēn piàoliang!', 'Điện Thái Hòa đẹp thật!'], info: 'Điện lớn nhất Cố Cung, đứng trên ba tầng nền đá trắng. Đây là nơi vua lên ngôi và làm đại lễ.' },
-  changcheng: { cn: '长城', py: 'Chángchéng', vn: 'Vạn Lý Trường Thành', line: ['明天我想去长城。', 'Míngtiān wǒ xiǎng qù Chángchéng.', 'Ngày mai tôi muốn đi Trường Thành.'], info: 'Điểm hẹn cho chuyến sau. Tính cả các đời, tường dài hơn 21.000 km. Người Trung Quốc có câu “Chưa đến Trường Thành chưa phải hảo hán”.' },
 };
 const NEW = [['往前走', 'wǎng qián zǒu', 'đi thẳng'], ['往左走', 'wǎng zuǒ zǒu', 'rẽ trái'], ['往右走', 'wǎng yòu zǒu', 'rẽ phải'], ['故宫', 'Gùgōng', 'Cố Cung']];
-const TURN = {
-  f: [['去故宫吗？请往前走。', 'Qù Gùgōng ma? Qǐng wǎng qián zǒu.', 'Đi Cố Cung à? Mời đi thẳng.'], ['你好！故宫在前边，往前走。', 'Nǐ hǎo! Gùgōng zài qiánbian, wǎng qián zǒu.', 'Xin chào! Cố Cung ở phía trước, đi thẳng.']],
-  l: [['故宫在那边，请往左走。', 'Gùgōng zài nàbiān, qǐng wǎng zuǒ zǒu.', 'Cố Cung ở đằng kia, mời rẽ trái.'], ['不要往右走，往左走。', 'Bú yào wǎng yòu zǒu, wǎng zuǒ zǒu.', 'Đừng rẽ phải, rẽ trái.']],
-  r: [['故宫在那边，请往右走。', 'Gùgōng zài nàbiān, qǐng wǎng yòu zǒu.', 'Cố Cung ở đằng kia, mời rẽ phải.'], ['不要往左走，往右走。', 'Bú yào wǎng zuǒ zǒu, wǎng yòu zǒu.', 'Đừng rẽ trái, rẽ phải.']],
-};
-const SHOPS = [
-  { cn: '茶', py: 'chá', vn: 'trà', img: 'shop-tra', ask: 'Đi bộ khát rồi, bạn muốn uống trà.' },
-  { cn: '书店', py: 'shūdiàn', vn: 'hiệu sách', img: 'shop-sach', ask: 'Bạn muốn mua một quyển sách.' },
-  { cn: '饭店', py: 'fàndiàn', vn: 'quán ăn', img: 'shop-quan', ask: 'Đến giờ ăn trưa, bạn đói bụng.' },
-  { cn: '医院', py: 'yīyuàn', vn: 'bệnh viện', img: 'shop-vien', ask: 'Bạn thấy hơi mệt, muốn đi khám bệnh.' },
-];
-const PAY = [
-  { cn: '一杯茶八块钱。', py: 'Yì bēi chá bā kuài qián.', vn: 'Một cốc trà 8 tệ.', n: 8, word: '杯' }, { cn: '两个包子六块钱。', py: 'Liǎng ge bāozi liù kuài qián.', vn: 'Hai cái bánh bao 6 tệ.', n: 6, word: '包子' },
-  { cn: '一斤苹果十二块。', py: 'Yì jīn píngguǒ shí’èr kuài.', vn: 'Một cân táo 12 tệ.', n: 12, word: '苹果' }, { cn: '这些水果十七块钱。', py: 'Zhèxiē shuǐguǒ shíqī kuài qián.', vn: 'Chỗ hoa quả này 17 tệ.', n: 17, word: '水果' },
-  { cn: '这本书二十五块。', py: 'Zhè běn shū èrshíwǔ kuài.', vn: 'Quyển sách này 25 tệ.', n: 25, word: '本' }, { cn: '一个大面包十一块。', py: 'Yí ge dà miànbāo shíyī kuài.', vn: 'Một cái bánh mì to 11 tệ.', n: 11, word: '面包' },
-];
-const TALK = [
-  { cn: '你是哪国人？', py: 'Nǐ shì nǎ guó rén?', vn: 'Bạn là người nước nào?', a: ['我', '是', '越南人'], apy: 'Wǒ shì Yuènán rén.', avn: 'Tôi là người Việt Nam.', word: '哪' },
-  { cn: '你家有几口人？', py: 'Nǐ jiā yǒu jǐ kǒu rén?', vn: 'Nhà bạn có mấy người?', a: ['我家', '有', '四口', '人'], apy: 'Wǒ jiā yǒu sì kǒu rén.', avn: 'Nhà tôi có bốn người.', word: '口' },
-  { cn: '你喜欢北京吗？', py: 'Nǐ xǐhuan Běijīng ma?', vn: 'Bạn có thích Bắc Kinh không?', a: ['我', '很', '喜欢', '北京'], apy: 'Wǒ hěn xǐhuan Běijīng.', avn: 'Tôi rất thích Bắc Kinh.', word: '喜欢' },
-  { cn: '你会说中文吗？', py: 'Nǐ huì shuō Zhōngwén ma?', vn: 'Bạn biết nói tiếng Trung không?', a: ['我', '会说', '一点儿', '中文'], apy: 'Wǒ huì shuō yìdiǎnr Zhōngwén.', avn: 'Tôi biết nói một chút tiếng Trung.', word: '会' },
-];
-const SNAP = {
-  猫: ['那儿有一只小猫。', 'Nàr yǒu yì zhī xiǎo māo.', 'Đằng kia có một con mèo nhỏ.'], 狗: ['那只狗很好玩儿。', 'Nà zhī gǒu hěn hǎowánr.', 'Con chó kia rất ngộ.'], 苹果: ['桌子上有一个苹果。', 'Zhuōzi shang yǒu yí ge píngguǒ.', 'Trên bàn có một quả táo.'],
-  杯子: ['这个杯子真好看。', 'Zhège bēizi zhēn hǎokàn.', 'Cái cốc này đẹp thật.'], 书: ['桌子上有一本书。', 'Zhuōzi shang yǒu yì běn shū.', 'Trên bàn có một quyển sách.'], 椅子: ['那儿有一把椅子。', 'Nàr yǒu yì bǎ yǐzi.', 'Đằng kia có một cái ghế.'],
-};
-const TOTAL = 12;
+/* ---------- Tiền và giờ ---------- */
+const PURSE = 500, CLOSE = 16 * 60 + 30, TICKET = 60, TAXI = 80;
+const COST = { walk: 10, wrongWay: 15, taxi: 10, peek: 5, slip: 5, enter: 5, talk: 5, ask: 10, mistaken: 15, tip: 10 };
+const clockText = (m) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`;
 const ARROW = { l: 'M20 12H5M11 5l-7 7 7 7', f: 'M12 20V5M5 11l7-7 7 7', r: 'M4 12h15M13 5l7 7-7 7' };
 const icon = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const EAR = 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11';
 
 const EXIT = 'M6 6l12 12M18 6L6 18', PAUSE = 'M9 5v14M15 5v14', MUTED = 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.5l5 5M21 9.5l-5 5';
 // Vùng chạm của sáu món đồ trong ảnh bàn chụp hình: [trái, trên, phải, dưới] theo tỉ lệ ảnh; d: ảnh dọc, n: ảnh ngang
-const SPOTS = /*SPOTS*/{"d": {"苹果": [0.2045, 0.5372, 0.3279, 0.6023], "杯子": [0.4488, 0.5456, 0.5626, 0.5993], "书": [0.6357, 0.5606, 0.8083, 0.6001], "猫": [0.1007, 0.6307, 0.3015, 0.784], "狗": [0.4353, 0.6459, 0.5843, 0.784], "椅子": [0.7291, 0.599, 0.9115, 0.7819]}, "n": {"苹果": [0.334, 0.5172, 0.4054, 0.6321], "杯子": [0.4734, 0.5322, 0.5378, 0.6267], "书": [0.5802, 0.5591, 0.6765, 0.6279], "猫": [0.2614, 0.6805, 0.3844, 0.9737], "狗": [0.4642, 0.7093, 0.5537, 0.9737], "椅子": [0.6419, 0.6212, 0.7479, 0.9691]}}/*END*/;
-
+// Vùng chạm từng người trong cảnh nguoi-d, nguoi-n
+const SPOTS = /*SPOTS*/{"d": {"5": [0.0581, 0.5412, 0.2057, 0.7674], "0": [0.2881, 0.5417, 0.4374, 0.7693], "3": [0.5207, 0.5413, 0.6703, 0.7681], "6": [0.7554, 0.5422, 0.9076, 0.7716], "2": [0.185, 0.3826, 0.3086, 0.5721], "7": [0.3792, 0.3834, 0.5023, 0.5712], "4": [0.5715, 0.3825, 0.6965, 0.5723], "1": [0.7636, 0.3829, 0.8886, 0.5718]}, "n": {"5": [0.1811, 0.5071, 0.2513, 0.8538], "0": [0.3552, 0.5077, 0.4273, 0.8571], "3": [0.5316, 0.5073, 0.6047, 0.855], "6": [0.7102, 0.5085, 0.7857, 0.8609], "2": [0.2818, 0.2741, 0.3391, 0.556], "7": [0.4243, 0.2757, 0.4819, 0.5546], "4": [0.5653, 0.2737, 0.6246, 0.5563], "1": [0.7061, 0.2747, 0.7658, 0.5555]}}/*END*/;
 // Đã có điểm chặng Bắc Kinh nghĩa là đã tới nơi; điểm này đồng bộ theo tài khoản (firebase-sync.js)
 const visited = () => { try { return Number(localStorage.getItem(BEST_KEY)) > 0; } catch (e) { return false; } };
 
@@ -76,6 +54,7 @@ const STAMP = [
   'M-14-4a14 14 0 1 0 28 0a14 14 0 1 0-28 0M-16-16a5 5 0 1 0 10 0a5 5 0 1 0-10 0M6-16a5 5 0 1 0 10 0a5 5 0 1 0-10 0M-7-6l3 4M7-6l-3 4M-3 4h6', 'M-26 10c2-20 6-28 10-28s8 10 9 28M-8 10c2-26 7-34 12-34s9 14 11 34M12 10c2-14 5-18 8-18s5 8 6 18',
   'M0 10V-24M-5-2a5 5 0 1 0 10 0a5 5 0 1 0-10 0M-6 10L0-2l6 12M-24 10v-12h9v12M14 10v-18h9v18', 'M-20 10V-4l6-8 6 8v14M8 10V-4l6-8 6 8v14M-8 10v-20l8-12 8 12v20zM-22 10h44',
 ];
+const CLOCK = 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M12 7.5V12l3 2', COIN = 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9 8l3 4 3-4M12 12v5M9.3 12.4h5.4M9.3 14.8h5.4';
 const peak = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-22 12Q-12-4-5-15Q0-21 4-14Q12-2 24 12"/><path d="M-3-16q-1 9-6 14M3-12q2 9 8 15M0-15q1 7-1 12" class="t"/></g>`;
 const wave = (x, y) => `<path d="M${x} ${y}q6-6 12 0t12 0 12 0" class="t"/>`;
 function mapSvg(ride) {
@@ -91,13 +70,13 @@ function mapSvg(ride) {
 }
 
 /* ---------- Khung game: âm thanh, đồng hồ, tạm dừng, bảng phủ ---------- */
-export function startTravel({ pool = [], speak, onExit }) {
+export function startTravel({ pool = [], level = 1, speak, onExit }) {
   const root = document.createElement('div'), reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.className = 'g3 g3-tour';
   root.innerHTML = `<div class="stage"></div><canvas class="air"></canvas><div class="shade"></div><div class="bars"><i></i><i></i></div>
     <div class="g3-flash"></div>
     <div class="hud" hidden><div class="tools"><button type="button" data-a="exit" aria-label="Thoát">${icon(EXIT)}</button><button type="button" data-a="pause" aria-label="Tạm dừng">${icon(PAUSE)}</button><button type="button" data-a="mute" aria-label="Âm thanh"></button></div>
-      <div class="film" aria-hidden="true"><i></i></div><div class="pts"><b>0</b><span></span></div></div>
+      <div class="purse"><span class="clock" aria-label="Giờ hiện tại">${icon(CLOCK)}<b></b></span><span class="coin" aria-label="Tiền còn lại">${icon(COIN)}<b></b></span></div></div><div class="note" aria-live="polite"></div>
     <div class="ask" aria-live="polite"></div><div class="pad"></div><div class="title"></div>`;
   document.body.append(root);
   const prevOverflow = document.documentElement.style.overflow; document.documentElement.style.overflow = 'hidden';
@@ -106,6 +85,7 @@ export function startTravel({ pool = [], speak, onExit }) {
   const later = (sec, fn) => { timers.add({ at: time + sec, fn }); };
   const wait = (sec) => { const id = run; return new Promise((ok) => later(sec, () => { if (id === run) ok(); })); };
   const say = (t) => { if (!sfx.muted) { speak(t); sfx.duckFor(1.1); } }, hush = () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); };
+  if (window.ResizeObserver) new ResizeObserver(() => root.style.setProperty('--ask', `${ask.offsetHeight}px`)).observe(ask); // cửa hàng nằm ngay dưới khung hội thoại
   const muteIcon = () => { $('[data-a=mute]').innerHTML = icon(sfx.muted ? MUTED : EAR); };
   const anim = (el, frames, opt) => el.animate(frames, { easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both', ...opt, duration: reduce ? 1 : opt.duration });
 
@@ -161,35 +141,60 @@ export function startTravel({ pool = [], speak, onExit }) {
   }
 
   /* ---------- Hỏi đáp ---------- */
-  let line = null, mode = 'map', score = 0, combo = 0, done = 0, first = 0, tries = 0, missed = [], onPick = null, tap = null, nextCard = null, trip = null, keys = [];
+  const book = LEVELS[level] || LEVELS[1];
+  let line = null, mode = 'map', onPick = null, tap = null, nextCard = null, trip = null, keys = [], solution = null;
+  let clock = 0, purse = PURSE, points = 0, slips = 0, missed = [], gift = null, want = 'tea', target = 0, stage_ = '', saved = null;
   const hear = () => { if (line) say(line[0]); };
-  const words = (t) => `<b>${t[0]}</b><i>${esc(t[1])}</i><span>${esc(t[2])}</span>`;
-  function showAsk(who, text, { open = false, need = '' } = {}) {
-    line = text; ask.className = `ask show${open || !window.speechSynthesis || sfx.muted ? ' seen' : ''}`;
-    ask.innerHTML = `<small>${who}</small>${need ? `<p class="need">${need}</p>` : ''}${text ? `<div class="line"><button type="button" class="ear" data-t="hear" aria-label="Nghe lại">${icon(EAR)}</button><div class="txt">${words(text)}</div><button type="button" class="peek" data-t="peek">Xem chữ</button></div>` : ''}`;
+  const words = (t) => `<b>${esc(t[0])}</b><i>${esc(t[1])}</i><span>${esc(t[2])}</span>`;
+  // Câu nghe: mới đầu chỉ có tiếng. Xem chữ miễn phí, xem nghĩa thì tốn giờ tra từ điển.
+  function showAsk(who, text, { open = false, need = '', extra = '' } = {}) {
+    line = text; ask.className = `ask show${open ? ' seen told' : !window.speechSynthesis || sfx.muted ? ' seen' : ''}`; ask.classList.toggle('long', !!text && text[0].length > 34);
+    ask.innerHTML = `<small>${who}</small>${need ? `<p class="need">${need}</p>` : ''}${text ? `<div class="line"><button type="button" class="ear" data-t="hear" aria-label="Nghe lại">${icon(EAR)}</button><div class="txt">${words(text)}</div><button type="button" class="peek" data-t="peek">Xem chữ</button><button type="button" class="peek vn" data-t="told">Dịch nghĩa <em>−${COST.peek} phút</em></button></div>` : ''}${extra}`;
     anim(ask, [{ opacity: 0, transform: 'translateY(-14px)' }, { opacity: 1, transform: 'none' }], { duration: 500 }); if (text) later(0.3, hear);
   }
-  const hideAsk = () => { ask.className = 'ask'; ask.getAnimations().forEach((a) => a.cancel()); line = null; }, reveal = (cls = '') => { ask.className = `ask show seen ${cls}`; };
+  const hideAsk = () => { ask.className = 'ask'; ask.getAnimations().forEach((a) => a.cancel()); line = null; }, reveal = (cls = '', told = ask.classList.contains('told')) => { ask.className = `ask show seen${told ? ' told' : ''} ${cls}${ask.classList.contains('long') ? ' long' : ''}`; };
   const setPad = (html, cls = '') => { pad.className = `pad ${cls}`; pad.innerHTML = html; if (html) anim(pad, [{ opacity: 0, transform: 'translateY(34px)' }, { opacity: 1, transform: 'none' }], { duration: 520 }); };
-  const setScore = () => { $('.pts b').textContent = score; $('.pts span').textContent = combo > 1 ? `×${combo}` : ''; $('.film i').style.width = `${(done / TOTAL) * 100}%`; };
+  const setPurse = () => { $('.clock b').textContent = clockText(clock); $('.coin b').textContent = purse; $('.clock').classList.toggle('low', CLOSE - clock <= 30); $('.coin').classList.toggle('low', purse < TICKET && stage_ !== 'find'); };
+  function note(text, bad) { const el = $('.note'); el.textContent = text; el.className = `note${bad ? ' bad' : ''}`; el.getAnimations().forEach((a) => a.cancel()); el.animate([{ opacity: 0, transform: 'translateY(-8px)' }, { opacity: 1, transform: 'none', offset: 0.12 }, { opacity: 1, offset: 0.8 }, { opacity: 0 }], { duration: 2200 }); }
+  // Trừ giờ, trừ tiền. Hết giờ thì chuyến đi hỏng và mọi việc đang chờ dừng lại.
+  function spend(min, yuan = 0, bad = false) {
+    clock += min; purse -= yuan; setPurse(); note([min ? `−${min} phút` : '', yuan ? `${yuan > 0 ? '−' : '+'}${Math.abs(yuan)} tệ` : ''].filter(Boolean).join('  '), bad);
+    if (clock >= CLOSE && stage_ !== 'met') { fail('time'); return false; } return true;
+  }
   function title(cn, py, vn) { const el = $('.title'); el.innerHTML = `<b>${cn}</b><i>${py}</i><span>${vn}</span>`; el.getAnimations().forEach((a) => a.cancel()); el.animate([{ opacity: 0, letterSpacing: '.5em' }, { opacity: 1, letterSpacing: '.12em', offset: 0.25 }, { opacity: 1, offset: 0.78 }, { opacity: 0, letterSpacing: '.06em' }], { duration: 3000, easing: 'ease-out' }); }
   const bars = (on) => root.classList.toggle('wide', on), flash = () => $('.g3-flash').animate([{ opacity: 0.95, background: '#fff' }, { opacity: 0, background: '#fff' }], { duration: 480 });
-  // Chờ tới khi trả lời đúng; sai thì hiện chữ và cho nghe lại
-  function answer(test, word, onWrong) {
-    tries = 0; mode = 'ask'; const id = run;
+  // Chờ tới khi trả lời đúng; mỗi lần sai mất giờ
+  function answer(test, { fee = COST.slip, onWrong } = {}) {
+    let tries = 0; mode = 'ask'; const id = run;
     return new Promise((ok) => { onPick = (v) => {
       if (mode !== 'ask' || id !== run) return;
-      if (test(v)) {
-        mode = 'busy'; onPick = null; const clean = !tries; done++; if (clean) { first++; combo++; score += 100 + Math.min(combo - 1, 5) * 10; } else score += 40;
-        setScore(); sfx.play('right'); reveal('yes'); const w = word && pool.find((q) => q.hanzi === word); if (w) window.dispatchEvent(new CustomEvent('hsk:word', { detail: { key: w.key, ok: clean } })); if (!clean && line) missed.push(line); ok(v);
-      } else { tries++; combo = 0; setScore(); sfx.play('crash', { v: 0.4 }); reveal('no'); ask.animate([0, -9, 8, -5, 0].map((x) => ({ transform: `translateX(${x}px)` })), { duration: 340 }); if (onWrong) onWrong(v); later(0.5, hear); }
+      if (test(v)) { mode = 'busy'; onPick = null; tap = null; if (!tries) points += 100; else points += 30; sfx.play('right'); reveal('yes', true); ok(v); return; }
+      tries++; slips++; if (tries === 1 && line) missed.push(line); sfx.play('crash', { v: 0.4 }); reveal('no'); ask.animate([0, -9, 8, -5, 0].map((x) => ({ transform: `translateX(${x}px)` })), { duration: 340 });
+      if (!spend(fee, 0, true)) return; if (onWrong) onWrong(v, tries);
     }; });
+  }
+  // Chọn một trong các việc, không có đúng sai
+  const choose = () => { mode = 'ask'; const id = run; return new Promise((ok) => { onPick = (v) => { if (mode !== 'ask' || id !== run) return; mode = 'busy'; onPick = null; sfx.play('tick'); ok(v); }; }); };
+  // Người kia nói một câu rồi chờ cho nghe hết
+  const reply = async (who, text, sec = 0) => { showAsk(who, text, { open: true }); setPad(''); await wait(sec || Math.min(5.2, 1.7 + text[0].length * 0.14)); };
+
+  /* ---------- Ghép câu để nói: có mảnh gây nhiễu, bấm Nói mới tính ---------- */
+  async function compose(q, map, { who = 'Bạn nói', goal = '', huh = book.shop.huh, listen = null, noise = [] } = {}) {
+    const put = (t, i) => (map ? fill([t, t, t], Object.fromEntries(Object.entries(map).map(([k, v]) => [k, [v[i], v[i], v[i]]])))[0] : t), text = q.tiles.map((t) => put(t, 0)).join('') + (/\?$/.test(q.vn) ? '？' : '。'), right = q.tiles.map((t) => put(t, 0).replace('，', '')), full = map ? fill([text, q.py, q.vn], map) : [text, q.py, q.vn];
+    const ok = new Set([right.join(''), ...q.also.map((t) => put(t, 0))]), all = [...right, ...q.extra, ...noise]; let mix, made = []; do mix = shuffled(all.map((_, i) => i)); while (mix.slice(0, right.length).every((x, i) => all[x] === right[i]));
+    if (listen) showAsk(who, listen); else showAsk(who, null, { need: esc(goal || full[2]) }); keys = []; solution = right;
+    setPad(`<div class="slot"></div><div class="tiles${all.length > 7 ? ' many' : ''}">${mix.map((i) => `<button type="button" data-in="${i}">${esc(all[i])}</button>`).join('')}</div><p class="hint" hidden></p><div class="acts"><button type="button" class="ghost" data-t="wipe">Xóa</button><button type="button" class="gold" data-t="speak">Nói</button></div>`, 'talk');
+    const draw = () => { if (!pad.querySelector('.slot')) return; pad.querySelector('.slot').innerHTML = made.map((i) => `<button type="button" data-out="${i}">${esc(all[i])}</button>`).join('') || `<em>${listen ? 'Ghép câu trả lời' : 'Ghép câu bạn muốn nói'}</em>`; pad.querySelectorAll('[data-in]').forEach((b) => { b.disabled = made.includes(+b.dataset.in); }); pad.querySelectorAll('.acts button').forEach((b) => { b.disabled = !made.length; }); }; draw();
+    const hint = (t) => { const h = pad.querySelector('.hint'); if (h) { h.hidden = false; h.textContent = t; } }; if (listen) hint(q.vn);
+    const act = (el) => { if (mode !== 'ask') return; if (el.dataset.in) made.push(+el.dataset.in); else if (el.dataset.out) made = made.filter((i) => i !== +el.dataset.out); else if (el.dataset.t === 'wipe') made = []; else if (el.dataset.t === 'speak') { onPick(made.map((i) => all[i]).join('')); return; } else return; sfx.play('tick'); draw(); };
+    const done = answer((x) => ok.has(x), { onWrong: (x, n) => { if (!listen) { const t = ask.querySelector('.need'); t.innerHTML = `${esc(goal || full[2])}<em>${esc(huh[0])} (${esc(huh[2])})</em>`; } say(huh[0]); hint(n > 1 ? `${full[0]}  ${full[1]}` : full[1]); if (n > 1 && !listen) missed.push(full); } }); tap = act; const said = await done;
+    solution = null; setPad(''); showAsk('Bạn nói', said === right.join('') ? full : [said, full[1], full[2]], { open: true }); if (said !== right.join('')) ask.querySelector('.txt i').remove(); ask.classList.add('yes'); await wait(Math.min(4.4, 1.6 + said.length * 0.13));
   }
 
   /* ---------- Thẻ giới thiệu địa danh: ảnh tràn màn hình như cảnh mở đầu phim ---------- */
   const card = (p, sayIt) => { const id = run; mode = 'card'; hud.hidden = true; if (sayIt) later(1.1, () => { if (mode === 'card' && id === run) say(sayIt); }); return new Promise((ok) => { nextCard = () => { nextCard = null; hush(); mode = 'busy'; closePanel(); bars(false); if (id === run) ok(); }; }); };
   function sight(k, next) {
-    const q = SIGHTS[k]; bars(true); density = 16; scene({ src: k, from: tall ? 1.02 : 1, to: 1.1, dur: 18, fade: 1200, fy: tall ? 0 : 0.42, fx: k === 'changcheng' ? 0.72 : 0.5 }); plate.classList.add('pan');
+    const q = SIGHTS[k]; bars(true); density = 16; scene({ src: k, from: tall ? 1.02 : 1, to: 1.1, dur: 18, fade: 1200, fy: tall ? 0 : 0.42, fx: 0.5 }); plate.classList.add('pan');
     return card(panel(`<div class="intro"><h2>${q.cn}</h2><h3>${esc(q.py)} · ${esc(q.vn)}</h3><button type="button" class="line" data-say="${q.line[0]}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(q.line)}</span></button><p>${esc(q.info)}</p><button type="button" class="gold" data-t="next">${next}</button></div>`, 'sight'), q.line[0]);
   }
   const learn = () => { scene({ pair: 'pho', to: 1.05, blur: true }); return card(panel(`<div class="box"><small>Trước khi xuống phố</small><h2>Bốn câu cần nhớ</h2><div class="learn">${NEW.map(([a, b, c]) => `<button type="button" data-say="${a}"><i class="ear">${icon(EAR)}</i><b>${a}</b><span>${esc(b)}<br>${esc(c)}</span></button>`).join('')}</div><button type="button" class="gold" data-t="next">Bắt đầu đi</button></div>`, 'dim')); };
@@ -210,88 +215,171 @@ export function startTravel({ pool = [], speak, onExit }) {
   }
   function home() {
     mode = 'map'; hud.hidden = true; density = 14; scene({ src: 'changcheng', to: 1.08, dur: 24, blur: true });
-    panel(`<div class="start"><header><small>HSK 1 · Phim tương tác</small><h2>Du lịch Trung Quốc</h2></header><div class="paper">${mapSvg()}</div><div class="go"><p>Từ Hà Nội đến Bắc Kinh, bạn đi bằng gì?</p>
-      <div class="rides">${Object.entries(RIDES).map(([k, q]) => `<button type="button" data-ride="${k}" style="background-image:url(${art(k)})"><b>${q.name}</b><span>${q.label}</span></button>`).join('')}</div>
+    panel(`<div class="start"><header><small>HSK ${level} · Phim tương tác</small><h2>Du lịch Trung Quốc</h2></header><div class="paper">${mapSvg()}</div><div class="go"><p>Bạn có ${PURSE} tệ và phải gặp <b lang="zh">小雨</b> ở Cố Cung trước ${clockText(CLOSE)}. Đi bằng gì?</p>
+      <div class="rides">${Object.entries(RIDES).map(([k, q]) => `<button type="button" data-ride="${k}" style="background-image:url(${art(k)})"><b>${q.name}</b><span>${q.label}, ${q.cost} tệ</span><span>Tới nơi lúc ${clockText(q.at)}</span></button>`).join('')}</div>
       <em>Hiện có chặng Bắc Kinh, năm chặng sau sẽ mở dần. <button type="button" data-a="exit">Thoát</button></em></div></div>`, 'dim');
   }
 
   /* ---------- Cả chặng Bắc Kinh ---------- */
-  const seen = (list) => list.forEach((n) => { const i = new Image(); i.src = art(n); });
-  async function journey(kind) {
-    const v = () => (tall ? 'd' : 'n'); closePanel(); sfx.startMusic(); seen(['beijing', `pho-${v()}`]); await ride(kind); await sight('beijing', 'Xuống phố'); await learn();
-    hud.hidden = false; density = 22; const shops = shuffled(SHOPS).slice(0, 3); seen(shops.map((q) => q.img)); scene({ pair: 'pho', to: 1.12, dur: 20, fade: 1000 }); await wait(0.9); title('北京', 'Běijīng', 'Phố cổ Bắc Kinh'); await wait(2.8);
-    // 1. Nghe chỉ đường ở ba ngã tư
-    const dirs = shuffled(['l', 'f', 'r']);
-    for (let i = 0; i < 3; i++) {
-      const d = dirs[i]; showAsk('Nghe chỉ đường tới Cố Cung', TURN[d][pick([0, 1])]);
-      setPad(['l', 'f', 'r'].map((x, j) => `<button type="button" data-v="${x}" aria-label="${['Rẽ trái', 'Đi thẳng', 'Rẽ phải'][j]}">${icon(ARROW[x])}</button>`).join(''), 'ways'); keys = ['l', 'f', 'r'];
-      await answer((x) => x === d, d === 'f' ? '前' : null); setPad(''); await wait(1.3); hideAsk();
-      await step(d, i < 2 ? { pair: 'pho', flip: !i, from: 1 + i * 0.12, to: 1.12 + i * 0.12, dur: 20, fade: 700 } : { pair: 'pho', from: 1.2, to: 1.26, dur: 40, fade: 700, blur: true });
+  const seen = (list) => list.forEach((n) => { const i = new Image(); i.src = art(n); }), v = () => (tall ? 'd' : 'n');
+  const stopped = () => new Promise(() => {}); // chuyến đi đã hỏng: đoạn đang chạy đứng lại ở đây
+  const pay = async (min, yuan = 0, bad = false) => { if (!spend(min, yuan, bad)) await stopped(); };
+  const options = (list, cls = 'menu') => setPad(list.map(([k, name, sub, gold]) => `<button type="button" data-v="${k}"${gold ? ' class="gold"' : ''}><b>${name}</b>${sub ? `<span>${sub}</span>` : ''}</button>`).join(''), cls);
+
+  // Trên tàu: bác ngồi cạnh nhờ dịch vài từ, lấy từ giáo trình của cấp đang học
+  async function neighbour(kind) {
+    const deck = shuffled(pool.filter((q) => q.hanzi && q.vn && q.vn.length < 46)); if (new Set(deck.map((q) => q.vn)).size < 8) return;
+    scene({ src: kind, r: 4 / 3, to: 1.1, dur: 40, blur: true }); hud.hidden = false; setPurse(); await wait(0.6);
+    for (const q of deck.slice(0, 4)) {
+      const near = deck.filter((o) => o.vn !== q.vn && o.hanzi !== q.hanzi), same = near.filter((o) => o.pos === q.pos), all = shuffled([q, ...[...same, ...near].filter((o, i, a) => a.findIndex((x) => x.vn === o.vn) === i).slice(0, 3)]);
+      showAsk(`Bác ngồi cạnh đang học tiếng Việt, dịch đúng một từ được ${COST.tip} tệ`, null, { need: `<b>${esc(q.hanzi)}</b> ${esc(q.pinyin || '')}` }); say(q.hanzi);
+      options(all.map((o, i) => [String(i), esc(o.vn), '']), 'menu quiz'); keys = all.map((o, i) => String(i)); solution = String(all.indexOf(q)); const x = await choose(), ok = all[+x] === q; solution = null;
+      pad.querySelector(`[data-v="${all.indexOf(q)}"]`).classList.add('good'); if (!ok) pad.querySelector(`[data-v="${x}"]`).classList.add('bad'); ask.classList.add(ok ? 'yes' : 'no'); sfx.play(ok ? 'right' : 'crash', { v: ok ? 1 : 0.4 });
+      if (q.key) window.dispatchEvent(new CustomEvent('hsk:word', { detail: { key: q.key, ok } })); if (ok) { points += 50; spend(0, -COST.tip); } else missed.push([q.hanzi, q.pinyin || '', q.vn]); await wait(ok ? 1.1 : 2.2);
     }
-    // 2. Đọc biển hiệu: ba cửa hàng là ba khung hình
-    setPad(shops.map((q) => `<button type="button" data-v="${q.cn}" aria-label="Cửa hàng ${q.cn}"><img src="${art(q.img)}" alt="" draggable="false"></button>`).join(''), 'shops'); let at = null;
-    for (const q of shuffled(shops).slice(0, 2)) {
-      showAsk('Đọc biển hiệu, chạm cửa hàng đúng', null, { need: q.ask }); keys = shops.map((s) => s.cn); pad.querySelectorAll('button').forEach((b) => { b.className = ''; });
-      await answer((x) => x === q.cn, q.cn, (x) => { const s = shops.find((o) => o.cn === x); pad.querySelector(`[data-v="${x}"]`).className = 'bad'; ask.querySelector('.need').innerHTML = `${esc(q.ask)}<em>${s.cn} là ${esc(s.vn)}, chưa đúng rồi.</em>`; });
-      if (tries) missed.push([q.cn, q.py, q.vn]); pad.querySelector(`[data-v="${q.cn}"]`).className = 'good'; line = [q.cn, q.py, q.vn]; ask.querySelector('.need').innerHTML = `<b>${q.cn}</b> ${esc(q.py)}, ${esc(q.vn)}`; hear(); at = q; await wait(1.8); hideAsk();
-    }
-    setPad(''); seen([`quay-${v()}`, 'gugong']); scene({ pair: 'quay', fx: 0.8, to: 1.06, dur: 24 }); density = 6; await wait(1);
-    // 3. Trả tiền
-    for (const q of [pick(PAY.filter((x) => x.n < 11)), pick(PAY.filter((x) => x.n > 10))]) {
-      showAsk('Trả tiền cho người bán', [q.cn, q.py, q.vn]); let given = []; keys = [];
-      const draw = () => { pad.querySelector('.sum').textContent = `${given.reduce((a, b) => a + b, 0)} 块`; pad.querySelector('.hand').innerHTML = given.map((g) => `<i class="n${g}">${g}</i>`).join('') || '<em>Chạm vào tiền để đưa</em>'; pad.querySelectorAll('.acts button').forEach((b) => { b.disabled = !given.length; }); };
-      setPad(`<div class="tray"><div class="hand"></div><strong class="sum"></strong></div><div class="notes">${[10, 5, 1].map((n) => `<button type="button" data-n="${n}" class="n${n}"><b>${n}</b><small>块</small></button>`).join('')}</div><div class="acts"><button type="button" class="ghost" data-t="back">Bớt</button><button type="button" class="gold" data-t="pay">Đưa tiền</button></div>`, 'pay'); draw();
-      tap = (el) => { if (mode !== 'ask') return; if (el.dataset.n) { if (given.length < 12) given.push(+el.dataset.n); sfx.play('tick'); draw(); } else if (el.dataset.t === 'back') { given.pop(); draw(); } else if (el.dataset.t === 'pay') onPick(given.reduce((a, b) => a + b, 0)); };
-      await answer((x) => x === q.n, q.word, () => { given = []; draw(); }); tap = null; setPad(''); await wait(1.8); hideAsk(); await wait(0.4);
-    }
-    // 4. Trò chuyện với bác bảo vệ
-    seen([`canh-${v()}`, 'taihe']); sfx.play('gong'); await sight('gugong', 'Đến gặp bác bảo vệ'); hud.hidden = false; density = 14; scene({ pair: 'canh', to: 1.07, dur: 26 }); await wait(1.2);
-    for (const q of shuffled(TALK).slice(0, 2)) {
-      showAsk('Trả lời bác bảo vệ', [q.cn, q.py, q.vn]); let made = [], mix; do mix = shuffled(q.a.map((_, i) => i)); while (mix.every((x, i) => x === i));
-      const draw = () => { pad.querySelector('.slot').innerHTML = made.map((i) => `<button type="button" data-out="${i}">${q.a[i]}</button>`).join('') || '<em>Chạm từ để ghép câu trả lời</em>'; pad.querySelectorAll('[data-in]').forEach((b) => { b.disabled = made.includes(+b.dataset.in); }); };
-      setPad(`<div class="slot"></div><div class="tiles">${mix.map((i) => `<button type="button" data-in="${i}">${q.a[i]}</button>`).join('')}</div><p class="hint" hidden>${esc(q.avn)}</p>`, 'talk'); draw();
-      tap = (el) => { if (mode !== 'ask') return; if (el.dataset.in) made.push(+el.dataset.in); else if (el.dataset.out) made = made.filter((i) => i !== +el.dataset.out); else return; sfx.play('tick'); draw(); if (made.length === q.a.length) onPick(made.map((i) => q.a[i]).join('')); };
-      await answer((x) => x === q.a.join(''), q.word, () => { pad.querySelector('.hint').hidden = false; later(0.6, () => { made = []; if (pad.querySelector('.slot')) draw(); }); }); tap = null;
-      line = [`${q.a.join('')}。`, q.apy, q.avn]; ask.querySelector('.txt').innerHTML = words(line); setPad(''); hear(); await wait(2.4); hideAsk(); await wait(0.3);
-    }
-    showAsk('Bác bảo vệ', ['请进！', 'Qǐng jìn!', 'Mời vào!'], { open: true }); await wait(1.6); hideAsk(); await sight('taihe', 'Chụp ảnh thôi');
-    // 5. Chụp ảnh: nghe câu, chạm đúng món đồ trong khung ngắm
-    hud.hidden = false; density = 14; const p = scene({ pair: 'ban', to: 1 }); const set = () => { const o = SPOTS[tall ? 'd' : 'n']; p.querySelectorAll('.spot').forEach((b) => { const [l, t, r, bt] = o[b.dataset.v]; Object.assign(b.style, { left: `${l * 100}%`, top: `${t * 100}%`, width: `${(r - l) * 100}%`, height: `${(bt - t) * 100}%` }); }); }; p.insertAdjacentHTML('beforeend', Object.keys(SNAP).map((w, i) => `<button type="button" class="spot" data-v="${w}" aria-label="Món đồ ${i + 1}"></button>`).join('')); set(); window.addEventListener('resize', set); await wait(1);
-    root.classList.add('finder'); keys = Object.keys(SNAP);
-    for (const w of shuffled(Object.keys(SNAP)).slice(0, 3)) {
-      showAsk('Chụp ảnh theo lời bạn', SNAP[w]); setPad('<p>Chạm vào thứ vừa nghe thấy</p>', 'tip'); p.querySelectorAll('.spot').forEach((b) => b.classList.remove('good', 'bad'));
-      await answer((x) => x === w, w, (x) => { const b = p.querySelector(`[data-v="${x}"]`); b.classList.add('bad'); later(0.8, () => b.classList.remove('bad')); }); setPad(''); p.querySelector(`[data-v="${w}"]`).classList.add('good'); sfx.play('door'); flash(); await wait(2); hideAsk(); await wait(0.3);
-    }
-    window.removeEventListener('resize', set); root.classList.remove('finder'); await sight('changcheng', 'Nhận bưu thiếp'); finish();
+    setPad(''); hideAsk(); hud.hidden = true;
   }
+
+  // 1. Tới phố cổ: đi taxi cho nhanh hay đi bộ cho đỡ tiền
+  async function street() {
+    seen(['pho', 'canh'].map((n) => `${n}-${v()}`)); hud.hidden = false; setPurse(); density = 22; scene({ pair: 'pho', to: 1.12, dur: 20, fade: 1000 }); await wait(0.7);
+    showAsk('Từ ga tới phố cạnh Cố Cung', null, { need: 'Bạn đi bằng gì?' }); options([['taxi', '坐出租车', `Taxi: ${TAXI} tệ, ${COST.taxi} phút`], ['walk', '走路去', `Đi bộ: không tốn tiền, ${COST.walk * 3} phút nếu không lạc`]]); keys = ['taxi', 'walk'];
+    const by = await choose(); setPad(''); hideAsk();
+    if (by === 'taxi') { await compose(book.taxi, null, { who: 'Nói với bác tài' }); hideAsk(); await pay(COST.taxi, TAXI); await step('f', { pair: 'pho', from: 1.2, to: 1.26, dur: 40, fade: 700 }); return; }
+    if (level === 1) { await learn(); hud.hidden = false; scene({ pair: 'pho', to: 1.12, dur: 20 }); await wait(0.6); }
+    let dirs = shuffled(['l', 'f', 'r']); if (book.route && Math.random() < 0.5) { dirs[2] = dirs[0]; } const whole = book.route && book.route(dirs);
+    for (let i = 0; i < 3; i++) {
+      const d = dirs[i], text = whole || pick(book.turn[d]), who = whole ? `Nhớ cả đường đi, đang ở ngã tư ${i + 1}/3` : `Nghe chỉ đường, ngã tư ${i + 1}/3`, here = { pair: 'pho', flip: i === 1, from: 1 + i * 0.1, to: 1.12 + i * 0.1, dur: 24, fade: 700 };
+      const arrows = () => setPad(['l', 'f', 'r'].map((x, n) => `<button type="button" data-v="${x}" aria-label="${['Rẽ trái', 'Đi thẳng', 'Rẽ phải'][n]}">${icon(ARROW[x])}</button>`).join(''), 'ways'); showAsk(who, text); arrows(); keys = ['l', 'f', 'r']; solution = d;
+      await answer((x) => x === d, { fee: COST.wrongWay, onWrong: async (x) => { mode = 'busy'; setPad(''); await step(x, { pair: 'pho', flip: i !== 1, from: 1.3, to: 1.36, dur: 30, fade: 700, blur: true }); await reply('Đi nhầm rồi', book.lost); scene(here); showAsk(who, text); arrows(); mode = 'ask'; } });
+      setPad(''); if (whole && i < 2) { ask.classList.remove('seen', 'told'); hush(); } await wait(whole ? 0.7 : 1.4); hideAsk(); await pay(COST.walk); await step(d, i < 2 ? { ...here, flip: !i, from: 1.1, to: 1.22 } : { pair: 'pho', from: 1.2, to: 1.26, dur: 40, fade: 700 });
+    } solution = null;
+  }
+
+  // 2. Mua quà: nhớ xem 小雨 cần gì, chọn hàng, mặc cả rồi trả tiền
+  async function market() {
+    hud.hidden = false; setPurse(); const stalls = shuffled([want, pick(Object.keys(GIFTS).filter((k) => k !== want)), 'vien']), look = (k) => (k === 'vien' ? { sign: '医院', img: 'shop-vien' } : GIFTS[k]); seen(stalls.map((k) => look(k).img));
+    for (;;) {
+      scene({ pair: 'pho', from: 1.2, to: 1.26, dur: 40, blur: true }); density = 14; await wait(0.4);
+      showAsk('Mua quà gì cho 小雨? Nghe lại tin nhắn rồi chọn hàng', book.msg[want], { extra: '<button type="button" class="skip" data-v="skip">Không mua quà, đi luôn</button>' });
+      setPad(stalls.map((k) => `<button type="button" data-v="${k}" aria-label="Cửa hàng ${look(k).sign}"><img src="${art(look(k).img)}" alt="" draggable="false"></button>`).join(''), 'shops'); keys = stalls; solution = want;
+      const x = await choose(); solution = null; if (x === 'skip') { setPad(''); hideAsk(); return; }
+      if (x === 'vien') { slips++; setPad(''); hideAsk(); scene({ src: 'shop-vien', to: 1.08, dur: 20 }); await pay(COST.ask, 0, true); await reply('Bác sĩ', book.notShop); hideAsk(); continue; }
+      setPad(''); hideAsk(); if (await haggle(x)) return;
+    }
+  }
+  async function haggle(key) {
+    const g = GIFTS[key], t = book.shop, cost = pick(g.cost[level < 3 ? 0 : 1]), unit = level < 3 ? 10 : 1, near = (n) => Math.max(unit, Math.round(n / unit) * unit), low = near(cost * 0.62), map = (p, q = p) => ({ N: g.n, P: money(p), Q: money(q) });
+    let price = cost, asked = false, cuts = 0; const used = new Set(); density = 6; scene(key === 'bao' ? { pair: 'quay', fx: 0.8, to: 1.06, dur: 30 } : { src: g.img, to: 1.08, dur: 30, fy: 0.6 }); await pay(COST.enter); await wait(0.5); let now = t.hello;
+    for (;;) {
+      const can = asked ? [['cheap', 'Xin bớt'], ['plea', 'Kể khổ'], ['offer', `Trả giá ${low} tệ`]].filter(([k]) => !used.has(k)) : [['ask', 'Hỏi giá']];
+      showAsk('Người bán', now); options([...can.map(([k, n]) => [k, n, `${COST.talk} phút`]), ...(asked ? [['buy', 'Mua luôn', 'Theo giá vừa nghe', true]] : []), ['leave', 'Đi hàng khác', '']], 'menu two'); keys = can.map(([k]) => k); solution = price;
+      const k = await choose(); solution = null; setPad(''); hideAsk(); if (k === 'leave') return false;
+      if (k === 'buy' && purse < price) { showAsk('Không đủ tiền', null, { need: `Giá ${price} tệ mà bạn chỉ còn ${purse} tệ. Mặc cả thêm hoặc đi hàng khác.` }); await wait(2.8); continue; }
+      await compose(t[k], map(k === 'offer' ? low : price), { who: 'Nói với người bán', huh: t.huh, noise: k === 'offer' ? shuffled([low + 10, low + 5, Math.max(5, low - 10)]).slice(0, 2).map((n) => money(n)[0]) : [] }); hideAsk(); if (k !== 'buy') await pay(COST.talk);
+      if (k === 'ask') { asked = true; now = fill(t.price, map(price, price + 30)); }
+      else if (k === 'offer') { if (cuts) { used.add(k); price = low; points += 60; now = fill(t.offerOk, map(price)); } else now = t.offerNo; }
+      else if (k === 'buy') { await checkout(price, fill(t.bill, map(price))); gift = key; purse -= price; setPurse(); note(`−${price} tệ, có quà ${g.vn}`); sfx.play('door'); await wait(1.6); return true; }
+      else { const was = price; used.add(k); cuts++; price = near(price * (k === 'cheap' ? 0.85 : 0.88)); points += 30; now = fill(t[`${k}Ok`], map(price, was)); }
+    }
+  }
+  async function checkout(price, bill) {
+    showAsk('Trả tiền', bill, { extra: '<p class="back" hidden></p>' }); let given = []; keys = []; solution = price; const sum = () => given.reduce((a, b) => a + b, 0);
+    const draw = () => { if (!pad.querySelector('.sum')) return; pad.querySelector('.sum').textContent = `${sum()} 块`; pad.querySelector('.hand').innerHTML = given.map((g) => `<i class="n${g}">${g}</i>`).join('') || '<em>Chạm vào tiền để đưa</em>'; pad.querySelectorAll('.acts button').forEach((b) => { b.disabled = !given.length; }); pad.querySelectorAll('[data-n]').forEach((b) => { b.disabled = sum() + +b.dataset.n > purse || given.length > 13; }); };
+    setPad(`<div class="tray"><div class="hand"></div><strong class="sum"></strong></div><div class="notes">${[100, 50, 20, 10, 5, 1].map((n) => `<button type="button" data-n="${n}" class="n${n}"><b>${n}</b><small>块</small></button>`).join('')}</div><div class="acts"><button type="button" class="ghost" data-t="back">Bớt</button><button type="button" class="gold" data-t="pay">Đưa tiền</button></div>`, 'pay'); draw();
+    const done = answer((x) => x === price, { onWrong: (x) => { const t = x < price ? book.shop.few : book.shop.many, p = ask.querySelector('.back'); p.hidden = false; p.textContent = `${t[0]} ${t[2]}`; say(t[0]); given = []; draw(); } });
+    tap = (el) => { if (mode !== 'ask') return; if (el.dataset.n) { given.push(+el.dataset.n); sfx.play('tick'); draw(); } else if (el.dataset.t === 'back') { given.pop(); draw(); } else if (el.dataset.t === 'pay') onPick(sum()); };
+    await done; solution = null; setPad(''); await wait(1.4); hideAsk();
+  }
+
+  // 3. Cổng Cố Cung: mua vé, trả lời bác bảo vệ
+  async function gate() {
+    seen([`canh-${v()}`, `nguoi-${v()}`]); hideAsk(); sfx.play('gong'); await sight('gugong', 'Tới cổng soát vé'); hud.hidden = false; setPurse(); density = 14; scene({ pair: 'canh', to: 1.07, dur: 40 }); await wait(0.9);
+    await reply('Bác bảo vệ', book.ticket); if (purse < TICKET) { fail('money'); await stopped(); } await pay(COST.ask, TICKET); hideAsk(); const [q, a] = pick(book.guard); await compose(a, null, { who: 'Bác bảo vệ hỏi', listen: q }); await pay(COST.talk); await reply('Bác bảo vệ', ['请进！', 'Qǐng jìn!', 'Mời vào!'], 1.5); hideAsk();
+  }
+
+  // 4. Tìm 小雨: hỏi manh mối, mỗi câu tốn 10 phút, rồi nhận ra đúng người trong tám người
+  async function find() {
+    await sight('taihe', 'Tìm 小雨'); hud.hidden = false; setPurse(); density = 14; const who = CROWD[target], other = (o, k) => pick(Object.keys(o).filter((x) => x !== k)), heard = [], NAME = { color: 'Màu áo', item: 'Cầm gì', hat: 'Có mũ không', row: 'Đứng ở đâu' }, CHIP = { color: 'Áo', item: 'Đồ cầm', hat: 'Mũ', row: 'Chỗ đứng' };
+    const tell = (k) => { const c = book.clue[k]; if (k === 'hat') return c[who.hat ? 1 : 2]; if (k === 'row') return c[who.row === 'front' ? 1 : 2]; return fill(c[1], { C: COLOR[who.color], D: COLOR[other(COLOR, who.color)], I: ITEM[who.item], J: ITEM[other(ITEM, who.item)] }); };
+    const chips = () => (heard.length ? `<div class="chips">${heard.map(([k, t]) => `<button type="button" data-say="${esc(t[0])}">${icon(EAR)}${CHIP[k]}</button>`).join('')}</div>` : ''); let last = null;
+    const inquire = async () => {
+      scene({ pair: 'canh', to: 1.07, dur: 40 }); await wait(0.3);
+      for (;;) {
+        const left = Object.keys(NAME).filter((k) => !heard.some((h) => h[0] === k)); if (!last) showAsk('Hỏi bác bảo vệ về 小雨', null, { need: 'Trong sân có tám người. Hỏi vài câu rồi hãy đi tìm.' }); else showAsk('Bác bảo vệ', last, { extra: chips() });
+        options([...left.map((k) => [k, NAME[k], `${COST.ask} phút`]), ['go', 'Đi tìm 小雨', heard.length ? '' : 'Chưa có manh mối nào', true]], 'menu two'); keys = left; const k = await choose(); setPad(''); hideAsk(); if (k === 'go') return;
+        await compose(book.clue[k][0], null, { who: 'Hỏi bác bảo vệ' }); hideAsk(); await pay(COST.ask); last = tell(k); heard.push([k, last]);
+      }
+    };
+    await inquire(); let p = null, wrong = new Set();
+    const place = () => { if (!p) return; const o = SPOTS[v()]; p.querySelectorAll('.spot').forEach((b) => { const [l, t, r, bt] = o[b.dataset.v]; Object.assign(b.style, { left: `${l * 100}%`, top: `${t * 100}%`, width: `${(r - l) * 100}%`, height: `${(bt - t) * 100}%` }); }); };
+    const crowd = async () => { p = scene({ pair: 'nguoi', to: 1 }); p.insertAdjacentHTML('beforeend', CROWD.map((q, i) => i).sort((a) => (CROWD[a].row === 'back' ? -1 : 1)).map((i) => `<button type="button" class="spot man${wrong.has(i) ? ' bad' : ''}" data-v="${i}" aria-label="Người số ${i + 1}"></button>`).join('')); place(); await wait(0.6); };
+    const lookUp = (need) => { showAsk('Ai là 小雨?', null, { need, extra: chips() }); options(heard.length < 4 ? [['more', 'Hỏi thêm', '']] : [], 'menu tip'); }; window.addEventListener('resize', place); cleanup = () => window.removeEventListener('resize', place);
+    await crowd(); lookUp('Chạm vào người đúng.');
+    for (;;) {
+      keys = CROWD.map((q, i) => String(i)); solution = String(target); const x = await choose(); if (x === 'more') { setPad(''); hideAsk(); await inquire(); await crowd(); lookUp('Chạm vào người đúng.'); continue; }
+      say('你是小雨吗？'); const b = p.querySelector(`[data-v="${x}"]`); if (+x === target) { b.classList.add('good'); break; }
+      wrong.add(+x); b.classList.add('bad'); slips++; sfx.play('crash', { v: 0.4 }); await pay(COST.mistaken, 0, true); await wait(0.9); say(book.notMe[0]); lookUp(`${esc(book.notMe[0])}<em>${esc(book.notMe[2])}</em>`); ask.classList.add('no');
+    }
+    solution = null; stage_ = 'met'; points += 200; sfx.play('right'); setPad(''); hideAsk(); await wait(0.6); p.querySelectorAll('.spot').forEach((b) => b.remove()); closeUp(p); await wait(1.4);
+    await reply('小雨', book.meet); if (gift) { await reply('小雨', gift === want ? book.good : book.bad); if (gift === want) points += 200; } hideAsk(); await compose(book.end, null, { who: 'Trả lời 小雨' }); hideAsk(); sfx.play('door'); flash(); await wait(0.8);
+  }
+  // Máy quay tiến lại gần một người trong đám đông, không để hở mép ảnh
+  function closeUp(p) {
+    const [l, t, r, b] = SPOTS[v()][target], w = root.clientWidth, h = root.clientHeight, bw = p.offsetWidth, bh = p.offsetHeight, k = tall ? 2.5 : 2.1, cx = (l + r) / 2, cy = t + (b - t) * 0.42, clamp = (x, a, z) => Math.max(a, Math.min(z, x));
+    const X = clamp(w / 2, w - (1 - cx) * bw * k, cx * bw * k), Y = clamp(h * 0.56, h - (1 - cy) * bh * k, cy * bh * k); p.style.transformOrigin = `${cx * 100}% ${cy * 100}%`;
+    anim(p, [{ transform: 'none' }, { transform: `translate(${X - p.offsetLeft - cx * bw}px, ${Y - p.offsetTop - cy * bh}px) scale(${k})` }], { duration: 1500, easing: 'cubic-bezier(.4,0,.2,1)' });
+  }
+
+  /* Bốn chặng nối nhau; đầu mỗi chặng lưu lại để hỏng thì chơi tiếp từ đó */
+  const STAGES = { street, shop: market, gate, find }; let cleanup = null;
+  async function travel(from) {
+    const names = Object.keys(STAGES); for (const n of names.slice(names.indexOf(from))) { stage_ = n; saved = { stage: n, clock, purse, points, slips, gift, missed: missed.slice() }; await STAGES[n](); } finish();
+  }
+  async function journey(kind) {
+    const q = RIDES[kind]; clock = q.at; purse = PURSE - q.cost; points = slips = 0; missed = []; gift = null; want = pick(Object.keys(GIFTS)); target = Math.floor(Math.random() * CROWD.length); stage_ = 'trip';
+    closePanel(); sfx.startMusic(); seen(['beijing', `pho-${v()}`]); await ride(kind); await neighbour(kind); await sight('beijing', 'Nghe tin nhắn của 小雨');
+    hud.hidden = false; setPurse(); scene({ pair: 'pho', to: 1.05, blur: true }); showAsk('小雨 nhắn thoại cho bạn', book.msg[want]);
+    setPad(`<ul><li>小雨 là bạn qua mạng, hai người chưa gặp mặt bao giờ.</li><li>Tới Cố Cung trước ${clockText(CLOSE)}, vé vào cửa ${TICKET} tệ.</li><li>Nghe xem 小雨 đang cần gì để mua quà.</li><li>Nói sai, đi nhầm hay tra nghĩa đều mất giờ.</li></ul><button type="button" class="gold" data-v="go">Lên đường</button>`, 'brief'); keys = ['go']; await choose(); setPad(''); hideAsk(); travel('street');
+  }
+  function fail(why) {
+    run++; timers.clear(); hush(); sfx.stopMusic(); mode = 'end'; onPick = tap = null; solution = null; if (cleanup) { cleanup(); cleanup = null; } hideAsk(); setPad(''); hud.hidden = true; if (plate) plate.classList.add('soft'); sfx.play('crash', { v: 0.6 }); window.dispatchEvent(new CustomEvent('hsk:game-end')); if (why === 'time') say(book.late[0]);
+    panel(`<div class="box end"><h2>${why === 'time' ? 'Trễ mất rồi' : 'Hết tiền rồi'}</h2>${why === 'time' ? `<button type="button" class="line" data-say="${esc(book.late[0])}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(book.late)}</span></button>` : `<p>Vé vào cửa ${TICKET} tệ mà bạn chỉ còn ${purse} tệ. Lần tới mặc cả kỹ hơn hoặc đi bộ thay taxi nhé.</p>`}${missList()}<div class="row"><button type="button" class="ghost" data-a="again">Đi lại từ đầu</button><button type="button" class="gold" data-a="retry">Thử lại chặng này</button></div><button type="button" class="ghost" data-a="exit">Thoát</button></div>`, 'dim');
+  }
+  function retry() {
+    // Chặng trước đã tiêu quá tay thì cho lại đủ giờ và tiền để còn đi tiếp được
+    const late = { street: 14 * 60 + 10, shop: 15 * 60 + 10, gate: 15 * 60 + 35, find: 15 * 60 + 45 }, need = { street: 0, shop: 200, gate: TICKET, find: 0 }, s = saved; run++; timers.clear(); closePanel(); sfx.startMusic();
+    clock = Math.min(s.clock, late[s.stage]); purse = Math.max(s.purse, need[s.stage]); ({ points, slips, gift } = s); missed = s.missed.slice(); travel(s.stage);
+  }
+  const missList = () => { const list = missed.filter((w, i) => missed.findIndex((x) => x[0] === w[0]) === i); return list.length ? `<div class="miss"><small>Câu cần ôn lại</small>${list.slice(0, 5).map((w) => `<button type="button" data-say="${esc(w[0])}"><b>${esc(w[0])}</b><span>${esc(w[2])}</span></button>`).join('')}</div>` : ''; };
 
   /* ---------- Bưu thiếp và kết quả ---------- */
   async function postcard() {
-    const im = new Image(); im.crossOrigin = 'anonymous'; im.src = `${art('taihe')}${VER ? '&' : '?'}c=1`; await im.decode();
-    const W = 1200, H = 800, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.fillStyle = '#fbf4e4'; x.fillRect(0, 0, W, H); x.drawImage(im, 0, im.height * 0.09, im.width, im.width * 610 / 1120, 40, 40, 1120, 610);
-    x.fillStyle = '#2a1a16'; x.font = `700 60px ${HAN}`; x.fillText('我在北京！', 44, 738); x.font = '600 26px Inter, "Be Vietnam Pro", system-ui, sans-serif'; x.fillStyle = '#7a6458'; x.fillText('Wǒ zài Běijīng!  Mình đang ở Bắc Kinh', 374, 714); x.fillText(`${new Date().toLocaleDateString('vi-VN')}  ·  qiuhonghsk.web.app`, 374, 750);
+    const im = new Image(); im.crossOrigin = 'anonymous'; im.src = `${art('nguoi-n')}${VER ? '&' : '?'}c=1`; await im.decode();
+    const W = 1200, H = 800, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.fillStyle = '#fbf4e4'; x.fillRect(0, 0, W, H); const [l, t, r, b] = SPOTS.n[target], ch = (b - t) * im.height * 1.75, cw = ch * 1120 / 610, cut = (a, m, z) => Math.max(0, Math.min(z - m, a - m / 2)); x.drawImage(im, cut((l + r) / 2 * im.width, cw, im.width), cut((t + b) / 2 * im.height, ch, im.height), cw, ch, 40, 40, 1120, 610);
+    x.fillStyle = '#2a1a16'; x.font = `700 60px ${HAN}`; x.fillText('见到小雨了', 44, 738); x.font = '600 26px Inter, "Be Vietnam Pro", system-ui, sans-serif'; x.fillStyle = '#7a6458'; x.fillText('Jiàndào Xiǎoyǔ le!  Gặp được bạn ở Bắc Kinh', 384, 714); x.fillText(`${new Date().toLocaleDateString('vi-VN')}  ·  qiuhonghsk.web.app`, 384, 750);
     x.translate(1062, 672); x.rotate(-0.16); x.globalAlpha = 0.92; x.strokeStyle = x.fillStyle = '#b8241b'; x.lineWidth = 6; x.beginPath(); x.arc(0, 0, 84, 0, 7); x.stroke(); x.lineWidth = 2.5; x.beginPath(); x.arc(0, 0, 74, 0, 7); x.stroke(); x.textAlign = 'center'; x.font = `800 54px ${HAN}`; x.fillText('北京', 0, 8); x.font = `700 23px ${HAN}`; x.fillText('到此一游', 0, 42); x.fillText('★', 0, -44);
     return c.toDataURL('image/jpeg', 0.9);
   }
   async function finish() {
-    mode = 'end'; const id = run, stars = first >= 10 ? 3 : first >= 7 ? 2 : 1; let url = '', best = 0; try { url = await postcard(); } catch (e) { /* trình duyệt chặn đọc ảnh: vẫn cho xem ảnh gốc */ } if (id !== run || dead) return;
+    mode = 'end'; const id = run, goals = [['Gặp được 小雨 đúng hẹn', true], ['Mang đúng món quà cần', gift === want], ['Sai không quá 2 lần', slips <= 2]], stars = goals.filter((g) => g[1]).length, score = points + (CLOSE - clock) * 3 + purse; let url = '', best = 0; try { url = await postcard(); } catch (e) { /* trình duyệt chặn đọc ảnh: vẫn cho xem ảnh gốc */ } if (id !== run || dead) return;
     try { best = +localStorage.getItem(BEST_KEY) || 0; if (score > best) localStorage.setItem(BEST_KEY, score); } catch (e) { /* không lưu được thì thôi */ }
     window.dispatchEvent(new CustomEvent('hsk:game-end')); sfx.play('win'); flash(); hud.hidden = true; plate.classList.add('soft');
-    panel(`<div class="box end"><img src="${url || art('taihe')}" alt="Bưu thiếp Bắc Kinh"><h2>Đã đến Bắc Kinh!</h2><div class="stars" aria-label="${stars} trên 3 sao">${[0, 1, 2].map((i) => `<svg viewBox="0 0 24 24" class="${i < stars ? 'on' : ''}"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg>`).join('')}</div>
-      <p>${score} điểm · Đúng ngay lần đầu ${first}/${TOTAL}${best && score > best ? ' · Kỷ lục mới!' : ''}</p>${missed.length ? `<div class="miss"><small>Câu cần nghe lại</small>${missed.slice(0, 5).map((w) => `<button type="button" data-say="${esc(w[0])}"><b>${esc(w[0])}</b><span>${esc(w[2])}</span></button>`).join('')}</div>` : ''}
+    panel(`<div class="box end"><img src="${url || art('taihe')}" alt="Bưu thiếp Bắc Kinh"><h2>Gặp được 小雨 rồi!</h2><div class="stars" aria-label="${stars} trên 3 sao">${[0, 1, 2].map((i) => `<svg viewBox="0 0 24 24" class="${i < stars ? 'on' : ''}"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg>`).join('')}</div>
+      <ul class="goals">${goals.map(([g, ok]) => `<li class="${ok ? 'on' : ''}">${g}</li>`).join('')}</ul><p>${score} điểm${best && score > best ? ', kỷ lục mới!' : ''}. Còn ${CLOSE - clock} phút và ${purse} tệ.</p>${missList()}
       ${url && window.top === window ? `<a class="save" href="${url}" download="buu-thiep-bac-kinh.jpg">Tải bưu thiếp</a>` : ''}<div class="row"><button type="button" class="ghost" data-a="exit">Thoát</button><button type="button" class="gold" data-a="again">Đi lại</button></div></div>`, 'dim'); sfx.stopMusic();
   }
 
   /* ---------- Điều khiển ---------- */
   function reset() {
-    run++; timers.clear(); closePanel(); hush(); sfx.stopMusic(); if (trip) { trip.box.remove(); trip = null; } nextCard = onPick = tap = null; score = combo = done = first = 0; missed = []; keys = []; bars(false); root.classList.remove('finder'); hideAsk(); setPad(''); setScore(); home();
+    run++; timers.clear(); closePanel(); hush(); sfx.stopMusic(); if (trip) { trip.box.remove(); trip = null; } nextCard = onPick = tap = solution = null; missed = []; keys = []; stage_ = ''; if (cleanup) { cleanup(); cleanup = null; } bars(false); hideAsk(); setPad(''); home();
   }
   root.addEventListener('click', (e) => {
-    const s = e.target.closest('[data-say]'); if (s) { speak(s.dataset.say); return; }
+    const s = e.target.closest('[data-say]'); if (s) { speak(s.dataset.say); if (s.closest('.chips')) sfx.duckFor(1); return; }
     const b = e.target.closest('button'); if (!b) return; const { a, t, v } = b.dataset;
-    if (a === 'exit') exit(); else if (a === 'pause') setPause(true); else if (a === 'resume') setPause(false); else if (a === 'again') reset();
+    if (a === 'exit') exit(); else if (a === 'pause') setPause(true); else if (a === 'resume') setPause(false); else if (a === 'again') reset(); else if (a === 'retry') retry();
     else if (a === 'music') { sfx.toggleMusic(); b.textContent = `Nhạc nền: ${sfx.musicOn ? 'Bật' : 'Tắt'}`; } else if (a === 'mute') { if (sfx.toggleMute()) hush(); muteIcon(); b.blur(); }
-    else if (b.dataset.ride) journey(b.dataset.ride); else if (t === 'next') { if (nextCard) nextCard(); } else if (t === 'skip') endTrip(); else if (t === 'hear') hear(); else if (t === 'peek') reveal();
+    else if (b.dataset.ride) journey(b.dataset.ride); else if (t === 'next') { if (nextCard) nextCard(); } else if (t === 'skip') endTrip(); else if (t === 'hear') hear(); else if (t === 'peek') { ask.classList.add('seen'); ask.scrollTop = 0; } else if (t === 'told') { if (mode === 'ask' && spend(COST.peek)) { ask.classList.add('told'); ask.scrollTop = 0; } }
     else if (v && onPick) onPick(v); else if (tap) tap(b);
   });
   let from = null; root.addEventListener('pointerdown', (e) => { from = [e.clientX, e.clientY]; });
@@ -307,5 +395,5 @@ export function startTravel({ pool = [], speak, onExit }) {
     timers.forEach((q) => { if (time >= q.at && timers.delete(q)) q.fn(); }); if (trip) drive(dt); drawAir(dt);
   }
   sfx.season = 2; muteIcon(); reset(); raf = requestAnimationFrame(frame);
-  return { destroy, debug: { get state() { return { mode, trip: !!trip, done, first, score, line, keys }; }, pick: (v) => onPick && onPick(v) } };
+  return { destroy, debug: { get state() { return { mode, trip: !!trip, stage: stage_, clock, purse, points, slips, gift, want, target, line, keys, solution }; }, set clock(x) { clock = x; setPurse(); }, set purse(x) { purse = x; setPurse(); }, pick: (v) => onPick && onPick(v) } };
 }

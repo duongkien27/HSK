@@ -2042,8 +2042,8 @@ function ensureAiChatWidget() {
 const GAMES = {
   travel: {
     title: 'Du lịch Trung Quốc', cover: 'travel', bestKey: 'hsk_travel_best_v1', script: 'travel.js', entry: 'startTravel', kicker: 'Phim tương tác',
-    desc: 'Đi tàu hoặc bay tới Bắc Kinh, nghe chỉ đường, mua hàng, trò chuyện và chụp ảnh ở Cố Cung.',
-    how: ['Nghe hoặc đọc câu tiếng Trung rồi chọn cách trả lời.', 'Bí quá thì bấm "Xem chữ" để hiện chữ, pinyin và nghĩa.', '12 câu trình độ HSK 1, xong được bưu thiếp mang về. Các thành phố khác sẽ mở sau.'],
+    desc: 'Cầm 500 tệ tới Bắc Kinh, hỏi đường, mặc cả mua quà, tìm ra người bạn chưa gặp mặt trước giờ Cố Cung đóng cửa.',
+    how: ['Nghe hiểu và tự ghép câu để hỏi đường, mặc cả, hỏi thăm. Lời thoại theo đúng cấp bạn đang học.', 'Nói sai, đi nhầm hay tra nghĩa đều mất giờ. Hết giờ hoặc hết tiền là hỏng chuyến, chơi lại được từ chặng đó.', 'Mỗi lần chơi đổi người cần tìm, món quà, đường đi và giá cả.'],
     story: true, start: 'Lên đường',
   },
   'word-drop': {
@@ -2138,7 +2138,7 @@ function renderGameSetup(main, id) {
     e.preventDefault();
     if (g.story) {
       btn.disabled = true; btn.textContent = 'Đang tải…';
-      try { await startGame(g, [], {}); } catch (err) { console.error(err); showError('Không tải được game. Kiểm tra mạng rồi thử lại.'); } finally { btn.disabled = false; btn.textContent = g.start; }
+      try { await ensureAllLessonsLoaded(); await startGame(g, [], {}); } catch (err) { console.error(err); showError('Không tải được game. Kiểm tra mạng rồi thử lại.'); } finally { btn.disabled = false; btn.textContent = g.start; }
       return;
     }
     const f = form.elements;
@@ -2178,6 +2178,7 @@ async function startGame(g, deck, opts) {
     pool: ALL_VOCAB.length >= 20 ? ALL_VOCAB.slice() : deck,
     diff: opts.diff,
     pinyin: opts.pinyin,
+    level: Number(APP_CONFIG.level.replace(/\D/g, '')) || 1,
     speak,
     onExit: opts.exit || (() => { location.hash = '#/games'; }),
   });
