@@ -40,7 +40,8 @@ function reliefGeometry(src) {
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
     const k = j * nx + i; let d = src[k];
     if (!d) for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) d = Math.max(d, at(i + a, j + b)); // nới viền để không hụt mép
-    pos.set([(i / (nx - 1) - 0.5) * w, y + (j / (ny - 1)) * h, d ? d / 110 - 1 : 0], k * 3);
+    const py = y + (j / (ny - 1)) * h;
+    pos.set([(i / (nx - 1) - 0.5) * w, py, py < 2.95 ? 0.26 : py < 5.15 && Math.abs(i / (nx - 1) - 0.5) * w > 4.36 ? 0.75 : d ? d / 110 - 1 : 0], k * 3); // chân cột và đèn lồng để phẳng cho mép ảnh gọn
     nor.set([0, 0.42, 0.9], k * 3); uv.set([i / (nx - 1), j / (ny - 1)], k * 2);
     if (i < nx - 1 && j < ny - 1 && (src[k] || src[k + 1] || src[k + nx] || src[k + nx + 1])) idx.push(k, k + 1, k + nx, k + 1, k + nx + 1, k + nx);
   }
