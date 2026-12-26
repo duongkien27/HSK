@@ -2186,3 +2186,14 @@ body:has(> .home)::before { background: rgba(255, 255, 255, .78); -webkit-backdr
 .ai-chat-panel { top: calc(64px + var(--sat)); max-height: calc(100dvh - 80px - var(--sat)); }
 @media (max-width: 860px) { .sidebar { top: calc(56px + var(--sat)); } .sidebar-backdrop.show { top: calc(56px + var(--sat)); } }
 @media (max-width: 360px) { .gt-draw span { font-size: 46px; } .gt-draw .gt-li { height: 60px; } }
+
+/* Bảng ai đang online (trang cá nhân của admin) */
+.online-dot { display: inline-block; width: 10px; height: 10px; margin-right: 4px; border-radius: 50%; background: #2fa84f; }
+.online-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.online-table th { padding: 0 0 6px; text-align: left; font-size: 12.5px; font-weight: 600; color: #6b6358; }
+.online-table td { padding: 8px 0; border-top: 1px solid var(--line); }
+.online-table th:last-child, .online-table td:last-child { padding-left: 12px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.online-who { display: flex; align-items: center; gap: 10px; } .online-who .rank-ava { width: 34px; height: 34px; font-size: 14px; }
+.online-table.is-on .rank-ava::after { content: ""; position: absolute; right: -1px; bottom: -1px; width: 9px; height: 9px; border: 2px solid var(--card); border-radius: 50%; background: #2fa84f; }
+.online-name { min-width: 0; font-weight: 650; overflow-wrap: anywhere; } .online-name small { font-size: 13.5px; font-weight: 400; color: #6b6358; }
+.online-sub { margin: 20px 0 8px; font-size: 14.5px; font-weight: 700; color: var(--ink); }

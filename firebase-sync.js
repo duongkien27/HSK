@@ -68,6 +68,8 @@
    10) push (nhắc học qua thông báo của máy): không đi qua localStorage, mỗi máy
       ghi thẳng ô của mình, xem reminder.js.
 
+   12) on: lúc gần nhất tài khoản mở trang, theo giờ máy chủ, xem pingOnline().
+
    KHÔNG BAO GIỜ đẩy lên khi chưa đọc xong cloud của đúng tài khoản này (xem
    syncedUid): dữ liệu trên máy lúc đó có thể cũ hoặc là của người khác. */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -772,6 +774,7 @@ async function runSync(uid) {
   watchNewComments();
   reminder.onCloud(uid, cloud.push);
   saveWho(ref, cloud.who);
+  pingOnline();
   publishRank(true);
   settleWeek().catch((e) => console.warn("Chưa chốt được hạng tuần trước:", e));
 }
@@ -910,6 +913,7 @@ onAuthStateChanged(auth, (user) => {
   watchNotices(user);
   window.__hskAuthUser = user;
   window.__hskNick = user ? nickApi : null;
+  window.__hskOnline = user && user.email === ADMIN_EMAIL ? watchOnline : null;
   window.__hskRank = user ? Object.assign({ admin: user.email === ADMIN_EMAIL ? rankAdmin : null }, rankApi) : null;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
   if (user) {
@@ -1048,6 +1052,41 @@ const rankAdmin = {
     return rankApi.load();
   },
 };
+
+/* ===== Ai đang online (chỉ admin xem, ở trang cá nhân) =====
+   Trang đang hiện trên màn hình thì ghi giờ máy chủ vào users/{uid}.on khi mở và mỗi 2 phút sau đó.
+   Để yên 10 phút không chạm thì thôi ghi. Ai có "on" trong 3 phút vừa rồi là đang online. */
+const PING_MS = 120000, PING_IDLE_MS = 600000, ONLINE_MS = 180000, ONLINE_MAX = 60;
+let pingAt = 0, pingUid = null, touchedAt = Date.now();
+function pingOnline() {
+  if (!canPush() || document.hidden || Date.now() - touchedAt > PING_IDLE_MS) return;
+  if (pingUid === currentUser.uid && Date.now() - pingAt < PING_MS - 5000) return;
+  pingAt = Date.now(); pingUid = currentUser.uid;
+  updateUser(doc(db, "users", pingUid), { on: serverTimestamp() }).catch((e) => console.warn("Không báo được đang online:", e));
+}
+["pointerdown", "keydown", "scroll"].forEach((t) => window.addEventListener(t, () => {
+  const back = Date.now() - touchedAt > PING_IDLE_MS;
+  touchedAt = Date.now();
+  if (back) pingOnline();
+}, { passive: true, capture: true }));
+setInterval(pingOnline, PING_MS);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { touchedAt = Date.now(); pingOnline(); } });
+
+// Theo dõi những ai vào trong 24 giờ qua. Trả về hàm dừng theo dõi.
+function watchOnline(show, fail) {
+  const since = new Date(Date.now() - 864e5);
+  return onSnapshot(
+    query(collection(db, "users"), where("on", ">", since), orderBy("on", "desc"), limit(ONLINE_MAX)),
+    (snap) => show(snap.docs.map((d) => {
+      const u = d.data({ serverTimestamps: "estimate" }), who = u.who || {}, day = isoDay(new Date());
+      return {
+        id: d.id, name: who.n || "Bạn học " + d.id.slice(0, 4), nick: u.nick || "", photo: who.p || "", at: u.on.toMillis(),
+        secs: sumPerDay([u.studyTime, ...Object.values(u.studyBy || {})])[day] || 0,
+      };
+    }), ONLINE_MS),
+    fail
+  );
+}
 
 /* ===== Thông báo từ admin =====
    Mỗi người nhận là một "hộp" trong collection "notices": hộp "all" cho mọi
