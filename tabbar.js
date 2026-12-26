@@ -6,7 +6,7 @@
   var ICONS = {
     home: '<path d="M4 10.6 12 4l8 6.6V20h-5.2v-5.6H9.2V20H4Z"/>',
     today: '<rect x="4" y="5.5" width="16" height="14.5" rx="2.4"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M9 14.8l2.1 2.1 3.9-3.9"/>',
-    lessons: '<path d="M12 6.6C10 5.2 7 4.6 3.6 4.8v13.6c3.4-.2 6.4.4 8.4 1.8 2-1.4 5-2 8.4-1.800V4.800C17 4.6 14 5.2 12 6.600ZM12 6.600v13.6"/>',
+    exam: '<path d="M9 5H6.5A1.5 1.5 0 0 0 5 6.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19V6.5A1.5 1.5 0 0 0 17.5 5H15"/><rect x="9" y="3.3" width="6" height="3.6" rx="1.2"/><path d="m8.2 11.4 1 1 1.8-1.9M8.2 16.2l1 1 1.8-1.9M13.5 11.7H16M13.5 16.5H16"/>',
     games: '<path d="M7.4 7h9.200a4.6 4.6 0 0 1 4.5 5.500l-.7 3.500a2.5 2.5 0 0 1-4.4 1.100L14.3 15H9.700L8 17.100a2.5 2.5 0 0 1-4.4-1.100l-.7-3.500A4.6 4.6 0 0 1 7.4 7ZM8.5 9.600v3.200M6.9 11.200h3.200M15.8 11.200h.01M17.8 11.200h.01"/>',
     me: '<circle cx="12" cy="8.2" r="4"/><path d="M4.5 20.200c.7-3.7 3.7-5.7 7.5-5.700s6.8 2 7.5 5.7"/>',
   };
@@ -59,9 +59,8 @@
     var app = document.querySelector(".app"), bar = document.createElement("nav");
     bar.className = "tabbar" + (app ? "" : " tabbar-fixed");
     bar.setAttribute("aria-label", "Điều hướng chính");
-    bar.innerHTML = [["home", "Trang chủ"], ["today", "Hôm nay"], ["lessons", "Bài học"], ["games", "Trò chơi"], ["me", "Tôi"]].map(function (x) {
-      var tag = here && x[0] === "lessons" ? 'button type="button"' : "a";
-      return "<" + tag + ' data-tab="' + x[0] + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[x[0]] + "</svg><span>" + x[1] + "</span></" + tag.split(" ")[0] + ">";
+    bar.innerHTML = [["home", "Trang chủ"], ["today", "Hôm nay"], ["exam", "Thi thử"], ["games", "Trò chơi"], ["me", "Tôi"]].map(function (x) {
+      return '<a data-tab="' + x[0] + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[x[0]] + "</svg><span>" + x[1] + "</span></a>";
     }).join("");
     (app || document.body).appendChild(bar);
     if (!app) document.body.classList.add("has-tabbar");
@@ -73,28 +72,17 @@
       tab("home").setAttribute("href", here ? "#/home" : base);
       tab("today").setAttribute("href", base + "#/today");
       tab("games").setAttribute("href", base + "#/games");
-      if (!here) tab("lessons").setAttribute("href", base + "#/continue");
+      tab("exam").setAttribute("href", base + "#/mock-exam");
       tab("me").setAttribute("href", here ? "../profile.html?from=" + here : page === "profile" ? "profile.html" + location.search : "profile.html" + (from ? "?from=" + from : ""));
     }
     function mark() {
       var r = (location.hash.match(/^#\/([^/]*)/) || [])[1] || "home";
-      var on = here ? { home: "home", today: "today", lesson: "lessons", games: "games" }[r] : { profile: "me" }[page];
+      var on = here ? { home: "home", lesson: "home", today: "today", review: "today", "mock-exam": "exam", games: "games" }[r] : { profile: "me" }[page];
       bar.querySelectorAll("[data-tab]").forEach(function (b) { if (b.dataset.tab === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     }
     links(); mark(); autoHide(app);
     window.addEventListener("hashchange", mark);
-    if (!here) { window.addEventListener("hsk:cloud-synced", links); window.addEventListener("pageshow", links); return; }
-
-    // "Bài học" mở danh sách bài trong menu, cuộn sẵn tới bài đang mở.
-    var side = document.getElementById("sidebar"), shade = document.getElementById("sidebarBackdrop");
-    tab("lessons").addEventListener("click", function () {
-      var open = !side.classList.contains("open");
-      side.classList.toggle("open", open); shade.classList.toggle("show", open);
-      if (!open) return;
-      var label = side.querySelector(".sidebar-label"), at = side.querySelector(".lesson-item.active");
-      side.scrollTop += label.getBoundingClientRect().top - side.getBoundingClientRect().top - 8;
-      if (at && at.getBoundingClientRect().bottom > side.getBoundingClientRect().bottom) at.scrollIntoView({ block: "center" });
-    });
+    if (!here) { window.addEventListener("hsk:cloud-synced", links); window.addEventListener("pageshow", links); }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build); else build();
 })();

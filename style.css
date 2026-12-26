@@ -2147,6 +2147,7 @@ a.glyph:hover { border-color: var(--accent-ink); } a.glyph:focus-visible { outli
 .write-modal .stroke-feedback { font-size: 15px; } .write-modal .stroke-feedback.ok, .wr-list .ok i { color: #1d7a41; } .write-modal .btn { min-height: 44px; }
 .wr-sum { margin: 6px 0 0; font-size: 22px; font-weight: 800; } .wr-tip { margin: 0; color: #5f574d; font-size: 15px; line-height: 1.5; }
 .wr-list { margin: 0; padding: 0; list-style: none; } .wr-list li { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 15px; } .wr-list b { font-size: 21px; } .wr-list i { color: var(--red); font-size: 14px; font-style: normal; font-weight: 700; }
+.td-review { margin-top: 34px; } .td-review-title { margin: 0 0 6px; font-size: 21px; font-weight: 800; } .td-review-note { margin: 0; max-width: 62ch; font-size: 15px; line-height: 1.55; color: #5f574d; }
 .td-write { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px; padding: 18px 26px; } .td-write h2 { font-size: 18px; } .td-write p { margin: 0; color: #5f574d; font-size: 15px; } .td-write .btn { flex: none; }
 .vocab-toolbar .btn svg, .td-write .btn svg { width: 17px; height: 17px; vertical-align: -3px; }
 @media (max-width: 640px) { .td-write { flex-direction: column; align-items: stretch; padding: 18px 16px; } .vocab-toolbar .btn { flex: 1 1 auto; } .vocab-toolbar select { flex: 1; } }

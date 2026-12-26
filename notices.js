@@ -36,7 +36,7 @@
         if (r[3] > 0) wrong++;
       });
       if (Object.keys(read(l[1] + "_known_v1") || {}).length) { current = l; active = true; }
-      if (due) out.push({ key: "due-" + l[0], title: l[2] + " có " + due + " từ cần ôn", text: "Ôn đúng ngày thì nhớ lâu hơn.", href: href(l[0], "#/review") });
+      if (due) out.push({ key: "due-" + l[0], title: l[2] + " có " + due + " từ cần ôn", text: "Ôn đúng ngày thì nhớ lâu hơn.", href: href(l[0], "#/today") });
       if (wrong >= 3) out.push({ key: "wrong-" + l[0], title: wrong + " từ hay sai ở " + l[2], text: "Ôn bằng thẻ hoặc chơi một ván với đúng những từ này.", href: href(l[0], "#/mistakes") });
     });
     var begun = LEVELS.map(function (l) { return [l, read(l[1] + "_today_v1")]; }).filter(function (x) { return x[1] && x[1].d === day && Object.keys(x[1].done || {}).length; });

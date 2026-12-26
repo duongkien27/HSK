@@ -222,7 +222,6 @@ async function route() {
       return;
     }
   }
-  if (parts[0] === 'continue') { location.replace(`#/lesson/${nextLesson(knownByLesson()).id}/vocab`); return; } // thanh dưới cùng ở các trang ngoài (tabbar.js)
   if (parts[0] === 'vocab-all') {
     highlightNav('vocab-all');
     main.innerHTML = `<div class="main-inner"><div class="empty-state">Đang tải toàn bộ từ vựng…</div></div>`;
@@ -231,8 +230,7 @@ async function route() {
     renderVocabAll(main);
     return;
   }
-  if (parts[0] === 'today') { highlightNav('today'); renderToday(main); return; }
-  if (parts[0] === 'review') { highlightNav('review'); renderReview(main); return; }
+  if (parts[0] === 'today' || parts[0] === 'review') { highlightNav('today'); renderToday(main, parts[0] === 'review'); return; }
   if (parts[0] === 'mistakes') { highlightNav('mistakes'); renderMistakes(main); return; }
   if (parts[0] === 'flashcard') { renderFlashcardSetup(main); highlightNav('flashcard'); return; }
   if (parts[0] === 'mock-exam' && parts[1] === 'live') { renderMockExamLive(main); highlightNav('mock-exam'); return; }
@@ -271,7 +269,7 @@ function buildSidebar() {
       <span class="ltitle">${l.title_vn}</span>
     </a>
   `).join('');
-  const NAV_ICONS = { home: HOME_ICON_SVG, today: TODAY_ICON_SVG, review: REVIEW_ICON_SVG, mistakes: MISTAKE_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG, games: GAME_ICON_SVG };
+  const NAV_ICONS = { home: HOME_ICON_SVG, today: TODAY_ICON_SVG, mistakes: MISTAKE_ICON_SVG, 'vocab-all': BOOK_ICON_SVG, flashcard: CARDS_ICON_SVG, 'mock-exam': EXAM_ICON_SVG, games: GAME_ICON_SVG };
   document.querySelectorAll('.nav-item').forEach(el => {
     const r = el.getAttribute('data-route');
     if (r) el.setAttribute('data-nav', r);
