@@ -1,7 +1,7 @@
 /* Lời thoại game Du lịch Trung Quốc, chia theo cấp HSK. Mỗi câu là [chữ Hán, pinyin, nghĩa].
    {P} {Q} là giá tiền, {N} là món hàng, {C} {D} là màu, {I} {J} là đồ vật.
    Câu người chơi tự ghép: tiles là các mảnh theo đúng thứ tự, extra là mảnh gây nhiễu, also là cách nói khác cũng đúng. */
-const say = (tiles, py, vn, extra = [], also = []) => ({ tiles, py, vn, extra, also });
+export const say = (tiles, py, vn, extra = [], also = []) => ({ tiles, py, vn, extra, also });
 
 /* ---------- Số đếm ---------- */
 const NUM = [['零', 'líng'], ['一', 'yī'], ['二', 'èr'], ['三', 'sān'], ['四', 'sì'], ['五', 'wǔ'], ['六', 'liù'], ['七', 'qī'], ['八', 'bā'], ['九', 'jiǔ']];

@@ -454,3 +454,60 @@
   .g3-tour .ask:has(+ .pad.tip) small, .g3-tour .ask:has(+ .pad.tip) .need { display: none; }
   .g3-tour .ask:has(+ .pad.tip) .chips { margin: 0; }
 }
+/* Bản đồ chọn chặng; đồng hồ hẹn giờ, ảnh vừa chụp và món đã gọi ở chặng Tây An */
+.g3-tour .paper [data-city] { cursor: pointer; outline: none; }
+.g3-tour .paper .now circle { stroke: #ffd36b; stroke-width: 5; }
+.g3-tour .paper [data-city]:focus-visible circle { stroke: #2a1a16; stroke-width: 5; }
+.g3-tour .open:not(.now) circle { opacity: .82; }
+.g3-tour .album { display: flex; justify-content: center; gap: 10px; }
+.g3-tour .album i { width: 62px; aspect-ratio: 3 / 5; border: 4px solid #fbf1dd; border-bottom-width: 13px; border-radius: 3px; background-repeat: no-repeat; box-shadow: 0 8px 20px rgba(0, 0, 0, .5); rotate: -3deg; }
+.g3-tour .album i:nth-child(2) { rotate: 2deg; }
+.g3-tour .serve .acts button { pointer-events: auto; }
+.g3-tour .serve .ghost { background: rgba(24, 12, 6, .8); }
+.g3-tour .spot.dish { border-radius: 34%; }
+.g3-tour .spot.dish::before { inset: -2%; border-radius: 34%; }
+.g3-tour .spot.dish em { position: absolute; left: 50%; bottom: -13px; translate: -50% 0; padding: 3px 11px; border-radius: 99px; background: #2a160c; color: #ffe08a; font: 700 17px/1.45 var(--han); white-space: nowrap; opacity: 0; transition: opacity .2s; }
+.g3-tour .spot.dish.good em { opacity: 1; }
+.g3-tour .dial { display: flex; align-items: center; justify-content: center; gap: 20px; }
+.g3-tour .dial svg { flex: 0 1 220px; min-width: 0; aspect-ratio: 1; touch-action: none; cursor: grab; }
+.g3-tour .dial .rim { fill: #b8792a; } .g3-tour .dial .face { fill: #fbf1dd; }
+.g3-tour .dial .tick { stroke: #34180a; stroke-width: 2; } .g3-tour .dial .dot { stroke: #a98b6a; stroke-width: .8; }
+.g3-tour .dial svg { stroke: none; } .g3-tour .dial text { fill: #34180a; font: 700 10.5px Inter, system-ui, sans-serif; text-anchor: middle; }
+.g3-tour .dial .hh, .g3-tour .dial .mm { fill: none; stroke-linecap: round; stroke: #34180a; stroke-width: 5; }
+.g3-tour .dial .mm { stroke: #b8241b; stroke-width: 3.2; } .g3-tour .dial .pin { fill: #34180a; }
+.g3-tour .knobs { display: grid; gap: 8px; flex: 0 0 158px; }
+.g3-tour .knobs output { text-align: center; font: 700 34px/1.1 Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.g3-tour .knobs div { display: grid; grid-template-columns: 46px 1fr 46px; align-items: center; text-align: center; font-size: 15px; font-weight: 600; }
+.g3-tour .knobs div button { height: 46px; border: 0; border-radius: 12px; background: #fbf1dd; color: #34180a; font-size: 24px; font-weight: 700; }
+.g3-tour .knobs .gold { padding: 0 8px; }
+.g3-tour .dial.done { pointer-events: none; } .g3-tour .dial.done .face { fill: #d9f3dd; }
+@media (max-width: 380px) { .g3-tour .dial { gap: 12px; } .g3-tour .knobs { flex-basis: 146px; } }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) { .g3-tour .knobs { gap: 5px; } .g3-tour .knobs output { font-size: 26px; } .g3-tour .knobs div button { height: 40px; } .g3-tour .album i { width: 38px; border-width: 3px; border-bottom-width: 8px; } .g3-tour .pad.serve { left: auto; right: 12px; width: 300px; } }
+.g3-tour, .g3-tour .stage { overflow: clip; }
+/* Nút Dịch nghĩa nằm dưới câu, không ép chữ thành cột hẹp */
+.g3-tour .ask.seen .line { flex-wrap: wrap; justify-content: flex-start; }
+.g3-tour .ask.seen .txt { flex: 1 1 calc(100% - 80px); min-width: 0; }
+.g3-tour .ask.seen:not(.told):not(.yes) .peek.vn { margin: 0 auto; min-height: 34px; }
+/* Cảnh phải chạm vào người, tượng hay món ăn: khung chữ không được che */
+.g3-tour .ask:has(+ .pad.tip):not(.yes) { max-height: calc(28vh - 66px); }
+.g3-tour .ask:has(+ .pad.serve):not(.yes) { max-height: calc(41vh - 66px); }
+.g3-tour.tall .ask:has(+ .pad.tip):not(.yes) { max-height: calc(38vh - 70px); }
+.g3-tour.tall .ask:has(+ .pad.serve):not(.yes) { max-height: calc(33vh - 68px); }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .ask:has(+ .pad.tip):not(.yes) { max-height: calc(28vh - 8px); }
+  .g3-tour .ask:has(+ .pad.serve):not(.yes) { max-height: calc(41vh - 8px); }
+}
+.g3-tour .ask.seen:not(.told):not(.yes):has(+ :is(.pad.tip, .pad.serve)) > :first-child { text-align: left; }
+.g3-tour .ask.seen:not(.told):not(.yes):has(+ :is(.pad.tip, .pad.serve)) .peek.vn { position: absolute; top: 5px; right: 8px; min-height: 30px; font-size: 13px; }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .pad.serve { left: auto; right: 12px; width: 116px; }
+  .g3-tour .serve .acts { flex-direction: column; display: flex; }
+  .g3-tour .serve .acts button { width: 100%; flex: none; padding: 0 8px; white-space: nowrap; }
+}
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .ask.seen:not(.told):not(.yes):has(+ :is(.pad.tip, .pad.serve)) .line { flex-wrap: nowrap; }
+  .g3-tour .ask.seen:not(.told):not(.yes):has(+ :is(.pad.tip, .pad.serve)) .txt { flex: 1 1 0; }
+  .g3-tour .ask.seen:not(.told):not(.yes):has(+ :is(.pad.tip, .pad.serve)) .peek.vn { position: static; margin: 0; flex: 0 0 66px; padding: 5px; border-radius: 12px; line-height: 1.3; }
+}
+.g3-tour.tall .ask:has(+ .pad.talk) { max-height: calc(100% - 410px); }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) { .g3-tour .ask.seen:has(+ .pad.tip):not(.yes) .line { align-items: flex-start; } }

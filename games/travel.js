@@ -1,11 +1,10 @@
-/* Du lịch Trung Quốc, chặng Bắc Kinh: phim tương tác.
+/* Du lịch Trung Quốc: phim tương tác. Tệp này là khung chung và chặng Bắc Kinh, các chặng sau ở travel-<tên>.js.
    Mọi cảnh là ảnh và phim dựng sẵn (thư mục assets/games/travel), nên không cần thư viện 3D.
    Cốt truyện: tìm 小雨, người bạn chưa gặp mặt, trước giờ Cố Cung đóng cửa. Mỗi việc tốn phút hoặc tốn tiền.
    Lời thoại từng cấp HSK ở travel-data.js. Trên cảnh có máy quay trôi nhẹ, lá rơi, chữ kiểu phụ đề và phần trả lời ở dưới. */
 import { GameAudio } from './audio.js';
 import { LEVELS, GIFTS, COLOR, ITEM, CROWD, money, fill } from './travel-data.js';
 
-const BEST_KEY = 'hsk_travel_best_v1';
 const ART = new URL('../assets/games/travel/', import.meta.url).href;
 const VER = new URL(import.meta.url).search;
 const art = (n, ext = 'webp') => `${ART}${n}.${ext}${VER}`;
@@ -20,10 +19,30 @@ const STOPS = [
   { cn: '桂林', vn: 'Quế Lâm', at: [150, 338] }, { cn: '上海', vn: 'Thượng Hải', at: [268, 262] }, { cn: '哈尔滨', vn: 'Cáp Nhĩ Tân', at: [308, 48] },
 ];
 const HOME = [72, 412];
-const RIDES = {
-  train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 13 * 60 + 50, path: 'M72 412Q118 392 150 352T196 250T197 128' },
-  plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', cost: 250, at: 13 * 60 + 10, path: 'M72 412Q70 220 197 128' },
+/* Mỗi chặng: hai cách đi, giờ phải xong, và mốc giờ, tiền tối thiểu khi chơi lại từ giữa chặng */
+const CITIES = {
+  beijing: {
+    key: 'hsk_travel_best_v1', close: 16 * 60 + 30, low: 60, from: 'Hà Nội', mate: 'Bác ngồi cạnh đang học tiếng Việt, dịch đúng một từ',
+    intro: (t) => `Bạn có ${PURSE} tệ và phải gặp <b lang="zh">小雨</b> ở Cố Cung trước ${t}. Đi bằng gì?`,
+    rides: {
+      train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 13 * 60 + 50, path: 'M72 412Q118 392 150 352T196 250T197 128' },
+      plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', cost: 250, at: 13 * 60 + 10, path: 'M72 412Q70 220 197 128' },
+    },
+    late: { street: 14 * 60 + 10, shop: 15 * 60 + 10, gate: 15 * 60 + 35, find: 15 * 60 + 45 }, need: { street: 0, shop: 200, gate: 60, find: 0 },
+    won: 'Gặp được 小雨 rồi!', goal: 'Gặp được 小雨 đúng hẹn', extra: 'Mang đúng món quà cần', card: ['见到小雨了', 'Jiàndào Xiǎoyǔ le!  Gặp được bạn ở Bắc Kinh', 'nguoi-n', 'buu-thiep-bac-kinh'],
+  },
+  xian: {
+    key: 'hsk_travel_xian_best_v1', file: './travel-xian.js', close: 19 * 60, low: 40, from: 'Bắc Kinh', mate: '小雨 đố bạn từ vựng, đúng một từ',
+    intro: (t) => `Cùng <b lang="zh">小雨</b> chụp tượng binh mã, dạo tường thành, ăn chợ đêm rồi kịp chuyến tàu ${t}. Đi bằng gì?`,
+    rides: {
+      train: { cn: '坐火车去西安。', py: 'Zuò huǒchē qù Xī’ān.', vn: 'Đi tàu hỏa đến Tây An.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 15 * 60 + 50, path: 'M197 128Q186 178 152 190T110 208' },
+      plane: { cn: '坐飞机去西安。', py: 'Zuò fēijī qù Xī’ān.', vn: 'Đi máy bay đến Tây An.', name: '飞机', label: 'Máy bay', cost: 240, at: 15 * 60 + 10, path: 'M197 128Q116 122 110 208' },
+    },
+    late: { army: 16 * 60 + 40, wall: 17 * 60 + 25, market: 18 * 60 }, need: { army: 280, wall: 200, market: 160 },
+    won: 'Kịp chuyến tàu rồi!', goal: 'Lên tàu đúng giờ', extra: 'Gọi món đúng ngay lần đầu', card: ['我们在西安', 'Wǒmen zài Xī’ān  Hai đứa mình ở Tây An', 'gap-n', 'buu-thiep-tay-an'],
+  },
 };
+const IDS = ['beijing', 'xian', 'chengdu', 'guilin', 'shanghai', 'haerbin'];
 /* Giới thiệu địa danh, số liệu là kiến thức phổ thông */
 const SIGHTS = {
   beijing: { cn: '北京', py: 'Běijīng', vn: 'Bắc Kinh', line: ['北京很大，人也很多。', 'Běijīng hěn dà, rén yě hěn duō.', 'Bắc Kinh rất lớn, người cũng rất đông.'], info: 'Thủ đô của Trung Quốc. Trong tranh là Thiên Đàn, khởi dựng năm 1420, nơi vua tế trời cầu được mùa.' },
@@ -32,7 +51,7 @@ const SIGHTS = {
 };
 const NEW = [['往前走', 'wǎng qián zǒu', 'đi thẳng'], ['往左走', 'wǎng zuǒ zǒu', 'rẽ trái'], ['往右走', 'wǎng yòu zǒu', 'rẽ phải'], ['故宫', 'Gùgōng', 'Cố Cung']];
 /* ---------- Tiền và giờ ---------- */
-const PURSE = 500, CLOSE = 16 * 60 + 30, TICKET = 60, TAXI = 80;
+const PURSE = 500, TICKET = 60, TAXI = 80;
 const COST = { walk: 10, wrongWay: 15, taxi: 10, peek: 5, slip: 5, enter: 5, talk: 5, ask: 10, mistaken: 15, tip: 10 };
 const clockText = (m) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`;
 const ARROW = { l: 'M20 12H5M11 5l-7 7 7 7', f: 'M12 20V5M5 11l7-7 7 7', r: 'M4 12h15M13 5l7 7-7 7' };
@@ -43,8 +62,8 @@ const EXIT = 'M6 6l12 12M18 6L6 18', PAUSE = 'M9 5v14M15 5v14', MUTED = 'M4 9.5v
 // Vùng chạm của sáu món đồ trong ảnh bàn chụp hình: [trái, trên, phải, dưới] theo tỉ lệ ảnh; d: ảnh dọc, n: ảnh ngang
 // Vùng chạm từng người trong cảnh nguoi-d, nguoi-n
 const SPOTS = /*SPOTS*/{"d": {"5": [0.0581, 0.5412, 0.2057, 0.7674], "0": [0.2881, 0.5417, 0.4374, 0.7693], "3": [0.5207, 0.5413, 0.6703, 0.7681], "6": [0.7554, 0.5422, 0.9076, 0.7716], "2": [0.185, 0.3826, 0.3086, 0.5721], "7": [0.3792, 0.3834, 0.5023, 0.5712], "4": [0.5715, 0.3825, 0.6965, 0.5723], "1": [0.7636, 0.3829, 0.8886, 0.5718]}, "n": {"5": [0.1811, 0.5071, 0.2513, 0.8538], "0": [0.3552, 0.5077, 0.4273, 0.8571], "3": [0.5316, 0.5073, 0.6047, 0.855], "6": [0.7102, 0.5085, 0.7857, 0.8609], "2": [0.2818, 0.2741, 0.3391, 0.556], "7": [0.4243, 0.2757, 0.4819, 0.5546], "4": [0.5653, 0.2737, 0.6246, 0.5563], "1": [0.7061, 0.2747, 0.7658, 0.5555]}}/*END*/;
-// Đã có điểm chặng Bắc Kinh nghĩa là đã tới nơi; điểm này đồng bộ theo tài khoản (firebase-sync.js)
-const visited = () => { try { return Number(localStorage.getItem(BEST_KEY)) > 0; } catch (e) { return false; } };
+// Đã có điểm nghĩa là đã qua chặng đó; điểm đồng bộ theo tài khoản (firebase-sync.js)
+const bestOf = (id) => { try { return (CITIES[id] && Number(localStorage.getItem(CITIES[id].key))) || 0; } catch (e) { return 0; } };
 
 /* ---------- Bản đồ giấy cổ: chỉ có đường đi và danh thắng, không vẽ đường biên giới ---------- */
 const TRAIN = '<path d="M-15 6V-3q0-5 5-5H4Q12-8 16 2q1 4-3 4z"/><path d="M-10-4H-5V0h-5zM-2-4H3V0h-5zM7-4q3 1 5 4H7z" class="w"/>';
@@ -57,20 +76,26 @@ const STAMP = [
 const CLOCK = 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M12 7.5V12l3 2', COIN = 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9 8l3 4 3-4M12 12v5M9.3 12.4h5.4M9.3 14.8h5.4';
 const peak = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-22 12Q-12-4-5-15Q0-21 4-14Q12-2 24 12"/><path d="M-3-16q-1 9-6 14M3-12q2 9 8 15M0-15q1 7-1 12" class="t"/></g>`;
 const wave = (x, y) => `<path d="M${x} ${y}q6-6 12 0t12 0 12 0" class="t"/>`;
-function mapSvg(ride) {
-  const way = ride ? RIDES[ride].path : `M${[HOME, ...STOPS.map((p) => p.at)].map((p) => p.join(' ')).join('L')}`;
-  return `<svg viewBox="0 0 360 470" role="img" aria-label="${ride ? 'Đường từ Hà Nội đến Bắc Kinh' : 'Hành trình sáu thành phố'}">
+function mapSvg(at, ride, open = () => true) {
+  const n = IDS.indexOf(at), way = ride ? CITIES[at].rides[ride].path : `M${[HOME, ...STOPS.map((p) => p.at)].map((p) => p.join(' ')).join('L')}`;
+  const stop = ({ cn, vn, at: xy }, i) => {
+    if (ride && i !== n && i !== n - 1) return ''; const id = IDS[i], ready = !!CITIES[id] && open(id);
+    return `<g class="${ready ? 'open' : 'lock'}${i === n && !ride ? ' now' : ''}" transform="translate(${xy})"${ride ? '' : ` data-city="${id}" role="button" tabindex="0" aria-label="${vn}${ready ? '' : ', chưa mở'}"`}><circle r="26"/><path d="${STAMP[i]}" class="art" transform="translate(0 5) scale(.66)"/><text y="43" class="cn">${cn}</text><text y="57">${vn}</text>${bestOf(id) && !ride ? '<g class="seal" transform="translate(25 -22) rotate(14)"><rect x="-12" y="-12" width="24" height="24" rx="3"/><text y="6">到</text></g>' : ''}</g>`;
+  };
+  return `<svg viewBox="0 0 360 470" role="${ride ? 'img' : 'group'}" aria-label="${ride ? `Đường từ ${CITIES[at].from} đến ${STOPS[n].vn}` : 'Hành trình sáu thành phố'}">
     <g class="ink">${[[36, 120, 1], [70, 96, 1.2], [112, 112, .85], [30, 196, 1.1], [62, 176, .8], [24, 330, .95], [112, 402, .7], [214, 396, .85], [246, 412, .65], [236, 92, .7], [196, 306, .6]].map((p) => peak(...p)).join('')}
       ${[[298, 176], [320, 192], [306, 222], [316, 330], [292, 352], [322, 370], [270, 436], [306, 420], [168, 446]].map((p) => wave(...p)).join('')}
       <g transform="translate(44 44)"><circle r="19"/><circle r="15" class="t"/><path d="M0-26L4 0L0 26L-4 0zM-26 0L0-4L26 0L0 4z" class="f"/></g></g>
     <path class="route" d="${way}"/>${ride ? `<path class="gone" d="${way}"/>` : ''}
-    <g class="home" transform="translate(${HOME})"><circle r="6"/><text y="24">Hà Nội</text></g>
-    ${STOPS.map(({ cn, vn, at }, i) => (ride && i ? '' : `<g class="${i ? 'lock' : 'open'}" transform="translate(${at})"><circle r="26"/><path d="${STAMP[i]}" class="art" transform="translate(0 5) scale(.66)"/><text y="43" class="cn">${cn}</text><text y="57">${vn}</text>${!i && visited() && !ride ? '<g class="seal" transform="translate(25 -22) rotate(14)"><rect x="-12" y="-12" width="24" height="24" rx="3"/><text y="6">到</text></g>' : ''}</g>`)).join('')}
+    ${ride && n ? '' : `<g class="home" transform="translate(${HOME})"><circle r="6"/><text y="24">Hà Nội</text></g>`}
+    ${STOPS.map(stop).join('')}
     ${ride ? `<g class="mover"><circle r="19"/><g transform="scale(.9)">${ride === 'train' ? TRAIN : PLANE}</g></g>` : ''}</svg>`;
 }
 
 /* ---------- Khung game: âm thanh, đồng hồ, tạm dừng, bảng phủ ---------- */
-export function startTravel({ pool = [], level = 1, speak, onExit }) {
+export function startTravel({ pool = [], level = 1, speak, onExit, openAll = false }) {
+  const isOpen = (id) => openAll || id === IDS[0] || !!bestOf(id) || !!bestOf(IDS[IDS.indexOf(id) - 1]); // xong chặng trước thì mở chặng sau
+  let here = IDS.find((id) => CITIES[id] && isOpen(id) && !bestOf(id)) || IDS.filter((id) => CITIES[id] && isOpen(id)).pop(), city = CITIES[here], mod = null;
   const root = document.createElement('div'), reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.className = 'g3 g3-tour';
   root.innerHTML = `<div class="stage"></div><canvas class="air"></canvas><div class="shade"></div><div class="bars"><i></i><i></i></div>
@@ -154,12 +179,12 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
   }
   const hideAsk = () => { ask.className = 'ask'; ask.getAnimations().forEach((a) => a.cancel()); line = null; }, reveal = (cls = '', told = ask.classList.contains('told')) => { ask.className = `ask show seen${told ? ' told' : ''} ${cls}${ask.classList.contains('long') ? ' long' : ''}`; };
   const setPad = (html, cls = '') => { pad.className = `pad ${cls}`; pad.innerHTML = html; if (html) anim(pad, [{ opacity: 0, transform: 'translateY(34px)' }, { opacity: 1, transform: 'none' }], { duration: 520 }); };
-  const setPurse = () => { $('.clock b').textContent = clockText(clock); $('.coin b').textContent = purse; $('.clock').classList.toggle('low', CLOSE - clock <= 30); $('.coin').classList.toggle('low', purse < TICKET && stage_ !== 'find'); };
+  const setPurse = () => { $('.clock b').textContent = clockText(clock); $('.coin b').textContent = purse; $('.clock').classList.toggle('low', city.close - clock <= 30); $('.coin').classList.toggle('low', purse < city.low && !['find', 'met'].includes(stage_)); };
   function note(text, bad) { const el = $('.note'); el.textContent = text; el.className = `note${bad ? ' bad' : ''}`; el.getAnimations().forEach((a) => a.cancel()); el.animate([{ opacity: 0, transform: 'translateY(-8px)' }, { opacity: 1, transform: 'none', offset: 0.12 }, { opacity: 1, offset: 0.8 }, { opacity: 0 }], { duration: 2200 }); }
   // Trừ giờ, trừ tiền. Hết giờ thì chuyến đi hỏng và mọi việc đang chờ dừng lại.
   function spend(min, yuan = 0, bad = false) {
     clock += min; purse -= yuan; setPurse(); note([min ? `−${min} phút` : '', yuan ? `${yuan > 0 ? '−' : '+'}${Math.abs(yuan)} tệ` : ''].filter(Boolean).join('  '), bad);
-    if (clock >= CLOSE && stage_ !== 'met') { fail('time'); return false; } return true;
+    if (clock >= city.close && stage_ !== 'met') { fail('time'); return false; } return true;
   }
   function title(cn, py, vn) { const el = $('.title'); el.innerHTML = `<b>${cn}</b><i>${py}</i><span>${vn}</span>`; el.getAnimations().forEach((a) => a.cancel()); el.animate([{ opacity: 0, letterSpacing: '.5em' }, { opacity: 1, letterSpacing: '.12em', offset: 0.25 }, { opacity: 1, offset: 0.78 }, { opacity: 0, letterSpacing: '.06em' }], { duration: 3000, easing: 'ease-out' }); }
   const bars = (on) => root.classList.toggle('wide', on), flash = () => $('.g3-flash').animate([{ opacity: 0.95, background: '#fff' }, { opacity: 0, background: '#fff' }], { duration: 480 });
@@ -185,7 +210,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
     if (listen) showAsk(who, listen); else showAsk(who, null, { need: esc(goal || full[2]) }); keys = []; solution = right;
     setPad(`<div class="slot"></div><div class="tiles${all.length > 7 ? ' many' : ''}">${mix.map((i) => `<button type="button" data-in="${i}">${esc(all[i])}</button>`).join('')}</div><p class="hint" hidden></p><div class="acts"><button type="button" class="ghost" data-t="wipe">Xóa</button><button type="button" class="gold" data-t="speak">Nói</button></div>`, 'talk');
     const draw = () => { if (!pad.querySelector('.slot')) return; pad.querySelector('.slot').innerHTML = made.map((i) => `<button type="button" data-out="${i}">${esc(all[i])}</button>`).join('') || `<em>${listen ? 'Ghép câu trả lời' : 'Ghép câu bạn muốn nói'}</em>`; pad.querySelectorAll('[data-in]').forEach((b) => { b.disabled = made.includes(+b.dataset.in); }); pad.querySelectorAll('.acts button').forEach((b) => { b.disabled = !made.length; }); }; draw();
-    const hint = (t) => { const h = pad.querySelector('.hint'); if (h) { h.hidden = false; h.textContent = t; } }; if (listen) hint(q.vn);
+    const hint = (t) => { const h = pad.querySelector('.hint'); if (h) { h.hidden = false; h.textContent = t; } }; if (listen) hint(full[2]);
     const act = (el) => { if (mode !== 'ask') return; if (el.dataset.in) made.push(+el.dataset.in); else if (el.dataset.out) made = made.filter((i) => i !== +el.dataset.out); else if (el.dataset.t === 'wipe') made = []; else if (el.dataset.t === 'speak') { onPick(made.map((i) => all[i]).join('')); return; } else return; sfx.play('tick'); draw(); };
     const done = answer((x) => ok.has(x), { onWrong: (x, n) => { if (!listen) { const t = ask.querySelector('.need'); t.innerHTML = `${esc(goal || full[2])}<em>${esc(huh[0])} (${esc(huh[2])})</em>`; } say(huh[0]); hint(n > 1 ? `${full[0]}  ${full[1]}` : full[1]); if (n > 1 && !listen) missed.push(full); } }); tap = act; const said = await done;
     solution = null; setPad(''); showAsk('Bạn nói', said === right.join('') ? full : [said, full[1], full[2]], { open: true }); if (said !== right.join('')) ask.querySelector('.txt i').remove(); ask.classList.add('yes'); await wait(Math.min(4.4, 1.6 + said.length * 0.13));
@@ -194,7 +219,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
   /* ---------- Thẻ giới thiệu địa danh: ảnh tràn màn hình như cảnh mở đầu phim ---------- */
   const card = (p, sayIt) => { const id = run; mode = 'card'; hud.hidden = true; if (sayIt) later(1.1, () => { if (mode === 'card' && id === run) say(sayIt); }); return new Promise((ok) => { nextCard = () => { nextCard = null; hush(); mode = 'busy'; closePanel(); bars(false); if (id === run) ok(); }; }); };
   function sight(k, next) {
-    const q = SIGHTS[k]; bars(true); density = 16; scene({ src: k, from: tall ? 1.02 : 1, to: 1.1, dur: 18, fade: 1200, fy: tall ? 0 : 0.42, fx: 0.5 }); plate.classList.add('pan');
+    const q = (mod ? mod.sights : SIGHTS)[k]; bars(true); density = 16; scene({ ...(q.pair ? { pair: q.pair } : { src: k }), from: tall ? 1.02 : 1, to: 1.1, dur: 18, fade: 1200, fy: tall ? 0 : 0.42, fx: 0.5 }); plate.classList.add('pan');
     return card(panel(`<div class="intro"><h2>${q.cn}</h2><h3>${esc(q.py)} · ${esc(q.vn)}</h3><button type="button" class="line" data-say="${q.line[0]}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(q.line)}</span></button><p>${esc(q.info)}</p><button type="button" class="gold" data-t="next">${next}</button></div>`, 'sight'), q.line[0]);
   }
   const learn = () => { scene({ pair: 'pho', to: 1.05, blur: true }); return card(panel(`<div class="box"><small>Trước khi xuống phố</small><h2>Bốn câu cần nhớ</h2><div class="learn">${NEW.map(([a, b, c]) => `<button type="button" data-say="${a}"><i class="ear">${icon(EAR)}</i><b>${a}</b><span>${esc(b)}<br>${esc(c)}</span></button>`).join('')}</div><button type="button" class="gold" data-t="next">Bắt đầu đi</button></div>`, 'dim')); };
@@ -202,8 +227,8 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
   /* ---------- Chuyến đi: phim tàu hoặc máy bay, vệt đỏ chạy trên bản đồ ---------- */
   const LONG = 5.4;
   function ride(kind) {
-    const q = RIDES[kind], box = document.createElement('div'); mode = 'trip'; density = 0; box.className = 'trip';
-    box.innerHTML = `<video muted playsinline preload="auto" poster="${art(kind)}" src="${art(kind, 'mp4')}"></video><div class="paper">${mapSvg(kind)}</div><div class="sub">${words([q.cn, q.py, q.vn])}</div><button type="button" class="ghost" data-t="skip">Bỏ qua</button>`;
+    const q = city.rides[kind], box = document.createElement('div'); mode = 'trip'; density = 0; box.className = 'trip';
+    box.innerHTML = `<video muted playsinline preload="auto" poster="${art(kind)}" src="${art(kind, 'mp4')}"></video><div class="paper">${mapSvg(here, kind)}</div><div class="sub">${words([q.cn, q.py, q.vn])}</div><button type="button" class="ghost" data-t="skip">Bỏ qua</button>`;
     root.append(box); anim(box, [{ opacity: 0 }, { opacity: 1 }], { duration: 700 }); const video = box.querySelector('video'); video.muted = true; const go = video.play(); if (go) go.catch(() => {}); later(0.5, () => say(q.cn)); sfx.play('go');
     return new Promise((ok) => { const path = box.querySelector('.route'); trip = { kind, t: 0, box, ok, path, gone: box.querySelector('.gone'), mover: box.querySelector('.mover'), len: path.getTotalLength(), beat: 0 }; trip.gone.style.strokeDasharray = trip.len; trip.gone.style.strokeDashoffset = trip.len; });
   }
@@ -213,11 +238,16 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
     q.gone.style.strokeDashoffset = q.len * (1 - k); q.mover.setAttribute('transform', `translate(${a.x} ${a.y})`); if (q.kind === 'plane' && k < 0.99) q.mover.lastElementChild.setAttribute('transform', `scale(.9) rotate(${Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI})`);
     if (q.t > q.beat) { q.beat = q.t + (q.kind === 'train' ? 0.4 : 0.9); sfx.play(q.kind === 'train' ? 'step' : 'float', { v: 0.35 }); } if (q.t >= LONG) endTrip();
   }
+  const nextStop = () => { const id = IDS[IDS.indexOf(here) + 1]; return CITIES[id] ? id : null; };
+  const goPanel = () => `<p>${city.intro(clockText(city.close))}</p><div class="rides">${Object.entries(city.rides).map(([k, q]) => `<button type="button" data-ride="${k}" style="background-image:url(${art(k)})"><b>${q.name}</b><span>${q.label}, ${q.cost} tệ</span><span>Tới nơi lúc ${clockText(q.at)}</span></button>`).join('')}</div><em>${bestOf(here) ? `Kỷ lục chặng này: ${bestOf(here)} điểm. ` : ''}<button type="button" data-a="exit">Thoát</button></em>`;
   function home() {
     mode = 'map'; hud.hidden = true; density = 14; scene({ src: 'changcheng', to: 1.08, dur: 24, blur: true });
-    panel(`<div class="start"><header><small>HSK ${level} · Phim tương tác</small><h2>Du lịch Trung Quốc</h2></header><div class="paper">${mapSvg()}</div><div class="go"><p>Bạn có ${PURSE} tệ và phải gặp <b lang="zh">小雨</b> ở Cố Cung trước ${clockText(CLOSE)}. Đi bằng gì?</p>
-      <div class="rides">${Object.entries(RIDES).map(([k, q]) => `<button type="button" data-ride="${k}" style="background-image:url(${art(k)})"><b>${q.name}</b><span>${q.label}, ${q.cost} tệ</span><span>Tới nơi lúc ${clockText(q.at)}</span></button>`).join('')}</div>
-      <em>Hiện có chặng Bắc Kinh, năm chặng sau sẽ mở dần. <button type="button" data-a="exit">Thoát</button></em></div></div>`, 'dim');
+    panel(`<div class="start"><header><small>HSK ${level} · Phim tương tác</small><h2>Du lịch Trung Quốc</h2></header><div class="paper">${mapSvg(here, null, isOpen)}</div><div class="go">${goPanel()}</div></div>`, 'dim');
+  }
+  // Chạm một thành phố trên bản đồ: đã mở thì chuyển chặng, chưa mở thì nói vì sao
+  function visit(id) {
+    const i = IDS.indexOf(id), go = $('.start .go'); if (!CITIES[id] || !isOpen(id)) { const em = go.querySelector('em'); em.textContent = CITIES[id] ? `Xong chặng ${STOPS[i - 1].vn} thì chặng ${STOPS[i].vn} mở.` : `Chặng ${STOPS[i].vn} sắp ra mắt.`; sfx.play('tick'); return; }
+    here = id; city = CITIES[id]; sfx.play('tick'); $('.start .paper').innerHTML = mapSvg(here, null, isOpen); go.innerHTML = goPanel(); anim(go, [{ opacity: 0.2 }, { opacity: 1 }], { duration: 350 });
   }
 
   /* ---------- Cả chặng Bắc Kinh ---------- */
@@ -232,7 +262,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
     scene({ src: kind, r: 4 / 3, to: 1.1, dur: 40, blur: true }); hud.hidden = false; setPurse(); await wait(0.6);
     for (const q of deck.slice(0, 4)) {
       const near = deck.filter((o) => o.vn !== q.vn && o.hanzi !== q.hanzi), same = near.filter((o) => o.pos === q.pos), all = shuffled([q, ...[...same, ...near].filter((o, i, a) => a.findIndex((x) => x.vn === o.vn) === i).slice(0, 3)]);
-      showAsk(`Bác ngồi cạnh đang học tiếng Việt, dịch đúng một từ được ${COST.tip} tệ`, null, { need: `<b>${esc(q.hanzi)}</b> ${esc(q.pinyin || '')}` }); say(q.hanzi);
+      showAsk(`${city.mate} được ${COST.tip} tệ`, null, { need: `<b>${esc(q.hanzi)}</b> ${esc(q.pinyin || '')}` }); say(q.hanzi);
       options(all.map((o, i) => [String(i), esc(o.vn), '']), 'menu quiz'); keys = all.map((o, i) => String(i)); solution = String(all.indexOf(q)); const x = await choose(), ok = all[+x] === q; solution = null;
       pad.querySelector(`[data-v="${all.indexOf(q)}"]`).classList.add('good'); if (!ok) pad.querySelector(`[data-v="${x}"]`).classList.add('bad'); ask.classList.add(ok ? 'yes' : 'no'); sfx.play(ok ? 'right' : 'crash', { v: ok ? 1 : 0.4 });
       if (q.key) window.dispatchEvent(new CustomEvent('hsk:word', { detail: { key: q.key, ok } })); if (ok) { points += 50; spend(0, -COST.tip); } else missed.push([q.hanzi, q.pinyin || '', q.vn]); await wait(ok ? 1.1 : 2.2);
@@ -332,59 +362,78 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
   }
 
   /* Bốn chặng nối nhau; đầu mỗi chặng lưu lại để hỏng thì chơi tiếp từ đó */
-  const STAGES = { street, shop: market, gate, find }; let cleanup = null;
+  const STAGES = { street, shop: market, gate, find }; let cleanup = null, stages = STAGES, extra = {};
+  /* Những thứ khung chung cho các chặng ở tệp riêng dùng */
+  const g = { get mode() { return mode; }, set keys(v) { keys = v; }, set solution(v) { solution = v; }, get extra() { return extra; } };
+  const kit = {
+    g, book, compose, reply, showAsk, hideAsk, setPad, pay, answer, wait, scene, sight, checkout, flash, say, hear, sfx, pad, choose, options, note,
+    pick: (v) => onPick && onPick(v), tap: (fn, first) => { tap = fn; tap.first = first; }, density: (n) => { density = n; }, play: () => { hud.hidden = false; setPurse(); density = 0; },
+    preload: (list) => seen(list.map((n) => `${n}-${v()}`)), met: () => { stage_ = 'met'; points += 200; setPurse(); },
+    // Đặt vùng chạm lên cảnh, giữ đúng chỗ khi xoay máy
+    spots(p, map, ids, cls, label) {
+      p.insertAdjacentHTML('beforeend', ids.map((k) => `<button type="button" class="spot ${cls}" data-v="${k}" aria-label="${label ? label(k) : `Số ${+k + 1}`}">${label ? '<em></em>' : ''}</button>`).join(''));
+      const put = () => p.querySelectorAll('.spot').forEach((b) => { const [l, t, r, bt] = map[v()][b.dataset.v]; Object.assign(b.style, { left: `${l * 100}%`, top: `${t * 100}%`, width: `${(r - l) * 100}%`, height: `${(bt - t) * 100}%` }); });
+      put(); if (cleanup) cleanup(); window.addEventListener('resize', put); cleanup = () => window.removeEventListener('resize', put);
+    },
+    // Ảnh nhỏ vừa chụp: cắt đúng vùng của món đồ trên cảnh
+    snap(p, map, id) { const [l, t, r, b] = map[v()][id], w = r - l, h = b - t; return `<i style="background-image:url(${p.firstChild.src});background-size:${100 / w}% ${100 / h}%;background-position:${l / (1 - w) * 100}% ${t / (1 - h) * 100}%"></i>`; },
+  };
   async function travel(from) {
-    const names = Object.keys(STAGES); for (const n of names.slice(names.indexOf(from))) { stage_ = n; saved = { stage: n, clock, purse, points, slips, gift, missed: missed.slice() }; await STAGES[n](); } finish();
+    const names = Object.keys(stages); for (const n of names.slice(names.indexOf(from))) { stage_ = n; saved = { stage: n, clock, purse, points, slips, gift, extra: { ...extra }, missed: missed.slice() }; await stages[n](); } finish();
   }
   async function journey(kind) {
-    const q = RIDES[kind]; clock = q.at; purse = PURSE - q.cost; points = slips = 0; missed = []; gift = null; want = pick(Object.keys(GIFTS)); target = Math.floor(Math.random() * CROWD.length); stage_ = 'trip';
-    closePanel(); sfx.startMusic(); seen(['beijing', `pho-${v()}`]); await ride(kind); await neighbour(kind); await sight('beijing', 'Nghe tin nhắn của 小雨');
-    hud.hidden = false; setPurse(); scene({ pair: 'pho', to: 1.05, blur: true }); showAsk('小雨 nhắn thoại cho bạn', book.msg[want]);
-    setPad(`<ul><li>小雨 là bạn qua mạng, hai người chưa gặp mặt bao giờ.</li><li>Tới Cố Cung trước ${clockText(CLOSE)}, vé vào cửa ${TICKET} tệ.</li><li>Nghe xem 小雨 đang cần gì để mua quà.</li><li>Nói sai, đi nhầm hay tra nghĩa đều mất giờ.</li></ul><button type="button" class="gold" data-v="go">Lên đường</button>`, 'brief'); keys = ['go']; await choose(); setPad(''); hideAsk(); travel('street');
+    const q = city.rides[kind], far = here !== 'beijing'; clock = q.at; purse = PURSE - q.cost; points = slips = 0; missed = []; gift = null; extra = {}; want = pick(Object.keys(GIFTS)); target = Math.floor(Math.random() * CROWD.length); stage_ = 'trip';
+    closePanel(); sfx.startMusic(); mode = 'busy'; mod = null; stages = STAGES;
+    if (far) { try { mod = (await import(new URL(city.file, import.meta.url).href + VER)).CITY; } catch (e) { reset(); $('.start em').textContent = 'Chưa tải được chặng này, kiểm tra mạng rồi thử lại.'; return; } if (dead) return; stages = mod.stages(kit, level); }
+    seen(far ? [here] : ['beijing', `pho-${v()}`]); await ride(kind); await neighbour(kind); await sight(here, far ? 'Bắt đầu' : 'Nghe tin nhắn của 小雨');
+    hud.hidden = false; setPurse(); scene(far ? { src: here, blur: true, to: 1.05 } : { pair: 'pho', to: 1.05, blur: true }); if (far) showAsk('小雨', mod.hello[level] || mod.hello[1]); else showAsk('小雨 nhắn thoại cho bạn', book.msg[want]);
+    const list = far ? mod.brief : ['小雨 là bạn qua mạng, hai người chưa gặp mặt bao giờ.', `Tới Cố Cung trước ${clockText(city.close)}, vé vào cửa ${TICKET} tệ.`, 'Nghe xem 小雨 đang cần gì để mua quà.', 'Nói sai, đi nhầm hay tra nghĩa đều mất giờ.'];
+    setPad(`<ul>${list.map((t) => `<li>${t}</li>`).join('')}</ul><button type="button" class="gold" data-v="go">Lên đường</button>`, 'brief'); keys = ['go']; await choose(); setPad(''); hideAsk(); travel(Object.keys(stages)[0]);
   }
   function fail(why) {
-    run++; timers.clear(); hush(); sfx.stopMusic(); mode = 'end'; onPick = tap = null; solution = null; if (cleanup) { cleanup(); cleanup = null; } hideAsk(); setPad(''); hud.hidden = true; if (plate) plate.classList.add('soft'); sfx.play('crash', { v: 0.6 }); window.dispatchEvent(new CustomEvent('hsk:game-end')); if (why === 'time') say(book.late[0]);
-    panel(`<div class="box end"><h2>${why === 'time' ? 'Trễ mất rồi' : 'Hết tiền rồi'}</h2>${why === 'time' ? `<button type="button" class="line" data-say="${esc(book.late[0])}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(book.late)}</span></button>` : `<p>Vé vào cửa ${TICKET} tệ mà bạn chỉ còn ${purse} tệ. Lần tới mặc cả kỹ hơn hoặc đi bộ thay taxi nhé.</p>`}${missList()}<div class="row"><button type="button" class="ghost" data-a="again">Đi lại từ đầu</button><button type="button" class="gold" data-a="retry">Thử lại chặng này</button></div><button type="button" class="ghost" data-a="exit">Thoát</button></div>`, 'dim');
+    const bye = mod ? mod.text(level).late : book.late; run++; timers.clear(); hush(); sfx.stopMusic(); mode = 'end'; onPick = tap = null; solution = null; if (cleanup) { cleanup(); cleanup = null; } hideAsk(); setPad(''); hud.hidden = true; if (plate) plate.classList.add('soft'); sfx.play('crash', { v: 0.6 }); window.dispatchEvent(new CustomEvent('hsk:game-end')); if (why === 'time') say(bye[0]);
+    panel(`<div class="box end"><h2>${why === 'time' ? (mod ? 'Lỡ tàu mất rồi' : 'Trễ mất rồi') : 'Hết tiền rồi'}</h2>${why === 'time' ? `<button type="button" class="line" data-say="${esc(bye[0])}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(bye)}</span></button>` : `<p>Vé vào cửa ${TICKET} tệ mà bạn chỉ còn ${purse} tệ. Lần tới mặc cả kỹ hơn hoặc đi bộ thay taxi nhé.</p>`}${missList()}<div class="row"><button type="button" class="ghost" data-a="again">Đi lại từ đầu</button><button type="button" class="gold" data-a="retry">Thử lại chặng này</button></div><button type="button" class="ghost" data-a="exit">Thoát</button></div>`, 'dim');
   }
   function retry() {
     // Chặng trước đã tiêu quá tay thì cho lại đủ giờ và tiền để còn đi tiếp được
-    const late = { street: 14 * 60 + 10, shop: 15 * 60 + 10, gate: 15 * 60 + 35, find: 15 * 60 + 45 }, need = { street: 0, shop: 200, gate: TICKET, find: 0 }, s = saved; run++; timers.clear(); closePanel(); sfx.startMusic();
-    clock = Math.min(s.clock, late[s.stage]); purse = Math.max(s.purse, need[s.stage]); ({ points, slips, gift } = s); missed = s.missed.slice(); travel(s.stage);
+const { late, need } = city, s = saved; run++; timers.clear(); closePanel(); sfx.startMusic();
+    clock = Math.min(s.clock, late[s.stage]); purse = Math.max(s.purse, need[s.stage]); ({ points, slips, gift } = s); extra = { ...s.extra }; missed = s.missed.slice(); travel(s.stage);
   }
   const missList = () => { const list = missed.filter((w, i) => missed.findIndex((x) => x[0] === w[0]) === i); return list.length ? `<div class="miss"><small>Câu cần ôn lại</small>${list.slice(0, 5).map((w) => `<button type="button" data-say="${esc(w[0])}"><b>${esc(w[0])}</b><span>${esc(w[2])}</span></button>`).join('')}</div>` : ''; };
 
   /* ---------- Bưu thiếp và kết quả ---------- */
   async function postcard() {
-    const im = new Image(); im.crossOrigin = 'anonymous'; im.src = `${art('nguoi-n')}${VER ? '&' : '?'}c=1`; await im.decode();
-    const W = 1200, H = 800, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.fillStyle = '#fbf4e4'; x.fillRect(0, 0, W, H); const [l, t, r, b] = SPOTS.n[target], ch = (b - t) * im.height * 1.75, cw = ch * 1120 / 610, cut = (a, m, z) => Math.max(0, Math.min(z - m, a - m / 2)); x.drawImage(im, cut((l + r) / 2 * im.width, cw, im.width), cut((t + b) / 2 * im.height, ch, im.height), cw, ch, 40, 40, 1120, 610);
-    x.fillStyle = '#2a1a16'; x.font = `700 60px ${HAN}`; x.fillText('见到小雨了', 44, 738); x.font = '600 26px Inter, "Be Vietnam Pro", system-ui, sans-serif'; x.fillStyle = '#7a6458'; x.fillText('Jiàndào Xiǎoyǔ le!  Gặp được bạn ở Bắc Kinh', 384, 714); x.fillText(`${new Date().toLocaleDateString('vi-VN')}  ·  qiuhonghsk.web.app`, 384, 750);
-    x.translate(1062, 672); x.rotate(-0.16); x.globalAlpha = 0.92; x.strokeStyle = x.fillStyle = '#b8241b'; x.lineWidth = 6; x.beginPath(); x.arc(0, 0, 84, 0, 7); x.stroke(); x.lineWidth = 2.5; x.beginPath(); x.arc(0, 0, 74, 0, 7); x.stroke(); x.textAlign = 'center'; x.font = `800 54px ${HAN}`; x.fillText('北京', 0, 8); x.font = `700 23px ${HAN}`; x.fillText('到此一游', 0, 42); x.fillText('★', 0, -44);
+    const [han, sub, pic] = city.card, im = new Image(); im.crossOrigin = 'anonymous'; im.src = `${art(pic)}${VER ? '&' : '?'}c=1`; await im.decode();
+    const W = 1200, H = 800, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.fillStyle = '#fbf4e4'; x.fillRect(0, 0, W, H); const [l, t, r, b] = mod ? [0, 0, 1, 1] : SPOTS.n[target], ch = Math.min(im.height, (b - t) * im.height * 1.75), cw = ch * 1120 / 610, cut = (a, m, z) => Math.max(0, Math.min(z - m, a - m / 2)), k = Math.min(1, im.width / cw); x.drawImage(im, cut((l + r) / 2 * im.width, cw * k, im.width), cut((t + b) / 2 * im.height, ch * k, im.height), cw * k, ch * k, 40, 40, 1120, 610);
+    x.fillStyle = '#2a1a16'; x.font = `700 60px ${HAN}`; x.fillText(han, 44, 738); x.font = '600 26px Inter, "Be Vietnam Pro", system-ui, sans-serif'; x.fillStyle = '#7a6458'; x.fillText(sub, 384, 714); x.fillText(`${new Date().toLocaleDateString('vi-VN')}  ·  qiuhonghsk.web.app`, 384, 750);
+    x.translate(1062, 672); x.rotate(-0.16); x.globalAlpha = 0.92; x.strokeStyle = x.fillStyle = '#b8241b'; x.lineWidth = 6; x.beginPath(); x.arc(0, 0, 84, 0, 7); x.stroke(); x.lineWidth = 2.5; x.beginPath(); x.arc(0, 0, 74, 0, 7); x.stroke(); x.textAlign = 'center'; x.font = `800 54px ${HAN}`; x.fillText(STOPS[IDS.indexOf(here)].cn, 0, 8); x.font = `700 23px ${HAN}`; x.fillText('到此一游', 0, 42); x.fillText('★', 0, -44);
     return c.toDataURL('image/jpeg', 0.9);
   }
   async function finish() {
-    mode = 'end'; const id = run, goals = [['Gặp được 小雨 đúng hẹn', true], ['Mang đúng món quà cần', gift === want], ['Sai không quá 2 lần', slips <= 2]], stars = goals.filter((g) => g[1]).length, score = points + (CLOSE - clock) * 3 + purse; let url = '', best = 0; try { url = await postcard(); } catch (e) { /* trình duyệt chặn đọc ảnh: vẫn cho xem ảnh gốc */ } if (id !== run || dead) return;
-    try { best = +localStorage.getItem(BEST_KEY) || 0; if (score > best) localStorage.setItem(BEST_KEY, score); } catch (e) { /* không lưu được thì thôi */ }
-    window.dispatchEvent(new CustomEvent('hsk:game-end')); sfx.play('win'); flash(); hud.hidden = true; plate.classList.add('soft');
-    panel(`<div class="box end"><img src="${url || art('taihe')}" alt="Bưu thiếp Bắc Kinh"><h2>Gặp được 小雨 rồi!</h2><div class="stars" aria-label="${stars} trên 3 sao">${[0, 1, 2].map((i) => `<svg viewBox="0 0 24 24" class="${i < stars ? 'on' : ''}"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg>`).join('')}</div>
-      <ul class="goals">${goals.map(([g, ok]) => `<li class="${ok ? 'on' : ''}">${g}</li>`).join('')}</ul><p>${score} điểm${best && score > best ? ', kỷ lục mới!' : ''}. Còn ${CLOSE - clock} phút và ${purse} tệ.</p>${missList()}
-      ${url && window.top === window ? `<a class="save" href="${url}" download="buu-thiep-bac-kinh.jpg">Tải bưu thiếp</a>` : ''}<div class="row"><button type="button" class="ghost" data-a="exit">Thoát</button><button type="button" class="gold" data-a="again">Đi lại</button></div></div>`, 'dim'); sfx.stopMusic();
+    mode = 'end'; const id = run, first = !bestOf(here), goals = [[city.goal, true], [city.extra, mod ? !!extra.right : gift === want], ['Sai không quá 2 lần', slips <= 2]], stars = goals.filter((g) => g[1]).length, score = points + (city.close - clock) * 3 + purse; let url = '', best = 0; try { url = await postcard(); } catch (e) { /* trình duyệt chặn đọc ảnh: vẫn cho xem ảnh gốc */ } if (id !== run || dead) return;
+    try { best = +localStorage.getItem(city.key) || 0; if (score > best) localStorage.setItem(city.key, score); } catch (e) { /* không lưu được thì thôi */ }
+    const next = nextStop(); window.dispatchEvent(new CustomEvent('hsk:game-end')); sfx.play('win'); flash(); hud.hidden = true; plate.classList.add('soft');
+    panel(`<div class="box end"><img src="${url || art(city.card[2])}" alt="Bưu thiếp ${STOPS[IDS.indexOf(here)].vn}"><h2>${city.won}</h2><div class="stars" aria-label="${stars} trên 3 sao">${[0, 1, 2].map((i) => `<svg viewBox="0 0 24 24" class="${i < stars ? 'on' : ''}"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg>`).join('')}</div>
+      <ul class="goals">${goals.map(([g, ok]) => `<li class="${ok ? 'on' : ''}">${g}</li>`).join('')}</ul><p>${score} điểm${best && score > best ? ', kỷ lục mới!' : ''}. Còn ${city.close - clock} phút và ${purse} tệ.</p>${missList()}
+      ${url && window.top === window ? `<a class="save" href="${url}" download="${city.card[3]}.jpg">Tải bưu thiếp</a>` : ''}<div class="row"><button type="button" class="ghost" data-a="${next ? 'again' : 'exit'}">${next ? 'Đi lại' : 'Thoát'}</button>${next ? `<button type="button" class="gold" data-a="next">${first ? 'Mở chặng' : 'Tới'} ${STOPS[IDS.indexOf(next)].vn}</button>` : '<button type="button" class="gold" data-a="again">Đi lại</button>'}</div></div>`, 'dim'); sfx.stopMusic();
   }
 
   /* ---------- Điều khiển ---------- */
   function reset() {
-    run++; timers.clear(); closePanel(); hush(); sfx.stopMusic(); if (trip) { trip.box.remove(); trip = null; } nextCard = onPick = tap = solution = null; missed = []; keys = []; stage_ = ''; if (cleanup) { cleanup(); cleanup = null; } bars(false); hideAsk(); setPad(''); home();
+    run++; timers.clear(); closePanel(); hush(); sfx.stopMusic(); if (trip) { trip.box.remove(); trip = null; } nextCard = onPick = tap = solution = null; missed = []; keys = []; stage_ = ''; mod = null; if (cleanup) { cleanup(); cleanup = null; } bars(false); hideAsk(); setPad(''); home();
   }
   root.addEventListener('click', (e) => {
     const s = e.target.closest('[data-say]'); if (s) { speak(s.dataset.say); if (s.closest('.chips')) sfx.duckFor(1); return; }
-    const b = e.target.closest('button'); if (!b) return; const { a, t, v } = b.dataset;
-    if (a === 'exit') exit(); else if (a === 'pause') setPause(true); else if (a === 'resume') setPause(false); else if (a === 'again') reset(); else if (a === 'retry') retry();
+    const c = e.target.closest('[data-city]'); if (c) { visit(c.dataset.city); return; } const b = e.target.closest('button'); if (!b) return; const { a, t, v } = b.dataset;
+    if (a === 'exit') exit(); else if (a === 'pause') setPause(true); else if (a === 'resume') setPause(false); else if (a === 'again') reset(); else if (a === 'retry') retry(); else if (a === 'next') { here = nextStop(); city = CITIES[here]; reset(); }
     else if (a === 'music') { sfx.toggleMusic(); b.textContent = `Nhạc nền: ${sfx.musicOn ? 'Bật' : 'Tắt'}`; } else if (a === 'mute') { if (sfx.toggleMute()) hush(); muteIcon(); b.blur(); }
     else if (b.dataset.ride) journey(b.dataset.ride); else if (t === 'next') { if (nextCard) nextCard(); } else if (t === 'skip') endTrip(); else if (t === 'hear') hear(); else if (t === 'peek') { ask.classList.add('seen'); ask.scrollTop = 0; } else if (t === 'told') { if (mode === 'ask' && spend(COST.peek)) { ask.classList.add('told'); ask.scrollTop = 0; } }
-    else if (v && onPick) onPick(v); else if (tap) tap(b);
+    else if (tap && tap.first) tap(b); else if (v && onPick) onPick(v); else if (tap) tap(b);
   });
   let from = null; root.addEventListener('pointerdown', (e) => { from = [e.clientX, e.clientY]; });
   root.addEventListener('pointerup', (e) => { if (!from || !pad.classList.contains('ways') || !onPick) return; const dx = e.clientX - from[0], dy = e.clientY - from[1]; from = null; if (Math.max(Math.abs(dx), Math.abs(dy)) < 45) return; if (Math.abs(dx) > Math.abs(dy)) onPick(dx < 0 ? 'l' : 'r'); else if (dy < 0) onPick('f'); });
   function onKey(e) {
+    if (mode === 'map' && (e.key === 'Enter' || e.key === ' ') && e.target.dataset && e.target.dataset.city) { visit(e.target.dataset.city); e.preventDefault(); return; }
     if (e.key === 'Escape' || e.key === 'p') { setPause(!paused); e.preventDefault(); return; } if (paused || mode !== 'ask' || !onPick) return;
     if (e.key === ' ' && line && !e.target.closest('button')) { hear(); e.preventDefault(); return; }
     const v = pad.classList.contains('ways') ? { ArrowLeft: 'l', ArrowUp: 'f', ArrowRight: 'r' }[e.key] : keys[+e.key - 1]; if (v) { onPick(v); e.preventDefault(); }
@@ -395,5 +444,5 @@ export function startTravel({ pool = [], level = 1, speak, onExit }) {
     timers.forEach((q) => { if (time >= q.at && timers.delete(q)) q.fn(); }); if (trip) drive(dt); drawAir(dt);
   }
   sfx.season = 2; muteIcon(); reset(); raf = requestAnimationFrame(frame);
-  return { destroy, debug: { get state() { return { mode, trip: !!trip, stage: stage_, clock, purse, points, slips, gift, want, target, line, keys, solution }; }, set clock(x) { clock = x; setPurse(); }, set purse(x) { purse = x; setPurse(); }, pick: (v) => onPick && onPick(v) } };
+  return { destroy, debug: { get state() { return { mode, trip: !!trip, stage: stage_, clock, purse, points, slips, gift, want, target, line, keys, solution, here, extra }; }, set clock(x) { clock = x; setPurse(); }, set purse(x) { purse = x; setPurse(); }, pick: (v) => onPick && onPick(v) } };
 }

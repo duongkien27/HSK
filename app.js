@@ -2042,7 +2042,7 @@ function ensureAiChatWidget() {
 const GAMES = {
   travel: {
     title: 'Du lịch Trung Quốc', cover: 'travel', bestKey: 'hsk_travel_best_v1', script: 'travel.js', entry: 'startTravel', kicker: 'Phim tương tác',
-    desc: 'Cầm 500 tệ tới Bắc Kinh, hỏi đường, mặc cả mua quà, tìm ra người bạn chưa gặp mặt trước giờ Cố Cung đóng cửa.',
+    desc: 'Cầm 500 tệ đi từng thành phố: tới Bắc Kinh tìm gặp 小雨, rồi cùng bạn chụp tượng binh mã, dạo tường thành và ăn chợ đêm Tây An.',
     how: ['Nghe hiểu và tự ghép câu để hỏi đường, mặc cả, hỏi thăm. Lời thoại theo đúng cấp bạn đang học.', 'Nói sai, đi nhầm hay tra nghĩa đều mất giờ. Hết giờ hoặc hết tiền là hỏng chuyến, chơi lại được từ chặng đó.', 'Mỗi lần chơi đổi người cần tìm, món quà, đường đi và giá cả.'],
     story: true, start: 'Lên đường',
   },
