@@ -672,3 +672,4 @@
   .g3-tour .dpad { grid-template-rows: 50px 50px; gap: 6px; }
   .g3-tour .pad.cards { bottom: 6px; gap: 6px; } .g3-tour .cards button { width: 82px; border-width: 3px; } .g3-tour .cards b { font-size: 13px; }
 }
+.g3-tour.tall .pad.cards { width: min(430px, 100% - 28px); }
