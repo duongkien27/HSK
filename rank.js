@@ -53,9 +53,9 @@
     var a = el("a", "td-link", "Xem bảng xếp hạng"), m = location.pathname.match(/\/(hsk[^/]+)\//);
     a.href = "../xep-hang.html" + (m ? "?from=" + m[1] : "");
     left.append(h, el("p", "", text), a);
-    var ol = el("ol", "rank-near"), first = Math.max(0, Math.min(at - 1, list.length - 3));
-    list.slice(first, first + 3).forEach(function (r, i) {
-      var no = first + i + 1, li = el("li", (isMe(r) ? "me" : "") + (no < 4 ? " top top" + no : "")), ava = avatar(r);
+    var ol = el("ol", "rank-near"); // ba hạng đầu, thêm dòng của mình nếu đứng ngoài
+    list.slice(0, 3).concat(at > 2 ? [me] : []).forEach(function (r, i) {
+      var no = i < 3 ? i + 1 : at + 1, li = el("li", (isMe(r) ? "me" : "") + (no < 4 ? " top top" + no : "")), ava = avatar(r);
       if (no === 1) ava.insertAdjacentHTML("beforeend", CROWN);
       li.append(el("span", "rank-no", no), ava, el("span", "rank-name", label(r)), el("span", "rank-time", duration(r.secs)));
       ol.appendChild(li);

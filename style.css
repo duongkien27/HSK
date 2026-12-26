@@ -2001,7 +2001,8 @@ body:has(.fp) .back-to-top { display: none; }
 .rank-near .top .rank-no { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: linear-gradient(145deg, var(--m1), var(--m2)); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .55), 0 1px 3px rgba(70, 40, 0, .3); color: var(--mt); font-size: 14px; font-weight: 850; }
 .rank-near .top .rank-ava { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--m2); } .rank-near .rank-ava svg { width: 24px; bottom: calc(100% - 3px); }
 .rank-near .top1 { padding-block: 15px 11px; font-size: 16px; } .rank-near .top1 .rank-ava { width: 38px; height: 38px; font-size: 16px; } .rank-near .top1 .rank-no { width: 32px; height: 32px; margin: 0 -2px; font-size: 16px; }
-@media (max-width: 640px) { .rank-home { grid-template-columns: 1fr; padding: 18px 16px; } .rank-near { display: none; } }
+@media (max-width: 640px) { .rank-home { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 18px 16px; } .rank-near li { gap: 10px; } .rank-near .top { padding-inline: 8px 11px; } .rank-near .rank-time { white-space: nowrap; font-size: 14px; } .rank-near .rank-name { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.3; overflow-wrap: anywhere; } }
+@media (max-width: 360px) { .rank-near li { gap: 8px; } .rank-near .top1, .rank-near li { font-size: 14px; } .rank-near .rank-time { font-size: 12.5px; } }
 
 /* Nickname (nickname.js) */
 .nick-modal { display: flex; flex-direction: column; width: 92%; max-width: 380px; padding: 24px 22px 18px; border-radius: 16px; background: var(--card); color: var(--ink); }
