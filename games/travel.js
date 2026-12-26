@@ -41,6 +41,16 @@ const CITIES = {
     late: { army: 16 * 60 + 40, wall: 17 * 60 + 25, market: 18 * 60 }, need: { army: 280, wall: 200, market: 160 },
     won: 'Kịp chuyến tàu rồi!', goal: 'Lên tàu đúng giờ', extra: 'Gọi món đúng ngay lần đầu', card: ['我们在西安', 'Wǒmen zài Xī’ān  Hai đứa mình ở Tây An', 'gap-n', 'buu-thiep-tay-an'],
   },
+  chengdu: {
+    key: 'hsk_travel_chengdu_best_v1', file: './travel-chengdu.js', close: 18 * 60 + 30, low: 20, from: 'Tây An', mate: '小雨 đố bạn từ vựng, đúng một từ',
+    intro: (t) => `Cùng <b lang="zh">小雨</b> đi tìm gấu trúc, xem đổi mặt nạ, ăn lẩu rồi kịp chuyến tàu ${t}. Đi bằng gì?`,
+    rides: {
+      train: { cn: '坐火车去成都。', py: 'Zuò huǒchē qù Chéngdū.', vn: 'Đi tàu hỏa đến Thành Đô.', name: '火车', label: 'Tàu hỏa', cost: 150, at: 15 * 60 + 10, path: 'M110 208Q104 246 78 246T46 272' },
+      plane: { cn: '坐飞机去成都。', py: 'Zuò fēijī qù Chéngdū.', vn: 'Đi máy bay đến Thành Đô.', name: '飞机', label: 'Máy bay', cost: 230, at: 14 * 60 + 30, path: 'M110 208Q52 204 46 272' },
+    },
+    late: { panda: 16 * 60, opera: 16 * 60 + 50, hotpot: 17 * 60 + 25 }, need: { panda: 250, opera: 190, hotpot: 130 },
+    won: 'Kịp chuyến tàu rồi!', goal: 'Lên tàu đúng giờ', extra: 'Nhúng lẩu đúng ngay lần đầu', card: ['我们在成都', 'Wǒmen zài Chéngdū  Hai đứa mình ở Thành Đô', 'lau-n', 'buu-thiep-thanh-do'],
+  },
 };
 const IDS = ['beijing', 'xian', 'chengdu', 'guilin', 'shanghai', 'haerbin'];
 /* Giới thiệu địa danh, số liệu là kiến thức phổ thông */
@@ -219,7 +229,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
   /* ---------- Thẻ giới thiệu địa danh: ảnh tràn màn hình như cảnh mở đầu phim ---------- */
   const card = (p, sayIt) => { const id = run; mode = 'card'; hud.hidden = true; if (sayIt) later(1.1, () => { if (mode === 'card' && id === run) say(sayIt); }); return new Promise((ok) => { nextCard = () => { nextCard = null; hush(); mode = 'busy'; closePanel(); bars(false); if (id === run) ok(); }; }); };
   function sight(k, next) {
-    const q = (mod ? mod.sights : SIGHTS)[k]; bars(true); density = 16; scene({ ...(q.pair ? { pair: q.pair } : { src: k }), from: tall ? 1.02 : 1, to: 1.1, dur: 18, fade: 1200, fy: tall ? 0 : 0.42, fx: 0.5 }); plate.classList.add('pan');
+    const q = (mod ? mod.sights : SIGHTS)[k]; bars(true); density = 16; scene({ ...(q.pair ? { pair: q.pair } : { src: k, r: q.r || 1.5 }), from: tall ? 1.02 : 1, to: 1.1, dur: 18, fade: 1200, fy: tall ? 0 : 0.42, fx: q.fx || 0.5 }); plate.classList.add('pan');
     return card(panel(`<div class="intro"><h2>${q.cn}</h2><h3>${esc(q.py)} · ${esc(q.vn)}</h3><button type="button" class="line" data-say="${q.line[0]}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(q.line)}</span></button><p>${esc(q.info)}</p><button type="button" class="gold" data-t="next">${next}</button></div>`, 'sight'), q.line[0]);
   }
   const learn = () => { scene({ pair: 'pho', to: 1.05, blur: true }); return card(panel(`<div class="box"><small>Trước khi xuống phố</small><h2>Bốn câu cần nhớ</h2><div class="learn">${NEW.map(([a, b, c]) => `<button type="button" data-say="${a}"><i class="ear">${icon(EAR)}</i><b>${a}</b><span>${esc(b)}<br>${esc(c)}</span></button>`).join('')}</div><button type="button" class="gold" data-t="next">Bắt đầu đi</button></div>`, 'dim')); };
@@ -368,7 +378,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
   const kit = {
     g, book, compose, reply, showAsk, hideAsk, setPad, pay, answer, wait, scene, sight, checkout, flash, say, hear, sfx, pad, choose, options, note,
     pick: (v) => onPick && onPick(v), tap: (fn, first) => { tap = fn; tap.first = first; }, density: (n) => { density = n; }, play: () => { hud.hidden = false; setPurse(); density = 0; },
-    preload: (list) => seen(list.map((n) => `${n}-${v()}`)), met: () => { stage_ = 'met'; points += 200; setPurse(); },
+    preload: (list) => seen(list.map((n) => `${n}-${v()}`)), load: seen, art, clean: (fn) => { if (cleanup) cleanup(); cleanup = fn; }, also: (fn) => { const old = cleanup; cleanup = () => { if (old) old(); fn(); }; }, met: () => { stage_ = 'met'; points += 200; setPurse(); },
     // Đặt vùng chạm lên cảnh, giữ đúng chỗ khi xoay máy
     spots(p, map, ids, cls, label) {
       p.insertAdjacentHTML('beforeend', ids.map((k) => `<button type="button" class="spot ${cls}" data-v="${k}" aria-label="${label ? label(k) : `Số ${+k + 1}`}">${label ? '<em></em>' : ''}</button>`).join(''));

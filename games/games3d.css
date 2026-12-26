@@ -511,3 +511,30 @@
 }
 .g3-tour.tall .ask:has(+ .pad.talk) { max-height: calc(100% - 410px); }
 @media (max-height: 480px) and (min-aspect-ratio: 19/20) { .g3-tour .ask.seen:has(+ .pad.tip):not(.yes) .line { align-items: flex-start; } }
+/* Thành Đô: khung ngắm, nút chụp, khuôn mặt đổi trên sân khấu */
+.g3-tour .plate.wide { touch-action: none; cursor: grab; user-select: none; }
+.g3-tour .plate.wide img { pointer-events: none; }
+.g3-tour .finder { position: absolute; top: 27%; height: 57%; width: min(12%, 66vw); translate: -50% 0; pointer-events: none; border-radius: 10px; box-shadow: 0 0 0 200vmax rgba(10, 6, 2, .3); --c: #fff7e8; background: linear-gradient(var(--c) 0 0) 0 0 / 34px 4px, linear-gradient(var(--c) 0 0) 0 0 / 4px 34px, linear-gradient(var(--c) 0 0) 100% 0 / 34px 4px, linear-gradient(var(--c) 0 0) 100% 0 / 4px 34px, linear-gradient(var(--c) 0 0) 0 100% / 34px 4px, linear-gradient(var(--c) 0 0) 0 100% / 4px 34px, linear-gradient(var(--c) 0 0) 100% 100% / 34px 4px, linear-gradient(var(--c) 0 0) 100% 100% / 4px 34px; background-repeat: no-repeat; }
+.g3-tour .finder.got { --c: #ffd36b; }
+.g3-tour .pad.cam { display: flex; flex-direction: column; align-items: center; gap: 12px; pointer-events: none; }
+.g3-tour .shoot { display: flex; align-items: center; justify-content: center; gap: 26px; pointer-events: auto; }
+.g3-tour .shot { width: 76px; height: 76px; border: 5px solid #fff7e8; border-radius: 50%; background: #d83b30; background-clip: content-box; padding: 5px; box-shadow: 0 6px 22px rgba(0, 0, 0, .45); }
+.g3-tour .shot:active { scale: .92; }
+.g3-tour .turn { width: 54px; height: 54px; border: 0; border-radius: 50%; background: rgba(24, 12, 6, .78); color: #fff7e8; font: 400 34px/1 system-ui, sans-serif; padding-bottom: 5px; }
+.g3-tour .spot.mask { border-radius: 0; background-size: 800% 100%; background-position: calc(var(--i, 0) / 7 * 100%) 0; background-repeat: no-repeat; }
+.g3-tour .spot.mask::before, .g3-tour .spot.mask em { display: none; }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .pad.cam { left: auto; right: 12px; width: auto; flex-direction: row-reverse; gap: 14px; }
+  .g3-tour .shoot { gap: 12px; } .g3-tour .shot { width: 64px; height: 64px; } .g3-tour .turn { width: 46px; height: 46px; }
+  .g3-tour .finder { top: 30%; height: 58%; }
+}
+.g3-tour .spot.dish.mid em { bottom: auto; top: 50%; translate: -50% -50%; }
+.g3-tour:not(.tall) .pad.serve.mid { left: 0; right: 0; width: clamp(190px, 25vw, 340px); }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .serve.mid .acts { flex-direction: row; gap: 6px; }
+  .g3-tour .serve.mid .acts button { flex: 1; min-width: 0; font-size: 14.5px; }
+  .g3-tour .ask:has(+ .pad.solo) { right: auto; width: 35%; max-height: calc(100% - 20px) !important; }
+  .g3-tour .ask.seen:has(+ .pad.solo) .line { flex-wrap: wrap !important; }
+  .g3-tour .ask.seen:has(+ .pad.solo) .txt { flex: 1 1 calc(100% - 80px) !important; }
+}
+.g3-tour.tall .ask:has(+ .pad.serve.mid):not(.yes) { max-height: calc(48vh - 68px); }
