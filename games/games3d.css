@@ -618,3 +618,57 @@
   .g3-tour .keys { flex: 1; gap: 6px; } .g3-tour .keys button { min-height: 0; border-radius: 12px; }
   .g3-tour .pad.lights { left: 0; right: 0; bottom: 6px; width: max-content; max-width: none; } .g3-tour .lights .tipline { display: none; } .g3-tour .paint { padding: 6px 10px; }
 }
+/* Cáp Nhĩ Tân: mặc đồ, sân băng, bưu thiếp và lâu đài băng */
+.g3-tour .doll { position: absolute; pointer-events: none; }
+.g3-tour .doll::before { content: ''; position: absolute; left: 20%; right: 20%; bottom: 1%; height: 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(20, 4, 2, .6), transparent); }
+.g3-tour .doll i { position: absolute; inset: 0; background-repeat: no-repeat; }
+.g3-tour .pad.wear { display: grid; gap: 10px; width: min(480px, 100% - 28px); }
+.g3-tour .rack { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.g3-tour .rack button { position: relative; display: grid; justify-items: center; align-content: center; gap: 3px; min-width: 0; height: 92px; padding: 6px 4px; border: 2.5px solid transparent; border-radius: 16px; background: rgba(255, 244, 224, .94); color: #3a2114; }
+.g3-tour .rack span { display: grid; place-items: center; width: 56px; height: 56px; }
+.g3-tour .rack span i { display: block; background-repeat: no-repeat; }
+.g3-tour .rack b { font: 650 15px/1.2 var(--han); }
+.g3-tour .rack [aria-pressed=true] { border-color: #e0a238; background: #ffe6a8; }
+.g3-tour .rack em { position: absolute; top: 4px; right: 5px; width: 22px; height: 22px; border-radius: 50%; background: #b8321f; color: #fff; font: 700 13px/22px Inter, system-ui, sans-serif; text-align: center; }
+.g3-tour .rink { position: absolute; container-type: inline-size; pointer-events: none; }
+.g3-tour .rink > i { position: absolute; width: 25%; aspect-ratio: 150 / 215; translate: -50% -80%; background-repeat: no-repeat; }
+.g3-tour .rink .me { filter: drop-shadow(0 3px 3px rgba(20, 50, 90, .45)); }
+.g3-tour .rink .me u { position: absolute; }
+.g3-tour .rink b { position: absolute; left: 0; right: 0; top: 73%; translate: 0 -50%; color: #5a2408; text-align: center; font: 750 5.4cqw/1.08 var(--han); }
+.g3-tour .rink b[data-l="1"] { font-size: 7cqw; } .g3-tour .rink b[data-l="3"] { font-size: 4.5cqw; } .g3-tour .rink b[data-l="4"] { font-size: 4.9cqw; }
+.g3-tour .word { transition: opacity .25s, filter .25s; }
+.g3-tour .word.done { opacity: .38; filter: grayscale(.7); }
+.g3-tour .word.oops b { color: #c21d10; } .g3-tour .word.oops { filter: drop-shadow(0 0 6px #ff4a30); }
+.g3-tour .dpad { display: grid; grid-template: "b u ." 54px "l d r" 54px / 1fr 1fr 1fr; gap: 8px; width: min(330px, 100%); margin: 0 auto; }
+.g3-tour .dpad button { display: grid; place-items: center; border: 0; border-radius: 16px; background: rgba(16, 38, 70, .82); color: #fff; }
+.g3-tour .dpad button:active { background: #2f6fb0; }
+.g3-tour .dpad .u { grid-area: u; } .g3-tour .dpad .l { grid-area: l; } .g3-tour .dpad .d { grid-area: d; } .g3-tour .dpad .r { grid-area: r; }
+.g3-tour .dpad .back { grid-area: b; background: rgba(16, 38, 70, .72); font-size: 14px; font-weight: 650; }
+.g3-tour .plate .lit { position: absolute; inset: 0; background-size: 100% 100%; opacity: 0; transition: opacity 1.4s; pointer-events: none; }
+.g3-tour .plate .lit.on { opacity: 1; }
+.g3-tour .plate .back { position: absolute; width: 14.5%; aspect-ratio: 300 / 519; top: 74.6%; translate: -50% -100%; background-repeat: no-repeat; pointer-events: none; }
+.g3-tour .back.you { left: 43.5%; } .g3-tour .back.vu { left: 56.5%; }
+.g3-tour:not(.tall) .plate .back { width: 6%; top: 85%; } .g3-tour:not(.tall) .back.you { left: 47.2%; } .g3-tour:not(.tall) .back.vu { left: 52.8%; }
+.g3-tour .pad.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; }
+.g3-tour .cards button { position: relative; width: calc(33.3% - 6px); aspect-ratio: 3 / 2; padding: 0; overflow: hidden; border: 4px solid #fbf4e4; border-radius: 6px; background: #fbf4e4; box-shadow: 0 5px 16px rgba(0, 0, 0, .45); }
+.g3-tour .cards img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.g3-tour .cards b { position: absolute; left: 0; right: 0; bottom: 0; padding: 2px 0; background: rgba(24, 12, 6, .66); color: #fff; font: 650 15px/1.3 var(--han); }
+.g3-tour .cards .used { opacity: .5; } .g3-tour .cards .good { border-color: #ffd36b; }
+@media (max-height: 700px) and (max-aspect-ratio: 19/20) {
+  .g3-tour .rack button { height: 74px; } .g3-tour .rack span { width: 44px; height: 44px; } .g3-tour .rack b { font-size: 13.5px; }
+  .g3-tour .dpad { grid-template-rows: 48px 48px; }
+}
+@media (min-aspect-ratio: 19/20) {
+  .g3-tour .pad.wear, .g3-tour .ask:has(+ .pad.wear) { left: auto; right: 4%; margin: 0; width: min(500px, 46%); }
+  .g3-tour .ask:has(+ .pad.skate) { left: 3%; right: auto; margin: 0; width: min(430px, 35%); }
+  .g3-tour .pad.skate { left: 3%; right: auto; margin: 0; width: min(330px, 32%); }
+  .g3-tour .cards button { width: calc(20% - 8px); }
+}
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .pad.wear { right: 12px; bottom: 8px; width: 47%; gap: 6px; } .g3-tour .ask:has(+ .pad.wear) { right: 12px; top: 56px; width: 47%; max-width: none; max-height: calc(100% - 268px); }
+  .g3-tour .rack { gap: 5px; } .g3-tour .rack button { height: 66px; padding: 3px; border-radius: 12px; } .g3-tour .rack span { width: 40px; height: 40px; } .g3-tour .rack b { font-size: 13px; }
+  .g3-tour .pad.wear .gold { min-height: 40px; padding-block: 6px; }
+  .g3-tour .ask:has(+ .pad.skate) { left: 66px; top: 8px; width: calc(41% - 66px); max-height: calc(100% - 132px); } .g3-tour .pad.skate { left: 66px; bottom: 8px; width: calc(41% - 66px); }
+  .g3-tour .dpad { grid-template-rows: 50px 50px; gap: 6px; }
+  .g3-tour .pad.cards { bottom: 6px; gap: 6px; } .g3-tour .cards button { width: 82px; border-width: 3px; } .g3-tour .cards b { font-size: 13px; }
+}

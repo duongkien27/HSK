@@ -71,6 +71,16 @@ const CITIES = {
     late: { metro: 16 * 60 + 25, call: 17 * 60 + 5, show: 17 * 60 + 30 }, need: { metro: 220, call: 180, show: 170 },
     won: 'Kịp chuyến tàu đêm!', goal: 'Lên tàu đúng giờ', extra: 'Xuống đúng ga ngay lần đầu', card: ['我们在上海', 'Wǒmen zài Shànghǎi  Hai đứa ở Thượng Hải', 'shanghai', 'buu-thiep-thuong-hai'],
   },
+  haerbin: {
+    key: 'hsk_travel_haerbin_best_v1', file: './travel-haerbin.js', close: 20 * 60 + 30, low: 20, from: 'Thượng Hải', mate: '小雨 đố bạn từ vựng, đúng một từ', snow: true, fail: 'Lỡ chuyến bay mất rồi',
+    intro: (t) => `Chặng cuối cùng <b lang="zh">小雨</b>: mặc đồ ấm, trượt băng trên sông, thắp sáng lâu đài băng rồi kịp chuyến bay về nhà lúc ${t}. Đi bằng gì?`,
+    rides: {
+      train: { cn: '坐高铁去哈尔滨。', py: 'Zuò gāotiě qù Hā’ěrbīn.', vn: 'Đi tàu cao tốc đến Cáp Nhĩ Tân.', name: '高铁', label: 'Tàu cao tốc', cost: 150, at: 15 * 60 + 40, path: 'M268 262Q236 214 262 158T308 48' },
+      plane: { cn: '坐飞机去哈尔滨。', py: 'Zuò fēijī qù Hā’ěrbīn.', vn: 'Đi máy bay đến Cáp Nhĩ Tân.', name: '飞机', label: 'Máy bay', cost: 230, at: 15 * 60, path: 'M268 262Q340 160 308 48' },
+    },
+    late: { wear: 16 * 60 + 5, skate: 17 * 60 + 10, recall: 18 * 60 + 10 }, need: { wear: 180, skate: 50, recall: 30 },
+    won: 'Trọn vẹn sáu thành phố!', goal: 'Kịp chuyến bay về nhà', extra: 'Mặc đúng đồ ngay lần đầu', card: ['下次再见', 'Xià cì zàijiàn  Hẹn gặp lại lần sau', 'haerbin', 'buu-thiep-cap-nhi-tan'],
+  },
 };
 const IDS = ['beijing', 'xian', 'chengdu', 'guilin', 'shanghai', 'haerbin'];
 /* Giới thiệu địa danh, số liệu là kiến thức phổ thông */
@@ -185,13 +195,13 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
   /* Lá ngân hạnh và bụi nắng bay trước ống kính */
   const air = $('.air'), actx = air.getContext('2d'), LEAF = ['#f2b636', '#e38b1f', '#ffd76a', '#cf6b1c']; let bits = [], density = 0;
   function drawAir(dt) {
-    const w = air.width, h = air.height; actx.clearRect(0, 0, w, h); if (reduce) return;
-    while (bits.length < density) { const leaf = Math.random() < 0.38; bits.push({ leaf, x: rand(0, w), y: rand(-h * 0.2, h), z: rand(0.4, 1.5), a: rand(0, 7), v: rand(0.5, 1.4), s: rand(0, 7), c: pick(LEAF) }); } if (bits.length > density) bits.length = density;
+    const w = air.width, h = air.height; actx.clearRect(0, 0, w, h); if (reduce) return; const snow = !!(mod && city.snow);
+    while (bits.length < density) { const leaf = !snow && Math.random() < 0.38; bits.push({ leaf, x: rand(0, w), y: rand(-h * 0.2, h), z: rand(0.4, 1.5), a: rand(0, 7), v: rand(0.5, 1.4), s: rand(0, 7), c: pick(LEAF) }); } if (bits.length > density) bits.length = density;
     bits.forEach((b) => {
-      b.s += dt * b.v; if (b.leaf) { b.y += dt * 46 * b.z; b.x += dt * (Math.sin(b.s * 1.4) * 46 - 16) * b.z; b.a += dt * b.v * 1.3; } else { b.y += dt * Math.sin(b.s) * 7; b.x += dt * 9 * b.z; }
+      b.s += dt * b.v; if (b.leaf) { b.y += dt * 46 * b.z; b.x += dt * (Math.sin(b.s * 1.4) * 46 - 16) * b.z; b.a += dt * b.v * 1.3; } else if (snow) { b.y += dt * (34 + 30 * b.z); b.x += dt * Math.sin(b.s) * 16 * b.z; } else { b.y += dt * Math.sin(b.s) * 7; b.x += dt * 9 * b.z; }
       if (b.y > h + 20) { b.y = -20; b.x = rand(0, w * 1.15); } if (b.x > w + 20) b.x = -18; if (b.x < -20) b.x = w + 18;
       if (b.leaf) { const s = 7 * b.z; actx.save(); actx.translate(b.x, b.y); actx.rotate(b.a); actx.scale(1, 0.35 + Math.abs(Math.sin(b.s * 1.7)) * 0.65); actx.globalAlpha = 0.9; actx.fillStyle = b.c; actx.beginPath(); actx.moveTo(-0.6, s * 1.5); actx.lineTo(0, s * 0.7); actx.quadraticCurveTo(-s * 0.7, 0, -s * 1.15, -s * 0.35); actx.quadraticCurveTo(-s * 0.4, -s * 1.15, 0, -s * 0.86); actx.quadraticCurveTo(s * 0.4, -s * 1.15, s * 1.15, -s * 0.35); actx.quadraticCurveTo(s * 0.7, 0, 0, s * 0.7); actx.fill(); actx.restore(); }
-      else { actx.globalAlpha = 0.16 + 0.2 * Math.abs(Math.sin(b.s)); actx.fillStyle = '#ffe9bd'; actx.beginPath(); actx.arc(b.x, b.y, 1.6 * b.z, 0, 7); actx.fill(); }
+      else if (snow) { actx.globalAlpha = 0.35 + 0.35 * Math.min(1, b.z); actx.fillStyle = '#fff'; actx.beginPath(); actx.arc(b.x, b.y, 2.1 * b.z, 0, 7); actx.fill(); } else { actx.globalAlpha = 0.16 + 0.2 * Math.abs(Math.sin(b.s)); actx.fillStyle = '#ffe9bd'; actx.beginPath(); actx.arc(b.x, b.y, 1.6 * b.z, 0, 7); actx.fill(); }
     }); actx.globalAlpha = 1;
   }
 
@@ -422,7 +432,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
   }
   function fail(why) {
     const bye = mod ? mod.text(level).late : book.late; run++; timers.clear(); hush(); sfx.stopMusic(); mode = 'end'; onPick = tap = null; solution = null; if (cleanup) { cleanup(); cleanup = null; } hideAsk(); setPad(''); hud.hidden = true; if (plate) plate.classList.add('soft'); sfx.play('crash', { v: 0.6 }); window.dispatchEvent(new CustomEvent('hsk:game-end')); if (why === 'time') say(bye[0]);
-    panel(`<div class="box end"><h2>${why === 'time' ? (mod ? 'Lỡ tàu mất rồi' : 'Trễ mất rồi') : 'Hết tiền rồi'}</h2>${why === 'time' ? `<button type="button" class="line" data-say="${esc(bye[0])}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(bye)}</span></button>` : `<p>Vé vào cửa ${TICKET} tệ mà bạn chỉ còn ${purse} tệ. Lần tới mặc cả kỹ hơn hoặc đi bộ thay taxi nhé.</p>`}${missList()}<div class="row"><button type="button" class="ghost" data-a="again">Đi lại từ đầu</button><button type="button" class="gold" data-a="retry">Thử lại chặng này</button></div><button type="button" class="ghost" data-a="exit">Thoát</button></div>`, 'dim');
+    panel(`<div class="box end"><h2>${why === 'time' ? (mod ? city.fail || 'Lỡ tàu mất rồi' : 'Trễ mất rồi') : 'Hết tiền rồi'}</h2>${why === 'time' ? `<button type="button" class="line" data-say="${esc(bye[0])}"><i class="ear">${icon(EAR)}</i><span class="txt">${words(bye)}</span></button>` : `<p>Vé vào cửa ${TICKET} tệ mà bạn chỉ còn ${purse} tệ. Lần tới mặc cả kỹ hơn hoặc đi bộ thay taxi nhé.</p>`}${missList()}<div class="row"><button type="button" class="ghost" data-a="again">Đi lại từ đầu</button><button type="button" class="gold" data-a="retry">Thử lại chặng này</button></div><button type="button" class="ghost" data-a="exit">Thoát</button></div>`, 'dim');
   }
   function retry() {
     // Chặng trước đã tiêu quá tay thì cho lại đủ giờ và tiền để còn đi tiếp được
