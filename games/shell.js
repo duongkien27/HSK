@@ -282,7 +282,7 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
   document.addEventListener('visibilitychange', onVis);
 
   Object.assign(sh, {
-    destroy,
+    destroy, exit, panel: openPanel, closePanel,
     fit: onResize,
     // Hẹn giờ theo thời gian trong game, để tạm dừng thì mọi thứ cùng dừng.
     later(sec, fn) { timers.add({ at: sh.time + sec, fn }); },
