@@ -13,7 +13,7 @@
   }
   function ranked(p) {
     var now = api().period()[p];
-    return Object.keys(all || {}).map(function (id) { var v = all[id]; return { id: id, name: v.n || "Người học " + id.slice(0, 4), photo: v.p || "", secs: v[p] === now ? v[p + "s"] || 0 : 0, days: v[p + "d"] || 0, x: v.x }; })
+    return Object.keys(all || {}).map(function (id) { var v = all[id]; return { id: id, name: v.n || "Bạn học " + id.slice(0, 4), photo: v.p || "", secs: v[p] === now ? v[p + "s"] || 0 : 0, days: v[p + "d"] || 0, x: v.x }; })
       .filter(function (r) { return r.secs > 0 && !r.x; }).sort(function (a, b) { return b.secs - a.secs || b.days - a.days || (a.id < b.id ? -1 : 1); });
   }
   function isMe(r) { return (window.__hskAuthUser || {}).uid === r.id; }
