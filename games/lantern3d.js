@@ -2,7 +2,7 @@
    Chữ Hán nằm trên đèn Khổng Minh đang rơi xuống mặt sông; chọn đúng nghĩa thì đèn bừng sáng bay lên trời, sai hoặc
    chậm thì đèn rơi xuống nước và tắt. Đèn đã cứu ở lại trên trời làm tiến độ. */
 import * as T from '../assets/vendor/three-games.min.js';
-import { buildScholar } from './scholar.js';
+import { buildScholar, drawReflection, filmMat } from './scholar.js';
 import { Backdrop, loadScene } from './backdrop.js';
 import { Particles, canvasTexture, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
 
@@ -143,21 +143,10 @@ class Lake {
   }
 }
 
-/* ---------- Thuyền nan ---------- */
-function buildBoat() {
-  const g = new T.Group();
-  const geo = new T.BoxGeometry(5, 0.7, 1.7, 24, 2, 6), p = geo.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    const u = p.getX(i) / 2.5, down = 0.5 - p.getY(i) / 0.7;
-    p.setZ(i, p.getZ(i) * (1 - Math.pow(Math.abs(u), 2.6) * 0.86) * (1 - down * 0.35));
-    p.setY(i, p.getY(i) + Math.pow(Math.abs(u), 2.4) * 0.62);
-  }
-  geo.computeVertexNormals();
-  g.add(new T.Mesh(geo, lambert(0x8a5634)));
-  const deck = new T.Mesh(new T.BoxGeometry(3.1, 0.08, 1.15), lambert(0xc08a55)); deck.position.y = 0.36; g.add(deck);
-  const post = new T.Mesh(new T.CylinderGeometry(0.045, 0.055, 2.3, 8), lambert(0x5d3a28)); post.position.set(1.95, 1.4, 0); g.add(post);
-  const arm = new T.Mesh(new T.CylinderGeometry(0.035, 0.035, 0.8, 6), lambert(0x5d3a28)); arm.rotation.z = Math.PI / 2; arm.position.set(1.65, 2.45, 0); g.add(arm);
-  const lamp = new T.Mesh(new T.SphereGeometry(0.27, 16, 12), new T.MeshBasicMaterial({ color: 0xff6a3a })); lamp.scale.y = 0.85; lamp.position.set(1.32, 2.12, 0); g.add(lamp);
+/* ---------- Thuyền gỗ: dựng sẵn, đèn treo mũi thuyền tự sáng ---------- */
+function buildBoat(gltf) {
+  const g = gltf.scene.clone(true);
+  g.traverse((o) => { if (!o.isMesh) return; const map = o.material.map, lamp = o.name.startsWith('p_lamp') || o.parent.name === 'p_lamp'; o.material = lamp ? filmMat({ map, emissiveMap: map, emissive: 0xffd8b8 }, 0xffa860, 0) : filmMat({ map, emissiveMap: map, emissive: 0x6a5a50 }, 0xffa860, 0.7, true); });
   return g;
 }
 
@@ -166,7 +155,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
   const fallTime = FALL_TIME[diff] || FALL_TIME.normal;
   return createShell({
     theme: 'g3-lake', loadingText: 'Đang thắp đèn…', bestKey: 'hsk_lantern_best_v1',
-    models: ['scholar'], ready: loadScene('hoian'),
+    models: ['scholar', 'thusinh', 'thuyen'], ready: loadScene('hoian'),
     labels: { win: 'Trời đầy đèn!', lose: 'Đèn tắt mất rồi!', again: 'Thả lại' }, speak, onExit, run,
   });
 
@@ -189,9 +178,9 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       flameTex: radial([[0, 'rgba(255,255,230,1)'], [0.35, 'rgba(255,200,80,.85)'], [1, 'rgba(255,90,10,0)']]),
     };
 
-    const boat = buildBoat();
+    const boat = buildBoat(assets.thuyen);
     scene.add(boat);
-    const scholar = buildScholar(assets.scholar);
+    const scholar = buildScholar(assets.scholar, assets.thusinh, { rim: 0xffa050, power: 0.9 });
     scholar.root.position.set(-0.3, 0.4, 0);
     boat.add(scholar.root);
     const mixer = new T.AnimationMixer(scholar.root);
@@ -447,7 +436,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       });
 
       /* Thuyền và thư sinh */
-      boat.position.y = 0.12 + Math.sin(t * 1.15) * 0.05;
+      boat.position.y = 0.2 + Math.sin(t * 1.15) * 0.05;
       boat.rotation.z = Math.sin(t * 0.9) * 0.025;
       boat.rotation.x = Math.sin(t * 1.25) * 0.025;
       scholar.root.position.y = 0.4 + (cheering ? Math.abs(Math.sin(t * 7)) * 0.32 : 0);
@@ -466,6 +455,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       camera.lookAt(look);
       if (shake > 0.01) { camera.position.x += rand(-1, 1) * shake * 0.3; camera.position.y += rand(-1, 1) * shake * 0.3; }
       renderer.render(scene, camera);
+      drawReflection(renderer, scene, camera, boat, t);
     };
   }
 }

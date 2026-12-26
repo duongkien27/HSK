@@ -1,111 +1,105 @@
-/* Nhân vật thư sinh Việt: lấy thân người có khung xương (CC0, Quaternius), đổi màu rồi
-   gắn thêm khăn vấn, áo ngũ thân hoa văn chữ thọ, thắt lưng lụa và gùi sách. */
+/* Nhân vật thư sinh Việt. Khung xương và động tác lấy từ model CC0 của Quaternius (scholar.glb);
+   toàn bộ hình khối nhìn thấy là của mình (thusinh.glb): khăn đóng, áo ngũ thân gấm hoa chữ thọ, gùi sách,
+   ống tên, đã nướng sẵn màu và bóng khuất. Vạt áo và dải lưng được tính theo chuyển động ở đây. */
 import * as T from '../assets/vendor/three-games.min.js';
-import { canvasTexture } from './shell.js';
 
-const COLORS = { Hair: 0x1d1a24, Skin: 0xf6c79b, UnderShirt: 0x34549c, Shirt: 0x34549c, Pants: 0xf3efe4, Boots: 0x23243a, Detail: 0x2a4684, Eye: 0x201a20, Pupil: 0x201a20, White: 0xffffff };
-const ROBE = 0x34549c, TRIM = 0xfdf7e8, INK = 0x34303c, SASH = 0x2b7fe0;
+const DIR = new URL('../assets/games/models/', import.meta.url).href;
+let silk;
+const silkMap = () => {
+  if (!silk) { silk = new T.TextureLoader().load(`${DIR}gam.webp${new URL(import.meta.url).search}`); silk.colorSpace = T.SRGBColorSpace; silk.wrapS = silk.wrapT = T.RepeatWrapping; silk.anisotropy = 4; }
+  return silk;
+};
+silkMap();
 
-const mat = (color, extra) => new T.MeshLambertMaterial(Object.assign({ color }, extra));
+/* Lượt vẽ phụ: 1 = ảnh soi xuống nước (y = 0), 2 = bóng nắng đổ trên mặt đất (y = 0) */
+const PASS = { mode: { value: 0 }, time: { value: 0 }, sun: { value: new T.Vector3(-1, 1, 1) } };
+const FLIP = new T.Matrix4().set(1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+function extraPass(renderer, scene, camera, target, mode) {
+  const groups = [].concat(target), group = groups[0];
+  const hidden = scene.children.filter((o) => !groups.includes(o) && !o.isLight && o.visible), clear = renderer.autoClear;
+  hidden.forEach((o) => { o.visible = false; });
+  if (mode === 1) { group.updateMatrix(); group.matrix.premultiply(FLIP); group.matrixAutoUpdate = false; group.matrixWorldNeedsUpdate = true; }
+  PASS.mode.value = mode; renderer.autoClear = false;
+  renderer.render(scene, camera);
+  PASS.mode.value = 0; renderer.autoClear = clear; group.matrixAutoUpdate = true;
+  hidden.forEach((o) => { o.visible = true; });
+}
+export const drawReflection = (renderer, scene, camera, group, t) => { PASS.time.value = t; extraPass(renderer, scene, camera, group, 1); };
+export const drawShadow = (renderer, scene, camera, group, sun) => { PASS.sun.value.copy(sun); extraPass(renderer, scene, camera, group, 2); };
 
-/* Gấm hoa tròn chữ thọ */
-let silkTex;
-const silk = () => silkTex || (silkTex = canvasTexture(256, 256, (c) => {
-  c.fillStyle = '#fff'; c.fillRect(0, 0, 256, 256);
-  const medal = (x, y, r) => {
-    c.save(); c.translate(x, y); c.strokeStyle = c.fillStyle = '#a9ccff'; c.globalCompositeOperation = 'source-over';
-    c.fillStyle = 'rgba(190,220,255,1)'; for (let i = 0; i < 14; i++) { const a = i * 0.4488; c.beginPath(); c.arc(Math.cos(a) * r * 0.86, Math.sin(a) * r * 0.86, r * 0.17, 0, 7); c.fill(); }
-    c.lineWidth = r * 0.09; c.strokeStyle = '#ffffff'; c.beginPath(); c.arc(0, 0, r * 0.6, 0, 7); c.stroke();
-    [-0.36, -0.12, 0.12, 0.36].forEach((k) => { const w = Math.sqrt(0.3 - k * k) * r * 0.86; c.beginPath(); c.moveTo(-w, k * r); c.lineTo(w, k * r); c.stroke(); });
-    c.beginPath(); c.moveTo(0, -r * 0.5); c.lineTo(0, r * 0.5); c.stroke(); c.restore();
+/* Vật liệu có viền sáng hắt từ phía sau, để nhân vật tách khỏi phông như ánh đèn ngược trong phim.
+   afloat: cắt phần chìm dưới mặt nước. */
+export function filmMat(opt, rim = 0xffd9a8, power = 0.55, afloat = false) {
+  const m = new T.MeshStandardMaterial(Object.assign({ roughness: 0.78, metalness: 0, transparent: true, depthFunc: 2 }, opt));
+  const own = { uRim: { value: new T.Color(rim) }, uRimK: { value: power }, uAfloat: { value: afloat ? 1 : 0 }, uMode: PASS.mode, uTime: PASS.time, uSun: PASS.sun };
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, own);
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vPos; uniform float uMode, uTime; uniform vec3 uSun;')
+      .replace('#include <project_vertex>', `#include <project_vertex>
+        vec4 wp = modelMatrix * vec4(transformed, 1.0); vPos = wp.xyz;
+        if (uMode > 0.5) {
+          if (uMode < 1.5) wp.x += sin(wp.y * 9.0 + uTime * 2.6) * 0.05 * clamp(-wp.y * 1.6, 0.0, 1.0) + sin(wp.y * 21.0 - uTime * 3.4) * 0.018;
+          else { wp.xz -= uSun.xz / uSun.y * wp.y; wp.y = 0.0; }
+          mvPosition = viewMatrix * wp; gl_Position = projectionMatrix * mvPosition;
+          if (uMode > 1.5) gl_Position.z = 0.9995 * gl_Position.w; // cùng một độ sâu để các phần chồng nhau không đậm lên
+        }`);
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vPos; uniform vec3 uRim; uniform float uRimK, uMode, uTime, uAfloat;')
+      .replace('#include <color_fragment>', '#include <color_fragment>\nif (uMode < 0.5 ? uAfloat * vPos.y < -0.001 * uAfloat && uAfloat > 0.5 : uMode < 1.5 && vPos.y > 0.0) discard;')
+      .replace('#include <opaque_fragment>', `float rimF = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.6);
+        outgoingLight += uRim * uRimK * rimF * (0.35 + 0.65 * clamp(normal.y * 0.7 + 0.5, 0.0, 1.0)) * (0.25 + diffuseColor.rgb);
+        #include <opaque_fragment>
+        if (uMode > 1.5) gl_FragColor = vec4(0.07, 0.045, 0.02, mix(0.72, 0.02, clamp(vPos.y / 2.9, 0.0, 1.0)));
+        else if (uMode > 0.5) { float h = -vPos.y; gl_FragColor.rgb *= 0.62; gl_FragColor.a = clamp(0.86 - h * 0.2, 0.0, 1.0) * (0.72 + 0.28 * sin(h * 26.0 + uTime * 3.0 + vPos.x * 1.5)); }`);
   };
-  // Nền nhân màu áo; hoạ tiết sáng hơn nền.
-  c.fillStyle = '#7f93bd'; c.fillRect(0, 0, 256, 256);
-  medal(76, 76, 58); medal(204, 204, 58);
-}));
-silk().wrapS = T.RepeatWrapping;
+  m.customProgramCacheKey = () => 'film';
+  return m;
+}
 
-export function buildScholar(gltf, { quiver = false } = {}) {
+export function buildScholar(gltf, look, { quiver = false, rim = 0xffd9a8, power = 0.55 } = {}) {
   const root = T.cloneSkinned(gltf.scene);
   root.updateMatrixWorld(true);
   const bone = (n) => root.getObjectByName(n);
-  root.traverse((o) => {
-    if (!o.isMesh) return;
-    o.castShadow = true; o.frustumCulled = false;
-    const name = o.material.name;
-    o.material = mat(COLORS[name] || SASH);
-    // Đẩy lùi độ sâu của chân một chút để giày không chọc thủng vạt áo.
-    if (name === 'Boots' || name === 'Pants') Object.assign(o.material, { polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: 5000 });
-  });
+  let skeleton;
+  root.traverse((o) => { if (o.isMesh) { o.visible = false; if (o.isSkinnedMesh) skeleton = skeleton || o.skeleton; } }); // chỉ mượn xương
 
-  // Đặt phụ kiện theo toạ độ ở tư thế gốc rồi attach() vào xương để giữ nguyên vị trí.
+  const map = (() => { let t; look.scene.traverse((o) => { if (o.isMesh) t = o.material.map; }); t.anisotropy = 4; return t; })();
+  const skin = filmMat({ map, emissiveMap: map, emissive: 0x2c2826 }, rim, power), shoes = filmMat({ map, polygonOffset: true, polygonOffsetFactor: 0, polygonOffsetUnits: 4000 }, rim, power);
+  // Đặt từng phần theo toạ độ ở tư thế gốc rồi attach() vào xương để giữ nguyên vị trí.
   const wear = (boneName, obj) => { root.add(obj); obj.updateMatrixWorld(true); bone(boneName).attach(obj); return obj; };
-  const mesh = (geo, m, x = 0, y = 0, z = 0, parent) => {
-    const o = new T.Mesh(geo, m);
-    o.position.set(x, y, z); o.castShadow = true; o.frustumCulled = false;
-    if (parent) parent.add(o);
-    return o;
-  };
-  const robe = mat(ROBE, { side: T.DoubleSide }), brocade = mat(0x6f93e0, { side: T.DoubleSide, map: silk() }), trim = mat(TRIM, { side: T.DoubleSide }), ink = mat(INK), sash = mat(SASH);
-  const gold = mat(0xf4be42, { emissive: 0x3a2600 }), bamboo = mat(0xd9ab5e), bambooDark = mat(0xa87636);
-
-  /* Khăn vấn: các nếp quấn chồng lên nhau, hơi ngả ra sau, chữ nhân trước trán */
-  const hat = new T.Group(), folds = [];
-  for (let i = 0; i < 5; i++) for (let k = 0; k <= 5; k++) folds.push(new T.Vector2(0.478 + [0, 0.024, 0.04, 0.034, 0.006][i] + Math.sin((k / 5) * Math.PI) * 0.016, i * 0.072 + (k / 5) * 0.072));
-  folds.push(new T.Vector2(0.44, 0.39), new T.Vector2(0.32, 0.42), new T.Vector2(0, 0.43));
-  const wrap = new T.LatheGeometry(folds, 44), wp = wrap.attributes.position;
-  for (let i = 0; i < wp.count; i++) { const x = wp.getX(i), z = wp.getZ(i), y = wp.getY(i); if (z > 0) wp.setY(i, y - Math.max(0, 1 - Math.abs(x) / 0.2) * 0.09 * (1 - y / 0.42)); }
-  wrap.computeVertexNormals();
-  const turban = mesh(wrap, ink, 0, 2.45, 0, hat); turban.rotation.x = -0.16; turban.scale.set(1, 1, 1.04);
-  wear('Head', hat);
+  // Tay nặn ở tư thế chữ T (tư thế buộc xương), khác tư thế đứng sẵn của model, nên quy đổi qua ma trận buộc.
+  const inverse = (n) => skeleton.boneInverses[skeleton.bones.indexOf(bone(n))];
+  const toBind = bone('Torso').matrixWorld.clone().multiply(inverse('Torso')).invert();
+  const wearBind = (n, obj) => { obj.updateMatrix(); obj.matrix.premultiply(toBind).premultiply(inverse(n)); obj.matrix.decompose(obj.position, obj.quaternion, obj.scale); bone(n).add(obj); };
+  const piece = (name, m = skin) => { const o = look.scene.getObjectByName(`p_${name}`).clone(true); o.traverse((x) => { if (x.isMesh) { x.material = m; x.castShadow = true; x.frustumCulled = false; } }); return o; };
+  ['Head', 'Torso', 'Hips'].forEach((n) => wear(n, piece(n)));
+  ['UpperArmL', 'UpperArmR', 'LowerArmL', 'LowerArmR', 'FistL', 'FistR'].forEach((n) => wearBind(n, piece(n)));
+  ['LowerLegL', 'LowerLegR', 'FootL', 'FootR'].forEach((n) => wear(n, piece(n, shoes)));
+  let lamp = null;
+  if (quiver) wear('Torso', piece('quiver'));
+  else {
+    const pack = new T.Group(); pack.add(piece('pack'));
+    lamp = new T.Group(); lamp.position.set(0.49, 2.03, -0.47);
+    lamp.add(piece('lamp', filmMat({ map, emissiveMap: map, emissive: 0xffffff }, rim, 0))); pack.add(lamp);
+    wear('Torso', pack);
+  }
 
   /* Dải thắt lưng buông bên hông */
-  const SEG = 9;
+  const SEG = 9, sash = filmMat({ color: 0xb42a24, side: T.DoubleSide }, rim, power);
   const ribbons = [-1, 1].map((s) => {
-    const r = mesh(new T.PlaneGeometry(0.17, 1.15, 1, SEG), mat(SASH, { side: T.DoubleSide }));
-    r.position.set(0.35, 1.22, 0.06 + s * 0.06); r.rotation.y = 0.9;
-    r.userData = { s };
+    const r = new T.Mesh(new T.PlaneGeometry(0.17, 0.85, 1, SEG), sash);
+    r.castShadow = true; r.frustumCulled = false; r.position.set(0.2, 1.19, 0.27); r.rotation.y = 0.45; r.userData = { s };
     return wear('Hips', r);
   });
 
-  /* Cổ đứng, hàng khuy cài lệch bên phải, thắt lưng */
-  const chest = new T.Group();
-  const collar = mesh(new T.CylinderGeometry(0.17, 0.2, 0.13, 22, 1, true), robe, 0, 1.9, -0.02, chest);
-  collar.scale.z = 0.95;
-  mesh(new T.CylinderGeometry(0.163, 0.166, 0.03, 22, 1, true), trim, 0, 1.972, -0.02, chest);
-  [[0, 1.84, 0.2], [-0.085, 1.79, 0.215], [-0.165, 1.71, 0.2], [-0.215, 1.6, 0.17], [-0.235, 1.48, 0.15]].forEach(([x, y, z]) => mesh(new T.SphereGeometry(0.021, 8, 6), gold, x, y, z, chest));
-  wear('Torso', chest);
-  const belt = mesh(new T.CylinderGeometry(0.325, 0.345, 0.15, 24), sash, 0, 1.23, -0.02);
-  belt.scale.z = 0.86;
-  wear('Hips', belt);
-
-  /* Tay áo thụng: dựng dọc theo hướng xương cẳng tay */
-  const a = new T.Vector3(), b = new T.Vector3(), up = new T.Vector3(0, 1, 0);
-  const tube = (from, to, r0, r1, grow, m, cuff) => {
-    bone(from).getWorldPosition(a); bone(to).getWorldPosition(b);
-    const dir = b.clone().sub(a), len = dir.length() * grow;
-    dir.normalize();
-    const g = new T.Group();
-    g.position.copy(a).addScaledVector(dir, len / 2);
-    g.quaternion.setFromUnitVectors(up, dir);
-    mesh(new T.CylinderGeometry(r1, r0, len, 18, 1, true), m, 0, 0, 0, g);
-    if (cuff) mesh(new T.CylinderGeometry(r1 + 0.008, r1 - 0.012, 0.075, 18, 1, true), trim, 0, len / 2 - 0.03, 0, g);
-    wear(from, g);
-  };
-  ['L', 'R'].forEach((s) => {
-    tube(`UpperArm${s}`, `LowerArm${s}`, 0.135, 0.15, 1.12, robe);
-    tube(`LowerArm${s}`, `Fist${s}`, 0.13, 0.25, 0.98, robe, true);
-  });
-
   /* Vạt áo: lưới mềm, mỗi khung hình được đẩy theo vị trí hai chân */
-  const ROWS = 7, COLS = 32, TOP = 1.24, HEM = 0.36;
-  const skirtGeo = new T.CylinderGeometry(1, 1, 1, COLS, ROWS, true);
-  const skirt = mesh(skirtGeo, brocade);
-  { const uv = skirtGeo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * 3); }
-  const hemGeo = new T.CylinderGeometry(1, 1, 1, COLS, 1, true);
-  const hem = mesh(hemGeo, trim);
-  const cloth = new T.Group();
-  cloth.add(skirt, hem);
+  const ROWS = 9, COLS = 54, TOP = 1.2, HEM = 0.36;
+  const shade = (geo, f) => { const p = geo.attributes.position, c = new Float32Array(p.count * 3); for (let i = 0; i < p.count; i++) { const k = f(Math.floor(i / (COLS + 1)), i % (COLS + 1)); c.set([k, k, k * 1.02], i * 3); } geo.setAttribute('color', new T.BufferAttribute(c, 3)); };
+  const cloth = new T.Group(), clothMesh = (rows, opt) => { const o = new T.Mesh(new T.CylinderGeometry(1, 1, 1, COLS, rows, true), filmMat(Object.assign({ side: T.DoubleSide, vertexColors: true }, opt), rim, power)); o.castShadow = true; o.frustumCulled = false; cloth.add(o); return o; };
+  const FOLDS = 9, fold = (c) => Math.sin((c / COLS) * Math.PI * 2 * FOLDS);
+  const skirt = clothMesh(ROWS, { map: silkMap() }), hem = clothMesh(1, { color: 0xf2e6cc }), skirtGeo = skirt.geometry, hemGeo = hem.geometry;
+  { const uv = skirtGeo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 3 + 0.25, uv.getY(i) * 1.15); }
+  shade(skirtGeo, (r, c) => { const d = r / ROWS; return (0.62 + 0.38 * Math.min(1, d * 2.6)) * (0.88 + 0.12 * fold(c) * Math.min(1, d * 1.6)); });
+  shade(hemGeo, (r, c) => 0.9 + 0.1 * fold(c));
   wear('Body', cloth);
   const J = {}, inv = new T.Matrix4();
   ['UpperLegL', 'LowerLegL', 'FootL', 'UpperLegR', 'LowerLegR', 'FootR'].forEach((n) => { J[n] = { bone: bone(n), p: new T.Vector3() }; });
@@ -122,7 +116,7 @@ export function buildScholar(gltf, { quiver = false } = {}) {
       const zl = legZ('L', y), zr = legZ('R', y);
       for (let c = 0; c <= COLS; c++) {
         const ang = (c / COLS) * Math.PI * 2, sx = Math.sin(ang), cz = Math.cos(ang);
-        const rad = 0.31 + 0.13 * d + out + 0.018 * d * Math.sin(ang * 9);
+        const rad = 0.31 + 0.13 * d + out + 0.03 * d * Math.sin(ang * FOLDS);
         const x = sx * (rad + 0.02);
         const m = T.MathUtils.smoothstep(x, -0.2, 0.2);
         const lz = T.MathUtils.lerp(zr, zl, m), front = Math.max(zl, zr), back = Math.min(zl, zr);
@@ -139,54 +133,6 @@ export function buildScholar(gltf, { quiver = false } = {}) {
     p.needsUpdate = true;
     geo.computeVertexNormals();
   };
-
-  /* Ống tên (thay cho gùi khi bắn cung) */
-  if (quiver) {
-    const q = new T.Group();
-    mesh(new T.CylinderGeometry(0.15, 0.12, 0.82, 14), mat(0x7a2f24), 0, 0, 0, q);
-    [0.36, -0.1, -0.36].forEach((y) => mesh(new T.CylinderGeometry(0.158, 0.158, 0.06, 14), gold, 0, y, 0, q));
-    for (let i = 0; i < 6; i++) {
-      const g = i * 1.05, x = Math.cos(g) * 0.075, z = Math.sin(g) * 0.075;
-      mesh(new T.CylinderGeometry(0.014, 0.014, 0.5, 5), bamboo, x, 0.55, z, q);
-      [0, 1.57].forEach((r) => { mesh(new T.PlaneGeometry(0.11, 0.2), mat(i % 2 ? 0xe2463c : 0xfdf7e8, { side: T.DoubleSide }), x, 0.72, z, q).rotation.y = r + g; });
-    }
-    q.position.set(-0.08, 1.56, -0.36); q.rotation.z = -0.42;
-    wear('Torso', q);
-  }
-
-  /* Gùi sách */
-  const pack = new T.Group();
-  const box = (w, h, d, m, x, y, z) => mesh(new T.BoxGeometry(w, h, d), m, x, y, z, pack);
-  [-1, 1].forEach((s) => [-0.31, -0.63].forEach((z) => mesh(new T.CylinderGeometry(0.028, 0.028, 0.98, 8), bambooDark, s * 0.3, 1.56, z, pack)));
-  box(0.56, 0.5, 0.28, bamboo, 0, 1.34, -0.47);
-  for (let i = 0; i < 4; i++) box(0.58, 0.022, 0.3, bambooDark, 0, 1.14 + i * 0.135, -0.47);
-  box(0.62, 0.04, 0.36, bambooDark, 0, 1.6, -0.47);
-  [[0x3f8f6b, 0.09], [0xc8443a, 0.075], [0xefe3c4, 0.09], [0x2f5f9e, 0.07]].reduce((y, [c, h], i) => { box(0.42 - (i % 2) * 0.05, h, 0.24, mat(c), i % 2 ? 0.02 : -0.02, y + h / 2, -0.47); return y + h; }, 1.62);
-  [[-0.23, 0.18], [0.24, -0.16]].forEach(([x, tilt], i) => {
-    const sc = new T.Group();
-    mesh(new T.CylinderGeometry(0.052, 0.052, 0.62, 12), mat(0xfbf1d6), 0, 0, 0, sc);
-    [-1, 1].forEach((e) => mesh(new T.CylinderGeometry(0.032, 0.032, 0.09, 10), mat(0x7c1f1b), 0, e * 0.35, 0, sc));
-    mesh(new T.CylinderGeometry(0.057, 0.057, 0.06, 12), mat(0xc8443a), 0, 0.02, 0, sc);
-    sc.position.set(x, 1.9, -0.55 + i * 0.08); sc.rotation.z = tilt; pack.add(sc);
-  });
-  const roll = mesh(new T.CylinderGeometry(0.1, 0.1, 0.8, 16), mat(0xe9d3a0), 0, 1.0, -0.47, pack);
-  roll.rotation.z = Math.PI / 2;
-  [-0.22, 0.22].forEach((x) => { mesh(new T.TorusGeometry(0.103, 0.016, 6, 18), mat(0xc8443a), x, 1.0, -0.47, pack).rotation.y = Math.PI / 2; });
-  [-1, 1].forEach((s) => {
-    const strap = mesh(new T.TorusGeometry(0.25, 0.028, 6, 20, Math.PI * 1.15), bambooDark, s * 0.2, 1.62, -0.03, pack);
-    strap.rotation.set(0, Math.PI / 2, -0.25); strap.scale.set(0.95, 1.05, 1);
-  });
-  const lamp = new T.Group();
-  lamp.position.set(0.42, 1.95, -0.47);
-  mesh(new T.CylinderGeometry(0.018, 0.018, 0.3, 6), bambooDark, 0.36, 2.02, -0.47, pack).rotation.z = Math.PI / 2;
-  mesh(new T.CylinderGeometry(0.008, 0.008, 0.16, 4), ink, 0, 0, 0, lamp);
-  const globe = mesh(new T.SphereGeometry(0.115, 14, 10), new T.MeshBasicMaterial({ color: 0xff5a36 }), 0, -0.18, 0, lamp);
-  globe.scale.y = 0.85;
-  [-0.09, -0.27].forEach((y) => mesh(new T.CylinderGeometry(0.055, 0.055, 0.03, 10), gold, 0, y, 0, lamp));
-  mesh(new T.CylinderGeometry(0.014, 0.03, 0.13, 6), gold, 0, -0.35, 0, lamp);
-  lamp.position.x = 0.48;
-  pack.add(lamp);
-  if (!quiver) wear('Torso', pack);
 
   /* Giơ hai tay mừng khi về đích */
   const qp = new T.Quaternion(), qr = new T.Quaternion(), axis = new T.Vector3(), rootQ = new T.Quaternion();
@@ -225,20 +171,21 @@ export function buildScholar(gltf, { quiver = false } = {}) {
       inv.copy(cloth.matrixWorld).invert();
       Object.values(J).forEach((j) => j.bone.getWorldPosition(j.p).applyMatrix4(inv));
       shape(skirtGeo, TOP, HEM, ROWS, t, 0);
-      shape(hemGeo, HEM + 0.075, HEM - 0.01, 1, t, 0.012);
+      shape(hemGeo, HEM + 0.075, HEM - 0.01, 1, t, 0.02);
       ribbons.forEach((r) => {
         const p = r.geometry.attributes.position, s = r.userData.s;
         for (let i = 0; i <= SEG; i++) {
           const u = i / SEG, wave = Math.sin(t * 12 - u * 5 + s * 0.8);
           const back = Math.min(1, 0.12 + gust * 0.72);
-          const y = -u * 1.15 * (1 - back * 0.78) + wave * 0.09 * u * gust;
-          const z = -u * 1.15 * back * 0.85 - Math.sin(u * Math.PI) * 0.03;
+          const y = -u * 0.85 * (1 - back * 0.78) + wave * 0.09 * u * gust;
+          const z = -u * 0.85 * back * 0.85 - Math.sin(u * Math.PI) * 0.03;
           const x = s * u * 0.2 + Math.sin(t * 7 - u * 4 + s) * 0.06 * u * gust;
           for (let e = 0; e < 2; e++) p.setXYZ(i * 2 + e, x + (e - 0.5) * (0.14 + u * 0.06), y, z);
         }
         p.needsUpdate = true;
         r.geometry.computeVertexNormals();
       });
+      if (!lamp) return;
       lamp.rotation.z = Math.sin(t * 8) * 0.12 * (0.3 + gust);
       lamp.rotation.x = 0.35 * gust + Math.sin(t * 9.5) * 0.1 * gust;
     },

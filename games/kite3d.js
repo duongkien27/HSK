@@ -1,7 +1,7 @@
 /* Bắn chữ — thư sinh bắn cung hạ diều (Three.js/WebGL). Đề cho nghĩa tiếng Việt,
    bốn con diều mang chữ Hán bay lượn; chạm vào diều mang đúng chữ để bắn. */
 import * as T from '../assets/vendor/three-games.min.js';
-import { buildScholar } from './scholar.js';
+import { buildScholar, drawShadow, filmMat } from './scholar.js';
 import { Backdrop, loadScene } from './backdrop.js';
 import { Particles, canvasTexture, createShell, damp, lambert, makeHanziQuestion, brief, fitText, pick, rand, shuffled } from './shell.js';
 
@@ -139,7 +139,7 @@ class Valley {
     this.sun = new T.DirectionalLight(0xffd29a, 2.9);
     this.sun.position.set(-15, 10, 7); this.sun.target.position.set(0, 0, 0);
     scene.add(this.sun, this.sun.target);
-    this.back = new Backdrop(scene, 'hue', { water: { d: [0.815, 0.885], n: [0.83, 0.92] }, pivot: 0.1, strength: 0.7 });
+    this.back = new Backdrop(scene, 'hue', { water: { d: [0.79, 0.84], n: [0.84, 0.888] }, pivot: 0.1, strength: 0.7 });
     // Gò cỏ nằm sẵn trong phông, chỉ cần bóng đổ dưới chân cung thủ
     const tex = canvasTexture(128, 128, (c) => { const g = c.createRadialGradient(64, 64, 4, 64, 64, 62); g.addColorStop(0, 'rgba(28,22,6,.75)'); g.addColorStop(0.55, 'rgba(28,22,6,.38)'); g.addColorStop(1, 'rgba(28,22,6,0)'); c.fillStyle = g; c.fillRect(0, 0, 128, 128); });
     this.shade = new T.Mesh(new T.PlaneGeometry(3.4, 1.15), new T.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, depthTest: false }));
@@ -162,7 +162,7 @@ class Valley {
 /* ---------- Cung tên ---------- */
 const UP = new T.Vector3(0, 1, 0);
 function buildBow() {
-  const g = new T.Group(), wood = lambert(0x8f4a22), gold = lambert(0xf0b93a, { emissive: 0x3a2600 });
+  const g = new T.Group(), wood = filmMat({ color: 0x8f4a22 }), gold = filmMat({ color: 0xf0b93a, emissive: 0x3a2600 });
   // Cung phản khúc: cánh cong vào rồi vểnh ra ở hai đầu. Trục bắn là +z.
   const N = 26, H = 1.05;
   const pt = (u) => new T.Vector3(0, u * H, 0.12 - 0.42 * u * u + 0.3 * Math.pow(Math.abs(u), 6));
@@ -190,7 +190,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
   const cfg = DIFFS[diff] || DIFFS.normal;
   return createShell({
     theme: 'g3-kite', loadingText: 'Đang thả diều…', bestKey: 'hsk_kite_best_v1',
-    models: ['scholar'], ready: loadScene('hue'),
+    models: ['scholar', 'thusinh'], ready: loadScene('hue'),
     labels: { win: 'Thần tiễn!', lose: 'Hết tên rồi!', again: 'Bắn lại' }, speak, onExit, run,
   });
 
@@ -212,7 +212,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
 
     /* Thư sinh và cung */
     const hero = new T.Group(); scene.add(hero);
-    const scholar = buildScholar(assets.scholar, { quiver: true });
+    const scholar = buildScholar(assets.scholar, assets.thusinh, { quiver: true, rim: 0xffc98a, power: 0.8 });
     scholar.root.scale.setScalar(0.8); hero.add(scholar.root);
     const mixer = new T.AnimationMixer(scholar.root);
     const clip = (n) => mixer.clipAction(assets.scholar.animations.find((a) => a.name === n));
@@ -467,7 +467,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
         scene.updateMatrixWorld(true);
         scholar.point('UpperArmL', 'LowerArmL', stance); scholar.point('LowerArmL', 'FistL', stance);
         side.crossVectors(stance, UP).normalize();
-        dir.copy(stance).multiplyScalar(-0.75 * draw + 0.15).addScaledVector(side, 0.75).addScaledVector(UP, 0.12).normalize();
+        dir.copy(stance).multiplyScalar(-1.05 * draw + 0.15).addScaledVector(side, 0.42).addScaledVector(UP, 0.3).normalize();
         scholar.point('UpperArmR', 'LowerArmR', dir);
         scholar.boneAt('LowerArmR', hand); scholar.boneAt('FistL', v);
         nock.copy(v).addScaledVector(stance, -0.1 - 0.72 * draw).addScaledVector(UP, 0.02);
@@ -493,6 +493,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       camera.position.copy(camPos); camera.lookAt(look);
       if (shake > 0.01) { camera.position.x += rand(-1, 1) * shake * 0.35; camera.position.y += rand(-1, 1) * shake * 0.35; }
       renderer.render(scene, camera);
+      drawShadow(renderer, scene, camera, [hero, bow], valley.sun.position);
     };
   }
 }

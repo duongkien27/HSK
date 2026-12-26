@@ -25,7 +25,7 @@ export class Backdrop {
         void main(){ vec2 u = vU; float y = 1.0 - u.y;
           float k = smoothstep(band.x, band.x + 0.02, y) * (1.0 - smoothstep(band.y - 0.02, band.y, y)), d = clamp((y - band.x) / 0.4, 0.0, 1.0);
           float w = sin(y * mix(620.0, 150.0, sqrt(d)) - time * 2.1 + sin(u.x * 17.0 + time * 0.7) * 1.6) + 0.6 * sin(y * mix(410.0, 96.0, sqrt(d)) + time * 1.5 + u.x * 24.0);
-          u.x += w * k * amp * mix(0.0009, 0.0052, d); u.y += w * k * amp * mix(0.0004, 0.0022, d);
+          u.x += w * k * amp * mix(0.0005, 0.0021, d); u.y += w * k * amp * mix(0.0003, 0.0012, d);
           vec3 c = texture2D(map, u).rgb;
           c *= 1.0 + 0.10 * k * w * amp;
           gl_FragColor = vec4(c * on, 1.0);

@@ -127,7 +127,7 @@ class Gate {
   }
 }
 
-const MODELS = ['scholar', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'bush_large', 'flower_red'];
+const MODELS = ['scholar', 'thusinh', 'coin', 'tree_oak', 'tree_fat', 'tree_autumn', 'bush_large', 'flower_red'];
 
 /* ---------- Game ---------- */
 export function startRunner3D({ deck, pool, diff, speak, onExit }) {
@@ -150,7 +150,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
     const scene = new T.Scene();
     const camera = new T.PerspectiveCamera(55, 1, 0.1, 700);
     const trees = {};
-    Object.entries(assets).forEach(([k, g]) => { if (k !== 'scholar' && k !== 'coin') trees[k] = g.scene; });
+    Object.entries(assets).forEach(([k, g]) => { if (!['scholar', 'thusinh', 'coin'].includes(k)) trees[k] = g.scene; });
     const world = new World(scene, trees);
     const particles = new Particles(scene, 420, 0.0021);
 
@@ -161,7 +161,7 @@ export function startRunner3D({ deck, pool, diff, speak, onExit }) {
 
     /* Nhân vật */
     const hero = new T.Group();
-    const scholar = buildScholar(assets.scholar);
+    const scholar = buildScholar(assets.scholar, assets.thusinh);
     const body = scholar.root;
     body.scale.setScalar(0.7);
     body.rotation.y = Math.PI;
