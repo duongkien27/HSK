@@ -66,7 +66,7 @@
     if (i.t) forms.push(['<span class="hanzi">' + i.t + "</span>", "Phồn thể"]);
     host.innerHTML = '<nav class="gt-back"><a href="#">← Tất cả các chữ</a></nav>' +
       '<article class="gt-char">' +
-        '<div class="gt-draw" aria-hidden="true"><img src="assets/giai-tu/tranh/' + hex + ".svg?v=" + d.pic + '" alt=""><svg class="gt-arrow" viewBox="0 0 48 32"><path d="M2 11h26V2l18 14-18 14v-9H2z"/></svg>' + old + "</div>" +
+        '<div class="gt-draw" aria-hidden="true"><img src="assets/giai-tu/tranh/' + hex + ".svg?v=" + d.pic + '" alt=""><svg class="gt-arrow" width="44" height="29" viewBox="0 0 48 32"><path d="M2 11h26V2l18 14-18 14v-9H2z"/></svg>' + old + "</div>" +
         '<header><h1 class="gt-kai">' + i.c + '</h1><div class="gt-id"><p class="gt-py"><b>' + i.py + '</b><button type="button" class="gt-say" aria-label="Nghe đọc chữ ' + i.c + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5ZM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></p>' +
           '<p>Hán Việt: <b>' + esc(i.hv) + "</b></p><p>" + esc(i.vn) + '</p><small>Chữ ' + esc(d.kind.toLowerCase()) + "</small></div></header>" +
         '<p class="gt-hook">' + mix(d.hook) + "</p>" +
