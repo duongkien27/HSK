@@ -109,7 +109,7 @@ export function startTravel({ pool = [], level = 1, speak, onExit, openAll = fal
   let time = 0, prev = 0, raf = 0, dead = false, paused = false, run = 0; const timers = new Set();
   const later = (sec, fn) => { timers.add({ at: time + sec, fn }); };
   const wait = (sec) => { const id = run; return new Promise((ok) => later(sec, () => { if (id === run) ok(); })); };
-  const say = (t) => { if (!sfx.muted) { speak(t); sfx.duckFor(1.1); } }, hush = () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); };
+  const say = (t) => { if (!sfx.muted) { sfx.voice(t); speak(t); } }, hush = () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); };
   if (window.ResizeObserver) new ResizeObserver(() => root.style.setProperty('--ask', `${ask.offsetHeight}px`)).observe(ask); // cửa hàng nằm ngay dưới khung hội thoại
   const muteIcon = () => { $('[data-a=mute]').innerHTML = icon(sfx.muted ? MUTED : EAR); };
   const anim = (el, frames, opt) => el.animate(frames, { easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both', ...opt, duration: reduce ? 1 : opt.duration });
@@ -423,7 +423,7 @@ const { late, need } = city, s = saved; run++; timers.clear(); closePanel(); sfx
     run++; timers.clear(); closePanel(); hush(); sfx.stopMusic(); if (trip) { trip.box.remove(); trip = null; } nextCard = onPick = tap = solution = null; missed = []; keys = []; stage_ = ''; mod = null; if (cleanup) { cleanup(); cleanup = null; } bars(false); hideAsk(); setPad(''); home();
   }
   root.addEventListener('click', (e) => {
-    const s = e.target.closest('[data-say]'); if (s) { speak(s.dataset.say); if (s.closest('.chips')) sfx.duckFor(1); return; }
+    const s = e.target.closest('[data-say]'); if (s) { sfx.voice(s.dataset.say); speak(s.dataset.say); return; }
     const c = e.target.closest('[data-city]'); if (c) { visit(c.dataset.city); return; } const b = e.target.closest('button'); if (!b) return; const { a, t, v } = b.dataset;
     if (a === 'exit') exit(); else if (a === 'pause') setPause(true); else if (a === 'resume') setPause(false); else if (a === 'again') reset(); else if (a === 'retry') retry(); else if (a === 'next') { here = nextStop(); city = CITIES[here]; reset(); }
     else if (a === 'music') { sfx.toggleMusic(); b.textContent = `Nhạc nền: ${sfx.musicOn ? 'Bật' : 'Tắt'}`; } else if (a === 'mute') { if (sfx.toggleMute()) hush(); muteIcon(); b.blur(); }

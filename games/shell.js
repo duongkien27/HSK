@@ -304,7 +304,7 @@ export function createShell({ theme, loadingText, bestKey, models, ready, labels
     },
     // app (srs.js) nghe hai sự kiện này để ghi sổ từ hay sai và bài học hôm nay.
     answered(word, ok) { window.dispatchEvent(new CustomEvent('hsk:word', { detail: { key: word.key, ok } })); },
-    say(hanzi) { if (!sfx.muted) { speak(hanzi); sfx.duckFor(1.1); } },
+    say(hanzi) { if (!sfx.muted) { sfx.voice(hanzi); speak(hanzi); } },
     setLives(n) { $('.g3-lives').innerHTML = [0, 1, 2].map((i) => svg(HEART, i < n ? '' : 'off')).join(''); },
     setScore(v) {
       const el = $('.g3-score');

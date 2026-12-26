@@ -64,7 +64,7 @@ export class GameAudio {
     this.fx = c.createGain(); this.fx.gain.value = 0.75; this.fx.connect(this.master);
     this.music = c.createGain(); this.music.gain.value = this.musicOn ? 1 : 0;
     this.duck = c.createGain();
-    const level = c.createGain(); level.gain.value = 0.75;
+    const level = c.createGain(); level.gain.value = 0.34; // nhạc chỉ làm nền, giọng đọc phải nổi hơn
     this.music.connect(level).connect(this.duck).connect(this.master);
 
     // Vang nhẹ cho đàn và sáo.
@@ -258,6 +258,7 @@ export class GameAudio {
   stopMusic() { this.playing = false; }
   // Gọi mỗi khung hình; lên lịch trước 0,25s để nhạc không khựng khi máy giật.
   pump(until) {
+    if (this.ctx && this.ducked) { const t = this.ctx.currentTime, sp = window.speechSynthesis; if (t > this.quiet && !(sp && sp.speaking && t < this.quietMax)) this.setDuck(false); }
     if (!this.ctx || !this.playing) return;
     const horizon = until === undefined ? this.ctx.currentTime + 0.25 : until;
     if (until === undefined && this.nextAt < this.ctx.currentTime - 0.3) this.nextAt = this.ctx.currentTime + 0.05;
@@ -289,13 +290,16 @@ export class GameAudio {
       if (i % 4 === 2) this.block(t, i % 8 === 2 ? 940 : 760, 0.075, this.music);
     } else if (i === 0) this.drum(t, 0.12, this.music);
   }
-  // Hạ nhạc xuống khi đang đọc từ tiếng Trung để nghe rõ phát âm.
-  duckFor(sec, when) {
+  // Hạ nhạc suốt lúc máy đang đọc, đọc xong mới cho nhạc lên lại. Câu dài thì hạ lâu theo số chữ.
+  voice(text) {
     if (!this.ctx) return;
-    const t = when === undefined ? this.ctx.currentTime : when, g = this.duck.gain;
-    g.cancelScheduledValues(t);
-    g.setTargetAtTime(0.3, t, 0.06);
-    g.setTargetAtTime(1, t + sec, 0.25);
+    const t = this.ctx.currentTime, sec = 0.6 + String(text || '').length * 0.3;
+    this.quiet = t + sec * 0.8; this.quietMax = t + sec * 2 + 3; this.setDuck(true);
+  }
+  setDuck(on) {
+    if (this.ducked === on) return;
+    this.ducked = on; const t = this.ctx.currentTime, g = this.duck.gain;
+    g.cancelScheduledValues(t); g.setTargetAtTime(on ? 0.12 : 1, t, on ? 0.05 : 0.5);
   }
 
   toggleMute() {
