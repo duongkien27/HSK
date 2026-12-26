@@ -2281,6 +2281,7 @@ function openFlashcardModal() {
   showFlashcard();
 }
 function closeFlashcardModal(goOn = false) {
+  document.querySelectorAll('.fc-ghost').forEach(el => el.remove()); // vừa vuốt xong đã đóng
   document.getElementById('flashcardModal').classList.remove('show');
   unlockBodyScroll();
   const run = fcRun;
@@ -2442,7 +2443,9 @@ async function fcGoNext() {
    phần tử cha. Vì vậy nội dung dài ở mặt sau được cuộn bằng tay bên dưới. */
 
 /* Thẻ vừa vuốt bay đi là một BẢN SAO; thẻ mới vào chỗ ngay nên vuốt liền tay
-   không bị chạm trượt và không bao giờ có hai lượt chuyển thẻ chồng nhau. */
+   không bị chạm trượt và không bao giờ có hai lượt chuyển thẻ chồng nhau.
+   Thẻ cũ rời đi đủ chậm để kịp thấy mình vừa chọn gì, thẻ mới hiện dần từ phía sau. */
+const FC_FLY_MS = 680, FC_ENTER_MS = 480;
 function fcThrowGhost(stage, dir) {
   const r = stage.parentElement.getBoundingClientRect();
   const ghost = stage.cloneNode(true);
@@ -2452,11 +2455,21 @@ function fcThrowGhost(stage, dir) {
   ghost.classList.add('fc-ghost');
   Object.assign(ghost.style, { left: `${r.left + stage.offsetLeft - stage.parentElement.offsetLeft}px`,
     top: `${r.top + stage.offsetTop - stage.parentElement.offsetTop}px`, width: `${stage.offsetWidth}px` });
+  ghost.querySelector(dir > 0 ? '.fc-swipe-yes' : '.fc-swipe-no').style.opacity = 1; // búng nhanh thì nhãn mới hiện mờ
   document.body.appendChild(ghost);
   const from = ghost.style.transform || 'none';
   const done = () => ghost.remove();
-  ghost.animate([{ transform: from, opacity: 1 }, { transform: `translateX(${dir * 700}px) rotate(${dir * 26}deg)`, opacity: 0 }],
-    { duration: 260, easing: 'ease-out', fill: 'forwards' }).finished.then(done, done);
+  const away = dir * (window.innerWidth / 2 + r.width * 0.6);
+  ghost.animate([{ transform: from }, { transform: `translateX(${away}px) rotate(${dir * 20}deg)` }],
+    { duration: FC_FLY_MS, easing: 'cubic-bezier(.35,.45,.55,.95)', fill: 'forwards' }).finished.then(done, done);
+  ghost.animate([{ opacity: 1 }, { opacity: 1, offset: 0.6 }, { opacity: 0 }], { duration: FC_FLY_MS, fill: 'forwards' });
+}
+// Dùng scale và opacity, không đụng transform: người học vuốt tiếp giữa chừng thì thẻ vẫn theo tay.
+function fcEnter(stage) {
+  stage.getAnimations().forEach(a => { if (a.id === 'fcEnter') a.cancel(); });
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  stage.animate([{ opacity: 0, scale: still ? 1 : 0.92 }, { opacity: 1, scale: 1 }],
+    { id: 'fcEnter', duration: FC_ENTER_MS, delay: 90, easing: 'cubic-bezier(.3,.6,.3,1)', fill: 'backwards' });
 }
 
 function setupFlashcardSwipe() {
@@ -2552,6 +2565,7 @@ function setupFlashcardSwipe() {
     if (!flick && !far) { settle(); return; }
     fcThrowGhost(stage, dir);
     fcNext(dir > 0); // showFlashcard() đưa stage về giữa
+    fcEnter(stage);
   });
   stage.addEventListener('pointercancel', e => {
     if (!drag || e.pointerId !== drag.id) return;
