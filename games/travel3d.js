@@ -19,14 +19,17 @@ const RIDES = {
   train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', path: 'M72 412Q118 392 150 352T196 250T197 128' },
   plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', path: 'M72 412Q70 220 197 128' },
 };
-/* Tranh giới thiệu địa danh: tranh do web tự dựng, số liệu là kiến thức phổ thông */
+/* Giới thiệu địa danh, số liệu là kiến thức phổ thông */
 const SIGHTS = {
-  beijing: { cn: '北京', py: 'Běijīng', vn: 'Bắc Kinh', line: ['北京很大，人也很多。', 'Běijīng hěn dà, rén yě hěn duō.', 'Bắc Kinh rất lớn, người cũng rất đông.'], info: 'Thủ đô của Trung Quốc. Trong tranh là Thiên Đàn, khởi dựng năm 1420, nơi vua tế trời cầu được mùa.' },
+  beijing: { cn: '北京', py: 'Běijīng', vn: 'Bắc Kinh', line: ['北京很大，人也很多。', 'Běijīng hěn dà, rén yě hěn duō.', 'Bắc Kinh rất lớn, người cũng rất đông.'], info: 'Thủ đô của Trung Quốc. Trong ảnh là Thiên Đàn, khởi dựng năm 1420, nơi vua tế trời cầu được mùa.' },
   gugong: { cn: '故宫', py: 'Gùgōng', vn: 'Cố Cung', line: ['这是故宫，里面很大。', 'Zhè shì Gùgōng, lǐmiàn hěn dà.', 'Đây là Cố Cung, bên trong rất rộng.'], info: 'Còn gọi là Tử Cấm Thành, xây xong năm 1420. Có 24 đời vua nhà Minh và nhà Thanh từng sống ở đây.' },
   taihe: { cn: '太和殿', py: 'Tàihé Diàn', vn: 'Điện Thái Hòa', line: ['太和殿真漂亮！', 'Tàihé Diàn zhēn piàoliang!', 'Điện Thái Hòa đẹp thật!'], info: 'Điện lớn nhất Cố Cung, đứng trên ba tầng nền đá trắng. Đây là nơi vua lên ngôi và làm đại lễ.' },
   changcheng: { cn: '长城', py: 'Chángchéng', vn: 'Vạn Lý Trường Thành', line: ['明天我想去长城。', 'Míngtiān wǒ xiǎng qù Chángchéng.', 'Ngày mai tôi muốn đi Trường Thành.'], info: 'Nhìn thấy từ xa phía sau điện. Tính cả các đời, tường dài hơn 21.000 km. Người Trung Quốc có câu “Chưa đến Trường Thành chưa phải hảo hán”.' },
 };
-const picture = (k) => new URL(`../assets/games/travel/${k}.webp`, import.meta.url).href;
+/* Ảnh thật từ Wikimedia Commons, giấy phép cho dùng lại; bắt buộc ghi người chụp và giấy phép */
+const PHOTOS = {};
+const photo = (k, i) => new URL(`../assets/games/travel/${k}-${i + 1}.webp`, import.meta.url).href;
+const album = (k, vn) => `<div class="pics" tabindex="0" aria-label="Ảnh ${esc(vn)}, vuốt để xem tiếp">${PHOTOS[k].map(([by, lic, page, url], i) => `<figure><img src="${photo(k, i)}" alt="${esc(vn)}, ảnh ${i + 1}" width="960" height="640"><figcaption>${i + 1}/${PHOTOS[k].length} · Ảnh: <a href="${page}" target="_blank" rel="noopener">${esc(by)}</a>, <a href="${url}" target="_blank" rel="noopener">${lic}</a></figcaption></figure>`).join('')}</div><div class="dots">${PHOTOS[k].map((_, i) => `<button type="button" data-pic="${i}" aria-label="Ảnh ${i + 1}"${i ? '' : ' class="on"'}></button>`).join('')}</div>`;
 /* Câu do web tự viết, dùng từ HSK 1 cộng vài từ đi đường được dạy trước khi xuất phát. */
 const NEW = [['往前走', 'wǎng qián zǒu', 'đi thẳng'], ['往左走', 'wǎng zuǒ zǒu', 'rẽ trái'], ['往右走', 'wǎng yòu zǒu', 'rẽ phải'], ['故宫', 'Gùgōng', 'Cố Cung']];
 const TURN = {
@@ -85,7 +88,7 @@ const mapHtml = () => `<div class="tour-map"><h2>Du lịch Trung Quốc</h2>${ma
     <p class="tour-q">Từ Hà Nội đến Bắc Kinh, bạn đi bằng gì?</p>
     <div class="tour-ride">${Object.entries(RIDES).map(([k, q]) => `<button type="button" data-t="ride" data-ride="${k}"><svg viewBox="-20 -16 40 30">${k === 'train' ? TRAIN : PLANE}</svg><b>${q.name}</b><span>${q.label}</span></button>`).join('')}</div>
     <p class="tour-note">Bản thử mới có chặng Bắc Kinh, năm chặng sau chưa mở. <button type="button" data-a="exit">Thoát</button></p>`;
-const sightHtml = (k, next) => { const q = SIGHTS[k]; return `<div class="tour-sight"><div class="pic"><img src="${picture(k)}" alt="Tranh ${esc(q.vn)}" width="960" height="640"></div>
+const sightHtml = (k, next) => { const q = SIGHTS[k]; return `<div class="tour-sight"><div class="pic">${album(k, q.vn)}</div>
     <h2><b>${q.cn}</b><span>${esc(q.py)}<br>${esc(q.vn)}</span></h2>
     <button type="button" class="say" data-say="${q.line[0]}">${icon(EAR)}<span><b>${q.line[0]}</b><i>${esc(q.line[1])}</i><em>${esc(q.line[2])}</em></span></button>
     <p>${esc(q.info)}</p></div><div class="g3-row"><button type="button" class="g3-btn pri" data-t="next">${next}</button></div>`; };
@@ -221,7 +224,12 @@ export function startTravel3D({ pool = [], speak, onExit }) {
 
     /* ---------- Đi tàu hoặc máy bay, bản đồ chạy theo ---------- */
     let trip = null, nextPanel = null;
-    const card = (html, sayIt) => new Promise((ok) => { mode = 'card'; const el = sh.panel(html); el.classList.add('tour-panel'); if (sayIt) sh.later(0.5, () => { if (mode === 'card') sh.say(sayIt); }); nextPanel = () => { nextPanel = null; sh.closePanel(); if (window.speechSynthesis) window.speechSynthesis.cancel(); mode = 'busy'; ok(); }; });
+    const card = (html, sayIt) => new Promise((ok) => { mode = 'card'; const el = sh.panel(html); el.classList.add('tour-panel'); slides(el); if (sayIt) sh.later(0.5, () => { if (mode === 'card') sh.say(sayIt); }); nextPanel = () => { nextPanel = null; sh.closePanel(); if (window.speechSynthesis) window.speechSynthesis.cancel(); mode = 'busy'; ok(); }; });
+    function slides(el) {
+      const box = el.querySelector('.pics'); if (!box) return; const dots = [...el.querySelectorAll('[data-pic]')];
+      box.addEventListener('scroll', () => { const n = Math.round(box.scrollLeft / box.clientWidth); dots.forEach((d, i) => d.classList.toggle('on', i === n)); }, { passive: true });
+      dots.forEach((d, i) => d.addEventListener('click', () => box.scrollTo({ left: i * box.clientWidth, behavior: reduce ? 'auto' : 'smooth' })));
+    }
     const sight = (k, next) => card(sightHtml(k, next), SIGHTS[k].line[0]);
     function ride(kind) {
       const q = RIDES[kind]; mode = 'trip'; const box = document.createElement('div'); box.className = 'tour-trip';
