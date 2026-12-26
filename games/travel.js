@@ -61,6 +61,16 @@ const CITIES = {
     late: { river: 16 * 60 + 10, cave: 16 * 60 + 40, song: 17 * 60 + 5 }, need: { river: 250, cave: 160, song: 100 },
     won: 'Kịp chuyến tàu đêm!', goal: 'Lên tàu đúng giờ', extra: 'Lái bè không mắc cạn lần nào', card: ['我们在桂林', 'Wǒmen zài Guìlín  Hai đứa mình ở Quế Lâm', 'guilin', 'buu-thiep-que-lam'],
   },
+  shanghai: {
+    key: 'hsk_travel_shanghai_best_v1', file: './travel-shanghai.js', close: 20 * 60 + 30, low: 20, from: 'Quế Lâm', mate: '小雨 đố bạn từ vựng, đúng một từ',
+    intro: (t) => `Cùng <b lang="zh">小雨</b> đi tàu điện ngầm, gọi đặt vé thuyền, thắp đèn bên sông Hoàng Phố rồi kịp chuyến tàu ${t}. Đi bằng gì?`,
+    rides: {
+      train: { cn: '坐高铁去上海。', py: 'Zuò gāotiě qù Shànghǎi.', vn: 'Đi tàu cao tốc đến Thượng Hải.', name: '高铁', label: 'Tàu cao tốc', cost: 150, at: 15 * 60 + 40, path: 'M150 338Q206 340 230 304T268 262' },
+      plane: { cn: '坐飞机去上海。', py: 'Zuò fēijī qù Shànghǎi.', vn: 'Đi máy bay đến Thượng Hải.', name: '飞机', label: 'Máy bay', cost: 230, at: 15 * 60, path: 'M150 338Q188 246 268 262' },
+    },
+    late: { metro: 16 * 60 + 25, call: 17 * 60 + 5, show: 17 * 60 + 30 }, need: { metro: 220, call: 180, show: 170 },
+    won: 'Kịp chuyến tàu đêm!', goal: 'Lên tàu đúng giờ', extra: 'Xuống đúng ga ngay lần đầu', card: ['我们在上海', 'Wǒmen zài Shànghǎi  Hai đứa ở Thượng Hải', 'shanghai', 'buu-thiep-thuong-hai'],
+  },
 };
 const IDS = ['beijing', 'xian', 'chengdu', 'guilin', 'shanghai', 'haerbin'];
 /* Giới thiệu địa danh, số liệu là kiến thức phổ thông */

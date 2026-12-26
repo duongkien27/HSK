@@ -572,3 +572,49 @@
 @media (max-height: 480px) and (min-aspect-ratio: 19/20) {
   .g3-tour .pad:is(.song, .torch) { max-width: none; } .g3-tour .caught b { white-space: nowrap; } .g3-tour .torch button { white-space: nowrap; padding: 0 12px; font-size: 14.5px; }
 }
+/* Thượng Hải: tàu điện ngầm, bàn phím điện thoại, đèn các tòa tháp */
+.g3-tour .plate.metro { isolation: isolate; background: #0c1118; }
+.g3-tour .plate.metro img { position: relative; z-index: 2; }
+.g3-tour .plate .out { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.g3-tour .leaf { position: absolute; inset: 0; z-index: 1; background-size: 100% 100%; will-change: transform; }
+.g3-tour .leaf.l { clip-path: inset(0 50% 0 0); } .g3-tour .leaf.r { clip-path: inset(0 0 0 50%); }
+.g3-tour .pad.ride { display: grid; gap: 12px; }
+.g3-tour .pad.ride button { pointer-events: auto; }
+.g3-tour .pad .gold:disabled { background: #6d5a45; color: #d8c8b0; }
+.g3-tour ol.line { display: flex; margin: 0; padding: 12px 6px 10px; list-style: none; border-radius: 16px; background: rgba(20, 12, 8, .84); }
+.g3-tour ol.line li { position: relative; flex: 1; min-width: 0; padding: 22px 2px 0; text-align: center; color: #fff3d8; }
+.g3-tour ol.line b { display: block; font: 600 13px/1.25 var(--han); }
+.g3-tour ol.line li::before { content: ''; position: absolute; left: -50%; right: 50%; top: 7px; height: 4px; background: var(--c); }
+.g3-tour ol.line li:first-child::before { display: none; }
+.g3-tour ol.line li::after { content: ''; position: absolute; left: 50%; top: 2px; width: 14px; height: 14px; margin-left: -7px; box-sizing: border-box; border: 3px solid var(--c); border-radius: 50%; background: #1a100a; }
+.g3-tour ol.line .past { opacity: .62; } .g3-tour ol.line .past::after { background: var(--c); }
+.g3-tour ol.line .now b { color: #ffd36b; } .g3-tour ol.line .now::after { background: #ffd36b; border-color: #ffd36b; box-shadow: 0 0 0 4px rgba(255, 211, 107, .3); }
+.g3-tour .pad.phone { width: min(330px, 100% - 28px); box-sizing: border-box; padding: 12px; border-radius: 24px; background: rgba(20, 12, 8, .88); pointer-events: auto; }
+.g3-tour .phone output { display: block; min-height: 44px; margin-bottom: 8px; font: 600 28px/44px Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; letter-spacing: .06em; text-align: center; color: #fff7e8; }
+.g3-tour .phone output em { font: 500 15px/44px Inter, system-ui, sans-serif; letter-spacing: 0; color: #cdb99c; }
+.g3-tour .keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.g3-tour .keys button { min-height: 54px; border: 0; border-radius: 16px; background: #4b3527; color: #fff7e8; font: 600 24px/1 Inter, system-ui, sans-serif; }
+.g3-tour .keys button:active { background: #6b4c37; }
+.g3-tour .keys .ok { background: #2f9e5b; font-size: 17px; font-weight: 700; } .g3-tour .keys button:disabled { opacity: .45; }
+.g3-tour .glow { position: absolute; inset: 0; background: var(--c); mask-size: 100% 100%; -webkit-mask-size: 100% 100%; opacity: 0; transition: opacity .5s; pointer-events: none; }
+.g3-tour .glow::after { content: ''; position: absolute; inset: 0; background: rgba(255, 255, 255, .08); }
+.g3-tour .glow.on { opacity: 1; }
+.g3-tour .spot.tower { border-radius: 12px; } .g3-tour .spot.tower::before, .g3-tour .spot.tower em { display: none; }
+.g3-tour .pad.lights { display: grid; gap: 10px; }
+.g3-tour .paint { display: flex; align-items: center; justify-content: center; gap: 9px; padding: 10px; border-radius: 99px; background: rgba(12, 10, 24, .8); pointer-events: auto; }
+.g3-tour .paint [data-c] { flex: 0 0 44px; height: 44px; border: 3px solid transparent; border-radius: 50%; background: var(--c); background-clip: padding-box; }
+.g3-tour .paint [aria-pressed=true] { border-color: #fff; box-shadow: 0 0 18px var(--c); }
+.g3-tour .paint .gold { min-height: 46px; padding: 0 20px; }
+@media (max-width: 380px) { .g3-tour .paint { gap: 6px; padding: 8px; } .g3-tour .paint [data-c] { flex-basis: 40px; height: 40px; } .g3-tour .paint .gold { padding: 0 15px; } }
+@media (max-height: 700px) and (max-aspect-ratio: 19/20) { .g3-tour .keys button { min-height: 46px; } }
+.g3-tour .ask:has(+ .pad:is(.ride, .lights)):not(.yes) { max-height: calc(34vh - 8px); }
+.g3-tour.tall .ask:has(+ .pad:is(.ride, .lights)):not(.yes) { max-height: calc(38vh - 66px); }
+@media (max-height: 480px) and (min-aspect-ratio: 19/20) {
+  .g3-tour .pad.ride { left: 0; right: 0; bottom: 8px; width: min(560px, 100% - 130px); max-width: none; gap: 6px; grid-template-columns: 1fr auto; align-items: center; }
+  .g3-tour .pad.ride > .gold:only-child { grid-column: 1 / -1; justify-self: center; min-width: 200px; } .g3-tour .pad.ride .gold { padding: 0 18px; }
+  .g3-tour ol.line { padding: 7px 4px 6px; } .g3-tour ol.line li { padding-top: 19px; } .g3-tour ol.line b { font-size: 12px; }
+  .g3-tour .pad.phone, .g3-tour:not(.tall) .pad.phone { left: auto; right: 12px; top: 56px; bottom: 8px; width: 270px; max-width: none; padding: 8px; display: flex; flex-direction: column; }
+  .g3-tour .phone output, .g3-tour .phone output em { min-height: 34px; line-height: 34px; margin-bottom: 4px; } .g3-tour .phone output { font-size: 22px; }
+  .g3-tour .keys { flex: 1; gap: 6px; } .g3-tour .keys button { min-height: 0; border-radius: 12px; }
+  .g3-tour .pad.lights { left: 0; right: 0; bottom: 6px; width: max-content; max-width: none; } .g3-tour .lights .tipline { display: none; } .g3-tour .paint { padding: 6px 10px; }
+}
