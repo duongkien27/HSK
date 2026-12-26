@@ -4,14 +4,29 @@ import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
 import { at, ball, box, cyl } from './vietnam.js';
 import { FONT, clouds, gate, ginkgo, greatWall, ground, hall, huabiao, hutong, kit, materials, prop, shop, sky } from './china.js';
+import { rides } from './ride3d.js';
 import { Particles, createShell, damp, esc, lambert, pick, rand, shuffled } from './shell.js';
 
 const PI = Math.PI, S = 26, WAY = 4.8;
 const PASS_KEY = 'hsk_travel_v1';
+// Vị trí trên bản đồ tính theo kinh độ, vĩ độ thật; i là thứ tự hình vẽ
 const STOPS = [
-  ['北京', 'Běijīng', 'Bắc Kinh', 'Cố Cung'], ['西安', "Xī'ān", 'Tây An', 'Tường thành'], ['成都', 'Chéngdū', 'Thành Đô', 'Gấu trúc'],
-  ['上海', 'Shànghǎi', 'Thượng Hải', 'Bến Thượng Hải'], ['桂林', 'Guìlín', 'Quế Lâm', 'Sông Li'], ['哈尔滨', "Hā'ěrbīn", 'Cáp Nhĩ Tân', 'Lâu đài băng'],
+  { cn: '北京', vn: 'Bắc Kinh', at: [197, 128] }, { cn: '西安', vn: 'Tây An', at: [110, 208] }, { cn: '成都', vn: 'Thành Đô', at: [46, 272] },
+  { cn: '桂林', vn: 'Quế Lâm', at: [150, 338] }, { cn: '上海', vn: 'Thượng Hải', at: [268, 262] }, { cn: '哈尔滨', vn: 'Cáp Nhĩ Tân', at: [308, 48] },
 ];
+const HOME = [72, 412];
+const RIDES = {
+  train: { cn: '坐火车去北京。', py: 'Zuò huǒchē qù Běijīng.', vn: 'Đi tàu hỏa đến Bắc Kinh.', name: '火车', label: 'Tàu hỏa', path: 'M72 412Q118 392 150 352T196 250T197 128' },
+  plane: { cn: '坐飞机去北京。', py: 'Zuò fēijī qù Běijīng.', vn: 'Đi máy bay đến Bắc Kinh.', name: '飞机', label: 'Máy bay', path: 'M72 412Q70 220 197 128' },
+};
+/* Tranh giới thiệu địa danh: tranh do web tự dựng, số liệu là kiến thức phổ thông */
+const SIGHTS = {
+  beijing: { cn: '北京', py: 'Běijīng', vn: 'Bắc Kinh', line: ['北京很大，人也很多。', 'Běijīng hěn dà, rén yě hěn duō.', 'Bắc Kinh rất lớn, người cũng rất đông.'], info: 'Thủ đô của Trung Quốc. Trong tranh là Thiên Đàn, khởi dựng năm 1420, nơi vua tế trời cầu được mùa.' },
+  gugong: { cn: '故宫', py: 'Gùgōng', vn: 'Cố Cung', line: ['这是故宫，里面很大。', 'Zhè shì Gùgōng, lǐmiàn hěn dà.', 'Đây là Cố Cung, bên trong rất rộng.'], info: 'Còn gọi là Tử Cấm Thành, xây xong năm 1420. Có 24 đời vua nhà Minh và nhà Thanh từng sống ở đây.' },
+  taihe: { cn: '太和殿', py: 'Tàihé Diàn', vn: 'Điện Thái Hòa', line: ['太和殿真漂亮！', 'Tàihé Diàn zhēn piàoliang!', 'Điện Thái Hòa đẹp thật!'], info: 'Điện lớn nhất Cố Cung, đứng trên ba tầng nền đá trắng. Đây là nơi vua lên ngôi và làm đại lễ.' },
+  changcheng: { cn: '长城', py: 'Chángchéng', vn: 'Vạn Lý Trường Thành', line: ['明天我想去长城。', 'Míngtiān wǒ xiǎng qù Chángchéng.', 'Ngày mai tôi muốn đi Trường Thành.'], info: 'Nhìn thấy từ xa phía sau điện. Tính cả các đời, tường dài hơn 21.000 km. Người Trung Quốc có câu “Chưa đến Trường Thành chưa phải hảo hán”.' },
+};
+const picture = (k) => new URL(`../assets/games/travel/${k}.webp`, import.meta.url).href;
 /* Câu do web tự viết, dùng từ HSK 1 cộng vài từ đi đường được dạy trước khi xuất phát. */
 const NEW = [['往前走', 'wǎng qián zǒu', 'đi thẳng'], ['往左走', 'wǎng zuǒ zǒu', 'rẽ trái'], ['往右走', 'wǎng yòu zǒu', 'rẽ phải'], ['故宫', 'Gùgōng', 'Cố Cung']];
 const TURN = {
@@ -47,27 +62,36 @@ const EAR = 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0
 
 const readPass = () => { try { return JSON.parse(localStorage.getItem(PASS_KEY)) || {}; } catch (e) { return {}; } };
 
-/* Bản đồ hành trình vẽ cách điệu: chỉ có đường đi và danh thắng, không vẽ đường biên giới. */
-function mapHtml() {
-  const pass = readPass(), spot = [[250, 62], [112, 128], [70, 232], [262, 214], [150, 318], [290, 356]];
+/* Bản đồ hành trình vẽ cách điệu: chỉ có đường đi và danh thắng, không vẽ đường biên giới.
+   ride: đang đi thì chỉ hiện chặng Hà Nội, Bắc Kinh và con tàu chạy dọc đường. */
+const TRAIN = '<path d="M-15 6V-3q0-5 5-5H4Q12-8 16 2q1 4-3 4z"/><path d="M-10-4H-5V0h-5zM-2-4H3V0h-5zM7-4q3 1 5 4H7z" class="w"/><path d="M-15 9.500h30" class="r"/>';
+const PLANE = '<path d="M17 0q-2-3-7-3H4L-4-13h-4l4 10h-7l-4-5h-3l2 8-2 8h3l4-5h7l-4 10h4L4 3h6q5 0 7-3z"/>';
+function mapSvg(ride) {
+  const pass = readPass();
   const art = [
     '<path d="M-22 10h44M-18 10V0h36v10M-24 0h48l-6-7h-36zM-15-7v-6h30v6M-21-13h42l-7-8h-28z"/>', '<path d="M-24 10V-6h6v-4h6v4h6v-4h12v4h6v-4h6v4h6v16zM-5 10V2a5 5 0 0 1 10 0v8"/>',
-    '<circle cx="0" cy="-4" r="14"/><circle cx="-11" cy="-16" r="5"/><circle cx="11" cy="-16" r="5"/><path d="M-7-6l3 4M7-6l-3 4M-3 4h6"/>', '<path d="M0 10V-24M-5-2a5 5 0 1 0 10 0a5 5 0 1 0-10 0M-6 10L0-2l6 12M-24 10v-12h9v12M14 10v-18h9v18"/>',
-    '<path d="M-26 10c2-20 6-28 10-28s8 10 9 28M-8 10c2-26 7-34 12-34s9 14 11 34M12 10c2-14 5-18 8-18s5 8 6 18"/>', '<path d="M-20 10V-4l6-8 6 8v14M8 10V-4l6-8 6 8v14M-8 10v-20l8-12 8 12v20zM-22 10h44"/>',
+    '<circle cx="0" cy="-4" r="14"/><circle cx="-11" cy="-16" r="5"/><circle cx="11" cy="-16" r="5"/><path d="M-7-6l3 4M7-6l-3 4M-3 4h6"/>', '<path d="M-26 10c2-20 6-28 10-28s8 10 9 28M-8 10c2-26 7-34 12-34s9 14 11 34M12 10c2-14 5-18 8-18s5 8 6 18"/>',
+    '<path d="M0 10V-24M-5-2a5 5 0 1 0 10 0a5 5 0 1 0-10 0M-6 10L0-2l6 12M-24 10v-12h9v12M14 10v-18h9v18"/>', '<path d="M-20 10V-4l6-8 6 8v14M8 10V-4l6-8 6 8v14M-8 10v-20l8-12 8 12v20zM-22 10h44"/>',
   ];
-  return `<div class="tour-map"><h2>Du lịch Trung Quốc</h2><p>Mỗi thành phố một chặng ngắn, xong thì được đóng dấu hộ chiếu.</p>
-    <svg viewBox="0 0 360 436" role="img" aria-label="Hành trình sáu thành phố">
-      <g class="hill"><path d="M0 170q40-46 84-10t92-14 96 8 88-20V436H0z"/><path d="M0 290q60-40 120-6t130-10 110-6V436H0z"/></g>
-      <g class="cl"><path d="M20 62q4-16 20-12 8-14 24-4 16-2 14 14 0 6-8 6H28q-8 0-8-4z"/><path d="M286 146q4-14 18-10 8-12 20-4 14 0 12 12 0 6-8 6h-34q-8 0-8-4z"/></g>
-      <path class="route" d="M${spot.map((p) => p.join(' ')).join('L')}"/>
-      ${STOPS.map(([cn, , vn], i) => `<g class="${i ? 'lock' : 'open'}" transform="translate(${spot[i]})"><circle r="33"/><g class="art" transform="translate(0 5) scale(.82)">${art[i]}</g><text y="50" class="cn">${cn}</text><text y="66">${vn}</text>${pass.beijing && !i ? '<g class="seal" transform="translate(27 -24) rotate(14)"><rect x="-13" y="-13" width="26" height="26" rx="5"/><text y="6">到</text></g>' : ''}</g>`).join('')}
-    </svg></div>
-    <div class="g3-row"><button type="button" class="g3-btn" data-a="exit">Thoát</button><button type="button" class="g3-btn pri" data-t="learn">Đi Bắc Kinh</button></div>
-    <p class="tour-note">Bản thử mới có chặng Bắc Kinh, năm chặng sau chưa mở.</p>`;
+  return `<svg viewBox="0 0 360 470" role="img" aria-label="${ride ? 'Đường từ Hà Nội đến Bắc Kinh' : 'Hành trình sáu thành phố'}">
+    <g class="hill"><path d="M-600 190H0q40-46 84-10t92-14 96 8 88-20H960V900H-600z"/><path d="M-600 330H0q60-40 120-6t130-10 110-6H960V900H-600z"/></g>
+    <g class="cl"><path d="M20 62q4-16 20-12 8-14 24-4 16-2 14 14 0 6-8 6H28q-8 0-8-4z"/><path d="M286 156q4-14 18-10 8-12 20-4 14 0 12 12 0 6-8 6h-34q-8 0-8-4z"/></g>
+    ${ride ? `<path class="route" d="${RIDES[ride].path}"/><path class="gone" d="${RIDES[ride].path}"/>` : `<path class="route" d="M${[HOME, ...STOPS.map((p) => p.at)].map((p) => p.join(' ')).join('L')}"/>`}
+    <g class="home" transform="translate(${HOME})"><circle r="11"/><circle r="4"/><text y="30">Hà Nội</text></g>
+    ${STOPS.map(({ cn, vn, at: a }, i) => ride && i ? '' : `<g class="${i ? 'lock' : 'open'}" transform="translate(${a})"><circle r="31"/><g class="art" transform="translate(0 5) scale(.78)">${art[i]}</g><text y="48" class="cn">${cn}</text><text y="64">${vn}</text>${pass.beijing && !i && !ride ? '<g class="seal" transform="translate(27 -24) rotate(14)"><rect x="-13" y="-13" width="26" height="26" rx="5"/><text y="6">到</text></g>' : ''}</g>`).join('')}
+    ${ride ? `<g class="mover"><circle r="21"/><g>${ride === 'train' ? TRAIN : PLANE}</g></g>` : ''}</svg>`;
 }
+const mapHtml = () => `<div class="tour-map"><h2>Du lịch Trung Quốc</h2>${mapSvg()}</div>
+    <p class="tour-q">Từ Hà Nội đến Bắc Kinh, bạn đi bằng gì?</p>
+    <div class="tour-ride">${Object.entries(RIDES).map(([k, q]) => `<button type="button" data-t="ride" data-ride="${k}"><svg viewBox="-20 -16 40 30">${k === 'train' ? TRAIN : PLANE}</svg><b>${q.name}</b><span>${q.label}</span></button>`).join('')}</div>
+    <p class="tour-note">Bản thử mới có chặng Bắc Kinh, năm chặng sau chưa mở. <button type="button" data-a="exit">Thoát</button></p>`;
+const sightHtml = (k, next) => { const q = SIGHTS[k]; return `<div class="tour-sight"><div class="pic"><img src="${picture(k)}" alt="Tranh ${esc(q.vn)}" width="960" height="640"></div>
+    <h2><b>${q.cn}</b><span>${esc(q.py)}<br>${esc(q.vn)}</span></h2>
+    <button type="button" class="say" data-say="${q.line[0]}">${icon(EAR)}<span><b>${q.line[0]}</b><i>${esc(q.line[1])}</i><em>${esc(q.line[2])}</em></span></button>
+    <p>${esc(q.info)}</p></div><div class="g3-row"><button type="button" class="g3-btn pri" data-t="next">${next}</button></div>`; };
 const learnHtml = () => `<h2>Trước khi lên đường</h2><p>Bốn cụm từ sẽ nghe trên phố. Bấm để nghe thử.</p>
   <div class="tour-words">${NEW.map(([c, p, v]) => `<button type="button" data-say="${c}"><b>${c}</b><i>${esc(p)}</i><span>${v}</span>${icon(EAR)}</button>`).join('')}</div>
-  <div class="g3-row"><button type="button" class="g3-btn pri" data-t="go">Xuất phát</button></div>`;
+  <div class="g3-row"><button type="button" class="g3-btn pri" data-t="next">Xuất phát</button></div>`;
 
 /* Người bản xứ: cùng thân với thư sinh, đổi màu áo và thêm mũ */
 function buildPerson(gltf, { shirt, pants, hat, apron }) {
@@ -195,6 +219,27 @@ export function startTravel3D({ pool = [], speak, onExit }) {
       }; });
     }
 
+    /* ---------- Đi tàu hoặc máy bay, bản đồ chạy theo ---------- */
+    let trip = null, nextPanel = null;
+    const card = (html, sayIt) => new Promise((ok) => { mode = 'card'; const el = sh.panel(html); el.classList.add('tour-panel'); if (sayIt) sh.later(0.5, () => { if (mode === 'card') sh.say(sayIt); }); nextPanel = () => { nextPanel = null; sh.closePanel(); if (window.speechSynthesis) window.speechSynthesis.cancel(); mode = 'busy'; ok(); }; });
+    const sight = (k, next) => card(sightHtml(k, next), SIGHTS[k].line[0]);
+    function ride(kind) {
+      const q = RIDES[kind]; mode = 'trip'; const box = document.createElement('div'); box.className = 'tour-trip';
+      box.innerHTML = `<div class="map">${mapSvg(kind)}</div><div class="cap"><button type="button" class="ear" data-say="${q.cn}" aria-label="Nghe lại">${icon(EAR)}</button><div><b>${q.cn}</b><i>${esc(q.py)}</i><span>${esc(q.vn)}</span></div></div><button type="button" class="skip" data-t="skip">Bỏ qua</button>`;
+      root.append(box); sh.later(0.6, () => sh.say(q.cn)); sfx.play('go');
+      return new Promise((ok) => { trip = { kind, t: 0, box, ok, scene: rides(kind, reduce), path: box.querySelector('.route'), gone: box.querySelector('.gone'), mover: box.querySelector('.mover'), len: 0 }; trip.len = trip.path.getTotalLength(); trip.gone.style.strokeDasharray = trip.len; });
+    }
+    function endTrip() { if (!trip) return; const { box, ok, scene: q } = trip; trip = null; box.remove(); q.dispose(); cam.snap = true; ok(); }
+    function drive(dt) {
+      const q = trip, LONG = 9; q.t += dt; const u = Math.min(1, Math.max(0, (q.t - 0.6) / (LONG - 1.4))), k = u * u * (3 - 2 * u), a = q.path.getPointAtLength(q.len * k), b = q.path.getPointAtLength(Math.min(q.len, q.len * k + 2));
+      q.gone.style.strokeDashoffset = q.len * (1 - k); q.mover.setAttribute('transform', `translate(${a.x} ${a.y})`); if (q.kind === 'plane') { const w = k < 0.995 ? Math.atan2(b.y - a.y, b.x - a.x) * 180 / PI : -36; q.mover.lastElementChild.setAttribute('transform', `rotate(${w})`); }
+      q.scene.update(dt, q.t, Math.min(1, q.t / 1.6) * (q.kind === 'train' ? Math.min(1, Math.max(0.12, (LONG - q.t) / 1.6)) : 1), camera, portrait); if (q.t > (q.hiss || 0)) { q.hiss = q.t + (q.kind === 'train' ? 0.42 : 0.9); sfx.play(q.kind === 'train' ? 'step' : 'float', { v: 0.4 }); }
+      renderer.render(q.scene.scene, camera); if (q.t >= LONG) endTrip();
+    }
+    async function travel(kind) {
+      sh.closePanel(); sfx.startMusic(); await ride(kind); await sight('beijing', 'Xuống phố'); await card(learnHtml()); $('.g3-hud').hidden = false; sfx.play('go'); journey();
+    }
+
     /* ---------- Hành trình ---------- */
     async function journey() {
       const f = flip, X = f * S, p = hero.root.position;
@@ -231,8 +276,9 @@ export function startTravel3D({ pool = [], speak, onExit }) {
         await answer((v) => v === q.n, q.word, () => { given = []; draw(); }); tap = null; setPad(''); await wait(1.4); hideAsk();
       }
       // 4. Trò chuyện với bác bảo vệ trước cổng
-      cam.shot = null; await go(X, sz); await go(X, -46.6); await go(X - 0.5, -47.6, 6); guard.root.rotation.y = Math.atan2(-3.2, 2.4); face(X + 2.7, -50); sfx.play('gong'); sh.place('故宫', 'Gùgōng', 'Cố Cung', 3000);
+      cam.shot = null; await go(X, sz); await go(X, -46.6); await go(X - 0.5, -47.6, 6); guard.root.rotation.y = Math.atan2(-3.2, 2.4); face(X + 2.7, -50); sfx.play('gong');
       frameShot(X + (portrait ? 0.6 : -2.4), portrait ? 4.2 : 3.4, portrait ? -36.4 : -37.4, X + (portrait ? 1.1 : 0.9), portrait ? 1.6 : 2.1, -52);
+      await wait(1.1); await sight('gugong', 'Đến gặp bác bảo vệ');
       for (const q of shuffled(TALK).slice(0, 2)) {
         await wait(0.7); showAsk('Trả lời bác bảo vệ', [q.cn, q.py, q.vn]); let made = []; let mix; do mix = shuffled(q.a.map((_, i) => i)); while (mix.every((v, i) => v === i));
         const draw = () => { pad.querySelector('.slot').innerHTML = made.map((i) => `<button type="button" data-out="${i}">${q.a[i]}</button>`).join('') || '<em>Chạm từ để ghép câu trả lời</em>'; pad.querySelectorAll('[data-in]').forEach((b) => { b.disabled = made.includes(+b.dataset.in); }); };
@@ -243,14 +289,13 @@ export function startTravel3D({ pool = [], speak, onExit }) {
       }
       // 5. Chụp ảnh trong sân điện Thái Hòa
       cam.shot = null; showAsk('Bác bảo vệ', ['请进！', 'Qǐng jìn!', 'Mời vào!'], { open: true }); await go(X, -49, 6); hideAsk(); await go(X, -68.5); face(X, -80);
-      sh.place('太和殿', 'Tàihé Diàn', 'Điện Thái Hòa', 3000);
       frameShot(X, portrait ? 3.7 : 4.1, portrait ? -64.4 : -67.6, X, portrait ? 2.3 : 2.7, -80); await go(X - (portrait ? 0 : 6), portrait ? -61 : -70, 9); face(X, -78);
-      hero.root.visible = !portrait;
+      hero.root.visible = !portrait; await sight('taihe', 'Chụp ảnh thôi');
       for (const w of shuffled(Object.keys(SNAP)).slice(0, 3)) {
         await wait(0.5); frame.classList.add('show'); showAsk('Chụp ảnh theo lời bạn', SNAP[w]); setPad('<p>Chạm vào thứ vừa nghe thấy</p>', 'tip'); targets = Object.entries(props).map(([v, o]) => ({ root: o.root, v, item: o }));
         await answer((v) => v === w, w); targets = []; setPad(''); props[w].bump = 1; sfx.play('door'); sh.flash('#fff'); await wait(1.7); hideAsk();
       }
-      frame.classList.remove('show'); hero.root.visible = true;
+      frame.classList.remove('show'); hero.root.visible = true; await sight('changcheng', 'Nhận bưu thiếp');
       // Ảnh lưu niệm
       p.set(X + 3.4, 0, -70); face(X + 0.6, -58); hero.root.rotation.y = yaw; vendor.root.visible = false; frameShot(X, 2.6, -60, X, 6.2, -100); cam.snap = true; cheering = 1; hero.cheer(1);
       Object.values(props).forEach((o) => { o.bump = 0; }); await wait(0.9); sfx.play('win'); sh.flash('#fff'); mode = 'end'; const url = postcard(); await wait(0.5); finish(url);
@@ -294,7 +339,7 @@ export function startTravel3D({ pool = [], speak, onExit }) {
     root.addEventListener('click', (e) => {
       const b = e.target.closest('[data-t],[data-v],[data-n],[data-in],[data-out]'); if (!b) return;
       const t = b.dataset.t;
-      if (t === 'learn') { sh.closePanel(); sh.panel(learnHtml()); } else if (t === 'go') { sh.closePanel(); $('.g3-hud').hidden = false; mode = 'busy'; sfx.play('go'); sfx.startMusic(); journey(); }
+      if (t === 'ride') travel(b.dataset.ride); else if (t === 'next') { if (nextPanel) nextPanel(); } else if (t === 'skip') endTrip();
       else if (t === 'hear') hear(); else if (t === 'peek') reveal();
       else if (b.dataset.v && onPick) onPick(b.dataset.v); else if (tap) tap(b);
     });
@@ -317,15 +362,16 @@ export function startTravel3D({ pool = [], speak, onExit }) {
     sh.canPause = () => mode === 'ask' || mode === 'busy';
 
     sh.reset = () => {
-      buildTown(); mode = 'map'; score = combo = maxCombo = done = first = 0; missed = []; onPick = null; tap = null; targets = []; walk = null; cheering = 0; hero.cheer(0); setMoving(false); frame.classList.remove('show');
+      buildTown(); if (trip) { trip.box.remove(); trip.scene.dispose(); trip = null; } nextPanel = null; mode = 'map'; score = combo = maxCombo = done = first = 0; missed = []; onPick = null; tap = null; targets = []; walk = null; cheering = 0; hero.cheer(0); setMoving(false); frame.classList.remove('show');
       hideAsk(); setPad(''); arrows.hide(); hero.root.visible = true; hero.root.position.set(0, 0, 47); yaw = cam.yaw = PI; hero.root.rotation.y = PI; vendor.root.visible = false; cam.shot = null; cam.snap = true; sfx.season = 2;
-      $('.g3-hud').hidden = true; sh.panel(mapHtml());
+      $('.g3-hud').hidden = true; sh.panel(mapHtml()).classList.add('tour-panel');
     };
     sh.resize = (w, h) => { camera.aspect = w / h; portrait = w / h < 0.9; camera.fov = portrait ? 62 : 48; camera.updateProjectionMatrix(); layShops(); arrows.g.scale.setScalar(portrait ? 0.8 : 1); fx.mat.uniforms.scale.value = h * sh.pixelRatio; };
     sh.lowQuality = () => { if (sun.castShadow) { sun.shadow.mapSize.set(768, 768); if (sun.shadow.map) { sun.shadow.map.dispose(); sun.shadow.map = null; } } };
 
     let leafAt = 0; const LEAF = [0xf2bd3a, 0xe89a2c, 0xffd86b];
     sh.frame = (dt) => {
+      if (trip) { drive(dt); return; }
       const p = hero.root.position, t = sh.time; let speed = 0;
       if (walk) {
         const dx = walk.x - p.x, dz = walk.z - p.z, d = Math.hypot(dx, dz), s = walk.speed * dt; speed = walk.speed;
@@ -351,6 +397,6 @@ export function startTravel3D({ pool = [], speak, onExit }) {
       renderer.render(scene, camera);
     };
     // Cho bài kiểm tra tự động
-    sh.debug = { get state() { return { mode, done, first, score, flip, line, targets: targets.map((q) => q.v) }; }, pick: (v) => onPick && onPick(v), renderer, camera, hero, targets: () => targets };
+    sh.debug = { get state() { return { mode, trip: !!trip, done, first, score, flip, line, targets: targets.map((q) => q.v) }; }, pick: (v) => onPick && onPick(v), renderer, camera, hero, targets: () => targets };
   }
 }

@@ -19,7 +19,7 @@ const repeat = (t, x = 1, y = 1) => { t.wrapS = t.wrapT = T.RepeatWrapping; t.re
 const noise = (i, j) => { const v = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return v - Math.floor(v); };
 
 /* ---------- Chất liệu ---------- */
-const roofTex = (hue, sat, light) => repeat(canvasTexture(256, 256, (c) => {
+export const roofTex = (hue, sat, light) => repeat(canvasTexture(256, 256, (c) => {
   for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) {
     const x = i * 32, y = j * 32, k = noise(i, j);
     c.fillStyle = `hsl(${hue + k * 6} ${sat}% ${light + k * 7}%)`; c.fillRect(x, y, 32, 32);
@@ -76,7 +76,7 @@ export function hip(w, d, rise, y, { run = d / 2, lift = 0.5, x = 0, z = 0, seg 
   geo.computeVertexNormals(); return geo;
 }
 /* Bờ mái: bốn đường xéo ở góc và nóc ngang có đầu kìm */
-function ridges(k, mat, w, d, rise, y, { run = d / 2, lift = 0.5, x = 0, z = 0, top = true, s = 1 } = {}) {
+export function ridges(k, mat, w, d, rise, y, { run = d / 2, lift = 0.5, x = 0, z = 0, top = true, s = 1 } = {}) {
   const n = 7, h = (e) => { const a = Math.min(1, e / run), c = Math.max(0, 1 - Math.hypot(e, e) / (d * 0.42)); return y + rise * a * (0.58 + 0.42 * a) + lift * c * c + 0.16; };
   [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(([sx, sz]) => {
     for (let i = 0; i < n; i++) {
