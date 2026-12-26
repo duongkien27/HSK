@@ -3,12 +3,11 @@
    chậm thì đèn rơi xuống nước và tắt. Đèn đã cứu ở lại trên trời làm tiến độ. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
-import { hoian, toGroup } from './vietnam.js';
+import { Backdrop, loadScene } from './backdrop.js';
 import { Particles, canvasTexture, createShell, damp, lambert, makeQuestion, pick, rand, shuffled } from './shell.js';
 
 const RUN_LENGTH = 20;
 const FALL_TIME = { easy: 9, normal: 6.5, hard: 4.4 };
-const NIGHT = { top: 0x0a1238, mid: 0x2b2f78, low: 0xb06a8e, water: 0x101a48 };
 const GOLD = [0xffd54a, 0xffb347, 0xfff2b0];
 const PARTY = [0xffd54a, 0xff7f6b, 0x7be0a5, 0x7cc8ff, 0xf9a8c4, 0xffffff];
 
@@ -71,10 +70,6 @@ class Lantern {
     this.tagTex = new T.CanvasTexture(tc); this.tagTex.colorSpace = T.SRGBColorSpace;
     this.tag = new T.Mesh(new T.PlaneGeometry(1.9, 0.475), new T.MeshBasicMaterial({ map: this.tagTex, transparent: true }));
     this.tag.position.set(0, -1.86, 0.1); this.body.add(this.tag);
-    // Bóng phản chiếu: bản sao lật ngược dưới mặt nước bán trong suốt.
-    this.mirror = new T.Group();
-    this.mirror.add(new T.Mesh(shared.paperGeo, this.paper));
-    this.mGlow = new T.Sprite(this.halo.material); this.mirror.add(this.mGlow);
     this.phase = rand(0, 6);
     this.state = 'idle';
     this.light = 1;
@@ -96,171 +91,51 @@ class Lantern {
     this.body.rotation.z = Math.sin(t * 1.3 + this.phase) * 0.06 + (this.tilt || 0);
     this.body.rotation.y = Math.sin(t * 0.9 + this.phase) * 0.13;
     this.paper.color.setRGB(0.2 + 0.9 * l, 0.2 + 0.82 * l, 0.26 + 0.76 * l);
-    this.halo.material.opacity = Math.min(1, 0.5 * l);
+    // Chìm xuống nước thì mờ dần
+    const dry = this.wet ? T.MathUtils.clamp(1 + (this.pos.y - 0.6) / 2.2, 0, 1) : 1;
+    this.paper.opacity = dry; this.tag.material.opacity = dry; this.body.children[1].visible = !this.wet;
+    this.halo.material.opacity = Math.min(1, 0.5 * l) * dry;
     this.halo.scale.setScalar(5.6 + l * 1.3);
     this.flame.scale.set(0.75 * l, 1.1 * l * flick, 1);
-    this.mirror.position.set(this.pos.x, -this.pos.y, this.pos.z);
-    this.mirror.scale.set(this.scale, -this.scale, this.scale);
-    this.mGlow.scale.set(5, 7, 1);
-    this.mirror.visible = this.pos.y > 0.2;
   }
 }
 
-/* ---------- Phố cổ Hội An bên sông Hoài ---------- */
+/* ---------- Phố cổ Hội An bên sông Hoài: phông dựng sẵn, thêm ánh đèn và sóng nước ---------- */
 class Lake {
-  constructor(scene, models) {
-    this.scene = scene;
-    this.glow = canvasTexture(64, 64, (c) => { const g = c.createRadialGradient(32, 32, 1, 32, 32, 32); [[0, 'rgba(255,255,255,1)'], [0.25, 'rgba(255,255,255,.45)'], [1, 'rgba(255,255,255,0)']].forEach(([o, k]) => g.addColorStop(o, k)); c.fillStyle = g; c.fillRect(0, 0, 64, 64); });
+  constructor(scene) {
     this.ripples = Array.from({ length: 6 }, () => new T.Vector3(0, 0, -99));
     this.nextRipple = 0;
-    scene.fog = new T.Fog(0x4a3f7c, 40, 150);
-    scene.add(new T.HemisphereLight(0x8fa0ff, 0x2a2450, 1.5));
-    const moon = new T.DirectionalLight(0xbfd0ff, 1.7); moon.position.set(-7, 11, 5); scene.add(moon);
+    scene.add(new T.HemisphereLight(0x9aa6ff, 0x4a2a2c, 1.35));
+    const moon = new T.DirectionalLight(0xbfd0ff, 1.5); moon.position.set(-7, 11, 5); scene.add(moon);
+    const street = new T.DirectionalLight(0xff9a4a, 1.5); street.position.set(5, 2.5, -9); scene.add(street); // đèn phố hắt từ sau lưng
     this.warm = new T.PointLight(0xffa04a, 60, 26, 1.7); scene.add(this.warm);
-    this.buildSky();
-    this.world = new T.Group();
-    this.buildShore(models);
-    scene.add(this.world);
-    // Cảnh vật phản chiếu xuống hồ.
-    const mirrored = this.world.clone(true);
-    this.mirrored = mirrored;
-    mirrored.scale.y = -1;
-    scene.add(mirrored);
-    this.buildWater();
-    this.buildFlowerLamps();
-    this.buildFireflies();
+    this.back = new Backdrop(scene, 'hoian', { water: { d: [0.665, 1.05], n: [0.66, 1.05] }, pivot: 0.36 });
+    this.buildWater(scene);
+    this.flies = Array.from({ length: 26 }, () => ({ x: rand(-9, 9), y: rand(0.4, 3.4), z: rand(-10, 5), p: rand(0, 6) }));
   }
-  buildSky() {
-    this.skyMat = new T.ShaderMaterial({
-      side: T.BackSide, depthWrite: false, fog: false,
-      uniforms: { time: { value: 0 }, top: { value: new T.Color(NIGHT.top) }, mid: { value: new T.Color(NIGHT.mid) }, low: { value: new T.Color(NIGHT.low) } },
-      vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-      fragmentShader: `varying vec3 vP; uniform float time; uniform vec3 top; uniform vec3 mid; uniform vec3 low;
-        float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
-        void main(){ vec3 d = normalize(vP); float y = abs(d.y);
-          vec3 c = mix(low, mid, smoothstep(0.0, 0.2, y)); c = mix(c, top, smoothstep(0.14, 0.6, y));
-          float s = max(dot(vec3(d.x, y, d.z), normalize(vec3(-0.17, 0.36, -1.0))), 0.0);
-          c += vec3(1.0, 0.95, 0.8) * smoothstep(0.99885, 0.9992, s) * 0.95 + vec3(0.62, 0.62, 0.95) * pow(s, 90.0) * 0.38;
-          vec2 g = vec2(atan(d.x, -d.z) * 46.0, y * 46.0); vec2 id = floor(g); float r = h(id);
-          vec2 off = vec2(h(id + 3.1), h(id + 7.7)) * 0.6 - 0.3;
-          c += step(0.86, r) * smoothstep(0.13 * r, 0.0, length(fract(g) - 0.5 - off)) * (0.55 + 0.45 * sin(time * (1.0 + r * 2.0) + r * 90.0)) * smoothstep(0.08, 0.3, y);
+  // Lớp trong suốt: chỉ vẽ ánh đèn trên nước và vòng sóng
+  buildWater(scene) {
+    this.waterMat = new T.ShaderMaterial({
+      transparent: true, depthWrite: false, blending: T.AdditiveBlending,
+      uniforms: { time: { value: 0 }, rip: { value: this.ripples }, warm: { value: new T.Vector4() } },
+      vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
+      fragmentShader: `varying vec3 vW; uniform float time; uniform vec3 rip[6]; uniform vec4 warm;
+        void main(){ vec3 c = vec3(0.0);
+          float wv = 0.6 + 0.4 * sin(vW.z * 7.0 - time * 2.4 + sin(vW.x * 1.7 + time) * 1.4);
+          c += vec3(1.0, 0.46, 0.14) * warm.w * exp(-length((vW.xz - warm.xz) * vec2(1.25, 0.36)) * 0.75) * wv * 0.8;
+          for (int i = 0; i < 6; i++) { float t = time - rip[i].z; if (t > 0.0 && t < 3.5) {
+            float r = length(vW.xz - rip[i].xy); float ring = exp(-pow((r - t * 2.1) * 4.6, 2.0)) + 0.6 * exp(-pow((r - t * 1.3) * 5.0, 2.0));
+            c += vec3(1.0, 0.72, 0.5) * ring * (1.0 - t / 3.5) * 0.34; } }
           gl_FragColor = vec4(c, 1.0);
           #include <colorspace_fragment>
         }`,
     });
-    const sky = new T.Mesh(new T.SphereGeometry(260, 40, 24), this.skyMat);
-    sky.renderOrder = -10;
-    this.scene.add(sky);
+    const water = new T.Mesh(new T.PlaneGeometry(60, 26), this.waterMat);
+    water.rotation.x = -Math.PI / 2; water.position.set(0, 0, 0); water.renderOrder = -10; scene.add(water);
   }
-  buildShore(models) {
-    const g = this.world;
-    [[0x5b4a8c, -120, 9, 0], [0x43397a, -95, 6, 2.4], [0x2f2b62, -72, 3.2, 5.1]].forEach(([color, z, base, seed]) => {
-      const shape = new T.Shape(), W = 340;
-      shape.moveTo(-W / 2, -1);
-      for (let x = -W / 2; x <= W / 2; x += 2) shape.lineTo(x, Math.max(0.6, base + Math.sin(x * 0.05 + seed) * base * 0.62 + Math.sin(x * 0.13 + seed * 2) * base * 0.34 + Math.sin(x * 0.31) * 0.5));
-      shape.lineTo(W / 2, -1);
-      const m = new T.Mesh(new T.ExtrudeGeometry(shape, { depth: 0.1, bevelEnabled: false }), new T.MeshBasicMaterial({ color, fog: false, side: T.DoubleSide }));
-      m.position.z = z; g.add(m);
-    });
-
-    const V = hoian(), add = (parts, x, y, z, ry = 0) => { const o = toGroup(parts); o.position.set(x, y, z); o.rotation.y = ry; g.add(o); return o; };
-    const solid = (geo, mat, x, y, z) => { const m = new T.Mesh(geo, mat); m.position.set(x, y, z); g.add(m); return m; };
-    // Dãy nhà cổ trên bờ kè
-    const HZ = -30;
-    solid(new T.BoxGeometry(150, 1.3, 14), V.M.stone, 0, 0.2, HZ - 1.5);
-    solid(new T.BoxGeometry(150, 0.18, 0.5), V.M.cream, 0, 0.9, HZ + 5.4);
-    add(V.row(-48, 48, 1.22), 0, 0.85, HZ);
-    const lamps = V.lamps.splice(0).map(([x, y, z, c]) => [x, y + 0.85, z + HZ, c]);
-    // Cây cau và tán cây sau dãy nhà
-    [[-33, 1.5], [-21, 1.2], [-8.6, 1.35], [-5.4, 1.12], [8.8, 1.4], [18, 1.2], [29, 1.45]].forEach(([x, k], i) => { add(V.palm(8), x, 0.6, HZ - 5 - (i % 2), i).scale.setScalar(k); });
-    const leafs = [lambert(0x2f6f75, { flatShading: true, side: T.DoubleSide }), lambert(0x285a6b, { flatShading: true, side: T.DoubleSide })], bark = lambert(0x4a3550, { side: T.DoubleSide });
-    for (let i = 0; i < 16; i++) {
-      const t = models[i % 2 ? 'tree_oak' : 'tree_fat'].scene.clone(true);
-      t.traverse((o) => { if (o.isMesh) { const hsl = o.material.color.getHSL({}); o.material = hsl.h > 0.3 && hsl.h < 0.56 ? leafs[i % 2] : bark; } });
-      t.position.set(-46 + i * 6.1 + rand(-1, 1), 0.6, HZ - 7); t.scale.setScalar(rand(4.6, 6.4)); t.rotation.y = rand(0, 6); g.add(t);
-    }
-    // Dây đèn lồng dọc bờ sông
-    for (let i = -5; i < 5; i++) {
-      const x = i * 7.6 + 1.2, z = HZ + 5.2;
-      solid(new T.CylinderGeometry(0.07, 0.09, 4.6, 6), V.M.wood, x, 3.1, z);
-      add(V.garland([x, 5.3, z], [x + 7.6, 5.3, z], 6, 0.75, 0.27), 0, 0, 0);
-    }
-    lamps.push(...V.lamps.splice(0));
-    // Chùa Cầu
-    this.bridge = add(V.bridge(), 5, 0, -21.5, -0.3); this.bridge.scale.setScalar(0.84);
-    // Thuyền đậu bến
-    [[-6.2, -20, 0.5, 1], [-16, -19, -0.3, 1.1], [19, -17, 0.25, 1.2]].forEach(([x, z, r, k]) => { const b = buildBoat(); b.position.set(x, 0.1, z); b.rotation.y = r; b.scale.setScalar(k); g.add(b); });
-    // Quầng sáng của đèn
-    const geo = new T.BufferGeometry(), col = new T.Color();
-    geo.setAttribute('position', new T.Float32BufferAttribute(lamps.flatMap((l) => l.slice(0, 3)), 3));
-    geo.setAttribute('color', new T.Float32BufferAttribute(lamps.flatMap((l) => { col.set(l[3]).lerp(new T.Color(0xffa04a), 0.45); return [col.r, col.g, col.b]; }), 3));
-    const halo = new T.Points(geo, new T.PointsMaterial({ size: 2.3, map: this.glow, vertexColors: true, transparent: true, opacity: 0.5, depthWrite: false, blending: T.AdditiveBlending }));
-    halo.frustumCulled = false; g.add(halo);
-  }
-  buildWater() {
-    this.waterMat = new T.ShaderMaterial({
-      transparent: true, depthWrite: true,
-      uniforms: { time: { value: 0 }, deep: { value: new T.Color(NIGHT.water) }, far: { value: new T.Color(0x6a4d86) }, rip: { value: this.ripples }, warm: { value: new T.Vector4() } },
-      vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-      fragmentShader: `varying vec3 vW; uniform float time; uniform vec3 deep; uniform vec3 far; uniform vec3 rip[6]; uniform vec4 warm;
-        float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
-        float n(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
-        void main(){
-          float dist = length(vW.xz - cameraPosition.xz); float f = smoothstep(6.0, 60.0, dist);
-          vec2 q = vec2(vW.x * 0.55, vW.z * 1.9);
-          float w = n(q + time * vec2(0.25, 0.5)) * 0.6 + n(q * 2.3 - time * vec2(0.4, 0.3)) * 0.4;
-          vec3 c = mix(deep, far, f * 0.75);
-          float a = mix(0.8, 0.4, f);
-          float glint = smoothstep(0.66, 0.8, w);
-          float mx = vW.x + 0.17 * (cameraPosition.z - vW.z);
-          float path = exp(-pow(mx / (0.6 + dist * 0.05), 2.0));
-          c += vec3(0.75, 0.78, 1.0) * glint * (0.12 + path * 0.95); a += glint * (0.15 + path * 0.5);
-          float wd = length((vW.xz - warm.xz) * vec2(1.0, 0.42));
-          c += vec3(1.0, 0.52, 0.18) * warm.w * exp(-wd * 0.5) * (0.35 + glint * 1.2);
-          for (int i = 0; i < 6; i++) { float t = time - rip[i].z; if (t > 0.0 && t < 3.5) {
-            float r = length(vW.xz - rip[i].xy); float ring = exp(-pow((r - t * 2.1) * 3.6, 2.0)) + 0.6 * exp(-pow((r - t * 1.3) * 4.0, 2.0));
-            c += vec3(0.75, 0.85, 1.0) * ring * (1.0 - t / 3.5) * 0.9; a += ring * (1.0 - t / 3.5) * 0.6; } }
-          gl_FragColor = vec4(c, clamp(a, 0.0, 1.0));
-          #include <colorspace_fragment>
-        }`,
-    });
-    const water = new T.Mesh(new T.PlaneGeometry(400, 190), this.waterMat);
-    water.rotation.x = -Math.PI / 2; water.position.set(0, 0, -78);
-    water.renderOrder = 2;
-    this.scene.add(water);
-  }
-  place(obj, x) { obj.position.x = x; this.mirrored.children[this.world.children.indexOf(obj)].position.x = x; }
   ripple(x, z, t) { this.ripples[this.nextRipple].set(x, z, t); this.nextRipple = (this.nextRipple + 1) % this.ripples.length; }
-  /* Hoa đăng trôi trên sông */
-  buildFlowerLamps() {
-    this.flowers = [];
-    const petal = new T.CircleGeometry(0.27, 5, Math.PI * 0.1); petal.scale(0.8, 1, 1); petal.translate(0, 0.2, 0);
-    const base = new T.CylinderGeometry(0.26, 0.2, 0.07, 10), wick = new T.SphereGeometry(0.075, 8, 6); wick.scale(1, 1.7, 1);
-    const fire = new T.MeshBasicMaterial({ color: 0xfff0b0 }), wood = lambert(0x8a5a34);
-    const pool = new T.PlaneGeometry(3, 3); pool.rotateX(-Math.PI / 2);
-    [0xff7aa8, 0xffc24a, 0xff8a52, 0xd98aff, 0x7fd8b0].forEach((c, k) => {
-      const paper = new T.MeshBasicMaterial({ color: c, side: T.DoubleSide }), glow = new T.MeshBasicMaterial({ map: this.glow, color: new T.Color(c).lerp(new T.Color(0xff9a40), 0.5), transparent: true, opacity: 0.55, blending: T.AdditiveBlending, depthWrite: false });
-      for (let i = 0; i < 6; i++) {
-        const f = new T.Group();
-        f.add(new T.Mesh(base, wood));
-        for (let j = 0; j < 7; j++) { const h = new T.Group(); h.rotation.y = (j / 7) * 6.283; const p = new T.Mesh(petal, paper); p.position.z = 0.2; p.rotation.x = 0.5; h.add(p); f.add(h); }
-        const w = new T.Mesh(wick, fire); w.position.y = 0.2; f.add(w);
-        const l = new T.Mesh(pool, glow); l.position.y = 0.02; f.add(l);
-        f.traverse((m) => { m.renderOrder = m === l ? 3 : 4; });
-        const n = k * 6 + i, near = n % 3 === 0;
-        // Chừa khoảng trống trước thuyền; gần bờ này thưa, ra xa dày hơn.
-        f.userData = { x: ((n * 7.3) % 26) - 13, z: near ? 2.4 + (n % 5) * 0.8 : -5 - ((n * 3.7) % 13), v: 0.08 + (n % 4) * 0.035, p: n, near };
-        f.scale.setScalar(near ? 0.85 : 1.15);
-        this.scene.add(f); this.flowers.push(f);
-      }
-    });
-  }
-  buildFireflies() {
-    this.flies = Array.from({ length: 26 }, () => ({ x: rand(-9, 9), y: rand(0.4, 3.4), z: rand(-10, 5), p: rand(0, 6) }));
-  }
   update(t, dt, target, glow) {
-    this.skyMat.uniforms.time.value = t;
-    this.flowers.forEach((f) => { const u = f.userData; f.position.set(((u.x + 13 + t * u.v) % 26) - 13, 0.06 + Math.sin(t * 1.3 + u.p) * 0.03, u.z); f.rotation.set(Math.sin(t + u.p) * 0.06, t * 0.1 + u.p, 0); });
+    this.back.update(t);
     this.waterMat.uniforms.time.value = t;
     this.waterMat.uniforms.warm.value.set(target.x, 0, target.z, glow);
     this.warm.position.set(target.x, Math.max(0.8, target.y), target.z + 1.5);
@@ -291,7 +166,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
   const fallTime = FALL_TIME[diff] || FALL_TIME.normal;
   return createShell({
     theme: 'g3-lake', loadingText: 'Đang thắp đèn…', bestKey: 'hsk_lantern_best_v1',
-    models: ['scholar', 'tree_oak', 'tree_fat'],
+    models: ['scholar'], ready: loadScene('hoian'),
     labels: { win: 'Trời đầy đèn!', lose: 'Đèn tắt mất rồi!', again: 'Thả lại' }, speak, onExit, run,
   });
 
@@ -299,7 +174,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
     const { root, $, sfx, renderer, later, popup } = sh;
     const scene = new T.Scene();
     const camera = new T.PerspectiveCamera(50, 1, 0.1, 400);
-    const lake = new Lake(scene, assets);
+    const lake = new Lake(scene);
     const particles = new Particles(scene, 700);
 
     const profile = [[0.74, -1.32], [0.86, -0.8], [1.02, -0.1], [1.1, 0.5], [1.05, 0.95], [0.82, 1.28], [0.4, 1.44], [0, 1.47]].map(([r, y]) => new T.Vector2(r, y));
@@ -337,12 +212,12 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       const l = new Lantern(shared);
       if (word) l.write(word, pinyin); else l.setTag('');
       l.paper.fog = false;
-      scene.add(l.root, l.mirror);
+      scene.add(l.root);
       lanterns.push(l);
       return l;
     };
     const drop = (l) => {
-      scene.remove(l.root, l.mirror);
+      scene.remove(l.root);
       l.tex.dispose(); l.tagTex.dispose(); l.paper.dispose();
       lanterns.splice(lanterns.indexOf(l), 1);
     };
@@ -358,8 +233,7 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       boat.position.set(portrait ? -1.75 : -5.2, 0, portrait ? -3.2 : 0.4);
       boat.scale.setScalar(portrait ? 0.66 : 0.95);
       boat.rotation.y = portrait ? 0.35 : 0.3;
-      lake.flowers.forEach((f) => { f.visible = !(portrait && f.userData.near); }); // màn dọc: ô đáp án nằm ở đây
-      lake.place(lake.bridge, portrait ? 5.2 : 11.5);
+      lake.back.fit(w, h, [0, 1.75, 13], [0, portrait ? 3.2 : 3.35, 0], camera.fov);
     };
     sh.canPause = () => mode === 'play' || mode === 'count';
 
@@ -581,13 +455,13 @@ export function startLantern3D({ deck, pool, diff, pinyin, speak, onExit }) {
       scholar.update(dt, t, 3.2);
       particles.update(dt, 0);
 
-      /* Camera: mở màn sà từ trên trời xuống, kết thúc ngước lên ngắm đèn. */
-      zoom = damp(zoom, 0, 1.7, dt);
+      /* Camera: mở màn từ cận cảnh lùi ra, sau đó chỉ đưa nhẹ như máy quay cầm tay. */
+      zoom = damp(zoom, 0, 1.5, dt);
       shake = damp(shake, 0, 6, dt);
-      const up = mode === 'end' && lives > 0;
-      const tx = portrait ? 0 : 0.4;
-      camPos.set(damp(camPos.x, tx + Math.sin(t * 0.2) * 0.25, 2, dt), damp(camPos.y, 1.75 + zoom * 5, 2.4, dt), damp(camPos.z, 13, 2, dt));
-      look.set(0, damp(look.y, (portrait ? 3.2 : 3.35) + zoom * 6 + (up ? 2.4 : 0), up ? 1 : 3, dt), 0);
+      const drift = reduce ? 0 : 1;
+      camera.zoom = 1 + zoom * 0.32 + (1 + Math.sin(t * 0.16)) * 0.008 * drift; camera.updateProjectionMatrix();
+      camPos.set(Math.sin(t * 0.2) * 0.16 * drift, 1.75, 13);
+      look.set(0, portrait ? 3.2 : 3.35, 0);
       camera.position.copy(camPos);
       camera.lookAt(look);
       if (shake > 0.01) { camera.position.x += rand(-1, 1) * shake * 0.3; camera.position.y += rand(-1, 1) * shake * 0.3; }

@@ -170,7 +170,7 @@ const STAR = '<path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.
 
 /* hooks: models, run(assets), reset(), canPause(), key(event) -> bool, resize(w, h),
    frame(dt), lowQuality(). Game gán các hàm này vào shell trong run(). */
-export function createShell({ theme, loadingText, bestKey, models, labels, speak, onExit, run }) {
+export function createShell({ theme, loadingText, bestKey, models, ready, labels, speak, onExit, run }) {
   const root = document.createElement('div');
   root.className = `g3 ${theme}`;
   root.innerHTML = `
@@ -399,8 +399,8 @@ export function createShell({ theme, loadingText, bestKey, models, labels, speak
     fail('Trình duyệt hoặc máy này không hỗ trợ đồ hoạ 3D (WebGL).');
     return sh;
   }
-  loadModels(models, (p) => { const b = $('.g3-load i'); if (b) b.style.width = `${p * 100}%`; })
-    .then((assets) => {
+  Promise.all([loadModels(models, (p) => { const b = $('.g3-load i'); if (b) b.style.width = `${p * 100}%`; }), ready])
+    .then(([assets]) => {
       if (dead) return;
       run(sh, assets);
       started = true;

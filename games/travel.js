@@ -3,9 +3,10 @@
    Trên cảnh có máy quay trôi nhẹ, lá rơi, chữ kiểu phụ đề và phần trả lời ở dưới. */
 import { GameAudio } from './audio.js';
 
-const PASS_KEY = 'hsk_travel_v1', BEST_KEY = 'hsk_travel_best_v1';
+const BEST_KEY = 'hsk_travel_best_v1';
 const ART = new URL('../assets/games/travel/', import.meta.url).href;
-const art = (n, ext = 'webp') => `${ART}${n}.${ext}`;
+const VER = new URL(import.meta.url).search;
+const art = (n, ext = 'webp') => `${ART}${n}.${ext}${VER}`;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const rand = (a, b) => a + Math.random() * (b - a), pick = (a) => a[Math.floor(Math.random() * a.length)];
 const shuffled = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -64,7 +65,8 @@ const EXIT = 'M6 6l12 12M18 6L6 18', PAUSE = 'M9 5v14M15 5v14', MUTED = 'M4 9.5v
 // Vùng chạm của sáu món đồ trong ảnh bàn chụp hình: [trái, trên, phải, dưới] theo tỉ lệ ảnh; d: ảnh dọc, n: ảnh ngang
 const SPOTS = /*SPOTS*/{"d": {"苹果": [0.2045, 0.5372, 0.3279, 0.6023], "杯子": [0.4488, 0.5456, 0.5626, 0.5993], "书": [0.6357, 0.5606, 0.8083, 0.6001], "猫": [0.1007, 0.6307, 0.3015, 0.784], "狗": [0.4353, 0.6459, 0.5843, 0.784], "椅子": [0.7291, 0.599, 0.9115, 0.7819]}, "n": {"苹果": [0.334, 0.5172, 0.4054, 0.6321], "杯子": [0.4734, 0.5322, 0.5378, 0.6267], "书": [0.5802, 0.5591, 0.6765, 0.6279], "猫": [0.2614, 0.6805, 0.3844, 0.9737], "狗": [0.4642, 0.7093, 0.5537, 0.9737], "椅子": [0.6419, 0.6212, 0.7479, 0.9691]}}/*END*/;
 
-const readPass = () => { try { return JSON.parse(localStorage.getItem(PASS_KEY)) || {}; } catch (e) { return {}; } };
+// Đã có điểm chặng Bắc Kinh nghĩa là đã tới nơi; điểm này đồng bộ theo tài khoản (firebase-sync.js)
+const visited = () => { try { return Number(localStorage.getItem(BEST_KEY)) > 0; } catch (e) { return false; } };
 
 /* ---------- Bản đồ giấy cổ: chỉ có đường đi và danh thắng, không vẽ đường biên giới ---------- */
 const TRAIN = '<path d="M-15 6V-3q0-5 5-5H4Q12-8 16 2q1 4-3 4z"/><path d="M-10-4H-5V0h-5zM-2-4H3V0h-5zM7-4q3 1 5 4H7z" class="w"/>';
@@ -77,14 +79,14 @@ const STAMP = [
 const peak = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-22 12Q-12-4-5-15Q0-21 4-14Q12-2 24 12"/><path d="M-3-16q-1 9-6 14M3-12q2 9 8 15M0-15q1 7-1 12" class="t"/></g>`;
 const wave = (x, y) => `<path d="M${x} ${y}q6-6 12 0t12 0 12 0" class="t"/>`;
 function mapSvg(ride) {
-  const pass = readPass(), way = ride ? RIDES[ride].path : `M${[HOME, ...STOPS.map((p) => p.at)].map((p) => p.join(' ')).join('L')}`;
+  const way = ride ? RIDES[ride].path : `M${[HOME, ...STOPS.map((p) => p.at)].map((p) => p.join(' ')).join('L')}`;
   return `<svg viewBox="0 0 360 470" role="img" aria-label="${ride ? 'Đường từ Hà Nội đến Bắc Kinh' : 'Hành trình sáu thành phố'}">
     <g class="ink">${[[36, 120, 1], [70, 96, 1.2], [112, 112, .85], [30, 196, 1.1], [62, 176, .8], [24, 330, .95], [112, 402, .7], [214, 396, .85], [246, 412, .65], [236, 92, .7], [196, 306, .6]].map((p) => peak(...p)).join('')}
       ${[[298, 176], [320, 192], [306, 222], [316, 330], [292, 352], [322, 370], [270, 436], [306, 420], [168, 446]].map((p) => wave(...p)).join('')}
       <g transform="translate(44 44)"><circle r="19"/><circle r="15" class="t"/><path d="M0-26L4 0L0 26L-4 0zM-26 0L0-4L26 0L0 4z" class="f"/></g></g>
     <path class="route" d="${way}"/>${ride ? `<path class="gone" d="${way}"/>` : ''}
     <g class="home" transform="translate(${HOME})"><circle r="6"/><text y="24">Hà Nội</text></g>
-    ${STOPS.map(({ cn, vn, at }, i) => (ride && i ? '' : `<g class="${i ? 'lock' : 'open'}" transform="translate(${at})"><circle r="26"/><path d="${STAMP[i]}" class="art" transform="translate(0 5) scale(.66)"/><text y="43" class="cn">${cn}</text><text y="57">${vn}</text>${pass.beijing && !i && !ride ? '<g class="seal" transform="translate(25 -22) rotate(14)"><rect x="-12" y="-12" width="24" height="24" rx="3"/><text y="6">到</text></g>' : ''}</g>`)).join('')}
+    ${STOPS.map(({ cn, vn, at }, i) => (ride && i ? '' : `<g class="${i ? 'lock' : 'open'}" transform="translate(${at})"><circle r="26"/><path d="${STAMP[i]}" class="art" transform="translate(0 5) scale(.66)"/><text y="43" class="cn">${cn}</text><text y="57">${vn}</text>${!i && visited() && !ride ? '<g class="seal" transform="translate(25 -22) rotate(14)"><rect x="-12" y="-12" width="24" height="24" rx="3"/><text y="6">到</text></g>' : ''}</g>`)).join('')}
     ${ride ? `<g class="mover"><circle r="19"/><g transform="scale(.9)">${ride === 'train' ? TRAIN : PLANE}</g></g>` : ''}</svg>`;
 }
 
@@ -210,7 +212,7 @@ export function startTravel({ pool = [], speak, onExit }) {
     mode = 'map'; hud.hidden = true; density = 14; scene({ src: 'changcheng', to: 1.08, dur: 24, blur: true });
     panel(`<div class="start"><header><small>HSK 1 · Phim tương tác</small><h2>Du lịch Trung Quốc</h2></header><div class="paper">${mapSvg()}</div><div class="go"><p>Từ Hà Nội đến Bắc Kinh, bạn đi bằng gì?</p>
       <div class="rides">${Object.entries(RIDES).map(([k, q]) => `<button type="button" data-ride="${k}" style="background-image:url(${art(k)})"><b>${q.name}</b><span>${q.label}</span></button>`).join('')}</div>
-      <em>Bản thử mới có chặng Bắc Kinh, năm chặng sau chưa mở. <button type="button" data-a="exit">Thoát</button></em></div></div>`, 'dim');
+      <em>Hiện có chặng Bắc Kinh, năm chặng sau sẽ mở dần. <button type="button" data-a="exit">Thoát</button></em></div></div>`, 'dim');
   }
 
   /* ---------- Cả chặng Bắc Kinh ---------- */
@@ -265,7 +267,7 @@ export function startTravel({ pool = [], speak, onExit }) {
 
   /* ---------- Bưu thiếp và kết quả ---------- */
   async function postcard() {
-    const im = new Image(); im.crossOrigin = 'anonymous'; im.src = `${art('taihe')}?c=1`; await im.decode();
+    const im = new Image(); im.crossOrigin = 'anonymous'; im.src = `${art('taihe')}${VER ? '&' : '?'}c=1`; await im.decode();
     const W = 1200, H = 800, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.fillStyle = '#fbf4e4'; x.fillRect(0, 0, W, H); x.drawImage(im, 0, im.height * 0.09, im.width, im.width * 610 / 1120, 40, 40, 1120, 610);
     x.fillStyle = '#2a1a16'; x.font = `700 60px ${HAN}`; x.fillText('我在北京！', 44, 738); x.font = '600 26px Inter, "Be Vietnam Pro", system-ui, sans-serif'; x.fillStyle = '#7a6458'; x.fillText('Wǒ zài Běijīng!  Mình đang ở Bắc Kinh', 374, 714); x.fillText(`${new Date().toLocaleDateString('vi-VN')}  ·  qiuhonghsk.web.app`, 374, 750);
     x.translate(1062, 672); x.rotate(-0.16); x.globalAlpha = 0.92; x.strokeStyle = x.fillStyle = '#b8241b'; x.lineWidth = 6; x.beginPath(); x.arc(0, 0, 84, 0, 7); x.stroke(); x.lineWidth = 2.5; x.beginPath(); x.arc(0, 0, 74, 0, 7); x.stroke(); x.textAlign = 'center'; x.font = `800 54px ${HAN}`; x.fillText('北京', 0, 8); x.font = `700 23px ${HAN}`; x.fillText('到此一游', 0, 42); x.fillText('★', 0, -44);
@@ -273,7 +275,7 @@ export function startTravel({ pool = [], speak, onExit }) {
   }
   async function finish() {
     mode = 'end'; const id = run, stars = first >= 10 ? 3 : first >= 7 ? 2 : 1; let url = '', best = 0; try { url = await postcard(); } catch (e) { /* trình duyệt chặn đọc ảnh: vẫn cho xem ảnh gốc */ } if (id !== run || dead) return;
-    try { best = +localStorage.getItem(BEST_KEY) || 0; if (score > best) localStorage.setItem(BEST_KEY, score); const s = readPass(); s.beijing = { stars: Math.max(stars, (s.beijing || {}).stars || 0), at: (s.beijing || {}).at || Date.now() }; localStorage.setItem(PASS_KEY, JSON.stringify(s)); } catch (e) { /* không lưu được thì thôi */ }
+    try { best = +localStorage.getItem(BEST_KEY) || 0; if (score > best) localStorage.setItem(BEST_KEY, score); } catch (e) { /* không lưu được thì thôi */ }
     window.dispatchEvent(new CustomEvent('hsk:game-end')); sfx.play('win'); flash(); hud.hidden = true; plate.classList.add('soft');
     panel(`<div class="box end"><img src="${url || art('taihe')}" alt="Bưu thiếp Bắc Kinh"><h2>Đã đến Bắc Kinh!</h2><div class="stars" aria-label="${stars} trên 3 sao">${[0, 1, 2].map((i) => `<svg viewBox="0 0 24 24" class="${i < stars ? 'on' : ''}"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg>`).join('')}</div>
       <p>${score} điểm · Đúng ngay lần đầu ${first}/${TOTAL}${best && score > best ? ' · Kỷ lục mới!' : ''}</p>${missed.length ? `<div class="miss"><small>Câu cần nghe lại</small>${missed.slice(0, 5).map((w) => `<button type="button" data-say="${esc(w[0])}"><b>${esc(w[0])}</b><span>${esc(w[2])}</span></button>`).join('')}</div>` : ''}

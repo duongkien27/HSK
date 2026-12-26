@@ -2,7 +2,7 @@
    bốn con diều mang chữ Hán bay lượn; chạm vào diều mang đúng chữ để bắn. */
 import * as T from '../assets/vendor/three-games.min.js';
 import { buildScholar } from './scholar.js';
-import { at, box, cities, cone, merge, tileRoof, toGroup } from './vietnam.js';
+import { Backdrop, loadScene } from './backdrop.js';
 import { Particles, canvasTexture, createShell, damp, lambert, makeHanziQuestion, brief, fitText, pick, rand, shuffled } from './shell.js';
 
 const RUN_LENGTH = 20;
@@ -131,184 +131,26 @@ class Kite {
   }
 }
 
-/* ---------- Cố đô Huế: sông Hương, Ngọ Môn, Kỳ Đài ---------- */
-const bell = (v, c, w) => Math.exp(-Math.pow((v - c) / w, 2));
-const BANK = -6.4, RIVER_Z = -37;
-function height(x, z) {
-  const n = Math.sin(x * 0.21 + z * 0.13) * 0.5 + Math.sin(x * 0.09 - z * 0.17 + 2) * 0.5;
-  const flat = bell(z, -64, 17); // khu thành phẳng
-  let h = BANK + n * 0.5 * (1 - flat) - 3.6 * bell(z, RIVER_Z + 1.5 * Math.sin(x * 0.05), 8.5);
-  h += 17 * bell(z, -122, 21) * (0.62 + 0.42 * Math.sin(x * 0.052 + 4.4) + 0.16 * Math.sin(x * 0.13));
-  return h;
-}
-
+/* ---------- Cố đô Huế: phông dựng sẵn (sông Hương, Ngọ Môn, Kỳ Đài), thêm bóng người và lá bay ---------- */
 class Valley {
-  constructor(scene, models) {
+  constructor(scene) {
     this.scene = scene;
-    scene.fog = new T.Fog(0xffd9ae, 48, 185);
-    scene.add(new T.HemisphereLight(0xfff0dc, 0x8a6a4a, 1.75));
-    this.sun = new T.DirectionalLight(0xffdca8, 2.5);
-    this.sun.position.set(-14, 16, 12); this.sun.target.position.set(0, 0, 0);
-    this.sun.castShadow = true; this.sun.shadow.mapSize.set(1024, 1024);
-    Object.assign(this.sun.shadow.camera, { left: -11, right: 11, top: 11, bottom: -8, near: 1, far: 50 });
-    this.sun.shadow.bias = -0.0008; this.sun.shadow.normalBias = 0.03;
+    scene.add(new T.HemisphereLight(0xfff0dc, 0x8a7a4a, 1.6));
+    this.sun = new T.DirectionalLight(0xffd29a, 2.9);
+    this.sun.position.set(-15, 10, 7); this.sun.target.position.set(0, 0, 0);
     scene.add(this.sun, this.sun.target);
-    this.buildSky(); this.buildTerrain(); this.buildCitadel(); this.buildTrees(models); this.buildHill(models); this.buildAir();
-  }
-  buildSky() {
-    this.skyMat = new T.ShaderMaterial({
-      side: T.BackSide, depthWrite: false, fog: false, uniforms: { time: { value: 0 } },
-      vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-      fragmentShader: `varying vec3 vP;
-        void main(){ vec3 d = normalize(vP); float y = d.y;
-          vec3 c = mix(vec3(1.0,0.72,0.42), vec3(0.98,0.84,0.66), smoothstep(-0.05,0.1,y));
-          c = mix(c, vec3(0.42,0.74,0.86), smoothstep(0.08,0.36,y)); c = mix(c, vec3(0.13,0.42,0.68), smoothstep(0.34,0.85,y));
-          float s = max(dot(d, normalize(vec3(-0.36, 0.17, -1.0))), 0.0);
-          c += vec3(1.0,0.82,0.5) * (smoothstep(0.9983,0.9988,s) * 0.8 + pow(s, 24.0) * 0.28);
-          c = c * c;
-          gl_FragColor = vec4(c, 1.0);
-          #include <colorspace_fragment>
-        }`,
-    });
-    const sky = new T.Mesh(new T.SphereGeometry(280, 32, 20), this.skyMat);
-    sky.renderOrder = -10; this.scene.add(sky);
-  }
-  buildTerrain() {
-    const geo = new T.PlaneGeometry(300, 150, 110, 74); geo.rotateX(-Math.PI / 2); geo.translate(0, 0, -86);
-    const p = geo.attributes.position, col = new Float32Array(p.count * 3), c = new T.Color();
-    const low = [0x9cc35a, 0xb3c95c, 0x8ab653, 0xc6cf68], mid = [0x6f9f5a, 0x86ad5e, 0x5f9160], high = [0x7f95a0, 0x8aa0a4], mud = 0xc9ad78;
-    for (let i = 0; i < p.count; i++) {
-      const x = p.getX(i), z = p.getZ(i), h = height(x, z); p.setY(i, h);
-      const n = 0.5 + 0.5 * Math.sin(x * 0.33 + z * 0.27 + Math.sin(x * 0.12) * 3), set = h < BANK + 1.6 ? low : h < 2 ? mid : high;
-      c.set(h < BANK - 0.7 ? mud : set[Math.floor(n * 0.999 * set.length)]); c.toArray(col, i * 3);
-    }
-    geo.setAttribute('color', new T.BufferAttribute(col, 3));
-    geo.computeVertexNormals();
-    this.scene.add(new T.Mesh(geo, lambert(0xffffff, { vertexColors: true, flatShading: true })));
-  }
-  buildCitadel() {
-    const V = cities({ glow: 0.25 }), add = (parts, x, z, ry = 0, k = 1, y = BANK) => { const g = toGroup(parts); g.position.set(x, y, z); g.rotation.y = ry; g.scale.setScalar(k); this.scene.add(g); return g; };
-    this.gate = add(V.ngoMon(), 0, -62);
-    this.flag = add(V.kyDai(), 0, -54);
-    [-1, 1].forEach((s) => add(V.rampart(70), s * 47, -64, 0, 1.15));
-    // Điện Thái Hoà và các mái cung điện phía sau
-    [[-9, -84, 1.5], [15, -86, 1.35], [-31, -80, 1.1], [36, -82, 1.2]].forEach(([x, z, k]) => add(V.palace(), x, z, 0, k));
-    // Sông Hương
-    this.waterMat = new T.ShaderMaterial({
-      uniforms: { time: { value: 0 }, fogColor: { value: new T.Color(0xffd9ae) } },
-      vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-      fragmentShader: `varying vec3 vW; uniform float time; uniform vec3 fogColor;
-        float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
-        float n(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
-        void main(){ float w = n(vW.xz * vec2(0.35, 1.7) + time * vec2(0.35, 0.2)) * 0.6 + n(vW.xz * vec2(0.9, 3.6) - time * vec2(0.3, 0.4)) * 0.4;
-          vec3 c = mix(vec3(0.10,0.36,0.46), vec3(0.32,0.60,0.62), w);
-          float path = exp(-pow((vW.x + 14.0) / 9.0, 2.0)); c += vec3(1.0,0.74,0.4) * smoothstep(0.58, 0.72, w) * (0.18 + path * 0.9);
-          gl_FragColor = vec4(mix(c, fogColor, 0.12), 1.0);
-          #include <colorspace_fragment>
-        }`,
-    });
-    const water = new T.Mesh(new T.PlaneGeometry(300, 26), this.waterMat); water.rotation.x = -Math.PI / 2; water.position.set(0, BANK - 1.25, RIVER_Z); this.scene.add(water);
-    // Thuyền rồng xuôi dòng
-    const hull = new T.BoxGeometry(7, 0.9, 1.9, 20, 1, 1), p = hull.attributes.position;
-    for (let i = 0; i < p.count; i++) { const u = p.getX(i) / 3.5; p.setZ(i, p.getZ(i) * (1 - Math.pow(Math.abs(u), 3) * 0.8)); p.setY(i, p.getY(i) + Math.pow(Math.abs(u), 3) * 0.7); }
-    hull.computeVertexNormals();
-    this.boats = [[-20, RIVER_Z + 2, 0.7], [16, RIVER_Z - 3, 0.55], [48, RIVER_Z + 1, 0.8]].map(([x, z, v]) => {
-      const b = add([[hull, V.M.wood], [merge([box(3.8, 1.15, 1.35, -0.2, 0.95)]), V.M.lit], [merge([-1, 1].flatMap((s) => [-2.1, -1.1, -0.1, 0.9, 1.7].map((q) => box(0.1, 1.2, 0.1, q, 0.95, s * 0.72)))), V.M.red], [tileRoof(4.7, 2.3, 0.55, 1.55, { ends: 0.25 }), V.M.yellow], [merge([cone(0.3, 1.3, 5, 3.5, 1.5, 0, 0, 0, -0.5), at(new T.SphereGeometry(0.38, 8, 6), 3.8, 2.1), cone(0.22, 1.1, 5, -3.5, 1.5, 0, 0, 0, 0.6)]), V.M.gold]], x, z, 0, 1, BANK - 1);
-      b.userData.v = v; return b;
-    });
-  }
-  buildTrees(models) {
-    const leaf = [0x5c9a4c, 0xe2452e, 0x7fb357, 0x4b8450].map((c) => lambert(c, { flatShading: true })), bark = lambert(0x6b432c), M = new T.Object3D();
-    const lists = {};
-    for (let i = 0; i < 520; i++) {
-      const x = rand(-105, 105), z = rand(-118, -28), h = height(x, z);
-      if (h < BANK - 0.5) continue;
-      if (z > -94 && z < -46 && (Math.abs(x) < 26 || Math.random() < 0.6)) continue; // chừa khu Ngọ Môn
-      const far = z < -98, k = pick(far ? ['tree_pine', 'tree_pine_tall', 'tree_fat'] : ['tree_oak', 'tree_fat', 'tree_oak']) + '|' + (far ? pick([0, 3]) : pick([0, 1, 2, 3]));
-      M.position.set(x, h - 0.1, z); M.rotation.set(0, rand(0, 6), 0); M.scale.setScalar(rand(1.5, 3)); M.updateMatrix();
-      (lists[k] = lists[k] || []).push(M.matrix.clone());
-    }
-    Object.entries(lists).forEach(([k, list]) => {
-      const [name, li] = k.split('|');
-      models[name].scene.updateMatrixWorld(true);
-      models[name].scene.traverse((o) => {
-        if (!o.isMesh) return;
-        const hsl = o.material.color.getHSL({}), m = new T.InstancedMesh(o.geometry, hsl.h > 0.3 && hsl.h < 0.56 ? leaf[li] : bark, list.length);
-        list.forEach((x, i) => m.setMatrixAt(i, x.clone().multiply(o.matrixWorld)));
-        m.frustumCulled = false; this.scene.add(m);
-      });
-    });
-    this.leaf = leaf; this.bark = bark;
-  }
-  buildHill(models) {
-    const geo = new T.SphereGeometry(17, 40, 22, 0, 6.3, 0, 1.2); geo.scale(1, 0.32, 0.62);
-    const p = geo.attributes.position;
-    for (let i = 0; i < p.count; i++) p.setY(i, p.getY(i) + Math.sin(p.getX(i) * 0.9) * 0.06 + Math.sin(p.getZ(i) * 1.3) * 0.05);
-    geo.computeVertexNormals();
-    const hill = new T.Mesh(geo, lambert(0x9cba55)); hill.position.set(0, -5.42, 1.5); hill.receiveShadow = true; this.scene.add(hill);
-    const surf = (x, z) => { const u = 1 - (x / 17) ** 2 - ((z - 1.5) / 10.54) ** 2; return u > 0 ? -5.42 + 5.44 * Math.sqrt(u) : -20; };
-    const M = new T.Object3D(), blades = [], N = 1500;
-    for (let i = 0; i < N; i++) {
-      const x = rand(-12, 12), z = rand(-5, 6);
-      if (Math.hypot(x, z) < 0.9) continue;
-      M.position.set(x, surf(x, z) - 0.03, z); M.rotation.set(rand(-0.2, 0.2), rand(0, 6), rand(-0.25, 0.25)); M.scale.set(1, rand(0.5, 1.5), 1); M.updateMatrix(); blades.push(M.matrix.clone());
-    }
-    const blade = new T.PlaneGeometry(0.07, 0.6, 1, 2); blade.translate(0, 0.3, 0);
-    const bp = blade.attributes.position; for (let i = 0; i < bp.count; i++) if (bp.getY(i) > 0.5) bp.setX(i, 0);
-    this.grassMat = lambert(0xb9cf62, { side: T.DoubleSide });
-    this.grassMat.onBeforeCompile = (sh) => {
-      sh.uniforms.uT = this.wind = { value: 0 };
-      sh.vertexShader = `uniform float uT;\n${sh.vertexShader}`.replace('#include <begin_vertex>', '#include <begin_vertex>\nfloat gx = instanceMatrix[3][0] * 0.6 + instanceMatrix[3][2]; transformed.x += position.y * position.y * (0.35 + 0.35 * sin(uT * 2.6 - gx));');
-    };
-    const grass = new T.InstancedMesh(blade, this.grassMat, blades.length); blades.forEach((m, i) => grass.setMatrixAt(i, m));
-    grass.frustumCulled = false; grass.receiveShadow = true; this.scene.add(grass);
-
-    const place = (name, x, z, s, f) => {
-      const o = models[name].scene.clone(true);
-      o.traverse((m) => { if (m.isMesh) { m.castShadow = true; const h = m.material.color.getHSL({}); if (f) m.material = f(h, m.material); } });
-      o.position.set(x, surf(x, z) - 0.05, z); o.scale.setScalar(s); o.rotation.y = rand(0, 6); this.scene.add(o); return o;
-    };
-    const green = (h) => h.h > 0.3 && h.h < 0.56;
-    this.side = [
-      place('tree_oak', -6.6, -1.2, 3.7, (h) => (green(h) ? this.leaf[1] : this.bark)), place('tree_oak', 7.4, -1.4, 4, (h) => (green(h) ? this.leaf[2] : this.bark)),
-      place('tree_fat', 11.4, -2.2, 3.6, (h) => (green(h) ? this.leaf[2] : this.bark)), place('tree_fat', -11.2, -2, 3.6, (h) => (green(h) ? this.leaf[2] : this.bark)),
-    ];
-    const rock = lambert(0xa89f90, { flatShading: true });
-    [[-3.1, -0.4, 2.2], [3.6, 0.5, 2.6], [-4.4, 2.4, 2.8], [4.9, 2.6, 2]].forEach(([x, z, s]) => place('rock_small', x, z, s, () => rock));
-    for (let i = 0; i < 12; i++) place('flower_red', rand(-6, 6), rand(0.2, 4), rand(1.4, 2.2), (h, m) => (green(h) ? this.leaf[3] : m));
-  }
-  buildAir() {
-    const tex = canvasTexture(256, 128, (c) => { [[70, 80, 38], [110, 62, 48], [155, 70, 42], [190, 86, 30], [130, 88, 44]].forEach(([x, y, r]) => { const g = c.createRadialGradient(x, y, r * 0.2, x, y, r); g.addColorStop(0, 'rgba(255,250,240,.95)'); g.addColorStop(1, 'rgba(255,240,220,0)'); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }); });
-    this.clouds = Array.from({ length: 16 }, (_, i) => {
-      const mist = i > 8, s = new T.Sprite(new T.SpriteMaterial({ map: tex, transparent: true, opacity: mist ? 0.5 : 0.85, depthWrite: false, fog: false }));
-      const k = mist ? rand(30, 55) : rand(26, 50);
-      s.scale.set(k, k * (mist ? 0.22 : 0.42), 1);
-      s.position.set(rand(-110, 110), mist ? rand(-5, -2) : rand(28, 66), mist ? rand(-104, -92) : rand(-170, -130));
-      s.userData.v = mist ? rand(0.5, 1.2) : rand(0.8, 1.6);
-      this.scene.add(s); return s;
-    });
-    // Đàn nhạn bay chữ V.
-    const wing = new T.BufferGeometry(); wing.setAttribute('position', new T.BufferAttribute(new Float32Array([0, 0, 0.25, 0, 0, -0.35, 1.3, 0, -0.1]), 3)); wing.computeVertexNormals();
-    const ink = new T.MeshBasicMaterial({ color: 0x4a3a44, side: T.DoubleSide, fog: false });
-    this.geese = new T.Group();
-    this.birds = Array.from({ length: 9 }, (_, i) => {
-      const b = new T.Group(), k = Math.ceil(i / 2), s = i % 2 ? 1 : -1;
-      const l = new T.Mesh(wing, ink), r = new T.Mesh(wing, ink); l.scale.x = -1; b.add(l, r);
-      b.position.set(-k * 1.9, k * 0.12, s * k * 1.6); b.rotation.y = Math.PI / 2; b.userData = { l, r, p: k * 0.5 }; this.geese.add(b); return b;
-    });
-    this.geese.position.set(-70, 24, -95); this.scene.add(this.geese);
-    const N = 70, lg = new T.CircleGeometry(0.11, 5); lg.scale(1, 0.6, 1);
+    this.back = new Backdrop(scene, 'hue', { water: { d: [0.815, 0.885], n: [0.83, 0.92] }, pivot: 0.1, strength: 0.7 });
+    // Gò cỏ nằm sẵn trong phông, chỉ cần bóng đổ dưới chân cung thủ
+    const tex = canvasTexture(128, 128, (c) => { const g = c.createRadialGradient(64, 64, 4, 64, 64, 62); g.addColorStop(0, 'rgba(28,22,6,.75)'); g.addColorStop(0.55, 'rgba(28,22,6,.38)'); g.addColorStop(1, 'rgba(28,22,6,0)'); c.fillStyle = g; c.fillRect(0, 0, 128, 128); });
+    this.shade = new T.Mesh(new T.PlaneGeometry(3.4, 1.15), new T.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, depthTest: false }));
+    this.shade.rotation.set(-Math.PI / 2, 0, 0); this.shade.renderOrder = -20; scene.add(this.shade);
+    const N = 60, lg = new T.CircleGeometry(0.11, 5); lg.scale(1, 0.6, 1);
     this.leaves = new T.InstancedMesh(lg, new T.MeshBasicMaterial({ side: T.DoubleSide }), N); this.leaves.frustumCulled = false;
     this.leafData = Array.from({ length: N }, (_, i) => { this.leaves.setColorAt(i, new T.Color(pick([0xe2452e, 0xff6a4a, 0xf7c64a]))); return { x: rand(-13, 13), y: rand(-1, 11), z: rand(-15, 5), v: rand(0.5, 1.2), p: rand(0, 6) }; });
-    this.scene.add(this.leaves); this.M = new T.Object3D();
+    scene.add(this.leaves); this.M = new T.Object3D();
   }
   update(t, dt) {
-    if (this.wind) this.wind.value = t;
-    this.waterMat.uniforms.time.value = t;
-    this.boats.forEach((b, i) => { b.position.x += dt * b.userData.v; if (b.position.x > 70) b.position.x = -70; b.rotation.z = Math.sin(t * 0.9 + i) * 0.02; });
-    this.clouds.forEach((c) => { c.position.x += dt * c.userData.v; if (c.position.x > 125) c.position.x = -125; });
-    this.geese.position.x += dt * 5; if (this.geese.position.x > 95) this.geese.position.set(-95, rand(18, 32), -95);
-    this.birds.forEach((b) => { const a = Math.sin(t * 5 + b.userData.p) * 0.5; b.userData.r.rotation.z = a; b.userData.l.rotation.z = -a; });
+    this.back.update(t);
     this.leafData.forEach((l, i) => {
       l.x += dt * (1.6 + Math.sin(t + l.p)); l.y -= dt * l.v * 0.6; if (l.x > 13) l.x = -13; if (l.y < -1.5) l.y = 11;
       this.M.position.set(l.x, l.y + Math.sin(t * 2 + l.p) * 0.2, l.z); this.M.rotation.set(t * l.v * 2, t * l.v + l.p, l.p); this.M.updateMatrix(); this.leaves.setMatrixAt(i, this.M.matrix);
@@ -348,15 +190,14 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
   const cfg = DIFFS[diff] || DIFFS.normal;
   return createShell({
     theme: 'g3-kite', loadingText: 'Đang thả diều…', bestKey: 'hsk_kite_best_v1',
-    models: ['scholar', 'tree_oak', 'tree_fat', 'tree_pine', 'tree_pine_tall', 'rock_small', 'flower_red'],
+    models: ['scholar'], ready: loadScene('hue'),
     labels: { win: 'Thần tiễn!', lose: 'Hết tên rồi!', again: 'Bắn lại' }, speak, onExit, run,
   });
 
   function run(sh, assets) {
     const { root, $, sfx, renderer, later, popup } = sh;
-    renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFShadowMap;
     const scene = new T.Scene(), camera = new T.PerspectiveCamera(50, 1, 0.1, 420);
-    const valley = new Valley(scene, assets);
+    const valley = new Valley(scene);
     const particles = new Particles(scene, 600);
     const showKeys = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -393,14 +234,12 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       camera.fov = portrait ? 58 : 44; camera.updateProjectionMatrix();
       halfW = 24.5 * Math.tan((camera.fov / 2) * Math.PI / 180) * camera.aspect;
       particles.mat.uniforms.scale.value = h * sh.pixelRatio;
-      valley.gate.position.x = portrait ? 4.5 : 9; valley.flag.position.x = portrait ? -13 : -16;
-      valley.side[0].position.x = portrait ? -4.7 : -9.8; valley.side[1].position.x = portrait ? 4.9 : 10.4;
-      hero.position.x = portrait ? -1.15 : -3;
+      valley.back.fit(w, h, portrait ? [0.2, 3.5, 10.2] : [0.4, 3, 9.8], [0, portrait ? 6.1 : 4.7, KITE_Z], camera.fov);
+      hero.position.x = portrait ? -1.15 : -3; valley.shade.position.set(hero.position.x + 1.05, 0.03, -0.35);
       active.forEach((k, i) => slotFor(k, i));
       clearCard();
     };
     sh.canPause = () => mode === 'play' || mode === 'count';
-    sh.lowQuality = () => { valley.sun.castShadow = false; };
 
     // Hạ các con diều vừa đủ để không con nào bay khuất sau thẻ đề bài.
     const rest = new T.PerspectiveCamera(), top = new T.Vector3();
@@ -431,8 +270,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
       if (posing) scholar.cheer(0);
       posing = 0; aimGoal.set(0, 0.35, -1).normalize();
       sfx.season = 2;
-      // Mở màn đứng gần cung thủ rồi lùi ra toàn cảnh.
-      camPos.set(hero.position.x + 2.6, 2.1, 4.6); look.set(hero.position.x + 0.3, 1.5, 0);
+      near = 1; // mở màn cận cảnh rồi lùi ra
       sh.place('顺化', 'Shùnhuà', 'Cố đô Huế', 4200);
       sh.countdown(() => { popup('射!', 'cn go'); sfx.play('go'); sfx.startMusic(); mode = 'play'; later(0.45, nextQuestion); });
     };
@@ -561,7 +399,7 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
     };
 
     const look = new T.Vector3(0, 6, -14), camPos = new T.Vector3(7, 9, 2), side = new T.Vector3(), dir = new T.Vector3(), hand = new T.Vector3(), pull = new T.Vector3();
-    let draw = 0;
+    let draw = 0, near = 1, sway = 0;
 
     sh.frame = (dt) => {
       const t = sh.time;
@@ -647,12 +485,11 @@ export function startKite3D({ deck, pool, diff, speak, onExit }) {
 
       /* Camera */
       shake = damp(shake, 0, 6, dt);
-      const end = mode === 'end';
-      const target = portrait ? v.set(0.2, 3.5, 10.2) : v.set(0.4, 3, 9.8);
-      if (end) target.set(hero.position.x + (portrait ? 1.6 : 3.4), 2.2, portrait ? 6.8 : 5.6);
-      camPos.x = damp(camPos.x, target.x + aim.x * (end ? 0 : 0.8), 1.9, dt); camPos.y = damp(camPos.y, target.y, 1.9, dt); camPos.z = damp(camPos.z, target.z, 1.9, dt);
-      v2.set(end ? hero.position.x : aim.x * 1.4, end ? 2 : portrait ? 6.1 : 4.7, end ? 0 : KITE_Z);
-      look.x = damp(look.x, v2.x, 2.4, dt); look.y = damp(look.y, v2.y, 2.4, dt); look.z = damp(look.z, v2.z, 2.4, dt);
+      near = damp(near, mode === 'end' ? 0.12 : 0, 1.5, dt);
+      camera.zoom = 1 + near * 0.34; camera.updateProjectionMatrix();
+      camPos.set(portrait ? 0.2 : 0.4, portrait ? 3.5 : 3, portrait ? 10.2 : 9.8);
+      sway = damp(sway, reduce ? 0 : aim.x, 1.9, dt); camPos.x += sway * 0.25;
+      look.set(sway * 0.3, portrait ? 6.1 : 4.7, KITE_Z);
       camera.position.copy(camPos); camera.lookAt(look);
       if (shake > 0.01) { camera.position.x += rand(-1, 1) * shake * 0.35; camera.position.y += rand(-1, 1) * shake * 0.35; }
       renderer.render(scene, camera);

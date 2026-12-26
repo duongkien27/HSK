@@ -319,7 +319,7 @@ function setupLevelPicker() {
 function homeSlides() {
   const first = LESSONS[0] ? LESSONS[0].id : 1;
   return [
-    ...Object.entries(GAMES).map(([id, g]) => ({ kicker: 'Trò chơi 3D', title: g.title, text: g.desc, cta: 'Chơi ngay', href: `#/games/${id}`, image: gameCover(g) })),
+    ...Object.entries(GAMES).map(([id, g]) => ({ kicker: g.kicker || 'Trò chơi 3D', title: g.title, text: g.desc, cta: 'Chơi ngay', href: `#/games/${id}`, image: gameCover(g) })),
     {
       kicker: 'Luyện thi', title: 'Đề thi thử chính thức', text: 'Đề mẫu của CTI, có file nghe, tính giờ và chấm điểm ngay trên web.', cta: 'Làm thử', href: '#/mock-exam',
       visual: '<div class="pv-exam"><i>1</i><b class="ok">A</b><b>B</b><b>C</b><i>2</i><b>A</b><b>B</b><b class="ok">C</b><i>3</i><b>A</b><b class="ok">B</b><b>C</b></div>',
@@ -2040,6 +2040,12 @@ function ensureAiChatWidget() {
 
 /* ===== Trò chơi từ vựng ===== */
 const GAMES = {
+  travel: {
+    title: 'Du lịch Trung Quốc', cover: 'travel', bestKey: 'hsk_travel_best_v1', script: 'travel.js', entry: 'startTravel', kicker: 'Phim tương tác',
+    desc: 'Đi tàu hoặc bay tới Bắc Kinh, nghe chỉ đường, mua hàng, trò chuyện và chụp ảnh ở Cố Cung.',
+    how: ['Nghe hoặc đọc câu tiếng Trung rồi chọn cách trả lời.', 'Bí quá thì bấm "Xem chữ" để hiện chữ, pinyin và nghĩa.', '12 câu trình độ HSK 1, xong được bưu thiếp mang về. Các thành phố khác sẽ mở sau.'],
+    story: true, start: 'Lên đường',
+  },
   'word-drop': {
     title: 'Rơi chữ', cover: 'lantern', bestKey: 'hsk_lantern_best_v1', script: 'lantern3d.js', entry: 'startLantern3D',
     desc: 'Chọn đúng nghĩa để chiếc đèn trời đang rơi bừng sáng và bay lên.',
@@ -2071,7 +2077,7 @@ function renderGamesHub(main) {
   main.innerHTML = `
     <div class="main-inner">
       <div class="section-title">${GAME_ICON_SVG} Trò chơi từ vựng</div>
-      <p class="page-desc">Ôn từ vựng ${APP_CONFIG.level} bằng trò chơi 3D. Mỗi lượt 20 từ, khoảng 2–3 phút.</p>
+      <p class="page-desc">Ôn từ vựng ${APP_CONFIG.level} bằng trò chơi. Mỗi lượt khoảng 2–5 phút.</p>
       <div class="games-grid">
         ${Object.entries(GAMES).map(([id, g]) => `
           <a href="#/games/${id}" class="game-card">
@@ -2106,14 +2112,14 @@ function renderGameSetup(main, id) {
         </div>
         <div class="gs-body">
           <ul class="gs-how">${g.how.map(h => `<li>${h}</li>`).join('')}</ul>
-          <fieldset><legend>Ôn từ nào?</legend>
+          ${g.story ? '' : `<fieldset><legend>Ôn từ nào?</legend>
             <div class="gs-opts four">${chips('scope', [['all', 'Tất cả', `${totalVocabCount()} từ`], ['unknown', 'Chưa thuộc', `${unknown} từ`], ['mistakes', 'Hay sai', `${mistakeKeys().length} từ`], ['lesson', 'Theo bài', 'Chọn một bài']], pref.scope)}</div>
             <select name="lesson" aria-label="Chọn bài">${LESSONS.map(l => `<option value="${l.id}" ${l.id === pref.lesson ? 'selected' : ''}>Bài ${l.id}: ${l.title_vn} (${l.vocabCount} từ)</option>`).join('')}</select>
           </fieldset>
           <fieldset><legend>Tốc độ <small>(thời gian cho mỗi từ)</small></legend>
             <div class="gs-opts">${chips('diff', Object.entries(g.diffs).map(([k, v]) => [k, ...v]), pref.diff)}</div>
           </fieldset>
-          ${g.pinyin ? `<label class="gs-switch"><span><b>Hiện pinyin</b><small>Tắt để luyện nhận mặt chữ</small></span><input type="checkbox" name="pinyin" ${pref.pinyin ? 'checked' : ''}><i></i></label>` : ''}
+          ${g.pinyin ? `<label class="gs-switch"><span><b>Hiện pinyin</b><small>Tắt để luyện nhận mặt chữ</small></span><input type="checkbox" name="pinyin" ${pref.pinyin ? 'checked' : ''}><i></i></label>` : ''}`}
           <p class="gs-error" role="alert" hidden></p>
           <button class="gs-start" id="gsStart">${g.start}</button>
         </div>
@@ -2124,12 +2130,17 @@ function renderGameSetup(main, id) {
   const btn = document.getElementById('gsStart');
   const error = form.querySelector('.gs-error');
   const showError = (msg) => { error.textContent = msg; error.hidden = !msg; };
-  const sync = () => { form.elements.lesson.hidden = form.elements.scope.value !== 'lesson'; showError(''); };
+  const sync = () => { if (g.story) return; form.elements.lesson.hidden = form.elements.scope.value !== 'lesson'; showError(''); };
   form.addEventListener('change', sync);
   sync();
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (g.story) {
+      btn.disabled = true; btn.textContent = 'Đang tải…';
+      try { await startGame(g, [], {}); } catch (err) { console.error(err); showError('Không tải được game. Kiểm tra mạng rồi thử lại.'); } finally { btn.disabled = false; btn.textContent = g.start; }
+      return;
+    }
     const f = form.elements;
     const lessonId = Number(f.lesson.value);
     const opts = { scope: f.scope.value, lesson: lessonId, diff: f.diff.value, pinyin: f.pinyin ? f.pinyin.checked : true };

@@ -1203,6 +1203,7 @@ html, body {
 
 .home-games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .home-game { position: relative; overflow: hidden; border-radius: 18px; aspect-ratio: 16 / 10; color: #fff; text-decoration: none; background: #1c1638; }
+.home-game.wide { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
 .home-game img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
 .home-game:hover img { transform: scale(1.05); }
 .home-game > div { position: absolute; inset: auto 0 0; padding: 56px 20px 18px; background: linear-gradient(180deg, rgba(28, 22, 56, 0), rgba(28, 22, 56, .88) 58%); }
@@ -1271,7 +1272,7 @@ html, body {
   .level-info { padding: 12px 14px; }
   .level-info p { margin-bottom: 6px; }
   .home-games { grid-template-columns: 1fr; gap: 12px; }
-  .home-game { aspect-ratio: 16 / 9; }
+  .home-game, .home-game.wide { aspect-ratio: 16 / 9; }
   .home-links a { gap: 2px 12px; display: grid; grid-template-columns: 1fr auto; align-items: center; }
   .home-links a::after { grid-area: 1 / 2 / 3 / 3; }
 }
