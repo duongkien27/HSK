@@ -958,8 +958,9 @@ function renderLesson(main, lesson, tab) {
 
 function renderVocabTab(el, lesson) {
   el.innerHTML = `
-    <div class="vocab-toolbar">
-      <input type="search" id="lessonVocabSearch" placeholder="Lọc từ vựng trong bài này…">
+    <div class="vocab-toolbar lesson-vocab-bar">
+      <input type="search" id="lessonVocabSearch" placeholder="Lọc từ vựng…" aria-label="Lọc từ vựng trong bài này">
+      <button type="button" class="btn btn-primary" id="lessonFlashcard">${CARDS_ICON_SVG} Flashcard</button>
     </div>
     <div class="vocab-card-list" id="lessonVocabList"></div>
   `;
@@ -973,6 +974,16 @@ function renderVocabTab(el, lesson) {
     attachVocabRowEvents(listEl);
   }
   search.addEventListener('input', renderList);
+  // Cả bài, kể cả khi đang lọc.
+  document.getElementById('lessonFlashcard').addEventListener('click', () => {
+    if (!items.length) return;
+    fcMode = 'hanzi';
+    fcScope = 'lesson-' + lesson.id;
+    fcDeck = items.slice();
+    shuffle(fcDeck);
+    fcIndex = 0;
+    openFlashcardModal();
+  });
   renderList();
 }
 
@@ -2287,6 +2298,7 @@ function closeFlashcardModal(goOn = false) {
   const run = fcRun;
   fcRun = null;
   if (run) run.done(run.passed.size === run.total, goOn);
+  document.querySelectorAll('.vocab-row[data-key]').forEach(paintKnownRow); // danh sách từ phía sau: vừa đánh dấu trong thẻ
 }
 
 function showFlashcard() {
