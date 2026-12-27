@@ -913,7 +913,7 @@ onAuthStateChanged(auth, (user) => {
   watchNotices(user);
   window.__hskAuthUser = user;
   window.__hskNick = user ? nickApi : null;
-  window.__hskOnline = user && user.email === ADMIN_EMAIL ? watchOnline : null;
+  window.__hskOnline = user && user.email === ADMIN_EMAIL ? { watch: watchOnline, count: countUsers } : null;
   window.__hskRank = user ? Object.assign({ admin: user.email === ADMIN_EMAIL ? rankAdmin : null }, rankApi) : null;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
   if (user) {
@@ -1086,6 +1086,13 @@ function watchOnline(show, fail) {
     }), ONLINE_MS),
     fail
   );
+}
+
+// Đếm ngay trên máy chủ, mỗi số chỉ tốn một lượt đọc cho 1000 tài khoản. updatedAt đổi mỗi ngày ở lần vào đầu tiên (streak).
+function countUsers() {
+  const users = collection(db, "users"), t = new Date(), day = (back) => new Date(t.getFullYear(), t.getMonth(), t.getDate() - back).getTime();
+  return Promise.all([users, ...[0, 6, 29].map((back) => query(users, where("updatedAt", ">=", day(back))))]
+    .map((q) => getCountFromServer(q).then((s) => s.data().count)));
 }
 
 /* ===== Thông báo từ admin =====

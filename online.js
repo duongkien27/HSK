@@ -1,4 +1,4 @@
-/* Bảng "Đang online" ở trang cá nhân, chỉ tài khoản admin thấy. Dữ liệu: watchOnline() trong firebase-sync.js. */
+/* Số người dùng và bảng "Đang online" ở trang cá nhân, chỉ tài khoản admin thấy. Dữ liệu: countUsers() và watchOnline() trong firebase-sync.js. */
 (function () {
   var card = document.getElementById("onlineCard"), body = document.getElementById("onlineBody"), title = document.getElementById("onlineTitle");
   var RECENT = 10, people = null, limit = 180000, stop = null;
@@ -58,9 +58,27 @@
     body.replaceChildren(on.length ? table(on, true) : el("p", "rank-note", "Chưa có ai online."));
     if (off.length) body.append(el("h3", "online-sub", "Vừa ghé trong 24 giờ qua"), table(off, false));
   }
+  function drawCounts(nums) {
+    var host = document.getElementById("userCounts");
+    host.replaceChildren.apply(host, ["Tổng số", "Vào hôm nay", "Trong 7 ngày", "Trong 30 ngày"].map(function (label, i) {
+      var box = el("div");
+      box.append(el("dt", "", label), el("dd", "", nums ? nums[i].toLocaleString("vi-VN") : "–"));
+      return box;
+    }));
+  }
+  function counts() {
+    var api = window.__hskOnline;
+    document.getElementById("usersCard").hidden = !api;
+    if (!api) return;
+    drawCounts(null);
+    api.count().then(drawCounts, function (e) {
+      console.warn("Không đếm được người dùng:", e);
+      document.getElementById("userCounts").textContent = "Chưa tải được, hãy tải lại trang.";
+    });
+  }
   function start() {
     end();
-    var watch = window.__hskOnline;
+    var watch = window.__hskOnline && window.__hskOnline.watch;
     card.hidden = !watch;
     if (!watch || document.hidden) return;
     if (!people) body.textContent = "Đang tải…";
@@ -70,8 +88,8 @@
     });
   }
   function end() { if (stop) stop(); stop = null; }
-  window.addEventListener("hsk:auth-changed", function () { people = null; start(); });
+  window.addEventListener("hsk:auth-changed", function () { people = null; counts(); start(); });
   document.addEventListener("visibilitychange", function () { if (document.hidden) end(); else start(); }); // không xem thì không tốn lượt đọc
   setInterval(function () { if (stop) draw(); }, 30000);
-  if (window.__hskAuthUser) start();
+  if (window.__hskAuthUser) { counts(); start(); }
 })();

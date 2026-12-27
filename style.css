@@ -2205,3 +2205,9 @@ body:has(> .home)::before { background: rgba(255, 255, 255, .78); -webkit-backdr
 /* Nút Flashcard cạnh ô lọc từ của bài */
 .lesson-vocab-bar { flex-wrap: nowrap; } .lesson-vocab-bar input[type=search] { flex: 1; min-width: 0; }
 .lesson-vocab-bar .btn { flex: none; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+
+/* Số người dùng (trang cá nhân của admin) */
+.user-counts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px 10px; margin: 0; font-size: 14.5px; }
+.user-counts > div { display: flex; flex-direction: column; } .user-counts dt { font-size: 13.5px; color: #6b6358; }
+.user-counts dd { margin: 0; font-size: 26px; font-weight: 800; line-height: 1.3; color: var(--ink); font-variant-numeric: tabular-nums; } .user-counts > div:first-child dd { color: var(--accent-ink); }
+@media (max-width: 560px) { .user-counts { grid-template-columns: repeat(2, 1fr); } }
