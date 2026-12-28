@@ -20,7 +20,7 @@
   // Trang xem tự do: trang khác miền, hoặc trang chọn cấp độ / trang chủ cấp độ (không kèm đường dẫn tính năng).
   function openLink(a) {
     var u = new URL(a.href, location.href);
-    return u.origin !== location.origin || (!/\/(profile|giai-tu)\.html$/.test(u.pathname) && /^(#\/?(home)?)?$/.test(u.hash));
+    return u.origin !== location.origin || (!/\/(profile|giai-tu|ke-hoach)\.html$/.test(u.pathname) && /^(#\/?(home)?)?$/.test(u.hash));
   }
 
   window.addEventListener("click", function (e) {

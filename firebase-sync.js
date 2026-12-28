@@ -68,6 +68,7 @@
    10) push (nhắc học qua thông báo của máy): không đi qua localStorage, mỗi máy
       ghi thẳng ô của mình, xem reminder.js.
 
+   13) plan: theo dõi kế hoạch thi của admin, ghi thẳng từng mục, xem ke-hoach.js.
    12) on: lúc gần nhất tài khoản mở trang, theo giờ máy chủ, xem pingOnline().
 
    KHÔNG BAO GIỜ đẩy lên khi chưa đọc xong cloud của đúng tài khoản này (xem
@@ -767,6 +768,7 @@ async function runSync(uid) {
 
   rankOff = !!cloud.rankOff;
   tops = cloud.tops || {};
+  plan = cloud.plan || {};
   if (typeof cloud.nick === "string") nick = cloud.nick;
 
   // Báo cho trang vẽ lại theo dữ liệu mới nhất (trang có thể đã hiện trước khi đọc xong).
@@ -914,6 +916,8 @@ onAuthStateChanged(auth, (user) => {
   window.__hskAuthUser = user;
   window.__hskNick = user ? nickApi : null;
   window.__hskOnline = user && user.email === ADMIN_EMAIL ? { watch: watchOnline, count: countUsers } : null;
+  plan = {};
+  window.__hskPlan = user && user.email === ADMIN_EMAIL ? planApi : null;
   window.__hskRank = user ? Object.assign({ admin: user.email === ADMIN_EMAIL ? rankAdmin : null }, rankApi) : null;
   window.dispatchEvent(new CustomEvent("hsk:auth-changed", { detail: { user } }));
   if (user) {
@@ -1033,6 +1037,27 @@ const nickApi = {
     publishRank(true);
     window.dispatchEvent(new CustomEvent("hsk:nick"));
   },
+};
+/* Kế hoạch thi (ke-hoach.js). change: { "t.mã": giá trị, null là xoá }, tối đa hai cấp. Đổi trên trang ngay, lưu hỏng thì trả lại như cũ. */
+let plan = {};
+const planApi = {
+  data: () => plan,
+  async save(change) {
+    const uid = currentUser.uid, paths = Object.keys(change), before = {}, payload = {};
+    const put = (path, v) => { const [k, id] = path.split("."); plan = { ...plan, [k]: { ...plan[k] } }; if (v == null) delete plan[k][id]; else plan[k][id] = v; };
+    paths.forEach((path) => {
+      const [k, id] = path.split(".");
+      before[path] = (plan[k] || {})[id];
+      put(path, change[path]);
+      payload["plan." + path] = change[path] == null ? deleteField() : change[path];
+    });
+    try { await updateUser(doc(db, "users", uid), payload); } catch (e) {
+      if (currentUser && currentUser.uid === uid) paths.forEach((path) => put(path, before[path]));
+      throw e;
+    }
+  },
+  // Gọi từ trang bài học (srs.js, app.js) khi làm xong Bài hôm nay hoặc Quiz của HSK4.
+  log(path, value) { planApi.save({ [path]: value }).catch((e) => console.warn("Không ghi được vào kế hoạch:", e)); },
 };
 const rankAdmin = {
   hide: (uid, on) => setDoc(rankRef, { [uid]: { x: on ? 1 : deleteField() } }, { merge: true }),

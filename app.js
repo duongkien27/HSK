@@ -1094,6 +1094,7 @@ function renderQuizTab(el, lesson) {
   }
 
   function renderResult() {
+    if (window.__hskPlan && /^hsk4/.test(KNOWN_KEY)) window.__hskPlan.log(`q.${lesson.id}`, [score, questions.length, Date.now()].join(',')); // ke-hoach.js
     const pct = Math.round((score / questions.length) * 100);
     const icon = pct >= 80 ? '🎉' : pct >= 50 ? '👍' : '💪';
     el.innerHTML = `
@@ -2042,6 +2043,11 @@ function ensureAiChatWidget() {
       fetchAiQuota().then(q => renderAiQuota(quotaEl, q));
     }
   }
+
+  // Bài viết gửi sang từ trang kế hoạch (ke-hoach.js): điền sẵn, người học tự bấm Gửi.
+  let ask = null;
+  try { ask = sessionStorage.getItem('hsk_ai_ask'); sessionStorage.removeItem('hsk_ai_ask'); } catch (e) { /* storage unavailable */ }
+  if (ask) { fab.click(); input.value = ask; input.rows = 5; }
 
   sendBtn.addEventListener('click', send);
   input.addEventListener('keydown', e => {

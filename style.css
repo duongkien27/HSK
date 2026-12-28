@@ -2211,3 +2211,43 @@ body:has(> .home)::before { background: rgba(255, 255, 255, .78); -webkit-backdr
 .user-counts > div { display: flex; flex-direction: column; } .user-counts dt { font-size: 13.5px; color: #6b6358; }
 .user-counts dd { margin: 0; font-size: 26px; font-weight: 800; line-height: 1.3; color: var(--ink); font-variant-numeric: tabular-nums; } .user-counts > div:first-child dd { color: var(--accent-ink); }
 @media (max-width: 560px) { .user-counts { grid-template-columns: repeat(2, 1fr); } }
+
+/* Kế hoạch thi (ke-hoach.js) */
+#planCardBody p { margin: 0 0 10px; font-size: 15px; } #planCardBody .btn { display: inline-block; margin-top: 14px; text-decoration: none; }
+.kh-head h1, .kh-write h1 { margin: 0 0 6px; font-size: 25px; line-height: 1.25; color: var(--ink); } .kh-head p { margin: 0 0 10px; font-size: 15px; line-height: 1.5; } .kh-head p:last-child { margin: 0; }
+.kh-bar { display: block; height: 8px; margin: 0 0 10px; border-radius: 8px; background: var(--line); overflow: hidden; } .kh-bar i { display: block; height: 100%; border-radius: 8px; background: var(--green); }
+.kh-save { min-height: 0; margin: 0; font-size: 14px; color: #6b6358; } .kh-save.bad, .kh-err { color: var(--red); font-weight: 650; }
+.kh-sub { margin: 0 0 8px; font-size: 14.5px; line-height: 1.5; color: #6b6358; }
+.kh-nav { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; } .profile-card .kh-nav h2 { flex: 1; margin: 0; text-align: center; font-size: 18px; }
+.kh-nav button { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; } .kh-nav button:disabled { opacity: .35; cursor: default; }
+.kh-list { margin: 0; padding: 0; list-style: none; }
+.kh-task { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--line); } .kh-task:first-child { border-top: 0; }
+.kh-task label { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; font-size: 15.5px; line-height: 1.45; cursor: pointer; }
+.kh-task input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--green); cursor: pointer; } .kh-task input:disabled { cursor: default; }
+.kh-task small, .kh-essays small { display: block; margin-top: 2px; font-size: 13.5px; color: #6b6358; } .kh-task small.late { color: var(--red); font-weight: 650; }
+.kh-task.done label > span, .kh-task.skip label > span { color: #6b6358; } .kh-task.skip label > span { text-decoration: line-through; }
+.kh-task > a { flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 10px; background: var(--orange-light); color: var(--accent-ink); font-size: 14.5px; font-weight: 700; text-decoration: none; } .kh-task > button { flex: none; min-height: 40px; font-size: 14px; }
+.plan-page summary { cursor: pointer; } .plan-page summary h2 { display: inline; margin: 0; } .plan-page details[open] > summary { margin-bottom: 8px; } .plan-page details .btn { margin-top: 10px; }
+.kh-week { border-top: 1px solid var(--line); } .kh-week:first-child { border-top: 0; }
+.kh-week > button { display: grid; grid-template-columns: 150px 1fr 90px 48px; align-items: center; gap: 4px 14px; width: 100%; padding: 13px 8px; border: 0; background: none; color: var(--ink); font: inherit; font-size: 14.5px; text-align: left; cursor: pointer; }
+.kh-week > button strong { font-weight: 650; } .kh-week > button span { color: #6b6358; } .kh-week > button b { color: var(--ink); } .kh-week .kh-bar { margin: 0; } .kh-week em { font-style: normal; text-align: right; font-variant-numeric: tabular-nums; }
+.kh-week.now { margin: 0 -8px; padding: 0 8px; border-radius: 12px; background: var(--orange-light); }
+.kh-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; padding: 2px 8px 14px; }
+.kh-days button { display: flex; flex-direction: column; align-items: center; gap: 1px; min-width: 0; padding: 8px 0; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); font: inherit; font-size: 13.5px; cursor: pointer; } .kh-days small { font-size: 12.5px; color: #6b6358; }
+.kh-days .full { background: #e1f3e4; border-color: #b5dcbd; } .kh-days .on { border-color: var(--accent-ink); box-shadow: 0 0 0 1px var(--accent-ink); }
+.kh-mock { border-top: 1px solid var(--line); } .kh-mock summary { padding: 13px 0; font-size: 15px; } .kh-mock summary b { margin-right: 14px; } .kh-mock summary span { margin-right: 12px; color: #6b6358; } .plan-page .ok { color: var(--green) !important; font-weight: 650; } .plan-page .low { color: var(--red) !important; font-weight: 650; }
+.kh-mock p { margin: 0 0 10px; font-size: 14.5px; } .kh-mock form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-bottom: 16px; } .kh-mock fieldset { display: flex; flex-wrap: wrap; gap: 8px 12px; min-width: 0; margin: 0; padding: 8px 12px 12px; border: 1px solid var(--line); border-radius: 12px; } .kh-mock legend { padding: 0 4px; font-weight: 700; }
+.kh-mock input { width: 68px; padding: 9px 8px; border: 1px solid #cfc4b4; border-radius: 8px; font-size: 16px; } .kh-mock input[readonly] { background: var(--bg); } .kh-note { grid-column: 1 / -1; font-size: 14.5px; } .kh-mock .kh-err { grid-column: 1 / -1; margin: 0; } .kh-mock .kh-err:empty { display: none; } .kh-mock .btn { justify-self: start; margin: 0; }
+.kh-note textarea, #khText { display: block; width: 100%; margin-top: 6px; padding: 12px 14px; border: 1px solid #cfc4b4; border-radius: 12px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; line-height: 1.5; resize: vertical; }
+.kh-essays { margin: 0; padding: 0; list-style: none; } .kh-essays li { border-top: 1px solid var(--line); } .kh-essays li:first-child { border-top: 0; }
+.kh-essays a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 0; color: var(--ink); font-size: 15px; text-decoration: none; } .kh-essays em { flex: none; font-style: normal; font-size: 14.5px; color: #6b6358; }
+.kh-how { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.6; }
+.kh-write h1 { margin-top: 12px; } #khTopic { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.45; } #khPlan { margin: 10px 0 18px; padding-left: 20px; font-size: 14.5px; line-height: 1.55; } .kh-label { font-size: 14.5px; font-weight: 700; } #khText { font-size: 20px; line-height: 1.7; }
+.kh-meter { display: flex; justify-content: space-between; margin: 10px 0 4px; font-size: 16px; font-variant-numeric: tabular-nums; } .kh-btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 10px; } .kh-btns a { text-decoration: none; } .kh-btns [hidden] { display: none; }
+.plan-page button:focus-visible, .plan-page a:focus-visible, .plan-page summary:focus-visible, .kh-task input:focus-visible { outline: 3px solid #2f7fd0; outline-offset: 2px; }
+#khDay, #thi-thu, #bai-van { scroll-margin-top: 76px; }
+@media (max-width: 640px) {
+  .plan-page .profile-main-inner { padding-inline: 14px; gap: 16px; } .plan-page .profile-card { padding: 18px 16px; }
+  .kh-week > button { grid-template-columns: 1fr auto; } .kh-week > button strong { grid-column: 1 / -1; } .kh-week > button em { grid-row: 1; grid-column: 2; } .kh-week .kh-bar { grid-column: 1 / -1; }
+  .kh-days { gap: 4px; padding-inline: 0; } .kh-mock form { grid-template-columns: 1fr; } .kh-mock summary b { display: inline-block; }
+}

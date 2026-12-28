@@ -77,7 +77,7 @@
     }
     function mark() {
       var r = (location.hash.match(/^#\/([^/]*)/) || [])[1] || "home";
-      var on = here ? { home: "home", lesson: "home", today: "today", review: "today", "mock-exam": "exam", games: "games" }[r] : { profile: "me" }[page];
+      var on = here ? { home: "home", lesson: "home", today: "today", review: "today", "mock-exam": "exam", games: "games" }[r] : { profile: "me", "ke-hoach": "me" }[page];
       bar.querySelectorAll("[data-tab]").forEach(function (b) { if (b.dataset.tab === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     }
     links(); mark(); autoHide(app);

@@ -109,7 +109,11 @@ window.addEventListener('hsk:word', (e) => { if (e.detail.key) srsGrade(e.detail
 
 /* ===== Bài học hôm nay: { d: ngày, n: [từ mới], m: [điểm ngữ pháp], x: 'bài/bài khoá', done: { r, m, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
 const readToday = () => { const p = readJson(TODAY_KEY); return p && p.d === dayNo() ? p : { d: dayNo(), done: {} }; };
-function finishToday(step, how = 1) { const p = readToday(); p.done = { ...p.done, [step]: how }; writeJson(TODAY_KEY, p); }
+function finishToday(step, how = 1) {
+  const p = readToday(); p.done = { ...p.done, [step]: how }; writeJson(TODAY_KEY, p);
+  // Kế hoạch thi của admin (ke-hoach.js): chỉ tính khi làm thật cả bài, không bỏ qua phần nào.
+  if (window.__hskPlan && /^hsk4/.test(KNOWN_KEY) && Object.values(todayStatus(p)).every((x) => x === 1)) { const t = new Date(); window.__hskPlan.log(`a.${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`, Date.now()); }
+}
 function todayStatus(p = readToday()) {
   const allNew = p.n ? p.n.every(isKnown) : knownCount() >= totalVocabCount();
   return { r: p.done.r || (dueKeys().length ? 0 : 1), m: p.done.m || 0, n: p.done.n || (allNew ? 1 : 0), d: p.done.d || 0, g: p.done.g || 0 };
