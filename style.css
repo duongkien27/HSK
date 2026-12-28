@@ -2251,3 +2251,7 @@ body:has(> .home)::before { background: rgba(255, 255, 255, .78); -webkit-backdr
   .kh-week > button { grid-template-columns: 1fr auto; } .kh-week > button strong { grid-column: 1 / -1; } .kh-week > button em { grid-row: 1; grid-column: 2; } .kh-week .kh-bar { grid-column: 1 / -1; }
   .kh-days { gap: 4px; padding-inline: 0; } .kh-mock form { grid-template-columns: 1fr; } .kh-mock summary b { display: inline-block; }
 }
+
+/* Chọn bài đang học ở Bài học hôm nay (srs.js) */
+.td-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .td-top .section-title { margin-block: 0; } .td-at { flex: none; font-size: 14.5px; color: #6b6358; }
+.td-at select { min-height: 40px; margin-left: 4px; padding: 0 8px; border: 1px solid #cfc4b4; border-radius: 10px; background: var(--card); color: var(--ink); font-size: 16px; font-weight: 650; } .td-at select:focus-visible { outline: 3px solid #2f7fd0; outline-offset: 2px; }

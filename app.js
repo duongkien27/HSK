@@ -437,10 +437,13 @@ function knownByLesson() {
   Object.keys(knownMap).forEach(k => { const id = parseInt(k, 10); n[id] = (n[id] || 0) + 1; });
   return n;
 }
-/* Bài nên học tiếp: bài xa nhất đã có từ thuộc, xong bài đó thì sang bài sau. */
+/* Bài đang học: bài người học tự chọn ở Bài học hôm nay (srs.js), chưa chọn thì là bài xa nhất đã thuộc ít nhất một nửa số từ.
+   Thuộc lẻ vài từ của bài sau (qua trò chơi, flashcard) không tính là đang học bài đó. home.js có bản tính y hệt. */
+const halfKnown = (known, l) => !!l && (known[l.id] || 0) * 2 >= l.vocabCount;
 function nextLesson(known) {
-  const at = LESSONS.reduce((m, l, i) => (known[l.id] ? i : m), -1);
-  if (at < 0) return LESSONS[0];
+  const picked = LESSONS.findIndex(l => l.id === readToday().l);
+  let at = picked >= 0 ? picked : LESSONS.reduce((m, l, i) => (halfKnown(known, l) ? i : m), 0);
+  while (halfKnown(known, LESSONS[at + 1])) at++;
   return known[LESSONS[at].id] >= LESSONS[at].vocabCount ? LESSONS[at + 1] || LESSONS[at] : LESSONS[at];
 }
 const levelDir = () => location.pathname.split('/').filter(Boolean).find(p => /^hsk/.test(p));

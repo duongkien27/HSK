@@ -47,11 +47,14 @@
 
   // Bài nên học tiếp, tính như nextLesson() trong app.js.
   function nextLesson(card) {
-    var list = lessons[card.dataset.dir], n = {}, at = -1;
+    var list = lessons[card.dataset.dir], n = {}, at = 0, picked = 0;
     if (!list) return null;
     try { Object.keys(JSON.parse(localStorage.getItem(card.dataset.key)) || {}).forEach(function (k) { var id = parseInt(k, 10); n[id] = (n[id] || 0) + 1; }); } catch (e) { /* coi như chưa thuộc từ nào */ }
-    list.forEach(function (l, i) { if (n[l.id]) at = i; });
-    if (at < 0) return list[0];
+    try { picked = (JSON.parse(localStorage.getItem(card.dataset.key.replace("known", "today"))) || {}).l; } catch (e) { /* chưa chọn bài */ }
+    var half = function (l) { return !!l && (n[l.id] || 0) * 2 >= l.vocabCount; };
+    list.forEach(function (l, i) { if (half(l)) at = i; });
+    list.forEach(function (l, i) { if (l.id === picked) at = i; });
+    while (half(list[at + 1])) at++;
     return n[list[at].id] >= list[at].vocabCount ? list[at + 1] || list[at] : list[at];
   }
 

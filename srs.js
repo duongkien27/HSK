@@ -107,12 +107,19 @@ function srsDictation(ops) {
 }
 window.addEventListener('hsk:word', (e) => { if (e.detail.key) srsGrade(e.detail.key, e.detail.ok); });
 
-/* ===== Bài học hôm nay: { d: ngày, n: [từ mới], m: [điểm ngữ pháp], x: 'bài/bài khoá', done: { r, m, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
-const readToday = () => { const p = readJson(TODAY_KEY); return p && p.d === dayNo() ? p : { d: dayNo(), done: {} }; };
+/* ===== Bài học hôm nay: { d: ngày, l: bài người học chọn là đang học, lt: lúc chọn (hai mục này giữ qua các ngày), n: [từ mới], m: [điểm ngữ pháp], x: 'bài/bài khoá', done: { r, m, n, d, g } } — 1 đã làm, 2 bỏ qua ===== */
+const readToday = () => { const p = readJson(TODAY_KEY); if (p && p.d === dayNo()) return p; return { d: dayNo(), done: {}, ...(p && p.l ? { l: p.l, lt: p.lt } : {}) }; };
 function finishToday(step, how = 1) {
   const p = readToday(); p.done = { ...p.done, [step]: how }; writeJson(TODAY_KEY, p);
   // Kế hoạch thi của admin (ke-hoach.js): chỉ tính khi làm thật cả bài, không bỏ qua phần nào.
   if (window.__hskPlan && /^hsk4/.test(KNOWN_KEY) && Object.values(todayStatus(p)).every((x) => x === 1)) { const t = new Date(); window.__hskPlan.log(`a.${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`, Date.now()); }
+}
+/* Người học tự chọn bài đang học: phần nào hôm nay chưa làm thì lấy lại nội dung theo bài đó. */
+function pickLesson(id) {
+  const p = readToday();
+  p.l = id; p.lt = Date.now();
+  [['n', 'n'], ['m', 'm'], ['d', 'x']].forEach(([step, field]) => { if (!p.done[step]) delete p[field]; });
+  writeJson(TODAY_KEY, p);
 }
 function todayStatus(p = readToday()) {
   const allNew = p.n ? p.n.every(isKnown) : knownCount() >= totalVocabCount();
@@ -121,6 +128,11 @@ function todayStatus(p = readToday()) {
 async function todayPlan() {
   const p = readToday();
   const known = knownByLesson(), next = LESSONS.indexOf(nextLesson(known));
+  // Phần chưa làm mà lấy từ bài chưa học tới thì chọn lại.
+  const ahead = (key) => LESSONS.findIndex((l) => l.id === parseInt(key, 10)) > next;
+  if (p.x && !p.done.d && ahead(p.x)) p.x = '';
+  if (p.m && !p.done.m && p.m.some(ahead)) p.m = null;
+  if (p.n && !p.done.n && p.n.length && ahead(p.n[0])) p.n = null;
   if (!p.n) {
     p.n = [];
     for (const l of [...LESSONS.slice(next), ...LESSONS.slice(0, next)]) {
@@ -130,11 +142,11 @@ async function todayPlan() {
       ALL_VOCAB.filter((v) => v.lessonId === l.id && !isKnown(v.key) && srsGet(v.key).d === 0).slice(0, TODAY_NEW - p.n.length).forEach((v) => p.n.push(v.key));
     }
   }
-  if (!p.x) { // bài khoá của bài mới học nhất, mỗi ngày một đoạn
-    const l = LESSONS.reduce((m, x) => (known[x.id] ? x : m), LESSONS[0]);
+  if (!p.x) { // mỗi ngày một bài khoá của bài đang học; mới học chưa được nửa số từ thì lấy bài trước đó
+    const fresh = !halfKnown(known, LESSONS[next]), l = LESSONS[fresh && next ? next - 1 : next];
     await ensureLessonLoaded(l.id);
     const texts = l.texts.map((t, i) => i).filter((i) => l.texts[i].audio_dialogue);
-    p.x = texts.length ? `${l.id}/${texts[p.d % texts.length]}` : '';
+    p.x = texts.length ? `${l.id}/${texts[fresh && !next ? 0 : p.d % texts.length]}` : '';
   }
   if (!p.m) p.m = gramPicks();
   p.done = { ...readToday().done };
@@ -182,13 +194,17 @@ async function renderToday(main, toReview) {
   const st = todayStatus(p), now = (TODAY_STEPS.find(([id]) => !st[id]) || [])[0];
   main.innerHTML = `
     <div class="main-inner td">
-      <div class="section-title">${TODAY_ICON_SVG} Bài học hôm nay</div>
+      <div class="td-top">
+        <div class="section-title">${TODAY_ICON_SVG} Bài học hôm nay</div>
+        <label class="td-at">Đang học <select id="tdAt">${LESSONS.map((l) => `<option value="${l.id}"${l === nextLesson(knownByLesson()) ? ' selected' : ''}>Bài ${l.id}</option>`).join('')}</select></label>
+      </div>
       ${todayStepsHtml(p, st, now)}
       <section class="td-panel" id="tdPanel"></section>
       ${now ? '<button type="button" class="td-skip" id="tdSkip">Bỏ qua phần này</button>' : ''}
       <section class="td-review" id="tdReview" aria-label="Ôn tập"></section>
     </div>`;
   const panel = document.getElementById('tdPanel'), again = () => { if (gen === routeGen) route(); };
+  document.getElementById('tdAt').addEventListener('change', (e) => { pickLesson(Number(e.target.value)); paintLessonProgress(); again(); });
   if (now) document.getElementById('tdSkip').addEventListener('click', () => { finishToday(now, 2); again(); });
   ({ r: todayReview, m: todayGrammar, n: todayNew, d: todayDictation, g: todayGame }[now] || todayDone)(panel, p, (how) => { finishToday(now, how); again(); }, again);
   paintReview(now);

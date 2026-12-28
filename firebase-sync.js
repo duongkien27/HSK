@@ -226,11 +226,13 @@ function newerSrs(mine, theirs) {
 }
 function mergeToday(mine, cloud) {
   if (!mine || !cloud) return mine || cloud || null;
-  if (mine.d !== cloud.d) return mine.d > cloud.d ? mine : cloud;
+  // l, lt: bài đang học do người học chọn, lần chọn sau thắng và giữ qua các ngày.
+  const last = (mine.lt || 0) > (cloud.lt || 0) ? mine : cloud, at = last.l ? { l: last.l, lt: last.lt } : {};
+  if (mine.d !== cloud.d) return Object.assign({}, mine.d > cloud.d ? mine : cloud, at);
   const done = Object.assign({}, cloud.done);
   // 1 = đã làm, 2 = bỏ qua: máy nào đã làm thật thì tính là đã làm.
   Object.keys(mine.done || {}).forEach((s) => { done[s] = done[s] ? Math.min(done[s], mine.done[s]) : mine.done[s]; });
-  return Object.assign({}, mine, cloud, { done });
+  return Object.assign({}, last === mine ? cloud : mine, last, { done }); // vừa đổi bài thì theo nội dung của máy đổi
 }
 
 // ---------- (8) Đã xem thông báo tới đâu: máy nào xem xa hơn thì lấy máy đó ----------

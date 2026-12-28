@@ -19,9 +19,9 @@ function gramGrade(key, ok) {
   map[key] = [r.s, r.d, Math.max(Math.floor(Date.now() / 1000), r.t + 1), r.w].join(',');
   writeJson(GRAM_KEY, map);
 }
-/* Xáo cả cấp độ, mỗi ngày bắt đầu từ một chỗ khác. Hạt giống là số thứ tự ngày nên hai máy ra cùng kết quả. */
+/* Xáo ngữ pháp từ đầu tới bài đang học, mỗi ngày bắt đầu từ một chỗ khác. Hạt giống là số thứ tự ngày nên hai máy ra cùng kết quả. */
 function shuffledGrammar(day) {
-  const a = LESSONS.flatMap((l) => Array.from({ length: l.grammarCount }, (_, i) => `${l.id}__${i}`));
+  const a = LESSONS.slice(0, LESSONS.indexOf(nextLesson(knownByLesson())) + 1).flatMap((l) => Array.from({ length: l.grammarCount }, (_, i) => `${l.id}__${i}`));
   const round = Math.max(1, Math.floor(a.length / GRAMMAR_PER_DAY));
   let s = Math.imul(Math.floor(day / round) + 1, 0x9e3779b1);
   for (let i = a.length - 1; i > 0; i--) {
