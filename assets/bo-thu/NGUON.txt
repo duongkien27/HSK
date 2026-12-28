@@ -1,0 +1,7 @@
+Nguồn của trang 214 bộ thủ (đã rút gọn, chỉ giữ các chữ được dùng)
+
+phong/khai.woff2: rút gọn từ LXGW WenKai TC, Copyright 2024 The LXGW WenKai Project Authors
+  (https://github.com/lxgw/LxgwWenkaiTC), SIL Open Font License 1.1.
+phong/giap.woff2, phong/trien.woff2, phong/bia.woff2: cùng nguồn với trang Giải tự, xem ../giai-tu/NGUON.txt.
+tranh/ và lời giải trong data.json: tự vẽ, tự viết cho web này.
+Toàn văn SIL Open Font License 1.1: xem ../giai-tu/NGUON.txt.

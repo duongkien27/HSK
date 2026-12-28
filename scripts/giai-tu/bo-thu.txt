@@ -1,0 +1,215 @@
+# 214 bộ thủ theo thứ tự Khang Hy. Mỗi dòng: bộ|biến thể|giản thể|pinyin|Hán Việt|nghĩa|câu gợi nhớ theo tranh|gặp bộ này trong chữ thì hiểu thế nào. Lời tự viết cho web.
+一|||yī|nhất|một|Một que đặt ngang là số một.|Hay là đường mốc: mặt đất, đường chân trời hoặc nét gạch đánh dấu. 上 và 下 lấy vạch ngang làm mốc trên, dưới.
+丨|||gǔn|cổn|nét sổ|Một nét dựng thẳng từ trên xuống.|Chỉ là nét dọc, không mang nghĩa riêng. Từ điển xếp vào đây những chữ có nét sổ xuyên giữa như 中.
+丶|||zhǔ|chủ|nét chấm|Một giọt mực rơi xuống giấy.|Chỉ là nét chấm. 主 vốn vẽ ngọn đèn, dấu chấm trên cùng là ngọn lửa.
+丿|乀||piě|phiệt|nét phẩy|Nét bút phất từ phải sang trái.|Chỉ là nét phẩy, dùng để xếp chữ trong từ điển, không gợi nghĩa.
+乙|乚, ⺄||yǐ|ất|can thứ hai|Nét bút uốn cong như mầm cây đang chui lên.|Là ngôi thứ hai trong mười can (giáp, ất, bính). Trong chữ thường là nét cong 乚, như ở 也, 九.
+亅|||jué|quyết|nét móc|Chiếc móc câu cong ngược lên.|Chỉ là nét sổ có móc, không mang nghĩa. Gặp trong 了, 事.
+二|||èr|nhị|hai|Hai que đặt chồng lên nhau.|Nghĩa là hai. Nhiều chữ xếp vào đây chỉ vì có hai nét ngang, như 五, 些.
+亠|||tóu|đầu|phần đầu, nắp|Cái nắp có núm đậy ở trên cùng.|Luôn nằm trên đỉnh chữ, tả phần trên của người, nhà hay đồ vật. Gặp trong 京, 亮, 交.
+人|亻||rén|nhân|người|Một người đứng nghiêng.|Đứng bên trái viết thành 亻. Gặp bộ này thì nghĩ tới người, việc và quan hệ của người.
+儿|||ér|nhân|người (phần chân)|Em bé quấn tã. Trong chữ ghép, hai nét là đôi chân người.|Nằm dưới chữ như đôi chân đang bước. 先, 元 đều có một người ở dưới. Chữ 儿 đứng riêng nay là "con trai, con cái".
+入|||rù|nhập|vào|Mũi tên chỉ vào trong nhà.|Nghĩa là đi vào. Dễ lẫn với 人: 入 có nét bên phải vươn cao hơn.
+八|丷||bā|bát|tám; chia ra|Hai nét rẽ về hai phía.|Nghĩa gốc là tách ra, sau mượn làm số tám. 分 là lấy dao 刀 tách 八 đồ vật.
+冂|||jiōng|quynh|vùng biên, bao quanh|Hàng rào bao ba mặt, chừa lối vào.|Ôm lấy ba phía của chữ, gợi một khoảng được quây lại. Gặp trong 内, 再, 同.
+冖|||mì|mịch|khăn trùm|Tấm khăn phủ kín mọi thứ bên dưới.|Nằm trên chữ, gợi che phủ. Khác 宀 ở chỗ không có dấu chấm trên đỉnh.
+冫|||bīng|băng|băng, lạnh|Tảng băng nứt góc cạnh.|Đứng bên trái với hai chấm, báo chữ có ý lạnh: 冷, 冰. Ba chấm 氵 mới là nước.
+几|||jī|kỷ|ghế, bàn nhỏ|Chiếc bàn thấp hai chân.|Gợi bàn ghế. Chữ 几 đứng riêng nay còn là "mấy" do giản hóa từ 幾.
+凵|||kǎn|khảm|hố, há miệng|Cái hố đào sâu trong lòng đất.|Đỡ lấy chữ từ bên dưới, gợi vật chứa hoặc chỗ trũng. Gặp trong 出, 画.
+刀|刂||dāo|đao|dao|Con dao lưỡi cong có cán.|Đứng bên phải viết thành 刂. Báo chữ có ý cắt, chia, khắc: 分, 到, 别.
+力|||lì|lực|sức|Cái cày gỗ, thứ phải gắng sức mới dùng được.|Báo chữ có ý dùng sức, cố gắng: 动, 助, 努.
+勹|||bāo|bao|bọc, ôm|Hai tay vòng ôm lấy cái túi.|Ôm phía trên và bên phải của chữ, gợi bao bọc: 包, 勺.
+匕|||bǐ|chủy|cái thìa; dao găm|Người và cái muỗng múc cơm.|Xưa là cái thìa, về sau là dao găm. Trong 北 và 化 nó lại là dáng một người.
+匚|||fāng|phương|hộp đựng|Cái hòm nằm nghiêng, đựng đồ bên trong.|Mở về bên phải, gợi đồ đựng hoặc khu vực được khoanh lại.
+匸|||xì|hệ|che giấu|Có mái có vách, con thỏ nấp bên trong.|Gần giống 匚, chữ giản thể nay viết hai bộ như nhau: 区, 医.
+十|||shí|thập|mười|Sợi dây thắt nút để đếm chục.|Nghĩa là mười, gợi số nhiều và đầy đủ. Gặp trong 千, 半, 协.
+卜|⺊||bǔ|bốc|xem bói|Vết nứt trên mai rùa khi hơ lửa.|Người xưa nhìn vết nứt để đoán lành dữ. 占 là miệng 口 nói ra điều bói được.
+卩|㔾||jié|tiết|người quỳ; đốt tre|Một người đang quỳ gối.|Đứng bên phải hoặc ở dưới chữ, gợi người cúi mình, cũng gợi con dấu, thẻ tre. Khác 阝 ở chỗ chỉ có một khúc cong.
+厂|||hàn|hán|sườn núi, vách đá|Vách đá nhô ra, bên dưới trú được.|Phủ lên trên và bên trái chữ, gợi vách đá, chỗ che: 厚, 原. Chữ 厂 đứng riêng nay là "nhà máy" (chǎng).
+厶|||sī|khư, tư|riêng tư|Ngồi khư khư giữ đồng tiền của mình.|Dạng xưa của 私 (riêng tư). Trong chữ giản thể thường chỉ là phần viết gọn: 去, 么.
+又|||yòu|hựu|bàn tay phải; lại|Bàn tay đưa ra.|Gốc là bàn tay, nên chữ ghép có ý cầm nắm: 取, 友, 受. Trong chữ giản thể đôi khi chỉ là ký hiệu viết tắt: 对, 欢.
+口|||kǒu|khẩu|miệng|Cái miệng đang mở.|Bộ hay gặp nhất trong bài học. Báo chữ có ý nói, ăn, kêu, hoặc là từ ngữ khí: 吃, 叫, 吗.
+囗|||wéi|vi|vây quanh|Bốn bức tường khép kín.|Luôn bao trọn chữ bên trong, to hơn 口. Gợi biên giới, vòng vây: 国, 园, 回.
+土|||tǔ|thổ|đất|Ụ đất nhô lên trên mặt đất.|Báo chữ về đất đai, nơi chốn, xây dựng: 地, 场, 城.
+士|||shì|sĩ|kẻ sĩ, người có học|Người có học đứng cạnh chiếc rìu tượng trưng uy quyền.|Nét ngang trên dài hơn nét dưới, 土 thì ngược lại. Gặp trong 声, 壮.
+夂|||zhǐ|truy|đi tới từ phía sau|Bàn chân quay ngược, đang đi tới.|Trong chữ có ý bước chân. Nay viết gần như giống hẳn 夊. Gặp trong 处, 备, 冬.
+夊|||suī|tuy|đi chậm|Hai dấu chân kéo lê từng bước.|Thường nằm dưới chữ, như 夏. Từ điển ngày nay hay gộp chung với 夂.
+夕|||xī|tịch|chiều tối|Trăng vừa ló trên đỉnh núi.|Gốc là vầng trăng khuyết, gợi buổi tối: 外, 夜, 梦.
+大|||dà|đại|to, lớn|Người dang rộng tay chân.|Gốc là một người đứng thẳng nên có khi mang ý người, có khi mang ý to: 天, 太, 夫.
+女|||nǚ|nữ|phụ nữ|Người phụ nữ quỳ ngồi, tay đan trước ngực.|Báo chữ về phụ nữ, họ hàng bên nữ, tính nết: 妈, 姐, 好.
+子|孑||zǐ|tử|con, trẻ con|Em bé đầu to, tay giơ lên.|Báo chữ về trẻ con, học hành, sinh nở: 学, 孩, 孙.
+宀|||mián|miên|mái nhà|Ngôi nhà với mái che.|Nằm trên chữ, gợi nhà cửa và những gì ở trong nhà: 家, 安, 室.
+寸|||cùn|thốn|tấc|Đo từ cổ tay tới chỗ bắt mạch, dài một tấc.|Gốc cũng là bàn tay, nên chữ ghép có ý cầm, làm theo khuôn phép: 对, 导, 封.
+小|⺌, ⺍||xiǎo|tiểu|nhỏ|Ba hạt cát li ti.|Gợi nhỏ, ít: 少, 尖. Trên đầu chữ viết thành ⺌ như trong 当.
+尢|兀, 尣||wāng|uông|què chân|Người đi khập khiễng phải chống gậy.|Rất ít gặp. Trong bài học chủ yếu thấy ở 就, 尤.
+尸|||shī|thi|thân người; xác|Người ngồi thõng, thân mình cúi xuống.|Phủ trên và bên trái, gợi thân thể hoặc nhà ở: 尾, 屋, 层.
+屮|||chè|triệt|mầm cây|Mầm non vừa tách hai lá.|Hai mầm 屮 đứng cạnh nhau thành 艸, tức cỏ. Trong chữ hiện đại hiếm gặp.
+山|||shān|sơn|núi|Ba ngọn núi, ngọn giữa cao nhất.|Báo chữ về núi, đồi, đảo: 岛, 岁, 岸.
+巛|川, 巜||chuān|xuyên|sông|Dòng nước chảy giữa hai bờ.|Hay viết thành 川. Gợi dòng chảy: 州 là bãi đất nổi giữa sông.
+工|||gōng|công|thợ, công việc|Thước vuông của người thợ.|Gợi việc khéo tay, khuôn mẫu. Trong 红, 江 nó chỉ gợi âm đọc.
+己|已, 巳||jǐ|kỷ|bản thân|Sợi dây uốn khúc dùng để buộc.|Phân biệt: 己 (mình) hở, 已 (đã) kín một nửa, 巳 (giờ Tỵ) kín hẳn.
+巾|||jīn|cân|khăn, vải|Tấm khăn treo rủ xuống.|Báo chữ về vải vóc, đồ làm bằng vải: 帽, 布, 帮.
+干|||gān|can|cái khiên; phạm vào|Tấm khiên che mình.|Nghĩa cũ là cái khiên và phạm vào. Chữ 干 nay còn gánh nghĩa "khô" và "làm".
+幺|||yāo|yêu|nhỏ bé|Một túm tơ nhỏ xíu.|Nửa trên của 糸 (sợi tơ), nên gợi thứ nhỏ, mảnh: 幼 là sức 力 còn nhỏ.
+广|||yǎn|nghiễm|mái nhà lớn|Mái nhà rộng dựa vào vách.|Phủ trên và bên trái, gợi nhà to, nơi công cộng: 店, 床, 座. Chữ 广 đứng riêng nay là "rộng" (guǎng).
+廴|||yǐn|dẫn|bước dài|Con đường kéo dài mãi về phía trước.|Ôm bên trái và phía dưới, gợi kéo dài: 建, 延.
+廾|||gǒng|củng|chắp hai tay|Hai bàn tay cùng nâng cái bát.|Thường nằm dưới chữ, gợi nâng bằng hai tay: 弄, 开 (hai tay đẩy then cửa).
+弋|||yì|dặc|cọc; bắn tên buộc dây|Chiếc cọc có buộc sợi dây.|Dễ lẫn với 戈, chữ này ít hơn một nét phẩy. Gặp trong 式.
+弓|||gōng|cung|cây cung|Cây cung cong đã mắc dây.|Báo chữ về cung nỏ, kéo căng, mạnh: 张, 强, 引.
+彐|彑, ⺕||jì|ký|đầu con heo|Đầu heo nhìn thẳng.|Trong chữ hiện đại thường là phần còn lại của bàn tay: 当, 归.
+彡|||shān|sam|lông, nét vẽ|Ba sợi lông, cũng là ba nét bút tô điểm.|Đứng bên phải, gợi hoa văn, vẻ đẹp, hình bóng: 影, 形, 彩.
+彳|||chì|xích|bước chân trái|Đặt chân lên đường.|Là nửa trái của 行, gợi đi lại, đường sá: 往, 很, 得. Hay gọi là "nhân kép" vì giống hai chữ 亻.
+心|忄, ⺗||xīn|tâm|tim, lòng|Trái tim.|Đứng bên trái viết thành 忄. Báo chữ về cảm xúc, suy nghĩ: 想, 忙, 快.
+戈|||gē|qua|cây mác|Ngọn mác có lưỡi ngang.|Báo chữ về vũ khí, đánh nhau, canh giữ: 战, 成, 我 (vốn là một loại binh khí).
+戶|戸|户|hù|hộ|cánh cửa|Một cánh cửa đơn.|Là nửa của 門. Gợi nhà cửa, phòng ốc: 房, 所.
+手|扌, 龵||shǒu|thủ|tay|Bàn tay xòe năm ngón.|Đứng bên trái viết thành 扌. Báo chữ là động tác của tay: 打, 找, 拿.
+支|||zhī|chi|cành; chống đỡ|Bàn tay cầm nhánh tre.|Gợi nhánh, chia nhánh, nâng đỡ. Trong 技, 枝 nó gợi luôn âm đọc.
+攴|攵||pū|phộc|đánh khẽ|Tay cầm roi.|Hầu như luôn viết thành 攵 ở bên phải. Gợi tác động, thúc ép, dạy bảo: 教, 放, 收.
+文|||wén|văn|chữ viết, hoa văn|Người có hoa văn trên ngực, bên cây bút.|Gốc là hình xăm, sau thành chữ nghĩa. Ít khi làm bộ cho chữ khác.
+斗|||dǒu|đẩu|cái đấu đong|Cái đấu có cán dài để đong gạo.|Báo chữ về đong đo: 料 là lấy đấu đong gạo 米.
+斤|||jīn|cân|cái rìu; cân (đơn vị)|Chiếc rìu bổ củi.|Đứng bên phải, gợi chặt, bổ: 新, 断. Đứng riêng là đơn vị nửa ký.
+方|||fāng|phương|vuông; hướng|Lưỡi cày của nhà nông.|Trong 旁, 房 nó gợi âm. Nhóm 旅, 族 lại vốn vẽ lá cờ.
+无|旡||wú|vô|không|Người và dấu chéo: không có.|Là dạng cổ của 無. Hầu như chỉ gặp chính chữ 无.
+日|||rì|nhật|mặt trời; ngày|Mặt trời tỏa nắng.|Báo chữ về ánh sáng, thời gian, thời tiết: 明, 时, 晴.
+曰|||yuē|viết|nói rằng|Miệng cất lời.|Bè ngang hơn 日. Nhiều chữ xếp vào đây chỉ vì hình giống: 最, 更.
+月|||yuè|nguyệt|mặt trăng; tháng|Trăng lưỡi liềm.|Có hai gốc: trăng (明, 期) và thịt 肉 viết gọn. Gặp trong tên bộ phận cơ thể (脸, 脚) thì đó là thịt.
+木|||mù|mộc|cây, gỗ|Cái cây có tán và có rễ.|Báo chữ về cây cối, đồ gỗ: 树, 桌, 椅.
+欠|||qiàn|khiếm|ngáp; thiếu|Người há miệng thở ra.|Đứng bên phải, gợi há miệng, thở, mong muốn: 歌, 欢, 吹.
+止|||zhǐ|chỉ|dừng; bàn chân|Một bàn chân.|Gốc là bàn chân, nên gợi cả đi lẫn dừng: 步, 正.
+歹|歺||dǎi|đãi|xấu; xương tàn|Mẩu xương còn sót lại.|Báo chữ về cái chết, tai họa: 死, 残.
+殳|||shū|thù|binh khí cán dài|Tay cầm chiếc chùy.|Đứng bên phải, gợi đánh, gõ: 段, 没 (dùng làm phần bên phải).
+毋|母, 毌||wú|vô|chớ, đừng|Người phụ nữ và dấu chéo ngăn lại.|Tách ra từ chữ 母 (mẹ). Trong chữ hiện đại hay thấy dạng 母: 每.
+比|||bǐ|tỷ|so sánh|Hai người đứng sát nhau để so.|Gợi đặt cạnh nhau. Ít làm bộ, thường gợi âm: 毕, 批.
+毛|||máo|mao|lông|Một sợi lông chim.|Báo chữ về lông và đồ làm từ lông: 毯, 笔 (cây bút có đầu lông).
+氏|||shì|thị|họ, dòng họ|Ba đời đứng cạnh nhau.|Đứng sau họ để gọi một nhà. Trong 纸 phần này gợi âm.
+气|||qì|khí|hơi, khí|Ba luồng hơi bay ngang.|Phủ phía trên, báo chữ về chất khí: 氧, 氢.
+水|氵, 氺||shuǐ|thủy|nước|Dòng nước chảy, giọt bắn hai bên.|Đứng bên trái viết thành 氵 (ba chấm thủy). Báo chữ về nước, chất lỏng: 河, 洗, 酒.
+火|灬||huǒ|hỏa|lửa|Đống lửa đang cháy.|Nằm dưới chữ viết thành bốn chấm 灬. Báo chữ về lửa, nóng, nấu nướng: 灯, 热, 烧.
+爪|爫||zhǎo|trảo|móng vuốt|Bàn tay úp xuống để vồ lấy.|Trên đầu chữ viết thành 爫, gợi tay đưa xuống nắm: 爱, 采, 爬.
+父|||fù|phụ|cha|Bàn tay cầm rìu đi làm.|Gợi cha và đàn ông bậc trên trong nhà: 爸, 爷.
+爻|||yáo|hào|vạch quẻ|Những que bói bắt chéo nhau.|Rất ít gặp. Gốc là vạch trong quẻ Kinh Dịch, 爽 có bốn dấu chéo như vậy.
+爿|丬||pán|tường|nửa thân cây bên trái|Nửa khúc gỗ sau khi bổ dọc.|Ngược chiều với 片. Dạng gọn 丬 gặp trong 装, 将 và 状.
+片|||piàn|phiến|mảnh, tấm|Khúc gỗ được rìu xẻ thành tấm.|Báo chữ về vật mỏng dẹt: 牌, 版.
+牙|||yá|nha|răng|Một chiếc răng.|Đứng riêng là răng. Trong chữ khác thường gợi âm: 呀, 雅.
+牛|牜||niú|ngưu|trâu, bò|Đầu bò với cặp sừng.|Đứng bên trái viết thành 牜. Báo chữ về gia súc và cả đồ vật nói chung: 物, 特.
+犬|犭||quǎn|khuyển|chó|Con chó vểnh đuôi.|Đứng bên trái viết thành 犭, báo chữ về thú vật: 狗, 猫, 猪.
+玄|||xuán|huyền|đen, sâu xa|Bầu trời đêm tối thẳm.|Gốc là sợi tơ nhuộm đen, sau nghĩa rộng ra là sâu kín. 率 xếp ở bộ này.
+玉|王||yù|ngọc|ngọc|Ba miếng ngọc xâu trên một sợi dây.|Đứng bên trái viết thành 王, bỏ dấu chấm. Báo chữ về ngọc, vật quý: 球, 玩, 理.
+瓜|||guā|qua|dưa|Quả dưa treo trên dây leo.|Báo chữ về bầu bí. Dễ lẫn với 爪: 瓜 có nét móc ở giữa.
+瓦|||wǎ|ngõa|ngói|Những hàng ngói xếp chồng.|Báo chữ về đồ gốm nung: 瓶.
+甘|||gān|cam|ngọt|Miệng ngậm quả ngọt.|Gợi vị ngọt, vừa miệng: 甜.
+生|||shēng|sinh|sinh ra, sống|Mầm cây nhú khỏi mặt đất.|Gợi sinh sôi. Hay làm phần gợi âm: 姓, 星.
+用|甩||yòng|dụng|dùng|Cái thùng, đồ dùng hằng ngày.|Ít làm bộ. Gặp trong 甩 (vung, hất).
+田|||tián|điền|ruộng|Thửa ruộng chia ô.|Báo chữ về ruộng đất, ranh giới: 男, 界, 留.
+疋|⺪||pǐ|thất, sơ|cái chân; tấm vải|Cẳng chân với bàn chân.|Gốc giống 足, sau mượn để đếm vải. Gặp trong 楚, 疑.
+疒|||nè|nạch|bệnh tật|Người bệnh nằm trên giường.|Phủ trên và bên trái. Gặp bộ này là chữ về bệnh, đau: 病, 疼, 瘦.
+癶|||bō|bát|hai chân dạng ra|Đôi bàn chân bước ra hai phía.|Nằm trên đầu chữ, gợi bước lên: 登.
+白|||bái|bạch|trắng|Ngọn đèn sáng trắng.|Gợi màu trắng, sáng, rõ: 的 vốn có nghĩa là sáng rõ.
+皮|||pí|bì|da|Tay lột tấm da.|Đứng riêng là da. Trong chữ khác hay gợi âm: 被, 疲.
+皿|||mǐn|mãnh|bát đĩa|Cái bát có chân đế.|Nằm dưới chữ, báo đồ đựng: 盘, 盒, 盐.
+目|罒||mù|mục|mắt|Con mắt mở to.|Báo chữ về mắt, nhìn, ngủ: 看, 睡, 睛.
+矛|||máo|mâu|ngọn giáo|Ngọn giáo mũi nhọn.|Ít làm bộ. 矛盾 (giáo và khiên) nghĩa là mâu thuẫn.
+矢|||shǐ|thỉ|mũi tên|Mũi tên đang bay.|Gợi mũi tên, nhanh, thẳng, ngắn: 短, 知.
+石|||shí|thạch|đá|Hòn đá dưới vách núi.|Báo chữ về đá, khoáng chất, độ cứng: 破, 碗, 硬.
+示|礻||shì|thị, kỳ|thần linh; bày ra|Bàn thờ đang khói hương.|Đứng bên trái viết thành 礻 (một chấm). Báo chữ về cúng lễ, phúc lộc: 福, 祝, 礼.
+禸|||róu|nhựu|vết chân thú|Dấu chân thú in trên đất.|Rất ít gặp, còn thấy ở phần dưới của 离, 禽.
+禾|||hé|hòa|cây lúa|Bông lúa trĩu ngọn.|Báo chữ về lúa má, mùa màng, thuế: 秋, 种, 租.
+穴|||xué|huyệt|hang, lỗ|Cửa hang trong lòng núi.|Nằm trên chữ, gợi hang, lỗ, khoảng trống: 空, 穿, 窗.
+立|||lì|lập|đứng|Người đứng thẳng trên mặt đất.|Gợi đứng, dựng: 站, 端.
+竹|⺮||zhú|trúc|tre|Hai cây tre rủ lá.|Trên đầu chữ viết thành ⺮. Báo đồ làm bằng tre và sách vở thời xưa: 笔, 筷, 第.
+米|||mǐ|mễ|gạo|Những hạt gạo rơi vãi.|Báo chữ về gạo, bột, lương thực: 糖, 粉, 精.
+糸|糹, 纟||mì|mịch|sợi tơ|Cuộn tơ bên con tằm.|Đứng bên trái, giản thể viết thành 纟. Báo chữ về chỉ, vải, màu nhuộm, nối kết: 红, 线, 给.
+缶|||fǒu|phẫu|đồ sành|Cái hũ sành có nắp.|Báo đồ đựng bằng sành: 缸, 罐. Chữ 缺 (thiếu) vốn là hũ bị mẻ.
+网|罒, ⺳||wǎng|võng|cái lưới|Tấm lưới căng giữa hai cọc.|Trên đầu chữ viết thành 罒, giống 目 nằm ngang. Gợi lưới, giăng bắt, trừng phạt: 罚, 罪.
+羊|⺶, ⺷||yáng|dương|cừu, dê|Đầu cừu với cặp sừng cuộn.|Cừu là con vật quý nên hay gợi điều tốt đẹp: 美, 群.
+羽|||yǔ|vũ|lông vũ|Hai chiếc lông cánh.|Báo chữ về cánh, lông chim, bay: 翅, 翻.
+老|耂||lǎo|lão|già|Cụ già còng lưng chống gậy.|Phủ trên chữ viết thành 耂: 考, 者.
+而|||ér|nhi|mà, và|Cụ già có chòm râu dài.|Gốc là chòm râu, sau mượn làm từ nối. 耐 xếp ở bộ này.
+耒|||lěi|lỗi|cái cày|Cái cày gỗ cắm xuống đất.|Báo chữ về cày cấy: 耕.
+耳|||ěr|nhĩ|tai|Vành tai.|Báo chữ về nghe, âm thanh: 聊, 聪, 职.
+聿|⺺, ⺻||yù|duật|cây bút|Bàn tay cầm bút.|Gốc của chữ 笔 (phồn thể 筆): thêm bộ tre lên trên. Gặp trong 肃.
+肉|月, ⺼||ròu|nhục|thịt|Miếng thịt có thớ.|Trong chữ ghép hầu như luôn viết thành 月. Báo bộ phận cơ thể: 脸, 肚, 腿.
+臣|||chén|thần|bề tôi|Con mắt nhìn xuống của kẻ quỳ trước vua.|Ít làm bộ. 卧 (nằm) còn giữ hình con mắt ấy.
+自|||zì|tự|bản thân; từ|Cái mũi. Người ta hay chỉ vào mũi để nói "tôi".|Gốc là cái mũi, nên 臭 (hôi) là mũi 自 của con chó 犬.
+至|||zhì|chí|đến|Mũi tên cắm xuống đất: đã tới nơi.|Gợi đến nơi: 到 có 至 ở bên trái.
+臼|||jiù|cữu|cái cối|Chày giã trong cối.|Gợi cối giã, chỗ lõm. Gặp trong 舅 (phần gợi âm).
+舌|||shé|thiệt|lưỡi|Cái lưỡi thè ra khỏi miệng.|Gợi lưỡi, nói, nếm: 舔. 话 và 活 cũng có hình này.
+舛|||chuǎn|suyễn|trái ngược|Hai bàn chân quay ngược nhau.|Nằm dưới chữ, là đôi chân đang nhảy: 舞.
+舟|||zhōu|chu|thuyền|Con thuyền có mái che.|Báo chữ về thuyền bè: 船, 航.
+艮|||gèn|cấn|quẻ Cấn; dừng, cứng|Người quay mặt lại nhìn.|Thường là phần gợi âm bên phải: 很, 跟, 根.
+色|||sè|sắc|màu sắc|Gương mặt và chiếc cầu vồng.|Ít làm bộ. 艳 là đẹp rực rỡ.
+艸|艹||cǎo|thảo|cỏ|Bụi cỏ mọc sát mặt đất.|Trong chữ luôn viết thành 艹 ở trên. Báo chữ về cây cỏ, hoa, rau, thuốc: 花, 草, 茶.
+虍|||hū|hô|vằn hổ|Con hổ với bộ lông vằn.|Phủ trên và bên trái chữ: 虎, 虚.
+虫|||chóng|trùng|sâu bọ|Con rắn cuộn mình.|Gốc là con rắn. Báo chữ về côn trùng, rắn rết và nhiều con vật nhỏ: 蛋, 蛇, 虾.
+血|||xuè|huyết|máu|Giọt máu rơi vào bát.|Là bát 皿 có thêm một giọt. Ít làm bộ cho chữ khác.
+行|||xíng|hành|đi; đường|Ngã tư đường nhìn từ trên cao.|Kẹp hai bên chữ, gợi đường phố, đi lại: 街.
+衣|衤||yī|y|áo|Chiếc áo vạt chéo.|Đứng bên trái viết thành 衤 (hai chấm, khác 礻 một chấm). Báo chữ về quần áo: 衬, 裤, 裙.
+襾|西, 覀||yà|á|che đậy|Cái nắp đậy xuống nồi.|Trong chữ viết thành 覀 ở trên: 要, 票.
+見||见|jiàn|kiến|thấy|Người bên con mắt to.|Báo chữ về nhìn, nhận biết: 觉, 视, 观.
+角|⻇||jiǎo|giác|sừng; góc|Cặp sừng trên đầu bò.|Báo chữ về sừng, góc. 解 là dùng dao 刀 tách sừng bò.
+言|訁, 讠||yán|ngôn|lời nói|Miệng phát ra lời.|Đứng bên trái, giản thể viết thành 讠. Báo chữ về nói năng, chữ nghĩa: 说, 话, 请.
+谷|||gǔ|cốc|khe núi|Nước chảy ra từ khe núi.|Gợi khe, lũng. Trong 裕, 浴 phần này gợi âm.
+豆|||dòu|đậu|cái đậu (đồ cúng); hạt đậu|Cái bát chân cao có nắp.|Gốc là đồ đựng, sau mượn làm hạt đậu: 豌.
+豕|||shǐ|thỉ|con heo|Con heo mập.|Báo chữ về heo, thú: 家 là mái nhà có con heo, 象.
+豸|||zhì|trãi, trĩ|thú săn mồi|Con báo lưng dài đang rình.|Báo chữ về thú dữ: 豹, 貌.
+貝||贝|bèi|bối|vỏ sò, tiền|Vỏ ốc quý, tiền của người xưa.|Báo chữ về tiền bạc, mua bán: 贵, 费, 账.
+赤|||chì|xích|đỏ|Người bên ngọn lửa đỏ rực.|Gợi màu đỏ. Ít làm bộ.
+走|赱||zǒu|tẩu|chạy, đi|Người đang vung tay chạy.|Ôm bên trái và phía dưới, báo chữ về đi, chạy: 起, 超, 越.
+足|⻊||zú|túc|chân|Bàn chân với cẳng chân.|Đứng bên trái viết thành ⻊. Báo chữ là động tác của chân: 跑, 跳, 路.
+身|||shēn|thân|thân thể|Người mang thai nhìn từ bên cạnh.|Báo chữ về thân mình: 躺, 躲.
+車||车|chē|xa|xe|Cỗ xe có mui và bánh.|Báo chữ về xe cộ, bánh lăn: 辆, 轻, 输.
+辛|||xīn|tân|cay; cực khổ|Mũi dùi để khắc dấu lên tội nhân.|Gợi cay đắng, tội tình, tranh cãi: 辣, 辩.
+辰|||chén|thần|giờ Thìn; sao trời|Vỏ con trai lớn, xưa mài làm liềm cắt cỏ.|Gốc là vỏ trai, nông cụ xưa. 辱 xếp ở bộ này.
+辵|辶, 辶||chuò|sước|đi, đường|Người đang chạy trên con đường.|Trong chữ luôn viết thành 辶, ôm bên trái và phía dưới. Báo chữ về đi lại, xa gần: 这, 过, 远.
+邑|阝 (bên phải)||yì|ấp|thành, vùng đất|Tòa thành có người ở.|Đứng bên phải viết thành 阝. Báo chữ về vùng đất, tên họ: 那, 都, 邻. Đứng bên trái thì 阝 là 阜.
+酉|||yǒu|dậu|vò rượu; giờ Dậu|Vò rượu bụng tròn.|Báo chữ về rượu, lên men: 酒, 醋, 醒.
+釆|||biàn|biện|phân biệt|Dấu móng thú, nhìn là biết con gì.|Khác 采 (hái) và 米 (gạo). Gặp trong 释, 番.
+里|||lǐ|lý|làng; dặm|Ruộng ở trên, nhà ở dưới: thành làng.|Gợi làng xóm, dặm đường. 重, 野, 量 xếp ở đây.
+金|釒, 钅||jīn|kim|vàng, kim loại|Những thỏi kim loại sáng lấp lánh.|Đứng bên trái, giản thể viết thành 钅. Báo chữ về kim loại, tiền: 钱, 银, 错.
+長|镸|长|cháng|trường|dài|Cụ già tóc dài bay trong gió.|Ít làm bộ. Trong 张, 帐 phần này gợi âm.
+門||门|mén|môn|cửa|Hai cánh cửa khép lại.|Ôm ba phía của chữ, gợi cửa, ra vào: 间, 闹, 关 (phồn thể 關).
+阜|阝 (bên trái)||fù|phụ|gò đất, bậc đất|Bậc đất cao dần như cầu thang.|Đứng bên trái viết thành 阝. Báo chữ về đồi dốc, địa thế: 院, 阳, 附. Đứng bên phải thì 阝 là 邑.
+隶|||lì|đãi|bắt được; phụ thuộc|Bàn tay tóm lấy đuôi con vật.|Ít gặp. 逮 (bắt) có phần này.
+隹|||zhuī|chuy|chim đuôi ngắn|Con chim nhỏ đuôi cụt.|Báo chữ về chim, hoặc gợi âm: 难, 集, 谁.
+雨|⻗||yǔ|vũ|mưa|Mưa rơi từ đám mây.|Nằm trên đầu chữ. Báo chữ về thời tiết: 雪, 雷, 零.
+靑|青||qīng|thanh|xanh|Mầm xanh bên miệng giếng.|Nay viết thành 青. Hay gợi âm qing, jing: 请, 情, 晴, 睛.
+非|||fēi|phi|không phải|Hai cánh chim quay lưng vào nhau.|Gợi trái ngược. Hay gợi âm: 啡, 排.
+面|||miàn|diện|mặt|Khuôn mặt nhìn thẳng.|Đứng riêng là mặt. Ít làm bộ cho chữ khác.
+革|||gé|cách|da đã thuộc|Tấm da thú căng phẳng.|Báo đồ làm bằng da: 鞋, 鞭.
+韋||韦|wéi|vi|da mềm; vây quanh|Hai bàn chân đi vòng quanh bức thành.|Hay gợi âm wei: 围, 伟, 违.
+韭|||jiǔ|cửu|rau hẹ|Luống hẹ mọc đều tăm tắp.|Hầu như chỉ gặp chính chữ 韭菜 (rau hẹ).
+音|||yīn|âm|âm thanh|Tiếng miệng hòa với tiếng chuông.|Gợi âm thanh. Hay gợi âm đọc: 暗.
+頁||页|yè|hiệt|cái đầu; trang sách|Cái đầu bên trang sách.|Gốc là đầu người. Báo chữ về đầu, mặt, cổ: 顶, 颜, 题.
+風||风|fēng|phong|gió|Những luồng gió cuộn.|Báo chữ về gió: 飘.
+飛||飞|fēi|phi|bay|Con chim sải cánh giữa trời.|Đứng một mình là "bay", hầu như không ghép vào chữ khác.
+食|飠, 饣||shí|thực|ăn, đồ ăn|Bát cơm bốc khói.|Đứng bên trái, giản thể viết thành 饣. Báo chữ về ăn uống: 饭, 饿, 饺.
+首|||shǒu|thủ|đầu; đứng đầu|Cái đầu có búi tóc.|Ít làm bộ. 道 (con đường) có 首 bên trong.
+香|||xiāng|hương|thơm|Bông lúa bên bát cơm mới.|Gợi mùi thơm. Ít làm bộ.
+馬||马|mǎ|mã|ngựa|Con ngựa có bờm.|Báo chữ về ngựa, cưỡi, xe cộ: 骑, 驾. Cũng gợi âm ma: 妈, 吗.
+骨|||gǔ|cốt|xương|Khúc xương hai đầu.|Báo chữ về xương cốt, khớp: 骼, 髓.
+高|髙||gāo|cao|cao|Tòa lầu cao nhiều tầng.|Ít làm bộ. Trong 搞, 稿 phần này gợi âm.
+髟|||biāo|tiêu|tóc dài|Mái tóc dài buông xuống.|Nằm trên chữ, báo chữ về râu tóc: 鬓, 髻.
+鬥||斗|dòu|đấu|đánh nhau|Hai người cầm vũ khí đối mặt.|Giản thể gộp vào 斗, nên chữ hiện đại không còn bộ này. Phồn thể 鬧 (ồn ào) vốn có nó.
+鬯|||chàng|xưởng|rượu cúng|Rót rượu thơm trước bàn thờ.|Rất hiếm. Chữ 鬱 (u uất) dạng phồn thể có bộ này.
+鬲|||lì|cách, lịch|nồi ba chân|Chiếc nồi đang sôi trên bếp.|Gợi nồi nấu. Trong 隔 phần này gợi âm.
+鬼|||guǐ|quỷ|ma quỷ|Đầu lâu trên thân người.|Báo chữ về hồn ma: 魂, 魅.
+魚||鱼|yú|ngư|cá|Con cá đủ vây đủ vảy.|Báo chữ về các loài cá và đồ biển: 鲜, 鲸.
+鳥||鸟|niǎo|điểu|chim|Con chim đậu.|Báo chữ về chim chóc, gia cầm: 鸡, 鸭.
+鹵||卤|lǔ|lỗ|muối mỏ|Bao đựng những hạt muối.|Gợi muối, vị mặn: 咸 dạng phồn thể là 鹹.
+鹿|||lù|lộc|hươu|Con hươu có gạc.|Báo chữ về hươu nai: 麒.
+麥||麦|mài|mạch|lúa mì|Những bông lúa mì.|Báo chữ về lúa mì, bột mì. Chữ 面 (mì) phồn thể là 麵.
+麻|||má|ma|cây gai; tê|Cây gai phơi dưới mái nhà.|Hay gợi âm ma, mo: 嘛, 摩.
+黃||黄|huáng|hoàng|vàng|Người đeo chuỗi ngọc vàng.|Đứng riêng là màu vàng. Hay gợi âm: 横.
+黍|||shǔ|thử|lúa nếp, kê|Bông kê nhiều hạt.|Gợi ngũ cốc có tính dính: 黏 (dính).
+黑|||hēi|hắc|đen|Khói bếp ám đen đáy nồi.|Báo chữ về màu đen, tối: 默, 墨.
+黹|||zhǐ|chỉ|thêu thùa|Cây kim xâu chỉ.|Rất hiếm, gợi đường kim mũi chỉ.
+黽||黾|měng|mãnh|con ếch|Con ếch ngồi chồm hổm.|Hiếm gặp. Phồn thể 蠅 (con ruồi) có phần này.
+鼎|||dǐng|đỉnh|vạc ba chân|Chiếc vạc đồng lớn.|Đồ cúng tượng trưng cho quyền lực. Hầu như không ghép vào chữ khác.
+鼓|||gǔ|cổ|cái trống|Tay cầm dùi đánh trống.|Đứng riêng là trống, đánh trống.
+鼠|||shǔ|thử|chuột|Con chuột bên mấy hạt thóc.|Báo chữ về loài gặm nhấm.
+鼻|||bí|tỵ|mũi|Khuôn mặt nghiêng với cái mũi.|Là 自 (mũi) thêm phần gợi âm 畀 ở dưới.
+齊||齐|qí|tề|đều, ngang bằng|Ba bông lúa cao bằng nhau.|Gợi ngay ngắn. Hay gợi âm: 济, 挤.
+齒||齿|chǐ|xỉ|răng|Hai hàm răng đều.|Báo chữ về răng và tuổi tác: 龄.
+龍||龙|lóng|long|rồng|Con rồng uốn khúc.|Hay gợi âm long: 聋, 笼.
+龜||龟|guī|quy|rùa|Con rùa mang mai.|Hầu như chỉ gặp chính chữ 龟.
+龠|||yuè|dược|cái sáo|Ống sáo có lỗ bấm.|Rất hiếm, gợi nhạc cụ thổi.

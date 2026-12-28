@@ -2255,3 +2255,14 @@ body:has(> .home)::before { background: rgba(255, 255, 255, .78); -webkit-backdr
 /* Chọn bài đang học ở Bài học hôm nay (srs.js) */
 .td-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .td-top .section-title { margin-block: 0; } .td-at { flex: none; font-size: 14.5px; color: #6b6358; }
 .td-at select { min-height: 40px; margin-left: 4px; padding: 0 8px; border: 1px solid #cfc4b4; border-radius: 10px; background: var(--card); color: var(--ink); font-size: 16px; font-weight: 650; } .td-at select:focus-visible { outline: 3px solid #2f7fd0; outline-offset: 2px; }
+
+/* 214 bộ thủ (bo-thu.js), phần còn lại dùng kiểu của trang Giải tự */
+@font-face { font-family: "Bo Bia"; src: url("assets/bo-thu/phong/bia.woff2?v=ddb3207c") format("woff2"); font-display: block; }
+.bt-giap { font-family: "Bo Giap", serif; } .bt-trien { font-family: "Bo Trien", serif; } .bt-kai { font-family: "Bo Khai", "Kaiti SC", KaiTi, serif; }
+.home-books { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 16px; } .home-book-bo { background: linear-gradient(90deg, #17443f 0 9px, #2f7a70 9px 11px, #1f5b54 11px); } .home-book-bo b { font-family: "Bo Bia", serif; }
+.home-book-cover.home-book-bo i { display: flex; gap: 2px; padding: 3px 4px; border-radius: 4px; background: #fbe9c8; letter-spacing: 0; } .home-book-bo img { width: 26px; height: 26px; object-fit: contain; }
+.bt-grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); } .bt-grid a { grid-template-columns: auto 1fr; align-content: start; align-items: center; gap: 0 10px; }
+.bt-grid img { grid-column: 1 / -1; width: 100%; height: 84px; margin-bottom: 8px; object-fit: contain; } .gt-grid .bt-kai { font-size: 34px; line-height: 1.15; color: #8f2a1b; } .bt-grid .bt-kai i { margin-left: 5px; font-size: 19px; font-style: normal; color: var(--muted); }
+.gt-grid.bt-grid small { order: 0; font-size: 13.5px; } .bt-grid em { grid-column: 1 / -1; margin-top: 4px; font-size: 14px; font-style: normal; line-height: 1.35; }
+.gt-text p + p { margin-top: 8px; } .gt-text > .bt-var { font-size: 15.5px; color: #5f574d; } .bt-char .gt-text p .bt-kai, .gt-turn .bt-kai { font-size: 1.2em; } .bt-more a { color: var(--accent-ink); font-weight: 700; } .bt-char h2 small { color: var(--muted); font-size: 14px; font-weight: 600; }
+@media (max-width: 600px) { .bt-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); } .bt-grid img { height: 70px; } .gt-grid .bt-kai { font-size: 29px; } .bt-grid .bt-kai i { font-size: 16px; } .bt-grid a { gap: 0 6px; } .home-book-bo img { width: 19px; height: 19px; } }
