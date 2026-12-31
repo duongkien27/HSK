@@ -5,4 +5,4 @@ net-chu.json: nét chữ 春节快乐, rút từ hanzi-writer-data (dự án Mak
 chu.woff2: rút gọn từ Ma Shan Zheng, Copyright 2018 The Ma Shan Zheng Project Authors, SIL Open Font License 1.1
   (toàn văn: xem ../../giai-tu/NGUON.txt).
 Nhân vật và nền: dùng lại ảnh của giao diện Tết ở ../../home.
-de.webp: chú dê vẽ riêng cho trang này bằng công cụ tạo ảnh của Canva.
+de.webp, de-bay.webp: chú dê vẽ riêng cho trang này bằng công cụ tạo ảnh của Canva.

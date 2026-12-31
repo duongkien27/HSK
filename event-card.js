@@ -5,7 +5,7 @@
 (function () {
   // from, to: "tháng-ngày" lặp lại hằng năm (được vắt qua năm mới), hoặc "năm-tháng-ngày" cho lễ âm lịch.
   // cover: chữ dọc ở bìa; có doors (hai câu đối) thì bìa là hai cánh cửa. wishes: nhiều lời chúc, mỗi lần vào một câu khác.
-  // label: dòng trên tiêu đề, không có thì là năm. pal: bạn đứng cạnh. top: cành hoa ở mép trên. fx: "petals" là hoa rơi, không có thì là pháo hoa.
+  // label: dòng trên tiêu đề, không có thì là năm. pal: bạn ngồi cạnh. leap: con vật bay ngang trời lúc vừa mở. top: cành hoa ở mép trên. fx: "petals" là hoa rơi, không có thì là pháo hoa.
   //  title: chữ viết từng nét [chữ, pinyin]. pic: nhân vật, có thêm bản "-blink" để chớp mắt.
   var CARDS = [
     { id: "nam-moi", from: "12-31", to: "01-03", name: "chúc mừng năm mới", cover: "贺新年", title: [["新", "xīn"], ["年", "nián"], ["快", "kuài"], ["乐", "lè"]],
@@ -13,7 +13,7 @@
     // Mùng 1 là 6/2/2027. Hiện từ đêm giao thừa đến mùng 5.
     { id: "tet-dinh-mui", from: "2027-02-05", to: "2027-02-10", name: "chúc Tết Đinh Mùi", cover: "福", doors: ["恭贺新春", "羊年大吉"], label: "Tết Đinh Mùi 2027", title: [["春", "chūn"], ["节", "jié"], ["快", "kuài"], ["乐", "lè"]],
       wishes: [["祝你新春快乐，学业有成！", "Chúc bạn năm mới vui vẻ, học hành thành đạt!"], ["祝你考试顺利，金榜题名！", "Chúc bạn thi cử thuận lợi, bảng vàng đề tên!"], ["祝你身体健康，年年有余！", "Chúc bạn dồi dào sức khỏe, năm nào cũng dư dả!"], ["祝你心想事成，大吉大利！", "Chúc bạn muốn gì được nấy, may mắn cả năm!"]],
-      pic: "assets/home/thu-sinh-tet", pal: "assets/cards/tet-dinh-mui/de.webp", top: "assets/home/bough-tet.webp", scene: "assets/home/scene-tet-mobile.webp", fx: "petals" },
+      pic: "assets/home/thu-sinh-tet", pal: "assets/cards/tet-dinh-mui/de.webp", leap: "assets/cards/tet-dinh-mui/de-bay.webp", top: "assets/home/bough-tet.webp", scene: "assets/home/scene-tet-mobile.webp", fx: "petals" },
   ];
   var TURN = "hsk_card_turn", LAST = "hsk_card_at", AWAY_MS = 30 * 60000; // phiên này đã hiện lúc nào; bỏ đi quá 30 phút rồi mở lại cũng tính là vào mới
   var now = new Date(), ask = location.search.match(/[?&]thiep(?:=([\w-]+))?/);
@@ -51,7 +51,7 @@
     if (busy()) { setTimeout(maybe, 600); return; }
     done = true;
     try { sessionStorage.setItem(LAST, Date.now()); if (card.wishes) localStorage.setItem(TURN, turn + 1); } catch (e) { /* bỏ qua */ }
-    var pics = [card.pic + ".webp", card.scene, card.pal, card.top].filter(Boolean).map(function (p) {
+    var pics = [card.pic + ".webp", card.scene, card.pal, card.leap, card.top].filter(Boolean).map(function (p) {
       return new Promise(function (ok) { var i = new Image(); i.onload = i.onerror = ok; i.src = base + p; });
     });
     var font = window.FontFace ? new FontFace("Thiep", "url(" + base + "assets/cards/" + card.id + "/chu.woff2)").load().then(function (f) { document.fonts.add(f); }) : Promise.resolve();
@@ -82,7 +82,7 @@
     o.className = "modal-overlay show ev ev-" + card.id; o.id = "eventCard";
     o.innerHTML =
       '<div class="ev-card" tabindex="-1" role="dialog" aria-modal="true" aria-label="Thiệp ' + card.name + '">' +
-        '<div class="ev-in"><i class="ev-ground" style="background-image:url(' + base + card.scene + ')"></i><canvas class="ev-sky" aria-hidden="true"></canvas>' + (card.top ? '<img class="ev-top" src="' + base + card.top + '" alt="">' : "") +
+        '<div class="ev-in">' + (card.leap ? '<i class="ev-sun"></i>' : "") + '<i class="ev-ground" style="background-image:url(' + base + card.scene + ')"></i>' + (card.leap ? '<img class="ev-leap" src="' + base + card.leap + '" alt="">' : "") + '<canvas class="ev-sky" aria-hidden="true"></canvas>' + (card.top ? '<img class="ev-top" src="' + base + card.top + '" alt="">' : "") +
           '<button type="button" class="ev-x" aria-label="Đóng thiệp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' +
           '<p class="ev-year">' + (card.label || year) + '</p><h2 class="ev-title" lang="zh-CN" aria-label="' + card.title.map(function (c) { return c[0]; }).join("") + '">' + glyphs(strokes) + "</h2>" +
           '<div class="ev-wish"><p class="ev-to" lang="zh-CN">' + (name ? "<b>" + esc(name) + "</b> 同学：" : "亲爱的同学：") + '</p><p class="ev-cn" lang="zh-CN">' + card.wish + "</p><p>" + card.vn + "</p></div>" +
