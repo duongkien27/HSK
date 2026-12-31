@@ -240,7 +240,6 @@ function maxSeen(a, b) {
   if (!a || !b) return a || b || null;
   const out = { t: Math.max(a.t || 0, b.t || 0), d: Math.max(a.d || 0, b.d || 0), p: Math.max(a.p || 0, b.p || 0), q: Math.max(a.q || 0, b.q || 0) };
   if (a.c || b.c) out.c = Math.max(a.c || 0, b.c || 0);
-  if (a.y || b.y) out.y = Math.max(a.y || 0, b.y || 0); // thiệp năm mới đã xem (new-year.js)
   // h: thông báo người dùng đã xoá, gộp của cả hai máy. Bỏ mục quá cũ vì thông báo đó cũng đã tự ẩn (notices.js).
   const h = {}, oldest = Math.floor(Date.now() / 864e5) - 9;
   for (const from of [a.h || {}, b.h || {}]) for (const k in from) if (from[k] > oldest) h[k] = Math.max(h[k] || 0, from[k]);
@@ -478,7 +477,7 @@ function buildPush() {
   if (stableStringify(seen) !== stableStringify(synced.noticeSeen || null)) {
     // Ghi từng mục, không ghi đè cả cụm: máy khác vừa xoá thông báo khác thì phần đó vẫn còn.
     const had = synced.noticeSeen || {}, hid = seen.h || {}, hadHid = had.h || {};
-    ["t", "d", "p", "q", "c", "y"].forEach((k) => { if (seen[k] !== had[k]) payload[`noticeSeen.${k}`] = seen[k]; });
+    ["t", "d", "p", "q", "c"].forEach((k) => { if (seen[k] !== had[k]) payload[`noticeSeen.${k}`] = seen[k]; });
     Object.keys(hid).forEach((k) => { if (hid[k] !== hadHid[k]) payload[`noticeSeen.h.${k}`] = hid[k]; });
     Object.keys(hadHid).forEach((k) => { if (!(k in hid)) payload[`noticeSeen.h.${k}`] = deleteField(); });
     remember("noticeSeen", seen);
