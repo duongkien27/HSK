@@ -1911,7 +1911,7 @@ a.notice-body:hover, a.notice-body:focus-visible { background: var(--bg); }
 .fp-list i { flex: none; width: 22px; font-style: normal; font-weight: 800; text-align: right; color: #6b6358; } .fp-list b { flex: 1; min-width: 0; font-size: 15.5px; font-weight: 650; line-height: 1.4; }
 .fp-list span { flex: none; display: flex; align-items: center; gap: 5px; font-size: 14px; color: #6b6358; } .fp-list span svg { width: 15px; height: 15px; }
 .fp-list .ok { color: #1d6b31; font-weight: 700; } .fp-list .bad { color: #a82a1d; font-weight: 700; }
-.fp > .fp-text { margin: 14px 0 20px; max-width: 34em; color: var(--ink); font-size: 21px; line-height: 2.05; overflow-wrap: anywhere; }
+.fp > .fp-text { margin: 14px 0 20px; white-space: pre-line; max-width: 34em; color: var(--ink); font-size: 21px; line-height: 2.05; overflow-wrap: anywhere; }
 .fp-gap { display: inline; padding: 4px 9px 5px; border: 0; border-radius: 8px; background: #efe8dd; color: var(--ink); font: inherit; line-height: inherit; text-align: left; cursor: pointer; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .fp-gap > b { font-family: system-ui, sans-serif; font-size: 14px; } span.fp-gap:not(.has) { padding-inline: 2.1em; } span.fp-gap.has > b, mark.fp-gap > b { margin-right: 7px; }
 span.fp-gap.has { background: var(--orange-light); } span.fp-gap.on { background: color-mix(in srgb, var(--orange-dark) 82%, #000); color: #fff; }

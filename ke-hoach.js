@@ -3,6 +3,7 @@
    Việc của từng ngày sinh ra từ buildDays(). Dữ liệu theo dõi nằm ở users/{uid}.plan, đọc và ghi qua window.__hskPlan (firebase-sync.js):
      t { mã việc: lúc xong, 0 là bỏ qua }   a { "2026-12-28": lúc làm xong Bài hôm nay }   q { số bài: "đúng,tổng,lúc" } của Quiz
      m { lần thi thử: { n, nt, d, dt: số câu đúng và tổng của Nghe, Đọc, g: ghi chú } }   w { số đề văn: { x: bài viết, s: số giây, ok: lúc xong } }
+     r { số đề văn: lúc đọc xong bài mẫu (essays.js) }
    Việc nào web đã có số liệu (từ đã thuộc, Quiz, điền câu, Bài hôm nay, thi thử trên web) thì tự tính là xong. */
 (function () {
   var page = document.getElementById("plan"), card = document.getElementById("planCard");
@@ -16,6 +17,8 @@
   // Số đề trùng với assets/essays.json. [đề, tuần, số phút nên đạt]
   var ESSAYS = [[3, 0, "Người bạn thân nhất"], [9, 1, "Sinh nhật đáng nhớ"], [15, 2, "Dự định tương lai"], [17, 3, "Cách giảm áp lực"], [13, 4, "Chuyến du lịch nhớ mãi", 12], [4, 5, "Thời gian bên gia đình", 12],
     [12, 5, "Giới thiệu quê hương", 12], [14, 6, "Vì sao học tiếng Trung", 10], [7, 6, "Một việc khiến bạn rất vui", 10], [18, 7, "Mua hàng trên mạng", 10], [19, 8, "Viết đơn xin nghỉ", 10], [6, 9, "Một lần gặp khó khăn", 15], [16, 9, "Điện thoại lợi hay hại", 15]];
+  // Mỗi ngày đọc một bài văn mẫu, theo thứ tự này. Đề phải tự viết (ESSAYS) thì đọc bài mẫu sau hôm viết. [đề, tên]
+  var READS = [[41, "Bảo vệ môi trường"], [21, "Thói quen sống lành mạnh"], [42, "Tiết kiệm điện nước"], [31, "Lần phỏng vấn"], [43, "Ô tô hay tàu điện ngầm"], [22, "Mùa bạn thích nhất"], [1, "Việc khiến bạn cảm động"], [44, "Ngủ sớm dậy sớm"], [32, "Lần đầu nấu ăn"], [45, "Học trên mạng hay ở lớp"], [23, "Ngày lễ bạn thích nhất"], [46, "Thành phố lớn hay nhỏ"], [33, "Lần đến muộn"], [11, "Sở thích"], [47, "Du lịch một mình hay cùng bạn"], [24, "Một cuốn sách"], [48, "Cách học tốt tiếng Trung"], [34, "Hiểu lầm với bạn"], [49, "Cách kết bạn"], [25, "Một bộ phim"], [2, "Thầy cô kính trọng nhất"], [50, "Tiền và hạnh phúc"], [35, "Chuyển nhà"], [51, "Thư cảm ơn"], [26, "Môn thể thao"], [52, "Email xin lỗi"], [36, "Con vật nuôi"], [20, "Thư mời bạn đến nhà"], [53, "Thông báo"], [27, "Món Trung Quốc"], [54, "Tin cho thuê nhà"], [37, "Hàng xóm"], [55, "Giới thiệu nơi du lịch"], [28, "Căn phòng của bạn"], [5, "Người ảnh hưởng lớn nhất"], [56, "Nạn tắc đường"], [38, "Đồng nghiệp"], [57, "Sắp xếp thời gian"], [29, "Cuối tuần"], [58, "Hút thuốc"], [39, "Lần thất bại"], [8, "Lần giúp người khác"], [59, "Trẻ con và điện thoại"], [30, "Công việc lý tưởng"], [60, "Cha mẹ và con cái"], [40, "Lạc đường"], [10, "Trải nghiệm sâu sắc nhất"]], READ_FROM = 3; // bắt đầu 31/12
   var MOCKS = [[1, "2027-01-31", 20, "Dịp Tết thêm 30 phút mỗi ngày cho phần yếu"], [2, "2027-02-14", 23, "Tuần 8 và 9 dồn cho phần yếu"], [3, "2027-02-28", 25, "Tuần 10 chỉ luyện dạng câu hay sai"], [4, "2027-03-07", 26, "Giữ nhịp, không học thêm từ mới"]];
   var CHECKS = [["c-goal", "Đặt mục tiêu ôn thi: ngày 14/3, 240 điểm", "2026-12-28", "profile.html"], ["c-ime", "Cài bộ gõ pinyin giản thể trên máy tính", "2027-01-03"],
     ["c-ask", "Hỏi điểm thi: có thi máy HSK4 ngày 14/3 không, đề chuẩn mới hay bản cũ, dùng bộ gõ nào, có được quay lại sửa câu không", "2027-01-03"],
@@ -93,7 +96,33 @@
         add("reread", "Đọc lại 2 đến 3 bài văn đã viết", "#bai-van");
       }
     });
+    addDaily(days);
     return days;
+  }
+  // Mỗi ngày thêm một bài văn mẫu để đọc và một bài điền đoạn văn, tới hôm trước ngày thi.
+  // Điền đoạn văn: ngày nào đã có bài theo giáo trình thì thôi; còn lại làm 10 đoạn quyển 1 trước, rồi đoạn lấy từ bài văn mẫu đã đọc ít nhất 3 ngày trước.
+  function addDaily(days) {
+    var name = {}, fresh = READS.map(function (r) { name[r[0]] = r[1]; return r[0]; }), seen = [], wrote = [], cloze = [], book1 = 0;
+    ESSAYS.forEach(function (e) { name[e[0]] = e[2]; });
+    days.forEach(function (d) {
+      if (d.i < READ_FROM || d.date >= EXAM) return;
+      var id = wrote.length ? wrote.shift() : fresh.length ? fresh.shift() : 0, again = !id;
+      if (again) id = seen.shift();
+      seen.push(id);
+      var add = [{ id: d.i + "-rd", day: d, text: (again ? "Đọc lại" : "Đọc") + " bài văn mẫu: " + name[id], href: "hsk4-2/index.html#/mock-exam/essay/" + id, auto: ["read", id, again ? stamp(d.date) : stamp(days[0].date)] }];
+      if (!d.tasks.some(function (t) { return t.auto && t.auto[0] === "fill"; })) {
+        if (book1 < 10) { book1++; add.push({ id: d.i + "-fp", day: d, text: "Điền câu vào đoạn văn bài " + book1, href: book(book1) + "mock-exam/fill/" + book1, auto: ["fill", book1, stamp(days[0].date)] }); }
+        else {
+          var c = cloze.filter(function (x) { return x.at <= d.i - 3; }).sort(function (x, y) { return x.used - y.used || x.at - y.at; })[0], from = c.used ? stamp(d.date) : stamp(days[0].date);
+          add.push({ id: d.i + "-fp", day: d, text: (c.used ? "Làm lại đoạn văn: " : "Điền câu vào đoạn văn: ") + name[c.id], href: "hsk4-2/index.html#/mock-exam/fill/e" + c.id, auto: ["fill", "e" + c.id, from] });
+          c.used++; c.at = d.i;
+        }
+      }
+      if (id > 20 && !again) cloze.push({ id: id, at: d.i, used: 0 });
+      d.tasks.splice.apply(d.tasks, [1, 0].concat(add)); // ngay sau Bài hôm nay
+      d.min += 10;
+      d.tasks.forEach(function (t) { if (t.auto && t.auto[0] === "essay") wrote.push(t.auto[1]); });
+    });
   }
   var DAYS = buildDays(), BY_ID = {};
   DAYS.forEach(function (d) { d.tasks.forEach(function (t) { BY_ID[t.id] = t; }); });
@@ -122,7 +151,8 @@
     if (a[0] === "today") return { done: !!part("a")[t.day.date] };
     if (a[0] === "vocab") { n = known(a[1]); return { done: n >= Math.ceil(WORDS[a[1]] * 0.9), note: n + "/" + WORDS[a[1]] + " từ đã thuộc" }; }
     if (a[0] === "quiz") { r = String(part("q")[a[1]] || "").split(",").map(Number); return r[2] >= since(a[1]) ? { done: true, note: "Đúng " + r[0] + "/" + r[1] } : {}; }
-    if (a[0] === "fill") { r = String((read(a[1] > 10 ? "hsk4b_fill_v1" : "hsk4_fill_v1") || {})[a[1]] || "").split(",").map(Number); return r[2] * 1000 >= since(a[1]) ? { done: true, note: "Đúng " + r[0] + "/" + r[1] } : {}; }
+    if (a[0] === "read") return { done: part("r")[a[1]] >= a[2] };
+    if (a[0] === "fill") { r = String((read(a[1] > 10 || a[1][0] === "e" ? "hsk4b_fill_v1" : "hsk4_fill_v1") || {})[a[1]] || "").split(",").map(Number); return r[2] * 1000 >= (a[2] || since(a[1])) ? { done: true, note: "Đúng " + r[0] + "/" + r[1] } : {}; }
     if (a[0] === "essay") { r = part("w")[a[1]] || {}; return { done: !!r.ok, note: r.x ? count(r.x) + " chữ, " + clock(r.s) : "" }; }
     r = mockOf(a[1]);
     return r && r.nt && r.dt ? { done: true, note: "Nghe " + r.n + "/" + r.nt + ", Đọc " + r.d + "/" + r.dt } : {};
@@ -225,7 +255,7 @@
   }
   var HOW = '<section class="profile-card"><details data-keep="how"><summary><h2>Cách học nhắc nhanh</h2></summary><ul class="kh-how">' +
     "<li><b>Bài khóa 1:</b> nghe rồi gõ, không nhìn chữ.</li><li><b>Bài khóa 2:</b> nhìn nghĩa tiếng Việt, gõ lại tiếng Trung, so với bài gốc.</li><li><b>Bài khóa 3:</b> nghe 2 lần, đóng lại, gõ tóm tắt.</li><li><b>Bài khóa 4:</b> gõ thành chuyện của bạn, hướng về đề văn trong tuần nếu được.</li>" +
-    "<li><b>Bài văn:</b> tự gõ xong, nhờ AI sửa, rồi mới xem bài mẫu. Gõ bằng máy tính.</li><li><b>Dễ chọn nhầm chữ:</b> 的/得/地, 在/再, 做/作, 他/她/它, 已/以.</li><li><b>Ngày bận dịp Tết:</b> ít nhất Bài hôm nay và nghe 2 bài khóa.</li></ul></details></section>";
+    "<li><b>Bài văn mẫu mỗi ngày:</b> nghe cả bài một lượt, đọc to theo, chép 2 câu hay để dùng lại. Đọc xong bấm “Đã đọc xong”.</li><li><b>Điền đoạn văn:</b> tìm từ nối và dấu câu trước, làm trong 3 phút rồi mới xem giải thích.</li><li><b>Bài văn tự viết:</b> tự gõ xong, nhờ AI sửa, rồi mới xem bài mẫu. Gõ bằng máy tính.</li><li><b>Dễ chọn nhầm chữ:</b> 的/得/地, 在/再, 做/作, 他/她/它, 已/以.</li><li><b>Ngày bận dịp Tết:</b> ít nhất Bài hôm nay và nghe 2 bài khóa.</li></ul></details></section>";
 
   function draw() {
     if (writer) return;

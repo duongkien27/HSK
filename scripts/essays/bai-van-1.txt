@@ -1,0 +1,241 @@
+# 2|介绍一个健康的生活习惯|Giới thiệu một thói quen sống lành mạnh
+Nêu thói quen và lý do bắt đầu|Lúc đầu khó thế nào, đã làm gì|Thay đổi nhận được
+> 我有一个健康的习惯，就是每天早上跑步。=Tôi có một thói quen lành mạnh, đó là sáng nào cũng chạy bộ.
+> 两年前，我工作很忙，{几乎没有时间运动}，所以越来越胖。=Hai năm trước, công việc của tôi rất bận, gần như không có thời gian vận động nên càng ngày càng béo.
+> 医生提醒我，{如果再不运动}，身体就会出问题。=Bác sĩ nhắc tôi rằng nếu còn không vận động thì sức khỏe sẽ có vấn đề.
+> 刚开始的时候，我跑五分钟就累得不行了。=Lúc mới bắt đầu, tôi chạy năm phút là mệt lử.
+> 不过我没有放弃，{每天都比前一天多跑一点儿}。=Nhưng tôi không bỏ cuộc, mỗi ngày đều chạy nhiều hơn hôm trước một chút.
+> 现在，我不但瘦了十斤，{而且很少感冒}。=Bây giờ tôi không những gầy đi năm cân mà còn ít bị cảm.
+> 我觉得，好习惯不需要多复杂，重要的是坚持。=Tôi thấy thói quen tốt không cần phức tạp, quan trọng là kiên trì.
+p: 如果再不……，就会……=nếu còn không… thì sẽ…|不但……，而且……=không những… mà còn…|重要的是坚持=quan trọng là kiên trì
+w: Hệ quả của “工作很忙” và là lý do của “越来越胖”.|Câu sau có “就会”, cần “如果” đi trước.|“没有放弃” rồi thì phải là việc vẫn làm tiếp.|“不但” đi với “而且”.
+
+# 2|介绍你最喜欢的季节|Giới thiệu mùa bạn thích nhất
+Nói ngay là mùa nào|Thời tiết, cảnh đẹp, việc hay làm|Cảm xúc về mùa đó
+> 一年有四个季节，我最喜欢的是秋天。=Một năm có bốn mùa, tôi thích nhất là mùa thu.
+> 夏天太热，冬天太冷，{只有秋天不冷也不热}。=Mùa hè quá nóng, mùa đông quá lạnh, chỉ có mùa thu là không lạnh cũng không nóng.
+> 秋天的天空特别蓝，{树叶慢慢变成了黄色}，好像一张漂亮的画儿。=Bầu trời mùa thu xanh lạ thường, lá cây dần chuyển sang màu vàng, trông như một bức tranh đẹp.
+> 每到周末，我都会带上照相机，{和朋友一起去爬山}。=Cứ đến cuối tuần, tôi lại mang theo máy ảnh, cùng bạn bè đi leo núi.
+> 我们一边爬山一边聊天儿，把工作上的烦恼都忘了。=Chúng tôi vừa leo núi vừa trò chuyện, quên hết phiền muộn trong công việc.
+> 秋天也是水果最多的季节，{苹果和葡萄又甜又便宜}。=Mùa thu cũng là mùa nhiều trái cây nhất, táo và nho vừa ngọt vừa rẻ.
+> 要是一年都是秋天，那该多好啊！=Giá mà cả năm đều là mùa thu thì tốt biết mấy!
+p: 一边……一边……=vừa… vừa…|又……又……=vừa… vừa… (tính chất)|要是……，那该多好啊=giá mà… thì tốt biết mấy
+w: So với hè nóng, đông lạnh.|Cảnh trời thu nối với lá cây, sau đó ví như bức tranh.|Mang máy ảnh đi đâu: đi leo núi, câu sau nói tiếp chuyện leo núi.|Vế trước nói về trái cây.
+
+# 2|介绍你最喜欢的节日|Giới thiệu ngày lễ bạn thích nhất
+Tên ngày lễ và lý do|Mọi người chuẩn bị, làm gì|Ý nghĩa với bạn
+> 在所有的节日里，我最喜欢春节。=Trong tất cả các ngày lễ, tôi thích Tết nhất.
+> 春节前几天，家家都很忙，{有的打扫房间}，有的去买新衣服。=Mấy ngày trước Tết, nhà nào cũng bận, người thì dọn nhà, người thì đi mua quần áo mới.
+> 不管工作有多忙，{大家都会回家过年}。=Dù công việc bận đến đâu, mọi người đều về nhà ăn Tết.
+> 除夕那天晚上，全家人坐在一起，一边吃饭一边看电视。=Tối giao thừa, cả nhà ngồi quây quần, vừa ăn cơm vừa xem ti vi.
+> 孩子们最高兴，{因为他们能收到红包}。=Trẻ con vui nhất, vì chúng được nhận lì xì.
+> 以前我也只是为了红包才喜欢春节，{现在却不一样了}。=Trước đây tôi cũng chỉ vì lì xì mới thích Tết, giờ thì khác rồi.
+> 对我来说，能和家人在一起，就是最大的幸福。=Với tôi, được ở bên gia đình chính là hạnh phúc lớn nhất.
+p: 不管……，都……=dù… đều…|有的……，有的……=người thì… người thì…|对我来说=đối với tôi
+w: “有的……，有的……” đi thành cặp.|“不管” cần “都” ở vế sau.|Nói lý do trẻ con vui, câu sau nhắc lại lì xì.|“以前” đối lại với “现在”, có “却”.
+
+# 2|介绍一本你喜欢的书|Giới thiệu một cuốn sách bạn thích
+Cuốn sách là gì, có từ đâu|Nội dung chính|Điều sách đem lại
+> 我最喜欢的一本书是朋友送给我的生日礼物。=Cuốn sách tôi thích nhất là quà sinh nhật bạn tặng.
+> 这本书讲了一个年轻人骑自行车旅行的故事。=Cuốn sách kể chuyện một thanh niên đi du lịch bằng xe đạp.
+> 一路上，他遇到了很多困难，{有时候甚至没有地方睡觉}。=Dọc đường, anh gặp rất nhiều khó khăn, có lúc thậm chí không có chỗ ngủ.
+> 但是，{他从来没想过放弃}，因为总有人愿意帮助他。=Nhưng anh chưa từng nghĩ đến bỏ cuộc, vì luôn có người sẵn lòng giúp anh.
+> 书里的语言很简单，{读起来却很有意思}。=Ngôn ngữ trong sách rất đơn giản, nhưng đọc lại rất thú vị.
+> 我一共读了三遍，{每一遍都有新的感受}。=Tôi đã đọc tất cả ba lần, lần nào cũng có cảm nhận mới.
+> 每当我遇到困难的时候，就会想起这本书，然后告诉自己再坚持一下。=Mỗi khi gặp khó khăn, tôi lại nhớ đến cuốn sách này và tự nhủ cố thêm một chút.
+p: 从来没……过=chưa từng…|每当……的时候，就会……=mỗi khi… lại…|读起来很有意思=đọc rất thú vị
+w: Ví dụ cho “很多困难”, “甚至” chỉ mức cao nhất.|“但是” quay ngược lại với khó khăn ở trước.|“却” đối lại với “很简单”.|“三遍” nối với “每一遍”.
+
+# 2|介绍一部你喜欢的电影|Giới thiệu một bộ phim bạn thích
+Xem khi nào, phim gì|Nội dung, điểm hay|Vì sao nên xem
+> 上个周末，我和妹妹看了一部非常感人的电影。=Cuối tuần trước, tôi và em gái xem một bộ phim rất cảm động.
+> 电影讲的是一位父亲和他女儿的故事。=Phim kể chuyện một người cha và con gái ông.
+> 父亲不太会说话，{女儿一直以为他不关心自己}。=Người cha không khéo nói, cô con gái cứ tưởng ông không quan tâm mình.
+> 直到她搬家的时候，{才发现父亲写的日记}。=Mãi đến lúc chuyển nhà, cô mới phát hiện cuốn nhật ký cha viết.
+> 日记里写的全是她的事情，{连她第一次走路的日子都有}。=Trong nhật ký toàn chuyện về cô, đến cả ngày cô biết đi lần đầu cũng có.
+> 看到这里，我和妹妹都哭了。=Xem đến đây, tôi và em gái đều khóc.
+> 电影结束以后，{我马上给爸爸打了一个电话}。=Phim hết, tôi lập tức gọi điện cho bố.
+> 如果你有时间，我建议你和家人一起去看看。=Nếu có thời gian, tôi khuyên bạn nên đi xem cùng gia đình.
+p: 直到……才……=mãi đến… mới…|连……都……=đến cả… cũng…|我建议你……=tôi khuyên bạn nên…
+w: Hệ quả của việc cha không khéo nói.|“直到” đi với “才”, câu sau nói tiếp về nhật ký.|“连……都” làm rõ “全是她的事情”.|“以后” cho biết việc xảy ra sau khi xem xong.
+
+# 2|介绍你喜欢的一种运动|Giới thiệu một môn thể thao bạn thích
+Môn gì, chơi từ bao giờ|Chơi cùng ai, học được gì|Lợi ích
+> 我最喜欢的运动是打羽毛球，已经打了五年了。=Môn thể thao tôi thích nhất là cầu lông, tôi đã chơi năm năm rồi.
+> 上大学的时候，同屋邀请我一起去打球，{从那时起我就爱上了这个运动}。=Hồi đại học, bạn cùng phòng rủ tôi đi chơi cầu, từ đó tôi mê luôn môn này.
+> 羽毛球看起来很容易，{其实需要很多技术}。=Cầu lông trông thì dễ, thật ra cần rất nhiều kỹ thuật.
+> 为了打得更好，{我每个星期都练习两三次}。=Để chơi tốt hơn, tuần nào tôi cũng tập hai ba lần.
+> 比赛的时候有输有赢，但是我不太在乎结果。=Thi đấu có thua có thắng, nhưng tôi không để tâm kết quả lắm.
+> 出一身汗以后，{所有的压力都没有了}。=Ra mồ hôi khắp người xong, mọi áp lực đều tan biến.
+> 羽毛球不仅让我的身体更健康，也让我认识了很多朋友。=Cầu lông không chỉ giúp tôi khỏe hơn mà còn cho tôi quen nhiều bạn bè.
+p: 看起来……，其实……=trông thì…, thật ra…|为了……，……=để…|不仅……，也……=không chỉ… mà còn…
+w: “那时” chỉ thời đại học vừa nhắc.|“看起来” đi với “其实”.|Việc làm để đạt mục đích sau “为了”.|Kết quả sau khi vận động ra mồ hôi.
+
+# 2|介绍你最喜欢的一个中国菜|Giới thiệu món Trung Quốc bạn thích nhất
+Món gì, ăn lần đầu khi nào|Mùi vị, cách làm|Kỷ niệm với món đó
+> 来中国以前，我对中国菜一点儿也不了解。=Trước khi sang Trung Quốc, tôi chẳng biết gì về món Trung.
+> 后来，朋友带我去饭馆儿，{给我点了一盘西红柿炒鸡蛋}。=Sau đó, bạn dẫn tôi đi quán ăn, gọi cho tôi một đĩa trứng xào cà chua.
+> 这个菜有点儿酸，又有点儿甜，{和米饭一起吃特别香}。=Món này hơi chua, lại hơi ngọt, ăn với cơm thì thơm ngon lạ thường.
+> 我问朋友难不难做，{他说十分钟就能学会}。=Tôi hỏi bạn có khó làm không, bạn bảo mười phút là học được.
+> 第二天，我就买了材料自己试着做。=Hôm sau, tôi mua nguyên liệu rồi tự làm thử.
+> 没想到，我把糖当成了盐，{做出来的菜甜得没法吃}。=Không ngờ tôi nhầm đường thành muối, món làm ra ngọt không ăn nổi.
+> 现在，它已经成了我的拿手菜，每次家里来客人我都会做。=Giờ nó đã thành món tủ của tôi, lần nào nhà có khách tôi cũng làm.
+p: 对……一点儿也不了解=chẳng biết gì về…|把……当成……=nhầm… thành…|拿手菜=món tủ
+w: Ở quán ăn thì gọi món, câu sau tả món đó.|Nói tiếp về mùi vị khi ăn.|Câu trả lời cho “难不难做”.|Hậu quả của việc nhầm đường với muối.
+
+# 2|介绍你的房间|Giới thiệu căn phòng của bạn
+Phòng ở đâu, to nhỏ|Đồ đạc, chỗ thích nhất|Cảm giác khi ở đó
+> 我的房间在三层，虽然不大，但是很干净。=Phòng tôi ở tầng ba, tuy không rộng nhưng rất sạch.
+> 一进门，{就能看见一张木头桌子}，上面放着我的电脑和词典。=Vừa vào cửa là thấy ngay một chiếc bàn gỗ, trên đó để máy tính và từ điển của tôi.
+> 桌子旁边是一个大窗户，{阳光正好照在桌子上}。=Cạnh bàn là một ô cửa sổ lớn, ánh nắng chiếu đúng lên mặt bàn.
+> 墙上挂着我旅行时照的照片，{每一张都有一个故事}。=Trên tường treo ảnh tôi chụp khi đi du lịch, tấm nào cũng có một câu chuyện.
+> 我最喜欢的地方是窗户旁边的沙发。=Chỗ tôi thích nhất là chiếc sofa cạnh cửa sổ.
+> 下雨的时候，我常常坐在那儿，{一边喝茶一边看书}。=Những lúc trời mưa, tôi hay ngồi ở đó, vừa uống trà vừa đọc sách.
+> 不管在外面有多累，只要回到这个房间，我就会觉得很轻松。=Dù ở ngoài mệt đến đâu, chỉ cần về căn phòng này là tôi thấy thư thái.
+p: 一……就……=vừa… là…|墙上挂着……=trên tường treo…|只要……就……=chỉ cần… là…
+w: “一进门” cần “就”, sau đó “上面” chỉ mặt bàn.|Cửa sổ lớn nên có nắng.|“每一张” đếm ảnh.|Việc hay làm khi ngồi trên sofa.
+
+# 2|介绍你周末的生活|Giới thiệu cuối tuần của bạn
+Cuối tuần khác ngày thường|Thứ Bảy làm gì, Chủ nhật làm gì|Vì sao thích
+> 从星期一到星期五，我每天都忙着上班，所以特别喜欢周末。=Từ thứ Hai đến thứ Sáu, ngày nào tôi cũng bận đi làm nên rất thích cuối tuần.
+> 星期六上午，我一般会睡个懒觉，{快十点了才起床}。=Sáng thứ Bảy, tôi thường ngủ nướng, gần mười giờ mới dậy.
+> 吃完午饭，我先把房间打扫干净，{然后去超市买东西}。=Ăn trưa xong, tôi dọn phòng sạch sẽ trước rồi đi siêu thị mua đồ.
+> 晚上，我喜欢约几个朋友，{找个安静的地方聊聊天儿}。=Buổi tối, tôi thích hẹn vài người bạn, tìm chỗ yên tĩnh trò chuyện.
+> 星期天，我通常去图书馆学习汉语。=Chủ nhật, tôi thường đến thư viện học tiếng Trung.
+> 要是天气好，{我也会去公园散散步}。=Nếu trời đẹp, tôi cũng ra công viên dạo bộ.
+> 这样的周末虽然很普通，却让我有力气开始新的一周。=Cuối tuần như vậy tuy bình thường, nhưng giúp tôi có sức bắt đầu tuần mới.
+p: 先……，然后……=trước tiên… rồi…|要是……，也会……=nếu… cũng sẽ…|睡懒觉=ngủ nướng
+w: Ngủ nướng nên dậy muộn, “才” chỉ sự muộn.|“先” đi với “然后”.|Hẹn bạn để trò chuyện.|Trời đẹp thì ra ngoài, có “要是” ở trước.
+
+# 2|介绍你理想的工作|Giới thiệu công việc lý tưởng của bạn
+Nghề gì|Vì sao hợp với bạn|Đang chuẩn bị thế nào
+> 我理想的工作是当一名导游。=Công việc lý tưởng của tôi là làm hướng dẫn viên du lịch.
+> 有人觉得导游每天走来走去，{又累又没意思}。=Có người thấy hướng dẫn viên ngày nào cũng đi đi lại lại, vừa mệt vừa chán.
+> 我却不这么想，因为我喜欢旅游，{也喜欢跟不同的人交流}。=Tôi lại không nghĩ vậy, vì tôi thích du lịch, cũng thích trò chuyện với nhiều người khác nhau.
+> 当导游不仅要熟悉各个景点，还要会解决各种问题。=Làm hướng dẫn viên không chỉ phải thuộc các điểm tham quan mà còn phải biết xử lý đủ loại vấn đề.
+> 为了实现这个理想，{我现在每天学习汉语和历史}。=Để thực hiện ước mơ này, giờ ngày nào tôi cũng học tiếng Trung và lịch sử.
+> 去年夏天，我还在一家旅行社工作了两个月，{积累了一些经验}。=Mùa hè năm ngoái, tôi còn làm ở một công ty du lịch hai tháng, tích lũy được chút kinh nghiệm.
+> 我相信，只要一直努力，我一定能成为一名优秀的导游。=Tôi tin chỉ cần luôn cố gắng, tôi nhất định sẽ trở thành một hướng dẫn viên giỏi.
+p: 为了实现理想=để thực hiện ước mơ|积累经验=tích lũy kinh nghiệm|成为一名优秀的……=trở thành một… giỏi
+w: Ý kiến chê, câu sau “我却不这么想” phản lại.|“也喜欢” nối tiếp “喜欢旅游”.|Việc làm để đạt mục đích sau “为了”.|Kết quả của hai tháng làm việc.
+
+# 1|介绍一次面试的经历|Kể một lần đi phỏng vấn xin việc
+Phỏng vấn ở đâu, tâm trạng|Chuyện xảy ra trong lúc phỏng vấn|Kết quả và bài học
+> 大学毕业那年，我参加了第一次面试。=Năm tốt nghiệp đại học, tôi đi phỏng vấn lần đầu.
+> 前一天晚上，我紧张得睡不着觉，{把准备好的材料看了好几遍}。=Tối hôm trước, tôi hồi hộp không ngủ được, xem đi xem lại tài liệu đã chuẩn bị mấy lần.
+> 面试的时候，经理问我有没有工作经验。=Lúc phỏng vấn, giám đốc hỏi tôi có kinh nghiệm làm việc không.
+> 我想了想，{决定实话实说}：“我没有经验，但是我愿意学习。”=Tôi nghĩ một chút rồi quyết định nói thật: “Tôi chưa có kinh nghiệm, nhưng tôi sẵn sàng học.”
+> 经理听了以后笑了笑，{没有马上告诉我结果}。=Giám đốc nghe xong mỉm cười, không cho tôi biết kết quả ngay.
+> 我以为自己肯定没有机会了，{谁知道三天后就收到了公司的电话}。=Tôi tưởng mình chắc chắn hết cơ hội, ai ngờ ba ngày sau nhận được điện thoại của công ty.
+> 这次经历让我明白，诚实比什么都重要。=Lần đó cho tôi hiểu rằng thành thật quan trọng hơn tất cả.
+p: 紧张得睡不着觉=hồi hộp không ngủ được|谁知道……=ai ngờ…|……比什么都重要=… quan trọng hơn tất cả
+w: Việc làm khi không ngủ được vì lo.|Sau dấu hai chấm là lời nói thật.|Chưa biết kết quả nên câu sau mới “以为”.|“以为” đi với chuyện bất ngờ “谁知道”.
+
+# 1|介绍你第一次做饭的经历|Kể lần đầu bạn nấu ăn
+Nấu cho ai, dịp nào|Trong bếp xảy ra chuyện gì|Phản ứng của mọi người, điều học được
+> 我第一次做饭是在妈妈生日那天。=Lần đầu tôi nấu ăn là hôm sinh nhật mẹ.
+> 我想给她一个惊喜，{所以没让她知道}。=Tôi muốn cho mẹ một bất ngờ nên không để mẹ biết.
+> 我一边看手机上的说明，{一边准备鱼和蔬菜}。=Tôi vừa xem hướng dẫn trên điện thoại vừa chuẩn bị cá và rau.
+> 看别人做饭很简单，自己做才知道有多难。=Xem người khác nấu thì đơn giản, tự làm mới biết khó thế nào.
+> 鱼还没熟，{菜却已经糊了}，厨房里到处都是烟。=Cá chưa chín mà rau đã cháy, trong bếp khói mù khắp nơi.
+> 妈妈回来看到以后，不但没有生气，{还把菜都吃光了}。=Mẹ về nhìn thấy, không những không giận mà còn ăn hết sạch.
+> 她说：“这是我吃过的最好吃的饭。”=Mẹ nói: “Đây là bữa cơm ngon nhất mẹ từng ăn.”
+> 从那以后，我经常帮妈妈做饭，现在已经会做十几个菜了。=Từ đó, tôi hay giúp mẹ nấu cơm, giờ đã biết nấu hơn chục món.
+p: 给……一个惊喜=cho… một bất ngờ|不但没有……，还……=không những không… mà còn…|从那以后=từ đó về sau
+w: Muốn gây bất ngờ thì phải giữ kín.|“一边” đi thành cặp.|“还没” đối lại với “却已经”, sau đó mới có khói.|“不但没有” đi với “还”.
+
+# 1|介绍一次迟到的经历|Kể một lần bạn đến muộn
+Hôm đó có việc gì quan trọng|Vì sao muộn|Hậu quả, rút ra điều gì
+> 上个月，我因为迟到差点儿没赶上飞机。=Tháng trước, tôi suýt lỡ chuyến bay vì đến muộn.
+> 飞机是早上九点的，{我以为七点出发就来得及}。=Chuyến bay lúc chín giờ sáng, tôi tưởng bảy giờ đi là kịp.
+> 没想到那天下大雨，{路上堵车堵得很厉害}。=Không ngờ hôm đó mưa to, đường tắc rất nặng.
+> 我坐在出租车里，急得像热锅上的蚂蚁。=Ngồi trong taxi, tôi sốt ruột như kiến bò chảo nóng.
+> 到机场的时候，{离起飞只有四十分钟了}。=Lúc đến sân bay, chỉ còn bốn mươi phút nữa là cất cánh.
+> 幸亏工作人员帮助我，{让我先办了登机手续}。=May mà nhân viên giúp, cho tôi làm thủ tục lên máy bay trước.
+> 从那次以后，不管去哪儿，我都会提前出门。=Từ lần đó, dù đi đâu tôi cũng ra khỏi nhà sớm hơn.
+p: 差点儿没赶上=suýt không kịp|幸亏……=may mà…|不管去哪儿，都……=dù đi đâu cũng…
+w: Dự tính sai, câu sau “没想到” phản lại.|Mưa to nên tắc đường, vì thế mới sốt ruột trong taxi.|“离……只有” nói còn bao lâu khi đến nơi.|Nói rõ nhân viên giúp thế nào.
+
+# 1|介绍一次你和朋友的误会|Kể một lần hiểu lầm giữa bạn và bạn bè
+Bạn là ai, chuyện gì|Vì sao hiểu lầm, giải thích ra sao|Điều rút ra
+> 我和小雨是多年的好朋友，可是去年我们差点儿因为一个误会分开。=Tôi và Tiểu Vũ là bạn thân nhiều năm, nhưng năm ngoái suýt xa nhau vì một hiểu lầm.
+> 那天是我的生日，我等了她一个晚上，{她却没有来}。=Hôm đó sinh nhật tôi, tôi đợi bạn ấy cả tối mà bạn không đến.
+> 我给她打电话，{她的手机一直关机}。=Tôi gọi điện, máy bạn ấy cứ tắt suốt.
+> 我非常失望，{决定不再理她了}。=Tôi rất thất vọng, quyết định không thèm để ý đến bạn nữa.
+> 一个星期以后，她妈妈告诉我，{小雨那天突然生病住院了}。=Một tuần sau, mẹ bạn ấy cho tôi biết hôm đó Tiểu Vũ đột nhiên ốm phải nằm viện.
+> 听了这话，我后悔极了，马上跑到医院向她道歉。=Nghe vậy tôi hối hận vô cùng, lập tức chạy đến bệnh viện xin lỗi bạn.
+> 这件事让我明白，朋友之间应该多一些信任，少一些怀疑。=Chuyện này cho tôi hiểu giữa bạn bè nên tin nhau nhiều hơn, bớt nghi ngờ.
+p: 后悔极了=hối hận vô cùng|向……道歉=xin lỗi…|多一些……，少一些……=thêm chút… bớt chút…
+w: Đợi cả tối mà kết quả ngược lại, có “却”.|Gọi điện thì nói về điện thoại.|Hệ quả của “非常失望”.|Lời mẹ bạn giải thích, vì thế mới chạy tới bệnh viện.
+
+# 1|介绍一次搬家的经历|Kể một lần chuyển nhà
+Vì sao chuyển|Quá trình, ai giúp|Cảm nhận về nhà mới
+> 上个月，我搬到了公司附近的一个小区。=Tháng trước, tôi chuyển đến một khu nhà gần công ty.
+> 以前我住得很远，{每天上班要花一个半小时}。=Trước đây tôi ở rất xa, mỗi ngày đi làm mất một tiếng rưỡi.
+> 搬家以前，我整理了三天，{扔掉了很多不用的东西}。=Trước khi chuyển, tôi sắp xếp mất ba ngày, vứt đi nhiều đồ không dùng.
+> 我这才发现，自己买了那么多没有用的东西。=Lúc đó tôi mới nhận ra mình đã mua nhiều thứ vô dụng đến vậy.
+> 搬家那天，三个同事来帮忙，{我们从早上忙到下午}。=Hôm chuyển nhà, ba đồng nghiệp đến giúp, chúng tôi bận từ sáng đến chiều.
+> 为了感谢他们，{我请大家吃了一顿火锅}。=Để cảm ơn họ, tôi mời mọi người ăn một bữa lẩu.
+> 现在我走路十分钟就能到公司，早上还能多睡一会儿，真是太方便了！=Giờ tôi đi bộ mười phút là đến công ty, sáng còn được ngủ thêm một lúc, tiện quá đi mất!
+p: 从……到……=từ… đến…|为了感谢……=để cảm ơn…|搬到=chuyển đến
+w: Nhà xa thì đi làm lâu.|Kết quả của việc sắp xếp, câu sau nói về đồ vô dụng.|Đồng nghiệp đến giúp nên dùng “我们”.|Việc làm để cảm ơn.
+
+# 1|介绍你养过的小动物|Kể về con vật bạn từng nuôi
+Con gì, đến nhà thế nào|Tính nết, chuyện đáng nhớ|Tình cảm của bạn
+> 我家有一只小狗，名字叫“豆豆”。=Nhà tôi có một chú chó nhỏ tên là “Đậu Đậu”.
+> 三年前的一个冬天，我在路边发现了它，{当时它又冷又饿}。=Một ngày đông ba năm trước, tôi thấy nó bên đường, lúc ấy nó vừa lạnh vừa đói.
+> 我觉得它很可怜，{就把它抱回了家}。=Tôi thấy nó tội nghiệp nên bế về nhà.
+> 刚来的时候，它很害怕，{总是躲在桌子下面}。=Lúc mới về, nó rất sợ, cứ trốn dưới gầm bàn.
+> 后来，它慢慢熟悉了我们，变得越来越活泼。=Về sau, nó dần quen chúng tôi, càng ngày càng hiếu động.
+> 每天我下班回家，还没开门，{就能听见它高兴的叫声}。=Hằng ngày tôi đi làm về, chưa mở cửa đã nghe tiếng nó sủa mừng.
+> 虽然照顾它很麻烦，但它给我们带来了很多快乐。=Tuy chăm nó rất phiền, nhưng nó đem lại cho chúng tôi nhiều niềm vui.
+p: 把它抱回家=bế nó về nhà|变得越来越……=trở nên ngày càng…|给……带来快乐=đem niềm vui cho…
+w: Tả con chó lúc mới thấy, vì vậy câu sau mới nói “可怜”.|“就” nối việc làm ngay sau cảm giác thương.|Vì sợ nên trốn.|“还没……，就……”: chưa mở cửa đã nghe thấy.
+
+# 1|介绍你的邻居|Giới thiệu người hàng xóm của bạn
+Hàng xóm là ai|Tính cách, một chuyện cụ thể|Tình cảm của bạn
+> 我的邻居是一位六十多岁的阿姨，大家都叫她李阿姨。=Hàng xóm của tôi là một cô ngoài sáu mươi tuổi, mọi người đều gọi là cô Lý.
+> 她以前是护士，{退休以后也常常帮大家量血压}。=Trước đây cô là y tá, nghỉ hưu rồi vẫn hay đo huyết áp giúp mọi người.
+> 我刚搬来的时候谁也不认识，{是她第一个来跟我打招呼}。=Lúc mới chuyển đến tôi chẳng quen ai, chính cô là người đầu tiên đến chào hỏi tôi.
+> 有一次，我出差忘了关窗户，外面突然下起了大雨。=Có lần tôi đi công tác quên đóng cửa sổ, bên ngoài bỗng mưa to.
+> 李阿姨看见了，{马上给我打电话}，还帮我关好了窗户。=Cô Lý nhìn thấy, lập tức gọi điện cho tôi, còn giúp tôi đóng cửa sổ.
+> 我想送她礼物表示感谢，{她却怎么也不肯收}。=Tôi muốn tặng quà cảm ơn, nhưng cô nhất định không nhận.
+> 中国人常说“远亲不如近邻”，我觉得这句话说得太对了。=Người Trung Quốc hay nói “bán anh em xa mua láng giềng gần”, tôi thấy câu này đúng quá.
+p: 谁也不认识=chẳng quen ai|怎么也不肯……=nhất định không chịu…|远亲不如近邻=bán anh em xa mua láng giềng gần
+w: Nối với nghề y tá trước đây.|“谁也不认识” đối lại với người đầu tiên đến chào.|“还” cho biết trước đó đã làm một việc.|“却”: muốn tặng mà cô không nhận.
+
+# 1|介绍你的一位同事|Giới thiệu một đồng nghiệp của bạn
+Tên, vị trí, ấn tượng chung|Tính cách qua việc làm|Bạn học được gì
+> 小王是我们公司最受欢迎的人。=Tiểu Vương là người được yêu mến nhất công ty tôi.
+> 他性格很幽默，{只要有他在}，办公室里就有笑声。=Anh ấy tính hài hước, chỉ cần có anh là văn phòng có tiếng cười.
+> 工作的时候，他却非常认真，{从来不马虎}。=Nhưng khi làm việc anh lại rất nghiêm túc, không bao giờ qua loa.
+> 上次我们一起做一个计划，我不小心把一个数字写错了。=Lần trước chúng tôi cùng làm một kế hoạch, tôi sơ ý viết sai một con số.
+> 小王发现以后，{没有批评我}，而是陪我重新检查了一遍。=Tiểu Vương phát hiện ra, không phê bình tôi mà cùng tôi kiểm tra lại một lượt.
+> 那天我们加班到晚上十点，{他一句抱怨的话也没说}。=Hôm đó chúng tôi tăng ca đến mười giờ tối, anh không than một câu.
+> 能有这样的同事，我觉得自己很幸运。=Có được đồng nghiệp như vậy, tôi thấy mình thật may mắn.
+p: 只要……，就……=chỉ cần… là…|不是/没有……，而是……=không… mà…|一句……也没说=không nói một câu…
+w: Câu sau có “就”, cần “只要”.|Nói rõ thêm cho “非常认真”.|“没有……，而是……” là một cặp.|Tăng ca muộn mà vẫn không than.
+
+# 1|介绍一次失败的经历|Kể một lần thất bại
+Thất bại gì|Cảm xúc, ai giúp vượt qua|Bài học
+> 去年，我参加了汉语水平考试，可惜没有通过。=Năm ngoái tôi thi năng lực tiếng Trung, tiếc là không đỗ.
+> 看到成绩的时候，我特别难过，{甚至想过不再学了}。=Lúc xem điểm, tôi rất buồn, thậm chí từng nghĩ không học nữa.
+> 老师没有批评我，{而是帮我找出了问题}：我只背生词，很少练习阅读。=Cô không phê bình tôi mà giúp tôi tìm ra vấn đề: tôi chỉ học thuộc từ mới, ít luyện đọc.
+> 从那天开始，我改变了学习方法，{每天都读一篇短文}。=Từ hôm đó, tôi đổi cách học, ngày nào cũng đọc một bài văn ngắn.
+> 半年以后，我又参加了一次考试，{这次终于通过了}。=Nửa năm sau, tôi lại thi một lần nữa, lần này cuối cùng cũng đỗ.
+> 现在想起来，我很感谢那次失败。=Giờ nghĩ lại, tôi rất biết ơn lần thất bại đó.
+> 因为它让我知道，失败并不可怕，可怕的是放弃。=Vì nó cho tôi biết thất bại không đáng sợ, đáng sợ là bỏ cuộc.
+p: 通过考试=thi đỗ|改变学习方法=thay đổi cách học|……并不可怕，可怕的是……=… không đáng sợ, đáng sợ là…
+w: “甚至” chỉ mức buồn cao nhất.|“没有……，而是……”, sau dấu hai chấm là vấn đề đó.|Cách học mới, sửa lỗi ít luyện đọc.|“又” và “这次终于” cho biết kết quả lần sau.
+
+# 1|介绍一次你在外面迷路的经历|Kể một lần bạn bị lạc đường
+Ở đâu, đi đâu|Vì sao lạc, ai chỉ đường|Cảm nhận
+> 我刚到上海的时候，有一次在外面迷路了。=Hồi mới đến Thượng Hải, có lần tôi bị lạc đường.
+> 那天我想去博物馆，{结果坐错了方向}，到了一个完全不认识的地方。=Hôm đó tôi muốn đến bảo tàng, kết quả ngồi xe nhầm hướng, đến một nơi hoàn toàn lạ.
+> 更糟糕的是，{我的手机也没电了}，不能看地图。=Tệ hơn là điện thoại cũng hết pin, không xem được bản đồ.
+> 我只好问路边的一位老人。=Tôi đành hỏi một cụ già bên đường.
+> 他说得很快，{我几乎没听懂}，急得脸都红了。=Cụ nói rất nhanh, tôi gần như không hiểu, cuống đến đỏ cả mặt.
+> 老人笑了，{干脆陪我走到了地铁站}。=Cụ cười, rồi dứt khoát đi cùng tôi đến tận ga tàu điện ngầm.
+> 那天我虽然没看成博物馆，但是感受到了这个城市的热情。=Hôm đó tuy không xem được bảo tàng, nhưng tôi cảm nhận được sự nồng hậu của thành phố này.
+p: 更糟糕的是=tệ hơn là|只好……=đành…|急得脸都红了=cuống đến đỏ cả mặt
+w: Ngồi nhầm hướng nên đến nơi lạ.|Hết pin nên không xem được bản đồ.|Nói nhanh quá nên không hiểu, vì thế mới cuống.|Cụ thấy vậy nên đi cùng luôn.

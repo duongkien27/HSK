@@ -1,8 +1,9 @@
 /* Bài văn mẫu theo đề, mở từ trang Thi thử của HSK4. Nạp sau grammar-quiz.js (dùng hàm esc).
 
    Bài tự soạn ở assets/essays.json, hai quyển HSK4 dùng chung. Mỗi bài: g nhóm đề, cn/vn tên đề, d dàn ý ba phần,
-   s các câu [chữ Hán, pinyin từng chữ cách nhau bằng dấu cách, nghĩa, 1 nếu xuống dòng], p mẫu câu dùng lại được.
-   Không lưu gì của người dùng nên không có phần đồng bộ. */
+   s các câu [chữ Hán, pinyin từng chữ cách nhau bằng dấu cách, nghĩa, 1 nếu xuống dòng], p mẫu câu dùng lại được,
+   f (đề 21 trở đi) các vế bỏ trống cho bài điền đoạn văn: [câu thứ mấy, vế câu, lý do], xem fill-passage.js. Soạn ở scripts/essays.
+   Chỉ lưu lúc đọc xong vào kế hoạch thi của admin (ke-hoach.js). */
 let essayData = null;
 const essayShow = { py: false, vn: false }; // giữ lựa chọn khi chuyển sang bài khác
 function loadEssays() {
@@ -60,10 +61,19 @@ function essayPage(main, list, x) {
         <h3>Mẫu câu dùng lại được</h3>
         <ul class="es-pat">${x.p.map(([cn, vn]) => `<li><span class="hanzi" lang="zh-CN">${esc(cn)}</span><small>${esc(vn)}</small></li>`).join('')}</ul>
         <div class="td-row">
-          <a class="td-cta" href="#/mock-exam/essay${next ? `/${next.id}` : ''}">${next ? 'Đề tiếp theo' : 'Về danh sách đề'}</a>
+          ${x.f ? `<a class="td-cta" href="#/mock-exam/fill/e${x.id}">Làm bài điền đoạn văn</a>` : ''}
+          ${window.__hskPlan ? '<button type="button" class="td-cta" id="esRead">Đã đọc xong</button>' : ''}
+          <a class="${x.f || window.__hskPlan ? 'td-link' : 'td-cta'}" href="#/mock-exam/essay${next ? `/${next.id}` : ''}">${next ? 'Đề tiếp theo' : 'Về danh sách đề'}</a>
         </div>
       </section>
     </div>`;
+  const readBtn = main.querySelector('#esRead');
+  if (readBtn) readBtn.addEventListener('click', () => {
+    readBtn.disabled = true; readBtn.textContent = 'Đang lưu…';
+    window.__hskPlan.save({ [`r.${x.id}`]: Date.now() }).then(
+      () => { readBtn.outerHTML = '<a class="td-cta" href="../ke-hoach.html">Đã ghi. Về kế hoạch</a>'; },
+      (e) => { console.warn('Không ghi được vào kế hoạch:', e); readBtn.disabled = false; readBtn.textContent = 'Chưa lưu được, bấm lại'; });
+  });
   const text = main.querySelector('.es-text'), play = main.querySelector('.es-play');
   let run = 0; // tăng lên là lượt đọc cũ tự dừng
 
@@ -112,6 +122,6 @@ function essayPage(main, list, x) {
 /* Ô mở trang bài văn mẫu ở trang Thi thử. */
 const essayCardHtml = () => `
   <section class="gq-start fp-card">
-    <p><b>Bài văn mẫu</b> 20 đề hay gặp: kể chuyện, giới thiệu, nêu ý kiến, viết thư. Có dàn ý, pinyin và bản dịch.</p>
+    <p><b>Bài văn mẫu</b> 60 đề hay gặp: kể chuyện, giới thiệu, nêu ý kiến, viết thư. Có dàn ý, pinyin và bản dịch.</p>
     <a class="td-cta" href="#/mock-exam/essay">Xem bài mẫu</a>
   </section>`;

@@ -3,6 +3,7 @@
 
    Đoạn văn tự soạn ở data/fill-passage.json, mỗi bài học một đoạn: t là đoạn văn có "_" ở chỗ trống,
    s là các câu theo đúng thứ tự, w là lý do của từng câu, vn là bản dịch.
+   Thêm các đoạn lấy từ bài văn mẫu (essays.json, trường f), mã "e" + số đề.
    Kết quả lưu ở hskN_fill_v1: { số bài: "đúng,tổng,lúc,số lần làm" }, giữ lần làm mới nhất,
    đồng bộ như lịch ôn (xem firebase-sync.js). */
 const FILL_KEY = KNOWN_KEY.replace('known', 'fill');
@@ -10,6 +11,13 @@ let fillData = null;
 function loadFill() {
   if (!fillData) fillData = fetchJson(`${APP_CONFIG.dataDir}fill-passage.json`).catch((e) => { fillData = null; throw e; });
   return fillData;
+}
+async function loadEssayFill() {
+  return (await loadEssays()).filter((x) => x.f).map((x) => {
+    const lines = x.s.map((s) => s[0]);
+    x.f.forEach(([i, part]) => { lines[i] = lines[i].replace(part, '_'); });
+    return { id: `e${x.id}`, title: x.vn, t: lines.map((s, i) => (i && x.s[i][3] ? '\n' : '') + s).join(''), s: x.f.map((f) => f[1]), w: x.f.map((f) => f[2]), vn: x.s.map((s) => s[2]).join(' ') };
+  });
 }
 const fillRec = (map, id) => { const [ok, total, t, tries] = (map[id] || '0,0,0,0').split(',').map(Number); return { ok, total, t, tries }; };
 function fillSave(id, ok, total) {
@@ -26,15 +34,16 @@ function fillNext(list, after = 0) {
 async function renderFill(main, id) {
   const gen = routeGen;
   main.innerHTML = '<div class="main-inner"><div class="empty-state">Đang tải bài luyện…</div></div>';
-  let list;
-  try { list = await loadFill(); } catch (e) { if (gen === routeGen) main.querySelector('.empty-state').textContent = 'Không tải được bài luyện. Kiểm tra mạng rồi mở lại trang này.'; return; }
+  const fromEssay = /^e\d+$/.test(id || '');
+  let list, more = [];
+  try { list = await (fromEssay ? loadEssayFill() : loadFill()); if (!id) more = await loadEssayFill().catch(() => []); } catch (e) { if (gen === routeGen) main.querySelector('.empty-state').textContent = 'Không tải được bài luyện. Kiểm tra mạng rồi mở lại trang này.'; return; }
   if (gen !== routeGen) return;
-  const p = list.find((x) => x.id === Number(id));
-  if (p) fillPassage(main, list, p); else fillList(main, list);
+  const p = list.find((x) => String(x.id) === id);
+  if (p) fillPassage(main, list, p); else if (fromEssay) location.replace('#/mock-exam/fill'); else fillList(main, list, more);
 }
 
-function fillList(main, list) {
-  const map = readJson(FILL_KEY) || {}, next = fillNext(list), done = list.filter((p) => fillRec(map, p.id).tries).length;
+function fillList(main, own, more) {
+  const list = [...own, ...more], map = readJson(FILL_KEY) || {}, next = fillNext(own) || fillNext(more), done = list.filter((p) => fillRec(map, p.id).tries).length;
   const status = (p) => {
     const r = fillRec(map, p.id);
     if (!r.tries) return `<span>${p.s.length} chỗ trống</span>`;
@@ -58,9 +67,11 @@ function fillList(main, list) {
           <li>Điền chỗ chắc chắn trước, chỗ khó để cuối rồi đọc lại cả đoạn.</li>
         </ul>
       </details>
-      <ol class="fp-list">
-        ${list.map((p) => `<li><a href="#/mock-exam/fill/${p.id}"><i>${p.id}</i><b>${p.title}</b>${status(p)}</a></li>`).join('')}
-      </ol>
+      ${[['Theo bài học', own], ['Từ bài văn mẫu', more]].filter(([, l]) => l.length).map(([name, l]) => `
+        <h2 class="es-group">${name}</h2>
+        <ol class="fp-list">
+          ${l.map((p) => `<li><a href="#/mock-exam/fill/${p.id}"><i>${String(p.id).replace('e', '')}</i><b>${esc(p.title)}</b>${status(p)}</a></li>`).join('')}
+        </ol>`).join('')}
     </div>`;
 }
 
@@ -74,7 +85,7 @@ function fillPassage(main, list, p) {
     <div class="main-inner td">
       <a class="fp-back" href="#/mock-exam/fill">‹ Các đoạn văn</a>
       <section class="td-panel fp">
-        <div class="td-count">Bài ${p.id}</div>
+        <div class="td-count">${p.id[0] === 'e' ? `Bài văn mẫu ${p.id.slice(1)}` : `Bài ${p.id}`}</div>
         <h2>${p.title}</h2>
         <p class="fp-text hanzi" lang="zh-CN"></p>
         <div class="fp-work picking"></div>
@@ -119,7 +130,7 @@ function fillPassage(main, list, p) {
       paint(true);
     } else if (e.target.closest('#fpCheck')) check();
     else if (e.target.closest('#fpAgain')) fillPassage(main, list, p);
-    else if (e.target.closest('[data-speak]')) speak(parts.map((s, i) => p.t.split('_')[i] + (p.s[i] || '')).join(''));
+    else if (e.target.closest('[data-speak]')) speak(p.t.split('_').map((s, i) => s + (p.s[i] || '')).join(''));
   });
 
   const check = () => {
@@ -144,6 +155,7 @@ function fillPassage(main, list, p) {
       <details class="fp-vn"><summary>Bản dịch cả đoạn</summary><p>${esc(p.vn)}</p></details>
       <div class="td-row">
         <a class="td-cta" href="#/mock-exam/fill${next ? `/${next.id}` : ''}">${next ? 'Đoạn tiếp theo' : 'Về danh sách'}</a>
+        ${window.__hskPlan ? '<a class="td-link" href="../ke-hoach.html">Về kế hoạch</a>' : ''}
         <button type="button" class="td-link" id="fpAgain">Làm lại đoạn này</button>
       </div>`;
     main.scrollTop = 0;
@@ -156,7 +168,7 @@ function fillCardHtml() {
   const done = Object.keys(readJson(FILL_KEY) || {}).length;
   return `
     <section class="gq-start fp-card">
-      <p><b>Luyện riêng: chọn câu điền vào đoạn văn</b> ${done ? `Bạn đã làm ${done}/${LESSONS.length} đoạn.` : `${LESSONS.length} đoạn văn theo từ vựng từng bài, có giải thích vì sao chọn câu đó.`}</p>
+      <p><b>Luyện riêng: chọn câu điền vào đoạn văn</b> ${done ? `Bạn đã làm ${done} đoạn.` : `${LESSONS.length} đoạn văn theo từ vựng từng bài và 40 đoạn từ bài văn mẫu, có giải thích vì sao chọn câu đó.`}</p>
       <a class="td-cta" href="#/mock-exam/fill">${done ? 'Luyện tiếp' : 'Vào luyện'}</a>
     </section>`;
 }

@@ -1,0 +1,244 @@
+# 3|怎样保护环境？|Làm thế nào để bảo vệ môi trường?
+Nêu vấn đề hiện nay|Hai ba việc ai cũng làm được|Kêu gọi
+> 现在，环境污染越来越严重，保护环境是我们每个人的责任。=Hiện nay ô nhiễm môi trường ngày càng nghiêm trọng, bảo vệ môi trường là trách nhiệm của mỗi chúng ta.
+> 其实，保护环境并不难，{可以从身边的小事做起}。=Thật ra bảo vệ môi trường không khó, có thể bắt đầu từ những việc nhỏ quanh mình.
+> 首先，去超市的时候，{自己带一个购物袋}，少用塑料袋。=Trước hết, khi đi siêu thị hãy tự mang một túi đựng, bớt dùng túi ni lông.
+> 其次，如果去的地方不远，{最好走路或者骑自行车}。=Tiếp theo, nếu chỗ cần đến không xa thì tốt nhất đi bộ hoặc đi xe đạp.
+> 最后，离开房间的时候，{别忘了关灯关空调}。=Cuối cùng, khi rời phòng đừng quên tắt đèn, tắt điều hòa.
+> 这些事情看起来很小，但是如果每个人都这样做，效果会很大。=Những việc này trông nhỏ, nhưng nếu ai cũng làm vậy thì hiệu quả sẽ rất lớn.
+> 地球只有一个，让我们一起保护它吧！=Trái đất chỉ có một, chúng ta hãy cùng nhau bảo vệ nó!
+p: 从小事做起=bắt đầu từ việc nhỏ|首先……，其次……，最后……=trước hết… tiếp theo… cuối cùng…|……是每个人的责任=… là trách nhiệm của mỗi người
+w: “并不难” nên nói có thể bắt đầu từ việc nhỏ.|Có túi riêng thì bớt dùng túi ni lông.|Nơi cần đến không xa thì đi bộ, đi xe đạp.|Việc cần làm khi ra khỏi phòng.
+
+# 3|怎样节约用水用电？|Làm thế nào để tiết kiệm điện nước?
+Vì sao cần tiết kiệm|Cách làm trong nhà|Lợi ích
+> 我爸爸常说：“水和电都是钱，不能浪费。”=Bố tôi hay nói: “Nước với điện đều là tiền, không được lãng phí.”
+> 小时候我不理解，{长大以后才明白他的意思}。=Hồi nhỏ tôi không hiểu, lớn lên mới hiểu ý bố.
+> 在我们家，洗菜的水不会马上倒掉，{可以用来洗地或者浇花}。=Ở nhà tôi, nước rửa rau không đổ đi ngay, có thể dùng để lau nhà hoặc tưới hoa.
+> 刷牙的时候，{我们会把水关上}，因为一分钟就能浪费好几升水。=Khi đánh răng, chúng tôi khóa nước lại, vì một phút có thể lãng phí mấy lít nước.
+> 夏天，空调开到二十六度就行了，{太低了对身体也不好}。=Mùa hè, điều hòa để hai mươi sáu độ là được, thấp quá cũng không tốt cho sức khỏe.
+> 这样做不仅能省钱，还能保护环境。=Làm vậy không chỉ tiết kiệm tiền mà còn bảo vệ môi trường.
+> 节约不是小气，而是一种好习惯。=Tiết kiệm không phải là keo kiệt, mà là một thói quen tốt.
+p: 用来……=dùng để…|对身体不好=không tốt cho sức khỏe|不是……，而是……=không phải… mà là…
+w: “小时候” đối lại với “长大以后”.|Nói cách dùng lại nước rửa rau.|Câu sau giải thích vì sao phải khóa nước.|“太低” nói về nhiệt độ điều hòa.
+
+# 3|开车上班好还是坐地铁上班好？|Đi làm bằng ô tô hay tàu điện ngầm tốt hơn?
+Nêu ý kiến ngay|So sánh hai cách|Kết luận theo hoàn cảnh
+> 上班开车好还是坐地铁好？我选择坐地铁。=Đi làm bằng ô tô hay tàu điện ngầm thì tốt hơn? Tôi chọn tàu điện ngầm.
+> 开车虽然很舒服，{可是早上经常堵车}，很容易迟到。=Lái xe tuy thoải mái, nhưng buổi sáng hay tắc đường, rất dễ muộn.
+> 到了公司附近，{还得花时间找停车的地方}。=Đến gần công ty lại phải mất thời gian tìm chỗ đỗ xe.
+> 地铁就不一样了，又快又准时，{票价也比较便宜}。=Tàu điện ngầm thì khác, vừa nhanh vừa đúng giờ, giá vé cũng khá rẻ.
+> 在地铁上，我还可以看书或者听汉语录音，{一点儿也不浪费时间}。=Trên tàu tôi còn có thể đọc sách hoặc nghe băng tiếng Trung, không lãng phí chút thời gian nào.
+> 当然，如果家离地铁站很远，或者要带孩子，开车会更方便。=Tất nhiên, nếu nhà xa ga tàu hoặc phải đưa con đi thì lái xe tiện hơn.
+> 总的来说，对大部分人来说，坐地铁是更好的选择。=Nói chung, với phần lớn mọi người, đi tàu điện ngầm là lựa chọn tốt hơn.
+p: ……好还是……好=… hay … tốt hơn|总的来说=nói chung|对大部分人来说=với phần lớn mọi người
+w: “虽然” đi với “可是”, và tắc đường thì dễ muộn.|Đến nơi rồi vẫn còn việc phiền: tìm chỗ đỗ.|Kể tiếp ưu điểm của tàu.|Đọc sách, nghe băng nên không phí thời gian.
+
+# 3|你觉得早睡早起重要吗？|Bạn có thấy ngủ sớm dậy sớm quan trọng không?
+Trả lời thẳng|Lý do, ví dụ của bản thân|Lời khuyên
+> 我认为早睡早起非常重要。=Tôi cho rằng ngủ sớm dậy sớm rất quan trọng.
+> 以前我习惯睡觉前玩儿手机，{常常一两点才睡}。=Trước đây tôi quen chơi điện thoại trước khi ngủ, hay một hai giờ mới ngủ.
+> 第二天上班没有精神，{开会的时候总想睡觉}。=Hôm sau đi làm không có tinh thần, lúc họp chỉ buồn ngủ.
+> 后来，我把手机放在客厅，{十一点以前就上床休息}。=Sau đó tôi để điện thoại ở phòng khách, trước mười một giờ là lên giường nghỉ.
+> 只过了两个星期，我的皮肤变好了，工作效率也提高了。=Chỉ sau hai tuần, da tôi đẹp hơn, hiệu quả công việc cũng tăng.
+> 早上起得早，{我还有时间吃一顿热早饭}。=Sáng dậy sớm, tôi còn có thời gian ăn một bữa sáng nóng.
+> 所以，如果你总是觉得累，不妨先试试早点儿睡觉。=Vì vậy, nếu bạn lúc nào cũng thấy mệt, thử ngủ sớm hơn xem sao.
+p: 没有精神=không có tinh thần|提高效率=nâng cao hiệu quả|不妨试试……=thử… xem sao
+w: Chơi điện thoại nên ngủ muộn, “才” chỉ sự muộn.|Biểu hiện của việc không có tinh thần.|Để điện thoại xa thì ngủ sớm được, “就” chỉ sự sớm.|Lợi ích của việc dậy sớm.
+
+# 3|在网上学习好还是在教室学习好？|Học trên mạng hay học ở lớp tốt hơn?
+Hai cách đều phổ biến|Ưu điểm từng cách|Ý kiến của bạn
+> 现在，越来越多的人选择在网上学习。=Hiện nay ngày càng nhiều người chọn học trên mạng.
+> 网上学习的好处是时间自由，{在哪儿都可以上课}。=Cái lợi của học trên mạng là thời gian tự do, ở đâu cũng học được.
+> 没听懂的地方，{还可以再听一遍}。=Chỗ nào chưa hiểu còn có thể nghe lại.
+> 但是，一个人在家学习，{很容易被手机影响}。=Nhưng học một mình ở nhà rất dễ bị điện thoại làm phân tâm.
+> 在教室里，有问题能马上问老师，{也能跟同学一起讨论}。=Ở lớp, có câu hỏi thì hỏi được thầy cô ngay, cũng có thể thảo luận với bạn học.
+> 我觉得两种方法各有优点，最好把它们结合起来。=Tôi thấy hai cách đều có ưu điểm riêng, tốt nhất là kết hợp chúng lại.
+> 比如，在教室里学习新内容，回家以后再上网复习。=Ví dụ, ở lớp học nội dung mới, về nhà lên mạng ôn lại.
+p: 各有优点=đều có ưu điểm riêng|把……结合起来=kết hợp… lại|比如=ví dụ
+w: Tự do về thời gian, thêm tự do về nơi chốn.|“还可以” nối thêm một cái lợi nữa.|“但是” chuyển sang mặt không tốt.|“也能” nối tiếp ưu điểm của lớp học.
+
+# 3|你喜欢住在大城市还是小城市？|Bạn thích sống ở thành phố lớn hay thành phố nhỏ?
+Nói lựa chọn|Mặt tốt, mặt khó của mỗi nơi|Lý do quyết định
+> 有的人喜欢大城市，有的人喜欢小城市，我更喜欢小城市。=Có người thích thành phố lớn, có người thích thành phố nhỏ, tôi thích thành phố nhỏ hơn.
+> 大城市机会多，工资高，{可是生活压力也很大}。=Thành phố lớn nhiều cơ hội, lương cao, nhưng áp lực cuộc sống cũng rất lớn.
+> 我在大城市工作过三年，{每天在路上就要花两个小时}。=Tôi từng làm ở thành phố lớn ba năm, mỗi ngày riêng đi đường đã mất hai tiếng.
+> 小城市虽然没有那么热闹，{但是空气新鲜}，房子也便宜。=Thành phố nhỏ tuy không nhộn nhịp bằng, nhưng không khí trong lành, nhà cũng rẻ.
+> 下班以后，{我可以陪父母吃饭}，也可以去河边散步。=Tan làm, tôi có thể ăn cơm cùng bố mẹ, cũng có thể ra bờ sông dạo bộ.
+> 每个人想要的生活都不一样，没有对错。=Mỗi người muốn một cuộc sống khác nhau, không có đúng sai.
+> 对我来说，轻松的生活比高工资更重要。=Với tôi, cuộc sống thoải mái quan trọng hơn lương cao.
+p: 机会多，工资高=nhiều cơ hội, lương cao|空气新鲜=không khí trong lành|A比B更重要=A quan trọng hơn B
+w: “可是” chuyển từ mặt tốt sang mặt khó.|Ví dụ thật về cuộc sống ở thành phố lớn.|“虽然” đi với “但是”.|“也可以” cho biết trước đó có một “可以”.
+
+# 3|一个人旅行好还是和朋友一起旅行好？|Du lịch một mình hay đi cùng bạn tốt hơn?
+Nêu hai ý kiến|So sánh qua trải nghiệm|Kết luận
+> 我一个人旅行过，也和朋友一起旅行过，感觉完全不同。=Tôi từng du lịch một mình, cũng từng đi cùng bạn bè, cảm giác hoàn toàn khác nhau.
+> 一个人旅行很自由，{想去哪儿就去哪儿}，不用跟别人商量。=Đi một mình rất tự do, muốn đi đâu thì đi, không cần bàn với ai.
+> 不过，遇到问题的时候，{只能靠自己解决}。=Nhưng khi gặp vấn đề thì chỉ có thể tự giải quyết.
+> 去年我在外地发烧，{身边连一个照顾我的人都没有}。=Năm ngoái tôi bị sốt ở nơi xa, bên cạnh đến một người chăm sóc cũng không có.
+> 和朋友一起去，可以互相照顾，{还能一起分享快乐}。=Đi cùng bạn thì chăm sóc lẫn nhau được, còn cùng chia sẻ niềm vui.
+> 就算遇到不顺利的事，大家笑一笑也就过去了。=Cho dù gặp chuyện không suôn sẻ, mọi người cười một cái là qua.
+> 所以，我更愿意和朋友一起旅行。=Vì vậy tôi thích đi du lịch cùng bạn hơn.
+p: 想去哪儿就去哪儿=muốn đi đâu thì đi|互相照顾=chăm sóc lẫn nhau|就算……，也……=cho dù… cũng…
+w: Giải thích “自由”, nên không cần bàn với ai.|“不过” chuyển sang mặt khó của đi một mình.|Ốm ở nơi xa, “连……都没有” nhấn sự cô đơn.|“还能” nối thêm cái lợi của đi cùng bạn.
+
+# 3|怎样才能学好汉语？|Làm thế nào để học tốt tiếng Trung?
+Khẳng định học được|Ba cách cụ thể|Điều quan trọng nhất
+> 很多人觉得汉语很难，其实只要方法对，谁都能学好。=Nhiều người thấy tiếng Trung khó, thật ra chỉ cần đúng cách thì ai cũng học tốt được.
+> 第一，每天都要学一点儿，{哪怕只有二十分钟}。=Thứ nhất, ngày nào cũng phải học một chút, cho dù chỉ hai mươi phút.
+> 第二，学了新词以后，{要试着用它写句子}，这样才记得住。=Thứ hai, học từ mới xong phải thử dùng nó đặt câu, như vậy mới nhớ được.
+> 第三，要多听多说，{不要怕说错}。=Thứ ba, phải nghe nhiều nói nhiều, đừng sợ nói sai.
+> 我刚开始也不敢开口，{后来认识了一位中国朋友}，天天跟她聊天儿，进步特别快。=Lúc đầu tôi cũng không dám mở miệng, sau quen một người bạn Trung Quốc, ngày nào cũng trò chuyện với bạn ấy nên tiến bộ rất nhanh.
+> 学习语言没有别的办法，就是坚持。=Học ngôn ngữ không có cách nào khác, chính là kiên trì.
+> 今天比昨天多会一个词，就是进步。=Hôm nay biết hơn hôm qua một từ đã là tiến bộ.
+p: 哪怕只有……=cho dù chỉ có…|这样才……=như vậy mới…|不要怕说错=đừng sợ nói sai
+w: “每天都要学” cộng “哪怕” chỉ mức ít nhất.|Đặt câu thì mới nhớ từ, khớp với “这样才记得住”.|Lời khuyên đi với nói nhiều.|“后来” đối lại với “刚开始”, và “她” chỉ người bạn đó.
+
+# 3|怎样才能交到好朋友？|Làm thế nào để có bạn tốt?
+Bạn bè quan trọng thế nào|Cách kết bạn và giữ bạn|Kết luận
+> 每个人都希望有几个真正的好朋友。=Ai cũng mong có vài người bạn thật sự.
+> 想交到好朋友，首先要主动一点儿，{先跟别人打招呼}。=Muốn có bạn tốt, trước hết phải chủ động một chút, chào hỏi người khác trước.
+> 其次，要学会听别人说话，{而不是只说自己的事}。=Tiếp theo, phải biết lắng nghe người khác, chứ không phải chỉ nói chuyện mình.
+> 朋友有困难的时候，{应该尽力去帮助他}。=Khi bạn gặp khó khăn, nên cố hết sức giúp bạn.
+> 如果朋友做错了事，{也要诚实地告诉他}，不能假装没看见。=Nếu bạn làm sai, cũng phải thành thật nói cho bạn biết, không được giả vờ không thấy.
+> 当然，朋友不在多，有一两个能说心里话的就够了。=Tất nhiên bạn không cần nhiều, có một hai người nói được lời trong lòng là đủ.
+> 你怎么对别人，别人就会怎么对你。=Bạn đối xử với người khác thế nào, người khác sẽ đối xử với bạn thế ấy.
+p: 主动跟别人打招呼=chủ động chào hỏi người khác|尽力帮助=cố hết sức giúp|说心里话=nói lời trong lòng
+w: Ví dụ cho “主动一点儿”.|“听别人说话” đối lại với chỉ nói về mình.|Việc nên làm khi bạn gặp khó.|Thành thật đối lại với “假装没看见”.
+
+# 3|钱越多越幸福吗？|Càng nhiều tiền càng hạnh phúc?
+Đặt câu hỏi, nêu ý kiến|Tiền làm được gì, không làm được gì|Kết luận
+> 有人说，钱越多，生活就越幸福，我不完全同意。=Có người nói càng nhiều tiền thì cuộc sống càng hạnh phúc, tôi không hoàn toàn đồng ý.
+> 没有钱，很多事情确实做不了，{比如看病和上学}。=Không có tiền, nhiều việc quả thật không làm được, ví dụ khám bệnh và đi học.
+> 但是，钱能买到房子，{却买不到家人的关心}。=Nhưng tiền mua được nhà, lại không mua được sự quan tâm của người thân.
+> 我有一个亲戚，他赚了很多钱，{可是一年只回家两次}。=Tôi có một người họ hàng, kiếm được rất nhiều tiền, nhưng một năm chỉ về nhà hai lần.
+> 他说，{他最羡慕的是我们}，因为我们每天都能和家人一起吃晚饭。=Anh ấy nói người anh ghen tị nhất là chúng tôi, vì ngày nào chúng tôi cũng được ăn tối cùng gia đình.
+> 我觉得，钱够用就好，健康和家人更重要。=Tôi thấy tiền đủ dùng là được, sức khỏe và gia đình quan trọng hơn.
+> 幸福不是有很多，而是懂得满足。=Hạnh phúc không phải là có nhiều, mà là biết đủ.
+p: 越……越……=càng… càng…|不完全同意=không hoàn toàn đồng ý|懂得满足=biết đủ
+w: “比如” nêu ví dụ cho “很多事情”.|“能买到” đối lại với “却买不到”.|“可是”: nhiều tiền nhưng ít về nhà.|Câu sau “因为我们” giải thích vì sao ghen tị.
+
+# 4|写一封感谢信|Viết thư cảm ơn
+Chào, nói lý do viết thư|Kể việc người ấy đã giúp|Lời chúc, ký tên
+> 亲爱的张老师：您好！=Cô Trương thân mến: Em chào cô!
+>> 好久没联系了，{您最近身体好吗}？=Lâu rồi không liên lạc, dạo này cô có khỏe không ạ?
+> 我想告诉您一个好消息：{我已经找到工作了}！=Em muốn báo cô một tin vui: em đã tìm được việc rồi!
+> 今天写信，主要是想感谢您对我的帮助。=Hôm nay em viết thư chủ yếu để cảm ơn cô đã giúp đỡ em.
+> 刚来中国的时候，我一句汉语也不会说，{是您每天下课以后陪我练习}。=Hồi mới sang Trung Quốc, em không nói được câu tiếng Trung nào, chính cô ngày nào tan học cũng ở lại luyện cùng em.
+> 如果没有您的鼓励，{我可能早就放弃了}。=Nếu không có sự động viên của cô, có lẽ em đã bỏ cuộc từ lâu.
+> 等我放假了，一定回学校看您。=Đợi em được nghỉ, nhất định em sẽ về trường thăm cô.
+>> 祝您工作顺利，身体健康！=Chúc cô công tác thuận lợi, sức khỏe dồi dào!
+>> 您的学生：阿明=Học trò của cô: A Minh
+p: 感谢您对我的帮助=cảm ơn cô đã giúp em|如果没有……，早就……了=nếu không có… thì đã… từ lâu|祝您身体健康=chúc cô sức khỏe
+w: Hỏi thăm sau khi lâu không liên lạc, có dấu hỏi.|Tin vui nằm sau dấu hai chấm.|“是您……” nói rõ người đã giúp.|“如果没有” đi với kết quả ngược lại.
+
+# 4|写一封道歉的邮件|Viết email xin lỗi
+Xin lỗi ngay câu đầu|Giải thích lý do|Đề nghị cách bù lại
+> 小丽：你好！=Tiểu Lệ: Chào bạn!
+>> 真对不起，{昨天我没能参加你的生日晚会}。=Thật xin lỗi, hôm qua mình không đến được tiệc sinh nhật bạn.
+> 我本来已经出门了，{经理却突然打来电话}，让我马上回公司。=Vốn dĩ mình đã ra khỏi nhà, thì giám đốc bỗng gọi điện, bảo mình về công ty ngay.
+> 等我忙完，已经晚上十一点了，{我怕影响你休息}，就没给你打电话。=Đến khi mình xong việc đã mười một giờ đêm, sợ ảnh hưởng bạn nghỉ ngơi nên không gọi.
+> 我知道你一定很失望，希望你能原谅我。=Mình biết bạn chắc rất thất vọng, mong bạn tha lỗi cho mình.
+> 礼物我早就准备好了，{是你一直想买的那本书}。=Quà mình chuẩn bị từ lâu rồi, là cuốn sách bạn vẫn muốn mua.
+> 这个周末你有时间吗？我想请你吃饭，把礼物送给你。=Cuối tuần này bạn có rảnh không? Mình muốn mời bạn đi ăn và tặng quà.
+>> 祝你天天开心！=Chúc bạn ngày nào cũng vui!
+>> 小明=Tiểu Minh
+p: 本来……，却……=vốn dĩ… lại…|希望你能原谅我=mong bạn tha lỗi|我怕影响你休息=mình sợ ảnh hưởng bạn nghỉ
+w: Lý do phải xin lỗi.|“本来” đi với “却”, câu sau là lời giám đốc.|Lý do không gọi lúc nửa đêm.|Nói rõ món quà là gì.
+
+# 4|写一个通知|Viết một thông báo
+Tên thông báo, gửi ai|Thời gian, địa điểm, nội dung|Cần chuẩn bị, liên hệ ai
+> 通知=Thông báo
+>> 各位同学：为了让大家更了解中国文化，{学校决定举办一次参观活动}。=Các bạn học sinh: để mọi người hiểu hơn về văn hóa Trung Quốc, nhà trường quyết định tổ chức một buổi tham quan.
+> 时间是本周六上午八点到下午四点，{地点是首都博物馆}。=Thời gian từ tám giờ sáng đến bốn giờ chiều thứ Bảy tuần này, địa điểm là Bảo tàng Thủ đô.
+> 请大家七点五十在学校门口集合，{不要迟到}。=Mời mọi người tập trung lúc bảy giờ năm mươi ở cổng trường, đừng đến muộn.
+> 参加的同学需要带上学生证，{中午饭由学校准备}。=Bạn nào tham gia cần mang thẻ học sinh, bữa trưa do nhà trường chuẩn bị.
+> 想参加的同学，请在星期四以前到办公室报名。=Bạn nào muốn tham gia, xin đăng ký tại văn phòng trước thứ Năm.
+>> 如果有问题，请联系王老师。=Nếu có thắc mắc, xin liên hệ cô Vương.
+>> 国际学院 三月十日=Học viện Quốc tế, ngày 10 tháng 3
+p: 为了……，决定……=để… quyết định…|在……以前报名=đăng ký trước…|由……准备=do… chuẩn bị
+w: “为了” nêu mục đích, vế sau là việc sẽ làm.|Sau thời gian là địa điểm.|Nhắc nhở đi cùng giờ tập trung.|Nói tiếp việc cần mang và việc trường lo.
+
+# 4|写一个租房广告|Viết tin cho thuê nhà
+Vị trí, diện tích|Đồ đạc, tiện ích, giá|Yêu cầu và cách liên hệ
+> 我有一套房子要出租，在大学附近，走路五分钟就到。=Tôi có một căn nhà cho thuê, gần trường đại học, đi bộ năm phút là đến.
+> 房子在六层，{有电梯}，一共七十平方米。=Nhà ở tầng sáu, có thang máy, tổng cộng bảy mươi mét vuông.
+> 家具都很新，冰箱、洗衣机和空调也都有，{您带着行李就能住}。=Đồ đạc đều còn mới, tủ lạnh, máy giặt và điều hòa cũng có đủ, bạn xách hành lý đến là ở được.
+> 楼下有超市和饭馆儿，{买东西非常方便}。=Dưới nhà có siêu thị và quán ăn, mua đồ rất tiện.
+> 房租每个月三千元，{水费和电费自己付}。=Tiền thuê mỗi tháng ba nghìn tệ, tiền nước và tiền điện tự trả.
+> 希望租房的人爱干净，不抽烟，至少租半年。=Mong người thuê sạch sẽ, không hút thuốc, thuê ít nhất nửa năm.
+> 有兴趣的人，请给我打电话，周末可以来看房。=Ai quan tâm xin gọi điện cho tôi, cuối tuần có thể đến xem nhà.
+p: 有一套房子要出租=có một căn nhà cho thuê|至少租半年=thuê ít nhất nửa năm|买东西非常方便=mua đồ rất tiện
+w: Tầng sáu thì có thang máy là điểm cộng.|Đồ đạc đủ rồi nên chỉ cần mang hành lý.|Vì dưới nhà có siêu thị.|Nói thêm về các khoản tiền.
+
+# 3|向朋友推荐一个旅游的地方|Giới thiệu cho bạn một nơi du lịch
+Nơi nào, đi lúc nào hợp|Cảnh đẹp, món ngon|Lời khuyên
+> 如果你想找一个地方放松一下，我推荐你去桂林。=Nếu bạn muốn tìm nơi thư giãn, tôi giới thiệu bạn đến Quế Lâm.
+> 桂林的山和水都特别美，{坐在船上看风景}，就像走进了画儿里。=Núi và nước Quế Lâm đều rất đẹp, ngồi trên thuyền ngắm cảnh như bước vào tranh.
+> 最好四月或者十月去，{那时候天气不冷不热}。=Tốt nhất nên đi tháng Tư hoặc tháng Mười, lúc đó thời tiết không lạnh không nóng.
+> 除了风景，{当地的小吃也很有名}，一碗米粉只要几块钱。=Ngoài phong cảnh, món ăn vặt ở đó cũng nổi tiếng, một bát bún chỉ vài tệ.
+> 你还可以租一辆自行车，{沿着河边慢慢骑}。=Bạn còn có thể thuê một chiếc xe đạp, thong thả đạp dọc bờ sông.
+> 不过，放假的时候游客很多，一定要提前订宾馆。=Nhưng dịp nghỉ lễ khách rất đông, nhất định phải đặt khách sạn trước.
+> 相信我，你去了以后就不想回来了！=Tin tôi đi, đến đó rồi bạn sẽ không muốn về nữa!
+p: 除了……，也……=ngoài… cũng…|提前订宾馆=đặt khách sạn trước|就像走进了画儿里=như bước vào tranh
+w: Ngồi thuyền ngắm cảnh nên mới giống trong tranh.|Lý do nên đi hai tháng đó.|“除了” đi với “也”, sau đó nói tới bát bún.|Có xe đạp thì đạp dọc bờ sông.
+
+# 3|怎样解决堵车的问题？|Làm thế nào để giải quyết nạn tắc đường?
+Mô tả vấn đề|Hai ba giải pháp|Mong muốn
+> 在我住的城市，每天上下班的时候，路上都堵满了车。=Ở thành phố tôi sống, ngày nào giờ đi làm và tan làm đường cũng kín xe.
+> 有时候两公里的路，{要开四十分钟}，真让人受不了。=Có khi đoạn đường hai cây số phải chạy bốn mươi phút, thật không chịu nổi.
+> 要解决这个问题，首先应该增加地铁和公共汽车，{让大家出门更方便}。=Muốn giải quyết vấn đề này, trước hết nên tăng tàu điện ngầm và xe buýt, để mọi người đi lại tiện hơn.
+> 其次，公司可以改变上班时间，{这样大家就不用同时出门了}。=Tiếp theo, các công ty có thể đổi giờ làm, như vậy mọi người không phải ra đường cùng lúc.
+> 另外，我们自己也应该少开车，{多骑自行车或者走路}。=Ngoài ra, bản thân chúng ta cũng nên bớt lái xe, đi xe đạp hoặc đi bộ nhiều hơn.
+> 堵车不仅浪费时间，还会污染空气。=Tắc đường không chỉ phí thời gian mà còn làm ô nhiễm không khí.
+> 希望有一天，我们的城市能变得更安静、更干净。=Mong một ngày thành phố chúng ta trở nên yên tĩnh hơn, sạch sẽ hơn.
+p: 真让人受不了=thật không chịu nổi|解决问题=giải quyết vấn đề|少开车，多……=bớt lái xe, … nhiều hơn
+w: Đoạn ngắn mà đi lâu nên mới không chịu nổi.|Mục đích của việc tăng tàu xe.|“这样” chỉ việc đổi giờ làm.|“少” đi với “多”.
+
+# 3|怎样安排好自己的时间？|Làm thế nào để sắp xếp thời gian hợp lý?
+Vấn đề hay gặp|Cách của bạn|Kết quả
+> 很多人总说自己没有时间，其实是不会安排时间。=Nhiều người cứ bảo mình không có thời gian, thật ra là không biết sắp xếp.
+> 我以前也是这样，什么都想做，{结果什么都没做好}。=Trước đây tôi cũng thế, cái gì cũng muốn làm, kết quả chẳng làm tốt được gì.
+> 后来，一位同事教了我一个方法：{每天早上写一张计划表}。=Sau đó một đồng nghiệp dạy tôi một cách: mỗi sáng viết một bảng kế hoạch.
+> 先做最重要的事，{再做不着急的事}。=Làm việc quan trọng nhất trước, rồi làm việc không gấp.
+> 做事的时候，把手机放远一点儿，{一次只做一件事}。=Khi làm việc, để điện thoại xa một chút, mỗi lần chỉ làm một việc.
+> 用了这个方法以后，我很少加班，晚上还有时间学习汉语。=Dùng cách này rồi, tôi ít phải tăng ca, buổi tối còn có thời gian học tiếng Trung.
+> 每个人一天都只有二十四个小时，关键看你怎么用。=Ai một ngày cũng chỉ có hai mươi tư giờ, quan trọng là bạn dùng thế nào.
+p: 安排时间=sắp xếp thời gian|先……，再……=trước… rồi…|关键看你怎么用=quan trọng là bạn dùng thế nào
+w: Muốn làm hết nên kết quả ngược lại, có “结果”.|Sau dấu hai chấm là cách làm đó.|“先” đi với “再”.|Để điện thoại xa nhằm tập trung một việc.
+
+# 3|你怎么看抽烟这件事？|Bạn nghĩ gì về việc hút thuốc?
+Nêu thái độ|Tác hại, câu chuyện thật|Lời khuyên
+> 大家都知道抽烟对身体不好，可是抽烟的人还是很多。=Ai cũng biết hút thuốc hại sức khỏe, nhưng người hút vẫn rất nhiều.
+> 我爸爸以前每天抽一包烟，{怎么劝他都不听}。=Bố tôi trước đây mỗi ngày hút một bao, khuyên thế nào cũng không nghe.
+> 他总说抽烟能让他放松，{工作起来更有精神}。=Bố cứ nói hút thuốc giúp bố thư giãn, làm việc tỉnh táo hơn.
+> 直到有一天，他咳嗽得睡不着觉，{去医院检查以后才害怕了}。=Cho đến một hôm bố ho đến mất ngủ, đi bệnh viện khám xong mới sợ.
+> 医生说，抽烟不但影响自己，{还会影响家里的孩子}。=Bác sĩ nói hút thuốc không chỉ ảnh hưởng bản thân mà còn ảnh hưởng con trẻ trong nhà.
+> 为了家人的健康，爸爸终于决定不抽了。=Vì sức khỏe của gia đình, cuối cùng bố quyết định bỏ thuốc.
+> 现在，他每天晚饭后去散步，咳嗽也好多了。=Giờ tối nào ăn xong bố cũng đi dạo, bệnh ho cũng đỡ nhiều.
+p: 对身体不好=hại sức khỏe|怎么劝都不听=khuyên thế nào cũng không nghe|直到……才……=cho đến… mới…
+w: Hút nhiều mà không nghe lời khuyên.|Lý do bố đưa ra, nối tiếp “放松”.|“直到” đi với “才”.|“不但” đi với “还”.
+
+# 3|应该让孩子玩儿手机吗？|Có nên cho trẻ con chơi điện thoại?
+Nêu ý kiến|Mặt lợi, mặt hại|Cách làm hợp lý
+> 现在，很多孩子还不会写字，就已经会玩儿手机了。=Bây giờ nhiều đứa trẻ chưa biết viết đã biết chơi điện thoại.
+> 有些父母太忙，{就用手机来让孩子安静下来}。=Một số bố mẹ quá bận nên dùng điện thoại để con ngồi yên.
+> 这样做虽然很省事，{但是对孩子的眼睛不好}。=Làm vậy tuy đỡ việc, nhưng không tốt cho mắt trẻ.
+> 而且，孩子习惯了玩儿手机，{就不愿意看书和运动了}。=Hơn nữa, trẻ quen chơi điện thoại rồi sẽ không muốn đọc sách và vận động nữa.
+> 当然，手机里也有不少有用的东西，比如学习英语的节目。=Tất nhiên trong điện thoại cũng có không ít thứ hữu ích, ví dụ chương trình học tiếng Anh.
+> 我认为，可以让孩子用手机，{但每天不能超过半个小时}。=Tôi cho rằng có thể cho trẻ dùng điện thoại, nhưng mỗi ngày không được quá nửa tiếng.
+> 最重要的是，父母要多花时间陪孩子，这是手机代替不了的。=Quan trọng nhất là bố mẹ phải dành nhiều thời gian bên con, đó là điều điện thoại không thay thế được.
+p: 对眼睛不好=không tốt cho mắt|不能超过半个小时=không được quá nửa tiếng|花时间陪孩子=dành thời gian bên con
+w: Vì bận nên làm vậy, “这样做” ở câu sau chỉ việc này.|“虽然” đi với “但是”.|Hậu quả của việc đã quen chơi điện thoại.|“可以……，但……” đặt ra giới hạn.
+
+# 3|父母和孩子应该怎样交流？|Cha mẹ và con cái nên trò chuyện thế nào?
+Vấn đề|Phía cha mẹ, phía con|Kết luận
+> 很多孩子长大以后，跟父母说的话越来越少。=Nhiều đứa trẻ lớn lên, nói chuyện với bố mẹ ngày càng ít.
+> 父母觉得孩子不听话，{孩子觉得父母不理解自己}。=Bố mẹ thấy con không nghe lời, con thấy bố mẹ không hiểu mình.
+> 我认为，父母应该先听孩子把话说完，{不要一开始就批评}。=Tôi cho rằng bố mẹ nên nghe con nói hết trước, đừng vừa bắt đầu đã phê bình.
+> 孩子也应该理解父母，{因为他们工作很辛苦}。=Con cũng nên hiểu cho bố mẹ, vì họ làm việc rất vất vả.
+> 我们家有一个习惯，吃晚饭的时候谁都不看手机。=Nhà tôi có một thói quen: lúc ăn tối không ai xem điện thoại.
+> 每个人都说一说当天发生的事，{有高兴的}，也有不高兴的。=Mỗi người đều kể chuyện xảy ra trong ngày, có chuyện vui, cũng có chuyện không vui.
+> 有时候，十分钟的聊天儿比一份礼物更让人温暖。=Đôi khi mười phút trò chuyện còn khiến người ta ấm lòng hơn một món quà.
+p: 听孩子把话说完=nghe con nói hết|互相理解=hiểu cho nhau|谁都不……=không ai…
+w: Hai vế song song: bố mẹ thấy, con thấy.|“先听” đối lại với phê bình ngay.|“因为他们” giải thích vì sao nên hiểu cho bố mẹ.|“也有不高兴的” cần “有高兴的” đi trước.
