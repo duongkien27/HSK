@@ -13,7 +13,7 @@
     // Mùng 1 là 6/2/2027. Hiện từ đêm giao thừa đến mùng 5.
     { id: "tet-dinh-mui", from: "2027-02-05", to: "2027-02-10", name: "chúc Tết Đinh Mùi", cover: "福", doors: ["恭贺新春", "羊年大吉"], label: "Tết Đinh Mùi 2027", title: [["春", "chūn"], ["节", "jié"], ["快", "kuài"], ["乐", "lè"]],
       wishes: [["祝你新春快乐，学业有成！", "Chúc bạn năm mới vui vẻ, học hành thành đạt!"], ["祝你考试顺利，金榜题名！", "Chúc bạn thi cử thuận lợi, bảng vàng đề tên!"], ["祝你身体健康，年年有余！", "Chúc bạn dồi dào sức khỏe, năm nào cũng dư dả!"], ["祝你心想事成，大吉大利！", "Chúc bạn muốn gì được nấy, may mắn cả năm!"]],
-      pic: "assets/home/thu-sinh-tet", pal: "assets/cards/tet-dinh-mui/de.webp", leap: "assets/cards/tet-dinh-mui/de-bay.webp", top: "assets/home/bough-tet.webp", scene: "assets/home/scene-tet-mobile.webp", fx: "petals" },
+      pic: "assets/cards/tet-dinh-mui/si-tu", pal: "assets/cards/tet-dinh-mui/de.webp", leap: "assets/cards/tet-dinh-mui/de-bay.webp", top: "assets/home/bough-tet.webp", scene: "assets/home/scene-tet-mobile.webp", fx: "petals" },
   ];
   var TURN = "hsk_card_turn", LAST = "hsk_card_at", AWAY_MS = 30 * 60000; // phiên này đã hiện lúc nào; bỏ đi quá 30 phút rồi mở lại cũng tính là vào mới
   var now = new Date(), ask = location.search.match(/[?&]thiep(?:=([\w-]+))?/);
