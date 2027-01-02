@@ -545,7 +545,7 @@
 .g3-tour .steer .shoot { justify-content: space-between; }
 .g3-tour .steer .turn { width: 66px; height: 66px; font-size: 42px; }
 .g3-tour .plate.dark { touch-action: none; cursor: none; }
-.g3-tour .plate.dark img { filter: brightness(.13) saturate(.7); pointer-events: none; transition: filter 1.4s; }
+.g3-tour .plate.dark img { filter: brightness(.2) saturate(.7); pointer-events: none; transition: filter 1.4s; }
 .g3-tour .plate.bright img { filter: none; }
 .g3-tour .lit { position: absolute; inset: 0; background-size: 100% 100%; pointer-events: none; }
 .g3-tour .pad.torch { display: grid; gap: 8px; pointer-events: none; }
@@ -644,8 +644,8 @@
 .g3-tour .dpad button:active { background: #2f6fb0; }
 .g3-tour .dpad .u { grid-area: u; } .g3-tour .dpad .l { grid-area: l; } .g3-tour .dpad .d { grid-area: d; } .g3-tour .dpad .r { grid-area: r; }
 .g3-tour .dpad .back { grid-area: b; background: rgba(16, 38, 70, .72); font-size: 14px; font-weight: 650; }
-.g3-tour .plate .lit { position: absolute; inset: 0; background-size: 100% 100%; opacity: 0; transition: opacity 1.4s; pointer-events: none; }
-.g3-tour .plate .lit.on { opacity: 1; }
+.g3-tour .plate i.lit { position: absolute; inset: 0; background-size: 100% 100%; opacity: 0; transition: opacity 1.4s; pointer-events: none; }
+.g3-tour .plate i.lit.on { opacity: 1; }
 .g3-tour .plate .back { position: absolute; width: 14.5%; aspect-ratio: 300 / 519; top: 74.6%; translate: -50% -100%; background-repeat: no-repeat; pointer-events: none; }
 .g3-tour .back.you { left: 43.5%; } .g3-tour .back.vu { left: 56.5%; }
 .g3-tour:not(.tall) .plate .back { width: 6%; top: 85%; } .g3-tour:not(.tall) .back.you { left: 47.2%; } .g3-tour:not(.tall) .back.vu { left: 52.8%; }
